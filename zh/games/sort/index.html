@@ -26,7 +26,8 @@
         --r-md: 18px;
         --r-lg: 24px;
         --emoji-sat: .85;
-        --card-size: clamp(40px, 12.5vw, 66px);
+        --card-w: clamp(43px, 13.5vw, 73px);
+        --card-h: clamp(58px, 18vw, 96px);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { height: 100%; }
@@ -110,7 +111,7 @@
         .menu-grid { grid-template-columns: repeat(4, 1fr); }
     }
     .menu-btn {
-        min-height: 78px;
+        min-height: 92px;
         border: 2px solid #cbb9df;
         border-radius: var(--r-md);
         background: var(--surface);
@@ -122,15 +123,15 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 4px;
+        gap: 6px;
         transition: transform .15s ease, background .15s ease;
     }
     .menu-btn:active { transform: scale(.97); background: var(--theme-soft); }
     .menu-emoji {
         display: flex;
         justify-content: center;
-        gap: 8px;
-        font-size: 22px;
+        gap: 10px;
+        font-size: 33px;
         line-height: 1;
         filter: saturate(var(--emoji-sat));
     }
@@ -138,39 +139,40 @@
         display: grid;
         grid-template-columns: repeat(6, minmax(0, 1fr));
         justify-items: center;
-        gap: 6px;
-        min-height: 96px;
-        padding: 8px;
+        gap: 4px;
+        min-height: 86px;
+        padding: 6px;
         background: transparent;
         border: none;
         border-radius: 0;
     }
     .card {
-        width: var(--card-size);
-        height: var(--card-size);
-        border: 2px solid #cbb9df;
-        border-radius: var(--r-sm);
+        width: var(--card-w);
+        height: var(--card-h);
+        border: 1.5px solid #ded3ec;
+        border-radius: 14px;
         background: var(--surface);
         box-shadow: none;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 1px;
+        gap: 3px;
+        padding: 4px 2px;
         touch-action: none;
         cursor: grab;
         position: relative;
     }
-    .card.dragging { z-index: 30; cursor: grabbing; border-color: var(--theme); box-shadow: var(--shadow); }
-    .card.placed { border-color: var(--theme); box-shadow: none; background: var(--surface); cursor: default; }
+    .card.dragging { z-index: 30; cursor: grabbing; border-color: #c6b2dd; box-shadow: var(--shadow); }
+    .card.placed { border-color: #c6b2dd; box-shadow: none; background: var(--surface); cursor: default; }
     .card-emoji {
-        font-size: clamp(22px, 6vw, 32px);
+        font-size: clamp(28px, 9vw, 44px);
         line-height: 1;
         filter: saturate(var(--emoji-sat));
     }
     .card-name {
-        font-size: 11px;
-        line-height: 1.1;
+        font-size: clamp(11px, 3.3vw, 13px);
+        line-height: 1.15;
         color: var(--muted);
         max-width: 100%;
         overflow: hidden;
@@ -214,7 +216,7 @@
         70% { transform: translateX(-2px); }
     }
     .feedback {
-        min-height: 44px;
+        min-height: 84px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -225,15 +227,15 @@
     }
     .complete-emoji {
         display: inline-block;
-        font-size: 40px;
+        font-size: 80px;
         line-height: 1;
         filter: saturate(var(--emoji-sat));
-        animation: complete-pop .9s ease forwards;
+        animation: complete-pop 2s ease forwards;
     }
     @keyframes complete-pop {
         0%   { transform: scale(.5); opacity: 0; }
-        25%  { transform: scale(1.15); opacity: 1; }
-        60%  { transform: scale(1); opacity: 1; }
+        10%  { transform: scale(1.12); opacity: 1; }
+        80%  { transform: scale(1); opacity: 1; }
         100% { transform: scale(1); opacity: 0; }
     }
     .arena-actions {
@@ -338,7 +340,7 @@
         emoji.className = 'complete-emoji';
         emoji.textContent = '👍';
         dom.feedback.appendChild(emoji);
-        feedbackTimer = setTimeout(() => { if (emoji.parentNode) emoji.remove(); }, 950);
+        feedbackTimer = setTimeout(() => { if (emoji.parentNode) emoji.remove(); }, 2000);
     }
 
     function shuffle(arr) {
