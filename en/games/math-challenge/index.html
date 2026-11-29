@@ -1043,61 +1043,74 @@ class InputManager {
     this.config = config;
     this.getCat = getCat;
     this.dragging = false;
-    this.activeTouchId = null;
+    this.activePointer = null; // touch identifier or 'mouse'
 
     this._bind();
   }
 
-  _getCanvasPos(touch) {
+  _getCanvasPos(p) {
     const rect = this.canvas.getBoundingClientRect();
     return {
-      x: touch.clientX - rect.left,
-      y: touch.clientY - rect.top
+      x: p.clientX - rect.left,
+      y: p.clientY - rect.top
     };
+  }
+
+  _grab(pos, pointerId) {
+    if (this.activePointer !== null) return;
+    const cat = this.getCat();
+    if (!cat) return;
+    if (Utils.dist(pos.x, pos.y, cat.x, cat.y) <= this.config.grabRadius) {
+      this.dragging = true;
+      this.activePointer = pointerId;
+    }
+  }
+
+  _moveTo(pos, pointerId) {
+    if (!this.dragging || this.activePointer !== pointerId) return;
+    const cat = this.getCat();
+    if (cat) {
+      cat.x = pos.x;
+      cat.y = pos.y;
+    }
+  }
+
+  _release(pointerId) {
+    if (this.activePointer !== pointerId) return;
+    this.dragging = false;
+    this.activePointer = null;
   }
 
   _bind() {
     this.canvas.addEventListener('touchstart', (e) => {
       e.preventDefault();
-      if (this.activeTouchId !== null) return;
       const touch = e.changedTouches[0];
-      const pos = this._getCanvasPos(touch);
-      const cat = this.getCat();
-      if (!cat) return;
-      const d = Utils.dist(pos.x, pos.y, cat.x, cat.y);
-      if (d <= this.config.grabRadius) {
-        this.dragging = true;
-        this.activeTouchId = touch.identifier;
-      }
+      this._grab(this._getCanvasPos(touch), touch.identifier);
     }, { passive: false });
 
     this.canvas.addEventListener('touchmove', (e) => {
       e.preventDefault();
-      if (!this.dragging) return;
       for (const touch of e.changedTouches) {
-        if (touch.identifier === this.activeTouchId) {
-          const pos = this._getCanvasPos(touch);
-          const cat = this.getCat();
-          if (cat) {
-            cat.x = pos.x;
-            cat.y = pos.y;
-          }
-        }
+        this._moveTo(this._getCanvasPos(touch), touch.identifier);
       }
     }, { passive: false });
 
     const endHandler = (e) => {
       e.preventDefault();
-      for (const touch of e.changedTouches) {
-        if (touch.identifier === this.activeTouchId) {
-          this.dragging = false;
-          this.activeTouchId = null;
-        }
-      }
+      for (const touch of e.changedTouches) this._release(touch.identifier);
     };
 
     this.canvas.addEventListener('touchend', endHandler, { passive: false });
     this.canvas.addEventListener('touchcancel', endHandler, { passive: false });
+
+    this.canvas.addEventListener('mousedown', (e) => {
+      if (e.button !== 0) return;
+      e.preventDefault();
+      this._grab(this._getCanvasPos(e), 'mouse');
+    });
+    window.addEventListener('mousemove', (e) => this._moveTo(this._getCanvasPos(e), 'mouse'));
+    window.addEventListener('mouseup', () => this._release('mouse'));
+    window.addEventListener('blur', () => this._release('mouse'));
 
     document.body.addEventListener('touchmove', (e) => {
       e.preventDefault();
