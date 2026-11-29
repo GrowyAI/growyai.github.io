@@ -29,7 +29,7 @@
             --r-sm: 12px;
             --r-md: 20px;
             --r-lg: 28px;
-            --emoji-sat: .85;  /* 与四个小游戏一致 */
+            --emoji-sat: .85;  /* 与五个小游戏一致 */
         }
 
         * {
@@ -148,6 +148,7 @@
         .icon-write { background-color: #eaf3ec; }      /* 淡薄荷绿 */
         .icon-click { background-color: #eef2f6; }      /* 淡雾蓝 */
         .icon-challenge { background-color: #fdf1ed; }  /* 淡杏粉 */
+        .icon-sort { background: linear-gradient(to right, #faeaea 0 50%, #e7eff9 50% 100%); } /* 左淡红 / 右淡蓝 */
 
         /* 图标 1: 缩小字号并增加外围 Padding，使四宫格内聚且边距舒适 */
         .icon-grid {
@@ -278,6 +279,7 @@
         .badge-write { background-color: #dcebe0; color: #4a7d5c; }
         .badge-click { background-color: #dde5ee; color: #55688a; }
         .badge-challenge { background-color: #f6e3da; color: #a2694a; }
+        .badge-sort { background-color: #e4ddf0; color: #6b5b8a; }
 
         .card-desc {
             font-size: 14.5px;
@@ -367,7 +369,25 @@
             <span class="arrow">→</span>
         </a>
 
-        <!-- 游戏 4: 数学挑战 (小猫吃鱼) -->
+        <!-- 游戏 4: 分一分 -->
+        <a href="/zh/games/sort/index.html" class="game-card">
+            <div class="card-icon icon-sort">
+                <div class="icon-grid">
+                    <span>🐶</span><span>🌳</span>
+                    <span>🐱</span><span>🌻</span>
+                </div>
+            </div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span class="card-title">分一分</span>
+                    <span class="age-badge badge-sort">3+</span>
+                </div>
+                <div class="card-desc">把物品送进对应的家，理解分类规则</div>
+            </div>
+            <span class="arrow">→</span>
+        </a>
+
+        <!-- 游戏 5: 数学挑战 (小猫吃鱼) -->
         <a href="/zh/games/math-challenge/index.html" class="game-card">
             <div class="card-icon icon-challenge">
                 <div class="icon-cat">

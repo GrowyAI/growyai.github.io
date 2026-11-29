@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>分一分 - 边玩边学</title>
+<style>
+    :root {
+        /* 共用 token（与 DESIGN.md 同名，本页自带，不依赖其他页面） */
+        --bg: #f7f4fb;
+        --surface: #ffffff;
+        --text: #4a3f5c;
+        --muted: #7d7288;
+        --theme: #a28bbd;
+        --theme-soft: #f0eaf8;
+        --theme-ink: #66537f;
+        --line: rgba(110, 90, 145, .20);
+        --left-bg: #fbfdfa;
+        --left-ink: #52765c;
+        --left-line: #a9c9ae;
+        --right-bg: #f9fcfe;
+        --right-ink: #54718c;
+        --right-line: #a9c2da;
+        --shadow: 0 6px 14px rgba(90, 70, 120, .08);
+        --r-sm: 12px;
+        --r-md: 18px;
+        --r-lg: 24px;
+        --emoji-sat: .85;
+        --card-size: clamp(40px, 12.5vw, 66px);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+        min-height: 100vh;
+        min-height: 100svh;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+    }
+    [hidden] { display: none !important; }
+    #home, #arena { display: flex; flex-direction: column; }
+    #home { gap: 12px; }
+    #arena { gap: 10px; }
+    .app {
+        width: 100%;
+        max-width: 640px;
+        min-height: 100vh;
+        min-height: 100svh;
+        margin: 0 auto;
+        padding: 12px 14px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+    .topbar {
+        display: grid;
+        grid-template-columns: 40px 1fr auto;
+        align-items: center;
+        min-height: 36px;
+        gap: 8px;
+    }
+    .back-btn {
+        width: 36px;
+        height: 36px;
+        padding: 0 0 3px;
+        border: none;
+        border-radius: 50%;
+        background: rgba(70, 84, 92, .10);
+        color: var(--text);
+        font-family: Arial, sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 1;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .topbar h1 {
+        font-size: 22px;
+        font-weight: 600;
+        text-align: center;
+        color: var(--text);
+    }
+    .text-btn {
+        border: none;
+        background: none;
+        color: var(--muted);
+        font-size: 13px;
+        padding: 6px 2px;
+        cursor: pointer;
+    }
+    .text-btn:active { color: var(--text); }
+    .intro {
+        text-align: center;
+        font-size: 14px;
+        color: var(--muted);
+        line-height: 1.5;
+    }
+    .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    @media (min-width: 520px) {
+        .menu-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .menu-btn {
+        min-height: 78px;
+        border: 2px solid #cbb9df;
+        border-radius: var(--r-md);
+        background: var(--surface);
+        color: var(--theme-ink);
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        transition: transform .15s ease, background .15s ease;
+    }
+    .menu-btn:active { transform: scale(.97); background: var(--theme-soft); }
+    .menu-emoji {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        font-size: 22px;
+        line-height: 1;
+        filter: saturate(var(--emoji-sat));
+    }
+    .tray {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        justify-items: center;
+        gap: 6px;
+        min-height: 96px;
+        padding: 8px;
+        background: transparent;
+        border: none;
+        border-radius: 0;
+    }
+    .card {
+        width: var(--card-size);
+        height: var(--card-size);
+        border: 2px solid #cbb9df;
+        border-radius: var(--r-sm);
+        background: var(--surface);
+        box-shadow: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1px;
+        touch-action: none;
+        cursor: grab;
+        position: relative;
+    }
+    .card.dragging { z-index: 30; cursor: grabbing; border-color: var(--theme); box-shadow: var(--shadow); }
+    .card.placed { border-color: var(--theme); box-shadow: none; background: var(--surface); cursor: default; }
+    .card-emoji {
+        font-size: clamp(22px, 6vw, 32px);
+        line-height: 1;
+        filter: saturate(var(--emoji-sat));
+    }
+    .card-name {
+        font-size: 11px;
+        line-height: 1.1;
+        color: var(--muted);
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    .boxes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+    .sort-box {
+        min-height: clamp(170px, 32vh, 240px);
+        border-radius: var(--r-lg);
+        padding: 12px 10px;
+        border: 2px solid;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .sort-box.left { background: var(--left-bg); border-color: var(--left-line); color: var(--left-ink); }
+    .sort-box.right { background: var(--right-bg); border-color: var(--right-line); color: var(--right-ink); }
+    .box-head { text-align: center; }
+    .box-name { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 16px; font-weight: 600; }
+    .box-emoji { font-size: 18px; line-height: 1; filter: saturate(var(--emoji-sat)); }
+    .box-hint { font-size: 12px; line-height: 1.35; margin-top: 3px; opacity: .92; }
+    .box-items {
+        flex: 1;
+        display: flex;
+        flex-wrap: wrap;
+        align-content: flex-start;
+        justify-content: center;
+        gap: 8px;
+    }
+    .card-holder { flex: 0 0 auto; }
+    .sort-box.over { border-width: 2px; padding: 11px 9px; }
+    .sort-box.nudge { animation: nudge .22s ease; }
+    @keyframes nudge {
+        0%, 100% { transform: translateX(0); }
+        35% { transform: translateX(3px); }
+        70% { transform: translateX(-2px); }
+    }
+    .feedback {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.5;
+    }
+    .complete-emoji {
+        display: inline-block;
+        font-size: 40px;
+        line-height: 1;
+        filter: saturate(var(--emoji-sat));
+        animation: complete-pop .9s ease forwards;
+    }
+    @keyframes complete-pop {
+        0%   { transform: scale(.5); opacity: 0; }
+        25%  { transform: scale(1.15); opacity: 1; }
+        60%  { transform: scale(1); opacity: 1; }
+        100% { transform: scale(1); opacity: 0; }
+    }
+    .arena-actions {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+    .action-btn {
+        min-width: 112px;
+        min-height: 44px;
+        border: 2px solid var(--theme);
+        border-radius: 16px;
+        background: var(--surface);
+        color: var(--theme-ink);
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+    .action-btn.secondary { border-color: #cbb9df; }
+    .action-btn:active { transform: scale(.97); }
+</style>
+</head>
+<body>
+<div class="app">
+    <header class="topbar">
+        <a class="back-btn" href="../index.html" aria-label="返回游戏大厅">‹</a>
+        <h1 id="pageTitle">分一分</h1>
+        <button class="text-btn" id="menuBtn" hidden>返回分类</button>
+    </header>
+
+    <main id="home">
+        <p class="intro">看一看，想一想，把它们送进对应的家。</p>
+        <div class="menu-grid" id="menuGrid"></div>
+    </main>
+
+    <main id="arena" hidden>
+        <div class="tray" id="tray"></div>
+        <div class="boxes">
+            <section class="sort-box left" id="boxLeft" data-side="left">
+                <div class="box-head">
+                    <div class="box-name">
+                        <span class="box-emoji" id="boxLeftIcon"></span>
+                        <span id="boxLeftName"></span>
+                    </div>
+                    <div class="box-hint" id="boxLeftHint"></div>
+                </div>
+                <div class="box-items" id="boxLeftItems"></div>
+            </section>
+            <section class="sort-box right" id="boxRight" data-side="right">
+                <div class="box-head">
+                    <div class="box-name">
+                        <span class="box-emoji" id="boxRightIcon"></span>
+                        <span id="boxRightName"></span>
+                    </div>
+                    <div class="box-hint" id="boxRightHint"></div>
+                </div>
+                <div class="box-items" id="boxRightItems"></div>
+            </section>
+        </div>
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+        <div class="arena-actions" id="arenaActions" hidden>
+            <button class="action-btn" id="againBtn">再玩一组</button>
+            <button class="action-btn secondary" id="backMenuBtn">返回分类</button>
+        </div>
+    </main>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+    const sets = window.SORT_SETS || [];
+    const $ = id => document.getElementById(id);
+    const dom = {
+        home: $('home'), arena: $('arena'), menuGrid: $('menuGrid'),
+        pageTitle: $('pageTitle'), menuBtn: $('menuBtn'),
+        boxLeft: $('boxLeft'), boxRight: $('boxRight'),
+        boxLeftName: $('boxLeftName'), boxRightName: $('boxRightName'),
+        boxLeftIcon: $('boxLeftIcon'), boxRightIcon: $('boxRightIcon'),
+        boxLeftHint: $('boxLeftHint'), boxRightHint: $('boxRightHint'),
+        boxLeftItems: $('boxLeftItems'), boxRightItems: $('boxRightItems'),
+        tray: $('tray'), feedback: $('feedback'), actions: $('arenaActions'),
+        againBtn: $('againBtn'), backMenuBtn: $('backMenuBtn')
+    };
+
+    let currentIndex = -1;
+    let roundItems = [];
+    let placedCount = 0;
+    let drag = null;
+    let feedbackTimer = null;
+
+    function hintText(text) {
+        return String(text || '')
+            .replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}\u{20E3}]/gu, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    function showCompleteEmoji() {
+        clearTimeout(feedbackTimer);
+        dom.feedback.textContent = '';
+        const emoji = document.createElement('span');
+        emoji.className = 'complete-emoji';
+        emoji.textContent = '👍';
+        dom.feedback.appendChild(emoji);
+        feedbackTimer = setTimeout(() => { if (emoji.parentNode) emoji.remove(); }, 950);
+    }
+
+    function shuffle(arr) {
+        for (let i = arr.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+    }
+    function sample(arr, n) { return shuffle(arr.slice()).slice(0, n); }
+    function renderMenu() {
+        dom.menuGrid.innerHTML = '';
+        sets.forEach((set, index) => {
+            const btn = document.createElement('button');
+            btn.className = 'menu-btn';
+            const icons = document.createElement('span');
+            icons.className = 'menu-emoji';
+            icons.textContent = (set.icons || []).join(' ');
+            btn.appendChild(icons);
+            const label = document.createElement('span');
+            label.textContent = set.name;
+            btn.appendChild(label);
+            btn.addEventListener('click', () => startRound(index));
+            dom.menuGrid.appendChild(btn);
+        });
+    }
+
+    function startRound(index) {
+        currentIndex = index;
+        const set = sets[index];
+        if (!set) return;
+        dom.home.hidden = true;
+        dom.arena.hidden = false;
+        dom.pageTitle.textContent = set.title;
+        dom.menuBtn.hidden = false;
+        dom.actions.hidden = true;
+        clearTimeout(feedbackTimer);
+        dom.feedback.textContent = '';
+        dom.boxLeftIcon.textContent = (set.icons && set.icons[0]) || '';
+        dom.boxLeftName.textContent = set.left.name;
+        dom.boxLeftHint.textContent = hintText(set.left.hint);
+        dom.boxRightIcon.textContent = (set.icons && set.icons[1]) || '';
+        dom.boxRightName.textContent = set.right.name;
+        dom.boxRightHint.textContent = hintText(set.right.hint);
+        dom.boxLeftItems.innerHTML = '';
+        dom.boxRightItems.innerHTML = '';
+        dom.tray.innerHTML = '';
+        dom.boxLeft.classList.remove('over', 'nudge');
+        dom.boxRight.classList.remove('over', 'nudge');
+        placedCount = 0;
+        drag = null;
+
+        const left = sample(set.items.filter(i => i.side === 'left'), 3);
+        const right = sample(set.items.filter(i => i.side === 'right'), 3);
+        roundItems = shuffle(left.concat(right)).map((data, idx) => ({ data, idx, placed: false, el: null }));
+        roundItems.forEach(item => dom.tray.appendChild(createCard(item)));
+    }
+
+    function createCard(item) {
+        const el = document.createElement('div');
+        el.className = 'card';
+        el.dataset.idx = String(item.idx);
+        el.innerHTML = '<span class="card-emoji">' + item.data.emoji + '</span><span class="card-name">' + item.data.zh + '</span>';
+        el.addEventListener('pointerdown', onPointerDown);
+        item.el = el;
+        return el;
+    }
+
+    function onPointerDown(e) {
+        const el = e.currentTarget;
+        if (el.classList.contains('placed') || drag) return;
+        if (e.button !== undefined && e.button !== 0) return;
+        e.preventDefault();
+        const item = roundItems[Number(el.dataset.idx)];
+        try { el.setPointerCapture(e.pointerId); } catch (err) { /* 忽略 */ }
+        drag = { el, item, pointerId: e.pointerId, startX: e.clientX, startY: e.clientY };
+        el.classList.add('dragging');
+    }
+
+    function onPointerMove(e) {
+        if (!drag || e.pointerId !== drag.pointerId) return;
+        e.preventDefault();
+        const dx = e.clientX - drag.startX;
+        const dy = e.clientY - drag.startY;
+        drag.el.style.transform = 'translate(' + dx + 'px,' + dy + 'px) scale(1.06)';
+        const r = drag.el.getBoundingClientRect();
+        const target = boxAt(r.left + r.width / 2, r.top + r.height / 2);
+        dom.boxLeft.classList.toggle('over', target === dom.boxLeft);
+        dom.boxRight.classList.toggle('over', target === dom.boxRight);
+    }
+
+    function boxAt(x, y) {
+        return [dom.boxLeft, dom.boxRight].find(box => {
+            const r = box.getBoundingClientRect();
+            return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
+        }) || null;
+    }
+
+    function onPointerUp(e) {
+        if (!drag || e.pointerId !== drag.pointerId) return;
+        const el = drag.el;
+        const item = drag.item;
+        const r = el.getBoundingClientRect();
+        const target = boxAt(r.left + r.width / 2, r.top + r.height / 2);
+        try { el.releasePointerCapture(e.pointerId); } catch (err) { /* 忽略 */ }
+        el.classList.remove('dragging');
+        dom.boxLeft.classList.remove('over');
+        dom.boxRight.classList.remove('over');
+        drag = null;
+
+        if (target && target.dataset.side === item.data.side) {
+            snapCorrect(el, item, target);
+        } else {
+            returnCard(el, target);
+        }
+    }
+
+    function onPointerCancel(e) {
+        if (!drag || e.pointerId !== drag.pointerId) return;
+        const el = drag.el;
+        try { el.releasePointerCapture(e.pointerId); } catch (err) { /* 忽略 */ }
+        el.classList.remove('dragging');
+        dom.boxLeft.classList.remove('over');
+        dom.boxRight.classList.remove('over');
+        drag = null;
+        returnCard(el, null);
+    }
+
+    function snapCorrect(el, item, box) {
+        item.placed = true;
+        placedCount++;
+        const from = el.getBoundingClientRect();
+        const w = el.offsetWidth;
+        const h = el.offsetHeight;
+        el.style.transition = 'none';
+        el.style.position = 'fixed';
+        el.style.left = (from.left + (from.width - w) / 2) + 'px';
+        el.style.top = (from.top + (from.height - h) / 2) + 'px';
+        el.style.width = w + 'px';
+        el.style.height = h + 'px';
+        el.style.margin = '0';
+        el.style.transform = 'none';
+        el.style.pointerEvents = 'none';
+        document.body.appendChild(el);
+
+        const holder = document.createElement('div');
+        holder.className = 'card-holder';
+        holder.style.width = w + 'px';
+        holder.style.height = h + 'px';
+        const itemsBox = box.dataset.side === 'left' ? dom.boxLeftItems : dom.boxRightItems;
+        itemsBox.appendChild(holder);
+        const to = holder.getBoundingClientRect();
+
+        requestAnimationFrame(() => {
+            el.style.transition = 'left .18s ease, top .18s ease';
+            el.style.left = to.left + 'px';
+            el.style.top = to.top + 'px';
+        });
+        setTimeout(() => {
+            el.removeAttribute('style');
+            el.classList.add('placed');
+            holder.replaceWith(el);
+            dom.feedback.textContent = item.data.emoji + ' ' + item.data.zh + '：' + item.data.why;
+            if (placedCount === roundItems.length) {
+                showCompleteEmoji();
+                dom.actions.hidden = false;
+            }
+        }, 190);
+    }
+
+    function returnCard(el, targetBox) {
+        if (targetBox) {
+            targetBox.classList.remove('nudge');
+            void targetBox.offsetWidth;
+            targetBox.classList.add('nudge');
+            setTimeout(() => targetBox.classList.remove('nudge'), 230);
+        }
+        dom.feedback.textContent = '再试一次';
+        el.style.transition = 'transform .2s cubic-bezier(.2,.8,.3,1)';
+        el.style.transform = '';
+        setTimeout(() => { el.style.transition = ''; }, 220);
+    }
+
+    function goHome() {
+        clearTimeout(feedbackTimer);
+        drag = null;
+        dom.arena.hidden = true;
+        dom.home.hidden = false;
+        dom.pageTitle.textContent = '分一分';
+        dom.menuBtn.hidden = true;
+        dom.actions.hidden = true;
+        dom.feedback.textContent = '';
+    }
+
+    window.addEventListener('pointermove', onPointerMove, { passive: false });
+    window.addEventListener('pointerup', onPointerUp);
+    window.addEventListener('pointercancel', onPointerCancel);
+    dom.menuBtn.addEventListener('click', goHome);
+    dom.backMenuBtn.addEventListener('click', goHome);
+    dom.againBtn.addEventListener('click', () => startRound(currentIndex));
+    renderMenu();
+})();
+</script>
+</body>
+</html>
