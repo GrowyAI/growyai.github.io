@@ -449,9 +449,9 @@ window.SORT_SETS = [
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
             { emoji: '🥚', zh: '鸡蛋', en: 'Egg', why: '先有鸡蛋', whyEn: 'The egg comes first' },
-            { emoji: '🐣', zh: '孵化', en: 'Hatching', why: '鸡蛋在孵化', whyEn: 'The egg is hatching' },
+            { emoji: '🐣', zh: '孵化', en: 'Hatching', why: '鸡蛋开始孵化', whyEn: 'The egg starts to hatch' },
             { emoji: '🐤', zh: '小鸡', en: 'Chick', why: '小鸡破壳而出', whyEn: 'The chick comes out of the shell' },
-            { emoji: '🐔', zh: '母鸡', en: 'Hen', why: '母鸡会生鸡蛋', whyEn: 'The hen lays an egg' }
+            { emoji: '🐔', zh: '母鸡', en: 'Hen', why: '小鸡长成母鸡，母鸡会生鸡蛋', whyEn: 'The chick grows into a hen, and the hen lays eggs' }
         ]
     },
     {
@@ -462,8 +462,8 @@ window.SORT_SETS = [
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
             { emoji: '🌰', zh: '种子', en: 'Seed', why: '先种下种子', whyEn: 'First, plant the seed' },
-            { emoji: '🌱', zh: '幼苗', en: 'Seedling', why: '种子发芽', whyEn: 'The seed sprouts' },
-            { emoji: '🌳', zh: '大树', en: 'Tree', why: '大树会结种子', whyEn: 'The tree makes seeds' }
+            { emoji: '🌱', zh: '幼苗', en: 'Seedling', why: '种子发芽，长出幼苗', whyEn: 'The seed sprouts into a seedling' },
+            { emoji: '🌳', zh: '大树', en: 'Tree', why: '幼苗长成大树，大树会结种子', whyEn: 'The seedling grows into a tree, and the tree makes seeds' }
         ]
     },
     {
@@ -476,7 +476,7 @@ window.SORT_SETS = [
             { emoji: '⚪️', zh: '卵', en: 'Egg', why: '先是卵', whyEn: 'First comes the egg' },
             { emoji: '🐛', zh: '毛毛虫', en: 'Caterpillar', why: '卵变成毛毛虫', whyEn: 'The egg becomes a caterpillar' },
             { shape: 'pupa', zh: '蛹', en: 'Pupa', why: '毛毛虫变成蛹', whyEn: 'The caterpillar becomes a pupa' },
-            { emoji: '🦋', zh: '蝴蝶', en: 'Butterfly', why: '蝴蝶会产卵', whyEn: 'The butterfly lays eggs' }
+            { emoji: '🦋', zh: '蝴蝶', en: 'Butterfly', why: '蛹变成蝴蝶，蝴蝶会产卵', whyEn: 'The pupa becomes a butterfly, and the butterfly lays eggs' }
         ]
     },
     {
@@ -486,11 +486,11 @@ window.SORT_SETS = [
         title: '青蛙的生命周期', titleEn: 'Frog life cycle',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
-            { emoji: '⚪️', zh: '卵', en: 'Egg', why: '卵孵出蝌蚪', whyEn: 'The egg hatches into a tadpole' },
-            { shape: 'tadpole', zh: '蝌蚪', en: 'Tadpole', why: '刚孵出的小蝌蚪', whyEn: 'A newly hatched tadpole' },
-            { shape: 'tadpole-hind', zh: '长出后腿', en: 'Hind legs', why: '先长出两条后腿', whyEn: 'First, two hind legs grow' },
+            { emoji: '⚪️', zh: '卵', en: 'Egg', why: '先是卵', whyEn: 'First comes the egg' },
+            { shape: 'tadpole', zh: '蝌蚪', en: 'Tadpole', why: '卵孵出小蝌蚪', whyEn: 'The egg hatches into a tadpole' },
+            { shape: 'tadpole-hind', zh: '长出后腿', en: 'Hind legs', why: '蝌蚪长出两条后腿', whyEn: 'The tadpole grows two hind legs' },
             { shape: 'tadpole-front', zh: '长出前腿', en: 'Front legs', why: '再长出两条前腿', whyEn: 'Then two front legs grow' },
-            { emoji: '🐸', zh: '青蛙', en: 'Frog', why: '尾巴不见，变成青蛙', whyEn: 'The tail disappears and it becomes a frog' }
+            { emoji: '🐸', zh: '青蛙', en: 'Frog', why: '尾巴消失变青蛙，青蛙产卵', whyEn: 'The tail disappears and it becomes a frog, then the frog lays eggs' }
         ]
     },
     {
@@ -500,10 +500,10 @@ window.SORT_SETS = [
         title: '春夏秋冬', titleEn: 'Spring to winter',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
-            { emoji: '🌸', zh: '春天', en: 'Spring', why: '春天之后是夏天', whyEn: 'Spring comes before summer' },
-            { emoji: '☀️', zh: '夏天', en: 'Summer', why: '夏天之后是秋天', whyEn: 'Summer comes before autumn' },
-            { emoji: '🍂', zh: '秋天', en: 'Autumn', why: '秋天之后是冬天', whyEn: 'Autumn comes before winter' },
-            { emoji: '❄️', zh: '冬天', en: 'Winter', why: '冬天之后又是春天', whyEn: 'Winter comes before spring again' }
+            { emoji: '🌸', zh: '春天', en: 'Spring', why: '一年从春天开始', whyEn: 'The year starts with spring' },
+            { emoji: '☀️', zh: '夏天', en: 'Summer', why: '夏天在春天后', whyEn: 'Summer comes after spring' },
+            { emoji: '🍂', zh: '秋天', en: 'Autumn', why: '秋天在夏天后', whyEn: 'Autumn comes after summer' },
+            { emoji: '❄️', zh: '冬天', en: 'Winter', why: '冬天在秋天后，接下来又回到春天', whyEn: 'Winter comes after autumn, then spring comes again' }
         ]
     },
     {
@@ -513,13 +513,13 @@ window.SORT_SETS = [
         title: '星期一到星期日', titleEn: 'Monday to Sunday',
         prompt: '接下来是星期几？', promptEn: 'What day comes next?',
         items: [
-            { emoji: '🎒', zh: '星期一', en: 'Monday', why: '星期一之后是星期二', whyEn: 'Monday comes before Tuesday' },
-            { emoji: '🎒', zh: '星期二', en: 'Tuesday', why: '星期二之后是星期三', whyEn: 'Tuesday comes before Wednesday' },
-            { emoji: '🎒', zh: '星期三', en: 'Wednesday', why: '星期三之后是星期四', whyEn: 'Wednesday comes before Thursday' },
-            { emoji: '🎒', zh: '星期四', en: 'Thursday', why: '星期四之后是星期五', whyEn: 'Thursday comes before Friday' },
-            { emoji: '🎒', zh: '星期五', en: 'Friday', why: '星期五之后是星期六', whyEn: 'Friday comes before Saturday' },
-            { emoji: '🏠', zh: '星期六', en: 'Saturday', why: '星期六之后是星期日', whyEn: 'Saturday comes before Sunday' },
-            { emoji: '🏠', zh: '星期日', en: 'Sunday', why: '星期日之后又是星期一', whyEn: 'Sunday comes before Monday again' }
+            { emoji: '🎒', zh: '星期一', en: 'Monday', why: '一星期从星期一开始', whyEn: 'The week starts with Monday' },
+            { emoji: '🎒', zh: '星期二', en: 'Tuesday', why: '星期二在星期一后', whyEn: 'Tuesday comes after Monday' },
+            { emoji: '🎒', zh: '星期三', en: 'Wednesday', why: '星期三在星期二后', whyEn: 'Wednesday comes after Tuesday' },
+            { emoji: '🎒', zh: '星期四', en: 'Thursday', why: '星期四在星期三后', whyEn: 'Thursday comes after Wednesday' },
+            { emoji: '🎒', zh: '星期五', en: 'Friday', why: '星期五在星期四后', whyEn: 'Friday comes after Thursday' },
+            { emoji: '🏠', zh: '星期六', en: 'Saturday', why: '星期六在星期五后', whyEn: 'Saturday comes after Friday' },
+            { emoji: '🏠', zh: '星期日', en: 'Sunday', why: '星期日在星期六后，接下来又回到星期一', whyEn: 'Sunday comes after Saturday, then Monday comes again' }
         ]
     },
     {
@@ -529,18 +529,18 @@ window.SORT_SETS = [
         title: '一月到十二月', titleEn: 'January to December',
         prompt: '接下来是哪个月？', promptEn: 'What month comes next?',
         items: [
-            { emoji: '🎆', zh: '一月', en: 'January', why: '一月之后是二月', whyEn: 'January comes before February' },
-            { emoji: '💌', zh: '二月', en: 'February', why: '二月之后是三月', whyEn: 'February comes before March' },
-            { emoji: '🌱', zh: '三月', en: 'March', why: '三月之后是四月', whyEn: 'March comes before April' },
-            { emoji: '🌼', zh: '四月', en: 'April', why: '四月之后是五月', whyEn: 'April comes before May' },
-            { emoji: '🍓', zh: '五月', en: 'May', why: '五月之后是六月', whyEn: 'May comes before June' },
-            { emoji: '☀️', zh: '六月', en: 'June', why: '六月之后是七月', whyEn: 'June comes before July' },
-            { emoji: '🎊', zh: '七月', en: 'July', why: '七月之后是八月', whyEn: 'July comes before August' },
-            { emoji: '📚', zh: '八月', en: 'August', why: '八月之后是九月', whyEn: 'August comes before September' },
-            { emoji: '🍂', zh: '九月', en: 'September', why: '九月之后是十月', whyEn: 'September comes before October' },
-            { emoji: '🎃', zh: '十月', en: 'October', why: '十月之后是十一月', whyEn: 'October comes before November' },
-            { emoji: '🦃', zh: '十一月', en: 'November', why: '十一月之后是十二月', whyEn: 'November comes before December' },
-            { emoji: '🎄', zh: '十二月', en: 'December', why: '十二月之后又是一月', whyEn: 'December comes before January again' }
+            { emoji: '🎆', zh: '一月', en: 'January', why: '一年从一月开始', whyEn: 'The year starts with January' },
+            { emoji: '💌', zh: '二月', en: 'February', why: '二月在一月后', whyEn: 'February comes after January' },
+            { emoji: '🌱', zh: '三月', en: 'March', why: '三月在二月后', whyEn: 'March comes after February' },
+            { emoji: '🌼', zh: '四月', en: 'April', why: '四月在三月后', whyEn: 'April comes after March' },
+            { emoji: '🍓', zh: '五月', en: 'May', why: '五月在四月后', whyEn: 'May comes after April' },
+            { emoji: '☀️', zh: '六月', en: 'June', why: '六月在五月后', whyEn: 'June comes after May' },
+            { emoji: '🎊', zh: '七月', en: 'July', why: '七月在六月后', whyEn: 'July comes after June' },
+            { emoji: '📚', zh: '八月', en: 'August', why: '八月在七月后', whyEn: 'August comes after July' },
+            { emoji: '🍂', zh: '九月', en: 'September', why: '九月在八月后', whyEn: 'September comes after August' },
+            { emoji: '🎃', zh: '十月', en: 'October', why: '十月在九月后', whyEn: 'October comes after September' },
+            { emoji: '🦃', zh: '十一月', en: 'November', why: '十一月在十月后', whyEn: 'November comes after October' },
+            { emoji: '🎄', zh: '十二月', en: 'December', why: '十二月在十一月后，接下来又回到一月', whyEn: 'December comes after November, then January comes again' }
         ]
     }
 ];
