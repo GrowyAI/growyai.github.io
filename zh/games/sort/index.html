@@ -203,6 +203,79 @@
         filter: saturate(var(--emoji-sat));
     }
     .card.letter .card-emoji { filter: none; }
+    .card-emoji.shape-icon {
+        display: block;
+        position: relative;
+        width: clamp(31px, 10vw, 48px);
+        height: clamp(31px, 10vw, 48px);
+        filter: none;
+    }
+    .card-emoji.shape-pupa::before {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 9%;
+        width: 36%;
+        height: 82%;
+        border-radius: 55% 45% 50% 50%;
+        background: #8b5d3b;
+        transform: translateX(-50%) rotate(14deg);
+    }
+    .card-emoji.shape-tadpole::before {
+        content: '';
+        position: absolute;
+        left: 5%;
+        top: 26%;
+        width: 56%;
+        height: 36%;
+        border-radius: 50%;
+        background: #5e6b4f;
+    }
+    .card-emoji.shape-tadpole::after {
+        content: '';
+        position: absolute;
+        left: 55%;
+        top: 35%;
+        width: 42%;
+        height: 18%;
+        background: #5e6b4f;
+        clip-path: polygon(0 0, 0 100%, 100% 50%);
+    }
+    .card-emoji.shape-tadpole-hind::before,
+    .card-emoji.shape-tadpole-front::before {
+        content: '';
+        position: absolute;
+        left: 1%;
+        top: 18%;
+        width: 64%;
+        height: 45%;
+        border-radius: 50%;
+        background: #3f7a4a;
+    }
+    .card-emoji.shape-tadpole-hind::after,
+    .card-emoji.shape-tadpole-front::after {
+        content: '';
+        position: absolute;
+        left: 59%;
+        top: 32%;
+        width: 40%;
+        height: 17%;
+        background: #3f7a4a;
+        clip-path: polygon(0 0, 0 100%, 100% 50%);
+    }
+    .shape-legs { position: absolute; inset: 0; }
+    .shape-tadpole-hind .shape-legs {
+        background:
+            linear-gradient(#3f7a4a 0 0) 48% 64% / 2px 8px no-repeat,
+            linear-gradient(#3f7a4a 0 0) 60% 65% / 2px 7px no-repeat;
+    }
+    .shape-tadpole-front .shape-legs {
+        background:
+            linear-gradient(#3f7a4a 0 0) 48% 64% / 2px 8px no-repeat,
+            linear-gradient(#3f7a4a 0 0) 60% 65% / 2px 7px no-repeat,
+            linear-gradient(#3f7a4a 0 0) 22% 64% / 2px 7px no-repeat,
+            linear-gradient(#3f7a4a 0 0) 32% 65% / 2px 7px no-repeat;
+    }
     .card-name {
         font-size: clamp(12px, 3.6vw, 14px);
         color: var(--muted);
@@ -347,6 +420,77 @@
         35% { transform: translate(calc(-50% + 3px), -50%); }
         70% { transform: translate(calc(-50% - 2px), -50%); }
     }
+    .order-scene {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+        padding-top: 4px;
+    }
+    .order-ring {
+        position: relative;
+        width: min(96vw, 380px);
+        aspect-ratio: 1 / 1;
+    }
+    .order-ring::before {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: calc(var(--ring-line-size, 0px) * 2);
+        height: calc(var(--ring-line-size, 0px) * 2);
+        transform: translate(-50%, -50%);
+        border: 2px dashed #c6b2dd;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 0;
+    }
+    .order-slot {
+        position: absolute;
+        z-index: 2;
+        width: var(--card-w);
+        height: var(--card-h);
+        transform: translate(-50%, -50%);
+        border: 1.5px dashed var(--line);
+        border-radius: 14px;
+        background: rgba(255, 255, 255, .45);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .order-slot.filled { border-style: solid; border-color: #c6b2dd; background: var(--surface); }
+    .order-slot .card.snap-in { animation: order-snap .2s ease; }
+    @keyframes order-snap {
+        0% { transform: scale(.86); opacity: .5; }
+        100% { transform: scale(1); opacity: 1; }
+    }
+    .order-slot.over { border-color: var(--theme); }
+    .order-slot.nudge { animation: order-nudge .22s ease; }
+    @keyframes order-nudge {
+        0%, 100% { transform: translate(-50%, -50%); }
+        35% { transform: translate(calc(-50% + 3px), -50%); }
+        70% { transform: translate(calc(-50% - 2px), -50%); }
+    }
+    .order-arrow {
+        position: absolute;
+        z-index: 1;
+        width: 0;
+        height: 0;
+        border-left: 9px solid #7e679b;
+        border-top: 6px solid transparent;
+        border-bottom: 6px solid transparent;
+        pointer-events: none;
+    }
+    .order-num {
+        position: absolute;
+        z-index: 1;
+        transform: translate(-50%, -50%);
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1;
+        color: #7e679b;
+        pointer-events: none;
+    }
     .feedback {
         min-height: 84px;
         display: flex;
@@ -470,6 +614,8 @@
         <div class="menu-grid" id="menuGrid"></div>
         <h2 class="section-title" id="sectionNested">是，不是</h2>
         <div class="menu-grid nested-grid" id="nestedGrid"></div>
+        <h2 class="section-title" id="sectionOrder">排一排</h2>
+        <div class="menu-grid order-grid" id="orderGrid"></div>
     </main>
 
     <main id="arena" hidden>
@@ -505,6 +651,9 @@
                 </div>
             </div>
             <div class="nested-outer-caption" id="nestedOuterCaption"></div>
+        </div>
+        <div class="order-scene" id="orderScene" hidden>
+            <div class="order-ring" id="orderRing"></div>
         </div>
         <div class="feedback" id="feedback" aria-live="polite"></div>
         <div class="arena-actions" id="arenaActions" hidden>
@@ -546,6 +695,7 @@
         home: $('home'), arena: $('arena'), menuGrid: $('menuGrid'),
         pageTitle: $('pageTitle'), backBtn: $('backBtn'),
         sectionBinary: $('sectionBinary'), sectionNested: $('sectionNested'), nestedGrid: $('nestedGrid'),
+        sectionOrder: $('sectionOrder'), orderGrid: $('orderGrid'), orderScene: $('orderScene'), orderRing: $('orderRing'),
         boxes: $('boxes'), nestedScene: $('nestedScene'), nestedField: $('nestedField'), nestedInner: $('nestedInner'),
         nestedFieldLabel: $('nestedFieldLabel'), nestedOuterCaption: $('nestedOuterCaption'),
         nestedInnerLabel: $('nestedInnerLabel'), nestedInnerHint: $('nestedInnerHint'),
@@ -563,8 +713,10 @@
 
     let currentIndex = -1;
     let roundItems = [];
+    let orderQueue = [];
     let placedCount = 0;
     let drag = null;
+    let roundToken = 0;
     let feedbackTimer = null;
 
     // 中英双语：中文用户可做双语教学；以后迁移到 en 副本时把 ALLOW_ZH 设为 false 即隐藏中文
@@ -576,7 +728,7 @@
             intro: '看一看，想一想，把它们放到对应的地方。',
             homeTitle: '分一分',
             backHome: '返回游戏大厅', backCats: '返回分类',
-            sectionBinary: '这个，那个', sectionNested: '是，不是',
+            sectionBinary: '这个，那个', sectionNested: '是，不是', sectionOrder: '排一排',
             tryAgain: '再试一次', again: '再玩一次', next: '下个分类',
             settings: '⚙️ 设置', settingsAria: '设置', close: '关闭',
             langLabel: '🌐 语言', soundLabel: '🔊 声音', soundOn: '🔊 开', soundOff: '🔇 关'
@@ -585,7 +737,7 @@
             intro: 'Look, think, and put each one in its place.',
             homeTitle: '分一分',
             backHome: 'Back to games', backCats: 'Back to categories',
-            sectionBinary: 'This, that', sectionNested: 'Yes, no',
+            sectionBinary: 'This, that', sectionNested: 'Yes, no', sectionOrder: 'Line up',
             tryAgain: 'Try again', again: 'Play again', next: 'Next category',
             settings: '⚙️ Settings', settingsAria: 'Settings', close: 'Close',
             langLabel: '🌐 Language', soundLabel: '🔊 Sound', soundOn: '🔊 On', soundOff: '🔇 Off'
@@ -625,9 +777,13 @@
     // 窄屏卡片里较长的英文单词用软连字符断行，朗读时仍用原词
     const SOFT_HYPHEN = {
         'Ambulance': 'Ambu\u00ADlance', 'Broccoli': 'Brocc\u00ADoli', 'Butterfly': 'Butter\u00ADfly',
-        'Chocolate': 'Choco\u00ADlate', 'Cucumber': 'Cucum\u00ADber', 'Earthworm': 'Earth\u00ADworm',
-        'Eggplant': 'Egg\u00ADplant', 'Elephant': 'Ele\u00ADphant', 'Helicopter': 'Heli\u00ADcopter',
-        'Mosquito': 'Mos\u00ADquito', 'Motorcycle': 'Motor\u00ADcycle', 'Pineapple': 'Pine\u00ADapple',
+        'Caterpillar': 'Cater\u00ADpillar', 'Chocolate': 'Choco\u00ADlate', 'Cucumber': 'Cucum\u00ADber',
+        'December': 'De\u00ADcember', 'Earthworm': 'Earth\u00ADworm', 'Eggplant': 'Egg\u00ADplant',
+        'Elephant': 'Ele\u00ADphant', 'February': 'Febru\u00ADary', 'Helicopter': 'Heli\u00ADcopter',
+        'January': 'Janu\u00ADary', 'Mosquito': 'Mos\u00ADquito', 'Motorcycle': 'Motor\u00ADcycle',
+        'November': 'No\u00ADvember', 'October': 'Oc\u00ADtober', 'Pineapple': 'Pine\u00ADapple',
+        'Wednesday': 'Wednes\u00ADday', 'Thursday': 'Thurs\u00ADday', 'Saturday': 'Satur\u00ADday',
+        'September': 'Sep\u00ADtember', 'Tadpole': 'Tad\u00ADpole',
         'Sandwich': 'Sand\u00ADwich', 'Seedling': 'Seed\u00ADling', 'Strawberry': 'Straw\u00ADberry',
         'Sunflower': 'Sun\u00ADflower', 'Toothbrush': 'Tooth\u00ADbrush', 'Watermelon': 'Water\u00ADmelon'
     };
@@ -685,6 +841,7 @@
         dom.intro.textContent = t.intro;
         dom.sectionBinary.textContent = t.sectionBinary;
         dom.sectionNested.textContent = t.sectionNested;
+        dom.sectionOrder.textContent = t.sectionOrder;
         dom.settingsBtn.hidden = dom.home.hidden;
         dom.pageTitle.textContent = dom.arena.hidden ? t.homeTitle : loc(sets[currentIndex].title, sets[currentIndex].titleEn);
         dom.backBtn.setAttribute('aria-label', dom.arena.hidden ? t.backHome : t.backCats);
@@ -768,6 +925,7 @@
     function renderMenu() {
         dom.menuGrid.innerHTML = '';
         dom.nestedGrid.innerHTML = '';
+        dom.orderGrid.innerHTML = '';
         sets.forEach((set, index) => {
             const btn = document.createElement('button');
             btn.className = 'menu-btn';
@@ -789,20 +947,25 @@
             label.textContent = loc(set.name, set.nameEn);
             btn.appendChild(label);
             btn.addEventListener('click', () => startRound(index));
-            (set.mode === 'nested' ? dom.nestedGrid : dom.menuGrid).appendChild(btn);
+            const target = set.mode === 'nested' ? dom.nestedGrid : set.mode === 'order' ? dom.orderGrid : dom.menuGrid;
+            target.appendChild(btn);
         });
     }
 
     function startRound(index) {
         currentIndex = index;
+        roundToken++;
         const set = sets[index];
         if (!set) return;
         const nested = set.mode === 'nested';
+        const order = set.mode === 'order';
         dom.home.hidden = true;
         dom.arena.hidden = false;
-        dom.boxes.hidden = nested;
+        dom.boxes.hidden = nested || order;
         dom.nestedScene.hidden = !nested;
+        dom.orderScene.hidden = !order;
         dom.arena.classList.toggle('nested-mode', nested);
+        dom.arena.classList.toggle('order-mode', order);
         dom.pageTitle.textContent = loc(set.title, set.titleEn);
         dom.backBtn.href = '#home';
         dom.backBtn.setAttribute('aria-label', UI[lang].backCats);
@@ -811,6 +974,10 @@
         dom.actions.hidden = true;
         clearTimeout(feedbackTimer);
         dom.feedback.textContent = '';
+        dom.tray.innerHTML = '';
+        placedCount = 0;
+        drag = null;
+
         if (nested) {
             dom.nestedFieldLabel.textContent = loc(set.outer.name, set.outer.nameEn);
             dom.nestedOuterCaption.textContent = loc(set.outer.caption, set.outer.captionEn);
@@ -821,6 +988,39 @@
             });
             dom.nestedField.classList.remove('over', 'nudge');
             dom.nestedInner.classList.remove('over', 'nudge');
+            const inner = sample(set.items.filter(i => i.side === 'inner'), 3);
+            const outer = sample(set.items.filter(i => i.side === 'outer'), 3);
+            roundItems = shuffle(inner.concat(outer)).map((data, idx) => ({ data, idx, placed: false, el: null }));
+            roundItems.forEach(item => dom.tray.appendChild(createCard(item)));
+            const innerSpeak = set.inner.speak || set.inner.name;
+            const outerSpeak = set.outer.speak || ('不是' + innerSpeak);
+            const phrase = (EN_PHRASE[set.id] || ['', ''])[0];
+            say(lang === 'en' ? 'Is it ' + phrase + '?' : '是' + innerSpeak + '，还是' + outerSpeak + '？');
+        } else if (order) {
+            dom.orderRing.innerHTML = '';
+            set.items.forEach((data, i) => {
+                const slot = document.createElement('div');
+                slot.className = 'order-slot';
+                slot.dataset.index = String(i);
+                slot.dataset.side = 'order';
+                dom.orderRing.appendChild(slot);
+            });
+            roundItems = set.items.map((data, i) => ({ data, idx: i, orderIndex: i, placed: false, el: null }));
+            orderQueue = set.cycle ? shuffle(roundItems.slice(1)) : shuffle(roundItems.slice());
+            if (set.cycle) {
+                const anchor = roundItems[0];
+                const card = createCard(anchor);
+                card.classList.add('placed');
+                const slot = dom.orderRing.children[0];
+                slot.classList.add('filled');
+                slot.appendChild(card);
+                anchor.placed = true;
+                anchor.el = card;
+                placedCount = 1;
+            }
+            layoutOrderRing();
+            fillOrderTray();
+            say(loc(set.prompt, set.promptEn));
         } else {
             dom.boxLeftIcon.textContent = (set.icons && set.icons[0]) || '';
             dom.boxLeftName.textContent = loc(set.left.name, set.left.nameEn);
@@ -832,21 +1032,10 @@
             dom.boxRightItems.innerHTML = '';
             dom.boxLeft.classList.remove('over', 'nudge');
             dom.boxRight.classList.remove('over', 'nudge');
-        }
-        dom.tray.innerHTML = '';
-        placedCount = 0;
-        drag = null;
-
-        const inner = sample(set.items.filter(i => i.side === (nested ? 'inner' : 'left')), 3);
-        const outer = sample(set.items.filter(i => i.side === (nested ? 'outer' : 'right')), 3);
-        roundItems = shuffle(inner.concat(outer)).map((data, idx) => ({ data, idx, placed: false, el: null }));
-        roundItems.forEach(item => dom.tray.appendChild(createCard(item)));
-        if (nested) {
-            const innerSpeak = set.inner.speak || set.inner.name;
-            const outerSpeak = set.outer.speak || ('不是' + innerSpeak);
-            const phrase = (EN_PHRASE[set.id] || ['', ''])[0];
-            say(lang === 'en' ? 'Is it ' + phrase + '?' : '是' + innerSpeak + '，还是' + outerSpeak + '？');
-        } else {
+            const inner = sample(set.items.filter(i => i.side === 'left'), 3);
+            const outer = sample(set.items.filter(i => i.side === 'right'), 3);
+            roundItems = shuffle(inner.concat(outer)).map((data, idx) => ({ data, idx, placed: false, el: null }));
+            roundItems.forEach(item => dom.tray.appendChild(createCard(item)));
             say(lang === 'en' ? set.left.nameEn + ' or ' + set.right.nameEn + '?' : set.left.name + '还是' + set.right.name + '？');
         }
     }
@@ -855,7 +1044,10 @@
         const el = document.createElement('div');
         el.className = 'card';
         el.dataset.idx = String(item.idx);
-        el.innerHTML = '<span class="card-emoji">' + item.data.emoji + '</span><span class="card-name">' + displayName(item) + '</span>';
+        const icon = item.data.shape
+            ? '<span class="card-emoji shape-icon shape-' + item.data.shape + '">' + (item.data.shape.indexOf('tadpole') === 0 ? '<i class="shape-legs"></i>' : '') + '</span>'
+            : '<span class="card-emoji">' + item.data.emoji + '</span>';
+        el.innerHTML = icon + '<span class="card-name">' + displayName(item) + '</span>';
         if (sets[currentIndex].letter) {
             el.classList.add('letter');
             el.querySelector('.card-emoji').style.color = INK_COLORS[Math.floor(Math.random() * INK_COLORS.length)];
@@ -863,6 +1055,56 @@
         el.addEventListener('pointerdown', onPointerDown);
         item.el = el;
         return el;
+    }
+
+    function fillOrderTray() {
+        const set = sets[currentIndex];
+        if (!set || set.mode !== 'order') return;
+        let inTray = roundItems.filter(i => !i.placed && i.el && i.el.parentNode === dom.tray).length;
+        while (inTray < 6 && orderQueue.length) {
+            const item = orderQueue.shift();
+            dom.tray.appendChild(createCard(item));
+            inTray++;
+        }
+    }
+
+    function layoutOrderRing() {
+        const slots = [...dom.orderRing.querySelectorAll('.order-slot')];
+        const n = slots.length;
+        if (!n) return;
+        dom.orderRing.querySelectorAll('.order-arrow, .order-num').forEach(a => a.remove());
+        const ring = dom.orderRing.getBoundingClientRect();
+        const cardW = slots[0].offsetWidth;
+        const cardH = slots[0].offsetHeight;
+        const radius = Math.max(84, (Math.min(ring.width, ring.height) - Math.max(cardW, cardH)) / 2 - 4);
+        const lineRadius = Math.max(48, radius - 46);
+        const numRadius = lineRadius - 10;
+        dom.orderRing.style.setProperty('--ring-line-size', lineRadius + 'px');
+        const cx = ring.width / 2;
+        const cy = ring.height / 2;
+        slots.forEach((slot, i) => {
+            const angle = -Math.PI / 2 + i * 2 * Math.PI / n;
+            slot.style.left = (cx + radius * Math.cos(angle)) + 'px';
+            slot.style.top = (cy + radius * Math.sin(angle)) + 'px';
+        });
+        for (let i = 0; i < n; i++) {
+            const angle = -Math.PI / 2 + (i + 0.5) * 2 * Math.PI / n;
+            const arrow = document.createElement('div');
+            arrow.className = 'order-arrow';
+            arrow.style.left = (cx + lineRadius * Math.cos(angle)) + 'px';
+            arrow.style.top = (cy + lineRadius * Math.sin(angle)) + 'px';
+            arrow.style.transform = 'translate(-50%, -50%) rotate(' + (angle * 180 / Math.PI + 90) + 'deg)';
+            dom.orderRing.appendChild(arrow);
+        }
+        slots.forEach((slot, i) => {
+            const angle = -Math.PI / 2 + i * 2 * Math.PI / n;
+            const num = document.createElement('span');
+            num.className = 'order-num';
+            num.textContent = String(i + 1);
+            num.style.left = (cx + numRadius * Math.cos(angle)) + 'px';
+            num.style.top = (cy + numRadius * Math.sin(angle)) + 'px';
+            dom.orderRing.appendChild(num);
+        });
     }
 
     function onPointerDown(e) {
@@ -891,7 +1133,19 @@
 
     function zoneAt(x, y) {
         const set = sets[currentIndex];
-        const zones = set && set.mode === 'nested' ? [dom.nestedInner, dom.nestedField] : [dom.boxLeft, dom.boxRight];
+        if (set && set.mode === 'order') {
+            let best = null;
+            let bestDist = Infinity;
+            dom.orderRing.querySelectorAll('.order-slot:not(.filled)').forEach(zone => {
+                const r = zone.getBoundingClientRect();
+                const d = Math.hypot(x - (r.left + r.width / 2), y - (r.top + r.height / 2));
+                if (d < bestDist) { bestDist = d; best = zone; }
+            });
+            return bestDist < 56 ? best : null;
+        }
+        const zones = set && set.mode === 'nested'
+            ? [dom.nestedInner, dom.nestedField]
+            : [dom.boxLeft, dom.boxRight];
         return zones.find(zone => {
             const r = zone.getBoundingClientRect();
             return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
@@ -899,7 +1153,8 @@
     }
 
     function clearOver() {
-        [dom.boxLeft, dom.boxRight, dom.nestedInner, dom.nestedField].forEach(z => z.classList.remove('over'));
+        [dom.boxLeft, dom.boxRight, dom.nestedInner, dom.nestedField,
+         ...dom.orderRing.querySelectorAll('.order-slot')].forEach(z => z.classList.remove('over'));
     }
 
     function onPointerUp(e) {
@@ -913,7 +1168,14 @@
         clearOver();
         drag = null;
 
-        if (target && target.dataset.side === item.data.side) {
+        const set = sets[currentIndex];
+        if (set.mode === 'order') {
+            if (target && Number(target.dataset.index) === item.orderIndex) {
+                snapOrderCorrect(el, item, target);
+            } else {
+                returnCard(el, target);
+            }
+        } else if (target && target.dataset.side === item.data.side) {
             snapCorrect(el, item, target);
         } else {
             returnCard(el, target);
@@ -944,6 +1206,25 @@
             if (distance < best) { best = distance; middle = card; }
         });
         if (middle) middle.classList.add('nested-mid-card');
+    }
+
+    function snapOrderCorrect(el, item, slot) {
+        item.placed = true;
+        placedCount++;
+        slot.classList.add('filled');
+        el.removeAttribute('style');
+        el.classList.add('placed', 'snap-in');
+        slot.appendChild(el);
+        setTimeout(() => el.classList.remove('snap-in'), 220);
+        const name = loc(item.data.zh, item.data.en);
+        const prefix = item.data.emoji ? item.data.emoji + ' ' : '';
+        dom.feedback.textContent = prefix + name + (lang === 'en' ? ': ' : '：') + loc(item.data.why, item.data.whyEn);
+        say(loc(item.data.why, item.data.whyEn));
+        fillOrderTray();
+        if (placedCount === roundItems.length) {
+            showCompleteEmoji();
+            dom.actions.hidden = false;
+        }
     }
 
     function snapCorrect(el, item, box) {
@@ -1051,6 +1332,10 @@
     window.addEventListener('pointermove', onPointerMove, { passive: false });
     window.addEventListener('pointerup', onPointerUp);
     window.addEventListener('pointercancel', onPointerCancel);
+    window.addEventListener('resize', () => {
+        const set = sets[currentIndex];
+        if (set && set.mode === 'order' && !dom.orderScene.hidden) layoutOrderRing();
+    });
     dom.backBtn.addEventListener('click', e => {
         if (!dom.arena.hidden) { e.preventDefault(); goHome(); }
     });
