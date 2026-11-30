@@ -132,7 +132,7 @@
     }
     .menu-btn {
         min-height: 84px;
-        border: 2px solid #cbb9df;
+        border: 1.5px solid #cbb9df;
         border-radius: var(--r-md);
         background: var(--surface);
         color: var(--theme-ink);
@@ -202,7 +202,7 @@
         line-height: 1;
         filter: saturate(var(--emoji-sat));
     }
-    .card.letter .card-emoji { filter: none; }
+    .card.letter .card-emoji { filter: none; font-weight: 700; }
     .card-emoji.shape-icon {
         display: block;
         position: relative;
@@ -993,9 +993,8 @@
             roundItems = shuffle(inner.concat(outer)).map((data, idx) => ({ data, idx, placed: false, el: null }));
             roundItems.forEach(item => dom.tray.appendChild(createCard(item)));
             const innerSpeak = set.inner.speak || set.inner.name;
-            const outerSpeak = set.outer.speak || ('不是' + innerSpeak);
             const phrase = (EN_PHRASE[set.id] || ['', ''])[0];
-            say(lang === 'en' ? 'Is it ' + phrase + '?' : '是' + innerSpeak + '，还是' + outerSpeak + '？');
+            say(lang === 'en' ? 'Is it ' + phrase + '?' : '是' + innerSpeak + '吗？');
         } else if (order) {
             dom.orderRing.innerHTML = '';
             set.items.forEach((data, i) => {
@@ -1286,7 +1285,7 @@
             } else if (nested) {
                 const innerSpeak = set.inner.speak || set.inner.name;
                 const outerSpeak = set.outer.speak || ('不是' + innerSpeak);
-                say(item.data.zh + (sideIdx === 0 ? innerSpeak : outerSpeak));
+                say(item.data.zh + (sideIdx === 0 ? '是' + innerSpeak : outerSpeak));
             } else if (lang === 'en') {
                 const phrase = (EN_PHRASE[set.id] || ['', ''])[sideIdx];
                 say(name + ' is ' + phrase + '.');
