@@ -471,7 +471,12 @@
         'insect-bug': ['an insect', 'not an insect'],
         'fruit-vegetable': ['a fruit', 'a vegetable'],
         'air-land': ['flying', 'a ground vehicle'],
-        'food-clothing': ['food', 'clothing']
+        'food-clothing': ['food', 'clothing'],
+        'hot-cold': ['hot', 'cold'],
+        'winter-summer': ['for winter', 'for summer'],
+        'natural-made': ['natural', 'made by people'],
+        'day-night': ['in the day', 'at night'],
+        'domestic-wild': ['domestic', 'wild']
     };
 
     let lang = 'zh';
@@ -778,11 +783,14 @@
             const name = loc(item.data.zh, item.data.en);
             dom.feedback.textContent = item.data.emoji + ' ' + name + (lang === 'en' ? ': ' : '：') + loc(item.data.why, item.data.whyEn);
             const set = sets[currentIndex];
+            const sideIdx = box.dataset.side === 'left' ? 0 : 1;
             if (lang === 'en') {
-                const phrase = (EN_PHRASE[set.id] || ['', ''])[box.dataset.side === 'left' ? 0 : 1];
+                const phrase = (EN_PHRASE[set.id] || ['', ''])[sideIdx];
                 say(name + ' is ' + phrase + '.');
+            } else if (set.speakZh) {
+                say(item.data.zh + set.speakZh[sideIdx]);
             } else {
-                say(item.data.zh + '是' + (box.dataset.side === 'left' ? set.left.name : set.right.name));
+                say(item.data.zh + '是' + (sideIdx === 0 ? set.left.name : set.right.name));
             }
             if (placedCount === roundItems.length) {
                 showCompleteEmoji();

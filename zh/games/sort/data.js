@@ -7,6 +7,7 @@ window.SORT_SETS = [
         icons: ['🐱', '🚗'],
         title: '有生命 vs 没生命',
         titleEn: 'Living vs Non-living',
+        speakZh: ['有生命', '没有生命'],
         left:  { key: 'living',    name: '有生命', nameEn: 'Living',    hint: '会长大 · 需要水和养分', hintEn: 'Grows · needs water and food' },
         right: { key: 'nonliving', name: '没生命', nameEn: 'Non-living', hint: '不会长大 · 不需要养分', hintEn: 'Does not grow · needs no food' },
         items: [
@@ -234,6 +235,120 @@ window.SORT_SETS = [
             { emoji: '🧤', zh: '手套', en: 'Gloves', side: 'right', why: '戴手上', whyEn: 'Worn on hands' },
             { emoji: '🧣', zh: '围巾', en: 'Scarf', side: 'right', why: '围脖上', whyEn: 'Worn around the neck' },
             { emoji: '🥾', zh: '靴子', en: 'Boots', side: 'right', why: '穿脚上', whyEn: 'Worn on feet' }
+        ]
+    },
+    {
+        id: 'hot-cold',
+        name: '热的或冷的',
+        nameEn: 'Hot or Cold',
+        icons: ['🔥', '❄️'],
+        title: '热的 vs 冷的',
+        titleEn: 'Hot vs Cold',
+        left:  { key: 'hot',  name: '热的', nameEn: 'Hot',  hint: '摸起来烫', hintEn: 'Feels hot' },
+        right: { key: 'cold', name: '冷的', nameEn: 'Cold', hint: '摸起来凉', hintEn: 'Feels cold' },
+        items: [
+            { emoji: '☀️', zh: '太阳', en: 'Sun', side: 'left', why: '很热', whyEn: 'Is hot' },
+            { emoji: '🔥', zh: '火', en: 'Fire', side: 'left', why: '很热', whyEn: 'Is hot' },
+            { emoji: '🍲', zh: '热汤', en: 'Hot soup', side: 'left', why: '烫烫的', whyEn: 'Is hot' },
+            { emoji: '♨️', zh: '温泉', en: 'Hot spring', side: 'left', why: '水很热', whyEn: 'Water is hot' },
+            { emoji: '🧊', zh: '冰块', en: 'Ice cube', side: 'right', why: '很冷', whyEn: 'Is cold' },
+            { emoji: '❄️', zh: '雪花', en: 'Snowflake', side: 'right', why: '很冷', whyEn: 'Is cold' },
+            { emoji: '🍦', zh: '冰淇淋', en: 'Ice cream', side: 'right', why: '冷冷的', whyEn: 'Is cold' },
+            { emoji: '🌨️', zh: '下雪', en: 'Snowfall', side: 'right', why: '天气很冷', whyEn: 'Weather is cold' }
+        ]
+    },
+    {
+        id: 'winter-summer',
+        name: '冬天穿或夏天穿',
+        nameEn: 'Winter or Summer Clothes',
+        icons: ['🧥', '🩳'],
+        title: '冬天穿 vs 夏天穿',
+        titleEn: 'Winter Clothes vs Summer Clothes',
+        left:  { key: 'winter', name: '冬天穿', nameEn: 'Winter clothes', hint: '冷天穿', hintEn: 'For cold days' },
+        right: { key: 'summer', name: '夏天穿', nameEn: 'Summer clothes', hint: '热天穿', hintEn: 'For hot days' },
+        items: [
+            { emoji: '🧥', zh: '外套', en: 'Coat', side: 'left', why: '冷天穿', whyEn: 'For cold days' },
+            { emoji: '🧣', zh: '围巾', en: 'Scarf', side: 'left', why: '冷天围', whyEn: 'For cold days' },
+            { emoji: '🧤', zh: '手套', en: 'Gloves', side: 'left', why: '冷天戴', whyEn: 'For cold days' },
+            { emoji: '🥾', zh: '靴子', en: 'Boots', side: 'left', why: '冷天穿', whyEn: 'For cold days' },
+            { emoji: '👕', zh: 'T恤', en: 'T-shirt', side: 'right', why: '热天穿', whyEn: 'For hot days' },
+            { emoji: '🩳', zh: '短裤', en: 'Shorts', side: 'right', why: '热天穿', whyEn: 'For hot days' },
+            { emoji: '👒', zh: '草帽', en: 'Sun hat', side: 'right', why: '热天戴', whyEn: 'For hot days' },
+            { emoji: '🕶️', zh: '墨镜', en: 'Sunglasses', side: 'right', why: '热天戴', whyEn: 'For hot days' }
+        ]
+    },
+    {
+        id: 'natural-made',
+        name: '天然或人造',
+        nameEn: 'Natural or Made',
+        icons: ['🌳', '🏠'],
+        title: '天然 vs 人造',
+        titleEn: 'Natural vs Made',
+        left:  { key: 'natural', name: '天然', nameEn: 'Natural', hint: '大自然里来的', hintEn: 'From nature' },
+        right: { key: 'made',    name: '人造', nameEn: 'Made by people', hint: '人做出来的', hintEn: 'Made by people' },
+        items: [
+            { emoji: '🌳', zh: '树', en: 'Tree', side: 'left', why: '大自然长的', whyEn: 'Grows in nature' },
+            { emoji: '⛰️', zh: '山', en: 'Mountain', side: 'left', why: '大自然来的', whyEn: 'From nature' },
+            { emoji: '💧', zh: '水滴', en: 'Water drop', side: 'left', why: '大自然来的', whyEn: 'From nature' },
+            { emoji: '🍎', zh: '苹果', en: 'Apple', side: 'left', why: '树上长的', whyEn: 'Grows on a tree' },
+            { emoji: '🚗', zh: '汽车', en: 'Car', side: 'right', why: '人做出来的', whyEn: 'Made by people' },
+            { emoji: '🏠', zh: '房子', en: 'House', side: 'right', why: '人做出来的', whyEn: 'Made by people' },
+            { emoji: '📱', zh: '手机', en: 'Phone', side: 'right', why: '人做出来的', whyEn: 'Made by people' },
+            { emoji: '🪑', zh: '椅子', en: 'Chair', side: 'right', why: '人做出来的', whyEn: 'Made by people' },
+            { emoji: '🚲', zh: '自行车', en: 'Bicycle', side: 'right', why: '人做出来的', whyEn: 'Made by people' }
+        ]
+    },
+    {
+        id: 'day-night',
+        name: '白天或晚上',
+        nameEn: 'Day or Night',
+        icons: ['☀️', '🌙'],
+        title: '白天 vs 晚上',
+        titleEn: 'Day vs Night',
+        left:  { key: 'day',   name: '白天', nameEn: 'Day',   hint: '太阳出来的时候', hintEn: 'When the sun is out' },
+        right: { key: 'night', name: '晚上', nameEn: 'Night', hint: '月亮星星出来的时候', hintEn: 'When the moon and stars are out' },
+        items: [
+            { emoji: '☀️', zh: '太阳', en: 'Sun', side: 'left', why: '白天看得见', whyEn: 'Seen in the day' },
+            { emoji: '🌤️', zh: '晴天', en: 'Sunny day', side: 'left', why: '白天出太阳', whyEn: 'Sun is out' },
+            { emoji: '🌈', zh: '彩虹', en: 'Rainbow', side: 'left', why: '白天看得见', whyEn: 'Seen in the day' },
+            { emoji: '🌻', zh: '向日葵', en: 'Sunflower', side: 'left', why: '白天朝着太阳', whyEn: 'Faces the sun' },
+            { emoji: '🎒', zh: '上学', en: 'Go to school', side: 'left', why: '白天去学校', whyEn: 'In the daytime' },
+            { emoji: '⚽', zh: '踢球', en: 'Play football', side: 'left', why: '白天在外面玩', whyEn: 'In the daytime' },
+            { emoji: '🕶️', zh: '墨镜', en: 'Sunglasses', side: 'left', why: '白天遮太阳', whyEn: 'For the sun' },
+            { emoji: '🌙', zh: '月亮', en: 'Moon', side: 'right', why: '晚上看得见', whyEn: 'Seen at night' },
+            { emoji: '⭐', zh: '星星', en: 'Star', side: 'right', why: '晚上看得见', whyEn: 'Seen at night' },
+            { emoji: '🌃', zh: '夜景', en: 'Night city', side: 'right', why: '晚上的城市', whyEn: 'City at night' },
+            { emoji: '🦉', zh: '猫头鹰', en: 'Owl', side: 'right', why: '晚上出来', whyEn: 'Comes out at night' },
+            { emoji: '🦇', zh: '蝙蝠', en: 'Bat', side: 'right', why: '晚上出来', whyEn: 'Comes out at night' },
+            { emoji: '🛏️', zh: '睡觉', en: 'Sleep', side: 'right', why: '晚上睡觉', whyEn: 'At night' }
+        ]
+    },
+    {
+        id: 'domestic-wild',
+        name: '家养或野生',
+        nameEn: 'Domestic or Wild',
+        icons: ['🐮', '🦁'],
+        title: '家养 vs 野生',
+        titleEn: 'Domestic vs Wild',
+        left:  { key: 'domestic', name: '家养', nameEn: 'Domestic', hint: '人养的', hintEn: 'Raised by people' },
+        right: { key: 'wild',     name: '野生', nameEn: 'Wild',     hint: '自己住在大自然里', hintEn: 'Live in nature' },
+        items: [
+            { emoji: '🐶', zh: '狗', en: 'Dog', side: 'left', why: '人养的', whyEn: 'Raised by people' },
+            { emoji: '🐱', zh: '猫', en: 'Cat', side: 'left', why: '人养的', whyEn: 'Raised by people' },
+            { emoji: '🐮', zh: '牛', en: 'Cow', side: 'left', why: '农场里人养的', whyEn: 'Raised on a farm' },
+            { emoji: '🐔', zh: '鸡', en: 'Chicken', side: 'left', why: '农场里人养的', whyEn: 'Raised on a farm' },
+            { emoji: '🐑', zh: '绵羊', en: 'Sheep', side: 'left', why: '农场里人养的', whyEn: 'Raised on a farm' },
+            { emoji: '🐴', zh: '马', en: 'Horse', side: 'left', why: '农场里人养的', whyEn: 'Raised on a farm' },
+            { emoji: '🦆', zh: '鸭子', en: 'Duck', side: 'left', why: '农场里人养的', whyEn: 'Raised on a farm' },
+            { emoji: '🐷', zh: '猪', en: 'Pig', side: 'left', why: '农场里人养的', whyEn: 'Raised on a farm' },
+            { emoji: '🦁', zh: '狮子', en: 'Lion', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
+            { emoji: '🐯', zh: '老虎', en: 'Tiger', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
+            { emoji: '🐻', zh: '熊', en: 'Bear', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
+            { emoji: '🐺', zh: '狼', en: 'Wolf', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
+            { emoji: '🐘', zh: '大象', en: 'Elephant', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
+            { emoji: '🦒', zh: '长颈鹿', en: 'Giraffe', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
+            { emoji: '🦓', zh: '斑马', en: 'Zebra', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
+            { emoji: '🐼', zh: '熊猫', en: 'Panda', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' }
         ]
     }
 ];
