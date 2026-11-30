@@ -480,8 +480,9 @@
             ok: '#7FBE80',
             radius: 20,
             // 开局菜单：5 个模式各一种低饱和淡彩，只比画布底色略深
-            menuButtons: ['#dceaf1', '#e2ecdf', '#f1e8dd', '#efe2e5', '#e6e3ef'],
-            menuButtonLines: ['#cbdfe9', '#d2e0cd', '#e6dacd', '#e4d3d8', '#d9d5e6']
+            menuButtons: ['#e3eff4', '#e8f0e5', '#f5ede3', '#f4e9ec', '#ebe8f2'],
+            menuButtonLines: ['#b8d2df', '#c2d1bd', '#dcc8b5', '#dbc2c9', '#cbc5dc'],
+            menuButtonInk: ['#3f6b85', '#4f7351', '#8a6a4f', '#8a5a68', '#66537f']
         };
         const UI_FONT = '-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
         // 顶部栏「菜单 / 关卡标题+下拉箭头 / 设置」共用同一条垂直中心线；
@@ -1802,17 +1803,17 @@
 
                 this.menuButtons.forEach((b, i) => {
                     // 低饱和淡彩实心按钮：靠色相与明度区分，只比底色深一点。
-                    // 加一圈很细、只比底色略深的描边，与其他按钮的轻盈描边一致；不加阴影、编号或箭头。
+                    // 2px 描边，线色比底色略深、底色略浅，让淡彩按钮有一点对比；不加阴影、编号或箭头。
                     ctx.fillStyle = PALETTE.menuButtons[i % PALETTE.menuButtons.length];
                     roundRect(ctx, b.x, b.y, b.w, b.h, PALETTE.radius);
                     ctx.fill();
-                    ctx.lineWidth = 1.5;
+                    ctx.lineWidth = 2;
                     ctx.strokeStyle = PALETTE.menuButtonLines[i % PALETTE.menuButtonLines.length];
                     ctx.stroke();
 
                     ctx.textAlign = 'center';
                     ctx.font = '600 17px ' + UI_FONT;
-                    ctx.fillStyle = PALETTE.text;
+                    ctx.fillStyle = PALETTE.menuButtonInk[i % PALETTE.menuButtonInk.length];
                     ctx.fillText(b.title, b.x + b.w / 2, b.y + b.h / 2 + 0.5);
                 });
                 ctx.restore();
