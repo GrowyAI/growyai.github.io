@@ -344,6 +344,21 @@
 
         function dist(x1, y1, x2, y2) { return Math.hypot(x1 - x2, y1 - y2); }
 
+        // 找规律：用前缀推出后面每格该填什么（找最小循环节）
+        function patternAnswers(prefix, blanks) {
+            let period = prefix.length;
+            for (let p = 1; p < prefix.length; p++) {
+                let ok = true;
+                for (let i = p; i < prefix.length; i++) {
+                    if (prefix[i] !== prefix[i - p]) { ok = false; break; }
+                }
+                if (ok) { period = p; break; }
+            }
+            const answers = [];
+            for (let i = 0; i < blanks; i++) answers.push(prefix[(prefix.length + i) % period]);
+            return answers;
+        }
+
         function rand(a, b) { return a + Math.random() * (b - a); }
 
         // ---- 全局统一的"卡片/固定格子"视觉规范 ----
@@ -479,10 +494,10 @@
             accentInk: '#3f6b85',
             ok: '#7FBE80',
             radius: 20,
-            // 开局菜单：5 个模式各一种低饱和淡彩，只比画布底色略深
-            menuButtons: ['#e3eff4', '#e8f0e5', '#f5ede3', '#f4e9ec', '#ebe8f2'],
-            menuButtonLines: ['#b8d2df', '#c2d1bd', '#dcc8b5', '#dbc2c9', '#cbc5dc'],
-            menuButtonInk: ['#3f6b85', '#4f7351', '#8a6a4f', '#8a5a68', '#66537f']
+            // 开局菜单：6 个模式各一种低饱和淡彩，只比画布底色略深
+            menuButtons: ['#e3eff4', '#e8f0e5', '#f5ede3', '#f4e9ec', '#ebe8f2', '#e4f0ed'],
+            menuButtonLines: ['#b8d2df', '#c2d1bd', '#dcc8b5', '#dbc2c9', '#cbc5dc', '#bfd9d2'],
+            menuButtonInk: ['#3f6b85', '#4f7351', '#8a6a4f', '#8a5a68', '#66537f', '#3f7368']
         };
         const UI_FONT = '-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
         // 顶部栏「菜单 / 关卡标题+下拉箭头 / 设置」共用同一条垂直中心线；
@@ -1032,6 +1047,80 @@
 
                         ctx.restore();
                     }
+                },
+
+                // ---- patternRow：找规律的一排格子（已知水果 + 末尾若干空位）----
+                patternRow: {
+                computeDims(cw, count, level) {
+                    const n = level.patternPrefix.length + level.blanks;
+                    const sideMargin = 16, minCell = 26, maxCell = 46;
+                    const pitch = (cw - sideMargin * 2 - (n - 1) * 5) / n;
+                    const cell = Math.max(minCell, Math.min(maxCell, pitch));
+                    const cellGap = Math.max(3, Math.round(cell * 0.12));
+                    return {
+                        width: n * cell + (n - 1) * cellGap,
+                        height: cell + 12,
+                        gap: 0,
+                        labelFontSize: 0,
+                        cell, cellGap, cols: n, rows: 1
+                    };
+                },
+                slotLayout(n, dims) {
+                    const { cell, cellGap } = dims;
+                    const pitch = cell + cellGap;
+                    const totalW = n * cell + (n - 1) * cellGap;
+                    return Array.from({ length: n }, (_, i) => ({
+                        x: -totalW / 2 + cell / 2 + i * pitch,
+                        y: 0
+                    }));
+                },
+                draw(ctx, container) {
+                    const { cell, cellGap } = container;
+                    ctx.save();
+                    ctx.translate(container.x, container.y);
+                    // 整条浅色托盘，和 grid 关卡的外框同一套视觉
+                    const pw = container.width + CARD_PAD * 2, ph = container.height + CARD_PAD * 2;
+                    ctx.fillStyle = 'rgba(0,0,0,0.08)';
+                    roundRect(ctx, -pw / 2, -ph / 2 + ph * 0.05, pw, ph, CARD_RADIUS);
+                    ctx.fill();
+                    const bg = ctx.createLinearGradient(0, -ph / 2, 0, ph / 2);
+                    bg.addColorStop(0, '#ffffff');
+                    bg.addColorStop(1, '#dff0f7');
+                    ctx.fillStyle = bg;
+                    roundRect(ctx, -pw / 2, -ph / 2, pw, ph, CARD_RADIUS);
+                    ctx.fill();
+                    ctx.lineWidth = CARD_BORDER;
+                    ctx.strokeStyle = '#9fc9de';
+                    ctx.stroke();
+
+                    const r = Math.max(13, Math.min(20, cell * 0.42));
+                    const prefixLen = container.prefillCount;
+                    container.slots.forEach((s, i) => {
+                        if (i < prefixLen) {
+                            const def = Config.itemTypes[container.patternFruitList[i]];
+                            ctx.save();
+                            ctx.translate(s.x, s.y);
+                            if (def) def.draw(ctx, r);
+                            ctx.restore();
+                        } else {
+                            const filled = i - prefixLen < container.items.length;
+                            const sz = cell * 0.8;
+                            ctx.fillStyle = filled ? 'rgba(127,190,128,0.16)' : 'rgba(120,140,150,0.16)';
+                            roundRect(ctx, s.x - sz / 2, s.y - sz / 2, sz, sz, 8);
+                            ctx.fill();
+                            if (!filled) {
+                                ctx.fillStyle = 'rgba(107,127,138,0.5)';
+                                ctx.font = `600 ${Math.max(16, Math.round(cell * 0.42))}px ${UI_FONT}`;
+                                ctx.textAlign = 'center';
+                                ctx.textBaseline = 'middle';
+                                ctx.fillText('?', s.x, s.y + 1);
+                            }
+                        }
+                    });
+                    ctx.restore();
+                },
+                drawLabel(ctx, container) { /* 找规律没有数字标签 */ },
+                completeColors: ['#7FBE80']
                 }
             },
 
@@ -1041,7 +1130,8 @@
                 { id: 'seq20', title: '认识 20 以内', titleEn: 'Up to 20' },
                 { id: 'hundred', title: '认识 100 以内', titleEn: 'Up to 100' },
                 { id: 'addition', title: '10以内加法', titleEn: 'Addition to 10' },
-                { id: 'subtraction', title: '10以内减法', titleEn: 'Subtraction to 10' }
+                { id: 'subtraction', title: '10以内减法', titleEn: 'Subtraction to 10' },
+                { id: 'pattern', title: '找规律', titleEn: 'Patterns' }
             ],
 
             levels: [
@@ -1154,6 +1244,31 @@
             }
         })();
 
+        // ---- 找规律关卡：一串重复规律 + 末尾若干空位，拖正确的水果填空 ----
+        // patternPrefix 是已经摆好的水果字母序列（A/B/C 是三种随机水果），
+        // blanks 是末尾空位数；每关按 prefix 的规律算出空位该填什么。
+        (function buildPatternLevels() {
+            const defs = [
+                { prefix: 'ABABABA', blanks: 1 },   // 下一个是 B
+                { prefix: 'ABABAB',  blanks: 2 },   // A、B
+                { prefix: 'AABAABA', blanks: 2 },   // A、B
+                { prefix: 'ABBABB',  blanks: 3 },   // A、B、B
+                { prefix: 'ABCABCA', blanks: 2 },   // B、C
+                { prefix: 'ABCABC',  blanks: 3 },   // A、B、C
+                { prefix: 'AABBAAB', blanks: 2 }    // B、A
+            ];
+            defs.forEach((d, i) => {
+                Config.levels.push({
+                    id: 3000 + i, group: 'pattern',
+                    title: d.prefix + '?'.repeat(d.blanks),
+                    titleEn: d.prefix + '?'.repeat(d.blanks),
+                    patternPrefix: d.prefix, blanks: d.blanks,
+                    containerType: 'patternRow',
+                    interaction: 'pattern'
+                });
+            });
+        })();
+
         /* =========================================================
            Animation 模块
         ========================================================= */
@@ -1188,6 +1303,8 @@
         //   - "数数"模式（labelMode === 'count'，比如11数到20、按束数到100）：每放一个/一束都读出当前数到几，念的就是数数过程
         //   - "认识数字"模式（比如认识3，盘子容量=3）：放置过程中不重复读同一个数字，只在盘子被放满的那一刻读一次目标数字
         function speakOnPlace(container) {
+            // 找规律：全程静音（放置、完成都不读）
+            if (container.type === 'patternRow') return;
             if (container.type === 'equationRow' || container.type === 'subtractionRow') return;
             if (container.labelMode === 'count') {
                 Sound.speakNumber(container.displayValue);
@@ -1204,6 +1321,37 @@
         const ContainerManager = {
             containers: [],
             scatterTop: 0,
+
+            // 找规律关卡只有一个容器：一排格子，前 prefixLen 个是已知水果，后面是空位
+            initPattern(level, cw, topOffset) {
+                this.containers = [];
+                const typeDef = Config.containerTypes.patternRow;
+                const dims = typeDef.computeDims(cw, 1, level);
+                const centerY = topOffset + dims.height / 2;
+                const n = level.patternPrefix.length + level.blanks;
+                const container = {
+                    id: 'p0',
+                    type: 'patternRow',
+                    value: 0,
+                    capacity: level.blanks,
+                    prefillCount: level.patternPrefix.length,
+                    patternTypes: level.patternTypes,
+                    patternFruitList: level.patternPrefix.split('').map(l => level.patternTypes[l]),
+                    expectedTypes: level.expectedTypes,
+                    items: [],
+                    x: cw / 2, y: centerY,
+                    width: dims.width, height: dims.height,
+                    itemR: Math.max(13, Math.min(20, dims.cell * 0.42)),
+                    slots: typeDef.slotLayout(n, dims),
+                    slotOffset: level.patternPrefix.length,
+                    labelY: 0, labelFontSize: 0,
+                    numberScale: 1,
+                    completeColor: null,
+                    ...dims
+                };
+                this.containers.push(container);
+                this.scatterTop = centerY + dims.height / 2 + 34;
+            },
 
             init(level, cw, topOffset, foodType, foodTypeB) {
                 this.containers = [];
@@ -1276,6 +1424,20 @@
 
             findAvailableContainer() {
                 return this.containers.find(c => c.items.length < c.capacity) || null;
+            },
+
+            // 找规律：只有当拖来的水果正好是"下一个空位"期待的那种，才收下；否则弹回
+            tryPlacePattern(container, item) {
+                if (container.items.length >= container.capacity) return false;
+                const index = container.items.length;
+                if (item.type !== container.expectedTypes[index]) return false;
+                container.items.push(item);
+                item.boxed = true;
+                if (container.items.length >= container.capacity) {
+                    container.completeColor = '#7FBE80';
+                    Animation.pulse(container, 'numberScale', 1, 1.12, 260);
+                }
+                return true;
             },
 
             tryPlace(container, item) {
@@ -1390,6 +1552,42 @@
             spawnedTotal: 0,
             batchSize: 20,
             bundleSize: 1,
+
+            // 找规律：待拖水果散落在下方随机位置（数量少，一次性摆好，不走批次生成）
+            initPattern(level, cw, ch, scatterTop, types) {
+                this.items = [];
+                this.moveLock = false;
+                this.cw = cw; this.ch = ch; this.scatterTop = scatterTop;
+                this.bundleSize = 1;
+                this.totalNeeded = types.length;
+                this.spawnedTotal = types.length;
+                const r = Math.max(17, Math.min(21, cw * 0.052));
+                Config.itemRadius = r;
+
+                const margin = r + 14;
+                const areaTop = scatterTop + margin;
+                const areaBottom = ch - margin;
+                types.forEach((type, i) => {
+                    // 拒绝采样：和已有水果留出至少 2.5r 的间距，散落但不重叠
+                    let x = cw / 2, y = (areaTop + areaBottom) / 2;
+                    for (let attempt = 0; attempt < 80; attempt++) {
+                        x = rand(margin, cw - margin);
+                        y = rand(areaTop, areaBottom);
+                        const ok = this.items.every(it => dist(x, y, it.x, it.y) >= r * 2.5);
+                        if (ok) break;
+                    }
+                    this.items.push({
+                        id: 'p' + i,
+                        type,
+                        r,
+                        x, y,
+                        homeX: x, homeY: y,
+                        boxed: false,
+                        dragging: false,
+                        scale: 1
+                    });
+                });
+            },
 
             init(level, cw, ch, scatterTop, foodType) {
                 this.items = [];
@@ -1662,6 +1860,16 @@
                 return [a, b];
             },
 
+            // 找规律：给 A/B/C 各随机分配一种不重复的水果
+            randomFoodTypes(n) {
+                const keys = Config.foodTypeKeys.slice();
+                for (let i = keys.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [keys[i], keys[j]] = [keys[j], keys[i]];
+                }
+                return keys.slice(0, n);
+            },
+
             levelsInGroup(groupId) {
                 return Config.levels.filter(l => l.group === groupId);
             },
@@ -1718,6 +1926,29 @@
             loadCurrent(cw, ch) {
                 const level = this.groupLevels[this.indexInGroup];
                 const topOffset = ch * 0.05 + 30;
+
+                if (level.interaction === 'pattern') {
+                    const letters = [...new Set(level.patternPrefix.split(''))];
+                    const fruits = this.randomFoodTypes(letters.length);
+                    level.patternTypes = {};
+                    letters.forEach((letter, i) => { level.patternTypes[letter] = fruits[i]; });
+                    const answers = patternAnswers(level.patternPrefix, level.blanks);
+                    level.expectedTypes = answers.map(a => level.patternTypes[a]);
+
+                    ContainerManager.initPattern(level, cw, topOffset);
+                    // 待拖的水果 = 答案（打乱）+ 一个不在答案里的干扰项
+                    const choices = answers.slice();
+                    const decoyLetter = letters.find(l => !answers.includes(l));
+                    if (decoyLetter) choices.push(decoyLetter);
+                    for (let i = choices.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [choices[i], choices[j]] = [choices[j], choices[i]];
+                    }
+                    this.currentFoodType = level.patternTypes[letters[0]];
+                    ItemManager.initPattern(level, cw, ch, ContainerManager.scatterTop, choices.map(l => level.patternTypes[l]));
+                    UI.reset();
+                    return;
+                }
 
                 if (level.interaction === 'drag' && level.containerType === 'subtractionRow') {
                     // 减法：被减去的所有水果都是同一种，只随机挑一种水果类型
@@ -1779,11 +2010,12 @@
             // ---- 开局的"选择模式"菜单 ----
             layoutMenu(cw, ch) {
                 const btnW = Math.min(240, cw - 70);
-                const btnH = 58;
-                const gap = 16;
                 const groups = Config.groups;
+                // 6 个模式在矮屏上收紧按钮高度和间距，标题始终留在顶栏下方
+                const btnH = Math.max(42, Math.min(58, Math.floor((ch - 150) / groups.length) - 16));
+                const gap = btnH < 54 ? 9 : 16;
                 const totalH = groups.length * btnH + (groups.length - 1) * gap;
-                let y = ch / 2 - totalH / 2;
+                let y = Math.max(82, ch / 2 - totalH / 2);
                 this.menuButtons = groups.map(g => {
                     const btn = { id: g.id, title: groupTitle(g), x: cw / 2 - btnW / 2, y, w: btnW, h: btnH };
                     y += btnH + gap;
@@ -2120,8 +2352,8 @@
 
                     const level = LevelManager.currentLevel();
 
-                    // ---- 拖拽交互（目前用于加法/减法关卡）：按下先"拿起"水果，跟随手指移动，松手再判定 ----
-                    if (level && level.interaction === 'drag') {
+                    // ---- 拖拽交互（用于加/减法、找规律关卡）：按下先"拿起"水果，跟随手指移动，松手再判定 ----
+                    if (level && (level.interaction === 'drag' || level.interaction === 'pattern')) {
                         if (dragItem) return;
                         const item = ItemManager.itemAt(x, y);
                         if (!item) return;
@@ -2180,6 +2412,26 @@
                     item.dragging = false;
 
                     const { cw, ch } = getSize();
+
+                    // 找规律：看是否落在"下一个空位"上，且水果种类正确；错了弹回原位
+                    const patternLevel = LevelManager.currentLevel();
+                    if (patternLevel && patternLevel.interaction === 'pattern') {
+                        const c = ContainerManager.containers[0];
+                        // 只认"下一个空位"：拖到更后面的空位也算没放对，弹回原位
+                        const target = c.slots[c.slotOffset + c.items.length];
+                        if (target && dist(item.x, item.y, c.x + target.x, c.y + target.y) <= Math.max(40, c.cell * 0.95)
+                            && ContainerManager.tryPlacePattern(c, item)) {
+                            const slot = { x: c.x + target.x, y: c.y + target.y };
+                            ItemManager.moveToBoxSlot(item, c, slot, () => {
+                                if (ContainerManager.isAllComplete()) setTimeout(() => UI.showComplete(cw, ch), 260);
+                            });
+                            return;
+                        }
+                        Animation.add(item, 'x', item.x, item.homeX, 260, null);
+                        Animation.add(item, 'y', item.y, item.homeY, 260, null);
+                        Animation.add(item, 'scale', item.scale, 1, 200, null);
+                        return;
+                    }
 
                     // 松手时判定是否落在目标格子附近（留出比格子本身大一些的容错范围，方便小朋友拖放）
                     const targetContainer = ContainerManager.containers.find(c => c.items.length < c.capacity);
