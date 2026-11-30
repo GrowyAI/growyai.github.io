@@ -1,4 +1,4 @@
-// 分一分 - 8 个二元分类题库（中文为主，同一份数据带英文译文，供双语教学切换）
+// 分一分 - 13 个二元分类 + 4 个嵌套分类题库（中文为主，同一份数据带英文译文，供双语教学切换）
 window.SORT_SETS = [
     {
         id: 'living',
@@ -123,29 +123,6 @@ window.SORT_SETS = [
             { emoji: '🦑', zh: '乌贼', en: 'Squid', side: 'right', why: '住水里', whyEn: 'Lives in water' },
             { emoji: '🦈', zh: '鲨鱼', en: 'Shark', side: 'right', why: '住水里', whyEn: 'Lives in water' },
             { emoji: '🦐', zh: '虾', en: 'Shrimp', side: 'right', why: '住水里', whyEn: 'Lives in water' }
-        ]
-    },
-    {
-        id: 'insect-bug',
-        name: '昆虫或其他虫',
-        nameEn: 'Insects or Other Bugs',
-        icons: ['🐜', '🕷️'],
-        title: '昆虫 vs 其他虫子',
-        titleEn: 'Insects vs Other Bugs',
-        left:  { key: 'insect', name: '昆虫', nameEn: 'Insects',    hint: '正好 6 条腿', hintEn: 'Exactly 6 legs' },
-        right: { key: 'bug',    name: '其他虫子', nameEn: 'Other bugs', hint: '腿不是 6 条 · 比如 8 条或没有腿', hintEn: 'Not 6 legs · 8 or none' },
-        items: [
-            { emoji: '🐜', zh: '蚂蚁', en: 'Ant', side: 'left', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🐝', zh: '蜜蜂', en: 'Bee', side: 'left', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🦋', zh: '蝴蝶', en: 'Butterfly', side: 'left', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🐞', zh: '瓢虫', en: 'Ladybug', side: 'left', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🪲', zh: '甲虫', en: 'Beetle', side: 'left', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🦗', zh: '蟋蟀', en: 'Cricket', side: 'left', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🦟', zh: '蚊子', en: 'Mosquito', side: 'left', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🪰', zh: '苍蝇', en: 'Fly', side: 'left', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🕷️', zh: '蜘蛛', en: 'Spider', side: 'right', why: '8条腿', whyEn: '8 legs' },
-            { emoji: '🐌', zh: '蜗牛', en: 'Snail', side: 'right', why: '没有腿', whyEn: 'No legs' },
-            { emoji: '🪱', zh: '蚯蚓', en: 'Earthworm', side: 'right', why: '没有腿', whyEn: 'No legs' }
         ]
     },
     {
@@ -349,6 +326,119 @@ window.SORT_SETS = [
             { emoji: '🦒', zh: '长颈鹿', en: 'Giraffe', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
             { emoji: '🦓', zh: '斑马', en: 'Zebra', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' },
             { emoji: '🐼', zh: '熊猫', en: 'Panda', side: 'right', why: '住在大自然里', whyEn: 'Lives in nature' }
+        ]
+    },
+    {
+        id: 'bug-insect',
+        mode: 'nested',
+        name: '昆虫或其他虫',
+        nameEn: 'Insects or other bugs',
+        icons: ['🐜', '🕷️'],
+        title: '虫子里的昆虫',
+        titleEn: 'Insects among bugs',
+        outer: { name: '不是昆虫', nameEn: 'Not an insect', caption: '虫子', captionEn: 'Bugs', hint: '不是昆虫', hintEn: 'Not an insect', icon: '🕷️' },
+        inner: { name: '昆虫', nameEn: 'Insects', hint: '正好 6 条腿', hintEn: 'Exactly 6 legs', icon: '🐜' },
+        items: [
+            { emoji: '🐜', zh: '蚂蚁', en: 'Ant', side: 'inner', why: '6条腿', whyEn: '6 legs' },
+            { emoji: '🐝', zh: '蜜蜂', en: 'Bee', side: 'inner', why: '6条腿', whyEn: '6 legs' },
+            { emoji: '🦋', zh: '蝴蝶', en: 'Butterfly', side: 'inner', why: '6条腿', whyEn: '6 legs' },
+            { emoji: '🐞', zh: '瓢虫', en: 'Ladybug', side: 'inner', why: '6条腿', whyEn: '6 legs' },
+            { emoji: '🪲', zh: '甲虫', en: 'Beetle', side: 'inner', why: '6条腿', whyEn: '6 legs' },
+            { emoji: '🦗', zh: '蟋蟀', en: 'Cricket', side: 'inner', why: '6条腿', whyEn: '6 legs' },
+            { emoji: '🦟', zh: '蚊子', en: 'Mosquito', side: 'inner', why: '6条腿', whyEn: '6 legs' },
+            { emoji: '🪰', zh: '苍蝇', en: 'Fly', side: 'inner', why: '6条腿', whyEn: '6 legs' },
+            { emoji: '🕷️', zh: '蜘蛛', en: 'Spider', side: 'outer', why: '8条腿，不是昆虫', whyEn: '8 legs, not an insect' },
+            { emoji: '🐌', zh: '蜗牛', en: 'Snail', side: 'outer', why: '没有腿，不是昆虫', whyEn: 'No legs, not an insect' },
+            { emoji: '🪱', zh: '蚯蚓', en: 'Earthworm', side: 'outer', why: '没有腿，不是昆虫', whyEn: 'No legs, not an insect' }
+        ]
+    },
+    {
+        id: 'animal-bird',
+        mode: 'nested',
+        name: '鸟类或其他动物',
+        nameEn: 'Birds or other animals',
+        icons: ['🐦', '🐶'],
+        title: '动物里的鸟',
+        titleEn: 'Birds among animals',
+        outer: { name: '不是鸟', nameEn: 'Not a bird', caption: '动物', captionEn: 'Animals', hint: '不是鸟', hintEn: 'Not a bird', icon: '🐶' },
+        inner: { name: '鸟', nameEn: 'Birds', speak: '鸟', hint: '有羽毛', hintEn: 'Has feathers', icon: '🐦' },
+        items: [
+            { emoji: '🐦', zh: '小鸟', en: 'Bird', side: 'inner', why: '有羽毛', whyEn: 'Has feathers' },
+            { emoji: '🦜', zh: '鹦鹉', en: 'Parrot', side: 'inner', why: '有羽毛', whyEn: 'Has feathers' },
+            { emoji: '🦉', zh: '猫头鹰', en: 'Owl', side: 'inner', why: '有羽毛', whyEn: 'Has feathers' },
+            { emoji: '🐧', zh: '企鹅', en: 'Penguin', side: 'inner', why: '有羽毛，不会飞', whyEn: 'Has feathers but cannot fly' },
+            { emoji: '🐔', zh: '鸡', en: 'Chicken', side: 'inner', why: '有羽毛', whyEn: 'Has feathers' },
+            { emoji: '🦆', zh: '鸭子', en: 'Duck', side: 'inner', why: '有羽毛', whyEn: 'Has feathers' },
+            { emoji: '🐶', zh: '狗', en: 'Dog', side: 'outer', why: '没有羽毛', whyEn: 'No feathers' },
+            { emoji: '🐱', zh: '猫', en: 'Cat', side: 'outer', why: '没有羽毛', whyEn: 'No feathers' },
+            { emoji: '🐟', zh: '鱼', en: 'Fish', side: 'outer', why: '没有羽毛', whyEn: 'No feathers' },
+            { emoji: '🐍', zh: '蛇', en: 'Snake', side: 'outer', why: '没有羽毛', whyEn: 'No feathers' },
+            { emoji: '🐸', zh: '青蛙', en: 'Frog', side: 'outer', why: '没有羽毛', whyEn: 'No feathers' },
+            { emoji: '🦋', zh: '蝴蝶', en: 'Butterfly', side: 'outer', why: '有翅膀，但没有羽毛', whyEn: 'Has wings but no feathers' }
+        ]
+    },
+    {
+        id: 'food-sweet',
+        mode: 'nested',
+        name: '甜食或其他食物',
+        nameEn: 'Sweet foods or other foods',
+        icons: ['🎂', '🍞'],
+        title: '食物里的甜食',
+        titleEn: 'Sweet foods among foods',
+        outer: { name: '不是甜食', nameEn: 'Not a sweet food', caption: '食物', captionEn: 'Food', hint: '不是甜食', hintEn: 'Not a sweet food', icon: '🍞' },
+        inner: { name: '甜食', nameEn: 'Sweet foods', speak: '甜食', hint: '吃起来甜甜的', hintEn: 'Tastes sweet', icon: '🎂' },
+        items: [
+            { emoji: '🎂', zh: '蛋糕', en: 'Cake', side: 'inner', why: '吃起来甜', whyEn: 'Tastes sweet' },
+            { emoji: '🍫', zh: '巧克力', en: 'Chocolate', side: 'inner', why: '吃起来甜', whyEn: 'Tastes sweet' },
+            { emoji: '🍬', zh: '糖果', en: 'Candy', side: 'inner', why: '吃起来甜', whyEn: 'Tastes sweet' },
+            { emoji: '🍪', zh: '饼干', en: 'Cookie', side: 'inner', why: '吃起来甜', whyEn: 'Tastes sweet' },
+            { emoji: '🍦', zh: '冰淇淋', en: 'Ice cream', side: 'inner', why: '吃起来甜', whyEn: 'Tastes sweet' },
+            { emoji: '🧁', zh: '纸杯蛋糕', en: 'Cupcake', side: 'inner', why: '吃起来甜', whyEn: 'Tastes sweet' },
+            { emoji: '🍞', zh: '面包', en: 'Bread', side: 'outer', why: '不甜', whyEn: 'Not sweet' },
+            { emoji: '🥛', zh: '牛奶', en: 'Milk', side: 'outer', why: '不甜', whyEn: 'Not sweet' },
+            { emoji: '🍚', zh: '米饭', en: 'Rice', side: 'outer', why: '不甜', whyEn: 'Not sweet' },
+            { emoji: '🍜', zh: '面条', en: 'Noodles', side: 'outer', why: '不甜', whyEn: 'Not sweet' },
+            { emoji: '🥪', zh: '三明治', en: 'Sandwich', side: 'outer', why: '不甜', whyEn: 'Not sweet' },
+            { emoji: '🥚', zh: '鸡蛋', en: 'Egg', side: 'outer', why: '不甜', whyEn: 'Not sweet' }
+        ]
+    },
+    {
+        id: 'letter-vowel',
+        mode: 'nested',
+        letter: true,
+        name: '元音或其他字母',
+        nameEn: 'Vowels or other letters',
+        icons: ['A', 'D'],
+        title: '字母里的元音',
+        titleEn: 'Vowels among letters',
+        outer: { name: '不是元音', nameEn: 'Not a vowel', caption: '字母', captionEn: 'Letters', hint: '不是元音', hintEn: 'Not a vowel', icon: 'B' },
+        inner: { name: '元音', nameEn: 'Vowels', speak: '元音', hint: 'A E I O U', hintEn: 'A E I O U', icon: 'A' },
+        items: [
+            { emoji: 'A', zh: 'A', en: 'A', side: 'inner', why: '元音字母', whyEn: 'A vowel' },
+            { emoji: 'E', zh: 'E', en: 'E', side: 'inner', why: '元音字母', whyEn: 'A vowel' },
+            { emoji: 'I', zh: 'I', en: 'I', side: 'inner', why: '元音字母', whyEn: 'A vowel' },
+            { emoji: 'O', zh: 'O', en: 'O', side: 'inner', why: '元音字母', whyEn: 'A vowel' },
+            { emoji: 'U', zh: 'U', en: 'U', side: 'inner', why: '元音字母', whyEn: 'A vowel' },
+            { emoji: 'B', zh: 'B', en: 'B', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'C', zh: 'C', en: 'C', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'D', zh: 'D', en: 'D', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'F', zh: 'F', en: 'F', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'G', zh: 'G', en: 'G', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'H', zh: 'H', en: 'H', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'J', zh: 'J', en: 'J', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'K', zh: 'K', en: 'K', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'L', zh: 'L', en: 'L', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'M', zh: 'M', en: 'M', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'N', zh: 'N', en: 'N', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'P', zh: 'P', en: 'P', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'Q', zh: 'Q', en: 'Q', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'R', zh: 'R', en: 'R', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'S', zh: 'S', en: 'S', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'T', zh: 'T', en: 'T', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'V', zh: 'V', en: 'V', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'W', zh: 'W', en: 'W', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'X', zh: 'X', en: 'X', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' },
+            { emoji: 'Z', zh: 'Z', en: 'Z', side: 'outer', why: '不是元音', whyEn: 'Not a vowel' }
         ]
     }
 ];
