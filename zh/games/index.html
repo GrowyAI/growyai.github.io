@@ -61,7 +61,10 @@
             width: 100%;
             max-width: 480px;
             margin-bottom: 12px;
-            text-align: left;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
         }
 
         .back-link {
@@ -81,6 +84,42 @@
         .back-link:active {
             background-color: rgba(133, 121, 110, 0.13);
             transform: scale(0.97);
+        }
+
+        .install-btn {
+            font: inherit;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-muted);
+            background-color: rgba(133, 121, 110, 0.07);
+            border: 0;
+            padding: 6px 12px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .install-btn:active {
+            background-color: rgba(133, 121, 110, 0.13);
+            transform: scale(0.97);
+        }
+
+        .install-tip {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(320px, calc(100vw - 40px));
+            padding: 10px 14px;
+            border: 1px solid rgba(120, 108, 90, 0.10);
+            border-radius: 12px;
+            background: #fff;
+            box-shadow: 0 6px 20px rgba(120, 108, 90, 0.10);
+            font-size: 13px;
+            line-height: 1.5;
+            color: var(--text-muted);
+            text-align: center;
+            z-index: 10;
         }
 
         header {
@@ -306,10 +345,7 @@
             font-size: 13.5px;
             color: #a89e92;
             font-weight: 500;
-        }
-        .install-hint {
-            margin-top: 4px;
-            font-size: 12.5px;
+            text-align: center;
         }
     </style>
 </head>
@@ -317,6 +353,8 @@
 
     <div class="back-nav">
         <a href="/zh/" class="back-link">🏠 返回</a>
+        <button id="installBtn" class="install-btn" type="button">安装到手机</button>
+        <div id="installTip" class="install-tip" hidden></div>
     </div>
 
     <header>
@@ -419,8 +457,88 @@
 
     <footer>
         <p>Growy · 陪伴与新生</p>
-        <p class="install-hint">浏览器菜单 → 安装应用 / 添加到主屏幕</p>
     </footer>
 
+    <script>
+        (function () {
+            const btn = document.getElementById('installBtn');
+            const tip = document.getElementById('installTip');
+            let deferredPrompt = null;
+            let installed = false;
+            try { installed = localStorage.getItem('pwaInstalled') === '1'; } catch (e) {}
+            if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true) installed = true;
+
+            function setShareMode() {
+                installed = true;
+                btn.textContent = '分享';
+                try { localStorage.setItem('pwaInstalled', '1'); } catch (e) {}
+            }
+
+            function showTip(text) {
+                tip.textContent = text;
+                tip.hidden = false;
+                clearTimeout(showTip.timer);
+                showTip.timer = setTimeout(() => { tip.hidden = true; }, 4500);
+            }
+
+            function hideTip() {
+                tip.hidden = true;
+                clearTimeout(showTip.timer);
+            }
+
+            if (installed) setShareMode();
+
+            window.addEventListener('beforeinstallprompt', (e) => {
+                e.preventDefault();
+                deferredPrompt = e;
+                if (!installed) btn.textContent = '安装应用';
+            });
+
+            window.addEventListener('appinstalled', () => {
+                setShareMode();
+                hideTip();
+            });
+
+            btn.addEventListener('click', async () => {
+                if (installed) {
+                    const url = location.protocol.startsWith('http') ? location.href : 'https://growyai.github.io/zh/games/';
+                    const shareData = { title: '边玩边学', text: '安静、轻松的日常认知与数学练习', url: url };
+                    if (navigator.share) {
+                        try {
+                            await navigator.share(shareData);
+                        } catch (e) {
+                            if (e && e.name !== 'AbortError') showTip('分享失败，请稍后再试');
+                        }
+                    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                        try {
+                            await navigator.clipboard.writeText(url);
+                            showTip('链接已复制，发给家人就可以一起玩了');
+                        } catch (e) {
+                            showTip('复制失败，请手动复制浏览器地址栏链接');
+                        }
+                    } else {
+                        showTip('请长按浏览器地址栏复制链接');
+                    }
+                    return;
+                }
+
+                if (deferredPrompt) {
+                    deferredPrompt.prompt();
+                    const choice = await deferredPrompt.userChoice;
+                    deferredPrompt = null;
+                    if (choice && choice.outcome === 'accepted') setShareMode();
+                    return;
+                }
+
+                const ua = navigator.userAgent;
+                const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+                if (isIOS) {
+                    showTip('在 Safari 中点底部「分享」→「添加到主屏幕」');
+                } else {
+                    showTip('在浏览器菜单中选「安装应用 / 添加到主屏幕」');
+                }
+            });
+        })();
+    </script>
 </body>
 </html>
