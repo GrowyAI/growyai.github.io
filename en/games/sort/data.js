@@ -1,4 +1,4 @@
-// Sort It - English-only question bank, migrated from the Chinese version.
+// Sort It Out - English-only question bank (2 linear order sets + 7 cycles).
 window.SORT_SETS = [
   {
     "id": "living",
@@ -306,8 +306,8 @@ window.SORT_SETS = [
       },
       {
         "emoji": "🌱",
-        "zh": "Seedling",
-        "en": "Seedling",
+        "zh": "Sprout",
+        "en": "Sprout",
         "side": "right",
         "why": "Grows in soil",
         "whyEn": "Grows in soil"
@@ -533,11 +533,11 @@ window.SORT_SETS = [
       },
       {
         "emoji": "🗑️",
-        "zh": "Trash bin",
-        "en": "Trash bin",
+        "zh": "Trash can",
+        "en": "Trash can",
         "side": "right",
-        "why": "Used at home for rubbish",
-        "whyEn": "Used at home for rubbish"
+        "why": "Used at home for trash",
+        "whyEn": "Used at home for trash"
       },
       {
         "emoji": "🛁",
@@ -1308,8 +1308,8 @@ window.SORT_SETS = [
       },
       {
         "emoji": "🌨️",
-        "zh": "Snowfall",
-        "en": "Snowfall",
+        "zh": "Snowing",
+        "en": "Snowing",
         "side": "right",
         "why": "Weather is cold",
         "whyEn": "Weather is cold"
@@ -1573,8 +1573,8 @@ window.SORT_SETS = [
       },
       {
         "emoji": "⚽",
-        "zh": "Play football",
-        "en": "Play football",
+        "zh": "Play soccer",
+        "en": "Play soccer",
         "side": "left",
         "why": "In the daytime",
         "whyEn": "In the daytime"
@@ -1605,8 +1605,8 @@ window.SORT_SETS = [
       },
       {
         "emoji": "🌃",
-        "zh": "Night city",
-        "en": "Night city",
+        "zh": "City at night",
+        "en": "City at night",
         "side": "right",
         "why": "City at night",
         "whyEn": "City at night"
@@ -1902,8 +1902,8 @@ window.SORT_SETS = [
       },
       {
         "emoji": "🪱",
-        "zh": "Earthworm",
-        "en": "Earthworm",
+        "zh": "Worm",
+        "en": "Worm",
         "side": "outer",
         "why": "No legs, not an insect",
         "whyEn": "No legs, not an insect"
@@ -2165,6 +2165,211 @@ window.SORT_SETS = [
     ]
   },
   {
+    "id": "home-toys",
+    "mode": "nested",
+    "name": "Toys at home",
+    "nameEn": "Toys at home",
+    "icons": [
+      "🧸",
+      "🪥"
+    ],
+    "title": "Toys at home",
+    "titleEn": "Toys at home",
+    "outer": {
+      "name": "Not a toy",
+      "nameEn": "Not a toy",
+      "caption": "Things at home",
+      "captionEn": "Things at home",
+      "hint": "Not for playing",
+      "hintEn": "Not for playing",
+      "icon": "🪥"
+    },
+    "inner": {
+      "name": "Toys",
+      "nameEn": "Toys",
+      "speak": "toys",
+      "hint": "For playing",
+      "hintEn": "For playing",
+      "icon": "🧸"
+    },
+    "items": [
+      {
+        "emoji": "🧸",
+        "zh": "Teddy bear",
+        "en": "Teddy bear",
+        "side": "inner",
+        "why": "For playing",
+        "whyEn": "For playing"
+      },
+      {
+        "emoji": "🪀",
+        "zh": "Yo-yo",
+        "en": "Yo-yo",
+        "side": "inner",
+        "why": "For playing",
+        "whyEn": "For playing"
+      },
+      {
+        "emoji": "🧩",
+        "zh": "Puzzle",
+        "en": "Puzzle",
+        "side": "inner",
+        "why": "For playing",
+        "whyEn": "For playing"
+      },
+      {
+        "emoji": "🎲",
+        "zh": "Dice",
+        "en": "Dice",
+        "side": "inner",
+        "why": "For playing",
+        "whyEn": "For playing"
+      },
+      {
+        "emoji": "🎮",
+        "zh": "Game pad",
+        "en": "Game pad",
+        "side": "inner",
+        "why": "For playing",
+        "whyEn": "For playing"
+      },
+      {
+        "emoji": "🥁",
+        "zh": "Drum",
+        "en": "Drum",
+        "side": "inner",
+        "why": "For tapping and playing",
+        "whyEn": "For tapping and playing"
+      },
+      {
+        "emoji": "🪥",
+        "zh": "Toothbrush",
+        "en": "Toothbrush",
+        "side": "outer",
+        "why": "For brushing teeth",
+        "whyEn": "For brushing teeth"
+      },
+      {
+        "emoji": "🔪",
+        "zh": "Knife",
+        "en": "Knife",
+        "side": "outer",
+        "why": "For cutting. Ask a grown-up",
+        "whyEn": "For cutting. Ask a grown-up"
+      },
+      {
+        "emoji": "🔌",
+        "zh": "Plug",
+        "en": "Plug",
+        "side": "outer",
+        "why": "For power. Do not touch",
+        "whyEn": "For power. Do not touch"
+      },
+      {
+        "emoji": "🍴",
+        "zh": "Fork",
+        "en": "Fork",
+        "side": "outer",
+        "why": "For eating",
+        "whyEn": "For eating"
+      },
+      {
+        "emoji": "🛋️",
+        "zh": "Sofa",
+        "en": "Sofa",
+        "side": "outer",
+        "why": "For sitting. Do not jump",
+        "whyEn": "For sitting. Do not jump"
+      },
+      {
+        "emoji": "🛏️",
+        "zh": "Bed",
+        "en": "Bed",
+        "side": "outer",
+        "why": "For sleeping. Do not jump",
+        "whyEn": "For sleeping. Do not jump"
+      },
+      {
+        "emoji": "🍽️",
+        "zh": "Plate",
+        "en": "Plate",
+        "side": "outer",
+        "why": "For eating. It can break",
+        "whyEn": "For eating. It can break"
+      },
+      {
+        "emoji": "🥣",
+        "zh": "Bowl",
+        "en": "Bowl",
+        "side": "outer",
+        "why": "For eating. It can break",
+        "whyEn": "For eating. It can break"
+      },
+      {
+        "emoji": "💊",
+        "zh": "Medicine",
+        "en": "Medicine",
+        "side": "outer",
+        "why": "For when sick. Ask a grown-up",
+        "whyEn": "For when sick. Ask a grown-up"
+      },
+      {
+        "emoji": "🔑",
+        "zh": "Key",
+        "en": "Key",
+        "side": "outer",
+        "why": "For opening doors",
+        "whyEn": "For opening doors"
+      }
+    ]
+  },
+  {
+    "id": "activity-sport",
+    "mode": "nested",
+    "name": "Sports among activities",
+    "nameEn": "Sports among activities",
+    "icons": [
+      "🏃",
+      "📖"
+    ],
+    "title": "Sports among activities",
+    "titleEn": "Sports among activities",
+    "outer": {
+      "name": "Not a sport",
+      "nameEn": "Not a sport",
+      "caption": "Things you do",
+      "captionEn": "Things you do",
+      "hint": "You can do it sitting",
+      "hintEn": "You can do it sitting",
+      "icon": "📖"
+    },
+    "inner": {
+      "name": "Sports",
+      "nameEn": "Sports",
+      "speak": "sports",
+      "hint": "Moves your body",
+      "hintEn": "Moves your body",
+      "icon": "🏃"
+    },
+    "items": [
+      { "emoji": "🏃", "zh": "Running", "en": "Running", "side": "inner", "why": "Running moves your body", "whyEn": "Running moves your body" },
+      { "emoji": "🏊", "zh": "Swimming", "en": "Swimming", "side": "inner", "why": "Swimming moves your body", "whyEn": "Swimming moves your body" },
+      { "emoji": "⚽", "zh": "Soccer", "en": "Soccer", "side": "inner", "why": "Running and kicking a ball", "whyEn": "Running and kicking a ball" },
+      { "emoji": "⛹️", "zh": "Basketball", "en": "Basketball", "side": "inner", "why": "Running and bouncing a ball", "whyEn": "Running and bouncing a ball" },
+      { "emoji": "🏈", "zh": "Football", "en": "Football", "side": "inner", "why": "Running with the ball", "whyEn": "Running with the ball" },
+      { "emoji": "⚾️", "zh": "Baseball", "en": "Baseball", "side": "inner", "why": "Hitting the ball with a bat", "whyEn": "Hitting the ball with a bat" },
+      { "emoji": "💃", "zh": "Dancing", "en": "Dancing", "side": "inner", "why": "Moving to music", "whyEn": "Moving to music" },
+      { "emoji": "🧗", "zh": "Climbing", "en": "Climbing", "side": "inner", "why": "Climbing up with hands and feet, like big rocks", "whyEn": "Climbing up with hands and feet, like big rocks" },
+      { "emoji": "📖", "zh": "Reading", "en": "Reading", "side": "outer", "why": "Sitting and reading", "whyEn": "Sitting and reading" },
+      { "emoji": "🎨", "zh": "Drawing", "en": "Drawing", "side": "outer", "why": "Sitting and drawing", "whyEn": "Sitting and drawing" },
+      { "emoji": "🎤", "zh": "Singing", "en": "Singing", "side": "outer", "why": "Singing with your voice", "whyEn": "Singing with your voice" },
+      { "emoji": "🎹", "zh": "Piano", "en": "Piano", "side": "outer", "why": "Sitting and playing", "whyEn": "Sitting and playing" },
+      { "emoji": "✏️", "zh": "Writing", "en": "Writing", "side": "outer", "why": "Sitting and writing", "whyEn": "Sitting and writing" },
+      { "emoji": "🍜", "zh": "Eating", "en": "Eating", "side": "outer", "why": "Sitting and eating", "whyEn": "Sitting and eating" },
+      { "emoji": "😴", "zh": "Sleeping", "en": "Sleeping", "side": "outer", "why": "Lying down and resting", "whyEn": "Lying down and resting" }
+    ]
+  },
+  {
     "id": "letter-vowel",
     "mode": "nested",
     "letter": true,
@@ -2397,6 +2602,45 @@ window.SORT_SETS = [
     ]
   },
   {
+    "id": "order-growing-up",
+    "mode": "order",
+    "cycle": false,
+    "linear": true,
+    "name": "Growing up",
+    "nameEn": "Growing up",
+    "icons": ["👶", "👨‍🦰"],
+    "title": "Growing up",
+    "titleEn": "Growing up",
+    "prompt": "How do people grow?",
+    "promptEn": "How do people grow?",
+    "items": [
+      { "emoji": "👶", "zh": "Baby", "en": "Baby", "why": "A person starts as a baby and needs help from a grown-up", "whyEn": "A person starts as a baby and needs help from a grown-up" },
+      { "emoji": "🧒", "zh": "Kid", "en": "Kid", "why": "The baby grows into a kid who runs, jumps, and starts school", "whyEn": "The baby grows into a kid who runs, jumps, and starts school" },
+      { "emoji": "👨‍🦰", "zh": "Grown-up", "en": "Grown-up", "why": "The kid grows into a grown-up who can do many things", "whyEn": "The kid grows into a grown-up who can do many things" },
+      { "emoji": "🧓", "zh": "Old person", "en": "Old person", "why": "The grown-up gets old and their hair turns gray", "whyEn": "The grown-up gets old and their hair turns gray" }
+    ]
+  },
+  {
+    "id": "order-morning",
+    "mode": "order",
+    "cycle": false,
+    "linear": true,
+    "name": "Morning routine",
+    "nameEn": "Morning routine",
+    "icons": ["⏰", "🎒"],
+    "title": "Morning routine",
+    "titleEn": "Morning routine",
+    "prompt": "What comes first in the morning?",
+    "promptEn": "What comes first in the morning?",
+    "items": [
+      { "emoji": "⏰", "zh": "Alarm", "en": "Alarm", "why": "The alarm rings. It is time to get up", "whyEn": "The alarm rings. It is time to get up" },
+      { "emoji": "🛏️", "zh": "Get up", "en": "Get up", "why": "Get out of bed and get dressed", "whyEn": "Get out of bed and get dressed" },
+      { "emoji": "🪥", "zh": "Brush teeth", "en": "Brush teeth", "why": "Brush your teeth after getting up", "whyEn": "Brush your teeth after getting up" },
+      { "emoji": "🍞", "zh": "Breakfast", "en": "Breakfast", "why": "Eat breakfast to have energy", "whyEn": "Eat breakfast to have energy" },
+      { "emoji": "🎒", "zh": "Go to school", "en": "Go to school", "why": "Take your bag and go to school", "whyEn": "Take your bag and go to school" }
+    ]
+  },
+  {
     "id": "order-egg-hen",
     "mode": "order",
     "cycle": true,
@@ -2465,17 +2709,17 @@ window.SORT_SETS = [
       },
       {
         "emoji": "🌱",
-        "zh": "Seedling",
-        "en": "Seedling",
-        "why": "The seed sprouts into a seedling",
-        "whyEn": "The seed sprouts into a seedling"
+        "zh": "Sprout",
+        "en": "Sprout",
+        "why": "The seed grows into a sprout",
+        "whyEn": "The seed grows into a sprout"
       },
       {
         "emoji": "🌳",
         "zh": "Tree",
         "en": "Tree",
-        "why": "The seedling grows into a tree, and the tree makes seeds",
-        "whyEn": "The seedling grows into a tree, and the tree makes seeds"
+        "why": "The sprout grows into a tree, and the tree makes seeds",
+        "whyEn": "The sprout grows into a tree, and the tree makes seeds"
       }
     ]
   },
@@ -2510,17 +2754,17 @@ window.SORT_SETS = [
       },
       {
         "shape": "pupa",
-        "zh": "Pupa",
-        "en": "Pupa",
-        "why": "The caterpillar becomes a pupa",
-        "whyEn": "The caterpillar becomes a pupa"
+        "zh": "Cocoon",
+        "en": "Cocoon",
+        "why": "The caterpillar makes a cocoon",
+        "whyEn": "The caterpillar makes a cocoon"
       },
       {
         "emoji": "🦋",
         "zh": "Butterfly",
         "en": "Butterfly",
-        "why": "The pupa becomes a butterfly, and the butterfly lays eggs",
-        "whyEn": "The pupa becomes a butterfly, and the butterfly lays eggs"
+        "why": "The cocoon becomes a butterfly, and the butterfly lays eggs",
+        "whyEn": "The cocoon becomes a butterfly, and the butterfly lays eggs"
       }
     ]
   },
@@ -2555,10 +2799,10 @@ window.SORT_SETS = [
       },
       {
         "shape": "tadpole-hind",
-        "zh": "Hind legs",
-        "en": "Hind legs",
-        "why": "The tadpole grows two hind legs",
-        "whyEn": "The tadpole grows two hind legs"
+        "zh": "Back legs",
+        "en": "Back legs",
+        "why": "The tadpole grows two back legs",
+        "whyEn": "The tadpole grows two back legs"
       },
       {
         "shape": "tadpole-front",
@@ -2607,17 +2851,17 @@ window.SORT_SETS = [
       },
       {
         "emoji": "🍂",
-        "zh": "Autumn",
-        "en": "Autumn",
-        "why": "Autumn comes after summer",
-        "whyEn": "Autumn comes after summer"
+        "zh": "Fall",
+        "en": "Fall",
+        "why": "Fall comes after summer",
+        "whyEn": "Fall comes after summer"
       },
       {
         "emoji": "❄️",
         "zh": "Winter",
         "en": "Winter",
-        "why": "Winter comes after autumn, then spring comes again",
-        "whyEn": "Winter comes after autumn, then spring comes again"
+        "why": "Winter comes after fall, then spring comes again",
+        "whyEn": "Winter comes after fall, then spring comes again"
       }
     ]
   },

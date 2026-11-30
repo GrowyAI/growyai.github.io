@@ -1,4 +1,4 @@
-// 分一分 - 12 个二元 + 4 个嵌套 + 8 个顺序/周期题库（中文为主，同一份数据带英文译文，供双语教学切换）
+// 分一分 - 12 个二元 + 6 个嵌套 + 9 个顺序题库（2 个线性顺序 + 7 个周期，中文为主，同一份数据带英文译文，供双语教学切换）
 window.SORT_SETS = [
     {
         id: 'living',
@@ -54,7 +54,7 @@ window.SORT_SETS = [
             { emoji: '🌳', zh: '树', en: 'Tree', side: 'right', why: '长在土里', whyEn: 'Grows in soil' },
             { emoji: '🌲', zh: '松树', en: 'Pine tree', side: 'right', why: '长在土里', whyEn: 'Grows in soil' },
             { emoji: '🌻', zh: '向日葵', en: 'Sunflower', side: 'right', why: '长在土里', whyEn: 'Grows in soil' },
-            { emoji: '🌱', zh: '幼苗', en: 'Seedling', side: 'right', why: '长在土里', whyEn: 'Grows in soil' },
+            { emoji: '🌱', zh: '幼苗', en: 'Sprout', side: 'right', why: '长在土里', whyEn: 'Grows in soil' },
             { emoji: '🍀', zh: '四叶草', en: 'Clover', side: 'right', why: '长在土里', whyEn: 'Grows in soil' },
             { emoji: '🌵', zh: '仙人掌', en: 'Cactus', side: 'right', why: '长在沙土里', whyEn: 'Grows in sandy soil' },
             { emoji: '🌷', zh: '郁金香', en: 'Tulip', side: 'right', why: '长在土里', whyEn: 'Grows in soil' },
@@ -91,7 +91,7 @@ window.SORT_SETS = [
             { emoji: '🍽️', zh: '餐具', en: 'Dishes', side: 'right', why: '在家里吃饭用', whyEn: 'Used at home for eating' },
             { emoji: '🧼', zh: '肥皂', en: 'Soap', side: 'right', why: '在家里洗手用', whyEn: 'Used at home to wash hands' },
             { emoji: '🪥', zh: '牙刷', en: 'Toothbrush', side: 'right', why: '在家里刷牙用', whyEn: 'Used at home to brush teeth' },
-            { emoji: '🗑️', zh: '垃圾桶', en: 'Trash bin', side: 'right', why: '在家里扔垃圾', whyEn: 'Used at home for rubbish' },
+            { emoji: '🗑️', zh: '垃圾桶', en: 'Trash can', side: 'right', why: '在家里扔垃圾', whyEn: 'Used at home for trash' },
             { emoji: '🛁', zh: '浴缸', en: 'Bathtub', side: 'right', why: '在家里洗澡用', whyEn: 'Used at home for baths' }
         ]
     },
@@ -231,7 +231,7 @@ window.SORT_SETS = [
             { emoji: '🧊', zh: '冰块', en: 'Ice cube', side: 'right', why: '很冷', whyEn: 'Is cold' },
             { emoji: '❄️', zh: '雪花', en: 'Snowflake', side: 'right', why: '很冷', whyEn: 'Is cold' },
             { emoji: '🍦', zh: '冰淇淋', en: 'Ice cream', side: 'right', why: '冷冷的', whyEn: 'Is cold' },
-            { emoji: '🌨️', zh: '下雪', en: 'Snowfall', side: 'right', why: '天气很冷', whyEn: 'Weather is cold' }
+            { emoji: '🌨️', zh: '下雪', en: 'Snowing', side: 'right', why: '天气很冷', whyEn: 'Weather is cold' }
         ]
     },
     {
@@ -290,11 +290,11 @@ window.SORT_SETS = [
             { emoji: '🌈', zh: '彩虹', en: 'Rainbow', side: 'left', why: '白天看得见', whyEn: 'Seen in the day' },
             { emoji: '🌻', zh: '向日葵', en: 'Sunflower', side: 'left', why: '白天朝着太阳', whyEn: 'Faces the sun' },
             { emoji: '🎒', zh: '上学', en: 'Go to school', side: 'left', why: '白天去学校', whyEn: 'In the daytime' },
-            { emoji: '⚽', zh: '踢球', en: 'Play football', side: 'left', why: '白天在外面玩', whyEn: 'In the daytime' },
+            { emoji: '⚽', zh: '踢球', en: 'Play soccer', side: 'left', why: '白天在外面玩', whyEn: 'In the daytime' },
             { emoji: '🕶️', zh: '墨镜', en: 'Sunglasses', side: 'left', why: '白天遮太阳', whyEn: 'For the sun' },
             { emoji: '🌙', zh: '月亮', en: 'Moon', side: 'right', why: '晚上看得见', whyEn: 'Seen at night' },
             { emoji: '⭐', zh: '星星', en: 'Star', side: 'right', why: '晚上看得见', whyEn: 'Seen at night' },
-            { emoji: '🌃', zh: '夜景', en: 'Night city', side: 'right', why: '晚上的城市', whyEn: 'City at night' },
+            { emoji: '🌃', zh: '夜景', en: 'City at night', side: 'right', why: '晚上的城市', whyEn: 'City at night' },
             { emoji: '🦉', zh: '猫头鹰', en: 'Owl', side: 'right', why: '晚上出来', whyEn: 'Comes out at night' },
             { emoji: '🦇', zh: '蝙蝠', en: 'Bat', side: 'right', why: '晚上出来', whyEn: 'Comes out at night' },
             { emoji: '🛏️', zh: '睡觉', en: 'Sleep', side: 'right', why: '晚上睡觉', whyEn: 'At night' }
@@ -349,7 +349,7 @@ window.SORT_SETS = [
             { emoji: '🪰', zh: '苍蝇', en: 'Fly', side: 'inner', why: '6条腿', whyEn: '6 legs' },
             { emoji: '🕷️', zh: '蜘蛛', en: 'Spider', side: 'outer', why: '8条腿，不是昆虫', whyEn: '8 legs, not an insect' },
             { emoji: '🐌', zh: '蜗牛', en: 'Snail', side: 'outer', why: '没有腿，不是昆虫', whyEn: 'No legs, not an insect' },
-            { emoji: '🪱', zh: '蚯蚓', en: 'Earthworm', side: 'outer', why: '没有腿，不是昆虫', whyEn: 'No legs, not an insect' }
+            { emoji: '🪱', zh: '蚯蚓', en: 'Worm', side: 'outer', why: '没有腿，不是昆虫', whyEn: 'No legs, not an insect' }
         ]
     },
     {
@@ -403,6 +403,63 @@ window.SORT_SETS = [
         ]
     },
     {
+        id: 'home-toys',
+        mode: 'nested',
+        name: '家里的玩具',
+        nameEn: 'Toys at home',
+        icons: ['🧸', '🪥'],
+        title: '家里的玩具',
+        titleEn: 'Toys at home',
+        outer: { name: '不是玩具', nameEn: 'Not a toy', caption: '家里的东西', captionEn: 'Things at home', hint: '不是用来玩的', hintEn: 'Not for playing', icon: '🪥' },
+        inner: { name: '玩具', nameEn: 'Toys', speak: '玩具', hint: '用来玩的', hintEn: 'For playing', icon: '🧸' },
+        items: [
+            { emoji: '🧸', zh: '泰迪熊', en: 'Teddy bear', side: 'inner', why: '用来玩的', whyEn: 'For playing' },
+            { emoji: '🪀', zh: '溜溜球', en: 'Yo-yo', side: 'inner', why: '用来玩的', whyEn: 'For playing' },
+            { emoji: '🧩', zh: '拼图', en: 'Puzzle', side: 'inner', why: '用来玩的', whyEn: 'For playing' },
+            { emoji: '🎲', zh: '骰子', en: 'Dice', side: 'inner', why: '用来玩的', whyEn: 'For playing' },
+            { emoji: '🎮', zh: '游戏手柄', en: 'Game pad', side: 'inner', why: '用来玩的', whyEn: 'For playing' },
+            { emoji: '🥁', zh: '鼓', en: 'Drum', side: 'inner', why: '敲着玩的', whyEn: 'For tapping and playing' },
+            { emoji: '🪥', zh: '牙刷', en: 'Toothbrush', side: 'outer', why: '刷牙用的', whyEn: 'For brushing teeth' },
+            { emoji: '🔪', zh: '刀子', en: 'Knife', side: 'outer', why: '切东西用的，要大人帮忙', whyEn: 'For cutting. Ask a grown-up' },
+            { emoji: '🔌', zh: '插头', en: 'Plug', side: 'outer', why: '通电用的，不能碰', whyEn: 'For power. Do not touch' },
+            { emoji: '🍴', zh: '叉子', en: 'Fork', side: 'outer', why: '吃饭用的', whyEn: 'For eating' },
+            { emoji: '🛋️', zh: '沙发', en: 'Sofa', side: 'outer', why: '坐的，不能跳', whyEn: 'For sitting. Do not jump' },
+            { emoji: '🛏️', zh: '床', en: 'Bed', side: 'outer', why: '睡觉的，不能跳', whyEn: 'For sleeping. Do not jump' },
+            { emoji: '🍽️', zh: '盘子', en: 'Plate', side: 'outer', why: '吃饭用的，会打碎', whyEn: 'For eating. It can break' },
+            { emoji: '🥣', zh: '碗', en: 'Bowl', side: 'outer', why: '吃饭用的，会打碎', whyEn: 'For eating. It can break' },
+            { emoji: '💊', zh: '药', en: 'Medicine', side: 'outer', why: '生病时吃的，要大人帮忙', whyEn: 'For when sick. Ask a grown-up' },
+            { emoji: '🔑', zh: '钥匙', en: 'Key', side: 'outer', why: '开门用的', whyEn: 'For opening doors' }
+        ]
+    },
+    {
+        id: 'activity-sport',
+        mode: 'nested',
+        name: '活动里的运动',
+        nameEn: 'Sports among activities',
+        icons: ['🏃', '📖'],
+        title: '活动里的运动',
+        titleEn: 'Sports among activities',
+        outer: { name: '不是运动', nameEn: 'Not a sport', caption: '做的事情', captionEn: 'Things you do', hint: '坐着也能做', hintEn: 'You can do it sitting', icon: '📖' },
+        inner: { name: '运动', nameEn: 'Sports', speak: '运动', hint: '让身体动起来', hintEn: 'Moves your body', icon: '🏃' },
+        items: [
+            { emoji: '🏃', zh: '跑步', en: 'Running', side: 'inner', why: '跑起来，身体动', whyEn: 'Running moves your body' },
+            { emoji: '🏊', zh: '游泳', en: 'Swimming', side: 'inner', why: '在水里游，身体动', whyEn: 'Swimming moves your body' },
+            { emoji: '⚽', zh: '踢足球', en: 'Soccer', side: 'inner', why: '跑着踢球', whyEn: 'Running and kicking a ball' },
+            { emoji: '⛹️', zh: '篮球', en: 'Basketball', side: 'inner', why: '跑着拍球', whyEn: 'Running and bouncing a ball' },
+            { emoji: '🏈', zh: '美式足球', en: 'Football', side: 'inner', why: '抱着球跑', whyEn: 'Running with the ball' },
+            { emoji: '⚾️', zh: '棒球', en: 'Baseball', side: 'inner', why: '挥棒打球', whyEn: 'Hitting the ball with a bat' },
+            { emoji: '💃', zh: '跳舞', en: 'Dancing', side: 'inner', why: '跟着音乐动', whyEn: 'Moving to music' },
+            { emoji: '🧗', zh: '攀岩', en: 'Climbing', side: 'inner', why: '手脚并用爬上去，像爬大石头', whyEn: 'Climbing up with hands and feet, like big rocks' },
+            { emoji: '📖', zh: '看书', en: 'Reading', side: 'outer', why: '坐着看', whyEn: 'Sitting and reading' },
+            { emoji: '🎨', zh: '画画', en: 'Drawing', side: 'outer', why: '坐着画', whyEn: 'Sitting and drawing' },
+            { emoji: '🎤', zh: '唱歌', en: 'Singing', side: 'outer', why: '用嘴巴唱', whyEn: 'Singing with your voice' },
+            { emoji: '🎹', zh: '弹钢琴', en: 'Piano', side: 'outer', why: '坐着弹', whyEn: 'Sitting and playing' },
+            { emoji: '✏️', zh: '写字', en: 'Writing', side: 'outer', why: '坐着写', whyEn: 'Sitting and writing' },
+            { emoji: '🍜', zh: '吃饭', en: 'Eating', side: 'outer', why: '坐着吃', whyEn: 'Sitting and eating' },
+            { emoji: '😴', zh: '睡觉', en: 'Sleeping', side: 'outer', why: '躺着休息', whyEn: 'Lying down and resting' }
+        ]
+    },
+    {
         id: 'letter-vowel',
         mode: 'nested',
         letter: true,
@@ -442,6 +499,33 @@ window.SORT_SETS = [
         ]
     },
     {
+        id: 'order-growing-up', mode: 'order', cycle: false, linear: true,
+        name: '人的成长', nameEn: 'Growing up',
+        icons: ['👶', '👨‍🦰'],
+        title: '人的成长', titleEn: 'Growing up',
+        prompt: '人是怎么长大的？', promptEn: 'How do people grow?',
+        items: [
+            { emoji: '👶', zh: '宝宝', en: 'Baby', why: '人一开始是宝宝，需要大人抱', whyEn: 'A person starts as a baby and needs help from a grown-up' },
+            { emoji: '🧒', zh: '小孩', en: 'Kid', why: '宝宝长成小孩，会跑会跳，开始上学', whyEn: 'The baby grows into a kid who runs, jumps, and starts school' },
+            { emoji: '👨‍🦰', zh: '大人', en: 'Grown-up', why: '小孩长成大人，能照顾自己', whyEn: 'The kid grows into a grown-up who can do many things' },
+            { emoji: '🧓', zh: '老人', en: 'Old person', why: '大人慢慢变老，头发变白', whyEn: 'The grown-up gets old and their hair turns gray' }
+        ]
+    },
+    {
+        id: 'order-morning', mode: 'order', cycle: false, linear: true,
+        name: '早上做的事', nameEn: 'Morning routine',
+        icons: ['⏰', '🎒'],
+        title: '早上做的事', titleEn: 'Morning routine',
+        prompt: '早上先做什么？', promptEn: 'What comes first in the morning?',
+        items: [
+            { emoji: '⏰', zh: '闹钟', en: 'Alarm', why: '闹钟响了，该起床了', whyEn: 'The alarm rings. It is time to get up' },
+            { emoji: '🛏️', zh: '起床', en: 'Get up', why: '从床上起来，穿好衣服', whyEn: 'Get out of bed and get dressed' },
+            { emoji: '🪥', zh: '刷牙', en: 'Brush teeth', why: '起床后刷牙，牙齿干净', whyEn: 'Brush your teeth after getting up' },
+            { emoji: '🍞', zh: '早饭', en: 'Breakfast', why: '吃完早饭才有力气', whyEn: 'Eat breakfast to have energy' },
+            { emoji: '🎒', zh: '上学', en: 'Go to school', why: '背好书包，去上学', whyEn: 'Take your bag and go to school' }
+        ]
+    },
+    {
         id: 'order-egg-hen', mode: 'order', cycle: true,
         name: '鸡的生命周期', nameEn: 'Chicken life cycle',
         icons: ['🥚', '🐔'],
@@ -462,8 +546,8 @@ window.SORT_SETS = [
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
             { emoji: '🌰', zh: '种子', en: 'Seed', why: '先种下种子', whyEn: 'First, plant the seed' },
-            { emoji: '🌱', zh: '幼苗', en: 'Seedling', why: '种子发芽，长出幼苗', whyEn: 'The seed sprouts into a seedling' },
-            { emoji: '🌳', zh: '大树', en: 'Tree', why: '幼苗长成大树，大树会结种子', whyEn: 'The seedling grows into a tree, and the tree makes seeds' }
+            { emoji: '🌱', zh: '幼苗', en: 'Sprout', why: '种子发芽，长出幼苗', whyEn: 'The seed grows into a sprout' },
+            { emoji: '🌳', zh: '大树', en: 'Tree', why: '幼苗长成大树，大树会结种子', whyEn: 'The sprout grows into a tree, and the tree makes seeds' }
         ]
     },
     {
@@ -475,8 +559,8 @@ window.SORT_SETS = [
         items: [
             { emoji: '⚪️', zh: '卵', en: 'Egg', why: '先是卵', whyEn: 'First comes the egg' },
             { emoji: '🐛', zh: '毛毛虫', en: 'Caterpillar', why: '卵变成毛毛虫', whyEn: 'The egg becomes a caterpillar' },
-            { shape: 'pupa', zh: '蛹', en: 'Pupa', why: '毛毛虫变成蛹', whyEn: 'The caterpillar becomes a pupa' },
-            { emoji: '🦋', zh: '蝴蝶', en: 'Butterfly', why: '蛹变成蝴蝶，蝴蝶会产卵', whyEn: 'The pupa becomes a butterfly, and the butterfly lays eggs' }
+            { shape: 'pupa', zh: '蛹', en: 'Cocoon', why: '毛毛虫变成蛹', whyEn: 'The caterpillar makes a cocoon' },
+            { emoji: '🦋', zh: '蝴蝶', en: 'Butterfly', why: '蛹变成蝴蝶，蝴蝶会产卵', whyEn: 'The cocoon becomes a butterfly, and the butterfly lays eggs' }
         ]
     },
     {
@@ -488,7 +572,7 @@ window.SORT_SETS = [
         items: [
             { emoji: '⚪️', zh: '卵', en: 'Egg', why: '先是卵', whyEn: 'First comes the egg' },
             { shape: 'tadpole', zh: '蝌蚪', en: 'Tadpole', why: '卵孵出小蝌蚪', whyEn: 'The egg hatches into a tadpole' },
-            { shape: 'tadpole-hind', zh: '长出后腿', en: 'Hind legs', why: '蝌蚪长出两条后腿', whyEn: 'The tadpole grows two hind legs' },
+            { shape: 'tadpole-hind', zh: '长出后腿', en: 'Back legs', why: '蝌蚪长出两条后腿', whyEn: 'The tadpole grows two back legs' },
             { shape: 'tadpole-front', zh: '长出前腿', en: 'Front legs', why: '再长出两条前腿', whyEn: 'Then two front legs grow' },
             { emoji: '🐸', zh: '青蛙', en: 'Frog', why: '尾巴消失变青蛙，青蛙产卵', whyEn: 'The tail disappears and it becomes a frog, then the frog lays eggs' }
         ]
@@ -502,8 +586,8 @@ window.SORT_SETS = [
         items: [
             { emoji: '🌸', zh: '春天', en: 'Spring', why: '一年从春天开始', whyEn: 'The year starts with spring' },
             { emoji: '☀️', zh: '夏天', en: 'Summer', why: '夏天在春天后', whyEn: 'Summer comes after spring' },
-            { emoji: '🍂', zh: '秋天', en: 'Autumn', why: '秋天在夏天后', whyEn: 'Autumn comes after summer' },
-            { emoji: '❄️', zh: '冬天', en: 'Winter', why: '冬天在秋天后，接下来又回到春天', whyEn: 'Winter comes after autumn, then spring comes again' }
+            { emoji: '🍂', zh: '秋天', en: 'Fall', why: '秋天在夏天后', whyEn: 'Fall comes after summer' },
+            { emoji: '❄️', zh: '冬天', en: 'Winter', why: '冬天在秋天后，接下来又回到春天', whyEn: 'Winter comes after fall, then spring comes again' }
         ]
     },
     {

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>Sort It - Play & Learn</title>
+<title>Sort It Out - Play & Learn</title>
 <style>
     :root {
         /* Shared tokens (same names as DESIGN.md; this page is self-contained) */
@@ -445,6 +445,9 @@
         pointer-events: none;
         z-index: 0;
     }
+    /* Linear order: one row left to right, no ring */
+    .order-ring.linear { width: min(96vw, 460px); aspect-ratio: auto; }
+    .order-ring.linear::before { display: none; }
     .order-slot {
         position: absolute;
         z-index: 2;
@@ -602,7 +605,7 @@
 <div class="app">
     <header class="topbar">
         <a class="back-btn" id="backBtn" href="../index.html" aria-label="Back to games">‹</a>
-        <h1 id="pageTitle">Sort It</h1>
+        <h1 id="pageTitle">Sort It Out</h1>
         <div class="topbar-actions">
             <button class="settings-btn" id="settingsBtn" hidden aria-label="Settings"><span class="settings-icon">⚙️</span></button>
         </div>
@@ -614,7 +617,7 @@
         <div class="menu-grid" id="menuGrid"></div>
         <h2 class="section-title" id="sectionNested">Yes, no</h2>
         <div class="menu-grid nested-grid" id="nestedGrid"></div>
-        <h2 class="section-title" id="sectionOrder">Line up</h2>
+        <h2 class="section-title" id="sectionOrder">Sequence and cycle</h2>
         <div class="menu-grid order-grid" id="orderGrid"></div>
     </main>
 
@@ -725,9 +728,9 @@
     const UI = {
         en: {
             intro: 'Look, think, and put each one in its place.',
-            homeTitle: 'Sort It',
+            homeTitle: 'Sort It Out',
             backHome: 'Back to games', backCats: 'Back to categories',
-            sectionBinary: 'This, that', sectionNested: 'Yes, no', sectionOrder: 'Line up',
+            sectionBinary: 'This, that', sectionNested: 'Yes, no', sectionOrder: 'Sequence and cycle',
             tryAgain: 'Try again', again: 'Play again', next: 'Next category',
             settings: '⚙️ Settings', settingsAria: 'Settings', close: 'Close',
             langLabel: '🌐 Language', soundLabel: '🔊 Sound', soundOn: '🔊 On', soundOff: '🔇 Off'
@@ -739,6 +742,8 @@
         'bug-insect': ['an insect', 'a bug but not an insect'],
         'animal-bird': ['a bird', 'an animal but not a bird'],
         'food-sweet': ['a sweet food', 'a food but not a sweet food'],
+        'home-toys': ['a toy', 'not a toy'],
+        'activity-sport': ['a sport', 'not a sport'],
         'letter-vowel': ['a vowel', 'a letter but not a vowel'],
         'animal-plant': ['an animal', 'a plant'],
         'vehicle-furniture': ['a vehicle', 'a household item'],
@@ -765,15 +770,15 @@
     function loc(zh, en) { return lang === 'en' ? (en || zh) : zh; }
     // Long English words get soft hyphens on narrow screens; speech still uses the full word
     const SOFT_HYPHEN = {
-        'Ambulance': 'Ambu\u00ADlance', 'Broccoli': 'Brocc\u00ADoli', 'Butterfly': 'Butter\u00ADfly',
+        'Ambulance': 'Ambu\u00ADlance', 'Baseball': 'Base\u00ADball', 'Basketball': 'Basket\u00ADball', 'Broccoli': 'Brocc\u00ADoli', 'Butterfly': 'Butter\u00ADfly',
         'Caterpillar': 'Cater\u00ADpillar', 'Chocolate': 'Choco\u00ADlate', 'Cucumber': 'Cucum\u00ADber',
-        'December': 'De\u00ADcember', 'Earthworm': 'Earth\u00ADworm', 'Eggplant': 'Egg\u00ADplant',
+        'December': 'De\u00ADcember', 'Eggplant': 'Egg\u00ADplant',
         'Elephant': 'Ele\u00ADphant', 'February': 'Febru\u00ADary', 'Helicopter': 'Heli\u00ADcopter',
         'January': 'Janu\u00ADary', 'Mosquito': 'Mos\u00ADquito', 'Motorcycle': 'Motor\u00ADcycle',
         'November': 'No\u00ADvember', 'October': 'Oc\u00ADtober', 'Pineapple': 'Pine\u00ADapple',
         'Wednesday': 'Wednes\u00ADday', 'Thursday': 'Thurs\u00ADday', 'Saturday': 'Satur\u00ADday',
         'September': 'Sep\u00ADtember', 'Tadpole': 'Tad\u00ADpole',
-        'Sandwich': 'Sand\u00ADwich', 'Seedling': 'Seed\u00ADling', 'Strawberry': 'Straw\u00ADberry',
+        'Sandwich': 'Sand\u00ADwich', 'Strawberry': 'Straw\u00ADberry',
         'Sunflower': 'Sun\u00ADflower', 'Toothbrush': 'Tooth\u00ADbrush', 'Watermelon': 'Water\u00ADmelon'
     };
     function displayName(item) {
@@ -985,6 +990,7 @@
             const phrase = (EN_PHRASE[set.id] || ['', ''])[0];
             say('Is it ' + phrase + '?');
         } else if (order) {
+            dom.orderRing.classList.toggle('linear', !set.cycle);
             dom.orderRing.innerHTML = '';
             set.items.forEach((data, i) => {
                 const slot = document.createElement('div');
@@ -994,18 +1000,16 @@
                 dom.orderRing.appendChild(slot);
             });
             roundItems = set.items.map((data, i) => ({ data, idx: i, orderIndex: i, placed: false, el: null }));
-            orderQueue = set.cycle ? shuffle(roundItems.slice(1)) : shuffle(roundItems.slice());
-            if (set.cycle) {
-                const anchor = roundItems[0];
-                const card = createCard(anchor);
-                card.classList.add('placed');
-                const slot = dom.orderRing.children[0];
-                slot.classList.add('filled');
-                slot.appendChild(card);
-                anchor.placed = true;
-                anchor.el = card;
-                placedCount = 1;
-            }
+            orderQueue = shuffle(roundItems.slice(1));
+            const anchor = roundItems[0];
+            const card = createCard(anchor);
+            card.classList.add('placed');
+            const slot = dom.orderRing.children[0];
+            slot.classList.add('filled');
+            slot.appendChild(card);
+            anchor.placed = true;
+            anchor.el = card;
+            placedCount = 1;
             layoutOrderRing();
             fillOrderTray();
             say(loc(set.prompt, set.promptEn));
@@ -1064,6 +1068,32 @@
         const ring = dom.orderRing.getBoundingClientRect();
         const cardW = slots[0].offsetWidth;
         const cardH = slots[0].offsetHeight;
+        if (dom.orderRing.classList.contains('linear')) {
+            const gap = Math.max(8, (ring.width - n * cardW) / (n + 1));
+            dom.orderRing.style.height = (cardH + 34) + 'px';
+            slots.forEach((slot, i) => {
+                slot.style.left = (gap + i * (cardW + gap) + cardW / 2) + 'px';
+                slot.style.top = (cardH / 2) + 'px';
+            });
+            for (let i = 0; i < n - 1; i++) {
+                const arrow = document.createElement('div');
+                arrow.className = 'order-arrow';
+                arrow.style.left = (gap + i * (cardW + gap) + cardW + gap / 2) + 'px';
+                arrow.style.top = (cardH / 2) + 'px';
+                arrow.style.transform = 'translate(-50%, -50%)';
+                dom.orderRing.appendChild(arrow);
+            }
+            slots.forEach((slot, i) => {
+                const num = document.createElement('span');
+                num.className = 'order-num';
+                num.textContent = String(i + 1);
+                num.style.left = (gap + i * (cardW + gap) + cardW / 2) + 'px';
+                num.style.top = (cardH + 18) + 'px';
+                dom.orderRing.appendChild(num);
+            });
+            return;
+        }
+        dom.orderRing.style.height = '';
         const radius = Math.max(84, (Math.min(ring.width, ring.height) - Math.max(cardW, cardH)) / 2 - 4);
         const lineRadius = Math.max(48, radius - 46);
         const numRadius = lineRadius - 10;
