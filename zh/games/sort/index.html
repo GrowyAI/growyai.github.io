@@ -26,8 +26,8 @@
         --r-md: 18px;
         --r-lg: 24px;
         --emoji-sat: .85;
-        --card-w: clamp(43px, 13.5vw, 73px);
-        --card-h: clamp(58px, 18vw, 96px);
+        --card-w: clamp(46px, 14.5vw, 78px);
+        --card-h: clamp(72px, 21vw, 112px);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { height: 100%; }
@@ -82,23 +82,36 @@
         justify-content: center;
     }
     .topbar h1 {
-        font-size: 22px;
+        font-size: clamp(18px, 5.5vw, 24px);
+        line-height: 1.2;
         font-weight: 600;
         text-align: center;
         color: var(--text);
+        overflow-wrap: anywhere;
     }
-    .text-btn {
+    .topbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        justify-self: end;
+    }
+    .sound-btn {
+        width: 32px;
+        height: 32px;
         border: none;
-        background: none;
-        color: var(--muted);
-        font-size: 13px;
-        padding: 6px 2px;
+        border-radius: 50%;
+        background: rgba(70, 84, 92, .10);
+        display: flex;
+        align-items: center;
+        justify-content: center;
         cursor: pointer;
+        font-size: 17px;
+        line-height: 1;
     }
-    .text-btn:active { color: var(--text); }
+    .sound-icon { filter: saturate(var(--emoji-sat)); }
     .intro {
         text-align: center;
-        font-size: 14px;
+        font-size: 16px;
         color: var(--muted);
         line-height: 1.5;
     }
@@ -111,12 +124,12 @@
         .menu-grid { grid-template-columns: repeat(4, 1fr); }
     }
     .menu-btn {
-        min-height: 92px;
+        min-height: 100px;
         border: 2px solid #cbb9df;
         border-radius: var(--r-md);
         background: var(--surface);
         color: var(--theme-ink);
-        font-size: 15px;
+        font-size: clamp(14px, 4.3vw, 17px);
         font-weight: 600;
         cursor: pointer;
         display: flex;
@@ -127,11 +140,22 @@
         transition: transform .15s ease, background .15s ease;
     }
     .menu-btn:active { transform: scale(.97); background: var(--theme-soft); }
+    .menu-label, .box-label, .action-label {
+        max-width: 100%;
+        line-height: 1.25;
+        text-align: center;
+        overflow-wrap: anywhere;
+        text-wrap: balance;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+    }
     .menu-emoji {
         display: flex;
         justify-content: center;
         gap: 10px;
-        font-size: 33px;
+        font-size: 38px;
         line-height: 1;
         filter: saturate(var(--emoji-sat));
     }
@@ -139,9 +163,9 @@
         display: grid;
         grid-template-columns: repeat(6, minmax(0, 1fr));
         justify-items: center;
-        gap: 4px;
-        min-height: 86px;
-        padding: 6px;
+        gap: 3px;
+        min-height: 94px;
+        padding: 4px;
         background: transparent;
         border: none;
         border-radius: 0;
@@ -157,7 +181,7 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 3px;
+        gap: 4px;
         padding: 4px 2px;
         touch-action: none;
         cursor: grab;
@@ -166,12 +190,12 @@
     .card.dragging { z-index: 30; cursor: grabbing; border-color: #c6b2dd; box-shadow: var(--shadow); }
     .card.placed { border-color: #c6b2dd; box-shadow: none; background: var(--surface); cursor: default; }
     .card-emoji {
-        font-size: clamp(28px, 9vw, 44px);
+        font-size: clamp(31px, 10vw, 48px);
         line-height: 1;
         filter: saturate(var(--emoji-sat));
     }
     .card-name {
-        font-size: clamp(11px, 3.3vw, 13px);
+        font-size: clamp(12px, 3.6vw, 14px);
         line-height: 1.15;
         color: var(--muted);
         max-width: 100%;
@@ -185,7 +209,7 @@
         gap: 10px;
     }
     .sort-box {
-        min-height: clamp(170px, 32vh, 240px);
+        min-height: clamp(190px, 35vh, 270px);
         border-radius: var(--r-lg);
         padding: 12px 10px;
         border: 2px solid;
@@ -196,9 +220,9 @@
     .sort-box.left { background: var(--left-bg); border-color: var(--left-line); color: var(--left-ink); }
     .sort-box.right { background: var(--right-bg); border-color: var(--right-line); color: var(--right-ink); }
     .box-head { text-align: center; }
-    .box-name { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 16px; font-weight: 600; }
-    .box-emoji { font-size: 18px; line-height: 1; filter: saturate(var(--emoji-sat)); }
-    .box-hint { font-size: 12px; line-height: 1.35; margin-top: 3px; opacity: .92; }
+    .box-name { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: clamp(16px, 4.8vw, 19px); font-weight: 600; line-height: 1.25; }
+    .box-emoji { font-size: 24px; line-height: 1; filter: saturate(var(--emoji-sat)); }
+    .box-hint { font-size: clamp(12px, 3.6vw, 14px); line-height: 1.35; margin-top: 3px; opacity: .92; overflow-wrap: anywhere; }
     .box-items {
         flex: 1;
         display: flex;
@@ -221,7 +245,7 @@
         align-items: center;
         justify-content: center;
         text-align: center;
-        font-size: 13px;
+        font-size: 15px;
         color: var(--muted);
         line-height: 1.5;
     }
@@ -245,25 +269,27 @@
     }
     .action-btn {
         min-width: 112px;
-        min-height: 44px;
+        min-height: 48px;
         border: 2px solid var(--theme);
         border-radius: 16px;
         background: var(--surface);
         color: var(--theme-ink);
-        font-size: 14px;
+        font-size: clamp(14px, 4vw, 16px);
         font-weight: 600;
         cursor: pointer;
+        line-height: 1.25;
     }
-    .action-btn.secondary { border-color: #cbb9df; }
     .action-btn:active { transform: scale(.97); }
 </style>
 </head>
 <body>
 <div class="app">
     <header class="topbar">
-        <a class="back-btn" href="../index.html" aria-label="返回游戏大厅">‹</a>
+        <a class="back-btn" id="backBtn" href="../index.html" aria-label="返回游戏大厅">‹</a>
         <h1 id="pageTitle">分一分</h1>
-        <button class="text-btn" id="menuBtn" hidden>返回分类</button>
+        <div class="topbar-actions">
+            <button class="sound-btn" id="soundBtn" hidden aria-label="声音开关"><span class="sound-icon" id="soundIcon">🔊</span></button>
+        </div>
     </header>
 
     <main id="home">
@@ -278,7 +304,7 @@
                 <div class="box-head">
                     <div class="box-name">
                         <span class="box-emoji" id="boxLeftIcon"></span>
-                        <span id="boxLeftName"></span>
+                        <span class="box-label" id="boxLeftName"></span>
                     </div>
                     <div class="box-hint" id="boxLeftHint"></div>
                 </div>
@@ -288,7 +314,7 @@
                 <div class="box-head">
                     <div class="box-name">
                         <span class="box-emoji" id="boxRightIcon"></span>
-                        <span id="boxRightName"></span>
+                        <span class="box-label" id="boxRightName"></span>
                     </div>
                     <div class="box-hint" id="boxRightHint"></div>
                 </div>
@@ -297,8 +323,8 @@
         </div>
         <div class="feedback" id="feedback" aria-live="polite"></div>
         <div class="arena-actions" id="arenaActions" hidden>
-            <button class="action-btn" id="againBtn">再玩一组</button>
-            <button class="action-btn secondary" id="backMenuBtn">返回分类</button>
+            <button class="action-btn" id="againBtn"><span class="action-label">再玩一次</span></button>
+            <button class="action-btn" id="nextBtn"><span class="action-label">下个分类</span></button>
         </div>
     </main>
 </div>
@@ -310,14 +336,15 @@
     const $ = id => document.getElementById(id);
     const dom = {
         home: $('home'), arena: $('arena'), menuGrid: $('menuGrid'),
-        pageTitle: $('pageTitle'), menuBtn: $('menuBtn'),
+        pageTitle: $('pageTitle'), backBtn: $('backBtn'),
         boxLeft: $('boxLeft'), boxRight: $('boxRight'),
         boxLeftName: $('boxLeftName'), boxRightName: $('boxRightName'),
         boxLeftIcon: $('boxLeftIcon'), boxRightIcon: $('boxRightIcon'),
         boxLeftHint: $('boxLeftHint'), boxRightHint: $('boxRightHint'),
         boxLeftItems: $('boxLeftItems'), boxRightItems: $('boxRightItems'),
         tray: $('tray'), feedback: $('feedback'), actions: $('arenaActions'),
-        againBtn: $('againBtn'), backMenuBtn: $('backMenuBtn')
+        againBtn: $('againBtn'), nextBtn: $('nextBtn'),
+        soundBtn: $('soundBtn'), soundIcon: $('soundIcon')
     };
 
     let currentIndex = -1;
@@ -325,6 +352,50 @@
     let placedCount = 0;
     let drag = null;
     let feedbackTimer = null;
+
+    // 语音：检测到中文语音才显示开关并发声；只说三句话
+    const synth = window.speechSynthesis || null;
+    const SOUND_KEY = 'sortSoundOn';
+    let zhVoice = null;
+    let soundOn = true;
+    try { if (localStorage.getItem(SOUND_KEY) === '0') soundOn = false; } catch (err) { /* 忽略 */ }
+
+    function pickZhVoice() {
+        if (!synth || !window.SpeechSynthesisUtterance) return null;
+        const voices = synth.getVoices() || [];
+        return voices.find(v => /^zh/i.test(v.lang || '')) || null;
+    }
+    function syncSoundUI() {
+        zhVoice = pickZhVoice();
+        dom.soundBtn.hidden = !zhVoice;
+        dom.soundIcon.textContent = soundOn ? '🔊' : '🔇';
+        dom.soundBtn.setAttribute('aria-label', soundOn ? '关闭声音' : '打开声音');
+    }
+    function say(text) {
+        if (!soundOn || !synth || !zhVoice) return;
+        const clean = String(text || '')
+            .replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}\u{20E3}]/gu, '')
+            .replace(/\s+/g, ' ')
+            .trim();
+        if (!clean) return;
+        synth.cancel();
+        const u = new SpeechSynthesisUtterance(clean);
+        u.lang = 'zh-CN';
+        u.rate = 0.9;
+        u.pitch = 1.1;
+        u.volume = 0.9;
+        u.voice = zhVoice;
+        synth.speak(u);
+    }
+    syncSoundUI();
+    if (synth) synth.onvoiceschanged = syncSoundUI;
+    dom.soundBtn.addEventListener('click', e => {
+        e.stopPropagation();
+        soundOn = !soundOn;
+        try { localStorage.setItem(SOUND_KEY, soundOn ? '1' : '0'); } catch (err) { /* 忽略 */ }
+        if (!soundOn && synth) synth.cancel();
+        syncSoundUI();
+    });
 
     function hintText(text) {
         return String(text || '')
@@ -361,6 +432,7 @@
             icons.textContent = (set.icons || []).join(' ');
             btn.appendChild(icons);
             const label = document.createElement('span');
+            label.className = 'menu-label';
             label.textContent = set.name;
             btn.appendChild(label);
             btn.addEventListener('click', () => startRound(index));
@@ -375,7 +447,8 @@
         dom.home.hidden = true;
         dom.arena.hidden = false;
         dom.pageTitle.textContent = set.title;
-        dom.menuBtn.hidden = false;
+        dom.backBtn.href = '#home';
+        dom.backBtn.setAttribute('aria-label', '返回分类');
         dom.actions.hidden = true;
         clearTimeout(feedbackTimer);
         dom.feedback.textContent = '';
@@ -397,6 +470,7 @@
         const right = sample(set.items.filter(i => i.side === 'right'), 3);
         roundItems = shuffle(left.concat(right)).map((data, idx) => ({ data, idx, placed: false, el: null }));
         roundItems.forEach(item => dom.tray.appendChild(createCard(item)));
+        say(set.left.name + '还是' + set.right.name + '？');
     }
 
     function createCard(item) {
@@ -418,6 +492,7 @@
         try { el.setPointerCapture(e.pointerId); } catch (err) { /* 忽略 */ }
         drag = { el, item, pointerId: e.pointerId, startX: e.clientX, startY: e.clientY };
         el.classList.add('dragging');
+        say(item.data.zh);
     }
 
     function onPointerMove(e) {
@@ -504,6 +579,8 @@
             el.classList.add('placed');
             holder.replaceWith(el);
             dom.feedback.textContent = item.data.emoji + ' ' + item.data.zh + '：' + item.data.why;
+            const set = sets[currentIndex];
+            say(item.data.zh + '是' + (box.dataset.side === 'left' ? set.left.name : set.right.name));
             if (placedCount === roundItems.length) {
                 showCompleteEmoji();
                 dom.actions.hidden = false;
@@ -530,7 +607,8 @@
         dom.arena.hidden = true;
         dom.home.hidden = false;
         dom.pageTitle.textContent = '分一分';
-        dom.menuBtn.hidden = true;
+        dom.backBtn.href = '../index.html';
+        dom.backBtn.setAttribute('aria-label', '返回游戏大厅');
         dom.actions.hidden = true;
         dom.feedback.textContent = '';
     }
@@ -538,8 +616,10 @@
     window.addEventListener('pointermove', onPointerMove, { passive: false });
     window.addEventListener('pointerup', onPointerUp);
     window.addEventListener('pointercancel', onPointerCancel);
-    dom.menuBtn.addEventListener('click', goHome);
-    dom.backMenuBtn.addEventListener('click', goHome);
+    dom.backBtn.addEventListener('click', e => {
+        if (!dom.arena.hidden) { e.preventDefault(); goHome(); }
+    });
+    dom.nextBtn.addEventListener('click', () => startRound((currentIndex + 1) % sets.length));
     dom.againBtn.addEventListener('click', () => startRound(currentIndex));
     renderMenu();
 })();
