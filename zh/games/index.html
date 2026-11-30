@@ -105,21 +105,21 @@
         }
 
         .install-tip {
-            position: fixed;
-            bottom: 24px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: min(320px, calc(100vw - 40px));
-            padding: 10px 14px;
-            border: 1px solid rgba(120, 108, 90, 0.10);
+            position: absolute;
+            top: calc(100% + 8px);
+            right: 0;
+            width: min(260px, 80vw);
+            padding: 12px 14px;
+            border: 1px solid rgba(120, 108, 90, 0.14);
             border-radius: 12px;
             background: #fff;
-            box-shadow: 0 6px 20px rgba(120, 108, 90, 0.10);
-            font-size: 13px;
-            line-height: 1.5;
-            color: var(--text-muted);
-            text-align: center;
-            z-index: 10;
+            box-shadow: 0 10px 28px rgba(70, 60, 50, 0.18);
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.55;
+            color: var(--text);
+            text-align: left;
+            z-index: 20;
         }
 
         header {
@@ -478,7 +478,7 @@
                 tip.textContent = text;
                 tip.hidden = false;
                 clearTimeout(showTip.timer);
-                showTip.timer = setTimeout(() => { tip.hidden = true; }, 4500);
+                showTip.timer = setTimeout(() => { tip.hidden = true; }, 6000);
             }
 
             function hideTip() {
@@ -533,9 +533,9 @@
                 const ua = navigator.userAgent;
                 const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
                 if (isIOS) {
-                    showTip('在 Safari 中点底部「分享」→「添加到主屏幕」');
+                    showTip('在 Safari 中点底部「分享 / Share」→「添加到主屏幕 / Add to Home Screen」');
                 } else {
-                    showTip('在浏览器菜单中选「安装应用 / 添加到主屏幕」');
+                    showTip('在浏览器菜单中选「安装应用 / Install app」或「添加到主屏幕 / Add to Home Screen」');
                 }
             });
         })();
