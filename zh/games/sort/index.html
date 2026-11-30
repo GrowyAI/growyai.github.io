@@ -95,7 +95,7 @@
         gap: 8px;
         justify-self: end;
     }
-    .sound-btn {
+    .settings-btn {
         width: 32px;
         height: 32px;
         border: none;
@@ -108,7 +108,7 @@
         font-size: 17px;
         line-height: 1;
     }
-    .sound-icon { filter: saturate(var(--emoji-sat)); }
+    .settings-icon { filter: saturate(var(--emoji-sat)); }
     .intro {
         text-align: center;
         font-size: 16px;
@@ -280,6 +280,70 @@
         line-height: 1.25;
     }
     .action-btn:active { transform: scale(.97); }
+    .settings-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(60, 50, 75, .28);
+    }
+    .settings-panel {
+        width: 90%;
+        max-width: 380px;
+        padding: 20px 18px 24px;
+        border-radius: var(--r-lg);
+        background: var(--surface);
+        box-shadow: 0 12px 40px rgba(70, 55, 95, .18);
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+    .settings-panel-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .settings-panel-title {
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--text);
+    }
+    .settings-panel-close {
+        width: 32px;
+        height: 32px;
+        border: none;
+        border-radius: 50%;
+        background: var(--theme-soft);
+        color: var(--theme-ink);
+        font-size: 15px;
+        cursor: pointer;
+    }
+    .settings-section-label {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--muted);
+        margin-bottom: 8px;
+    }
+    .settings-option-row { display: flex; gap: 10px; }
+    .settings-option-btn {
+        flex: 1;
+        min-height: 40px;
+        border: 2px solid #cbb9df;
+        border-radius: 14px;
+        background: var(--surface);
+        color: var(--theme-ink);
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+    .settings-option-btn.active {
+        border-color: var(--theme);
+        background: var(--theme-soft);
+        color: var(--theme-ink);
+    }
+    .lang-en .card-name { font-size: clamp(10px, 3vw, 12px); }
 </style>
 </head>
 <body>
@@ -288,12 +352,12 @@
         <a class="back-btn" id="backBtn" href="../index.html" aria-label="返回游戏大厅">‹</a>
         <h1 id="pageTitle">分一分</h1>
         <div class="topbar-actions">
-            <button class="sound-btn" id="soundBtn" hidden aria-label="声音开关"><span class="sound-icon" id="soundIcon">🔊</span></button>
+            <button class="settings-btn" id="settingsBtn" hidden aria-label="设置"><span class="settings-icon">⚙️</span></button>
         </div>
     </header>
 
     <main id="home">
-        <p class="intro">看一看，想一想，把它们送进对应的家。</p>
+        <p class="intro" id="intro">看一看，想一想，把它们送进对应的家。</p>
         <div class="menu-grid" id="menuGrid"></div>
     </main>
 
@@ -329,6 +393,29 @@
     </main>
 </div>
 
+<div class="settings-overlay" id="settingsOverlay" hidden>
+    <div class="settings-panel">
+        <div class="settings-panel-header">
+            <span class="settings-panel-title" id="settingsTitle">⚙️ 设置</span>
+            <button class="settings-panel-close" id="settingsClose" aria-label="关闭">✕</button>
+        </div>
+        <div>
+            <div class="settings-section-label" id="langLabel">🌐 语言</div>
+            <div class="settings-option-row">
+                <button class="settings-option-btn" data-lang="zh">中文</button>
+                <button class="settings-option-btn" data-lang="en">English</button>
+            </div>
+        </div>
+        <div id="soundSection" hidden>
+            <div class="settings-section-label" id="soundLabel">🔊 声音</div>
+            <div class="settings-option-row">
+                <button class="settings-option-btn" data-sound="on">🔊 开</button>
+                <button class="settings-option-btn" data-sound="off">🔇 关</button>
+            </div>
+        </div>
+    </div>
+</div>
+
 <script src="data.js"></script>
 <script>
 (function () {
@@ -343,8 +430,10 @@
         boxLeftHint: $('boxLeftHint'), boxRightHint: $('boxRightHint'),
         boxLeftItems: $('boxLeftItems'), boxRightItems: $('boxRightItems'),
         tray: $('tray'), feedback: $('feedback'), actions: $('arenaActions'),
-        againBtn: $('againBtn'), nextBtn: $('nextBtn'),
-        soundBtn: $('soundBtn'), soundIcon: $('soundIcon')
+        againBtn: $('againBtn'), nextBtn: $('nextBtn'), intro: $('intro'),
+        settingsBtn: $('settingsBtn'), settingsOverlay: $('settingsOverlay'),
+        settingsClose: $('settingsClose'), settingsTitle: $('settingsTitle'),
+        langLabel: $('langLabel'), soundLabel: $('soundLabel'), soundSection: $('soundSection')
     };
 
     let currentIndex = -1;
@@ -353,26 +442,77 @@
     let drag = null;
     let feedbackTimer = null;
 
-    // 语音：检测到中文语音才显示开关并发声；只说三句话
-    const synth = window.speechSynthesis || null;
+    // 中英双语：中文用户可做双语教学；以后迁移到 en 副本时把 ALLOW_ZH 设为 false 即隐藏中文
+    const ALLOW_ZH = true;
+    const LANG_KEY = 'sortLang';
     const SOUND_KEY = 'sortSoundOn';
-    let zhVoice = null;
+    const UI = {
+        zh: {
+            intro: '看一看，想一想，把它们送进对应的家。',
+            homeTitle: '分一分',
+            backHome: '返回游戏大厅', backCats: '返回分类',
+            tryAgain: '再试一次', again: '再玩一次', next: '下个分类',
+            settings: '⚙️ 设置', settingsAria: '设置', close: '关闭',
+            langLabel: '🌐 语言', soundLabel: '🔊 声音', soundOn: '🔊 开', soundOff: '🔇 关'
+        },
+        en: {
+            intro: 'Look, think, and put each one in its home.',
+            homeTitle: '分一分',
+            backHome: 'Back to games', backCats: 'Back to categories',
+            tryAgain: 'Try again', again: 'Play again', next: 'Next category',
+            settings: '⚙️ Settings', settingsAria: 'Settings', close: 'Close',
+            langLabel: '🌐 Language', soundLabel: '🔊 Sound', soundOn: '🔊 On', soundOff: '🔇 Off'
+        }
+    };
+    const EN_PHRASE = {
+        living: ['a living thing', 'not alive'],
+        'animal-plant': ['an animal', 'a plant'],
+        'vehicle-furniture': ['a vehicle', 'a household item'],
+        'land-ocean': ['a land animal', 'an ocean animal'],
+        'insect-bug': ['an insect', 'not an insect'],
+        'fruit-vegetable': ['a fruit', 'a vegetable'],
+        'air-land': ['flying', 'a ground vehicle'],
+        'food-clothing': ['food', 'clothing']
+    };
+
+    let lang = 'zh';
+    try { if (localStorage.getItem(LANG_KEY) === 'en') lang = 'en'; } catch (err) { /* 忽略 */ }
+    if (!ALLOW_ZH && lang === 'zh') lang = 'en';
     let soundOn = true;
     try { if (localStorage.getItem(SOUND_KEY) === '0') soundOn = false; } catch (err) { /* 忽略 */ }
 
-    function pickZhVoice() {
+    const synth = window.speechSynthesis || null;
+    let currentVoice = null;
+
+    function loc(zh, en) { return lang === 'en' ? (en || zh) : zh; }
+    function pickVoice() {
         if (!synth || !window.SpeechSynthesisUtterance) return null;
         const voices = synth.getVoices() || [];
-        return voices.find(v => /^zh/i.test(v.lang || '')) || null;
+        const prefix = lang === 'en' ? 'en' : 'zh';
+        return voices.find(v => (v.lang || '').toLowerCase().startsWith(lang === 'en' ? 'en-us' : prefix)) ||
+               voices.find(v => (v.lang || '').toLowerCase().startsWith(prefix)) || null;
     }
     function syncSoundUI() {
-        zhVoice = pickZhVoice();
-        dom.soundBtn.hidden = !zhVoice;
-        dom.soundIcon.textContent = soundOn ? '🔊' : '🔇';
-        dom.soundBtn.setAttribute('aria-label', soundOn ? '关闭声音' : '打开声音');
+        currentVoice = pickVoice();
+        const t = UI[lang];
+        dom.soundSection.hidden = !currentVoice;
+        dom.settingsTitle.textContent = t.settings;
+        dom.langLabel.textContent = t.langLabel;
+        dom.soundLabel.textContent = t.soundLabel;
+        dom.settingsBtn.setAttribute('aria-label', t.settingsAria);
+        dom.settingsClose.setAttribute('aria-label', t.close);
+        document.querySelectorAll('[data-sound]').forEach(b => {
+            const on = b.dataset.sound === 'on';
+            b.textContent = on ? t.soundOn : t.soundOff;
+            b.classList.toggle('active', on === soundOn);
+        });
+        document.querySelectorAll('[data-lang]').forEach(b => {
+            b.classList.toggle('active', b.dataset.lang === lang);
+            b.hidden = b.dataset.lang === 'zh' && !ALLOW_ZH;
+        });
     }
     function say(text) {
-        if (!soundOn || !synth || !zhVoice) return;
+        if (!soundOn || !synth || !currentVoice) return;
         const clean = String(text || '')
             .replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}\u{20E3}]/gu, '')
             .replace(/\s+/g, ' ')
@@ -380,22 +520,58 @@
         if (!clean) return;
         synth.cancel();
         const u = new SpeechSynthesisUtterance(clean);
-        u.lang = 'zh-CN';
+        u.lang = lang === 'en' ? 'en-US' : 'zh-CN';
         u.rate = 0.9;
         u.pitch = 1.1;
         u.volume = 0.9;
-        u.voice = zhVoice;
+        u.voice = currentVoice;
         synth.speak(u);
+    }
+    function applyLanguage() {
+        const t = UI[lang];
+        document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+        document.body.classList.toggle('lang-en', lang === 'en');
+        dom.intro.textContent = t.intro;
+        dom.settingsBtn.hidden = dom.home.hidden;
+        dom.pageTitle.textContent = dom.arena.hidden ? t.homeTitle : loc(sets[currentIndex].title, sets[currentIndex].titleEn);
+        dom.backBtn.setAttribute('aria-label', dom.arena.hidden ? t.backHome : t.backCats);
+        dom.againBtn.querySelector('.action-label').textContent = t.again;
+        dom.nextBtn.querySelector('.action-label').textContent = t.next;
+        if (!dom.home.hidden) renderMenu();
+        if (!dom.arena.hidden && currentIndex >= 0) {
+            const set = sets[currentIndex];
+            dom.boxLeftName.textContent = loc(set.left.name, set.left.nameEn);
+            dom.boxLeftHint.textContent = hintText(loc(set.left.hint, set.left.hintEn));
+            dom.boxRightName.textContent = loc(set.right.name, set.right.nameEn);
+            dom.boxRightHint.textContent = hintText(loc(set.right.hint, set.right.hintEn));
+            roundItems.forEach(item => {
+                const label = item.el && item.el.querySelector('.card-name');
+                if (label) label.textContent = loc(item.data.zh, item.data.en);
+            });
+            dom.feedback.textContent = '';
+        }
+        syncSoundUI();
+    }
+    function setLang(next) {
+        if (next === 'zh' && !ALLOW_ZH) return;
+        if (next === lang) return;
+        lang = next;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (err) { /* 忽略 */ }
+        if (synth) synth.cancel();
+        applyLanguage();
     }
     syncSoundUI();
     if (synth) synth.onvoiceschanged = syncSoundUI;
-    dom.soundBtn.addEventListener('click', e => {
-        e.stopPropagation();
-        soundOn = !soundOn;
+    dom.settingsBtn.addEventListener('click', () => { dom.settingsOverlay.hidden = false; });
+    dom.settingsClose.addEventListener('click', () => { dom.settingsOverlay.hidden = true; });
+    dom.settingsOverlay.addEventListener('click', e => { if (e.target === dom.settingsOverlay) dom.settingsOverlay.hidden = true; });
+    document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    document.querySelectorAll('[data-sound]').forEach(b => b.addEventListener('click', () => {
+        soundOn = b.dataset.sound === 'on';
         try { localStorage.setItem(SOUND_KEY, soundOn ? '1' : '0'); } catch (err) { /* 忽略 */ }
         if (!soundOn && synth) synth.cancel();
         syncSoundUI();
-    });
+    }));
 
     function hintText(text) {
         return String(text || '')
@@ -433,7 +609,7 @@
             btn.appendChild(icons);
             const label = document.createElement('span');
             label.className = 'menu-label';
-            label.textContent = set.name;
+            label.textContent = loc(set.name, set.nameEn);
             btn.appendChild(label);
             btn.addEventListener('click', () => startRound(index));
             dom.menuGrid.appendChild(btn);
@@ -446,18 +622,20 @@
         if (!set) return;
         dom.home.hidden = true;
         dom.arena.hidden = false;
-        dom.pageTitle.textContent = set.title;
+        dom.pageTitle.textContent = loc(set.title, set.titleEn);
         dom.backBtn.href = '#home';
-        dom.backBtn.setAttribute('aria-label', '返回分类');
+        dom.backBtn.setAttribute('aria-label', UI[lang].backCats);
+        dom.settingsBtn.hidden = true;
+        dom.settingsOverlay.hidden = true;
         dom.actions.hidden = true;
         clearTimeout(feedbackTimer);
         dom.feedback.textContent = '';
         dom.boxLeftIcon.textContent = (set.icons && set.icons[0]) || '';
-        dom.boxLeftName.textContent = set.left.name;
-        dom.boxLeftHint.textContent = hintText(set.left.hint);
+        dom.boxLeftName.textContent = loc(set.left.name, set.left.nameEn);
+        dom.boxLeftHint.textContent = hintText(loc(set.left.hint, set.left.hintEn));
         dom.boxRightIcon.textContent = (set.icons && set.icons[1]) || '';
-        dom.boxRightName.textContent = set.right.name;
-        dom.boxRightHint.textContent = hintText(set.right.hint);
+        dom.boxRightName.textContent = loc(set.right.name, set.right.nameEn);
+        dom.boxRightHint.textContent = hintText(loc(set.right.hint, set.right.hintEn));
         dom.boxLeftItems.innerHTML = '';
         dom.boxRightItems.innerHTML = '';
         dom.tray.innerHTML = '';
@@ -470,14 +648,14 @@
         const right = sample(set.items.filter(i => i.side === 'right'), 3);
         roundItems = shuffle(left.concat(right)).map((data, idx) => ({ data, idx, placed: false, el: null }));
         roundItems.forEach(item => dom.tray.appendChild(createCard(item)));
-        say(set.left.name + '还是' + set.right.name + '？');
+        say(lang === 'en' ? set.left.nameEn + ' or ' + set.right.nameEn + '?' : set.left.name + '还是' + set.right.name + '？');
     }
 
     function createCard(item) {
         const el = document.createElement('div');
         el.className = 'card';
         el.dataset.idx = String(item.idx);
-        el.innerHTML = '<span class="card-emoji">' + item.data.emoji + '</span><span class="card-name">' + item.data.zh + '</span>';
+        el.innerHTML = '<span class="card-emoji">' + item.data.emoji + '</span><span class="card-name">' + loc(item.data.zh, item.data.en) + '</span>';
         el.addEventListener('pointerdown', onPointerDown);
         item.el = el;
         return el;
@@ -492,7 +670,7 @@
         try { el.setPointerCapture(e.pointerId); } catch (err) { /* 忽略 */ }
         drag = { el, item, pointerId: e.pointerId, startX: e.clientX, startY: e.clientY };
         el.classList.add('dragging');
-        say(item.data.zh);
+        say(loc(item.data.zh, item.data.en));
     }
 
     function onPointerMove(e) {
@@ -578,9 +756,15 @@
             el.removeAttribute('style');
             el.classList.add('placed');
             holder.replaceWith(el);
-            dom.feedback.textContent = item.data.emoji + ' ' + item.data.zh + '：' + item.data.why;
+            const name = loc(item.data.zh, item.data.en);
+            dom.feedback.textContent = item.data.emoji + ' ' + name + (lang === 'en' ? ': ' : '：') + loc(item.data.why, item.data.whyEn);
             const set = sets[currentIndex];
-            say(item.data.zh + '是' + (box.dataset.side === 'left' ? set.left.name : set.right.name));
+            if (lang === 'en') {
+                const phrase = (EN_PHRASE[set.id] || ['', ''])[box.dataset.side === 'left' ? 0 : 1];
+                say(name + ' is ' + phrase + '.');
+            } else {
+                say(item.data.zh + '是' + (box.dataset.side === 'left' ? set.left.name : set.right.name));
+            }
             if (placedCount === roundItems.length) {
                 showCompleteEmoji();
                 dom.actions.hidden = false;
@@ -595,7 +779,7 @@
             targetBox.classList.add('nudge');
             setTimeout(() => targetBox.classList.remove('nudge'), 230);
         }
-        dom.feedback.textContent = '再试一次';
+        dom.feedback.textContent = UI[lang].tryAgain;
         el.style.transition = 'transform .2s cubic-bezier(.2,.8,.3,1)';
         el.style.transform = '';
         setTimeout(() => { el.style.transition = ''; }, 220);
@@ -606,9 +790,11 @@
         drag = null;
         dom.arena.hidden = true;
         dom.home.hidden = false;
-        dom.pageTitle.textContent = '分一分';
+        dom.pageTitle.textContent = UI[lang].homeTitle;
         dom.backBtn.href = '../index.html';
-        dom.backBtn.setAttribute('aria-label', '返回游戏大厅');
+        dom.backBtn.setAttribute('aria-label', UI[lang].backHome);
+        dom.settingsBtn.hidden = false;
+        dom.settingsOverlay.hidden = true;
         dom.actions.hidden = true;
         dom.feedback.textContent = '';
     }
@@ -621,7 +807,7 @@
     });
     dom.nextBtn.addEventListener('click', () => startRound((currentIndex + 1) % sets.length));
     dom.againBtn.addEventListener('click', () => startRound(currentIndex));
-    renderMenu();
+    applyLanguage();
 })();
 </script>
 </body>
