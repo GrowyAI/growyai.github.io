@@ -140,9 +140,9 @@
         transition: transform .15s ease, background .15s ease;
     }
     .menu-btn:active { transform: scale(.97); background: var(--theme-soft); }
-    .menu-label, .box-label, .action-label {
+    .menu-label, .box-label, .action-label, .card-name {
         max-width: 100%;
-        line-height: 1.25;
+        line-height: 1.2;
         text-align: center;
         overflow-wrap: anywhere;
         text-wrap: balance;
@@ -181,8 +181,8 @@
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 4px;
-        padding: 4px 2px;
+        gap: 1px;
+        padding: 2px;
         touch-action: none;
         cursor: grab;
         position: relative;
@@ -196,12 +196,11 @@
     }
     .card-name {
         font-size: clamp(12px, 3.6vw, 14px);
-        line-height: 1.15;
         color: var(--muted);
-        max-width: 100%;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        white-space: nowrap;
+        overflow-wrap: break-word;
+        word-break: normal;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
     .boxes {
         display: grid;
@@ -220,9 +219,9 @@
     .sort-box.left { background: var(--left-bg); border-color: var(--left-line); color: var(--left-ink); }
     .sort-box.right { background: var(--right-bg); border-color: var(--right-line); color: var(--right-ink); }
     .box-head { text-align: center; }
-    .box-name { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: clamp(16px, 4.8vw, 19px); font-weight: 600; line-height: 1.25; }
+    .box-name { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: clamp(16px, 4.8vw, 19px); font-weight: 600; line-height: 1.2; }
     .box-emoji { font-size: 24px; line-height: 1; filter: saturate(var(--emoji-sat)); }
-    .box-hint { font-size: clamp(12px, 3.6vw, 14px); line-height: 1.35; margin-top: 3px; opacity: .92; overflow-wrap: anywhere; }
+    .box-hint { font-size: clamp(12px, 3.6vw, 14px); line-height: 1.2; margin-top: 3px; opacity: .92; overflow-wrap: anywhere; }
     .box-items {
         flex: 1;
         display: flex;
@@ -247,7 +246,7 @@
         text-align: center;
         font-size: 15px;
         color: var(--muted);
-        line-height: 1.5;
+        line-height: 1.2;
     }
     .complete-emoji {
         display: inline-block;
@@ -343,7 +342,7 @@
         background: var(--theme-soft);
         color: var(--theme-ink);
     }
-    .lang-en .card-name { font-size: clamp(10px, 3vw, 12px); }
+    .lang-en .card-name { font-size: clamp(9px, 2.8vw, 12px); }
 </style>
 </head>
 <body>
@@ -485,6 +484,19 @@
     let currentVoice = null;
 
     function loc(zh, en) { return lang === 'en' ? (en || zh) : zh; }
+    // 窄屏卡片里较长的英文单词用软连字符断行，朗读时仍用原词
+    const SOFT_HYPHEN = {
+        'Ambulance': 'Ambu\u00ADlance', 'Broccoli': 'Brocc\u00ADoli', 'Butterfly': 'Butter\u00ADfly',
+        'Chocolate': 'Choco\u00ADlate', 'Cucumber': 'Cucum\u00ADber', 'Earthworm': 'Earth\u00ADworm',
+        'Eggplant': 'Egg\u00ADplant', 'Elephant': 'Ele\u00ADphant', 'Helicopter': 'Heli\u00ADcopter',
+        'Mosquito': 'Mos\u00ADquito', 'Motorcycle': 'Motor\u00ADcycle', 'Pineapple': 'Pine\u00ADapple',
+        'Sandwich': 'Sand\u00ADwich', 'Seedling': 'Seed\u00ADling', 'Strawberry': 'Straw\u00ADberry',
+        'Sunflower': 'Sun\u00ADflower', 'Toothbrush': 'Tooth\u00ADbrush', 'Watermelon': 'Water\u00ADmelon'
+    };
+    function displayName(item) {
+        const name = loc(item.data.zh, item.data.en);
+        return lang === 'en' && SOFT_HYPHEN[name] ? SOFT_HYPHEN[name] : name;
+    }
     function pickVoice() {
         if (!synth || !window.SpeechSynthesisUtterance) return null;
         const voices = synth.getVoices() || [];
@@ -495,7 +507,7 @@
     function syncSoundUI() {
         currentVoice = pickVoice();
         const t = UI[lang];
-        dom.soundSection.hidden = !currentVoice;
+        dom.soundSection.hidden = !synth || !window.SpeechSynthesisUtterance;
         dom.settingsTitle.textContent = t.settings;
         dom.langLabel.textContent = t.langLabel;
         dom.soundLabel.textContent = t.soundLabel;
@@ -512,7 +524,7 @@
         });
     }
     function say(text) {
-        if (!soundOn || !synth || !currentVoice) return;
+        if (!soundOn || !synth || !window.SpeechSynthesisUtterance) return;
         const clean = String(text || '')
             .replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}\u{20E3}]/gu, '')
             .replace(/\s+/g, ' ')
@@ -524,7 +536,7 @@
         u.rate = 0.9;
         u.pitch = 1.1;
         u.volume = 0.9;
-        u.voice = currentVoice;
+        if (currentVoice) u.voice = currentVoice;
         synth.speak(u);
     }
     function applyLanguage() {
@@ -546,7 +558,7 @@
             dom.boxRightHint.textContent = hintText(loc(set.right.hint, set.right.hintEn));
             roundItems.forEach(item => {
                 const label = item.el && item.el.querySelector('.card-name');
-                if (label) label.textContent = loc(item.data.zh, item.data.en);
+                if (label) label.textContent = displayName(item);
             });
             dom.feedback.textContent = '';
         }
@@ -561,7 +573,14 @@
         applyLanguage();
     }
     syncSoundUI();
-    if (synth) synth.onvoiceschanged = syncSoundUI;
+    if (synth) {
+        synth.onvoiceschanged = syncSoundUI;
+        // 手机上语音列表常在首次触摸后才就绪；首次手势后再查一次，仅用于挑更好的 voice
+        document.addEventListener('pointerdown', () => {
+            syncSoundUI();
+            setTimeout(syncSoundUI, 300);
+        }, { once: true });
+    }
     dom.settingsBtn.addEventListener('click', () => { dom.settingsOverlay.hidden = false; });
     dom.settingsClose.addEventListener('click', () => { dom.settingsOverlay.hidden = true; });
     dom.settingsOverlay.addEventListener('click', e => { if (e.target === dom.settingsOverlay) dom.settingsOverlay.hidden = true; });
@@ -655,7 +674,7 @@
         const el = document.createElement('div');
         el.className = 'card';
         el.dataset.idx = String(item.idx);
-        el.innerHTML = '<span class="card-emoji">' + item.data.emoji + '</span><span class="card-name">' + loc(item.data.zh, item.data.en) + '</span>';
+        el.innerHTML = '<span class="card-emoji">' + item.data.emoji + '</span><span class="card-name">' + displayName(item) + '</span>';
         el.addEventListener('pointerdown', onPointerDown);
         item.el = el;
         return el;

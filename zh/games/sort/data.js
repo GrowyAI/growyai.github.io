@@ -2,8 +2,8 @@
 window.SORT_SETS = [
     {
         id: 'living',
-        name: '有生命和没生命',
-        nameEn: 'Living and Non-living',
+        name: '有生命或没生命',
+        nameEn: 'Living or Non-living',
         icons: ['🐱', '🚗'],
         title: '有生命 vs 没生命',
         titleEn: 'Living vs Non-living',
@@ -32,8 +32,8 @@ window.SORT_SETS = [
     },
     {
         id: 'animal-plant',
-        name: '动物和植物',
-        nameEn: 'Animals and Plants',
+        name: '动物或植物',
+        nameEn: 'Animals or Plants',
         icons: ['🐶', '🌳'],
         title: '动物 vs 植物',
         titleEn: 'Animals vs Plants',
@@ -64,8 +64,8 @@ window.SORT_SETS = [
     },
     {
         id: 'vehicle-furniture',
-        name: '交通工具和家居用品',
-        nameEn: 'Vehicles and Household Items',
+        name: '交通工具或家居用品',
+        nameEn: 'Vehicles or Household Items',
         icons: ['🚗', '🪑'],
         title: '交通工具 vs 家居用品',
         titleEn: 'Vehicles vs Household Items',
@@ -96,8 +96,8 @@ window.SORT_SETS = [
     },
     {
         id: 'land-ocean',
-        name: '陆地和海洋',
-        nameEn: 'Land and Ocean',
+        name: '陆地或海洋',
+        nameEn: 'Land or Ocean',
         icons: ['🐘', '🐟'],
         title: '陆地动物 vs 海洋动物',
         titleEn: 'Land Animals vs Ocean Animals',
@@ -126,8 +126,8 @@ window.SORT_SETS = [
     },
     {
         id: 'insect-bug',
-        name: '昆虫和其他虫',
-        nameEn: 'Insects and Other Bugs',
+        name: '昆虫或其他虫',
+        nameEn: 'Insects or Other Bugs',
         icons: ['🐜', '🕷️'],
         title: '昆虫 vs 其他虫子',
         titleEn: 'Insects vs Other Bugs',
@@ -149,8 +149,8 @@ window.SORT_SETS = [
     },
     {
         id: 'fruit-vegetable',
-        name: '水果和蔬菜',
-        nameEn: 'Fruits and Vegetables',
+        name: '水果或蔬菜',
+        nameEn: 'Fruits or Vegetables',
         icons: ['🍎', '🥕'],
         title: '水果 vs 蔬菜',
         titleEn: 'Fruits vs Vegetables',
@@ -180,8 +180,8 @@ window.SORT_SETS = [
     },
     {
         id: 'air-land',
-        name: '天上和地上',
-        nameEn: 'Flying and Ground',
+        name: '天上或地上',
+        nameEn: 'Flying or Ground',
         icons: ['✈️', '🚗'],
         title: '天上飞的 vs 地上跑的',
         titleEn: 'Flying vs Ground',
@@ -206,8 +206,8 @@ window.SORT_SETS = [
     },
     {
         id: 'food-clothing',
-        name: '食品和衣物',
-        nameEn: 'Food and Clothing',
+        name: '食品或衣物',
+        nameEn: 'Food or Clothing',
         icons: ['🍞', '👕'],
         title: '食品 vs 衣物',
         titleEn: 'Food vs Clothing',
