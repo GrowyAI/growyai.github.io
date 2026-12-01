@@ -523,8 +523,13 @@
         gap: 10px;
     }
     .action-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
         min-width: 112px;
         min-height: 48px;
+        padding: 0 14px;
         border: 2px solid var(--theme);
         border-radius: 16px;
         background: var(--surface);
@@ -534,6 +539,8 @@
         cursor: pointer;
         line-height: 1.25;
     }
+    #nextBtn { background: var(--theme); color: #fff; }
+    .action-icon { font-size: 20px; line-height: 1; font-weight: 400; }
     .action-btn:active { transform: scale(.97); }
     .settings-overlay {
         position: fixed;
@@ -660,8 +667,8 @@
         </div>
         <div class="feedback" id="feedback" aria-live="polite"></div>
         <div class="arena-actions" id="arenaActions" hidden>
-            <button class="action-btn" id="againBtn"><span class="action-label">再玩一次</span></button>
-            <button class="action-btn" id="nextBtn"><span class="action-label">下个分类</span></button>
+            <button class="action-btn" id="againBtn"><span class="action-icon" aria-hidden="true">↻</span><span class="action-label">再来一次</span></button>
+            <button class="action-btn" id="nextBtn"><span class="action-icon" aria-hidden="true">→</span><span class="action-label">下一个</span></button>
         </div>
     </main>
 </div>
@@ -732,7 +739,7 @@
             homeTitle: '分一分',
             backHome: '返回游戏大厅', backCats: '返回分类',
             sectionBinary: '这个，那个', sectionNested: '是，不是', sectionOrder: '排一排',
-            tryAgain: '再试一次', again: '再玩一次', next: '下个分类',
+            tryAgain: '再试一次', again: '再来一次', next: '下一个',
             settings: '⚙️ 设置', settingsAria: '设置', close: '关闭',
             langLabel: '🌐 语言', soundLabel: '🔊 声音', soundOn: '🔊 开', soundOff: '🔇 关'
         },

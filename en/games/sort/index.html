@@ -523,8 +523,13 @@
         gap: 10px;
     }
     .action-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
         min-width: 112px;
         min-height: 48px;
+        padding: 0 14px;
         border: 2px solid var(--theme);
         border-radius: 16px;
         background: var(--surface);
@@ -534,6 +539,8 @@
         cursor: pointer;
         line-height: 1.25;
     }
+    #nextBtn { background: var(--theme); color: #fff; }
+    .action-icon { font-size: 20px; line-height: 1; font-weight: 400; }
     .action-btn:active { transform: scale(.97); }
     .settings-overlay {
         position: fixed;
@@ -660,8 +667,8 @@
         </div>
         <div class="feedback" id="feedback" aria-live="polite"></div>
         <div class="arena-actions" id="arenaActions" hidden>
-            <button class="action-btn" id="againBtn"><span class="action-label">Play again</span></button>
-            <button class="action-btn" id="nextBtn"><span class="action-label">Next category</span></button>
+            <button class="action-btn" id="againBtn"><span class="action-icon" aria-hidden="true">↻</span><span class="action-label">Play again</span></button>
+            <button class="action-btn" id="nextBtn"><span class="action-icon" aria-hidden="true">→</span><span class="action-label">Next</span></button>
         </div>
     </main>
 </div>
@@ -731,7 +738,7 @@
             homeTitle: 'Sort It Out',
             backHome: 'Back to games', backCats: 'Back to categories',
             sectionBinary: 'This, that', sectionNested: 'Yes, no', sectionOrder: 'Sequence and cycle',
-            tryAgain: 'Try again', again: 'Play again', next: 'Next category',
+            tryAgain: 'Try again', again: 'Play again', next: 'Next',
             settings: '⚙️ Settings', settingsAria: 'Settings', close: 'Close',
             langLabel: '🌐 Language', soundLabel: '🔊 Sound', soundOn: '🔊 On', soundOff: '🔇 Off'
         }

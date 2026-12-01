@@ -224,7 +224,8 @@
         const translations = {
             selectMode: { zh: '选择模式', en: 'Select Mode' },
             menu: { zh: '菜单', en: 'Menu' },
-            continueBtn: { zh: '继续', en: 'Continue' }
+            againBtn: { zh: '再来一次', en: 'Play again' },
+            nextBtn: { zh: '下一个', en: 'Next' }
         };
 
         function t(key) {
@@ -1759,7 +1760,7 @@
         const UI = {
             complete: false,
             celebrateScale: 1,
-            continueBtn: null,
+            completeBtns: [],
             continueVisible: false,
             continueTimer: null,
             menuButtons: [],
@@ -1772,6 +1773,7 @@
             reset() {
                 this.complete = false;
                 this.continueVisible = false;
+                this.completeBtns = [];
                 this.levelMenuOpen = false;
                 if (this.continueTimer) { clearTimeout(this.continueTimer); this.continueTimer = null; }
             },
@@ -1852,8 +1854,15 @@
             showComplete(cw, ch) {
                 this.complete = true;
                 this.continueVisible = false;
-                // 底部居中的"继续"按钮，留出安全边距
-                this.continueBtn = { x: cw / 2 - 78, y: ch - 52 - 32, w: 156, h: 52 };
+                // 底部两个按钮：再来一次（白底描边）/ 下一个（绿色实心）
+                const btnH = 52, gap = 10;
+                const btnW = Math.min(140, (cw - 48 - gap) / 2);
+                const totalW = btnW * 2 + gap;
+                const y = ch - btnH - 28;
+                this.completeBtns = [
+                    { key: 'again', x: cw / 2 - totalW / 2, y, w: btnW, h: btnH, label: t('againBtn') },
+                    { key: 'next', x: cw / 2 - totalW / 2 + btnW + gap, y, w: btnW, h: btnH, label: t('nextBtn') }
+                ];
 
                 // 🔊 关卡完成：只有加/减法关卡在这里读一次完整算式；
                 // 数数类关卡（11-20、按束数到100等）在放置过程中已经逐个数过了，这里不重复播报
@@ -1976,31 +1985,94 @@
                 return 'outside';
             },
 
-            // 只保留一个"继续"按钮，去掉庆祝表情、文字和遮罩，避免挡住后面的数字画面
+            // 完成态两个按钮：再来一次（白底描边）/ 下一个（绿色实心）
             // 按钮延迟1秒后才出现（continueVisible 由 showComplete 里的定时器控制）
             drawComplete(ctx, cw, ch) {
-                if (!this.continueVisible) return;
-
-                const b = this.continueBtn;
+                if (!this.continueVisible || !this.completeBtns.length) return;
                 ctx.save();
-                ctx.translate(b.x + b.w / 2, b.y + b.h / 2);
+                ctx.translate(cw / 2, ch - 54);
                 ctx.scale(this.celebrateScale, this.celebrateScale);
-                ctx.fillStyle = PALETTE.ok;
-                roundRect(ctx, -b.w / 2, -b.h / 2, b.w, b.h, 26);
-                ctx.fill();
-                ctx.font = '600 21px ' + UI_FONT;
-                ctx.fillStyle = '#fff';
-                ctx.textAlign = 'center';
-                ctx.textBaseline = 'middle';
-                ctx.fillText(t('continueBtn'), 0, 0);
+                ctx.translate(-cw / 2, -(ch - 54));
+                this.completeBtns.forEach(b => {
+                    const isNext = b.key === 'next';
+                    ctx.save();
+                    ctx.fillStyle = isNext ? PALETTE.ok : '#ffffff';
+                    roundRect(ctx, b.x, b.y, b.w, b.h, 18);
+                    ctx.fill();
+                    if (!isNext) {
+                        ctx.lineWidth = 2;
+                        ctx.strokeStyle = '#b8d2df';
+                        ctx.stroke();
+                    }
+                    const ink = isNext ? '#ffffff' : PALETTE.accentInk;
+                    ctx.font = '600 15px ' + UI_FONT;
+                    ctx.textAlign = 'left';
+                    ctx.textBaseline = 'middle';
+                    const textW = ctx.measureText(b.label).width;
+                    const iconW = 20, iconGap = 8;
+                    const startX = b.x + (b.w - iconW - iconGap - textW) / 2;
+                    const iconCx = startX + iconW / 2;
+                    const cy = b.y + b.h / 2;
+                    if (isNext) this.drawNextIcon(ctx, iconCx, cy, ink);
+                    else this.drawReplayIcon(ctx, iconCx, cy, ink);
+                    ctx.fillStyle = ink;
+                    ctx.fillText(b.label, startX + iconW + iconGap, cy + 1);
+                    ctx.restore();
+                });
                 ctx.restore();
             },
 
-            hitContinue(x, y) {
-                if (!this.continueVisible) return false;
-                const b = this.continueBtn;
-                if (!b) return false;
-                return x > b.x && x < b.x + b.w && y > b.y && y < b.y + b.h;
+            drawReplayIcon(ctx, cx, cy, color) {
+                const r = 8;
+                ctx.save();
+                ctx.strokeStyle = color;
+                ctx.fillStyle = color;
+                ctx.lineWidth = 2.2;
+                ctx.lineCap = 'round';
+                ctx.lineJoin = 'round';
+                const start = -Math.PI * 0.75;
+                const end = Math.PI * 1.05;
+                ctx.beginPath();
+                ctx.arc(cx, cy, r, start, end);
+                ctx.stroke();
+                const ex = cx + r * Math.cos(end);
+                const ey = cy + r * Math.sin(end);
+                ctx.translate(ex, ey);
+                ctx.rotate(end + Math.PI / 2);
+                ctx.beginPath();
+                ctx.moveTo(0, 0);
+                ctx.lineTo(-5.5, -4);
+                ctx.lineTo(-5.5, 4);
+                ctx.closePath();
+                ctx.fill();
+                ctx.restore();
+            },
+
+            drawNextIcon(ctx, cx, cy, color) {
+                ctx.save();
+                ctx.strokeStyle = color;
+                ctx.fillStyle = color;
+                ctx.lineWidth = 2.2;
+                ctx.lineCap = 'round';
+                ctx.lineJoin = 'round';
+                ctx.beginPath();
+                ctx.moveTo(cx - 8, cy);
+                ctx.lineTo(cx + 7, cy);
+                ctx.stroke();
+                ctx.beginPath();
+                ctx.moveTo(cx + 7, cy);
+                ctx.lineTo(cx + 1, cy - 5);
+                ctx.lineTo(cx + 1, cy + 5);
+                ctx.closePath();
+                ctx.fill();
+                ctx.restore();
+            },
+
+            // 返回 'again' / 'next' / null
+            hitComplete(x, y) {
+                if (!this.continueVisible) return null;
+                const b = this.completeBtns.find(btn => x > btn.x && x < btn.x + btn.w && y > btn.y && y < btn.y + btn.h);
+                return b ? b.key : null;
             }
         };
 
@@ -2110,7 +2182,12 @@
                     }
 
                     if (UI.complete) {
-                        if (UI.hitContinue(x, y)) {
+                        const hit = UI.hitComplete(x, y);
+                        if (hit === 'again') {
+                            dragItem = null;
+                            UI.complete = false;
+                            LevelManager.reloadCurrent(cw, ch);
+                        } else if (hit === 'next') {
                             dragItem = null;
                             UI.complete = false;
                             LevelManager.nextLevel(cw, ch);
