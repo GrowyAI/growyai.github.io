@@ -909,6 +909,10 @@ window.SORT_SETS = [
     ],
     "title": "Flying vs Ground",
     "titleEn": "Flying vs Ground",
+    "speakZh": [
+      "is flying",
+      "is a ground vehicle"
+    ],
     "left": {
       "key": "air",
       "name": "Flying",
@@ -1417,6 +1421,10 @@ window.SORT_SETS = [
     ],
     "title": "Natural vs Made",
     "titleEn": "Natural vs Made",
+    "speakZh": [
+      "is natural",
+      "is made by people"
+    ],
     "left": {
       "key": "natural",
       "name": "Natural",
@@ -1516,6 +1524,10 @@ window.SORT_SETS = [
     ],
     "title": "Day vs Night",
     "titleEn": "Day vs Night",
+    "speakZh": [
+      "is in the day",
+      "is at night"
+    ],
     "left": {
       "key": "day",
       "name": "Day",
@@ -1647,6 +1659,10 @@ window.SORT_SETS = [
     ],
     "title": "Domestic vs Wild",
     "titleEn": "Domestic vs Wild",
+    "speakZh": [
+      "is domestic",
+      "is wild"
+    ],
     "left": {
       "key": "domestic",
       "name": "Domestic",
@@ -2664,17 +2680,17 @@ window.SORT_SETS = [
       },
       {
         "emoji": "🐣",
-        "zh": "Hatching",
-        "en": "Hatching",
-        "why": "The egg starts to hatch",
-        "whyEn": "The egg starts to hatch"
+        "zh": "Hatched",
+        "en": "Hatched",
+        "why": "The chick has hatched",
+        "whyEn": "The chick has hatched"
       },
       {
         "emoji": "🐤",
         "zh": "Chick",
         "en": "Chick",
-        "why": "The chick comes out of the shell",
-        "whyEn": "The chick comes out of the shell"
+        "why": "The chick grows bigger",
+        "whyEn": "The chick grows bigger"
       },
       {
         "emoji": "🐔",

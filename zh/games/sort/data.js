@@ -163,6 +163,7 @@ window.SORT_SETS = [
         icons: ['✈️', '🚗'],
         title: '天上飞的 vs 地上跑的',
         titleEn: 'Flying vs Ground',
+        speakZh: ['是天上飞的', '是地上跑的'],
         left:  { key: 'air',  name: '天上飞的', nameEn: 'Flying', hint: '在天上飞', hintEn: 'Flies in the sky' },
         right: { key: 'land', name: '地上跑的', nameEn: 'Ground',  hint: '有轮子 · 在地上跑', hintEn: 'Has wheels · runs on the ground' },
         items: [
@@ -261,6 +262,7 @@ window.SORT_SETS = [
         icons: ['🌳', '🏠'],
         title: '天然 vs 人造',
         titleEn: 'Natural vs Made',
+        speakZh: ['是天然的', '是人造的'],
         left:  { key: 'natural', name: '天然', nameEn: 'Natural', hint: '大自然里来的', hintEn: 'From nature' },
         right: { key: 'made',    name: '人造', nameEn: 'Made by people', hint: '人做出来的', hintEn: 'Made by people' },
         items: [
@@ -282,6 +284,7 @@ window.SORT_SETS = [
         icons: ['☀️', '🌙'],
         title: '白天 vs 晚上',
         titleEn: 'Day vs Night',
+        speakZh: ['是白天的', '是晚上的'],
         left:  { key: 'day',   name: '白天', nameEn: 'Day',   hint: '太阳出来的时候', hintEn: 'When the sun is out' },
         right: { key: 'night', name: '晚上', nameEn: 'Night', hint: '月亮星星出来的时候', hintEn: 'When the moon and stars are out' },
         items: [
@@ -307,6 +310,7 @@ window.SORT_SETS = [
         icons: ['🐮', '🦁'],
         title: '家养 vs 野生',
         titleEn: 'Domestic vs Wild',
+        speakZh: ['是家养的', '是野生的'],
         left:  { key: 'domestic', name: '家养', nameEn: 'Domestic', hint: '人养的', hintEn: 'Raised by people' },
         right: { key: 'wild',     name: '野生', nameEn: 'Wild',     hint: '自己住在大自然里', hintEn: 'Live in nature' },
         items: [
@@ -533,8 +537,8 @@ window.SORT_SETS = [
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
             { emoji: '🥚', zh: '鸡蛋', en: 'Egg', why: '先有鸡蛋', whyEn: 'The egg comes first' },
-            { emoji: '🐣', zh: '孵化', en: 'Hatching', why: '鸡蛋开始孵化', whyEn: 'The egg starts to hatch' },
-            { emoji: '🐤', zh: '小鸡', en: 'Chick', why: '小鸡破壳而出', whyEn: 'The chick comes out of the shell' },
+            { emoji: '🐣', zh: '孵化了', en: 'Hatched', why: '小鸡孵化了', whyEn: 'The chick has hatched' },
+            { emoji: '🐤', zh: '小鸡', en: 'Chick', why: '小鸡慢慢长大', whyEn: 'The chick grows bigger' },
             { emoji: '🐔', zh: '母鸡', en: 'Hen', why: '小鸡长成母鸡，母鸡会生鸡蛋', whyEn: 'The chick grows into a hen, and the hen lays eggs' }
         ]
     },

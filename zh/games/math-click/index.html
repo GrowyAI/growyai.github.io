@@ -320,6 +320,27 @@
                 }
             },
 
+            // 找规律：水果名从左到右连读，最后问「下一个是什么？」
+            patternFruitName(type) {
+                const def = Config.itemTypes[type];
+                return def ? (isEnglish ? def.nameEn : def.name) : '';
+            },
+
+            speakPatternIntro(level) {
+                const names = level.patternPrefix.split('').map(l => this.patternFruitName(level.patternTypes[l])).filter(Boolean);
+                if (!names.length) return;
+                if (isEnglish) this.speak(names.join(', ') + '. What comes next?', 'en');
+                else this.speak(names.join('，') + '。下一个是什么？', 'zh');
+            },
+
+            // 拖对了：读刚放进去的水果名；还有空位才继续追问
+            speakPatternPlacement(type, hasMore) {
+                const name = this.patternFruitName(type);
+                if (!name) return;
+                if (isEnglish) this.speak(name + (hasMore ? '. What comes next?' : '.'), 'en');
+                else this.speak(name + (hasMore ? '。下一个是什么？' : '。'), 'zh');
+            },
+
             toggle() {
                 this.enabled = !this.enabled;
                 if (!this.enabled && window.speechSynthesis) {
@@ -509,14 +530,14 @@
 
             // 🍎🍌🍓🍊🍇🍉🍑🍒 —— 丰富食物类型
             itemTypes: {
-                apple: { emoji: '🍎', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍎', 0, r * 0.08); ctx.restore(); } },
-                banana: { emoji: '🍌', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍌', 0, r * 0.08); ctx.restore(); } },
-                strawberry: { emoji: '🍓', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍓', 0, r * 0.08); ctx.restore(); } },
-                orange: { emoji: '🍊', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍊', 0, r * 0.08); ctx.restore(); } },
-                grape: { emoji: '🍇', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍇', 0, r * 0.08); ctx.restore(); } },
-                watermelon: { emoji: '🍉', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍉', 0, r * 0.08); ctx.restore(); } },
-                peach: { emoji: '🍑', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍑', 0, r * 0.08); ctx.restore(); } },
-                cherry: { emoji: '🍒', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍒', 0, r * 0.08); ctx.restore(); } }
+                apple: { name: '苹果', nameEn: 'Apple', emoji: '🍎', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍎', 0, r * 0.08); ctx.restore(); } },
+                banana: { name: '香蕉', nameEn: 'Banana', emoji: '🍌', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍌', 0, r * 0.08); ctx.restore(); } },
+                strawberry: { name: '草莓', nameEn: 'Strawberry', emoji: '🍓', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍓', 0, r * 0.08); ctx.restore(); } },
+                orange: { name: '橘子', nameEn: 'Orange', emoji: '🍊', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍊', 0, r * 0.08); ctx.restore(); } },
+                grape: { name: '葡萄', nameEn: 'Grapes', emoji: '🍇', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍇', 0, r * 0.08); ctx.restore(); } },
+                watermelon: { name: '西瓜', nameEn: 'Watermelon', emoji: '🍉', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍉', 0, r * 0.08); ctx.restore(); } },
+                peach: { name: '桃子', nameEn: 'Peach', emoji: '🍑', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍑', 0, r * 0.08); ctx.restore(); } },
+                cherry: { name: '樱桃', nameEn: 'Cherries', emoji: '🍒', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍒', 0, r * 0.08); ctx.restore(); } }
             },
 
             foodTypeKeys: ['apple', 'banana', 'strawberry', 'orange', 'grape', 'watermelon', 'peach', 'cherry'],
@@ -1303,7 +1324,7 @@
         //   - "数数"模式（labelMode === 'count'，比如11数到20、按束数到100）：每放一个/一束都读出当前数到几，念的就是数数过程
         //   - "认识数字"模式（比如认识3，盘子容量=3）：放置过程中不重复读同一个数字，只在盘子被放满的那一刻读一次目标数字
         function speakOnPlace(container) {
-            // 找规律：全程静音（放置、完成都不读）
+            // 找规律另有自己的语音（读水果名 + 追问），不走这里的数字朗读
             if (container.type === 'patternRow') return;
             if (container.type === 'equationRow' || container.type === 'subtractionRow') return;
             if (container.labelMode === 'count') {
@@ -1951,6 +1972,7 @@
                     this.currentFoodType = level.patternTypes[letters[0]];
                     ItemManager.initPattern(level, cw, ch, ContainerManager.scatterTop, choices.map(l => level.patternTypes[l]));
                     UI.reset();
+                    Sound.speakPatternIntro(level);
                     return;
                 }
 
@@ -2461,6 +2483,7 @@
                         if (target && dist(item.x, item.y, c.x + target.x, c.y + target.y) <= Math.max(40, c.cell * 0.95)
                             && ContainerManager.tryPlacePattern(c, item)) {
                             const slot = { x: c.x + target.x, y: c.y + target.y };
+                            Sound.speakPatternPlacement(item.type, c.items.length < c.capacity);
                             ItemManager.moveToBoxSlot(item, c, slot, () => {
                                 if (ContainerManager.isAllComplete()) setTimeout(() => UI.showComplete(cw, ch), 260);
                             });
