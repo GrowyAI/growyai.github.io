@@ -321,6 +321,47 @@
                 }
             },
 
+            // 进入算式时只报题面、不报答案：一加四等于 / four plus one equals
+            speakEquationPrompt(step) {
+                if (!step || (step.containerType !== 'equationRow' && step.containerType !== 'subtractionRow')) return;
+                const isMinus = step.containerType === 'subtractionRow';
+                if (isEnglish) {
+                    const opWord = isMinus ? 'minus' : 'plus';
+                    this.speak(`${numToEn(step.a)} ${opWord} ${numToEn(step.b)} equals`, 'en');
+                } else {
+                    const opZh = isMinus ? '减' : '加';
+                    this.speak(`${numToZh(step.a)}${opZh}${numToZh(step.b)}等于`, 'zh');
+                }
+            },
+
+            // 拖对之后只报答案：五 / five
+            speakEquationAnswer(step) {
+                if (!step || (step.containerType !== 'equationRow' && step.containerType !== 'subtractionRow')) return;
+                const result = step.containerType === 'subtractionRow' ? step.c : step.sum;
+                this.speak(isEnglish ? numToEn(result) : numToZh(result), isEnglish ? 'en' : 'zh');
+            },
+
+            // 找规律：水果名从左到右连读，最后问「下一个是什么？」
+            patternFruitName(type) {
+                const def = Config.itemTypes[type];
+                return def ? (isEnglish ? def.nameEn : def.name) : '';
+            },
+
+            speakPatternIntro(level) {
+                const names = level.patternPrefix.split('').map(l => this.patternFruitName(level.patternTypes[l])).filter(Boolean);
+                if (!names.length) return;
+                if (isEnglish) this.speak(names.join(', ') + '. What comes next?', 'en');
+                else this.speak(names.join('，') + '。下一个是什么？', 'zh');
+            },
+
+            // 拖对了：读刚放进去的水果名；还有空位才继续追问
+            speakPatternPlacement(type, hasMore) {
+                const name = this.patternFruitName(type);
+                if (!name) return;
+                if (isEnglish) this.speak(name + (hasMore ? '. What comes next?' : '.'), 'en');
+                else this.speak(name + (hasMore ? '。下一个是什么？' : '。'), 'zh');
+            },
+
             toggle() {
                 this.enabled = !this.enabled;
                 if (!this.enabled && window.speechSynthesis) {
@@ -344,6 +385,21 @@
         }
 
         function dist(x1, y1, x2, y2) { return Math.hypot(x1 - x2, y1 - y2); }
+
+        // 找规律：用前缀推出后面每格该填什么（找最小循环节）
+        function patternAnswers(prefix, blanks) {
+            let period = prefix.length;
+            for (let p = 1; p < prefix.length; p++) {
+                let ok = true;
+                for (let i = p; i < prefix.length; i++) {
+                    if (prefix[i] !== prefix[i - p]) { ok = false; break; }
+                }
+                if (ok) { period = p; break; }
+            }
+            const answers = [];
+            for (let i = 0; i < blanks; i++) answers.push(prefix[(prefix.length + i) % period]);
+            return answers;
+        }
 
         function rand(a, b) { return a + Math.random() * (b - a); }
 
@@ -434,6 +490,31 @@
             }
         }
 
+        // 找规律颜色题用的圆片：实色 + 一圈略深的同色描边，不靠 emoji
+        function drawColorDisc(ctx, r, fill) {
+            ctx.save();
+            ctx.fillStyle = fill;
+            ctx.beginPath();
+            ctx.arc(0, 0, r, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.lineWidth = 2;
+            ctx.strokeStyle = 'rgba(0,0,0,0.12)';
+            ctx.stroke();
+            ctx.restore();
+        }
+
+        // 统一的单个 item / 整组 item 绘制，真实 items 和上一题的淡色快照共用
+        function drawItem(ctx, item) {
+            if (item.isGroup) {
+                drawAddendGroup(ctx, item);
+            } else if (item.unitCount && item.unitCount > 1) {
+                drawBundleToken(ctx, item);
+            } else {
+                const typeDef = Config.itemTypes[item.type];
+                if (typeDef && typeDef.draw) typeDef.draw(ctx, item.r);
+            }
+        }
+
         // 通用的"目标数字"绘制逻辑：所有 containerType 共用同一套视觉规则
         // （未填满=浅灰色（或自定义 idleColor），填满=放大变彩色并描白边）
         // container.displayValue 优先于 container.value：
@@ -480,10 +561,10 @@
             accentInk: '#3f6b85',
             ok: '#7FBE80',
             radius: 20,
-            // 开局菜单：5 个模式各一种低饱和淡彩，只比画布底色略深
-            menuButtons: ['#e3eff4', '#e8f0e5', '#f5ede3', '#f4e9ec', '#ebe8f2'],
-            menuButtonLines: ['#b8d2df', '#c2d1bd', '#dcc8b5', '#dbc2c9', '#cbc5dc'],
-            menuButtonInk: ['#3f6b85', '#4f7351', '#8a6a4f', '#8a5a68', '#66537f']
+            // 开局菜单：6 个模式各一种低饱和淡彩，只比画布底色略深
+            menuButtons: ['#e3eff4', '#e8f0e5', '#f5ede3', '#f4e9ec', '#ebe8f2', '#e4f0ed'],
+            menuButtonLines: ['#b8d2df', '#c2d1bd', '#dcc8b5', '#dbc2c9', '#cbc5dc', '#bfd9d2'],
+            menuButtonInk: ['#3f6b85', '#4f7351', '#8a6a4f', '#8a5a68', '#66537f', '#3f7368']
         };
         const UI_FONT = '-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
         // 顶部栏「菜单 / 关卡标题+下拉箭头 / 设置」共用同一条垂直中心线；
@@ -495,17 +576,26 @@
 
             // 🍎🍌🍓🍊🍇🍉🍑🍒 —— 丰富食物类型
             itemTypes: {
-                apple: { emoji: '🍎', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍎', 0, r * 0.08); ctx.restore(); } },
-                banana: { emoji: '🍌', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍌', 0, r * 0.08); ctx.restore(); } },
-                strawberry: { emoji: '🍓', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍓', 0, r * 0.08); ctx.restore(); } },
-                orange: { emoji: '🍊', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍊', 0, r * 0.08); ctx.restore(); } },
-                grape: { emoji: '🍇', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍇', 0, r * 0.08); ctx.restore(); } },
-                watermelon: { emoji: '🍉', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍉', 0, r * 0.08); ctx.restore(); } },
-                peach: { emoji: '🍑', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍑', 0, r * 0.08); ctx.restore(); } },
-                cherry: { emoji: '🍒', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍒', 0, r * 0.08); ctx.restore(); } }
+                apple: { name: '苹果', nameEn: 'Apple', emoji: '🍎', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍎', 0, r * 0.08); ctx.restore(); } },
+                banana: { name: '香蕉', nameEn: 'Banana', emoji: '🍌', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍌', 0, r * 0.08); ctx.restore(); } },
+                strawberry: { name: '草莓', nameEn: 'Strawberry', emoji: '🍓', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍓', 0, r * 0.08); ctx.restore(); } },
+                orange: { name: '橘子', nameEn: 'Orange', emoji: '🍊', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍊', 0, r * 0.08); ctx.restore(); } },
+                grape: { name: '葡萄', nameEn: 'Grapes', emoji: '🍇', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍇', 0, r * 0.08); ctx.restore(); } },
+                watermelon: { name: '西瓜', nameEn: 'Watermelon', emoji: '🍉', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍉', 0, r * 0.08); ctx.restore(); } },
+                peach: { name: '桃子', nameEn: 'Peach', emoji: '🍑', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍑', 0, r * 0.08); ctx.restore(); } },
+                cherry: { name: '樱桃', nameEn: 'Cherries', emoji: '🍒', draw(ctx, r) { ctx.save(); ctx.font = `${r*2.15}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('🍒', 0, r * 0.08); ctx.restore(); } },
+
+                // 找规律第一步：纯色圆片，只用红橙黄绿蓝紫
+                colorRed: { name: '红色', nameEn: 'Red', draw(ctx, r) { drawColorDisc(ctx, r, '#ef6b6b'); } },
+                colorOrange: { name: '橙色', nameEn: 'Orange', draw(ctx, r) { drawColorDisc(ctx, r, '#f2a65a'); } },
+                colorYellow: { name: '黄色', nameEn: 'Yellow', draw(ctx, r) { drawColorDisc(ctx, r, '#f2cf63'); } },
+                colorGreen: { name: '绿色', nameEn: 'Green', draw(ctx, r) { drawColorDisc(ctx, r, '#74b87a'); } },
+                colorBlue: { name: '蓝色', nameEn: 'Blue', draw(ctx, r) { drawColorDisc(ctx, r, '#6fa8dc'); } },
+                colorPurple: { name: '紫色', nameEn: 'Purple', draw(ctx, r) { drawColorDisc(ctx, r, '#a58ac1'); } }
             },
 
             foodTypeKeys: ['apple', 'banana', 'strawberry', 'orange', 'grape', 'watermelon', 'peach', 'cherry'],
+            colorTypeKeys: ['colorRed', 'colorOrange', 'colorYellow', 'colorGreen', 'colorBlue', 'colorPurple'],
 
             containerTypes: {
                 // ---- plate：正圆盘子（数字1-10认识数量用）----
@@ -1033,6 +1123,80 @@
 
                         ctx.restore();
                     }
+                },
+
+                // ---- patternRow：找规律的一排格子（已知水果 + 末尾若干空位）----
+                patternRow: {
+                computeDims(cw, count, level) {
+                    const n = level.patternPrefix.length + level.blanks;
+                    const sideMargin = 12, cellGap = 4;
+                    const cell = Math.max(24, Math.min(42, (cw - sideMargin * 2 - (n - 1) * cellGap) / n));
+                    // 预填水果和待拖水果共用同一个半径，视觉大小完全一致
+                    const itemR = Math.max(14, Math.min(20, cell * 0.46));
+                    return {
+                        width: n * cell + (n - 1) * cellGap,
+                        height: cell + 12,
+                        gap: 0,
+                        labelFontSize: 0,
+                        cell, cellGap, itemR, cols: n, rows: 1
+                    };
+                },
+                slotLayout(n, dims) {
+                    const { cell, cellGap } = dims;
+                    const pitch = cell + cellGap;
+                    const totalW = n * cell + (n - 1) * cellGap;
+                    return Array.from({ length: n }, (_, i) => ({
+                        x: -totalW / 2 + cell / 2 + i * pitch,
+                        y: 0
+                    }));
+                },
+                draw(ctx, container) {
+                    const { cell, cellGap } = container;
+                    ctx.save();
+                    ctx.translate(container.x, container.y);
+                    // 整条浅色托盘，和 grid 关卡的外框同一套视觉
+                    const pw = container.width + CARD_PAD * 2, ph = container.height + CARD_PAD * 2;
+                    ctx.fillStyle = 'rgba(0,0,0,0.08)';
+                    roundRect(ctx, -pw / 2, -ph / 2 + ph * 0.05, pw, ph, CARD_RADIUS);
+                    ctx.fill();
+                    const bg = ctx.createLinearGradient(0, -ph / 2, 0, ph / 2);
+                    bg.addColorStop(0, '#ffffff');
+                    bg.addColorStop(1, '#dff0f7');
+                    ctx.fillStyle = bg;
+                    roundRect(ctx, -pw / 2, -ph / 2, pw, ph, CARD_RADIUS);
+                    ctx.fill();
+                    ctx.lineWidth = CARD_BORDER;
+                    ctx.strokeStyle = '#9fc9de';
+                    ctx.stroke();
+
+                    const r = container.itemR;
+                    const prefixLen = container.prefillCount;
+                    container.slots.forEach((s, i) => {
+                        if (i < prefixLen) {
+                            const def = Config.itemTypes[container.patternFruitList[i]];
+                            ctx.save();
+                            ctx.translate(s.x, s.y);
+                            if (def) def.draw(ctx, r);
+                            ctx.restore();
+                        } else {
+                            const filled = i - prefixLen < container.items.length;
+                            const sz = cell;
+                            ctx.fillStyle = filled ? 'rgba(127,190,128,0.16)' : 'rgba(120,140,150,0.16)';
+                            roundRect(ctx, s.x - sz / 2, s.y - sz / 2, sz, sz, 8);
+                            ctx.fill();
+                            if (!filled) {
+                                ctx.fillStyle = 'rgba(107,127,138,0.5)';
+                                ctx.font = `600 ${Math.max(16, Math.round(cell * 0.42))}px ${UI_FONT}`;
+                                ctx.textAlign = 'center';
+                                ctx.textBaseline = 'middle';
+                                ctx.fillText('?', s.x, s.y + 1);
+                            }
+                        }
+                    });
+                    ctx.restore();
+                },
+                drawLabel(ctx, container) { /* 找规律没有数字标签 */ },
+                completeColors: ['#7FBE80']
                 }
             },
 
@@ -1042,7 +1206,8 @@
                 { id: 'seq20', title: '认识 20 以内', titleEn: 'Up to 20' },
                 { id: 'hundred', title: '认识 100 以内', titleEn: 'Up to 100' },
                 { id: 'addition', title: '10以内加法', titleEn: 'Addition to 10' },
-                { id: 'subtraction', title: '10以内减法', titleEn: 'Subtraction to 10' }
+                { id: 'subtraction', title: '10以内减法', titleEn: 'Subtraction to 10' },
+                { id: 'pattern', title: '找规律', titleEn: 'Patterns' }
             ],
 
             levels: [
@@ -1109,50 +1274,151 @@
         };
 
         // ---- 生成"10以内加法"关卡：得数 x 从 2 到 10，
-        //      每个得数按 (x-1)+1、(x-2)+2 ... 1+(x-1) 的顺序练习所有拆法 ----
-        // a = 已经摆好的部分（预填充），b = 需要拖水果进去补上的部分
+        //      按加法交换律把 a+b 与 b+a 配成同一关的两步；a=b 的拆法单独一关 ----
+        // 第一题做完后保留在原地（淡色），第二题紧接在正下方出现。
         (function buildAdditionLevels() {
             let nextId = 900;
+            const makeStep = (sum, a, b) => ({
+                id: nextId++,
+                group: 'addition',
+                title: `${a}+${b}`,
+                titleEn: `${a} + ${b}`,
+                itemType: 'apple',
+                containerType: 'equationRow',
+                interaction: 'drag',
+                sum, a, b,
+                boxNumbers: [b],
+                prefillCount: [a]
+            });
             for (let sum = 2; sum <= 10; sum++) {
-                for (let a = sum - 1; a >= 1; a--) {
+                // 每一对交换律算式独占一屏，最多两题；a=b 的拆法单独一屏
+                for (let a = 1; a <= Math.floor((sum - 1) / 2); a++) {
                     const b = sum - a;
+                    const steps = [makeStep(sum, a, b), makeStep(sum, b, a)];
+                    const first = steps[0];
                     Config.levels.push({
-                        id: nextId++,
+                        id: first.id,
                         group: 'addition',
-                        title: `${a}+${b}`,
-                        titleEn: `${a} + ${b}`,
+                        title: `和为 ${sum}`,
+                        titleEn: `Sum of ${sum}`,
                         itemType: 'apple',
                         containerType: 'equationRow',
                         interaction: 'drag',
-                        sum, a, b,
-                        boxNumbers: [b],
-                        prefillCount: [a]
+                        sum, a: first.a, b: first.b,
+                        boxNumbers: [first.b],
+                        prefillCount: [first.a],
+                        steps
+                    });
+                }
+                if (sum % 2 === 0) {
+                    const steps = [makeStep(sum, sum / 2, sum / 2)];
+                    const first = steps[0];
+                    Config.levels.push({
+                        id: first.id,
+                        group: 'addition',
+                        title: `和为 ${sum}`,
+                        titleEn: `Sum of ${sum}`,
+                        itemType: 'apple',
+                        containerType: 'equationRow',
+                        interaction: 'drag',
+                        sum, a: first.a, b: first.b,
+                        boxNumbers: [first.b],
+                        prefillCount: [first.a],
+                        steps
                     });
                 }
             }
         })();
 
-        // ---- 生成"10以内减法"关卡：被减数 a 从 2 到 10 作为关卡分组，
-        //      每个 a 内按 b 从 1 递增到 a-1 的顺序练习（c = a - b）----
+        // ---- 生成"10以内减法"关卡：被减数 a 从 2 到 10，
+        //      把 a－b＝c 与 a－c＝b 配成同一屏的两步（c = a - b），a 为偶数时 a－a/2 单独一屏 ----
+        // 第一题做完后保留在原地（淡色），第二题紧接在正下方出现。
         (function buildSubtractionLevels() {
             let nextId = 2000;
+            const makeStep = (a, b) => ({
+                id: nextId++,
+                group: 'subtraction',
+                title: `${a}－${b}`,
+                titleEn: `${a} - ${b}`,
+                itemType: 'apple',
+                containerType: 'subtractionRow',
+                interaction: 'drag',
+                a, b, c: a - b,
+                boxNumbers: [b],
+                prefillCount: [a]
+            });
             for (let a = 2; a <= 10; a++) {
-                for (let b = 1; b <= a - 1; b++) {
+                // 每一对互补减法独占一屏，最多两题；b=c 的拆法单独一屏
+                for (let b = 1; b <= Math.floor((a - 1) / 2); b++) {
                     const c = a - b;
+                    const steps = [makeStep(a, b), makeStep(a, c)];
+                    const first = steps[0];
                     Config.levels.push({
-                        id: nextId++,
+                        id: first.id,
                         group: 'subtraction',
-                        title: `${a}－${b}`,
-                        titleEn: `${a} - ${b}`,
+                        title: `从 ${a} 里拿走`,
+                        titleEn: `Take from ${a}`,
                         itemType: 'apple',
                         containerType: 'subtractionRow',
                         interaction: 'drag',
-                        a, b, c,
-                        boxNumbers: [b],
-                        prefillCount: [a]
+                        a, b: first.b, c: first.c,
+                        boxNumbers: [first.b],
+                        prefillCount: [a],
+                        steps
+                    });
+                }
+                if (a % 2 === 0) {
+                    const steps = [makeStep(a, a / 2)];
+                    const first = steps[0];
+                    Config.levels.push({
+                        id: first.id,
+                        group: 'subtraction',
+                        title: `从 ${a} 里拿走`,
+                        titleEn: `Take from ${a}`,
+                        itemType: 'apple',
+                        containerType: 'subtractionRow',
+                        interaction: 'drag',
+                        a, b: first.b, c: first.c,
+                        boxNumbers: [first.b],
+                        prefillCount: [a],
+                        steps
                     });
                 }
             }
+        })();
+
+        // ---- 找规律关卡：同一条规律做两步，第一步纯色圆片，第二步换成水果 ----
+        // 颜色只用红橙黄绿蓝紫；水果仍从 8 种里随机取。
+        (function buildPatternLevels() {
+            const defs = [
+                { prefix: 'ABABA', blanks: 1 },     // 下一个是 B
+                { prefix: 'ABABAB',  blanks: 2 },   // A、B
+                { prefix: 'AABAABA', blanks: 2 },   // A、B
+                { prefix: 'ABBABB',  blanks: 3 },   // A、B、B
+                { prefix: 'ABCABCA', blanks: 2 },   // B、C
+                { prefix: 'ABCABC',  blanks: 3 },   // A、B、C
+                { prefix: 'AABBAAB', blanks: 2 }    // B、A
+            ];
+            defs.forEach((d, i) => {
+                const title = d.prefix + '_'.repeat(d.blanks);
+                const makeStep = (typeSet) => ({
+                    id: 3000 + i * 2 + (typeSet === 'color' ? 0 : 1),
+                    group: 'pattern',
+                    title, titleEn: title,
+                    patternPrefix: d.prefix, blanks: d.blanks,
+                    typeSet,
+                    containerType: 'patternRow',
+                    interaction: 'pattern'
+                });
+                Config.levels.push({
+                    id: 3000 + i * 2, group: 'pattern',
+                    title, titleEn: title,
+                    patternPrefix: d.prefix, blanks: d.blanks,
+                    containerType: 'patternRow',
+                    interaction: 'pattern',
+                    steps: [makeStep('color'), makeStep('fruit')]
+                });
+            });
         })();
 
         /* =========================================================
@@ -1189,6 +1455,8 @@
         //   - "数数"模式（labelMode === 'count'，比如11数到20、按束数到100）：每放一个/一束都读出当前数到几，念的就是数数过程
         //   - "认识数字"模式（比如认识3，盘子容量=3）：放置过程中不重复读同一个数字，只在盘子被放满的那一刻读一次目标数字
         function speakOnPlace(container) {
+            // 找规律另有自己的语音（读水果名 + 追问），不走这里的数字朗读
+            if (container.type === 'patternRow') return;
             if (container.type === 'equationRow' || container.type === 'subtractionRow') return;
             if (container.labelMode === 'count') {
                 Sound.speakNumber(container.displayValue);
@@ -1205,6 +1473,39 @@
         const ContainerManager = {
             containers: [],
             scatterTop: 0,
+
+            // 找规律关卡只有一个容器：一排格子，前 prefixLen 个是已知水果，后面是空位
+            initPattern(level, cw, topOffset) {
+                this.containers = [];
+                const typeDef = Config.containerTypes.patternRow;
+                const dims = typeDef.computeDims(cw, 1, level);
+                // 预填、待拖、落位后的水果都读同一个半径
+                Config.itemRadius = dims.itemR;
+                const centerY = topOffset + dims.height / 2;
+                const n = level.patternPrefix.length + level.blanks;
+                const container = {
+                    id: 'p0',
+                    type: 'patternRow',
+                    value: 0,
+                    capacity: level.blanks,
+                    prefillCount: level.patternPrefix.length,
+                    patternTypes: level.patternTypes,
+                    patternFruitList: level.patternPrefix.split('').map(l => level.patternTypes[l]),
+                    expectedTypes: level.expectedTypes,
+                    items: [],
+                    x: cw / 2, y: centerY,
+                    width: dims.width, height: dims.height,
+                    itemR: dims.itemR,
+                    slots: typeDef.slotLayout(n, dims),
+                    slotOffset: level.patternPrefix.length,
+                    labelY: 0, labelFontSize: 0,
+                    numberScale: 1,
+                    completeColor: null,
+                    ...dims
+                };
+                this.containers.push(container);
+                this.scatterTop = centerY + dims.height / 2 + 34;
+            },
 
             init(level, cw, topOffset, foodType, foodTypeB) {
                 this.containers = [];
@@ -1277,6 +1578,20 @@
 
             findAvailableContainer() {
                 return this.containers.find(c => c.items.length < c.capacity) || null;
+            },
+
+            // 找规律：只有当拖来的水果正好是"下一个空位"期待的那种，才收下；否则弹回
+            tryPlacePattern(container, item) {
+                if (container.items.length >= container.capacity) return false;
+                const index = container.items.length;
+                if (item.type !== container.expectedTypes[index]) return false;
+                container.items.push(item);
+                item.boxed = true;
+                if (container.items.length >= container.capacity) {
+                    container.completeColor = '#7FBE80';
+                    Animation.pulse(container, 'numberScale', 1, 1.12, 260);
+                }
+                return true;
             },
 
             tryPlace(container, item) {
@@ -1391,6 +1706,42 @@
             spawnedTotal: 0,
             batchSize: 20,
             bundleSize: 1,
+
+            // 找规律：待拖水果散落在下方随机位置（数量少，一次性摆好，不走批次生成）
+            initPattern(level, cw, ch, scatterTop, types) {
+                this.items = [];
+                this.moveLock = false;
+                this.cw = cw; this.ch = ch; this.scatterTop = scatterTop;
+                this.bundleSize = 1;
+                this.totalNeeded = types.length;
+                this.spawnedTotal = types.length;
+                // 和预填水果同尺寸，不再单独放大
+                const r = Config.itemRadius || 20;
+
+                const margin = r + 14;
+                const areaTop = scatterTop + margin;
+                const areaBottom = ch - margin;
+                types.forEach((type, i) => {
+                    // 拒绝采样：和已有水果留出至少 2.5r 的间距，散落但不重叠
+                    let x = cw / 2, y = (areaTop + areaBottom) / 2;
+                    for (let attempt = 0; attempt < 80; attempt++) {
+                        x = rand(margin, cw - margin);
+                        y = rand(areaTop, areaBottom);
+                        const ok = this.items.every(it => dist(x, y, it.x, it.y) >= r * 2.5);
+                        if (ok) break;
+                    }
+                    this.items.push({
+                        id: 'p' + i,
+                        type,
+                        r,
+                        x, y,
+                        homeX: x, homeY: y,
+                        boxed: false,
+                        dragging: false,
+                        scale: 1
+                    });
+                });
+            },
 
             init(level, cw, ch, scatterTop, foodType) {
                 this.items = [];
@@ -1648,6 +1999,58 @@
             groupLevels: [],
             indexInGroup: 0,
             currentFoodType: 'apple',
+            stepIndex: 0,
+            ghost: null,
+            stepPending: false,
+            stepReadyAt: 0,
+
+            clearPendingStep() {
+                this.stepPending = false;
+                this.stepReadyAt = 0;
+            },
+
+            // 在 Game.loop 里按时间戳检查，不依赖 setTimeout（无头页/后台页会被节流）
+            tickPendingStep(cw, ch) {
+                if (!this.stepPending || Date.now() < this.stepReadyAt) return;
+                this.stepPending = false;
+                this.stepReadyAt = 0;
+                this.stepIndex++;
+                this.loadCurrent(cw, ch, true);
+            },
+
+            stepLevels() {
+                const level = this.currentLevel();
+                return (level && level.steps) ? level.steps : [level];
+            },
+            activeStepLevel() {
+                const steps = this.stepLevels();
+                return steps[this.stepIndex] || steps[0];
+            },
+
+            // 把刚做完的那一题收成淡色快照：位置不变，水果和数字都保留
+            captureGhost() {
+                this.ghost = {
+                    containers: ContainerManager.containers.map(c => Object.assign({}, c, {
+                        slots: c.slots.map(s => Object.assign({}, s)),
+                        items: c.items.map(i => Object.assign({}, i))
+                    })),
+                    // 只保留已经落位的那题，干扰项不留在淡色快照里
+                    items: ItemManager.items.filter(i => i.boxed).map(i => Object.assign({}, i))
+                };
+            },
+
+            // 当前题做完：还有下一题就先留住淡色快照约2秒，让答案播完，再加载下一题
+            completeStep(cw, ch) {
+                if (this.stepIndex + 1 < this.stepLevels().length) {
+                    if (this.stepPending) return true;
+                    this.captureGhost();
+                    this.stepPending = true;
+                    this.stepReadyAt = Date.now() + 2000;
+                    return true;
+                }
+                UI.showComplete(cw, ch);
+                return false;
+            },
 
             randomFoodType() {
                 const keys = Config.foodTypeKeys;
@@ -1661,6 +2064,26 @@
                 let b = a;
                 while (b === a) b = keys[Math.floor(Math.random() * keys.length)];
                 return [a, b];
+            },
+
+            // 找规律：给 A/B/C 各随机分配一种不重复的水果
+            randomFoodTypes(n) {
+                const keys = Config.foodTypeKeys.slice();
+                for (let i = keys.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [keys[i], keys[j]] = [keys[j], keys[i]];
+                }
+                return keys.slice(0, n);
+            },
+
+            // 找规律颜色题：从红橙黄绿蓝紫里随机取不重复的几种
+            randomColorTypes(n) {
+                const keys = Config.colorTypeKeys.slice();
+                for (let i = keys.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [keys[i], keys[j]] = [keys[j], keys[i]];
+                }
+                return keys.slice(0, n);
             },
 
             levelsInGroup(groupId) {
@@ -1681,7 +2104,7 @@
                     });
                     return entries;
                 }
-                // "10以内减法"关卡也很多（45关），改成只列 9 个"被减数为X"，点击后跳到 b=1 的第一个拆法
+                // "10以内减法"合并成 25 屏后也只列 9 个"被减数为X"，点击后跳到 b=1 的第一屏
                 if (this.currentGroup === 'subtraction') {
                     const seen = new Set();
                     const entries = [];
@@ -1710,46 +2133,103 @@
 
             // 从菜单进入某个模式，从该组第一关开始
             startGroup(cw, ch, groupId) {
+                this.clearPendingStep();
                 this.currentGroup = groupId;
                 this.groupLevels = this.levelsInGroup(groupId);
                 this.indexInGroup = 0;
                 this.loadCurrent(cw, ch);
             },
 
-            loadCurrent(cw, ch) {
+            loadCurrent(cw, ch, keepGhost) {
                 const level = this.groupLevels[this.indexInGroup];
-                const topOffset = ch * 0.05 + 30;
+                if (!keepGhost) {
+                    this.ghost = null;
+                    this.stepIndex = 0;
+                }
+                const step = this.activeStepLevel() || level;
+                // 顶栏下方留出一个水果图标左右的呼吸空间，加减法不再贴着顶栏
+                const firstTop = ch * 0.05 + 50;
 
-                if (level.interaction === 'drag' && level.containerType === 'subtractionRow') {
+                if (step.interaction === 'pattern') {
+                    // 找规律单独往下放，别贴着屏幕顶端；第二步紧接在第一步下方
+                    const firstPatternTop = Math.max(110, ch * 0.18 + 24);
+                    const patternTop = this.stepIndex === 0 ? firstPatternTop : firstPatternTop + 150;
+                    const letters = [...new Set(step.patternPrefix.split(''))];
+                    const types = step.typeSet === 'color'
+                        ? this.randomColorTypes(letters.length)
+                        : this.randomFoodTypes(letters.length);
+                    step.patternTypes = {};
+                    letters.forEach((letter, i) => { step.patternTypes[letter] = types[i]; });
+                    const answers = patternAnswers(step.patternPrefix, step.blanks);
+                    step.expectedTypes = answers.map(a => step.patternTypes[a]);
+
+                    ContainerManager.initPattern(step, cw, patternTop);
+                    // 待拖的圆片/水果 = 答案（打乱）+ 一个不在答案里的干扰项
+                    const choices = answers.slice();
+                    const decoyLetter = letters.find(l => !answers.includes(l));
+                    if (decoyLetter) choices.push(decoyLetter);
+                    for (let i = choices.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [choices[i], choices[j]] = [choices[j], choices[i]];
+                    }
+                    this.currentFoodType = step.patternTypes[letters[0]];
+                    ItemManager.initPattern(step, cw, ch, ContainerManager.scatterTop, choices.map(l => step.patternTypes[l]));
+                    UI.reset();
+                    Sound.speakPatternIntro(step);
+                    return;
+                }
+
+                // 加减法第二步：沿用第一题的横向位置，直接落在它正下方
+                let topOffset = firstTop;
+                if (this.stepIndex > 0 && step.containerType === 'equationRow') {
+                    const firstDims = Config.containerTypes.equationRow.computeDims(cw, 1, this.stepLevels()[0]);
+                    topOffset = firstTop + firstDims.height + firstDims.labelFontSize + 76;
+                } else if (this.stepIndex > 0 && step.containerType === 'subtractionRow') {
+                    const firstDims = Config.containerTypes.subtractionRow.computeDims(cw, 1, this.stepLevels()[0]);
+                    // 矮屏收紧两题间距，避免第二题的承接格子碰到完成按钮
+                    topOffset = firstTop + firstDims.height + (ch < 640 ? 18 : 44);
+                }
+
+                if (step.interaction === 'drag' && step.containerType === 'subtractionRow') {
                     // 减法：被减去的所有水果都是同一种，只随机挑一种水果类型
                     const food = this.randomFoodType();
                     this.currentFoodType = food;
-                    ContainerManager.init(level, cw, topOffset, food, food);
-                    ItemManager.init(level, cw, ch, ContainerManager.scatterTop, food);
-                } else if (level.interaction === 'drag') {
+                    ContainerManager.init(step, cw, topOffset, food, food);
+                    ItemManager.init(step, cw, ch, ContainerManager.scatterTop, food);
+                } else if (step.interaction === 'drag') {
                     // 加数(a，已摆好)和被拖入的数(b)用两种不同的水果，方便孩子分清"原来有的"和"要加的"
                     const [foodA, foodB] = this.randomFoodTypePair();
                     this.currentFoodType = foodA;
-                    ContainerManager.init(level, cw, topOffset, foodA, foodB);
-                    ItemManager.init(level, cw, ch, ContainerManager.scatterTop, foodB);
+                    ContainerManager.init(step, cw, topOffset, foodA, foodB);
+                    ItemManager.init(step, cw, ch, ContainerManager.scatterTop, foodB);
                 } else {
                     this.currentFoodType = this.randomFoodType();
-                    ContainerManager.init(level, cw, topOffset, this.currentFoodType);
-                    ItemManager.init(level, cw, ch, ContainerManager.scatterTop, this.currentFoodType);
+                    ContainerManager.init(step, cw, topOffset, this.currentFoodType);
+                    ItemManager.init(step, cw, ch, ContainerManager.scatterTop, this.currentFoodType);
                 }
                 UI.reset();
+                Sound.speakEquationPrompt(step);
             },
 
             currentLevel() { return this.groupLevels[this.indexInGroup]; },
-            reloadCurrent(cw, ch) { this.loadCurrent(cw, ch); },
+            reloadCurrent(cw, ch) {
+                this.clearPendingStep();
+                this.ghost = null; this.stepIndex = 0; this.loadCurrent(cw, ch);
+            },
             nextLevel(cw, ch) {
+                this.clearPendingStep();
                 this.indexInGroup = (this.indexInGroup + 1) % this.groupLevels.length;
+                this.ghost = null;
+                this.stepIndex = 0;
                 this.loadCurrent(cw, ch);
             },
             // 家长用的"选关"菜单：直接跳到该组内任意一关
             goToLevel(cw, ch, index) {
                 if (index < 0 || index >= this.groupLevels.length) return;
+                this.clearPendingStep();
                 this.indexInGroup = index;
+                this.ghost = null;
+                this.stepIndex = 0;
                 this.loadCurrent(cw, ch);
             }
         };
@@ -1769,23 +2249,26 @@
             levelMenuItems: [],
             levelMenuBox: null,
             titleArrowBtn: null,
+            patternThumb: null,
 
             reset() {
                 this.complete = false;
                 this.continueVisible = false;
                 this.completeBtns = [];
                 this.levelMenuOpen = false;
+                this.patternThumb = null;
                 if (this.continueTimer) { clearTimeout(this.continueTimer); this.continueTimer = null; }
             },
 
             // ---- 开局的"选择模式"菜单 ----
             layoutMenu(cw, ch) {
                 const btnW = Math.min(240, cw - 70);
-                const btnH = 58;
-                const gap = 16;
                 const groups = Config.groups;
+                // 6 个模式在矮屏上收紧按钮高度和间距，标题始终留在顶栏下方
+                const btnH = Math.max(42, Math.min(58, Math.floor((ch - 150) / groups.length) - 16));
+                const gap = btnH < 54 ? 9 : 16;
                 const totalH = groups.length * btnH + (groups.length - 1) * gap;
-                let y = ch / 2 - totalH / 2;
+                let y = Math.max(82, ch / 2 - totalH / 2);
                 this.menuButtons = groups.map(g => {
                     const btn = { id: g.id, title: groupTitle(g), x: cw / 2 - btnW / 2, y, w: btnW, h: btnH };
                     y += btnH + gap;
@@ -1854,6 +2337,10 @@
             showComplete(cw, ch) {
                 this.complete = true;
                 this.continueVisible = false;
+                // 完成后没用上的干扰项收起来，别在按钮附近露出半截
+                ItemManager.items.forEach(i => { if (!i.boxed) i.hidden = true; });
+                const level = LevelManager.currentLevel();
+                if (level && level.interaction === 'pattern') this.showPatternThumb(cw, ch);
                 // 底部两个按钮：再来一次（白底描边）/ 下一个（绿色实心）
                 const btnH = 52, gap = 10;
                 const btnW = Math.min(140, (cw - 48 - gap) / 2);
@@ -1864,15 +2351,7 @@
                     { key: 'next', x: cw / 2 - totalW / 2 + btnW + gap, y, w: btnW, h: btnH, label: t('nextBtn') }
                 ];
 
-                // 🔊 关卡完成：只有加/减法关卡在这里读一次完整算式；
-                // 数数类关卡（11-20、按束数到100等）在放置过程中已经逐个数过了，这里不重复播报
-                const level = LevelManager.currentLevel();
-                if (level.containerType === 'equationRow') {
-                    Sound.speakFormula(level.a, '+', level.b, level.sum);
-                } else if (level.containerType === 'subtractionRow') {
-                    Sound.speakFormula(level.a, '-', level.b, level.c);
-                }
-
+                // 🔊 加/减法改成进关报题面、放对报答案；数数类关卡本来就是逐个念，这里都不再重复播报
                 // 过2秒再显示按钮，方便先看清后面数一数的画面
                 if (this.continueTimer) clearTimeout(this.continueTimer);
                 this.continueTimer = setTimeout(() => {
@@ -1983,6 +2462,35 @@
                 const box = this.levelMenuBox;
                 if (box && x > box.x && x < box.x + box.w && y > box.y && y < box.y + box.h) return null;
                 return 'outside';
+            },
+
+            // 找规律完成反馈：像「排一排」那样弹一个大拇指，2 秒后淡出，不挡「继续」按钮
+            showPatternThumb(cw, ch) {
+                this.patternThumb = {
+                    startedAt: Date.now(),
+                    x: cw / 2,
+                    y: Math.min(ch - 130, ch * 0.58)
+                };
+            },
+
+            drawPatternThumb(ctx) {
+                const th = this.patternThumb;
+                if (!th) return;
+                const p = Math.min(1, (Date.now() - th.startedAt) / 2000);
+                let scale = 1;
+                if (p < 0.1) scale = 0.5 + 0.62 * (p / 0.1);
+                else if (p < 0.2) scale = 1.12 - 0.12 * ((p - 0.1) / 0.1);
+                const alpha = p < 0.75 ? 1 : 1 - (p - 0.75) / 0.25;
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, alpha);
+                ctx.translate(th.x, th.y);
+                ctx.scale(scale, scale);
+                ctx.font = '80px "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText('👍', 0, 0);
+                ctx.restore();
+                if (p >= 1) this.patternThumb = null;
             },
 
             // 完成态两个按钮：再来一次（白底描边）/ 下一个（绿色实心）
@@ -2103,26 +2611,40 @@
                 UI.drawTitle(ctx, cw);
                 UI.drawBackButton(ctx);
 
+                // 上一题的淡色快照：位置不变，水果和数字都留着，只降到 50% 透明度
+                const ghost = LevelManager.ghost;
+                if (ghost) {
+                    ctx.save();
+                    ctx.globalAlpha = 0.5;
+                    ghost.containers.forEach(c => Config.containerTypes[c.type].draw(ctx, c));
+                    ghost.items.forEach(item => {
+                        ctx.save();
+                        ctx.translate(item.x, item.y);
+                        ctx.scale(item.scale, item.scale);
+                        drawItem(ctx, item);
+                        ctx.restore();
+                    });
+                    ghost.containers.forEach(c => Config.containerTypes[c.type].drawLabel(ctx, c));
+                    ctx.restore();
+                }
+
                 ContainerManager.containers.forEach(c => Config.containerTypes[c.type].draw(ctx, c));
 
                 ItemManager.items.forEach(item => {
+                    if (item.hidden) return;
                     ctx.save();
                     ctx.translate(item.x, item.y);
                     ctx.scale(item.scale, item.scale);
-                    if (item.isGroup) {
-                        drawAddendGroup(ctx, item);
-                    } else if (item.unitCount && item.unitCount > 1) {
-                        drawBundleToken(ctx, item);
-                    } else {
-                        const typeDef = Config.itemTypes[item.type];
-                        if (typeDef && typeDef.draw) typeDef.draw(ctx, item.r);
-                    }
+                    drawItem(ctx, item);
                     ctx.restore();
                 });
 
                 ContainerManager.containers.forEach(c => Config.containerTypes[c.type].drawLabel(ctx, c));
 
-                if (UI.complete) UI.drawComplete(ctx, cw, ch);
+                if (UI.complete) {
+                    UI.drawPatternThumb(ctx);
+                    UI.drawComplete(ctx, cw, ch);
+                }
                 UI.drawLevelMenu(ctx, cw);
             }
         };
@@ -2175,6 +2697,7 @@
 
                     if (UI.hitBack(x, y)) {
                         dragItem = null;
+                        LevelManager.clearPendingStep();
                         Game.mode = 'menu';
                         document.body.classList.remove('in-game');
                         UI.reset();
@@ -2195,10 +2718,13 @@
                         return;
                     }
 
+                    // 等下一题出现的这两秒里不接受新的拖拽，避免把淡色快照当成可操作项
+                    if (LevelManager.stepPending) return;
+
                     const level = LevelManager.currentLevel();
 
-                    // ---- 拖拽交互（目前用于加法/减法关卡）：按下先"拿起"水果，跟随手指移动，松手再判定 ----
-                    if (level && level.interaction === 'drag') {
+                    // ---- 拖拽交互（用于加/减法、找规律关卡）：按下先"拿起"水果，跟随手指移动，松手再判定 ----
+                    if (level && (level.interaction === 'drag' || level.interaction === 'pattern')) {
                         if (dragItem) return;
                         const item = ItemManager.itemAt(x, y);
                         if (!item) return;
@@ -2225,7 +2751,7 @@
                         ItemManager.maybeSpawnNextWave();
                         if (ContainerManager.isAllComplete()) {
                             const sz = getSize();
-                            setTimeout(() => UI.showComplete(sz.cw, sz.ch), 260);
+                            setTimeout(() => LevelManager.completeStep(sz.cw, sz.ch), 260);
                         }
                     };
 
@@ -2251,12 +2777,33 @@
                 };
 
                 const up = (e) => {
-                    if (!dragItem) return;
+                    if (!dragItem || LevelManager.stepPending) return;
                     const item = dragItem;
                     dragItem = null;
                     item.dragging = false;
 
                     const { cw, ch } = getSize();
+
+                    // 找规律：看是否落在"下一个空位"上，且水果种类正确；错了弹回原位
+                    const patternLevel = LevelManager.currentLevel();
+                    if (patternLevel && patternLevel.interaction === 'pattern') {
+                        const c = ContainerManager.containers[0];
+                        // 只认"下一个空位"：拖到更后面的空位也算没放对，弹回原位
+                        const target = c.slots[c.slotOffset + c.items.length];
+                        if (target && dist(item.x, item.y, c.x + target.x, c.y + target.y) <= Math.max(40, c.cell * 0.95)
+                            && ContainerManager.tryPlacePattern(c, item)) {
+                            const slot = { x: c.x + target.x, y: c.y + target.y };
+                            const hasMore = c.items.length < c.capacity;
+                            Sound.speakPatternPlacement(item.type, hasMore);
+                            ItemManager.moveToBoxSlot(item, c, slot, null);
+                            if (!hasMore) LevelManager.completeStep(cw, ch);
+                            return;
+                        }
+                        Animation.add(item, 'x', item.x, item.homeX, 260, null);
+                        Animation.add(item, 'y', item.y, item.homeY, 260, null);
+                        Animation.add(item, 'scale', item.scale, 1, 200, null);
+                        return;
+                    }
 
                     // 松手时判定是否落在目标格子附近（留出比格子本身大一些的容错范围，方便小朋友拖放）
                     const targetContainer = ContainerManager.containers.find(c => c.items.length < c.capacity);
@@ -2276,16 +2823,24 @@
                     }
 
                     if (validDrop) {
+                        const step = LevelManager.activeStepLevel();
+                        const isEquation = step && (step.containerType === 'equationRow' || step.containerType === 'subtractionRow');
                         const onPlaced = () => {
                             ItemManager.maybeSpawnNextWave();
-                            if (ContainerManager.isAllComplete()) {
-                                setTimeout(() => UI.showComplete(cw, ch), 260);
+                            if (!isEquation && ContainerManager.isAllComplete()) {
+                                setTimeout(() => LevelManager.completeStep(cw, ch), 260);
                             }
+                        };
+                        // 算式题不依赖落位动画结束再判完成：无头页/低帧率下动画回调可能被拖很久
+                        const finishEquation = () => {
+                            Sound.speakEquationAnswer(step);
+                            LevelManager.completeStep(cw, ch);
                         };
                         if (item.isGroup) {
                             const result = ContainerManager.tryPlaceGroup(targetContainer, item);
                             if (result) {
                                 ItemManager.moveGroupToSlots(item, targetContainer, result.startIndex, result.subItems, onPlaced);
+                                if (isEquation && ContainerManager.isAllComplete()) finishEquation();
                                 return;
                             }
                         } else {
@@ -2293,6 +2848,7 @@
                             if (placed) {
                                 const slot = ContainerManager.slotPosition(targetContainer, targetContainer.items.length - 1);
                                 ItemManager.moveToBoxSlot(item, targetContainer, slot, onPlaced);
+                                if (isEquation && ContainerManager.isAllComplete()) finishEquation();
                                 return;
                             }
                         }
@@ -2350,6 +2906,7 @@
             loop(time) {
                 const dt = this.lastTime ? Math.min(time - this.lastTime, 50) : 16;
                 this.lastTime = time;
+                LevelManager.tickPendingStep(this.cw, this.ch);
                 Animation.update(dt);
                 Renderer.render(this.cw, this.ch);
                 requestAnimationFrame((t) => this.loop(t));

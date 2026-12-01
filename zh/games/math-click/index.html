@@ -321,15 +321,24 @@
                 }
             },
 
-            // 交换律两题一起收尾：一次读完两道算式，避免后一句 cancel 掉前一句
-            speakFormulaPair(first, second) {
+            // 进入算式时只报题面、不报答案：一加四等于 / four plus one equals
+            speakEquationPrompt(step) {
+                if (!step || (step.containerType !== 'equationRow' && step.containerType !== 'subtractionRow')) return;
+                const isMinus = step.containerType === 'subtractionRow';
                 if (isEnglish) {
-                    this.speak(`${numToEn(first.a)} plus ${numToEn(first.b)} equals ${numToEn(first.sum)}, ` +
-                        `${numToEn(second.a)} plus ${numToEn(second.b)} equals ${numToEn(second.sum)}`, 'en');
+                    const opWord = isMinus ? 'minus' : 'plus';
+                    this.speak(`${numToEn(step.a)} ${opWord} ${numToEn(step.b)} equals`, 'en');
                 } else {
-                    this.speak(`${numToZh(first.a)}加${numToZh(first.b)}等于${numToZh(first.sum)}，` +
-                        `${numToZh(second.a)}加${numToZh(second.b)}等于${numToZh(second.sum)}`, 'zh');
+                    const opZh = isMinus ? '减' : '加';
+                    this.speak(`${numToZh(step.a)}${opZh}${numToZh(step.b)}等于`, 'zh');
                 }
+            },
+
+            // 拖对之后只报答案：五 / five
+            speakEquationAnswer(step) {
+                if (!step || (step.containerType !== 'equationRow' && step.containerType !== 'subtractionRow')) return;
+                const result = step.containerType === 'subtractionRow' ? step.c : step.sum;
+                this.speak(isEnglish ? numToEn(result) : numToZh(result), isEnglish ? 'en' : 'zh');
             },
 
             // 找规律：水果名从左到右连读，最后问「下一个是什么？」
@@ -1321,24 +1330,58 @@
             }
         })();
 
-        // ---- 生成"10以内减法"关卡：被减数 a 从 2 到 10 作为关卡分组，
-        //      每个 a 内按 b 从 1 递增到 a-1 的顺序练习（c = a - b）----
+        // ---- 生成"10以内减法"关卡：被减数 a 从 2 到 10，
+        //      把 a－b＝c 与 a－c＝b 配成同一屏的两步（c = a - b），a 为偶数时 a－a/2 单独一屏 ----
+        // 第一题做完后保留在原地（淡色），第二题紧接在正下方出现。
         (function buildSubtractionLevels() {
             let nextId = 2000;
+            const makeStep = (a, b) => ({
+                id: nextId++,
+                group: 'subtraction',
+                title: `${a}－${b}`,
+                titleEn: `${a} - ${b}`,
+                itemType: 'apple',
+                containerType: 'subtractionRow',
+                interaction: 'drag',
+                a, b, c: a - b,
+                boxNumbers: [b],
+                prefillCount: [a]
+            });
             for (let a = 2; a <= 10; a++) {
-                for (let b = 1; b <= a - 1; b++) {
+                // 每一对互补减法独占一屏，最多两题；b=c 的拆法单独一屏
+                for (let b = 1; b <= Math.floor((a - 1) / 2); b++) {
                     const c = a - b;
+                    const steps = [makeStep(a, b), makeStep(a, c)];
+                    const first = steps[0];
                     Config.levels.push({
-                        id: nextId++,
+                        id: first.id,
                         group: 'subtraction',
-                        title: `${a}－${b}`,
-                        titleEn: `${a} - ${b}`,
+                        title: `从 ${a} 里拿走`,
+                        titleEn: `Take from ${a}`,
                         itemType: 'apple',
                         containerType: 'subtractionRow',
                         interaction: 'drag',
-                        a, b, c,
-                        boxNumbers: [b],
-                        prefillCount: [a]
+                        a, b: first.b, c: first.c,
+                        boxNumbers: [first.b],
+                        prefillCount: [a],
+                        steps
+                    });
+                }
+                if (a % 2 === 0) {
+                    const steps = [makeStep(a, a / 2)];
+                    const first = steps[0];
+                    Config.levels.push({
+                        id: first.id,
+                        group: 'subtraction',
+                        title: `从 ${a} 里拿走`,
+                        titleEn: `Take from ${a}`,
+                        itemType: 'apple',
+                        containerType: 'subtractionRow',
+                        interaction: 'drag',
+                        a, b: first.b, c: first.c,
+                        boxNumbers: [first.b],
+                        prefillCount: [a],
+                        steps
                     });
                 }
             }
@@ -1348,7 +1391,7 @@
         // 颜色只用红橙黄绿蓝紫；水果仍从 8 种里随机取。
         (function buildPatternLevels() {
             const defs = [
-                { prefix: 'ABABABA', blanks: 1 },   // 下一个是 B
+                { prefix: 'ABABA', blanks: 1 },     // 下一个是 B
                 { prefix: 'ABABAB',  blanks: 2 },   // A、B
                 { prefix: 'AABAABA', blanks: 2 },   // A、B
                 { prefix: 'ABBABB',  blanks: 3 },   // A、B、B
@@ -1958,6 +2001,22 @@
             currentFoodType: 'apple',
             stepIndex: 0,
             ghost: null,
+            stepPending: false,
+            stepReadyAt: 0,
+
+            clearPendingStep() {
+                this.stepPending = false;
+                this.stepReadyAt = 0;
+            },
+
+            // 在 Game.loop 里按时间戳检查，不依赖 setTimeout（无头页/后台页会被节流）
+            tickPendingStep(cw, ch) {
+                if (!this.stepPending || Date.now() < this.stepReadyAt) return;
+                this.stepPending = false;
+                this.stepReadyAt = 0;
+                this.stepIndex++;
+                this.loadCurrent(cw, ch, true);
+            },
 
             stepLevels() {
                 const level = this.currentLevel();
@@ -1980,12 +2039,13 @@
                 };
             },
 
-            // 当前题做完：还有下一题就保留快照并加载下一题，否则弹完成按钮
+            // 当前题做完：还有下一题就先留住淡色快照约2秒，让答案播完，再加载下一题
             completeStep(cw, ch) {
                 if (this.stepIndex + 1 < this.stepLevels().length) {
+                    if (this.stepPending) return true;
                     this.captureGhost();
-                    this.stepIndex++;
-                    this.loadCurrent(cw, ch, true);
+                    this.stepPending = true;
+                    this.stepReadyAt = Date.now() + 2000;
                     return true;
                 }
                 UI.showComplete(cw, ch);
@@ -2044,7 +2104,7 @@
                     });
                     return entries;
                 }
-                // "10以内减法"关卡也很多（45关），改成只列 9 个"被减数为X"，点击后跳到 b=1 的第一个拆法
+                // "10以内减法"合并成 25 屏后也只列 9 个"被减数为X"，点击后跳到 b=1 的第一屏
                 if (this.currentGroup === 'subtraction') {
                     const seen = new Set();
                     const entries = [];
@@ -2073,6 +2133,7 @@
 
             // 从菜单进入某个模式，从该组第一关开始
             startGroup(cw, ch, groupId) {
+                this.clearPendingStep();
                 this.currentGroup = groupId;
                 this.groupLevels = this.levelsInGroup(groupId);
                 this.indexInGroup = 0;
@@ -2086,7 +2147,8 @@
                     this.stepIndex = 0;
                 }
                 const step = this.activeStepLevel() || level;
-                const firstTop = ch * 0.05 + 30;
+                // 顶栏下方留出一个水果图标左右的呼吸空间，加减法不再贴着顶栏
+                const firstTop = ch * 0.05 + 50;
 
                 if (step.interaction === 'pattern') {
                     // 找规律单独往下放，别贴着屏幕顶端；第二步紧接在第一步下方
@@ -2117,11 +2179,15 @@
                     return;
                 }
 
-                // 加法第二步：沿用第一题的横向位置，直接落在它正下方
+                // 加减法第二步：沿用第一题的横向位置，直接落在它正下方
                 let topOffset = firstTop;
                 if (this.stepIndex > 0 && step.containerType === 'equationRow') {
                     const firstDims = Config.containerTypes.equationRow.computeDims(cw, 1, this.stepLevels()[0]);
                     topOffset = firstTop + firstDims.height + firstDims.labelFontSize + 76;
+                } else if (this.stepIndex > 0 && step.containerType === 'subtractionRow') {
+                    const firstDims = Config.containerTypes.subtractionRow.computeDims(cw, 1, this.stepLevels()[0]);
+                    // 矮屏收紧两题间距，避免第二题的承接格子碰到完成按钮
+                    topOffset = firstTop + firstDims.height + (ch < 640 ? 18 : 44);
                 }
 
                 if (step.interaction === 'drag' && step.containerType === 'subtractionRow') {
@@ -2142,11 +2208,16 @@
                     ItemManager.init(step, cw, ch, ContainerManager.scatterTop, this.currentFoodType);
                 }
                 UI.reset();
+                Sound.speakEquationPrompt(step);
             },
 
             currentLevel() { return this.groupLevels[this.indexInGroup]; },
-            reloadCurrent(cw, ch) { this.ghost = null; this.stepIndex = 0; this.loadCurrent(cw, ch); },
+            reloadCurrent(cw, ch) {
+                this.clearPendingStep();
+                this.ghost = null; this.stepIndex = 0; this.loadCurrent(cw, ch);
+            },
             nextLevel(cw, ch) {
+                this.clearPendingStep();
                 this.indexInGroup = (this.indexInGroup + 1) % this.groupLevels.length;
                 this.ghost = null;
                 this.stepIndex = 0;
@@ -2155,6 +2226,7 @@
             // 家长用的"选关"菜单：直接跳到该组内任意一关
             goToLevel(cw, ch, index) {
                 if (index < 0 || index >= this.groupLevels.length) return;
+                this.clearPendingStep();
                 this.indexInGroup = index;
                 this.ghost = null;
                 this.stepIndex = 0;
@@ -2279,17 +2351,7 @@
                     { key: 'next', x: cw / 2 - totalW / 2 + btnW + gap, y, w: btnW, h: btnH, label: t('nextBtn') }
                 ];
 
-                // 🔊 关卡完成：只有加/减法关卡在这里读一次完整算式；
-                // 数数类关卡（11-20、按束数到100等）在放置过程中已经逐个数过了，这里不重复播报
-                const steps = LevelManager.stepLevels();
-                if (level && level.containerType === 'equationRow' && steps.length > 1) {
-                    Sound.speakFormulaPair(steps[0], steps[1]);
-                } else if (level && level.containerType === 'equationRow') {
-                    Sound.speakFormula(level.a, '+', level.b, level.sum);
-                } else if (level && level.containerType === 'subtractionRow') {
-                    Sound.speakFormula(level.a, '-', level.b, level.c);
-                }
-
+                // 🔊 加/减法改成进关报题面、放对报答案；数数类关卡本来就是逐个念，这里都不再重复播报
                 // 过2秒再显示按钮，方便先看清后面数一数的画面
                 if (this.continueTimer) clearTimeout(this.continueTimer);
                 this.continueTimer = setTimeout(() => {
@@ -2635,6 +2697,7 @@
 
                     if (UI.hitBack(x, y)) {
                         dragItem = null;
+                        LevelManager.clearPendingStep();
                         Game.mode = 'menu';
                         document.body.classList.remove('in-game');
                         UI.reset();
@@ -2654,6 +2717,9 @@
                         }
                         return;
                     }
+
+                    // 等下一题出现的这两秒里不接受新的拖拽，避免把淡色快照当成可操作项
+                    if (LevelManager.stepPending) return;
 
                     const level = LevelManager.currentLevel();
 
@@ -2711,7 +2777,7 @@
                 };
 
                 const up = (e) => {
-                    if (!dragItem) return;
+                    if (!dragItem || LevelManager.stepPending) return;
                     const item = dragItem;
                     dragItem = null;
                     item.dragging = false;
@@ -2727,10 +2793,10 @@
                         if (target && dist(item.x, item.y, c.x + target.x, c.y + target.y) <= Math.max(40, c.cell * 0.95)
                             && ContainerManager.tryPlacePattern(c, item)) {
                             const slot = { x: c.x + target.x, y: c.y + target.y };
-                            Sound.speakPatternPlacement(item.type, c.items.length < c.capacity);
-                            ItemManager.moveToBoxSlot(item, c, slot, () => {
-                                if (ContainerManager.isAllComplete()) setTimeout(() => LevelManager.completeStep(cw, ch), 260);
-                            });
+                            const hasMore = c.items.length < c.capacity;
+                            Sound.speakPatternPlacement(item.type, hasMore);
+                            ItemManager.moveToBoxSlot(item, c, slot, null);
+                            if (!hasMore) LevelManager.completeStep(cw, ch);
                             return;
                         }
                         Animation.add(item, 'x', item.x, item.homeX, 260, null);
@@ -2757,16 +2823,24 @@
                     }
 
                     if (validDrop) {
+                        const step = LevelManager.activeStepLevel();
+                        const isEquation = step && (step.containerType === 'equationRow' || step.containerType === 'subtractionRow');
                         const onPlaced = () => {
                             ItemManager.maybeSpawnNextWave();
-                            if (ContainerManager.isAllComplete()) {
+                            if (!isEquation && ContainerManager.isAllComplete()) {
                                 setTimeout(() => LevelManager.completeStep(cw, ch), 260);
                             }
+                        };
+                        // 算式题不依赖落位动画结束再判完成：无头页/低帧率下动画回调可能被拖很久
+                        const finishEquation = () => {
+                            Sound.speakEquationAnswer(step);
+                            LevelManager.completeStep(cw, ch);
                         };
                         if (item.isGroup) {
                             const result = ContainerManager.tryPlaceGroup(targetContainer, item);
                             if (result) {
                                 ItemManager.moveGroupToSlots(item, targetContainer, result.startIndex, result.subItems, onPlaced);
+                                if (isEquation && ContainerManager.isAllComplete()) finishEquation();
                                 return;
                             }
                         } else {
@@ -2774,6 +2848,7 @@
                             if (placed) {
                                 const slot = ContainerManager.slotPosition(targetContainer, targetContainer.items.length - 1);
                                 ItemManager.moveToBoxSlot(item, targetContainer, slot, onPlaced);
+                                if (isEquation && ContainerManager.isAllComplete()) finishEquation();
                                 return;
                             }
                         }
@@ -2831,6 +2906,7 @@
             loop(time) {
                 const dt = this.lastTime ? Math.min(time - this.lastTime, 50) : 16;
                 this.lastTime = time;
+                LevelManager.tickPendingStep(this.cw, this.ch);
                 Animation.update(dt);
                 Renderer.render(this.cw, this.ch);
                 requestAnimationFrame((t) => this.loop(t));
