@@ -1,6 +1,6 @@
 # 古诗文朗读识字 · MVP 需求文档
 
-> 项目目录：`zh/chinese culture/poetry-recite/`
+> 项目目录：`zh/chinese-culture/poetry-recite/`
 > 状态：**MVP 已实现**（2026-12-01），入口 `index.html`，数据 `data/poems.json`
 > 建立于 2026-12-01
 
