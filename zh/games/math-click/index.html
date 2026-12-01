@@ -1053,16 +1053,16 @@
                 patternRow: {
                 computeDims(cw, count, level) {
                     const n = level.patternPrefix.length + level.blanks;
-                    const sideMargin = 16, minCell = 26, maxCell = 46;
-                    const pitch = (cw - sideMargin * 2 - (n - 1) * 5) / n;
-                    const cell = Math.max(minCell, Math.min(maxCell, pitch));
-                    const cellGap = Math.max(3, Math.round(cell * 0.12));
+                    const sideMargin = 12, cellGap = 4;
+                    const cell = Math.max(24, Math.min(42, (cw - sideMargin * 2 - (n - 1) * cellGap) / n));
+                    // 预填水果和待拖水果共用同一个半径，视觉大小完全一致
+                    const itemR = Math.max(14, Math.min(20, cell * 0.46));
                     return {
                         width: n * cell + (n - 1) * cellGap,
                         height: cell + 12,
                         gap: 0,
                         labelFontSize: 0,
-                        cell, cellGap, cols: n, rows: 1
+                        cell, cellGap, itemR, cols: n, rows: 1
                     };
                 },
                 slotLayout(n, dims) {
@@ -1093,7 +1093,7 @@
                     ctx.strokeStyle = '#9fc9de';
                     ctx.stroke();
 
-                    const r = Math.max(13, Math.min(20, cell * 0.42));
+                    const r = container.itemR;
                     const prefixLen = container.prefillCount;
                     container.slots.forEach((s, i) => {
                         if (i < prefixLen) {
@@ -1104,7 +1104,7 @@
                             ctx.restore();
                         } else {
                             const filled = i - prefixLen < container.items.length;
-                            const sz = cell * 0.8;
+                            const sz = cell;
                             ctx.fillStyle = filled ? 'rgba(127,190,128,0.16)' : 'rgba(120,140,150,0.16)';
                             roundRect(ctx, s.x - sz / 2, s.y - sz / 2, sz, sz, 8);
                             ctx.fill();
@@ -1260,8 +1260,8 @@
             defs.forEach((d, i) => {
                 Config.levels.push({
                     id: 3000 + i, group: 'pattern',
-                    title: d.prefix + '?'.repeat(d.blanks),
-                    titleEn: d.prefix + '?'.repeat(d.blanks),
+                    title: d.prefix + '_'.repeat(d.blanks),
+                    titleEn: d.prefix + '_'.repeat(d.blanks),
                     patternPrefix: d.prefix, blanks: d.blanks,
                     containerType: 'patternRow',
                     interaction: 'pattern'
@@ -1327,6 +1327,8 @@
                 this.containers = [];
                 const typeDef = Config.containerTypes.patternRow;
                 const dims = typeDef.computeDims(cw, 1, level);
+                // 预填、待拖、落位后的水果都读同一个半径
+                Config.itemRadius = dims.itemR;
                 const centerY = topOffset + dims.height / 2;
                 const n = level.patternPrefix.length + level.blanks;
                 const container = {
@@ -1341,7 +1343,7 @@
                     items: [],
                     x: cw / 2, y: centerY,
                     width: dims.width, height: dims.height,
-                    itemR: Math.max(13, Math.min(20, dims.cell * 0.42)),
+                    itemR: dims.itemR,
                     slots: typeDef.slotLayout(n, dims),
                     slotOffset: level.patternPrefix.length,
                     labelY: 0, labelFontSize: 0,
@@ -1561,8 +1563,8 @@
                 this.bundleSize = 1;
                 this.totalNeeded = types.length;
                 this.spawnedTotal = types.length;
-                const r = Math.max(17, Math.min(21, cw * 0.052));
-                Config.itemRadius = r;
+                // 和预填水果同尺寸，不再单独放大
+                const r = Config.itemRadius || 20;
 
                 const margin = r + 14;
                 const areaTop = scatterTop + margin;
@@ -1928,6 +1930,8 @@
                 const topOffset = ch * 0.05 + 30;
 
                 if (level.interaction === 'pattern') {
+                    // 找规律单独往下放，别贴着屏幕顶端
+                    const patternTop = Math.max(110, ch * 0.18 + 24);
                     const letters = [...new Set(level.patternPrefix.split(''))];
                     const fruits = this.randomFoodTypes(letters.length);
                     level.patternTypes = {};
@@ -1935,7 +1939,7 @@
                     const answers = patternAnswers(level.patternPrefix, level.blanks);
                     level.expectedTypes = answers.map(a => level.patternTypes[a]);
 
-                    ContainerManager.initPattern(level, cw, topOffset);
+                    ContainerManager.initPattern(level, cw, patternTop);
                     // 待拖的水果 = 答案（打乱）+ 一个不在答案里的干扰项
                     const choices = answers.slice();
                     const decoyLetter = letters.find(l => !answers.includes(l));
@@ -1999,11 +2003,13 @@
             levelMenuItems: [],
             levelMenuBox: null,
             titleArrowBtn: null,
+            patternThumb: null,
 
             reset() {
                 this.complete = false;
                 this.continueVisible = false;
                 this.levelMenuOpen = false;
+                this.patternThumb = null;
                 if (this.continueTimer) { clearTimeout(this.continueTimer); this.continueTimer = null; }
             },
 
@@ -2084,13 +2090,14 @@
             showComplete(cw, ch) {
                 this.complete = true;
                 this.continueVisible = false;
+                const level = LevelManager.currentLevel();
+                if (level && level.interaction === 'pattern') this.showPatternThumb(cw, ch);
                 // 底部居中的"继续"按钮，留出安全边距
                 this.continueBtn = { x: cw / 2 - 78, y: ch - 52 - 32, w: 156, h: 52 };
 
                 // 🔊 关卡完成：只有加/减法关卡在这里读一次完整算式；
                 // 数数类关卡（11-20、按束数到100等）在放置过程中已经逐个数过了，这里不重复播报
-                const level = LevelManager.currentLevel();
-                if (level.containerType === 'equationRow') {
+                if (level && level.containerType === 'equationRow') {
                     Sound.speakFormula(level.a, '+', level.b, level.sum);
                 } else if (level.containerType === 'subtractionRow') {
                     Sound.speakFormula(level.a, '-', level.b, level.c);
@@ -2208,7 +2215,36 @@
                 return 'outside';
             },
 
-            // 只保留一个"继续"按钮，去掉庆祝表情、文字和遮罩，避免挡住后面的数字画面
+            // 找规律完成反馈：像「排一排」那样弹一个大拇指，2 秒后淡出，不挡「继续」按钮
+            showPatternThumb(cw, ch) {
+                this.patternThumb = {
+                    startedAt: Date.now(),
+                    x: cw / 2,
+                    y: Math.min(ch - 130, ch * 0.58)
+                };
+            },
+
+            drawPatternThumb(ctx) {
+                const th = this.patternThumb;
+                if (!th) return;
+                const p = Math.min(1, (Date.now() - th.startedAt) / 2000);
+                let scale = 1;
+                if (p < 0.1) scale = 0.5 + 0.62 * (p / 0.1);
+                else if (p < 0.2) scale = 1.12 - 0.12 * ((p - 0.1) / 0.1);
+                const alpha = p < 0.75 ? 1 : 1 - (p - 0.75) / 0.25;
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, alpha);
+                ctx.translate(th.x, th.y);
+                ctx.scale(scale, scale);
+                ctx.font = '80px "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText('👍', 0, 0);
+                ctx.restore();
+                if (p >= 1) this.patternThumb = null;
+            },
+
+            // 只保留一个"继续"按钮；找规律的大拇指单独画在它上面
             // 按钮延迟1秒后才出现（continueVisible 由 showComplete 里的定时器控制）
             drawComplete(ctx, cw, ch) {
                 if (!this.continueVisible) return;
@@ -2282,7 +2318,10 @@
 
                 ContainerManager.containers.forEach(c => Config.containerTypes[c.type].drawLabel(ctx, c));
 
-                if (UI.complete) UI.drawComplete(ctx, cw, ch);
+                if (UI.complete) {
+                    UI.drawPatternThumb(ctx);
+                    UI.drawComplete(ctx, cw, ch);
+                }
                 UI.drawLevelMenu(ctx, cw);
             }
         };
