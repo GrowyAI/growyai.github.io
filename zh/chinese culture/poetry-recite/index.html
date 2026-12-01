@@ -1,0 +1,10802 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>古诗文朗读识字</title>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --ink: #2c2a26;
+  --ink-soft: #6d6860;
+  --line: #e8e2d9;
+  --accent: #9a6b3f;
+  --accent-soft: #f3e7d8;
+  --hl-bg: #ffe2a8;
+  --hl-ink: #6b3f0e;
+  --radius: 12px;
+  --shadow: 0 2px 10px rgba(80, 60, 30, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.app { display: flex; min-height: 100vh; }
+
+/* ---------- 侧栏 ---------- */
+.sidebar {
+  width: 268px;
+  flex: none;
+  background: var(--card);
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+.brand { padding: 20px 20px 12px; border-bottom: 1px solid var(--line); }
+.brand h1 { margin: 0; font-size: 19px; letter-spacing: 1px; }
+.brand p { margin: 4px 0 0; font-size: 12px; color: var(--ink-soft); }
+
+.search-wrap { padding: 12px 16px 8px; }
+.search {
+  width: 100%; padding: 8px 10px; font-size: 14px;
+  border: 1px solid var(--line); border-radius: 8px;
+  background: #fdfcfb; color: var(--ink); outline: none;
+}
+.search:focus { border-color: var(--accent); }
+
+.stages {
+  display: flex; flex-wrap: wrap; gap: 5px;
+  padding: 4px 16px 10px; border-bottom: 1px solid var(--line);
+}
+.stage-btn {
+  padding: 4px 9px; font-size: 12px; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 20px;
+  background: #fff; color: var(--ink-soft);
+}
+.stage-btn:hover { border-color: var(--accent); color: var(--accent); }
+.stage-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.poem-list { flex: 1; overflow-y: auto; padding: 8px 0 20px; }
+.poem-item {
+  padding: 9px 18px; cursor: pointer; border-left: 3px solid transparent;
+  display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
+}
+.poem-item:hover { background: #faf6f0; }
+.poem-item.active { background: var(--accent-soft); border-left-color: var(--accent); }
+.poem-item .t { font-size: 14px; }
+.poem-item .a { font-size: 11px; color: var(--ink-soft); white-space: nowrap; }
+.list-empty { padding: 20px; color: var(--ink-soft); font-size: 13px; }
+
+/* ---------- 主区 ---------- */
+.main { flex: 1; min-width: 0; padding: 32px 40px 60px; overflow-y: auto; }
+.wrap { max-width: 860px; margin: 0 auto; }
+
+.poem-head { margin-bottom: 22px; }
+.poem-head h2 { margin: 0; font-size: 30px; font-weight: 600; letter-spacing: 2px; }
+.poem-meta { margin-top: 8px; color: var(--ink-soft); font-size: 14px; display: flex; gap: 12px; align-items: center; }
+.badge { padding: 2px 9px; border-radius: 20px; background: var(--accent-soft); color: var(--accent); font-size: 12px; }
+
+.toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  padding: 12px 14px; background: var(--card);
+  border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); margin-bottom: 20px;
+}
+.btn {
+  padding: 7px 14px; font-size: 14px; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 8px;
+  background: #fff; color: var(--ink);
+}
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn.on { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+.toolbar .sep { width: 1px; height: 22px; background: var(--line); margin: 0 4px; }
+.toolbar label { font-size: 13px; color: var(--ink-soft); }
+.toolbar select {
+  padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px;
+  background: #fff; color: var(--ink); font-size: 13px;
+}
+
+.progress-row { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; font-size: 12px; color: var(--ink-soft); }
+.bar { flex: 1; height: 5px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .15s linear; }
+
+.poem-text {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 30px 34px;
+}
+.line {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  margin: 0 0 14px; padding: 6px 8px; border-radius: 8px;
+  line-height: 2.5; cursor: pointer; transition: background .15s;
+}
+.line:hover { background: #fbf8f3; }
+.line.current { background: #fdf6e9; }
+.line.played { opacity: .62; }
+.ch {
+  position: relative; display: inline-block;
+  font-size: 26px; letter-spacing: 2px; padding: 0 1px;
+  transition: transform .1s, color .1s;
+}
+.ch.punct { color: var(--ink-soft); font-size: 22px; }
+.ch.active {
+  background: var(--hl-bg); color: var(--hl-ink);
+  border-radius: 5px; transform: scale(1.12);
+  box-shadow: 0 0 0 2px var(--hl-bg);
+}
+.py {
+  position: absolute; left: 50%; top: -0.95em; transform: translateX(-50%);
+  font-size: 12px; color: var(--accent); white-space: nowrap;
+  letter-spacing: 0; display: none; font-family: Arial, sans-serif;
+}
+.show-pinyin .py { display: block; }
+.show-pinyin .line { line-height: 3.1; }
+
+.note-pop {
+  position: fixed; z-index: 20; max-width: 260px;
+  background: #fff; border: 1px solid var(--accent);
+  border-radius: 8px; box-shadow: 0 6px 20px rgba(60,40,20,.15);
+  padding: 10px 12px; font-size: 14px; display: none;
+}
+.note-pop b { color: var(--accent); }
+.note-pop .close { float: right; cursor: pointer; color: var(--ink-soft); margin-left: 10px; }
+
+.empty-main { color: var(--ink-soft); text-align: center; margin-top: 120px; font-size: 16px; }
+.hint { font-size: 12px; color: var(--ink-soft); margin-top: 16px; }
+
+@media (max-width: 820px) {
+  .app { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; position: static; border-right: 0; border-bottom: 1px solid var(--line); }
+  .poem-list { max-height: 180px; }
+  .main { padding: 20px 16px 40px; }
+  .ch { font-size: 22px; }
+}
+
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <h1>古诗文跟读</h1>
+      <p>边听边看 · 逐字高亮识字</p>
+    </div>
+    <div class="search-wrap">
+      <input id="search" class="search" type="search" placeholder="搜索篇目或作者">
+    </div>
+    <div id="stages" class="stages"></div>
+    <div id="list" class="poem-list"></div>
+  </aside>
+
+  <main class="main">
+    <div class="wrap">
+      
+      <div id="content">
+        <div class="poem-head">
+          <h2 id="title"></h2>
+          <div class="poem-meta">
+            <span id="author"></span>
+            <span id="stage" class="badge"></span>
+            <span id="source"></span>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <button id="play" class="btn primary">▶ 播放</button>
+          <button id="stop" class="btn">■ 停止</button>
+          <div class="sep"></div>
+          <button id="loop" class="btn">↻ 单句循环</button>
+          <button id="pinyin" class="btn">拼 拼音</button>
+          <label for="rate">语速</label>
+          <select id="rate">
+            <option value="0.7">慢</option>
+            <option value="1" selected>正常</option>
+            <option value="1.3">快</option>
+          </select>
+        </div>
+
+        <div class="progress-row">
+          <span id="progress">1 / 1 句</span>
+          <div class="bar"><i id="bar"></i></div>
+        </div>
+
+        <div id="text" class="poem-text"></div>
+        <p class="hint" id="hint"></p>
+        <p class="hint">提示：点句子可从该句开始读；点单个字看释义；空格键播放/暂停。多音字按现行教材规范注音。</p>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div id="notepop" class="note-pop"></div>
+
+<script>
+window.POEMS = [
+ {
+  "id": "g1上_0",
+  "title": "江南",
+  "dynasty": "两汉",
+  "author": "汉乐府",
+  "stage": "一年级上",
+  "grade": 1,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_ef9cd9ba44bb.aspx",
+  "lines": [
+   {
+    "text": "江南可采莲，莲叶何田田。鱼戏莲叶间。",
+    "pinyin": [
+     "jiāng",
+     "nán",
+     "kě",
+     "cǎi",
+     "lián",
+     null,
+     "lián",
+     "yè",
+     "hé",
+     "tián",
+     "tián",
+     null,
+     "yú",
+     "xì",
+     "lián",
+     "yè",
+     "jiān",
+     null
+    ]
+   },
+   {
+    "text": "鱼戏莲叶东，鱼戏莲叶西，鱼戏莲叶南，鱼戏莲叶北。",
+    "pinyin": [
+     "yú",
+     "xì",
+     "lián",
+     "yè",
+     "dōng",
+     null,
+     "yú",
+     "xì",
+     "lián",
+     "yè",
+     "xī",
+     null,
+     "yú",
+     "xì",
+     "lián",
+     "yè",
+     "nán",
+     null,
+     "yú",
+     "xì",
+     "lián",
+     "yè",
+     "běi",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "可": "可以，正适合",
+   "采莲": "采摘莲子",
+   "何": "多么",
+   "田田": "莲叶又多又密的样子",
+   "戏": "嬉戏、玩耍"
+  }
+ },
+ {
+  "id": "g1上_1",
+  "title": "对韵歌",
+  "dynasty": "近现代",
+  "author": "佚名",
+  "stage": "一年级上",
+  "grade": 1,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_a2b4157395ca.aspx",
+  "lines": [
+   {
+    "text": "云对雨，雪对风。",
+    "pinyin": [
+     "yún",
+     "duì",
+     "yǔ",
+     null,
+     "xuě",
+     "duì",
+     "fēng",
+     null
+    ]
+   },
+   {
+    "text": "花对树，鸟对虫。",
+    "pinyin": [
+     "huā",
+     "duì",
+     "shù",
+     null,
+     "niǎo",
+     "duì",
+     "chóng",
+     null
+    ]
+   },
+   {
+    "text": "山清对水秀，柳绿对桃红。",
+    "pinyin": [
+     "shān",
+     "qīng",
+     "duì",
+     "shuǐ",
+     "xiù",
+     null,
+     "liǔ",
+     "lǜ",
+     "duì",
+     "táo",
+     "hóng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "云": "天空中的云朵",
+   "雪": "冬天飘落的白色雪花",
+   "风": "空气流动",
+   "花": "花朵",
+   "鸟": "小鸟",
+   "虫": "虫子"
+  }
+ },
+ {
+  "id": "g1上_2",
+  "title": "咏鹅",
+  "dynasty": "唐代",
+  "author": "骆宾王",
+  "stage": "一年级上",
+  "grade": 1,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_eeb3869b6242.aspx",
+  "lines": [
+   {
+    "text": "鹅，鹅，鹅，曲项向天歌。",
+    "pinyin": [
+     "é",
+     null,
+     "é",
+     null,
+     "é",
+     null,
+     "qū",
+     "xiàng",
+     "xiàng",
+     "tiān",
+     "gē",
+     null
+    ]
+   },
+   {
+    "text": "白毛浮绿水，红掌拨清波。",
+    "pinyin": [
+     "bái",
+     "máo",
+     "fú",
+     "lǜ",
+     "shuǐ",
+     null,
+     "hóng",
+     "zhǎng",
+     "bō",
+     "qīng",
+     "bō",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "曲项",
+    "pinyin": "qū",
+    "why": "弯着脖子"
+   }
+  ],
+  "notes": {
+   "曲项": "弯着脖子",
+   "歌": "唱歌，这里指鹅的叫声",
+   "白毛": "白色的羽毛",
+   "浮": "漂浮在水面上",
+   "红掌": "红色的脚掌",
+   "拨": "划动",
+   "清波": "清清的水波"
+  }
+ },
+ {
+  "id": "g1上_3",
+  "title": "画",
+  "dynasty": "唐代",
+  "author": "王维",
+  "stage": "一年级上",
+  "grade": 1,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_b6bd9a33dfd7.aspx",
+  "lines": [
+   {
+    "text": "远看山有色，近听水无声。",
+    "pinyin": [
+     "yuǎn",
+     "kàn",
+     "shān",
+     "yǒu",
+     "sè",
+     null,
+     "jìn",
+     "tīng",
+     "shuǐ",
+     "wú",
+     "shēng",
+     null
+    ]
+   },
+   {
+    "text": "春去花还在，人来鸟不惊。",
+    "pinyin": [
+     "chūn",
+     "qù",
+     "huā",
+     "hái",
+     "zài",
+     null,
+     "rén",
+     "lái",
+     "niǎo",
+     "bù",
+     "jīng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "花还在",
+    "pinyin": "hái",
+    "why": "仍然"
+   }
+  ],
+  "notes": {
+   "远看": "从远处看",
+   "色": "颜色",
+   "近听": "走近了听",
+   "惊": "受惊、害怕",
+   "春去": "春天过去了"
+  }
+ },
+ {
+  "id": "g1上_4",
+  "title": "悯农二首·其二",
+  "dynasty": "唐代",
+  "author": "李绅",
+  "stage": "一年级上",
+  "grade": 1,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_6e878b858e01.aspx",
+  "lines": [
+   {
+    "text": "锄禾日当午，汗滴禾下土。",
+    "pinyin": [
+     "chú",
+     "hé",
+     "rì",
+     "dāng",
+     "wǔ",
+     null,
+     "hàn",
+     "dī",
+     "hé",
+     "xià",
+     "tǔ",
+     null
+    ]
+   },
+   {
+    "text": "谁知盘中餐，粒粒皆辛苦。",
+    "pinyin": [
+     "shuí",
+     "zhī",
+     "pán",
+     "zhōng",
+     "cān",
+     null,
+     "lì",
+     "lì",
+     "jiē",
+     "xīn",
+     "kǔ",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "锄禾": "用锄头给禾苗松土除草",
+   "日当午": "太阳正当中午",
+   "汗滴": "汗水流下来",
+   "禾下土": "禾苗下面的泥土",
+   "盘": "盘子",
+   "餐": "饭食",
+   "粒粒": "每一粒",
+   "皆": "都",
+   "辛苦": "劳累"
+  }
+ },
+ {
+  "id": "g1上_5",
+  "title": "古朗月行(节选)",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "一年级上",
+  "grade": 1,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_8616581bb564.aspx",
+  "lines": [
+   {
+    "text": "小时不识月，呼作白玉盘。",
+    "pinyin": [
+     "xiǎo",
+     "shí",
+     "bù",
+     "shí",
+     "yuè",
+     null,
+     "hū",
+     "zuò",
+     "bái",
+     "yù",
+     "pán",
+     null
+    ]
+   },
+   {
+    "text": "又疑瑶台镜，飞在青云端。",
+    "pinyin": [
+     "yòu",
+     "yí",
+     "yáo",
+     "tái",
+     "jìng",
+     null,
+     "fēi",
+     "zài",
+     "qīng",
+     "yún",
+     "duān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "小时": "小时候",
+   "不识": "不认识",
+   "呼作": "把它叫作",
+   "白玉盘": "白玉做的盘子",
+   "疑": "怀疑、以为",
+   "瑶台": "传说中神仙住的地方",
+   "镜": "镜子",
+   "青云端": "青云的顶端，指高空"
+  }
+ },
+ {
+  "id": "g1上_6",
+  "title": "风",
+  "dynasty": "唐代",
+  "author": "李峤",
+  "stage": "一年级上",
+  "grade": 1,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_8bc9e1cc2b8f.aspx",
+  "lines": [
+   {
+    "text": "解落三秋叶，能开二月花。",
+    "pinyin": [
+     "jiě",
+     "luò",
+     "sān",
+     "qiū",
+     "yè",
+     null,
+     "néng",
+     "kāi",
+     "èr",
+     "yuè",
+     "huā",
+     null
+    ]
+   },
+   {
+    "text": "过江千尺浪，入竹万竿斜。",
+    "pinyin": [
+     "guò",
+     "jiāng",
+     "qiān",
+     "chǐ",
+     "làng",
+     null,
+     "rù",
+     "zhú",
+     "wàn",
+     "gān",
+     "xié",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "解": "能够",
+   "三秋": "秋天，这里指深秋",
+   "二月": "农历二月，早春",
+   "过江": "刮过江面",
+   "千尺": "形容很高",
+   "竿": "竹竿",
+   "斜": "倾斜"
+  }
+ },
+ {
+  "id": "g1下_7",
+  "title": "静夜思",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_c35a60c1a8e2.aspx",
+  "lines": [
+   {
+    "text": "床前明月光，疑是地上霜。",
+    "pinyin": [
+     "chuáng",
+     "qián",
+     "míng",
+     "yuè",
+     "guāng",
+     null,
+     "yí",
+     "shì",
+     "dì",
+     "shàng",
+     "shuāng",
+     null
+    ]
+   },
+   {
+    "text": "举头望明月，低头思故乡。",
+    "pinyin": [
+     "jǔ",
+     "tóu",
+     "wàng",
+     "míng",
+     "yuè",
+     null,
+     "dī",
+     "tóu",
+     "sī",
+     "gù",
+     "xiāng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "床前": "床的前面",
+   "疑": "以为、好像",
+   "霜": "白色的冰霜",
+   "举头": "抬起头",
+   "望": "看",
+   "低头": "低下头",
+   "思": "思念",
+   "故乡": "家乡"
+  }
+ },
+ {
+  "id": "g1下_8",
+  "title": "古对今",
+  "dynasty": "清代",
+  "author": "车万育",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_e99cfd986a47.aspx",
+  "lines": [
+   {
+    "text": "古对今，圆对方。严寒对酷暑，春暖对秋凉。",
+    "pinyin": [
+     "gǔ",
+     "duì",
+     "jīn",
+     null,
+     "yuán",
+     "duì",
+     "fāng",
+     null,
+     "yán",
+     "hán",
+     "duì",
+     "kù",
+     "shǔ",
+     null,
+     "chūn",
+     "nuǎn",
+     "duì",
+     "qiū",
+     "liáng",
+     null
+    ]
+   },
+   {
+    "text": "晨对暮，雪对霜。和风对细雨，朝霞对夕阳。",
+    "pinyin": [
+     "chén",
+     "duì",
+     "mù",
+     null,
+     "xuě",
+     "duì",
+     "shuāng",
+     null,
+     "hé",
+     "fēng",
+     "duì",
+     "xì",
+     "yǔ",
+     null,
+     "zhāo",
+     "xiá",
+     "duì",
+     "xī",
+     "yáng",
+     null
+    ]
+   },
+   {
+    "text": "桃对李，柳对杨，莺歌对燕舞，鸟语对花香。",
+    "pinyin": [
+     "táo",
+     "duì",
+     "lǐ",
+     null,
+     "liǔ",
+     "duì",
+     "yáng",
+     null,
+     "yīng",
+     "gē",
+     "duì",
+     "yàn",
+     "wǔ",
+     null,
+     "niǎo",
+     "yǔ",
+     "duì",
+     "huā",
+     "xiāng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "古": "古代",
+   "今": "现在",
+   "严寒": "非常冷",
+   "酷暑": "非常热",
+   "和风": "温和的风",
+   "细雨": "细细的小雨",
+   "朝霞": "早晨的云霞",
+   "夕阳": "傍晚的太阳"
+  }
+ },
+ {
+  "id": "g1下_9",
+  "title": "人之初",
+  "dynasty": "宋代",
+  "author": "王应麟",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_63bcf81b5d09.aspx",
+  "lines": [
+   {
+    "text": "人之初，性本善。",
+    "pinyin": [
+     "rén",
+     "zhī",
+     "chū",
+     null,
+     "xìng",
+     "běn",
+     "shàn",
+     null
+    ]
+   },
+   {
+    "text": "性相近，习相远。",
+    "pinyin": [
+     "xìng",
+     "xiāng",
+     "jìn",
+     null,
+     "xí",
+     "xiāng",
+     "yuǎn",
+     null
+    ]
+   },
+   {
+    "text": "苟不教，性乃迁。",
+    "pinyin": [
+     "gǒu",
+     "bù",
+     "jiào",
+     null,
+     "xìng",
+     "nǎi",
+     "qiān",
+     null
+    ]
+   },
+   {
+    "text": "教之道，贵以专。",
+    "pinyin": [
+     "jiào",
+     "zhī",
+     "dào",
+     null,
+     "guì",
+     "yǐ",
+     "zhuān",
+     null
+    ]
+   },
+   {
+    "text": "子不学，非所宜。",
+    "pinyin": [
+     "zi",
+     "bù",
+     "xué",
+     null,
+     "fēi",
+     "suǒ",
+     "yí",
+     null
+    ]
+   },
+   {
+    "text": "幼不学，老何为。",
+    "pinyin": [
+     "yòu",
+     "bù",
+     "xué",
+     null,
+     "lǎo",
+     "hé",
+     "wèi",
+     null
+    ]
+   },
+   {
+    "text": "玉不琢，不成器。",
+    "pinyin": [
+     "yù",
+     "bù",
+     "zuó",
+     null,
+     "bù",
+     "chéng",
+     "qì",
+     null
+    ]
+   },
+   {
+    "text": "人不学，不知义。",
+    "pinyin": [
+     "rén",
+     "bù",
+     "xué",
+     null,
+     "bù",
+     "zhī",
+     "yì",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "初": "开始、刚出生",
+   "性": "本性",
+   "善": "善良",
+   "习": "习惯、后天所受的影响",
+   "苟": "如果",
+   "教": "教育",
+   "迁": "改变",
+   "专": "专心、专一",
+   "幼": "小时候",
+   "老": "年老时",
+   "何为": "能做什么"
+  }
+ },
+ {
+  "id": "g1下_10",
+  "title": "池上",
+  "dynasty": "唐代",
+  "author": "白居易",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_a8f44614071a.aspx",
+  "lines": [
+   {
+    "text": "小娃撑小艇，偷采白莲回。",
+    "pinyin": [
+     "xiǎo",
+     "wá",
+     "chēng",
+     "xiǎo",
+     "tǐng",
+     null,
+     "tōu",
+     "cǎi",
+     "bái",
+     "lián",
+     "huí",
+     null
+    ]
+   },
+   {
+    "text": "不解藏踪迹，浮萍一道开。",
+    "pinyin": [
+     "bù",
+     "jiě",
+     "cáng",
+     "zōng",
+     "jì",
+     null,
+     "fú",
+     "píng",
+     "yī",
+     "dào",
+     "kāi",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "小娃": "小孩子",
+   "撑": "撑船",
+   "小艇": "小船",
+   "白莲": "白色的莲花",
+   "解": "懂得",
+   "藏": "隐藏",
+   "踪迹": "留下的痕迹",
+   "浮萍": "浮在水面的水生植物",
+   "一道": "一条",
+   "开": "分开、散开"
+  }
+ },
+ {
+  "id": "g1下_11",
+  "title": "小池",
+  "dynasty": "宋代",
+  "author": "杨万里",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_31dd7d07323c.aspx",
+  "lines": [
+   {
+    "text": "泉眼无声惜细流，树阴照水爱晴柔。",
+    "pinyin": [
+     "quán",
+     "yǎn",
+     "wú",
+     "shēng",
+     "xī",
+     "xì",
+     "liú",
+     null,
+     "shù",
+     "yīn",
+     "zhào",
+     "shuǐ",
+     "ài",
+     "qíng",
+     "róu",
+     null
+    ]
+   },
+   {
+    "text": "小荷才露尖尖角，早有蜻蜓立上头。",
+    "pinyin": [
+     "xiǎo",
+     "hé",
+     "cái",
+     "lù",
+     "jiān",
+     "jiān",
+     "jiǎo",
+     null,
+     "zǎo",
+     "yǒu",
+     "qīng",
+     "tíng",
+     "lì",
+     "shàng",
+     "tou",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "泉眼": "泉水流出的小洞口",
+   "惜": "爱惜、舍不得",
+   "细流": "细细的水流",
+   "树阴": "树荫",
+   "晴柔": "晴天里柔和的风光",
+   "小荷": "小小的荷叶",
+   "尖尖角": "卷着的嫩荷叶尖",
+   "立": "停在上面"
+  }
+ },
+ {
+  "id": "g1下_12",
+  "title": "春晓",
+  "dynasty": "唐代",
+  "author": "孟浩然",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_ccee5691ba93.aspx",
+  "lines": [
+   {
+    "text": "春眠不觉晓，处处闻啼鸟。",
+    "pinyin": [
+     "chūn",
+     "mián",
+     "bù",
+     "jué",
+     "xiǎo",
+     null,
+     "chù",
+     "chù",
+     "wén",
+     "tí",
+     "niǎo",
+     null
+    ]
+   },
+   {
+    "text": "夜来风雨声，花落知多少。",
+    "pinyin": [
+     "yè",
+     "lái",
+     "fēng",
+     "yǔ",
+     "shēng",
+     null,
+     "huā",
+     "luò",
+     "zhī",
+     "duō",
+     "shǎo",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "眠": "睡觉",
+   "不觉": "不知不觉",
+   "晓": "天亮",
+   "处处": "到处",
+   "闻": "听到",
+   "啼鸟": "鸟叫",
+   "夜来": "昨天夜里",
+   "花落": "花朵掉落",
+   "知多少": "不知道有多少"
+  }
+ },
+ {
+  "id": "g1下_13",
+  "title": "寻隐者不遇",
+  "dynasty": "唐代",
+  "author": "贾岛",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_40954072f541.aspx",
+  "lines": [
+   {
+    "text": "松下问童子，言师采药去。",
+    "pinyin": [
+     "sōng",
+     "xià",
+     "wèn",
+     "tóng",
+     "zi",
+     null,
+     "yán",
+     "shī",
+     "cǎi",
+     "yào",
+     "qù",
+     null
+    ]
+   },
+   {
+    "text": "只在此山中，云深不知处。",
+    "pinyin": [
+     "zhǐ",
+     "zài",
+     "cǐ",
+     "shān",
+     "zhōng",
+     null,
+     "yún",
+     "shēn",
+     "bù",
+     "zhī",
+     "chù",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "寻": "寻找",
+   "隐者": "隐居山林的人",
+   "不遇": "没有遇到",
+   "松下": "松树下面",
+   "童子": "小孩，这里指隐者的弟子",
+   "言": "说",
+   "师": "师父",
+   "采药": "采草药",
+   "只": "就",
+   "此": "这",
+   "云深": "云雾很浓的地方",
+   "不知处": "不知道在哪里"
+  }
+ },
+ {
+  "id": "g1下_14",
+  "title": "赠汪伦",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_ca9eaf40a6ce.aspx",
+  "lines": [
+   {
+    "text": "李白乘舟将欲行，忽闻岸上踏歌声。",
+    "pinyin": [
+     "lǐ",
+     "bái",
+     "chéng",
+     "zhōu",
+     "jiāng",
+     "yù",
+     "xíng",
+     null,
+     "hū",
+     "wén",
+     "àn",
+     "shàng",
+     "tà",
+     "gē",
+     "shēng",
+     null
+    ]
+   },
+   {
+    "text": "桃花潭水深千尺，不及汪伦送我情。",
+    "pinyin": [
+     "táo",
+     "huā",
+     "tán",
+     "shuǐ",
+     "shēn",
+     "qiān",
+     "chǐ",
+     null,
+     "bù",
+     "jí",
+     "wāng",
+     "lún",
+     "sòng",
+     "wǒ",
+     "qíng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "乘舟": "坐船",
+   "将欲行": "正要出发",
+   "忽闻": "忽然听到",
+   "踏歌": "一边走一边唱，用脚打拍子",
+   "桃花潭": "水潭的名字",
+   "深千尺": "形容水很深",
+   "不及": "比不上",
+   "送我情": "送别我的情谊"
+  }
+ },
+ {
+  "id": "g1下_15",
+  "title": "画鸡",
+  "dynasty": "明代",
+  "author": "唐寅",
+  "stage": "一年级下",
+  "grade": 1,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_0f6ad3fb3d95.aspx",
+  "lines": [
+   {
+    "text": "头上红冠不用裁，满身雪白走将来。",
+    "pinyin": [
+     "tóu",
+     "shàng",
+     "hóng",
+     "guān",
+     "bù",
+     "yòng",
+     "cái",
+     null,
+     "mǎn",
+     "shēn",
+     "xuě",
+     "bái",
+     "zǒu",
+     "jiāng",
+     "lái",
+     null
+    ]
+   },
+   {
+    "text": "平生不敢轻言语，一叫千门万户开。",
+    "pinyin": [
+     "píng",
+     "shēng",
+     "bù",
+     "gǎn",
+     "qīng",
+     "yán",
+     "yǔ",
+     null,
+     "yī",
+     "jiào",
+     "qiān",
+     "mén",
+     "wàn",
+     "hù",
+     "kāi",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "红冠": "红色的鸡冠",
+   "裁": "裁剪",
+   "走将来": "走过来",
+   "平生": "平时",
+   "轻言语": "随便叫唤",
+   "一叫": "一打鸣",
+   "千门万户": "千家万户",
+   "开": "开门"
+  }
+ },
+ {
+  "id": "g2上_16",
+  "title": "登鹳雀楼",
+  "dynasty": "唐代",
+  "author": "王之涣",
+  "stage": "二年级上",
+  "grade": 2,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_c90ff9ea5a71.aspx",
+  "lines": [
+   {
+    "text": "白日依山尽，黄河入海流。",
+    "pinyin": [
+     "bái",
+     "rì",
+     "yī",
+     "shān",
+     "jǐn",
+     null,
+     "huáng",
+     "hé",
+     "rù",
+     "hǎi",
+     "liú",
+     null
+    ]
+   },
+   {
+    "text": "欲穷千里目，更上一层楼。",
+    "pinyin": [
+     "yù",
+     "qióng",
+     "qiān",
+     "lǐ",
+     "mù",
+     null,
+     "gèng",
+     "shàng",
+     "yī",
+     "céng",
+     "lóu",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "白日": "太阳",
+   "依山尽": "靠着山慢慢落下去",
+   "黄河": "我国的黄河",
+   "入海流": "流进大海",
+   "欲": "想要",
+   "穷": "尽、看尽",
+   "千里目": "更远的地方",
+   "更上": "再登上"
+  }
+ },
+ {
+  "id": "g2上_17",
+  "title": "望庐山瀑布",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "二年级上",
+  "grade": 2,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_62802abab937.aspx",
+  "lines": [
+   {
+    "text": "日照香炉生紫烟，遥看瀑布挂前川。",
+    "pinyin": [
+     "rì",
+     "zhào",
+     "xiāng",
+     "lú",
+     "shēng",
+     "zǐ",
+     "yān",
+     null,
+     "yáo",
+     "kàn",
+     "pù",
+     "bù",
+     "guà",
+     "qián",
+     "chuān",
+     null
+    ]
+   },
+   {
+    "text": "飞流直下三千尺，疑是银河落九天。",
+    "pinyin": [
+     "fēi",
+     "liú",
+     "zhí",
+     "xià",
+     "sān",
+     "qiān",
+     "chǐ",
+     null,
+     "yí",
+     "shì",
+     "yín",
+     "hé",
+     "luò",
+     "jiǔ",
+     "tiān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "日照": "太阳照着",
+   "香炉": "庐山的香炉峰",
+   "紫烟": "紫色的云雾",
+   "遥看": "远远地看",
+   "挂前川": "像挂在山前的河流",
+   "飞流": "飞奔的水流",
+   "直下": "笔直地冲下来",
+   "三千尺": "形容很长很高",
+   "疑": "怀疑、以为",
+   "银河": "天上的星河",
+   "九天": "天空的最高处"
+  }
+ },
+ {
+  "id": "g2上_18",
+  "title": "江雪",
+  "dynasty": "唐代",
+  "author": "柳宗元",
+  "stage": "二年级上",
+  "grade": 2,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_58313be2d918.aspx",
+  "lines": [
+   {
+    "text": "千山鸟飞绝，万径人踪灭。",
+    "pinyin": [
+     "qiān",
+     "shān",
+     "niǎo",
+     "fēi",
+     "jué",
+     null,
+     "wàn",
+     "jìng",
+     "rén",
+     "zōng",
+     "miè",
+     null
+    ]
+   },
+   {
+    "text": "孤舟蓑笠翁，独钓寒江雪。",
+    "pinyin": [
+     "gū",
+     "zhōu",
+     "suō",
+     "lì",
+     "wēng",
+     null,
+     "dú",
+     "diào",
+     "hán",
+     "jiāng",
+     "xuě",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "千山": "所有的山",
+   "鸟飞绝": "鸟都飞光了",
+   "万径": "所有的小路",
+   "人踪灭": "人的脚印都不见了",
+   "孤舟": "一只小船",
+   "蓑笠翁": "披着蓑衣、戴着斗笠的老人",
+   "独钓": "独自钓鱼",
+   "寒江雪": "寒冷江面上的大雪"
+  }
+ },
+ {
+  "id": "g2上_19",
+  "title": "敕勒歌",
+  "dynasty": "南北朝",
+  "author": "乐府诗集",
+  "stage": "二年级上",
+  "grade": 2,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_f996111bff75.aspx",
+  "lines": [
+   {
+    "text": "敕勒川，阴山下。",
+    "pinyin": [
+     "chì",
+     "lēi",
+     "chuān",
+     null,
+     "yīn",
+     "shān",
+     "xià",
+     null
+    ]
+   },
+   {
+    "text": "天似穹庐，笼盖四野。",
+    "pinyin": [
+     "tiān",
+     "sì",
+     "qióng",
+     "lú",
+     null,
+     "lóng",
+     "gài",
+     "sì",
+     "yě",
+     null
+    ]
+   },
+   {
+    "text": "天苍苍，野茫茫，风吹草低见牛羊。",
+    "pinyin": [
+     "tiān",
+     "cāng",
+     "cāng",
+     null,
+     "yě",
+     "máng",
+     "máng",
+     null,
+     "fēng",
+     "chuī",
+     "cǎo",
+     "dī",
+     "xiàn",
+     "niú",
+     "yáng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "天似穹庐",
+    "pinyin": "sì",
+    "why": "好像"
+   },
+   {
+    "anchor": "低见牛羊",
+    "pinyin": "xiàn",
+    "why": "同「现」，显现"
+   }
+  ],
+  "notes": {
+   "敕勒川": "敕勒族人住的原野",
+   "阴山": "阴山山脉",
+   "穹庐": "蒙古包一样的圆顶帐篷",
+   "笼盖": "罩住、覆盖",
+   "四野": "四面八方的原野",
+   "苍苍": "青灰色",
+   "茫茫": "辽阔没有边际",
+   "见": "同「现」，显现出来"
+  }
+ },
+ {
+  "id": "g2上_20",
+  "title": "梅花",
+  "dynasty": "宋代",
+  "author": "王安石",
+  "stage": "二年级上",
+  "grade": 2,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_846e626d74d3.aspx",
+  "lines": [
+   {
+    "text": "墙角数枝梅，凌寒独自开。",
+    "pinyin": [
+     "qiáng",
+     "jiǎo",
+     "shù",
+     "zhī",
+     "méi",
+     null,
+     "líng",
+     "hán",
+     "dú",
+     "zì",
+     "kāi",
+     null
+    ]
+   },
+   {
+    "text": "遥知不是雪，为有暗香来。",
+    "pinyin": [
+     "yáo",
+     "zhī",
+     "bú",
+     "shì",
+     "xuě",
+     null,
+     "wèi",
+     "yǒu",
+     "àn",
+     "xiāng",
+     "lái",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "为有暗香",
+    "pinyin": "wèi",
+    "why": "因为"
+   }
+  ],
+  "notes": {
+   "墙角": "墙的角落",
+   "数枝": "几枝",
+   "凌寒": "冒着寒冷",
+   "遥知": "远远地就知道",
+   "不是雪": "不是白雪",
+   "为": "因为",
+   "暗香": "淡淡的清香",
+   "来": "飘过来"
+  }
+ },
+ {
+  "id": "g2上_21",
+  "title": "小儿垂钓",
+  "dynasty": "唐代",
+  "author": "胡令能",
+  "stage": "二年级上",
+  "grade": 2,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_200d28227643.aspx",
+  "lines": [
+   {
+    "text": "蓬头稚子学垂纶，侧坐莓苔草映身。",
+    "pinyin": [
+     "péng",
+     "tóu",
+     "zhì",
+     "zi",
+     "xué",
+     "chuí",
+     "lún",
+     null,
+     "cè",
+     "zuò",
+     "méi",
+     "tái",
+     "cǎo",
+     "yìng",
+     "shēn",
+     null
+    ]
+   },
+   {
+    "text": "路人借问遥招手，怕得鱼惊不应人。",
+    "pinyin": [
+     "lù",
+     "rén",
+     "jiè",
+     "wèn",
+     "yáo",
+     "zhāo",
+     "shǒu",
+     null,
+     "pà",
+     "dé",
+     "yú",
+     "jīng",
+     "bù",
+     "yīng",
+     "rén",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "蓬头": "头发乱蓬蓬的",
+   "稚子": "小孩子",
+   "垂纶": "钓鱼",
+   "侧坐": "侧着身子坐下",
+   "莓苔": "长在阴湿地方的青苔",
+   "草映身": "野草遮住了身体",
+   "借问": "向人打听",
+   "遥招手": "远远地摆手",
+   "怕得": "生怕",
+   "不应人": "不回答别人"
+  }
+ },
+ {
+  "id": "g2上_22",
+  "title": "夜宿山寺",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "二年级上",
+  "grade": 2,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_85f036fcc038.aspx",
+  "lines": [
+   {
+    "text": "危楼高百尺，手可摘星辰。",
+    "pinyin": [
+     "wēi",
+     "lóu",
+     "gāo",
+     "bǎi",
+     "chǐ",
+     null,
+     "shǒu",
+     "kě",
+     "zhāi",
+     "xīng",
+     "chén",
+     null
+    ]
+   },
+   {
+    "text": "不敢高声语，恐惊天上人。",
+    "pinyin": [
+     "bù",
+     "gǎn",
+     "gāo",
+     "shēng",
+     "yǔ",
+     null,
+     "kǒng",
+     "jīng",
+     "tiān",
+     "shàng",
+     "rén",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "危楼": "高高的楼",
+   "百尺": "形容很高",
+   "星辰": "星星",
+   "高声语": "大声说话",
+   "恐": "害怕",
+   "惊": "惊动",
+   "天上人": "天上住的仙人"
+  }
+ },
+ {
+  "id": "g2下_23",
+  "title": "咏柳",
+  "dynasty": "唐代",
+  "author": "贺知章",
+  "stage": "二年级下",
+  "grade": 2,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_9936770100ef.aspx",
+  "lines": [
+   {
+    "text": "碧玉妆成一树高，万条垂下绿丝绦。",
+    "pinyin": [
+     "bì",
+     "yù",
+     "zhuāng",
+     "chéng",
+     "yī",
+     "shù",
+     "gāo",
+     null,
+     "wàn",
+     "tiáo",
+     "chuí",
+     "xià",
+     "lǜ",
+     "sī",
+     "tāo",
+     null
+    ]
+   },
+   {
+    "text": "不知细叶谁裁出，二月春风似剪刀。",
+    "pinyin": [
+     "bù",
+     "zhī",
+     "xì",
+     "yè",
+     "shuí",
+     "cái",
+     "chū",
+     null,
+     "èr",
+     "yuè",
+     "chūn",
+     "fēng",
+     "shì",
+     "jiǎn",
+     "dāo",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "碧玉": "碧绿的玉石",
+   "妆成": "打扮成",
+   "一树高": "一整棵高高的树",
+   "万条": "很多条",
+   "垂": "垂下来",
+   "绿丝绦": "绿色的丝带，指柳枝",
+   "细叶": "细细的叶子",
+   "裁": "裁剪",
+   "似": "好像",
+   "剪刀": "剪东西的工具"
+  }
+ },
+ {
+  "id": "g2下_24",
+  "title": "村居",
+  "dynasty": "清代",
+  "author": "高鼎",
+  "stage": "二年级下",
+  "grade": 2,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_425fb837c387.aspx",
+  "lines": [
+   {
+    "text": "草长莺飞二月天，拂堤杨柳醉春烟。",
+    "pinyin": [
+     "cǎo",
+     "zhǎng",
+     "yīng",
+     "fēi",
+     "èr",
+     "yuè",
+     "tiān",
+     null,
+     "fú",
+     "dī",
+     "yáng",
+     "liǔ",
+     "zuì",
+     "chūn",
+     "yān",
+     null
+    ]
+   },
+   {
+    "text": "儿童散学归来早，忙趁东风放纸鸢。",
+    "pinyin": [
+     "ér",
+     "tóng",
+     "sàn",
+     "xué",
+     "guī",
+     "lái",
+     "zǎo",
+     null,
+     "máng",
+     "chèn",
+     "dōng",
+     "fēng",
+     "fàng",
+     "zhǐ",
+     "yuān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "草长莺飞",
+    "pinyin": "zhǎng",
+    "why": "生长"
+   }
+  ],
+  "notes": {
+   "草长": "小草长高",
+   "莺飞": "黄莺飞舞",
+   "二月天": "农历二月",
+   "拂堤": "轻轻擦过河堤",
+   "杨柳": "柳树",
+   "醉": "陶醉",
+   "春烟": "春天水边的雾气",
+   "散学": "放学",
+   "归来早": "回来得早",
+   "忙趁": "赶紧趁着",
+   "东风": "春风",
+   "纸鸢": "风筝"
+  }
+ },
+ {
+  "id": "g2下_25",
+  "title": "绝句",
+  "dynasty": "唐代",
+  "author": "杜甫",
+  "stage": "二年级下",
+  "grade": 2,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_549473b5211c.aspx",
+  "lines": [
+   {
+    "text": "两个黄鹂鸣翠柳，一行白鹭上青天。",
+    "pinyin": [
+     "liǎng",
+     "gè",
+     "huáng",
+     "lí",
+     "míng",
+     "cuì",
+     "liǔ",
+     null,
+     "yī",
+     "háng",
+     "bái",
+     "lù",
+     "shàng",
+     "qīng",
+     "tiān",
+     null
+    ]
+   },
+   {
+    "text": "窗含西岭千秋雪，门泊东吴万里船。",
+    "pinyin": [
+     "chuāng",
+     "hán",
+     "xī",
+     "lǐng",
+     "qiān",
+     "qiū",
+     "xuě",
+     null,
+     "mén",
+     "pō",
+     "dōng",
+     "wú",
+     "wàn",
+     "lǐ",
+     "chuán",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "一行白鹭",
+    "pinyin": "háng",
+    "why": "行列"
+   }
+  ],
+  "notes": {
+   "两个": "一对",
+   "黄鹂": "一种黄色的鸟",
+   "鸣": "叫",
+   "翠柳": "翠绿的柳树",
+   "一行": "一排",
+   "白鹭": "一种白色的水鸟",
+   "青天": "蓝天",
+   "窗含": "从窗口望见",
+   "西岭": "西边的山岭",
+   "千秋雪": "终年不化的积雪",
+   "门泊": "门前停着",
+   "东吴": "远处的地方",
+   "万里船": "远道而来的船"
+  }
+ },
+ {
+  "id": "g2下_26",
+  "title": "晓出净慈寺送林子方",
+  "dynasty": "宋代",
+  "author": "杨万里",
+  "stage": "二年级下",
+  "grade": 2,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_3ab4125fd0f1.aspx",
+  "lines": [
+   {
+    "text": "毕竟西湖六月中，风光不与四时同。",
+    "pinyin": [
+     "bì",
+     "jìng",
+     "xī",
+     "hú",
+     "liù",
+     "yuè",
+     "zhòng",
+     null,
+     "fēng",
+     "guāng",
+     "bù",
+     "yǔ",
+     "sì",
+     "shí",
+     "tóng",
+     null
+    ]
+   },
+   {
+    "text": "接天莲叶无穷碧，映日荷花别样红。",
+    "pinyin": [
+     "jiē",
+     "tiān",
+     "lián",
+     "yè",
+     "wú",
+     "qióng",
+     "bì",
+     null,
+     "yìng",
+     "rì",
+     "hé",
+     "huā",
+     "bié",
+     "yàng",
+     "hóng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "晓出": "清晨走出",
+   "净慈寺": "杭州的一座寺庙",
+   "毕竟": "到底",
+   "西湖": "杭州的西湖",
+   "六月中": "农历六月",
+   "风光": "景色",
+   "接天": "连到天边",
+   "无穷碧": "无边无际的碧绿",
+   "映日": "映着阳光",
+   "别样红": "格外鲜红"
+  }
+ },
+ {
+  "id": "g2下_27",
+  "title": "赋得古原草送别(节选)",
+  "dynasty": "唐代",
+  "author": "白居易",
+  "stage": "二年级下",
+  "grade": 2,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_ad8757771ddb.aspx",
+  "lines": [
+   {
+    "text": "离离原上草，一岁一枯荣。",
+    "pinyin": [
+     "lí",
+     "lí",
+     "yuán",
+     "shàng",
+     "cǎo",
+     null,
+     "yī",
+     "suì",
+     "yī",
+     "kū",
+     "róng",
+     null
+    ]
+   },
+   {
+    "text": "野火烧不尽，春风吹又生。",
+    "pinyin": [
+     "yě",
+     "huǒ",
+     "shāo",
+     "bù",
+     "jìn",
+     null,
+     "chūn",
+     "fēng",
+     "chuī",
+     "yòu",
+     "shēng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "烧不尽",
+    "pinyin": "jìn",
+    "why": "完"
+   }
+  ],
+  "notes": {
+   "离离": "草木茂盛的样子",
+   "原上草": "原野上的草",
+   "一岁": "一年",
+   "枯荣": "枯萎和茂盛",
+   "野火": "野外的火",
+   "烧不尽": "烧不完",
+   "吹又生": "一吹又长出来"
+  }
+ },
+ {
+  "id": "g2下_28",
+  "title": "悯农二首·其一",
+  "dynasty": "唐代",
+  "author": "李绅",
+  "stage": "二年级下",
+  "grade": 2,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_4859914a4e16.aspx",
+  "lines": [
+   {
+    "text": "春种一粒粟，秋收万颗子。",
+    "pinyin": [
+     "chūn",
+     "zhòng",
+     "yī",
+     "lì",
+     "sù",
+     null,
+     "qiū",
+     "shōu",
+     "wàn",
+     "kē",
+     "zi",
+     null
+    ]
+   },
+   {
+    "text": "四海无闲田，农夫犹饿死。",
+    "pinyin": [
+     "sì",
+     "hǎi",
+     "wú",
+     "xián",
+     "tián",
+     null,
+     "nóng",
+     "fū",
+     "yóu",
+     "è",
+     "sǐ",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "春种",
+    "pinyin": "zhòng",
+    "why": "播种"
+   }
+  ],
+  "notes": {
+   "春种": "春天播种",
+   "一粒粟": "一粒谷子",
+   "秋收": "秋天收割",
+   "万颗子": "很多粮食",
+   "四海": "全国",
+   "闲田": "荒着的田地",
+   "农夫": "种地的农民",
+   "犹": "还、仍然",
+   "饿死": "饿死"
+  }
+ },
+ {
+  "id": "g2下_29",
+  "title": "江上渔者",
+  "dynasty": "宋代",
+  "author": "范仲淹",
+  "stage": "二年级下",
+  "grade": 2,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_4b21381d3a76.aspx",
+  "lines": [
+   {
+    "text": "江上往来人，但爱鲈鱼美。",
+    "pinyin": [
+     "jiāng",
+     "shàng",
+     "wǎng",
+     "lái",
+     "rén",
+     null,
+     "dàn",
+     "ài",
+     "lú",
+     "yú",
+     "měi",
+     null
+    ]
+   },
+   {
+    "text": "君看一叶舟，出没风波里。",
+    "pinyin": [
+     "jūn",
+     "kàn",
+     "yī",
+     "yè",
+     "zhōu",
+     null,
+     "chū",
+     "mò",
+     "fēng",
+     "bō",
+     "lǐ",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "江上": "江面上",
+   "往来人": "来来往往的人",
+   "但爱": "只喜欢",
+   "鲈鱼": "一种味道鲜美的鱼",
+   "美": "味道好",
+   "君": "你",
+   "一叶舟": "像一片叶子的小船",
+   "出没": "一会儿出现一会儿看不见",
+   "风波": "风浪"
+  }
+ },
+ {
+  "id": "g3上_30",
+  "title": "望洞庭",
+  "dynasty": "唐代",
+  "author": "刘禹锡",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_880912218fc8.aspx",
+  "lines": [
+   {
+    "text": "湖光秋月两相和，潭面无风镜未磨。",
+    "pinyin": [
+     "hú",
+     "guāng",
+     "qiū",
+     "yuè",
+     "liǎng",
+     "xiāng",
+     "hé",
+     null,
+     "tán",
+     "miàn",
+     "wú",
+     "fēng",
+     "jìng",
+     "wèi",
+     "mó",
+     null
+    ]
+   },
+   {
+    "text": "遥望洞庭山水翠，白银盘里一青螺。",
+    "pinyin": [
+     "yáo",
+     "wàng",
+     "dòng",
+     "tíng",
+     "shān",
+     "shuǐ",
+     "cuì",
+     null,
+     "bái",
+     "yín",
+     "pán",
+     "lǐ",
+     "yī",
+     "qīng",
+     "luó",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "两相和",
+    "pinyin": "hé",
+    "why": "和谐"
+   }
+  ],
+  "notes": {
+   "湖光": "湖水的光泽",
+   "秋月": "秋天的月亮",
+   "两相和": "互相映衬、十分和谐",
+   "潭面": "湖面",
+   "镜未磨": "像没有磨过的镜子",
+   "遥望": "远远地看",
+   "洞庭": "洞庭湖",
+   "山水翠": "山水青翠",
+   "白银盘": "白色的银盘",
+   "青螺": "青色的田螺，这里形容君山"
+  }
+ },
+ {
+  "id": "g3上_31",
+  "title": "山行",
+  "dynasty": "唐代",
+  "author": "杜牧",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_3c36881bd247.aspx",
+  "lines": [
+   {
+    "text": "远上寒山石径斜，白云生处有人家。",
+    "pinyin": [
+     "yuǎn",
+     "shàng",
+     "hán",
+     "shān",
+     "shí",
+     "jìng",
+     "xié",
+     null,
+     "bái",
+     "yún",
+     "shēng",
+     "chù",
+     "yǒu",
+     "rén",
+     "jiā",
+     null
+    ]
+   },
+   {
+    "text": "停车坐爱枫林晚，霜叶红于二月花。",
+    "pinyin": [
+     "tíng",
+     "chē",
+     "zuò",
+     "ài",
+     "fēng",
+     "lín",
+     "wǎn",
+     null,
+     "shuāng",
+     "yè",
+     "hóng",
+     "yú",
+     "èr",
+     "yuè",
+     "huā",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "石径斜",
+    "pinyin": "xié",
+    "why": "教材规范读音"
+   }
+  ],
+  "notes": {
+   "远上": "远远地向上",
+   "寒山": "深秋的山",
+   "石径": "石头小路",
+   "斜": "倾斜、弯弯曲曲",
+   "白云生处": "白云产生的地方",
+   "人家": "住着的人家",
+   "停车": "停下车来",
+   "坐": "因为",
+   "爱": "喜爱",
+   "枫林晚": "傍晚的枫树林",
+   "霜叶": "被霜打过的枫叶",
+   "红于": "比……更红"
+  }
+ },
+ {
+  "id": "g3上_32",
+  "title": "夜书所见",
+  "dynasty": "宋代",
+  "author": "叶绍翁",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_7ccd1778ba07.aspx",
+  "lines": [
+   {
+    "text": "萧萧梧叶送寒声，江上秋风动客情。",
+    "pinyin": [
+     "xiāo",
+     "xiāo",
+     "wú",
+     "yè",
+     "sòng",
+     "hán",
+     "shēng",
+     null,
+     "jiāng",
+     "shàng",
+     "qiū",
+     "fēng",
+     "dòng",
+     "kè",
+     "qíng",
+     null
+    ]
+   },
+   {
+    "text": "知有儿童挑促织，夜深篱落一灯明。",
+    "pinyin": [
+     "zhī",
+     "yǒu",
+     "ér",
+     "tóng",
+     "tiāo",
+     "cù",
+     "zhī",
+     null,
+     "yè",
+     "shēn",
+     "lí",
+     "luò",
+     "yī",
+     "dēng",
+     "míng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "萧萧": "风吹梧桐叶的声音",
+   "梧叶": "梧桐树叶",
+   "送寒声": "送来寒冷的声音",
+   "江上秋风": "江面上的秋风",
+   "动客情": "勾起离家在外的心情",
+   "知": "猜想",
+   "挑": "用细东西拨弄",
+   "促织": "蟋蟀",
+   "篱落": "篱笆",
+   "一灯明": "一盏灯亮着"
+  }
+ },
+ {
+  "id": "g3上_33",
+  "title": "鹿柴",
+  "dynasty": "唐代",
+  "author": "王维",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_e9b1a8b4def0.aspx",
+  "lines": [
+   {
+    "text": "空山不见人，但闻人语响。",
+    "pinyin": [
+     "kōng",
+     "shān",
+     "bú",
+     "jiàn",
+     "rén",
+     null,
+     "dàn",
+     "wén",
+     "rén",
+     "yǔ",
+     "xiǎng",
+     null
+    ]
+   },
+   {
+    "text": "返景入深林，复照青苔上。",
+    "pinyin": [
+     "fǎn",
+     "jǐng",
+     "rù",
+     "shēn",
+     "lín",
+     null,
+     "fù",
+     "zhào",
+     "qīng",
+     "tái",
+     "shàng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "空山",
+    "pinyin": "kōng",
+    "why": "空旷"
+   }
+  ],
+  "notes": {
+   "鹿柴": "地名",
+   "空山": "空旷的山",
+   "不见人": "看不见人",
+   "但闻": "只听见",
+   "人语响": "人说话的声音",
+   "返景": "夕阳返照的光",
+   "深林": "树林深处",
+   "复照": "又照到",
+   "青苔": "绿色的苔藓"
+  }
+ },
+ {
+  "id": "g3上_34",
+  "title": "望天门山",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_97e6296bfb8d.aspx",
+  "lines": [
+   {
+    "text": "天门中断楚江开，碧水东流至此回。",
+    "pinyin": [
+     "tiān",
+     "mén",
+     "zhōng",
+     "duàn",
+     "chǔ",
+     "jiāng",
+     "kāi",
+     null,
+     "bì",
+     "shuǐ",
+     "dōng",
+     "liú",
+     "zhì",
+     "cǐ",
+     "huí",
+     null
+    ]
+   },
+   {
+    "text": "两岸青山相对出，孤帆一片日边来。",
+    "pinyin": [
+     "liǎng",
+     "àn",
+     "qīng",
+     "shān",
+     "xiāng",
+     "duì",
+     "chū",
+     null,
+     "gū",
+     "fān",
+     "yī",
+     "piàn",
+     "rì",
+     "biān",
+     "lái",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "天门": "天门山",
+   "中断": "从中间断开",
+   "楚江": "长江流经楚地的一段",
+   "开": "冲开、分开",
+   "碧水": "碧绿的江水",
+   "东流": "向东流去",
+   "两岸": "江的两边",
+   "青山": "青色的山",
+   "相对出": "相对着出现",
+   "孤帆": "一只小船",
+   "日边来": "从太阳升起的地方驶来"
+  }
+ },
+ {
+  "id": "g3上_35",
+  "title": "饮湖上初晴后雨",
+  "dynasty": "宋代",
+  "author": "苏轼",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_8949464433f0.aspx",
+  "lines": [
+   {
+    "text": "水光潋滟晴方好，山色空蒙雨亦奇。",
+    "pinyin": [
+     "shuǐ",
+     "guāng",
+     "liàn",
+     "yàn",
+     "qíng",
+     "fāng",
+     "hǎo",
+     null,
+     "shān",
+     "sè",
+     "kōng",
+     "méng",
+     "yǔ",
+     "yì",
+     "qí",
+     null
+    ]
+   },
+   {
+    "text": "欲把西湖比西子，淡妆浓抹总相宜。",
+    "pinyin": [
+     "yù",
+     "bǎ",
+     "xī",
+     "hú",
+     "bǐ",
+     "xī",
+     "zi",
+     null,
+     "dàn",
+     "zhuāng",
+     "nóng",
+     "mǒ",
+     "zǒng",
+     "xiāng",
+     "yí",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "饮湖上": "在湖上喝酒",
+   "初晴后雨": "先晴天后下雨",
+   "水光": "水面的波光",
+   "潋滟": "水波闪动的样子",
+   "方好": "正好看",
+   "山色": "山的景色",
+   "空蒙": "细雨迷蒙的样子",
+   "亦": "也",
+   "奇": "奇妙",
+   "欲": "想要",
+   "把": "把西湖比作",
+   "西子": "西施，古代美女",
+   "淡妆": "淡淡的打扮",
+   "浓抹": "浓浓的打扮",
+   "相宜": "都合适"
+  }
+ },
+ {
+  "id": "g3上_36",
+  "title": "司马光",
+  "dynasty": "宋代",
+  "author": "佚名",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_d08246ab36e2.aspx",
+  "lines": [
+   {
+    "text": "群儿戏于庭，一儿登瓮，足跌没水中。众皆弃去，光持石击瓮破之，水迸，儿得活。",
+    "pinyin": [
+     "qún",
+     "ér",
+     "xì",
+     "yú",
+     "tíng",
+     null,
+     "yī",
+     "ér",
+     "dēng",
+     "wèng",
+     null,
+     "zú",
+     "diē",
+     "méi",
+     "shuǐ",
+     "zhōng",
+     null,
+     "zhòng",
+     "jiē",
+     "qì",
+     "qù",
+     null,
+     "guāng",
+     "chí",
+     "shí",
+     "jī",
+     "wèng",
+     "pò",
+     "zhī",
+     null,
+     "shuǐ",
+     "bèng",
+     null,
+     "ér",
+     "dé",
+     "huó",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "群儿": "一群小孩",
+   "戏": "玩耍",
+   "于庭": "在庭院里",
+   "登瓮": "爬上大水缸",
+   "足跌": "脚下一滑",
+   "没水中": "掉进水里",
+   "众": "大家",
+   "皆弃去": "都吓跑了",
+   "持石": "拿石头",
+   "击瓮": "砸水缸",
+   "破之": "把它砸破",
+   "水迸": "水涌出来",
+   "儿得活": "小孩得救了"
+  }
+ },
+ {
+  "id": "g3上_37",
+  "title": "所见",
+  "dynasty": "清代",
+  "author": "袁枚",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_58699ebb5e93.aspx",
+  "lines": [
+   {
+    "text": "牧童骑黄牛，歌声振林樾。",
+    "pinyin": [
+     "mù",
+     "tóng",
+     "qí",
+     "huáng",
+     "niú",
+     null,
+     "gē",
+     "shēng",
+     "zhèn",
+     "lín",
+     "yuè",
+     null
+    ]
+   },
+   {
+    "text": "意欲捕鸣蝉，忽然闭口立。",
+    "pinyin": [
+     "yì",
+     "yù",
+     "bǔ",
+     "míng",
+     "chán",
+     null,
+     "hū",
+     "rán",
+     "bì",
+     "kǒu",
+     "lì",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "牧童": "放牛的孩子",
+   "骑黄牛": "骑在黄牛背上",
+   "歌声": "唱的歌",
+   "振": "振动、回响",
+   "林樾": "树林",
+   "意欲": "心里想要",
+   "捕": "捉",
+   "鸣蝉": "叫着的知了",
+   "忽然": "一下子",
+   "闭口立": "闭上嘴站住"
+  }
+ },
+ {
+  "id": "g3上_38",
+  "title": "舟夜书所见",
+  "dynasty": "清代",
+  "author": "查慎行",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_d88e3533fc4a.aspx",
+  "lines": [
+   {
+    "text": "月黑见渔灯，孤光一点萤。",
+    "pinyin": [
+     "yuè",
+     "hēi",
+     "jiàn",
+     "yú",
+     "dēng",
+     null,
+     "gū",
+     "guāng",
+     "yì",
+     "diǎn",
+     "yíng",
+     null
+    ]
+   },
+   {
+    "text": "微微风簇浪，散作满河星。",
+    "pinyin": [
+     "wēi",
+     "wēi",
+     "fēng",
+     "cù",
+     "làng",
+     null,
+     "sàn",
+     "zuò",
+     "mǎn",
+     "hé",
+     "xīng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "月黑": "没有月光的黑夜",
+   "见": "看见",
+   "渔灯": "渔船上的灯",
+   "孤光": "孤单的一点光",
+   "萤": "萤火虫",
+   "风簇浪": "风吹起波浪",
+   "散作": "散开变成",
+   "满河星": "满河的星星"
+  }
+ },
+ {
+  "id": "g3上_39",
+  "title": "早发白帝城",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_0f81015a040c.aspx",
+  "lines": [
+   {
+    "text": "朝辞白帝彩云间，千里江陵一日还。",
+    "pinyin": [
+     "zhāo",
+     "cí",
+     "bái",
+     "dì",
+     "cǎi",
+     "yún",
+     "jiān",
+     null,
+     "qiān",
+     "lǐ",
+     "jiāng",
+     "líng",
+     "yī",
+     "rì",
+     "huán",
+     null
+    ]
+   },
+   {
+    "text": "两岸猿声啼不住，轻舟已过万重山。",
+    "pinyin": [
+     "liǎng",
+     "àn",
+     "yuán",
+     "shēng",
+     "tí",
+     "bú",
+     "zhù",
+     null,
+     "qīng",
+     "zhōu",
+     "yǐ",
+     "guò",
+     "wàn",
+     "chóng",
+     "shān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "朝辞",
+    "pinyin": "zhāo",
+    "why": "早晨"
+   },
+   {
+    "anchor": "一日还",
+    "pinyin": "huán",
+    "why": "返回"
+   },
+   {
+    "anchor": "万重山",
+    "pinyin": "chóng",
+    "why": "层层"
+   }
+  ],
+  "notes": {
+   "发": "出发",
+   "白帝": "白帝城",
+   "彩云间": "彩云之中",
+   "辞": "告别",
+   "江陵": "地名",
+   "一日还": "一天就到了",
+   "两岸": "江两边",
+   "猿声": "猿猴的叫声",
+   "啼不住": "叫个不停",
+   "轻舟": "轻快的小船",
+   "已过": "已经越过",
+   "万重山": "重重叠叠的山"
+  }
+ },
+ {
+  "id": "g3上_40",
+  "title": "采莲曲",
+  "dynasty": "唐代",
+  "author": "王昌龄",
+  "stage": "三年级上",
+  "grade": 3,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_c953220f9f52.aspx",
+  "lines": [
+   {
+    "text": "荷叶罗裙一色裁，芙蓉向脸两边开。",
+    "pinyin": [
+     "hé",
+     "yè",
+     "luó",
+     "qún",
+     "yī",
+     "sè",
+     "cái",
+     null,
+     "fú",
+     "róng",
+     "xiàng",
+     "liǎn",
+     "liǎng",
+     "biān",
+     "kāi",
+     null
+    ]
+   },
+   {
+    "text": "乱入池中看不见，闻歌始觉有人来。",
+    "pinyin": [
+     "luàn",
+     "rù",
+     "chí",
+     "zhōng",
+     "kàn",
+     "bú",
+     "jiàn",
+     null,
+     "wén",
+     "gē",
+     "shǐ",
+     "jué",
+     "yǒu",
+     "rén",
+     "lái",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "荷叶罗裙": "像荷叶一样的罗裙",
+   "一色裁": "像用同样的布料裁成",
+   "芙蓉": "荷花",
+   "向脸": "对着脸",
+   "两边开": "两边开放",
+   "乱入": "混进",
+   "池中": "池塘里",
+   "看不见": "看不见人",
+   "闻歌": "听到歌声",
+   "始觉": "才发觉",
+   "有人来": "有人过来了"
+  }
+ },
+ {
+  "id": "g3下_41",
+  "title": "绝句",
+  "dynasty": "唐代",
+  "author": "杜甫",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_e5e7911da1d2.aspx",
+  "lines": [
+   {
+    "text": "迟日江山丽，春风花草香。",
+    "pinyin": [
+     "chí",
+     "rì",
+     "jiāng",
+     "shān",
+     "lì",
+     null,
+     "chūn",
+     "fēng",
+     "huā",
+     "cǎo",
+     "xiāng",
+     null
+    ]
+   },
+   {
+    "text": "泥融飞燕子，沙暖睡鸳鸯。",
+    "pinyin": [
+     "ní",
+     "róng",
+     "fēi",
+     "yàn",
+     "zi",
+     null,
+     "shā",
+     "nuǎn",
+     "shuì",
+     "yuān",
+     "yāng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "两个": "一对",
+   "黄鹂": "一种黄色的鸟",
+   "鸣": "叫",
+   "翠柳": "翠绿的柳树",
+   "一行": "一排",
+   "白鹭": "一种白色的水鸟",
+   "青天": "蓝天",
+   "窗含": "从窗口望见",
+   "西岭": "西边的山岭",
+   "千秋雪": "终年不化的积雪",
+   "门泊": "门前停着",
+   "东吴": "远处的地方",
+   "万里船": "远道而来的船"
+  }
+ },
+ {
+  "id": "g3下_42",
+  "title": "惠崇春江晚景",
+  "dynasty": "宋代",
+  "author": "苏轼",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_cd140bf494da.aspx",
+  "lines": [
+   {
+    "text": "竹外桃花三两枝，春江水暖鸭先知。",
+    "pinyin": [
+     "zhú",
+     "wài",
+     "táo",
+     "huā",
+     "sān",
+     "liǎng",
+     "zhī",
+     null,
+     "chūn",
+     "jiāng",
+     "shuǐ",
+     "nuǎn",
+     "yā",
+     "xiān",
+     "zhī",
+     null
+    ]
+   },
+   {
+    "text": "蒌蒿满地芦芽短，正是河豚欲上时。",
+    "pinyin": [
+     "lóu",
+     "hāo",
+     "mǎn",
+     "dì",
+     "lú",
+     "yá",
+     "duǎn",
+     null,
+     "zhèng",
+     "shì",
+     "hé",
+     "tún",
+     "yù",
+     "shàng",
+     "shí",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "竹外": "竹林外面",
+   "三两枝": "两三枝",
+   "桃花": "桃花",
+   "春江水暖": "春天江水变暖",
+   "先知": "最先知道",
+   "鸭": "鸭子",
+   "蒌蒿": "一种野草",
+   "满地": "长满地面",
+   "芦芽": "芦苇的嫩芽",
+   "河豚": "一种鱼",
+   "欲上": "要逆流而上"
+  }
+ },
+ {
+  "id": "g3下_43",
+  "title": "三衢道中",
+  "dynasty": "宋代",
+  "author": "曾几",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_fbbd80710c5e.aspx",
+  "lines": [
+   {
+    "text": "梅子黄时日日晴，小溪泛尽却山行。",
+    "pinyin": [
+     "méi",
+     "zi",
+     "huáng",
+     "shí",
+     "rì",
+     "rì",
+     "qíng",
+     null,
+     "xiǎo",
+     "xī",
+     "fàn",
+     "jǐn",
+     "què",
+     "shān",
+     "xíng",
+     null
+    ]
+   },
+   {
+    "text": "绿阴不减来时路，添得黄鹂四五声。",
+    "pinyin": [
+     "lǜ",
+     "yīn",
+     "bù",
+     "jiǎn",
+     "lái",
+     "shí",
+     "lù",
+     null,
+     "tiān",
+     "dé",
+     "huáng",
+     "lí",
+     "sì",
+     "wǔ",
+     "shēng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "梅子黄时": "梅子成熟的时节",
+   "日日晴": "天天都是晴天",
+   "小溪泛尽": "乘小船到小溪尽头",
+   "却": "再、又",
+   "山行": "走山路",
+   "绿阴": "绿色的树荫",
+   "不减": "没有减少",
+   "来时路": "来时的样子",
+   "添得": "又多了",
+   "黄鹂": "黄莺",
+   "四五声": "几声叫声"
+  }
+ },
+ {
+  "id": "g3下_44",
+  "title": "守株待兔",
+  "dynasty": "先秦",
+  "author": "韩非子",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_bf758d053fca.aspx",
+  "lines": [
+   {
+    "text": "宋人有耕者。田中有株。兔走触株，折颈而死。因释其耒而守株，冀复得兔。兔不可复得，而身为宋国笑。",
+    "pinyin": [
+     "sòng",
+     "rén",
+     "yǒu",
+     "gēng",
+     "zhě",
+     null,
+     "tián",
+     "zhōng",
+     "yǒu",
+     "zhū",
+     null,
+     "tù",
+     "zǒu",
+     "chù",
+     "zhū",
+     null,
+     "zhé",
+     "jǐng",
+     "ér",
+     "sǐ",
+     null,
+     "yīn",
+     "shì",
+     "qí",
+     "lěi",
+     "ér",
+     "shǒu",
+     "zhū",
+     null,
+     "jì",
+     "fù",
+     "dé",
+     "tù",
+     null,
+     "tù",
+     "bù",
+     "kě",
+     "fù",
+     "dé",
+     null,
+     "ér",
+     "shēn",
+     "wèi",
+     "sòng",
+     "guó",
+     "xiào",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "株": "露出地面的树桩",
+   "走": "跑",
+   "触": "撞到",
+   "折颈": "折断脖子",
+   "因": "于是",
+   "释": "放下",
+   "耒": "农具",
+   "冀": "希望",
+   "复得": "再得到",
+   "身为宋国笑": "自己被宋国人笑话"
+  }
+ },
+ {
+  "id": "g3下_45",
+  "title": "元日",
+  "dynasty": "宋代",
+  "author": "王安石",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_a167901c9c90.aspx",
+  "lines": [
+   {
+    "text": "爆竹声中一岁除，春风送暖入屠苏。",
+    "pinyin": [
+     "bào",
+     "zhú",
+     "shēng",
+     "zhōng",
+     "yī",
+     "suì",
+     "chú",
+     null,
+     "chūn",
+     "fēng",
+     "sòng",
+     "nuǎn",
+     "rù",
+     "tú",
+     "sū",
+     null
+    ]
+   },
+   {
+    "text": "千门万户曈曈日，总把新桃换旧符。",
+    "pinyin": [
+     "qiān",
+     "mén",
+     "wàn",
+     "hù",
+     "tóng",
+     "tóng",
+     "rì",
+     null,
+     "zǒng",
+     "bǎ",
+     "xīn",
+     "táo",
+     "huàn",
+     "jiù",
+     "fú",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "元日": "农历正月初一",
+   "爆竹": "鞭炮",
+   "屠苏": "一种药酒",
+   "曈曈日": "太阳初升明亮的样子",
+   "总把": "都会把",
+   "新桃": "新的桃符",
+   "旧符": "旧的桃符"
+  }
+ },
+ {
+  "id": "g3下_46",
+  "title": "清明",
+  "dynasty": "唐代",
+  "author": "杜牧",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_d3e3283daac5.aspx",
+  "lines": [
+   {
+    "text": "清明时节雨纷纷，路上行人欲断魂。",
+    "pinyin": [
+     "qīng",
+     "míng",
+     "shí",
+     "jié",
+     "yǔ",
+     "fēn",
+     "fēn",
+     null,
+     "lù",
+     "shàng",
+     "xíng",
+     "rén",
+     "yù",
+     "duàn",
+     "hún",
+     null
+    ]
+   },
+   {
+    "text": "借问酒家何处有？牧童遥指杏花村。",
+    "pinyin": [
+     "jiè",
+     "wèn",
+     "jiǔ",
+     "jiā",
+     "hé",
+     "chù",
+     "yǒu",
+     null,
+     "mù",
+     "tóng",
+     "yáo",
+     "zhǐ",
+     "xìng",
+     "huā",
+     "cūn",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "清明": "清明节",
+   "时节": "时候",
+   "雨纷纷": "细雨不断",
+   "路上": "道路上",
+   "行人": "赶路的人",
+   "欲断魂": "心情非常沉重",
+   "借问": "请问",
+   "酒家": "酒店",
+   "何处": "哪里",
+   "杏花村": "杏花深处的村子"
+  }
+ },
+ {
+  "id": "g3下_47",
+  "title": "九月九日忆山东兄弟",
+  "dynasty": "唐代",
+  "author": "王维",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_d75a706935de.aspx",
+  "lines": [
+   {
+    "text": "独在异乡为异客，每逢佳节倍思亲。",
+    "pinyin": [
+     "dú",
+     "zài",
+     "yì",
+     "xiāng",
+     "wéi",
+     "yì",
+     "kè",
+     null,
+     "měi",
+     "féng",
+     "jiā",
+     "jié",
+     "bèi",
+     "sī",
+     "qīn",
+     null
+    ]
+   },
+   {
+    "text": "遥知兄弟登高处，遍插茱萸少一人。",
+    "pinyin": [
+     "yáo",
+     "zhī",
+     "xiōng",
+     "dì",
+     "dēng",
+     "gāo",
+     "chù",
+     null,
+     "biàn",
+     "chā",
+     "zhū",
+     "yú",
+     "shǎo",
+     "yī",
+     "rén",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "为异客",
+    "pinyin": "wéi",
+    "why": "作为"
+   },
+   {
+    "anchor": "少一人",
+    "pinyin": "shǎo",
+    "why": "缺少"
+   }
+  ],
+  "notes": {
+   "九月九日": "重阳节",
+   "忆": "思念",
+   "山东": "华山以东，作者的家乡",
+   "异乡": "别的地方",
+   "为异客": "做外乡人",
+   "每逢": "每到",
+   "佳节": "美好的节日",
+   "倍思亲": "更加思念亲人",
+   "遥知": "远远地想到",
+   "登高处": "登高的地方",
+   "遍插": "都插上",
+   "茱萸": "一种有香气的植物",
+   "少一人": "少了我一个人"
+  }
+ },
+ {
+  "id": "g3下_48",
+  "title": "忆江南",
+  "dynasty": "唐代",
+  "author": "白居易",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_6ad0636b01a9.aspx",
+  "lines": [
+   {
+    "text": "江南好，风景旧曾谙。日出江花红胜火，春来江水绿如蓝。能不忆江南？",
+    "pinyin": [
+     "jiāng",
+     "nán",
+     "hǎo",
+     null,
+     "fēng",
+     "jǐng",
+     "jiù",
+     "céng",
+     "ān",
+     null,
+     "rì",
+     "chū",
+     "jiāng",
+     "huā",
+     "hóng",
+     "shèng",
+     "huǒ",
+     null,
+     "chūn",
+     "lái",
+     "jiāng",
+     "shuǐ",
+     "lǜ",
+     "rú",
+     "lán",
+     null,
+     "néng",
+     "bù",
+     "yì",
+     "jiāng",
+     "nán",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "忆": "回忆",
+   "江南": "长江以南",
+   "好": "美好",
+   "旧曾谙": "以前很熟悉",
+   "日出": "太阳出来",
+   "江花": "江边的花",
+   "红胜火": "比火还红",
+   "春来": "春天到来",
+   "江水绿如蓝": "江水绿得像蓝草",
+   "能不忆江南": "怎能不怀念江南"
+  }
+ },
+ {
+  "id": "g3下_49",
+  "title": "滁州西涧",
+  "dynasty": "唐代",
+  "author": "韦应物",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_f6bd6356c843.aspx",
+  "lines": [
+   {
+    "text": "独怜幽草涧边生，上有黄鹂深树鸣。",
+    "pinyin": [
+     "dú",
+     "lián",
+     "yōu",
+     "cǎo",
+     "jiàn",
+     "biān",
+     "shēng",
+     null,
+     "shàng",
+     "yǒu",
+     "huáng",
+     "lí",
+     "shēn",
+     "shù",
+     "míng",
+     null
+    ]
+   },
+   {
+    "text": "春潮带雨晚来急，野渡无人舟自横。",
+    "pinyin": [
+     "chūn",
+     "cháo",
+     "dài",
+     "yǔ",
+     "wǎn",
+     "lái",
+     "jí",
+     null,
+     "yě",
+     "dù",
+     "wú",
+     "rén",
+     "zhōu",
+     "zì",
+     "héng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "滁州": "地名",
+   "西涧": "西边的山涧",
+   "独怜": "特别喜爱",
+   "幽草": "幽静处的青草",
+   "涧边生": "长在山涧边",
+   "上有": "上面有",
+   "黄鹂": "黄莺",
+   "深树": "茂密的树丛",
+   "春潮": "春天的潮水",
+   "带雨晚来急": "夹着雨傍晚涨得很急",
+   "野渡": "郊外的渡口",
+   "无人舟自横": "没有人，小船自己横在水面"
+  }
+ },
+ {
+  "id": "g3下_50",
+  "title": "大林寺桃花",
+  "dynasty": "唐代",
+  "author": "白居易",
+  "stage": "三年级下",
+  "grade": 3,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_5e26797704a7.aspx",
+  "lines": [
+   {
+    "text": "人间四月芳菲尽，山寺桃花始盛开。",
+    "pinyin": [
+     "rén",
+     "jiān",
+     "sì",
+     "yuè",
+     "fāng",
+     "fēi",
+     "jìn",
+     null,
+     "shān",
+     "sì",
+     "táo",
+     "huā",
+     "shǐ",
+     "shèng",
+     "kāi",
+     null
+    ]
+   },
+   {
+    "text": "长恨春归无觅处，不知转入此中来。",
+    "pinyin": [
+     "cháng",
+     "hèn",
+     "chūn",
+     "guī",
+     "wú",
+     "mì",
+     "chù",
+     null,
+     "bù",
+     "zhī",
+     "zhuǎn",
+     "rù",
+     "cǐ",
+     "zhōng",
+     "lái",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "芳菲尽",
+    "pinyin": "jìn",
+    "why": "凋谢完"
+   },
+   {
+    "anchor": "长恨",
+    "pinyin": "cháng",
+    "why": "常常"
+   }
+  ],
+  "notes": {
+   "人间": "山下、世间",
+   "四月": "农历四月",
+   "芳菲": "花草的香气，指春天",
+   "尽": "完了、过去了",
+   "山寺": "山里的寺庙",
+   "始": "才",
+   "盛开": "正开着花",
+   "长恨": "常常遗憾",
+   "春归": "春天回去",
+   "无觅处": "找不到地方",
+   "不知": "没想到",
+   "转入": "转到这里来"
+  }
+ },
+ {
+  "id": "g4上_51",
+  "title": "暮江吟",
+  "dynasty": "唐代",
+  "author": "白居易",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_0daa9748bcb5.aspx",
+  "lines": [
+   {
+    "text": "一道残阳铺水中，半江瑟瑟半江红。",
+    "pinyin": [
+     "yī",
+     "dào",
+     "cán",
+     "yáng",
+     "pù",
+     "shuǐ",
+     "zhōng",
+     null,
+     "bàn",
+     "jiāng",
+     "sè",
+     "sè",
+     "bàn",
+     "jiāng",
+     "hóng",
+     null
+    ]
+   },
+   {
+    "text": "可怜九月初三夜，露似真珠月似弓。",
+    "pinyin": [
+     "kě",
+     "lián",
+     "jiǔ",
+     "yuè",
+     "chū",
+     "sān",
+     "yè",
+     null,
+     "lù",
+     "sì",
+     "zhēn",
+     "zhū",
+     "yuè",
+     "sì",
+     "gōng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "露似真珠",
+    "pinyin": "sì",
+    "why": "好像"
+   },
+   {
+    "anchor": "月似弓",
+    "pinyin": "sì",
+    "why": "好像"
+   }
+  ],
+  "notes": {
+   "暮江": "傍晚的江边",
+   "吟": "一种诗歌体裁",
+   "一道": "一片",
+   "残阳": "快落山的太阳",
+   "铺": "铺展开",
+   "瑟瑟": "青绿色，这里形容江水",
+   "可怜": "可爱",
+   "九月初三": "农历九月初三",
+   "露": "露水",
+   "似": "好像",
+   "真珠": "珍珠",
+   "月似弓": "月亮像一张弯弓"
+  }
+ },
+ {
+  "id": "g4上_52",
+  "title": "题西林壁",
+  "dynasty": "宋代",
+  "author": "苏轼",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_f2f5469a6044.aspx",
+  "lines": [
+   {
+    "text": "横看成岭侧成峰，远近高低各不同。",
+    "pinyin": [
+     "héng",
+     "kàn",
+     "chéng",
+     "lǐng",
+     "cè",
+     "chéng",
+     "fēng",
+     null,
+     "yuǎn",
+     "jìn",
+     "gāo",
+     "dī",
+     "gè",
+     "bù",
+     "tóng",
+     null
+    ]
+   },
+   {
+    "text": "不识庐山真面目，只缘身在此山中。",
+    "pinyin": [
+     "bù",
+     "shí",
+     "lú",
+     "shān",
+     "zhēn",
+     "miàn",
+     "mù",
+     null,
+     "zhǐ",
+     "yuán",
+     "shēn",
+     "zài",
+     "cǐ",
+     "shān",
+     "zhōng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "题": "写在……上面",
+   "西林壁": "西林寺的墙壁",
+   "横看": "从正面看",
+   "成岭": "变成山岭",
+   "侧成峰": "从侧面看变成山峰",
+   "远近高低": "从不同距离和高度",
+   "不同": "各不相同",
+   "不识": "看不清",
+   "庐山": "庐庐山",
+   "真面目": "本来的样子",
+   "只缘": "只因为",
+   "身在此山中": "自己就在这座山里"
+  }
+ },
+ {
+  "id": "g4上_53",
+  "title": "雪梅",
+  "dynasty": "宋代",
+  "author": "卢钺",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_8f1be8b774c2.aspx",
+  "lines": [
+   {
+    "text": "梅雪争春未肯降，骚人阁笔费评章。",
+    "pinyin": [
+     "méi",
+     "xuě",
+     "zhēng",
+     "chūn",
+     "wèi",
+     "kěn",
+     "jiàng",
+     null,
+     "sāo",
+     "rén",
+     "gé",
+     "bǐ",
+     "fèi",
+     "píng",
+     "zhāng",
+     null
+    ]
+   },
+   {
+    "text": "梅须逊雪三分白，雪却输梅一段香。",
+    "pinyin": [
+     "méi",
+     "xū",
+     "xùn",
+     "xuě",
+     "sān",
+     "fēn",
+     "bái",
+     null,
+     "xuě",
+     "què",
+     "shū",
+     "méi",
+     "yī",
+     "duàn",
+     "xiāng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "梅雪": "梅花和雪",
+   "争春": "争抢着报告春天",
+   "未肯降": "谁也不肯认输",
+   "骚人": "诗人",
+   "阁笔": "放下笔",
+   "评章": "评议高下",
+   "逊": "差、不如",
+   "三分白": "三分白净",
+   "却输": "却输给",
+   "一段香": "一阵清香"
+  }
+ },
+ {
+  "id": "g4上_54",
+  "title": "精卫填海",
+  "dynasty": "先秦",
+  "author": "《山海经·北山经》",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_1104052ed0fc.aspx",
+  "lines": [
+   {
+    "text": "炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。",
+    "pinyin": [
+     "yán",
+     "dì",
+     "zhī",
+     "shào",
+     "nǚ",
+     null,
+     "míng",
+     "yuē",
+     "nǚ",
+     "wá",
+     null,
+     "nǚ",
+     "wá",
+     "yóu",
+     "yú",
+     "dōng",
+     "hǎi",
+     null,
+     "nì",
+     "ér",
+     "bù",
+     "fǎn",
+     null,
+     "gù",
+     "wèi",
+     "jīng",
+     "wèi",
+     null,
+     "cháng",
+     "xián",
+     "xī",
+     "shān",
+     "zhī",
+     "mù",
+     "shí",
+     null,
+     "yǐ",
+     "yīn",
+     "yú",
+     "dōng",
+     "hǎi",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "炎帝": "古代传说中的帝王",
+   "少女": "小女儿",
+   "名曰": "名字叫",
+   "女娃": "炎帝女儿的名字",
+   "游": "游玩",
+   "东海": "东海",
+   "溺": "溺水、淹没",
+   "不返": "再也没回来",
+   "故": "所以",
+   "为": "变成",
+   "常衔": "经常叼着",
+   "西山": "西山",
+   "木石": "树枝和石子",
+   "堙": "填塞",
+   "于": "到"
+  }
+ },
+ {
+  "id": "g4上_55",
+  "title": "王戎不取道旁李",
+  "dynasty": "南北朝",
+  "author": "刘义庆",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_cfeddc2459c2.aspx",
+  "lines": [
+   {
+    "text": "王戎七岁，尝与诸小儿游。看道边李树多子折枝，诸儿竞走取之，唯戎不动。人问之，答曰：“树在道边而多子，此必苦李。”取之，信然。",
+    "pinyin": [
+     "wáng",
+     "róng",
+     "qī",
+     "suì",
+     null,
+     "cháng",
+     "yǔ",
+     "zhū",
+     "xiǎo",
+     "ér",
+     "yóu",
+     null,
+     "kàn",
+     "dào",
+     "biān",
+     "lǐ",
+     "shù",
+     "duō",
+     "zi",
+     "zhé",
+     "zhī",
+     null,
+     "zhū",
+     "ér",
+     "jìng",
+     "zǒu",
+     "qǔ",
+     "zhī",
+     null,
+     "wéi",
+     "róng",
+     "bù",
+     "dòng",
+     null,
+     "rén",
+     "wèn",
+     "zhī",
+     null,
+     "dá",
+     "yuē",
+     null,
+     null,
+     "shù",
+     "zài",
+     "dào",
+     "biān",
+     "ér",
+     "duō",
+     "zi",
+     null,
+     "cǐ",
+     "bì",
+     "kǔ",
+     "lǐ",
+     null,
+     null,
+     "qǔ",
+     "zhī",
+     null,
+     "xìn",
+     "rán",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "王戎": "古时候的孩子",
+   "尝": "曾经",
+   "与诸小儿游": "和许多小孩一起玩",
+   "看道边李树": "看见路边的李树",
+   "多子折枝": "结了很多果子把树枝压弯了",
+   "诸儿": "其他小孩",
+   "竞走": "争着跑过去",
+   "取之": "摘李子",
+   "唯": "只有",
+   "不动": "没有动",
+   "人问之": "有人问他",
+   "答曰": "回答说",
+   "树在道边而多子": "树长在路边还结这么多果子",
+   "此必苦李": "这一定是苦的李子",
+   "信然": "果然是这样"
+  }
+ },
+ {
+  "id": "g4上_56",
+  "title": "凉州词",
+  "dynasty": "唐代",
+  "author": "王翰",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_9312f5349cd7.aspx",
+  "lines": [
+   {
+    "text": "葡萄美酒夜光杯，欲饮琵琶马上催。",
+    "pinyin": [
+     "pú",
+     "táo",
+     "měi",
+     "jiǔ",
+     "yè",
+     "guāng",
+     "bēi",
+     null,
+     "yù",
+     "yǐn",
+     "pí",
+     "pá",
+     "mǎ",
+     "shàng",
+     "cuī",
+     null
+    ]
+   },
+   {
+    "text": "醉卧沙场君莫笑，古来征战几人回？",
+    "pinyin": [
+     "zuì",
+     "wò",
+     "shā",
+     "chǎng",
+     "jūn",
+     "mò",
+     "xiào",
+     null,
+     "gǔ",
+     "lái",
+     "zhēng",
+     "zhàn",
+     "jǐ",
+     "rén",
+     "huí",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "凉州词": "唐代乐曲名",
+   "葡萄美酒": "用葡萄酿的酒",
+   "夜光杯": "一种精美的酒杯",
+   "欲饮": "正要喝",
+   "琵琶": "一种乐器",
+   "马上催": "在马上催促出发",
+   "醉卧": "喝醉了躺下",
+   "沙场": "战场",
+   "君莫笑": "请你不要笑",
+   "古来": "自古以来",
+   "征战": "出征打仗",
+   "几人回": "几个人能回来"
+  }
+ },
+ {
+  "id": "g4上_57",
+  "title": "出塞",
+  "dynasty": "唐代",
+  "author": "王昌龄",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_b9e14c6e09aa.aspx",
+  "lines": [
+   {
+    "text": "秦时明月汉时关，万里长征人未还。",
+    "pinyin": [
+     "qín",
+     "shí",
+     "míng",
+     "yuè",
+     "hàn",
+     "shí",
+     "guān",
+     null,
+     "wàn",
+     "lǐ",
+     "cháng",
+     "zhēng",
+     "rén",
+     "wèi",
+     "huán",
+     null
+    ]
+   },
+   {
+    "text": "但使龙城飞将在，不教胡马度阴山。",
+    "pinyin": [
+     "dàn",
+     "shǐ",
+     "lóng",
+     "chéng",
+     "fēi",
+     "jiàng",
+     "zài",
+     null,
+     "bù",
+     "jiào",
+     "hú",
+     "mǎ",
+     "dù",
+     "yīn",
+     "shān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "人未还",
+    "pinyin": "huán",
+    "why": "返回"
+   },
+   {
+    "anchor": "飞将",
+    "pinyin": "jiàng",
+    "why": "将领"
+   },
+   {
+    "anchor": "不教",
+    "pinyin": "jiào",
+    "why": "不让"
+   }
+  ],
+  "notes": {
+   "出塞": "到边关去",
+   "秦时明月": "秦朝时的明月",
+   "汉时关": "汉朝时的关塞",
+   "长征": "远征",
+   "人未还": "人还没有回来",
+   "但使": "只要",
+   "龙城飞将": "指汉朝名将李广",
+   "不教": "不让",
+   "胡马": "敌人的马",
+   "度": "越过",
+   "阴山": "阴山山脉"
+  }
+ },
+ {
+  "id": "g4上_58",
+  "title": "夏日绝句",
+  "dynasty": "宋代",
+  "author": "李清照",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_e4cd80aceb52.aspx",
+  "lines": [
+   {
+    "text": "生当作人杰，死亦为鬼雄。",
+    "pinyin": [
+     "shēng",
+     "dàng",
+     "zuò",
+     "rén",
+     "jié",
+     null,
+     "sǐ",
+     "yì",
+     "wèi",
+     "guǐ",
+     "xióng",
+     null
+    ]
+   },
+   {
+    "text": "至今思项羽，不肯过江东。",
+    "pinyin": [
+     "zhì",
+     "jīn",
+     "sī",
+     "xiàng",
+     "yǔ",
+     null,
+     "bù",
+     "kěn",
+     "guò",
+     "jiāng",
+     "dōng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "生": "活着",
+   "当作": "应当做",
+   "人杰": "人中豪杰",
+   "死亦": "死了也要",
+   "鬼雄": "鬼中的英雄",
+   "至今": "到现在",
+   "思": "怀念",
+   "项羽": "古代的一位英雄",
+   "不肯": "不愿意",
+   "过江东": "逃回江东"
+  }
+ },
+ {
+  "id": "g4上_59",
+  "title": "赠刘景文",
+  "dynasty": "宋代",
+  "author": "苏轼",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_c987db20a4d7.aspx",
+  "lines": [
+   {
+    "text": "荷尽已无擎雨盖，菊残犹有傲霜枝。",
+    "pinyin": [
+     "hé",
+     "jǐn",
+     "yǐ",
+     "wú",
+     "qíng",
+     "yǔ",
+     "gài",
+     null,
+     "jú",
+     "cán",
+     "yóu",
+     "yǒu",
+     "ào",
+     "shuāng",
+     "zhī",
+     null
+    ]
+   },
+   {
+    "text": "一年好景君须记，最是橙黄橘绿时。",
+    "pinyin": [
+     "yī",
+     "nián",
+     "hǎo",
+     "jǐng",
+     "jūn",
+     "xū",
+     "jì",
+     null,
+     "zuì",
+     "shì",
+     "chéng",
+     "huáng",
+     "jú",
+     "lǜ",
+     "shí",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "荷尽": "荷花凋谢了",
+   "已无": "已经没有",
+   "擎雨盖": "举着雨伞一样的荷叶",
+   "菊残": "菊花残败",
+   "犹有": "还有",
+   "傲霜枝": "不怕寒霜的花枝",
+   "一年好景": "一年中最好的景色",
+   "君须记": "你要记住",
+   "最是": "正是",
+   "橙黄橘绿时": "橙子黄、橘子绿的时候"
+  }
+ },
+ {
+  "id": "g4上_60",
+  "title": "嫦娥",
+  "dynasty": "唐代",
+  "author": "李商隐",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_caef25db347c.aspx",
+  "lines": [
+   {
+    "text": "云母屏风烛影深，长河渐落晓星沉。",
+    "pinyin": [
+     "yún",
+     "mǔ",
+     "píng",
+     "fēng",
+     "zhú",
+     "yǐng",
+     "shēn",
+     null,
+     "cháng",
+     "hé",
+     "jiàn",
+     "luò",
+     "xiǎo",
+     "xīng",
+     "chén",
+     null
+    ]
+   },
+   {
+    "text": "嫦娥应悔偷灵药，碧海青天夜夜心。",
+    "pinyin": [
+     "cháng",
+     "é",
+     "yīng",
+     "huǐ",
+     "tōu",
+     "líng",
+     "yào",
+     null,
+     "bì",
+     "hǎi",
+     "qīng",
+     "tiān",
+     "yè",
+     "yè",
+     "xīn",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "云母屏风": "用云母石做的屏风",
+   "烛影深": "烛光渐渐暗淡",
+   "长河": "银河",
+   "渐落": "慢慢下沉",
+   "晓星": "启明星",
+   "沉": "落下",
+   "嫦娥": "神话中住在月亮上的仙女",
+   "应悔": "应该后悔",
+   "偷灵药": "偷吃了仙药",
+   "碧海青天": "碧蓝的大海和青色的天空",
+   "夜夜心": "每天夜里孤寂的心情"
+  }
+ },
+ {
+  "id": "g4上_61",
+  "title": "别董大",
+  "dynasty": "唐代",
+  "author": "高适",
+  "stage": "四年级上",
+  "grade": 4,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_4b3ccba01be6.aspx",
+  "lines": [
+   {
+    "text": "千里黄云白日曛，北风吹雁雪纷纷。",
+    "pinyin": [
+     "qiān",
+     "lǐ",
+     "huáng",
+     "yún",
+     "bái",
+     "rì",
+     "xūn",
+     null,
+     "běi",
+     "fēng",
+     "chuī",
+     "yàn",
+     "xuě",
+     "fēn",
+     "fēn",
+     null
+    ]
+   },
+   {
+    "text": "莫愁前路无知己，天下谁人不识君。",
+    "pinyin": [
+     "mò",
+     "chóu",
+     "qián",
+     "lù",
+     "wú",
+     "zhī",
+     "jǐ",
+     null,
+     "tiān",
+     "xià",
+     "shuí",
+     "rén",
+     "bù",
+     "shí",
+     "jūn",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "别": "送别",
+   "董大": "作者的朋友",
+   "黄云": "黄色的云",
+   "白日曛": "太阳昏暗无光",
+   "北风吹雁": "北风吹着大雁",
+   "雪纷纷": "大雪纷飞",
+   "莫愁": "不要发愁",
+   "前路": "前面的路",
+   "无知己": "没有知心朋友",
+   "天下": "全世界",
+   "谁人不识君": "谁不认识你"
+  }
+ },
+ {
+  "id": "g4下_62",
+  "title": "四时田园杂兴·其二十五",
+  "dynasty": "宋代",
+  "author": "范成大",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_6e4b9596b2f3.aspx",
+  "lines": [
+   {
+    "text": "梅子金黄杏子肥，麦花雪白菜花稀。",
+    "pinyin": [
+     "méi",
+     "zi",
+     "jīn",
+     "huáng",
+     "xìng",
+     "zi",
+     "féi",
+     null,
+     "mài",
+     "huā",
+     "xuě",
+     "bái",
+     "cài",
+     "huā",
+     "xī",
+     null
+    ]
+   },
+   {
+    "text": "日长篱落无人过，惟有蜻蜓蛱蝶飞。",
+    "pinyin": [
+     "rì",
+     "cháng",
+     "lí",
+     "luò",
+     "wú",
+     "rén",
+     "guò",
+     null,
+     "wéi",
+     "yǒu",
+     "qīng",
+     "tíng",
+     "jiá",
+     "dié",
+     "fēi",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "日长",
+    "pinyin": "cháng",
+    "why": "白天长"
+   }
+  ],
+  "notes": {
+   "四时": "四季",
+   "田园杂兴": "写田园生活的诗",
+   "梅子金黄": "梅子变黄了",
+   "杏子肥": "杏子长得饱满",
+   "麦花": "麦子的花",
+   "雪白": "像雪一样白",
+   "菜花稀": "油菜花稀疏了",
+   "日长": "白天变长了",
+   "篱落": "篱笆",
+   "无人过": "没有人经过",
+   "惟有": "只有",
+   "蜻蜓": "一种飞虫",
+   "蛱蝶": "蝴蝶",
+   "飞": "飞来飞去"
+  }
+ },
+ {
+  "id": "g4下_63",
+  "title": "宿新市徐公店",
+  "dynasty": "宋代",
+  "author": "杨万里",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_f92fb36ff846.aspx",
+  "lines": [
+   {
+    "text": "篱落疏疏一径深，树头新绿未成阴。",
+    "pinyin": [
+     "lí",
+     "luò",
+     "shū",
+     "shū",
+     "yī",
+     "jìng",
+     "shēn",
+     null,
+     "shù",
+     "tóu",
+     "xīn",
+     "lǜ",
+     "wèi",
+     "chéng",
+     "yīn",
+     null
+    ]
+   },
+   {
+    "text": "儿童急走追黄蝶，飞入菜花无处寻。",
+    "pinyin": [
+     "ér",
+     "tóng",
+     "jí",
+     "zǒu",
+     "zhuī",
+     "huáng",
+     "dié",
+     null,
+     "fēi",
+     "rù",
+     "cài",
+     "huā",
+     "wú",
+     "chǔ",
+     "xún",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "宿": "住宿",
+   "新市": "地名",
+   "徐公店": "姓徐的人开的旅店",
+   "篱落": "篱笆",
+   "疏疏": "稀稀疏疏",
+   "一径深": "一条小路伸向远处",
+   "树头": "树枝上",
+   "新绿": "刚长出的绿叶",
+   "未成阴": "还没有形成树荫",
+   "儿童": "小孩子",
+   "急走": "快跑",
+   "追": "追赶",
+   "黄蝶": "黄色的蝴蝶",
+   "飞入菜花": "飞进油菜花里",
+   "无处寻": "再也找不到了"
+  }
+ },
+ {
+  "id": "g4下_64",
+  "title": "清平乐·村居",
+  "dynasty": "宋代",
+  "author": "辛弃疾",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_03e80e28a0c2.aspx",
+  "lines": [
+   {
+    "text": "茅檐低小，溪上青青草。醉里吴音相媚好，白发谁家翁媪？",
+    "pinyin": [
+     "máo",
+     "yán",
+     "dī",
+     "xiǎo",
+     null,
+     "xī",
+     "shàng",
+     "qīng",
+     "qīng",
+     "cǎo",
+     null,
+     "zuì",
+     "lǐ",
+     "wú",
+     "yīn",
+     "xiāng",
+     "mèi",
+     "hǎo",
+     null,
+     "bái",
+     "fà",
+     "shuí",
+     "jiā",
+     "wēng",
+     "ǎo",
+     null
+    ]
+   },
+   {
+    "text": "大儿锄豆溪东，中儿正织鸡笼。最喜小儿亡赖，溪头卧剥莲蓬。",
+    "pinyin": [
+     "dà",
+     "ér",
+     "chú",
+     "dòu",
+     "xī",
+     "dōng",
+     null,
+     "zhōng",
+     "ér",
+     "zhèng",
+     "zhī",
+     "jī",
+     "lóng",
+     null,
+     "zuì",
+     "xǐ",
+     "xiǎo",
+     "ér",
+     "wáng",
+     "lài",
+     null,
+     "xī",
+     "tóu",
+     "wò",
+     "bō",
+     "lián",
+     "péng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "白发",
+    "pinyin": "fà",
+    "why": "头发"
+   }
+  ],
+  "notes": {
+   "清平乐": "词牌名",
+   "村居": "乡村生活",
+   "茅檐": "茅草盖的屋顶",
+   "低小": "又低又小",
+   "溪上": "小溪边",
+   "青青草": "绿油油的青草",
+   "醉里": "带着醉意",
+   "吴音": "吴地的方言",
+   "相媚好": "互相说笑取悦",
+   "白发": "白头发",
+   "翁媪": "老爷爷和老奶奶",
+   "大儿": "大儿子",
+   "锄豆": "在豆田里锄草",
+   "中儿": "二儿子",
+   "正织鸡笼": "正在编鸡笼",
+   "最喜": "最喜欢",
+   "小儿": "小儿子",
+   "亡赖": "同「无赖」，这里指顽皮可爱",
+   "卧剥莲蓬": "躺着剥莲子"
+  }
+ },
+ {
+  "id": "g4下_65",
+  "title": "芙蓉楼送辛渐",
+  "dynasty": "唐代",
+  "author": "王昌龄",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_f433a64dd504.aspx",
+  "lines": [
+   {
+    "text": "寒雨连江夜入吴，平明送客楚山孤。",
+    "pinyin": [
+     "hán",
+     "yǔ",
+     "lián",
+     "jiāng",
+     "yè",
+     "rù",
+     "wú",
+     null,
+     "píng",
+     "míng",
+     "sòng",
+     "kè",
+     "chǔ",
+     "shān",
+     "gū",
+     null
+    ]
+   },
+   {
+    "text": "洛阳亲友如相问，一片冰心在玉壶。",
+    "pinyin": [
+     "luò",
+     "yáng",
+     "qīn",
+     "yǒu",
+     "rú",
+     "xiāng",
+     "wèn",
+     null,
+     "yī",
+     "piàn",
+     "bīng",
+     "xīn",
+     "zài",
+     "yù",
+     "hú",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "芙蓉楼": "楼的名字",
+   "送辛渐": "送别朋友辛渐",
+   "寒雨": "寒冷的雨",
+   "连江": "满江都是",
+   "夜入吴": "夜里来到吴地",
+   "平明": "天亮的时候",
+   "送客": "送别客人",
+   "楚山": "楚地的山",
+   "孤": "孤零零",
+   "洛阳": "地名",
+   "亲友": "亲戚朋友",
+   "如相问": "如果问起我",
+   "一片冰心": "像冰一样纯洁的心",
+   "在玉壶": "放在玉壶里，比喻清白"
+  }
+ },
+ {
+  "id": "g4下_66",
+  "title": "塞下曲",
+  "dynasty": "唐代",
+  "author": "卢纶",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_9a9463173105.aspx",
+  "lines": [
+   {
+    "text": "月黑雁飞高，单于夜遁逃。",
+    "pinyin": [
+     "yuè",
+     "hēi",
+     "yàn",
+     "fēi",
+     "gāo",
+     null,
+     "chán",
+     "yú",
+     "yè",
+     "dùn",
+     "táo",
+     null
+    ]
+   },
+   {
+    "text": "欲将轻骑逐，大雪满弓刀。",
+    "pinyin": [
+     "yù",
+     "jiàng",
+     "qīng",
+     "qí",
+     "zhú",
+     null,
+     "dà",
+     "xuě",
+     "mǎn",
+     "gōng",
+     "dāo",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "欲将轻骑",
+    "pinyin": "jiàng",
+    "why": "率领"
+   }
+  ],
+  "notes": {
+   "塞下曲": "写边塞的诗",
+   "月黑": "没有月光",
+   "雁飞高": "大雁飞得很高",
+   "单于": "匈奴的首领",
+   "夜遁逃": "夜里逃跑",
+   "欲将": "正要率领",
+   "轻骑": "轻装的骑兵",
+   "逐": "追赶",
+   "大雪": "大雪",
+   "满弓刀": "落满了弓和刀"
+  }
+ },
+ {
+  "id": "g4下_67",
+  "title": "墨梅",
+  "dynasty": "元代",
+  "author": "王冕",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_82fd6027caf3.aspx",
+  "lines": [
+   {
+    "text": "我家洗砚池头树，朵朵花开淡墨痕。",
+    "pinyin": [
+     "wǒ",
+     "jiā",
+     "xǐ",
+     "yàn",
+     "chí",
+     "tóu",
+     "shù",
+     null,
+     "duǒ",
+     "duǒ",
+     "huā",
+     "kāi",
+     "dàn",
+     "mò",
+     "hén",
+     null
+    ]
+   },
+   {
+    "text": "不要人夸好颜色，只留清气满乾坤。",
+    "pinyin": [
+     "bú",
+     "yào",
+     "rén",
+     "kuā",
+     "hǎo",
+     "yán",
+     "sè",
+     null,
+     "zhǐ",
+     "liú",
+     "qīng",
+     "qì",
+     "mǎn",
+     "qián",
+     "kūn",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "墨梅": "用墨画梅花",
+   "我家": "我家",
+   "洗砚池": "洗毛笔砚台的水池",
+   "头": "边",
+   "树树": "每一棵",
+   "淡墨痕": "淡淡的墨迹",
+   "不要人夸": "不需要别人夸奖",
+   "好颜色": "好看的颜色",
+   "只留": "只留下",
+   "清气": "清香之气",
+   "乾坤": "天地之间"
+  }
+ },
+ {
+  "id": "g4下_68",
+  "title": "囊萤夜读",
+  "dynasty": "唐代",
+  "author": "《晋书》",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_a640d462c006.aspx",
+  "lines": [
+   {
+    "text": "胤恭勤不倦，博学多通。家贫不常得油，夏月则练囊盛数十萤火以照书，以夜继日焉。",
+    "pinyin": [
+     "yìn",
+     "gōng",
+     "qín",
+     "bù",
+     "juàn",
+     null,
+     "bó",
+     "xué",
+     "duō",
+     "tōng",
+     null,
+     "jiā",
+     "pín",
+     "bù",
+     "cháng",
+     "dé",
+     "yóu",
+     null,
+     "xià",
+     "yuè",
+     "zé",
+     "liàn",
+     "náng",
+     "shèng",
+     "shù",
+     "shí",
+     "yíng",
+     "huǒ",
+     "yǐ",
+     "zhào",
+     "shū",
+     null,
+     "yǐ",
+     "yè",
+     "jì",
+     "rì",
+     "yān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "囊萤": "用口袋装萤火虫",
+   "夜读": "夜里读书",
+   "胤": "车胤，古时候的人",
+   "恭勤": "恭敬勤奋",
+   "不倦": "不知疲倦",
+   "博学": "学问广博",
+   "多通": "懂得很多",
+   "家贫": "家里穷",
+   "不常得油": "常常没有灯油",
+   "夏月": "夏天",
+   "练囊": "白色的薄绢口袋",
+   "盛": "装",
+   "数十": "几十",
+   "萤火": "萤火虫",
+   "以照书": "用来照亮书本",
+   "以夜继日": "夜以继日",
+   "焉": "语气词"
+  }
+ },
+ {
+  "id": "g4下_69",
+  "title": "铁杵成针",
+  "dynasty": "宋代",
+  "author": "《方舆胜览》",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_9236b601a746.aspx",
+  "lines": [
+   {
+    "text": "磨针溪，在象耳山下。世传李太白读书山中，未成，弃去。过是溪，逢老媪方磨铁杵。问之，曰：“欲作针。”太白感其意，还卒业。",
+    "pinyin": [
+     "mó",
+     "zhēn",
+     "xī",
+     null,
+     "zài",
+     "xiàng",
+     "ěr",
+     "shān",
+     "xià",
+     null,
+     "shì",
+     "chuán",
+     "lǐ",
+     "tài",
+     "bái",
+     "dú",
+     "shū",
+     "shān",
+     "zhōng",
+     null,
+     "wèi",
+     "chéng",
+     null,
+     "qì",
+     "qù",
+     null,
+     "guò",
+     "shì",
+     "xī",
+     null,
+     "féng",
+     "lǎo",
+     "ǎo",
+     "fāng",
+     "mó",
+     "tiě",
+     "chǔ",
+     null,
+     "wèn",
+     "zhī",
+     null,
+     "yuē",
+     null,
+     null,
+     "yù",
+     "zuò",
+     "zhēn",
+     null,
+     null,
+     "tài",
+     "bái",
+     "gǎn",
+     "qí",
+     "yì",
+     null,
+     "hái",
+     "zú",
+     "yè",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "铁杵": "铁棒",
+   "成针": "磨成绣花针",
+   "磨针溪": "溪水的名字",
+   "象耳山": "山名",
+   "世传": "世人传说",
+   "李太白": "李白",
+   "读书山中": "在山中读书",
+   "未成": "没有学成",
+   "弃去": "放弃离开",
+   "过是溪": "经过这条小溪",
+   "逢": "遇到",
+   "老媪": "老妇人",
+   "方": "正在",
+   "磨铁杵": "磨铁棒",
+   "问之": "问她",
+   "曰": "说",
+   "欲作针": "想做成针",
+   "太白感其意": "李白被她的意志感动",
+   "还卒业": "回去完成了学业"
+  }
+ },
+ {
+  "id": "g4下_70",
+  "title": "卜算子·咏梅",
+  "dynasty": "近现代",
+  "author": "毛泽东",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_e8c610c2308b.aspx",
+  "lines": [
+   {
+    "text": "读陆游咏梅词，反其意而用之。",
+    "pinyin": [
+     "dú",
+     "lù",
+     "yóu",
+     "yǒng",
+     "méi",
+     "cí",
+     null,
+     "fǎn",
+     "qí",
+     "yì",
+     "ér",
+     "yòng",
+     "zhī",
+     null
+    ]
+   },
+   {
+    "text": "风雨送春归，飞雪迎春到。已是悬崖百丈冰，犹有花枝俏。",
+    "pinyin": [
+     "fēng",
+     "yǔ",
+     "sòng",
+     "chūn",
+     "guī",
+     null,
+     "fēi",
+     "xuě",
+     "yíng",
+     "chūn",
+     "dào",
+     null,
+     "yǐ",
+     "shì",
+     "xuán",
+     "yá",
+     "bǎi",
+     "zhàng",
+     "bīng",
+     null,
+     "yóu",
+     "yǒu",
+     "huā",
+     "zhī",
+     "qiào",
+     null
+    ]
+   },
+   {
+    "text": "俏也不争春，只把春来报。待到山花烂漫时，她在丛中笑。",
+    "pinyin": [
+     "qiào",
+     "yě",
+     "bù",
+     "zhēng",
+     "chūn",
+     null,
+     "zhǐ",
+     "bǎ",
+     "chūn",
+     "lái",
+     "bào",
+     null,
+     "dài",
+     "dào",
+     "shān",
+     "huā",
+     "làn",
+     "màn",
+     "shí",
+     null,
+     "tā",
+     "zài",
+     "cóng",
+     "zhōng",
+     "xiào",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "卜算子": "词牌名",
+   "咏梅": "歌咏梅花",
+   "风雨": "风和雨",
+   "送春归": "送走春天",
+   "飞雪": "飞舞的雪花",
+   "迎春到": "迎接春天到来",
+   "已是": "已经是",
+   "悬崖": "高高的山崖",
+   "百丈冰": "很厚的冰",
+   "犹有": "还有",
+   "花枝俏": "花枝美好",
+   "俏也不争春": "美好却不争抢春光",
+   "只把春来报": "只报告春天来了",
+   "待到": "等到",
+   "山花烂漫时": "漫山遍野开花的时候",
+   "她在丛中笑": "她在花丛中微笑"
+  }
+ },
+ {
+  "id": "g4下_71",
+  "title": "江畔独步寻花·其五",
+  "dynasty": "唐代",
+  "author": "杜甫",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_85e46c4b3dbc.aspx",
+  "lines": [
+   {
+    "text": "黄师塔前江水东，春光懒困倚微风。",
+    "pinyin": [
+     "huáng",
+     "shī",
+     "tǎ",
+     "qián",
+     "jiāng",
+     "shuǐ",
+     "dōng",
+     null,
+     "chūn",
+     "guāng",
+     "lǎn",
+     "kùn",
+     "yǐ",
+     "wēi",
+     "fēng",
+     null
+    ]
+   },
+   {
+    "text": "桃花一簇开无主，可爱深红爱浅红？",
+    "pinyin": [
+     "táo",
+     "huā",
+     "yī",
+     "cù",
+     "kāi",
+     "wú",
+     "zhǔ",
+     null,
+     "kě",
+     "ài",
+     "shēn",
+     "hóng",
+     "ài",
+     "qiǎn",
+     "hóng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "江畔": "江边",
+   "独步": "一个人散步",
+   "寻花": "赏花",
+   "黄师塔": "一座僧塔",
+   "江水东": "江水向东流",
+   "春光": "春天的景色",
+   "懒困": "困倦懒惰",
+   "倚微风": "靠着微风休息",
+   "桃花": "桃花",
+   "一簇": "一丛",
+   "无主": "没有人照管",
+   "可爱深红爱浅红": "是喜欢深红还是浅红呢"
+  }
+ },
+ {
+  "id": "g4下_72",
+  "title": "蜂",
+  "dynasty": "唐代",
+  "author": "罗隐",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_0cf974c0b70a.aspx",
+  "lines": [
+   {
+    "text": "不论平地与山尖，无限风光尽被占。",
+    "pinyin": [
+     "bù",
+     "lùn",
+     "píng",
+     "dì",
+     "yǔ",
+     "shān",
+     "jiān",
+     null,
+     "wú",
+     "xiàn",
+     "fēng",
+     "guāng",
+     "jǐn",
+     "bèi",
+     "zhàn",
+     null
+    ]
+   },
+   {
+    "text": "采得百花成蜜后，为谁辛苦为谁甜？",
+    "pinyin": [
+     "cǎi",
+     "dé",
+     "bǎi",
+     "huā",
+     "chéng",
+     "mì",
+     "hòu",
+     null,
+     "wèi",
+     "shuí",
+     "xīn",
+     "kǔ",
+     "wèi",
+     "shuí",
+     "tián",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "为谁辛苦为谁甜",
+    "pinyin": "wèi",
+    "why": "替、给"
+   }
+  ],
+  "notes": {
+   "不论": "不管",
+   "平地": "平坦的地",
+   "山尖": "山顶",
+   "无限": "没有穷尽",
+   "风光": "景色",
+   "尽被占": "全都被占了",
+   "采得": "采到",
+   "百花": "各种花",
+   "成蜜": "酿成蜜",
+   "为谁": "为了谁",
+   "辛苦": "辛劳",
+   "甜": "甘甜"
+  }
+ },
+ {
+  "id": "g4下_73",
+  "title": "独坐敬亭山",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "四年级下",
+  "grade": 4,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_1da5349ad9e4.aspx",
+  "lines": [
+   {
+    "text": "众鸟高飞尽，孤云独去闲。",
+    "pinyin": [
+     "zhòng",
+     "niǎo",
+     "gāo",
+     "fēi",
+     "jìn",
+     null,
+     "gū",
+     "yún",
+     "dú",
+     "qù",
+     "xián",
+     null
+    ]
+   },
+   {
+    "text": "相看两不厌，只有敬亭山。",
+    "pinyin": [
+     "xiāng",
+     "kàn",
+     "liǎng",
+     "bù",
+     "yàn",
+     null,
+     "zhǐ",
+     "yǒu",
+     "jìng",
+     "tíng",
+     "shān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "高飞尽",
+    "pinyin": "jìn",
+    "why": "完"
+   }
+  ],
+  "notes": {
+   "独坐": "一个人坐着",
+   "敬亭山": "敬亭山",
+   "众鸟": "许多鸟",
+   "高飞尽": "都高高飞走了",
+   "孤云": "一片孤零零的云",
+   "独去闲": "独自悠闲地飘走",
+   "相看": "互相望着",
+   "两不厌": "彼此都不觉得厌烦",
+   "只有": "只有"
+  }
+ },
+ {
+  "id": "g5上_74",
+  "title": "示儿",
+  "dynasty": "宋代",
+  "author": "陆游",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_966c8a76211f.aspx",
+  "lines": [
+   {
+    "text": "死去元知万事空，但悲不见九州同。",
+    "pinyin": [
+     "sǐ",
+     "qù",
+     "yuán",
+     "zhī",
+     "wàn",
+     "shì",
+     "kōng",
+     null,
+     "dàn",
+     "bēi",
+     "bú",
+     "jiàn",
+     "jiǔ",
+     "zhōu",
+     "tóng",
+     null
+    ]
+   },
+   {
+    "text": "王师北定中原日，家祭无忘告乃翁。",
+    "pinyin": [
+     "wáng",
+     "shī",
+     "běi",
+     "dìng",
+     "zhōng",
+     "yuán",
+     "rì",
+     null,
+     "jiā",
+     "jì",
+     "wú",
+     "wàng",
+     "gào",
+     "nǎi",
+     "wēng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "不见九州同",
+    "pinyin": "jiàn",
+    "why": "看见"
+   }
+  ],
+  "notes": {
+   "示儿": "给儿子看",
+   "死去": "我死以后",
+   "元知": "本来就知道",
+   "万事空": "什么都成空了",
+   "但": "只是",
+   "悲": "悲伤",
+   "不见": "看不到",
+   "九州同": "全国统一",
+   "王师": "朝廷的军队",
+   "北定": "向北平定",
+   "中原": "中原地区",
+   "日": "那一天",
+   "家祭": "家里祭祀",
+   "无忘": "不要忘记",
+   "告乃翁": "告诉你们的父亲"
+  }
+ },
+ {
+  "id": "g5上_75",
+  "title": "题临安邸",
+  "dynasty": "宋代",
+  "author": "林升",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_63f2cb1073ff.aspx",
+  "lines": [
+   {
+    "text": "山外青山楼外楼，西湖歌舞几时休？",
+    "pinyin": [
+     "shān",
+     "wài",
+     "qīng",
+     "shān",
+     "lóu",
+     "wài",
+     "lóu",
+     null,
+     "xī",
+     "hú",
+     "gē",
+     "wǔ",
+     "jǐ",
+     "shí",
+     "xiū",
+     null
+    ]
+   },
+   {
+    "text": "暖风熏得游人醉，直把杭州作汴州。",
+    "pinyin": [
+     "nuǎn",
+     "fēng",
+     "xūn",
+     "dé",
+     "yóu",
+     "rén",
+     "zuì",
+     null,
+     "zhí",
+     "bǎ",
+     "háng",
+     "zhōu",
+     "zuò",
+     "biàn",
+     "zhōu",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "题": "题写",
+   "临安": "南宋都城",
+   "邸": "旅店",
+   "山外青山": "青山之外还有青山",
+   "楼外楼": "高楼之外还有高楼",
+   "西湖歌舞": "西湖边的歌舞",
+   "几时休": "什么时候才能停止",
+   "暖风": "温暖的风",
+   "熏得": "吹得",
+   "游人": "游玩的人",
+   "醉": "陶醉、迷醉",
+   "直把": "简直把",
+   "杭州": "杭州",
+   "作汴州": "当作汴州，指南宋都城"
+  }
+ },
+ {
+  "id": "g5上_76",
+  "title": "己亥杂诗",
+  "dynasty": "清代",
+  "author": "龚自珍",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_838d9b401572.aspx",
+  "lines": [
+   {
+    "text": "九州生气恃风雷，万马齐喑究可哀。",
+    "pinyin": [
+     "jiǔ",
+     "zhōu",
+     "shēng",
+     "qì",
+     "shì",
+     "fēng",
+     "léi",
+     null,
+     "wàn",
+     "mǎ",
+     "qí",
+     "yīn",
+     "jiū",
+     "kě",
+     "āi",
+     null
+    ]
+   },
+   {
+    "text": "我劝天公重抖擞，不拘一格降人材。",
+    "pinyin": [
+     "wǒ",
+     "quàn",
+     "tiān",
+     "gōng",
+     "chóng",
+     "dǒu",
+     "sǒu",
+     null,
+     "bù",
+     "jū",
+     "yī",
+     "gé",
+     "jiàng",
+     "rén",
+     "cái",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "重抖擞",
+    "pinyin": "chóng",
+    "why": "重新"
+   }
+  ],
+  "notes": {
+   "己亥": "年份名",
+   "杂诗": "一组诗",
+   "九州": "全国",
+   "生气": "生机活力",
+   "恃": "依靠",
+   "风雷": "风和雷，比喻巨大的力量",
+   "万马齐喑": "所有的马都沉默不语",
+   "究": "终究",
+   "可哀": "令人悲哀",
+   "我劝": "我奉劝",
+   "天公": "老天爷",
+   "重抖擞": "重新振作精神",
+   "不拘一格": "不局限于一种规格",
+   "降": "降下、赐予",
+   "人材": "人才"
+  }
+ },
+ {
+  "id": "g5上_77",
+  "title": "少年中国说(节选)",
+  "dynasty": "近现代",
+  "author": "梁启超",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_9ebe5eef393d.aspx",
+  "lines": [
+   {
+    "text": "故今日之责任，不在他人，而全在我少年。少年智则国智，少年富则国富；少年强则国强，少年独立则国独立；少年自由则国自由；少年进步则国进步；少年胜于欧洲，则国胜于欧洲；少年雄于地球，则国雄于地球。",
+    "pinyin": [
+     "gù",
+     "jīn",
+     "rì",
+     "zhī",
+     "zé",
+     "rèn",
+     null,
+     "bù",
+     "zài",
+     "tā",
+     "rén",
+     null,
+     "ér",
+     "quán",
+     "zài",
+     "wǒ",
+     "shào",
+     "nián",
+     null,
+     "shào",
+     "nián",
+     "zhì",
+     "zé",
+     "guó",
+     "zhì",
+     null,
+     "shào",
+     "nián",
+     "fù",
+     "zé",
+     "guó",
+     "fù",
+     null,
+     "shào",
+     "nián",
+     "qiáng",
+     "zé",
+     "guó",
+     "qiáng",
+     null,
+     "shào",
+     "nián",
+     "dú",
+     "lì",
+     "zé",
+     "guó",
+     "dú",
+     "lì",
+     null,
+     "shào",
+     "nián",
+     "zì",
+     "yóu",
+     "zé",
+     "guó",
+     "zì",
+     "yóu",
+     null,
+     "shào",
+     "nián",
+     "jìn",
+     "bù",
+     "zé",
+     "guó",
+     "jìn",
+     "bù",
+     null,
+     "shào",
+     "nián",
+     "shèng",
+     "yú",
+     "ōu",
+     "zhōu",
+     null,
+     "zé",
+     "guó",
+     "shèng",
+     "yú",
+     "ōu",
+     "zhōu",
+     null,
+     "shào",
+     "nián",
+     "xióng",
+     "yú",
+     "dì",
+     "qiú",
+     null,
+     "zé",
+     "guó",
+     "xióng",
+     "yú",
+     "dì",
+     "qiú",
+     null
+    ]
+   },
+   {
+    "text": "红日初升，其道大光。河出伏流，一泻汪洋。潜龙腾渊，鳞爪飞扬。乳虎啸谷，百兽震惶。鹰隼试翼，风尘吸张。奇花初胎，矞矞皇皇。干将发硎，有作其芒。天戴其苍，地履其黄。纵有千古，横有八荒。前途似海，来日方长。",
+    "pinyin": [
+     "hóng",
+     "rì",
+     "chū",
+     "shēng",
+     null,
+     "qí",
+     "dào",
+     "dà",
+     "guāng",
+     null,
+     "hé",
+     "chū",
+     "fú",
+     "liú",
+     null,
+     "yī",
+     "xiè",
+     "wāng",
+     "yáng",
+     null,
+     "qián",
+     "lóng",
+     "téng",
+     "yuān",
+     null,
+     "lín",
+     "zhǎo",
+     "fēi",
+     "yáng",
+     null,
+     "rǔ",
+     "hǔ",
+     "xiào",
+     "gǔ",
+     null,
+     "bǎi",
+     "shòu",
+     "zhèn",
+     "huáng",
+     null,
+     "yīng",
+     "sǔn",
+     "shì",
+     "yì",
+     null,
+     "fēng",
+     "chén",
+     "xī",
+     "zhāng",
+     null,
+     "qí",
+     "huā",
+     "chū",
+     "tāi",
+     null,
+     "yù",
+     "yù",
+     "huáng",
+     "huáng",
+     null,
+     "gàn",
+     "jiàng",
+     "fā",
+     "xíng",
+     null,
+     "yǒu",
+     "zuò",
+     "qí",
+     "máng",
+     null,
+     "tiān",
+     "dài",
+     "qí",
+     "cāng",
+     null,
+     "dì",
+     "lǚ",
+     "qí",
+     "huáng",
+     null,
+     "zòng",
+     "yǒu",
+     "qiān",
+     "gǔ",
+     null,
+     "héng",
+     "yǒu",
+     "bā",
+     "huāng",
+     null,
+     "qián",
+     "tú",
+     "shì",
+     "hǎi",
+     null,
+     "lái",
+     "rì",
+     "fāng",
+     "cháng",
+     null
+    ]
+   },
+   {
+    "text": "美哉，我少年中国，与天不老！壮哉，我中国少年，与国无疆！",
+    "pinyin": [
+     "měi",
+     "zāi",
+     null,
+     "wǒ",
+     "shào",
+     "nián",
+     "zhōng",
+     "guó",
+     null,
+     "yǔ",
+     "tiān",
+     "bù",
+     "lǎo",
+     null,
+     "zhuàng",
+     "zāi",
+     null,
+     "wǒ",
+     "zhōng",
+     "guó",
+     "shào",
+     "nián",
+     null,
+     "yǔ",
+     "guó",
+     "wú",
+     "jiāng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "少年",
+    "pinyin": "shào",
+    "why": "年少"
+   }
+  ],
+  "notes": {
+   "少年中国": "年轻的中国",
+   "责任": "应做的事",
+   "不在他人": "不在于别人",
+   "全在我少年": "全靠我们少年",
+   "智": "有智慧",
+   "富": "富裕",
+   "强": "强大",
+   "独立": "自立",
+   "自由": "不受束缚",
+   "进步": "向前发展",
+   "胜于欧洲": "超过欧洲",
+   "雄于地球": "在地球上称雄",
+   "红日初升": "太阳刚刚升起",
+   "其道大光": "它的道路一片光明",
+   "河出伏流": "黄河从地下涌出",
+   "一泻汪洋": "一下子奔入浩荡的大海",
+   "潜龙腾渊": "潜伏的龙从深渊里腾起",
+   "鳞爪飞扬": "鳞片和爪子飞舞",
+   "乳虎啸谷": "小老虎在山谷里吼叫",
+   "百兽震惶": "各种野兽都害怕",
+   "鹰隼试翼": "老鹰展翅试飞",
+   "风尘吸张": "掀起狂风尘土",
+   "奇花初胎": "奇异的花刚开始孕育",
+   "矞矞皇皇": "光辉灿烂的样子",
+   "干将": "古代宝剑名",
+   "发硎": "刚在磨刀石上磨过",
+   "有作其芒": "发出光芒",
+   "天戴其苍": "头顶着青天",
+   "地履其黄": "脚踏着黄土",
+   "纵有千古": "从时间上说有悠久的历史",
+   "横有八荒": "从空间上说有辽阔的疆域",
+   "前途似海": "前途像大海一样广阔",
+   "来日方长": "未来的日子还很长",
+   "美哉": "美好啊",
+   "壮哉": "雄壮啊",
+   "与天不老": "和天一样永不衰老",
+   "与国无疆": "和国家一样永无止境"
+  }
+ },
+ {
+  "id": "g5上_78",
+  "title": "山居秋暝",
+  "dynasty": "唐代",
+  "author": "王维",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_44ba4afb80db.aspx",
+  "lines": [
+   {
+    "text": "空山新雨后，天气晚来秋。",
+    "pinyin": [
+     "kōng",
+     "shān",
+     "xīn",
+     "yǔ",
+     "hòu",
+     null,
+     "tiān",
+     "qì",
+     "wǎn",
+     "lái",
+     "qiū",
+     null
+    ]
+   },
+   {
+    "text": "明月松间照，清泉石上流。",
+    "pinyin": [
+     "míng",
+     "yuè",
+     "sōng",
+     "jiān",
+     "zhào",
+     null,
+     "qīng",
+     "quán",
+     "shí",
+     "shàng",
+     "liú",
+     null
+    ]
+   },
+   {
+    "text": "竹喧归浣女，莲动下渔舟。",
+    "pinyin": [
+     "zhú",
+     "xuān",
+     "guī",
+     "huàn",
+     "nǚ",
+     null,
+     "lián",
+     "dòng",
+     "xià",
+     "yú",
+     "zhōu",
+     null
+    ]
+   },
+   {
+    "text": "随意春芳歇，王孙自可留。",
+    "pinyin": [
+     "suí",
+     "yì",
+     "chūn",
+     "fāng",
+     "xiē",
+     null,
+     "wáng",
+     "sūn",
+     "zì",
+     "kě",
+     "liú",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "空山",
+    "pinyin": "kōng",
+    "why": "空旷"
+   }
+  ],
+  "notes": {
+   "山居": "住在山里",
+   "秋暝": "秋天的傍晚",
+   "空山": "空旷的山",
+   "新雨": "刚下过的雨",
+   "天气": "天气",
+   "晚来秋": "傍晚带来了秋意",
+   "明月": "明亮的月亮",
+   "松间照": "照在松林间",
+   "清泉": "清澈的泉水",
+   "石上流": "在石头上流淌",
+   "竹喧": "竹林里传来喧闹声",
+   "浣女": "洗衣服的姑娘",
+   "莲动": "莲叶摇动",
+   "下渔舟": "渔船顺流而下",
+   "随意": "任凭",
+   "春芳歇": "春天的花草凋谢了",
+   "王孙": "指诗人自己",
+   "自可留": "自然可以留下来"
+  }
+ },
+ {
+  "id": "g5上_79",
+  "title": "枫桥夜泊",
+  "dynasty": "唐代",
+  "author": "张继",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_6fb73f607ad3.aspx",
+  "lines": [
+   {
+    "text": "月落乌啼霜满天，江枫渔火对愁眠。",
+    "pinyin": [
+     "yuè",
+     "luò",
+     "wū",
+     "tí",
+     "shuāng",
+     "mǎn",
+     "tiān",
+     null,
+     "jiāng",
+     "fēng",
+     "yú",
+     "huǒ",
+     "duì",
+     "chóu",
+     "mián",
+     null
+    ]
+   },
+   {
+    "text": "姑苏城外寒山寺，夜半钟声到客船。",
+    "pinyin": [
+     "gū",
+     "sū",
+     "chéng",
+     "wài",
+     "hán",
+     "shān",
+     "sì",
+     null,
+     "yè",
+     "bàn",
+     "zhōng",
+     "shēng",
+     "dào",
+     "kè",
+     "chuán",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "枫桥": "桥的名字",
+   "夜泊": "夜里把船停泊在岸边",
+   "月落": "月亮落下",
+   "乌啼": "乌鸦叫",
+   "霜满天": "寒霜满天，形容很冷",
+   "江枫": "江边的枫树",
+   "渔火": "渔船上的灯火",
+   "对愁眠": "伴着忧愁入睡",
+   "姑苏": "苏州",
+   "城外": "城的外面",
+   "寒山寺": "寺庙的名字",
+   "夜半": "半夜",
+   "钟声": "敲钟的声音",
+   "到客船": "传到客船上"
+  }
+ },
+ {
+  "id": "g5上_80",
+  "title": "早春呈水部张十八员外",
+  "dynasty": "唐代",
+  "author": "韩愈",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_7e09f12b287c.aspx",
+  "lines": [
+   {
+    "text": "天街小雨润如酥，草色遥看近却无。",
+    "pinyin": [
+     "tiān",
+     "jiē",
+     "xiǎo",
+     "yǔ",
+     "rùn",
+     "rú",
+     "sū",
+     null,
+     "cǎo",
+     "sè",
+     "yáo",
+     "kàn",
+     "jìn",
+     "què",
+     "wú",
+     null
+    ]
+   },
+   {
+    "text": "最是一年春好处，绝胜烟柳满皇都。",
+    "pinyin": [
+     "zuì",
+     "shì",
+     "yī",
+     "nián",
+     "chūn",
+     "hǎo",
+     "chù",
+     null,
+     "jué",
+     "shèng",
+     "yān",
+     "liǔ",
+     "mǎn",
+     "huáng",
+     "dōu",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "早春": "初春",
+   "呈": "送给",
+   "水部": "官名",
+   "天街": "京城的街道",
+   "小雨润如酥": "小雨细滑像酥油",
+   "草色遥看近却无": "远看有草色近看却没有",
+   "最是一年春好处": "这是一年中春天最好的时候",
+   "绝胜": "远远胜过",
+   "烟柳": "像烟雾一样的柳色",
+   "满皇都": "布满京城"
+  }
+ },
+ {
+  "id": "g5上_81",
+  "title": "古人谈读书",
+  "dynasty": "宋代",
+  "author": "《论语》、朱熹",
+  "note": "由《论语》选段与朱熹《训学斋规》选段合编",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_04f7c4ccfa13.aspx",
+  "lines": [
+   {
+    "text": "知之为知之，不知为不知，是知也。敏而好学，不耻下问。默而识之，学而不厌，诲人不倦。我非生而知之者，好古，敏以求之者也。吾尝终日不食，终夜不寝，以思，无益，不如学也。",
+    "pinyin": [
+     "zhī",
+     "zhī",
+     "wéi",
+     "zhī",
+     "zhī",
+     null,
+     "bù",
+     "zhī",
+     "wèi",
+     "bù",
+     "zhī",
+     null,
+     "shì",
+     "zhī",
+     "yě",
+     null,
+     "mǐn",
+     "ér",
+     "hào",
+     "xué",
+     null,
+     "bù",
+     "chǐ",
+     "xià",
+     "wèn",
+     null,
+     "mò",
+     "ér",
+     "shí",
+     "zhī",
+     null,
+     "xué",
+     "ér",
+     "bù",
+     "yàn",
+     null,
+     "huì",
+     "rén",
+     "bù",
+     "juàn",
+     null,
+     "wǒ",
+     "fēi",
+     "shēng",
+     "ér",
+     "zhī",
+     "zhī",
+     "zhě",
+     null,
+     "hào",
+     "gǔ",
+     null,
+     "mǐn",
+     "yǐ",
+     "qiú",
+     "zhī",
+     "zhě",
+     "yě",
+     null,
+     "wú",
+     "cháng",
+     "zhōng",
+     "rì",
+     "bù",
+     "shí",
+     null,
+     "zhōng",
+     "yè",
+     "bù",
+     "qǐn",
+     null,
+     "yǐ",
+     "sī",
+     null,
+     "wú",
+     "yì",
+     null,
+     "bù",
+     "rú",
+     "xué",
+     "yě",
+     null
+    ]
+   },
+   {
+    "text": "余尝谓读书有三到，谓心到、眼到、口到。心不在此，则眼不看仔细，心眼既不专一，却只漫浪诵读，决不能记，记亦不能久也。三到之中，心到最急。心既到矣，眼口岂不到乎？",
+    "pinyin": [
+     "yú",
+     "cháng",
+     "wèi",
+     "dú",
+     "shū",
+     "yǒu",
+     "sān",
+     "dào",
+     null,
+     "wèi",
+     "xīn",
+     "dào",
+     null,
+     "yǎn",
+     "dào",
+     null,
+     "kǒu",
+     "dào",
+     null,
+     "xīn",
+     "bù",
+     "zài",
+     "cǐ",
+     null,
+     "zé",
+     "yǎn",
+     "bù",
+     "kàn",
+     "zǐ",
+     "xì",
+     null,
+     "xīn",
+     "yǎn",
+     "jì",
+     "bù",
+     "zhuān",
+     "yī",
+     null,
+     "què",
+     "zhǐ",
+     "màn",
+     "làng",
+     "sòng",
+     "dú",
+     null,
+     "jué",
+     "bù",
+     "néng",
+     "jì",
+     null,
+     "jì",
+     "yì",
+     "bù",
+     "néng",
+     "jiǔ",
+     "yě",
+     null,
+     "sān",
+     "dào",
+     "zhī",
+     "zhōng",
+     null,
+     "xīn",
+     "dào",
+     "zuì",
+     "jí",
+     null,
+     "xīn",
+     "jì",
+     "dào",
+     "yǐ",
+     null,
+     "yǎn",
+     "kǒu",
+     "qǐ",
+     "bù",
+     "dào",
+     "hū",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "知": "同「智」，聪明",
+   "之": "它，指知识",
+   "为": "就是",
+   "不知": "不知道",
+   "是知也": "这才是真正的聪明",
+   "敏": "聪敏",
+   "好学": "喜欢学习",
+   "不耻下问": "不以向不如自己的人请教为耻",
+   "默而识之": "默默地记住",
+   "学而不厌": "学习总不觉得满足",
+   "诲人不倦": "教别人从不疲倦",
+   "我非生而知之者": "我不是生下来就有知识的",
+   "好古": "喜爱古代文化",
+   "敏以求之者也": "勤奋努力去求得的人",
+   "心到": "心思用到",
+   "眼到": "眼睛看到",
+   "口到": "嘴巴读到",
+   "心到最急": "心到最重要",
+   "眼口岂不到乎": "眼睛和嘴巴难道会不到吗"
+  }
+ },
+ {
+  "id": "g5上_82",
+  "title": "乞巧",
+  "dynasty": "唐代",
+  "author": "林杰",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_e152d043be94.aspx",
+  "lines": [
+   {
+    "text": "七夕今宵看碧霄，牵牛织女渡河桥。",
+    "pinyin": [
+     "qī",
+     "xī",
+     "jīn",
+     "xiāo",
+     "kàn",
+     "bì",
+     "xiāo",
+     null,
+     "qiān",
+     "niú",
+     "zhī",
+     "nǚ",
+     "dù",
+     "hé",
+     "qiáo",
+     null
+    ]
+   },
+   {
+    "text": "家家乞巧望秋月，穿尽红丝几万条。",
+    "pinyin": [
+     "jiā",
+     "jiā",
+     "qǐ",
+     "qiǎo",
+     "wàng",
+     "qiū",
+     "yuè",
+     null,
+     "chuān",
+     "jǐn",
+     "hóng",
+     "sī",
+     "jǐ",
+     "wàn",
+     "tiáo",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "乞巧": "向织女乞求巧手",
+   "七夕": "农历七月初七",
+   "今宵": "今天夜里",
+   "碧霄": "蓝色的天空",
+   "牵牛织女": "牛郎织女",
+   "渡河桥": "过鹊桥相会",
+   "家家": "每家每户",
+   "望秋月": "望着秋天的月亮",
+   "穿尽": "穿完了",
+   "红丝": "红线",
+   "几万条": "几万条"
+  }
+ },
+ {
+  "id": "g5上_83",
+  "title": "游子吟",
+  "dynasty": "唐代",
+  "author": "孟郊",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_161d06b0b556.aspx",
+  "lines": [
+   {
+    "text": "慈母手中线，游子身上衣。",
+    "pinyin": [
+     "cí",
+     "mǔ",
+     "shǒu",
+     "zhōng",
+     "xiàn",
+     null,
+     "yóu",
+     "zi",
+     "shēn",
+     "shàng",
+     "yī",
+     null
+    ]
+   },
+   {
+    "text": "临行密密缝，意恐迟迟归。",
+    "pinyin": [
+     "lín",
+     "xíng",
+     "mì",
+     "mì",
+     "fèng",
+     null,
+     "yì",
+     "kǒng",
+     "chí",
+     "chí",
+     "guī",
+     null
+    ]
+   },
+   {
+    "text": "谁言寸草心，报得三春晖。",
+    "pinyin": [
+     "shuí",
+     "yán",
+     "cùn",
+     "cǎo",
+     "xīn",
+     null,
+     "bào",
+     "dé",
+     "sān",
+     "chūn",
+     "huī",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "临行",
+    "pinyin": "xíng",
+    "why": "出行"
+   }
+  ],
+  "notes": {
+   "游子": "离家在外的人",
+   "吟": "一种诗体",
+   "慈母": "慈爱的母亲",
+   "手中线": "手里的针线",
+   "身上衣": "身上穿的衣服",
+   "临行": "临出发前",
+   "密密缝": "一针一针细细地缝",
+   "意恐": "心里担心",
+   "迟迟归": "很久才回来",
+   "谁言": "谁说",
+   "寸草心": "小草一样微弱的心意，比喻子女的心",
+   "报得": "能报答",
+   "三春晖": "春天的阳光，比喻母爱"
+  }
+ },
+ {
+  "id": "g5上_84",
+  "title": "渔歌子·西塞山前白鹭飞",
+  "dynasty": "唐代",
+  "author": "张志和",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_ee72baa043c8.aspx",
+  "lines": [
+   {
+    "text": "西塞山前白鹭飞，桃花流水鳜鱼肥。",
+    "pinyin": [
+     "xī",
+     "sāi",
+     "shān",
+     "qián",
+     "bái",
+     "lù",
+     "fēi",
+     null,
+     "táo",
+     "huā",
+     "liú",
+     "shuǐ",
+     "guì",
+     "yú",
+     "féi",
+     null
+    ]
+   },
+   {
+    "text": "青箬笠，绿蓑衣，斜风细雨不须归。",
+    "pinyin": [
+     "qīng",
+     "ruò",
+     "lì",
+     null,
+     "lǜ",
+     "suō",
+     "yī",
+     null,
+     "xié",
+     "fēng",
+     "xì",
+     "yǔ",
+     "bù",
+     "xū",
+     "guī",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "渔歌子": "词牌名",
+   "西塞山": "山的名字",
+   "白鹭": "白鹭鸟",
+   "飞": "飞翔",
+   "桃花流水": "桃花盛开、流水潺潺",
+   "鳜鱼": "一种鱼",
+   "肥": "肥美",
+   "青箬笠": "青色的斗笠",
+   "绿蓑衣": "绿色的蓑衣",
+   "斜风": "微微的风",
+   "细雨": "细细的雨",
+   "不须归": "不用回家"
+  }
+ },
+ {
+  "id": "g5上_85",
+  "title": "观书有感·其一",
+  "dynasty": "宋代",
+  "author": "朱熹",
+  "stage": "五年级上",
+  "grade": 5,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_4c1364cb1da5.aspx",
+  "lines": [
+   {
+    "text": "半亩方塘一鉴开，天光云影共徘徊。",
+    "pinyin": [
+     "bàn",
+     "mǔ",
+     "fāng",
+     "táng",
+     "yī",
+     "jiàn",
+     "kāi",
+     null,
+     "tiān",
+     "guāng",
+     "yún",
+     "yǐng",
+     "gòng",
+     "pái",
+     "huái",
+     null
+    ]
+   },
+   {
+    "text": "问渠那得清如许？为有源头活水来。",
+    "pinyin": [
+     "wèn",
+     "qú",
+     "nà",
+     "dé",
+     "qīng",
+     "rú",
+     "xǔ",
+     null,
+     "wèi",
+     "yǒu",
+     "yuán",
+     "tóu",
+     "huó",
+     "shuǐ",
+     "lái",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "为有源头",
+    "pinyin": "wèi",
+    "why": "因为"
+   }
+  ],
+  "notes": {
+   "观书有感": "读书后的感想",
+   "半亩方塘": "半亩大的池塘",
+   "一鉴开": "像一面打开的镜子",
+   "天光": "天的光亮",
+   "云影": "云的影子",
+   "共徘徊": "一起在水面移动",
+   "问渠": "问它",
+   "那得": "怎么会",
+   "清如许": "这样清澈",
+   "为": "因为",
+   "源头": "水的来源",
+   "活水": "流动的水"
+  }
+ },
+ {
+  "id": "g5下_86",
+  "title": "四时田园杂兴·其三十一",
+  "dynasty": "宋代",
+  "author": "范成大",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_9d5e3f5ee21f.aspx",
+  "lines": [
+   {
+    "text": "昼出耘田夜绩麻，村庄儿女各当家。",
+    "pinyin": [
+     "zhòu",
+     "chū",
+     "yún",
+     "tián",
+     "yè",
+     "jì",
+     "má",
+     null,
+     "cūn",
+     "zhuāng",
+     "ér",
+     "nǚ",
+     "gè",
+     "dāng",
+     "jiā",
+     null
+    ]
+   },
+   {
+    "text": "童孙未解供耕织，也傍桑阴学种瓜。",
+    "pinyin": [
+     "tóng",
+     "sūn",
+     "wèi",
+     "jiě",
+     "gōng",
+     "gēng",
+     "zhī",
+     null,
+     "yě",
+     "bàng",
+     "sāng",
+     "yīn",
+     "xué",
+     "zhòng",
+     "guā",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "学种瓜",
+    "pinyin": "zhòng",
+    "why": "种植"
+   }
+  ],
+  "notes": {
+   "昼出": "白天出去",
+   "耘田": "给田里除草",
+   "夜绩麻": "夜晚搓麻线",
+   "村庄": "村子里",
+   "儿女": "男男女女",
+   "各当家": "各自担当家中事务",
+   "童孙": "小孩子",
+   "未解": "不懂得",
+   "供": "从事",
+   "耕织": "耕田和织布",
+   "傍": "靠近",
+   "桑阴": "桑树的树荫",
+   "学种瓜": "学着种瓜"
+  }
+ },
+ {
+  "id": "g5下_87",
+  "title": "稚子弄冰",
+  "dynasty": "宋代",
+  "author": "杨万里",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_4bb194abd528.aspx",
+  "lines": [
+   {
+    "text": "稚子金盆脱晓冰，彩丝穿取当银钲。",
+    "pinyin": [
+     "zhì",
+     "zi",
+     "jīn",
+     "pén",
+     "tuō",
+     "xiǎo",
+     "bīng",
+     null,
+     "cǎi",
+     "sī",
+     "chuān",
+     "qǔ",
+     "dāng",
+     "yín",
+     "zhēng",
+     null
+    ]
+   },
+   {
+    "text": "敲成玉磬穿林响，忽作玻璃碎地声。",
+    "pinyin": [
+     "qiāo",
+     "chéng",
+     "yù",
+     "qìng",
+     "chuān",
+     "lín",
+     "xiǎng",
+     null,
+     "hū",
+     "zuò",
+     "bō",
+     "lí",
+     "suì",
+     "dì",
+     "shēng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "稚子": "小孩子",
+   "弄冰": "玩冰",
+   "金盆": "铜盆",
+   "脱晓冰": "早晨把冰从盆里取出来",
+   "彩丝": "彩色的丝线",
+   "穿取": "穿起来",
+   "银钲": "银色的钲，一种乐器",
+   "敲成": "敲出",
+   "玉磬": "玉做的磬，一种乐器",
+   "穿林响": "响声穿过树林",
+   "忽作": "忽然变成",
+   "玻璃碎地声": "像玻璃摔碎在地上的声音"
+  }
+ },
+ {
+  "id": "g5下_88",
+  "title": "村晚",
+  "dynasty": "宋代",
+  "author": "雷震",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_be04bba6288c.aspx",
+  "lines": [
+   {
+    "text": "草满池塘水满陂，山衔落日浸寒漪。",
+    "pinyin": [
+     "cǎo",
+     "mǎn",
+     "chí",
+     "táng",
+     "shuǐ",
+     "mǎn",
+     "bēi",
+     null,
+     "shān",
+     "xián",
+     "luò",
+     "rì",
+     "jìn",
+     "hán",
+     "yī",
+     null
+    ]
+   },
+   {
+    "text": "牧童归去横牛背，短笛无腔信口吹。",
+    "pinyin": [
+     "mù",
+     "tóng",
+     "guī",
+     "qù",
+     "héng",
+     "niú",
+     "bèi",
+     null,
+     "duǎn",
+     "dí",
+     "wú",
+     "qiāng",
+     "xìn",
+     "kǒu",
+     "chuī",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "村晚": "乡村的傍晚",
+   "草满池塘": "池塘边长满了草",
+   "水满陂": "池水涨满了塘岸",
+   "山衔落日": "山好像衔着落日",
+   "浸寒漪": "倒映在清凉的水波里",
+   "牧童": "放牛的孩子",
+   "归去": "回家去",
+   "横牛背": "横坐在牛背上",
+   "短笛": "短短的笛子",
+   "无腔": "没有固定曲调",
+   "信口吹": "随口吹"
+  }
+ },
+ {
+  "id": "g5下_89",
+  "title": "从军行七首·其四",
+  "dynasty": "唐代",
+  "author": "王昌龄",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_d1129db241ec.aspx",
+  "lines": [
+   {
+    "text": "青海长云暗雪山，孤城遥望玉门关。",
+    "pinyin": [
+     "qīng",
+     "hǎi",
+     "cháng",
+     "yún",
+     "àn",
+     "xuě",
+     "shān",
+     null,
+     "gū",
+     "chéng",
+     "yáo",
+     "wàng",
+     "yù",
+     "mén",
+     "guān",
+     null
+    ]
+   },
+   {
+    "text": "黄沙百战穿金甲，不破楼兰终不还。",
+    "pinyin": [
+     "huáng",
+     "shā",
+     "bǎi",
+     "zhàn",
+     "chuān",
+     "jīn",
+     "jiǎ",
+     null,
+     "bù",
+     "pò",
+     "lóu",
+     "lán",
+     "zhōng",
+     "bù",
+     "huán",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "长云",
+    "pinyin": "cháng",
+    "why": "绵长"
+   },
+   {
+    "anchor": "终不还",
+    "pinyin": "huán",
+    "why": "返回"
+   }
+  ],
+  "notes": {
+   "从军行": "写军队生活的诗",
+   "青海": "青海湖",
+   "长云": "绵长的云",
+   "暗雪山": "使雪山变得昏暗",
+   "孤城": "孤零零的城",
+   "遥望": "远远地望",
+   "玉门关": "边关的名字",
+   "黄沙": "黄色的沙地",
+   "百战": "经历很多次战斗",
+   "穿金甲": "磨穿了铠甲",
+   "不破": "不打败",
+   "楼兰": "古代西域国家，这里指敌人",
+   "终不还": "终究不回来"
+  }
+ },
+ {
+  "id": "g5下_90",
+  "title": "秋夜将晓出篱门迎凉有感二首·其二",
+  "dynasty": "宋代",
+  "author": "陆游",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_dbabcfab1a1b.aspx",
+  "lines": [
+   {
+    "text": "三万里河东入海，五千仞岳上摩天。",
+    "pinyin": [
+     "sān",
+     "wàn",
+     "lǐ",
+     "hé",
+     "dōng",
+     "rù",
+     "hǎi",
+     null,
+     "wǔ",
+     "qiān",
+     "rèn",
+     "yuè",
+     "shàng",
+     "mó",
+     "tiān",
+     null
+    ]
+   },
+   {
+    "text": "遗民泪尽胡尘里，南望王师又一年。",
+    "pinyin": [
+     "yí",
+     "mín",
+     "lèi",
+     "jǐn",
+     "hú",
+     "chén",
+     "lǐ",
+     null,
+     "nán",
+     "wàng",
+     "wáng",
+     "shī",
+     "yòu",
+     "yī",
+     "nián",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "将晓": "天快亮时",
+   "出篱门": "走出篱笆门",
+   "迎凉": "迎接凉风",
+   "有感": "有所感想",
+   "三万里河": "很长的黄河",
+   "东入海": "向东流入大海",
+   "五千仞岳": "很高的华山",
+   "上摩天": "高得碰到天",
+   "遗民": "沦陷区的百姓",
+   "泪尽": "眼泪都流干了",
+   "胡尘": "敌人的统治下",
+   "南望": "向南盼望",
+   "王师": "朝廷的军队",
+   "又一年": "又是一年"
+  }
+ },
+ {
+  "id": "g5下_91",
+  "title": "闻官军收河南河北",
+  "dynasty": "唐代",
+  "author": "杜甫",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_519029b7355c.aspx",
+  "lines": [
+   {
+    "text": "剑外忽传收蓟北，初闻涕泪满衣裳。",
+    "pinyin": [
+     "jiàn",
+     "wài",
+     "hū",
+     "chuán",
+     "shōu",
+     "jì",
+     "běi",
+     null,
+     "chū",
+     "wén",
+     "tì",
+     "lèi",
+     "mǎn",
+     "yī",
+     "shang",
+     null
+    ]
+   },
+   {
+    "text": "却看妻子愁何在，漫卷诗书喜欲狂。",
+    "pinyin": [
+     "què",
+     "kàn",
+     "qī",
+     "zǐ",
+     "chóu",
+     "hé",
+     "zài",
+     null,
+     "màn",
+     "juǎn",
+     "shī",
+     "shū",
+     "xǐ",
+     "yù",
+     "kuáng",
+     null
+    ]
+   },
+   {
+    "text": "白日放歌须纵酒，青春作伴好还乡。",
+    "pinyin": [
+     "bái",
+     "rì",
+     "fàng",
+     "gē",
+     "xū",
+     "zòng",
+     "jiǔ",
+     null,
+     "qīng",
+     "chūn",
+     "zuò",
+     "bàn",
+     "hǎo",
+     "huán",
+     "xiāng",
+     null
+    ]
+   },
+   {
+    "text": "即从巴峡穿巫峡，便下襄阳向洛阳。",
+    "pinyin": [
+     "jí",
+     "cóng",
+     "bā",
+     "xiá",
+     "chuān",
+     "wū",
+     "xiá",
+     null,
+     "biàn",
+     "xià",
+     "xiāng",
+     "yáng",
+     "xiàng",
+     "luò",
+     "yáng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "闻": "听说",
+   "官军": "朝廷的军队",
+   "收": "收复",
+   "河南河北": "黄河以南和以北的地方",
+   "剑外": "剑门关以南，指四川",
+   "忽传": "忽然传来",
+   "收蓟北": "收复蓟北一带",
+   "初闻": "刚听到",
+   "涕泪": "眼泪鼻涕",
+   "满衣裳": "沾满了衣裳",
+   "却看": "回头看",
+   "妻子": "妻子儿女",
+   "愁何在": "忧愁都不见了",
+   "漫卷": "胡乱地卷起",
+   "诗书": "书本",
+   "喜欲狂": "高兴得快要发狂",
+   "白日": "白天",
+   "放歌": "放声歌唱",
+   "须纵酒": "要开怀喝酒",
+   "青春": "春天的景物",
+   "作伴": "作伴",
+   "好还乡": "正好返回家乡",
+   "即从": "就从",
+   "巴峡": "地名",
+   "穿巫峡": "穿过巫峡",
+   "便下": "就顺流而下",
+   "襄阳": "地名",
+   "向洛阳": "前往洛阳"
+  }
+ },
+ {
+  "id": "g5下_92",
+  "title": "自相矛盾",
+  "dynasty": "先秦",
+  "author": "韩非",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_d52e05980359.aspx",
+  "lines": [
+   {
+    "text": "楚人有鬻盾与矛者，誉之曰：“吾盾之坚，物莫能陷也。”又誉其矛曰：“吾矛之利，于物无不陷也。”或曰：“以子之矛陷子之盾，何如？”其人弗能应也。夫不可陷之盾与无不陷之矛，不可同世而立。",
+    "pinyin": [
+     "chǔ",
+     "rén",
+     "yǒu",
+     "yù",
+     "dùn",
+     "yǔ",
+     "máo",
+     "zhě",
+     null,
+     "yù",
+     "zhī",
+     "yuē",
+     null,
+     null,
+     "wú",
+     "dùn",
+     "zhī",
+     "jiān",
+     null,
+     "wù",
+     "mò",
+     "néng",
+     "xiàn",
+     "yě",
+     null,
+     null,
+     "yòu",
+     "yù",
+     "qí",
+     "máo",
+     "yuē",
+     null,
+     null,
+     "wú",
+     "máo",
+     "zhī",
+     "lì",
+     null,
+     "yú",
+     "wù",
+     "wú",
+     "bù",
+     "xiàn",
+     "yě",
+     null,
+     null,
+     "huò",
+     "yuē",
+     null,
+     null,
+     "yǐ",
+     "zi",
+     "zhī",
+     "máo",
+     "xiàn",
+     "zi",
+     "zhī",
+     "dùn",
+     null,
+     "hé",
+     "rú",
+     null,
+     null,
+     "qí",
+     "rén",
+     "fú",
+     "néng",
+     "yīng",
+     "yě",
+     null,
+     "fū",
+     "bù",
+     "kě",
+     "xiàn",
+     "zhī",
+     "dùn",
+     "yǔ",
+     "wú",
+     "bù",
+     "xiàn",
+     "zhī",
+     "máo",
+     null,
+     "bù",
+     "kě",
+     "tóng",
+     "shì",
+     "ér",
+     "lì",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "鬻": "卖",
+   "盾": "盾牌",
+   "矛": "长矛",
+   "誉之": "夸耀它",
+   "坚": "坚固",
+   "物莫能陷": "什么东西都刺不破",
+   "利": "锋利",
+   "于物无不陷": "没有什么东西刺不破",
+   "以子之矛陷子之盾": "用你的矛刺你的盾",
+   "何如": "会怎么样",
+   "其人": "那个人",
+   "弗能应": "回答不上来",
+   "夫": "发语词",
+   "不可同世而立": "不能同时存在"
+  }
+ },
+ {
+  "id": "g5下_93",
+  "title": "杨氏之子",
+  "dynasty": "南北朝",
+  "author": "刘义庆",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_af4715c0208f.aspx",
+  "lines": [
+   {
+    "text": "梁国杨氏子九岁，甚聪惠。孔君平诣其父，父不在，乃呼儿出。为设果，果有杨梅。孔指以示儿曰：“此是君家果。”儿应声答曰：“未闻孔雀是夫子家禽。”",
+    "pinyin": [
+     "liáng",
+     "guó",
+     "yáng",
+     "shì",
+     "zi",
+     "jiǔ",
+     "suì",
+     null,
+     "shèn",
+     "cōng",
+     "huì",
+     null,
+     "kǒng",
+     "jūn",
+     "píng",
+     "yì",
+     "qí",
+     "fù",
+     null,
+     "fù",
+     "bù",
+     "zài",
+     null,
+     "nǎi",
+     "hū",
+     "ér",
+     "chū",
+     null,
+     "wèi",
+     "shè",
+     "guǒ",
+     null,
+     "guǒ",
+     "yǒu",
+     "yáng",
+     "méi",
+     null,
+     "kǒng",
+     "zhǐ",
+     "yǐ",
+     "shì",
+     "ér",
+     "yuē",
+     null,
+     null,
+     "cǐ",
+     "shì",
+     "jūn",
+     "jiā",
+     "guǒ",
+     null,
+     null,
+     "ér",
+     "yīng",
+     "shēng",
+     "dá",
+     "yuē",
+     null,
+     null,
+     "wèi",
+     "wén",
+     "kǒng",
+     "què",
+     "shì",
+     "fū",
+     "zǐ",
+     "jiā",
+     "qín",
+     null,
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "杨氏之子": "姓杨人家的儿子",
+   "甚": "很",
+   "聪惠": "聪明有智慧",
+   "孔君平": "人名",
+   "诣": "拜访",
+   "其父": "他父亲",
+   "父不在": "父亲不在家",
+   "乃呼儿出": "就叫孩子出来",
+   "为设果": "给孩子摆上水果",
+   "果有杨梅": "水果中有杨梅",
+   "孔指以示儿": "孔君平指着杨梅给孩子看",
+   "此是君家果": "这是你家的果子",
+   "应声答曰": "马上回答说",
+   "未闻": "没有听说",
+   "孔雀是夫子家禽": "孔雀是您家的鸟"
+  }
+ },
+ {
+  "id": "g5下_94",
+  "title": "鸟鸣涧",
+  "dynasty": "唐代",
+  "author": "王维",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_8ec950bd1395.aspx",
+  "lines": [
+   {
+    "text": "人闲桂花落，夜静春山空。",
+    "pinyin": [
+     "rén",
+     "xián",
+     "guì",
+     "huā",
+     "luò",
+     null,
+     "yè",
+     "jìng",
+     "chūn",
+     "shān",
+     "kōng",
+     null
+    ]
+   },
+   {
+    "text": "月出惊山鸟，时鸣春涧中。",
+    "pinyin": [
+     "yuè",
+     "chū",
+     "jīng",
+     "shān",
+     "niǎo",
+     null,
+     "shí",
+     "míng",
+     "chūn",
+     "jiàn",
+     "zhōng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "鸟鸣涧": "鸟儿鸣叫的山涧",
+   "人闲": "人很清闲",
+   "桂花落": "桂花飘落",
+   "夜静": "夜里很安静",
+   "春山": "春天的山",
+   "空": "空旷寂静",
+   "月出": "月亮出来",
+   "惊山鸟": "惊动了山中的鸟",
+   "时鸣": "不时地鸣叫",
+   "春涧中": "春天的山涧里"
+  }
+ },
+ {
+  "id": "g5下_95",
+  "title": "凉州词二首·其一",
+  "dynasty": "唐代",
+  "author": "王之涣",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_3963afd966bc.aspx",
+  "lines": [
+   {
+    "text": "黄河远上白云间，一片孤城万仞山。",
+    "pinyin": [
+     "huáng",
+     "hé",
+     "yuǎn",
+     "shàng",
+     "bái",
+     "yún",
+     "jiān",
+     null,
+     "yī",
+     "piàn",
+     "gū",
+     "chéng",
+     "wàn",
+     "rèn",
+     "shān",
+     null
+    ]
+   },
+   {
+    "text": "羌笛何须怨杨柳，春风不度玉门关。",
+    "pinyin": [
+     "qiāng",
+     "dí",
+     "hé",
+     "xū",
+     "yuàn",
+     "yáng",
+     "liǔ",
+     null,
+     "chūn",
+     "fēng",
+     "bù",
+     "dù",
+     "yù",
+     "mén",
+     "guān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "黄河远上": "黄河向上延伸",
+   "白云间": "白云之间",
+   "一片孤城": "一座孤零零的城",
+   "万仞山": "很高的山",
+   "羌笛": "一种乐器",
+   "何须怨": "何必埋怨",
+   "杨柳": "《折杨柳》曲，古人用来表达离别",
+   "春风": "春风",
+   "不度": "吹不到",
+   "玉门关": "边关的名字"
+  }
+ },
+ {
+  "id": "g5下_96",
+  "title": "黄鹤楼送孟浩然之广陵",
+  "dynasty": "唐代",
+  "author": "李白",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_d3f231047aef.aspx",
+  "lines": [
+   {
+    "text": "故人西辞黄鹤楼，烟花三月下扬州。",
+    "pinyin": [
+     "gù",
+     "rén",
+     "xī",
+     "cí",
+     "huáng",
+     "hè",
+     "lóu",
+     null,
+     "yān",
+     "huā",
+     "sān",
+     "yuè",
+     "xià",
+     "yáng",
+     "zhōu",
+     null
+    ]
+   },
+   {
+    "text": "孤帆远影碧空尽，唯见长江天际流。",
+    "pinyin": [
+     "gū",
+     "fān",
+     "yuǎn",
+     "yǐng",
+     "bì",
+     "kōng",
+     "jǐn",
+     null,
+     "wéi",
+     "jiàn",
+     "zhǎng",
+     "jiāng",
+     "tiān",
+     "jì",
+     "liú",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "黄鹤楼": "楼的名字",
+   "送孟浩然": "送别孟浩然",
+   "之广陵": "去广陵",
+   "故人": "老朋友",
+   "西辞": "在西边告别",
+   "烟花": "春天像烟一样繁盛的花",
+   "三月": "农历三月",
+   "下扬州": "顺流去扬州",
+   "孤帆": "一只小船",
+   "远影": "远远的影子",
+   "碧空尽": "消失在蓝天里",
+   "唯见": "只看见",
+   "长江": "长江",
+   "天际流": "向天边流去"
+  }
+ },
+ {
+  "id": "g5下_97",
+  "title": "乡村四月",
+  "dynasty": "宋代",
+  "author": "翁卷",
+  "stage": "五年级下",
+  "grade": 5,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_07f5e3403665.aspx",
+  "lines": [
+   {
+    "text": "绿遍山原白满川，子规声里雨如烟。",
+    "pinyin": [
+     "lǜ",
+     "biàn",
+     "shān",
+     "yuán",
+     "bái",
+     "mǎn",
+     "chuān",
+     null,
+     "zi",
+     "guī",
+     "shēng",
+     "lǐ",
+     "yǔ",
+     "rú",
+     "yān",
+     null
+    ]
+   },
+   {
+    "text": "乡村四月闲人少，才了蚕桑又插田。",
+    "pinyin": [
+     "xiāng",
+     "cūn",
+     "sì",
+     "yuè",
+     "xián",
+     "rén",
+     "shǎo",
+     null,
+     "cái",
+     "le",
+     "cán",
+     "sāng",
+     "yòu",
+     "chā",
+     "tián",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "乡村四月": "农历四月的乡村",
+   "绿遍": "到处都是绿色",
+   "山原": "山野和平原",
+   "白满川": "水田里白茫茫一片",
+   "子规声": "杜鹃鸟的叫声",
+   "雨如烟": "雨细得像烟",
+   "闲人少": "空闲的人很少",
+   "才了": "刚刚做完",
+   "蚕桑": "养蚕采桑",
+   "又插田": "又要插秧"
+  }
+ },
+ {
+  "id": "g6上_98",
+  "title": "宿建德江",
+  "dynasty": "唐代",
+  "author": "孟浩然",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_63d3ff8f6b61.aspx",
+  "lines": [
+   {
+    "text": "移舟泊烟渚，日暮客愁新。",
+    "pinyin": [
+     "yí",
+     "zhōu",
+     "pō",
+     "yān",
+     "zhǔ",
+     null,
+     "rì",
+     "mù",
+     "kè",
+     "chóu",
+     "xīn",
+     null
+    ]
+   },
+   {
+    "text": "野旷天低树，江清月近人。",
+    "pinyin": [
+     "yě",
+     "kuàng",
+     "tiān",
+     "dī",
+     "shù",
+     null,
+     "jiāng",
+     "qīng",
+     "yuè",
+     "jìn",
+     "rén",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "宿": "住宿、过夜",
+   "建德江": "江的名字",
+   "移舟": "把船移近",
+   "泊": "停船",
+   "烟渚": "雾气笼罩的小洲",
+   "日暮": "傍晚",
+   "客愁新": "游子又添了新的愁绪",
+   "野旷": "原野空旷",
+   "天低树": "天比树还低",
+   "江清": "江水清澈",
+   "月近人": "月亮好像靠近人"
+  }
+ },
+ {
+  "id": "g6上_99",
+  "title": "六月二十七日望湖楼醉书",
+  "dynasty": "宋代",
+  "author": "苏轼",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_0eda7b78250a.aspx",
+  "lines": [
+   {
+    "text": "黑云翻墨未遮山，白雨跳珠乱入船。",
+    "pinyin": [
+     "hēi",
+     "yún",
+     "fān",
+     "mò",
+     "wèi",
+     "zhē",
+     "shān",
+     null,
+     "bái",
+     "yǔ",
+     "tiào",
+     "zhū",
+     "luàn",
+     "rù",
+     "chuán",
+     null
+    ]
+   },
+   {
+    "text": "卷地风来忽吹散，望湖楼下水如天。",
+    "pinyin": [
+     "juǎn",
+     "dì",
+     "fēng",
+     "lái",
+     "hū",
+     "chuī",
+     "sàn",
+     null,
+     "wàng",
+     "hú",
+     "lóu",
+     "xià",
+     "shuǐ",
+     "rú",
+     "tiān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "望湖楼": "楼的名字",
+   "醉书": "喝醉后写的字",
+   "黑云": "乌云",
+   "翻墨": "像打翻的墨汁",
+   "未遮山": "还没有遮住山",
+   "白雨": "白色的雨点",
+   "跳珠": "像跳动的珠子",
+   "乱入船": "乱纷纷地打进船里",
+   "卷地风": "卷地而来的大风",
+   "忽吹散": "一下子吹散了",
+   "望湖楼下水如天": "楼下的湖水平静得像天空"
+  }
+ },
+ {
+  "id": "g6上_100",
+  "title": "西江月·夜行黄沙道中",
+  "dynasty": "宋代",
+  "author": "辛弃疾",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_f090d65212f4.aspx",
+  "lines": [
+   {
+    "text": "明月别枝惊鹊，清风半夜鸣蝉。稻花香里说丰年，听取蛙声一片。",
+    "pinyin": [
+     "míng",
+     "yuè",
+     "bié",
+     "zhī",
+     "jīng",
+     "què",
+     null,
+     "qīng",
+     "fēng",
+     "bàn",
+     "yè",
+     "míng",
+     "chán",
+     null,
+     "dào",
+     "huā",
+     "xiāng",
+     "lǐ",
+     "shuō",
+     "fēng",
+     "nián",
+     null,
+     "tīng",
+     "qǔ",
+     "wā",
+     "shēng",
+     "yī",
+     "piàn",
+     null
+    ]
+   },
+   {
+    "text": "七八个星天外，两三点雨山前。旧时茅店社林边，路转溪桥忽见。",
+    "pinyin": [
+     "qī",
+     "bā",
+     "gè",
+     "xīng",
+     "tiān",
+     "wài",
+     null,
+     "liǎng",
+     "sān",
+     "diǎn",
+     "yǔ",
+     "shān",
+     "qián",
+     null,
+     "jiù",
+     "shí",
+     "máo",
+     "diàn",
+     "shè",
+     "lín",
+     "biān",
+     null,
+     "lù",
+     "zhuǎn",
+     "xī",
+     "qiáo",
+     "hū",
+     "jiàn",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "西江月": "词牌名",
+   "黄沙道": "黄沙岭一带的路",
+   "明月": "明亮的月亮",
+   "别枝": "另一边的树枝",
+   "惊鹊": "惊动了喜鹊",
+   "清风": "清凉的风",
+   "鸣蝉": "叫着的知了",
+   "稻花香": "稻子的花香",
+   "说丰年": "谈论着丰收年",
+   "听取": "听到",
+   "蛙声": "青蛙的叫声",
+   "七八个星": "稀疏的几颗星",
+   "天外": "天边",
+   "两三点雨": "几滴雨",
+   "山前": "山的前面",
+   "旧时": "从前",
+   "茅店": "茅草盖的旅店",
+   "社林": "土地庙附近的树林",
+   "路转": "道路转了个弯",
+   "溪桥": "小溪上的桥",
+   "忽见": "忽然看见了"
+  }
+ },
+ {
+  "id": "g6上_101",
+  "title": "七律·长征",
+  "dynasty": "近现代",
+  "author": "毛泽东",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_a1e7559dada7.aspx",
+  "lines": [
+   {
+    "text": "红军不怕远征难，万水千山只等闲。",
+    "pinyin": [
+     "hóng",
+     "jūn",
+     "bù",
+     "pà",
+     "yuǎn",
+     "zhēng",
+     "nán",
+     null,
+     "wàn",
+     "shuǐ",
+     "qiān",
+     "shān",
+     "zhǐ",
+     "děng",
+     "xián",
+     null
+    ]
+   },
+   {
+    "text": "五岭逶迤腾细浪，乌蒙磅礴走泥丸。",
+    "pinyin": [
+     "wǔ",
+     "lǐng",
+     "wēi",
+     "yí",
+     "téng",
+     "xì",
+     "làng",
+     null,
+     "wū",
+     "méng",
+     "páng",
+     "bó",
+     "zǒu",
+     "ní",
+     "wán",
+     null
+    ]
+   },
+   {
+    "text": "金沙水拍云崖暖，大渡桥横铁索寒。",
+    "pinyin": [
+     "jīn",
+     "shā",
+     "shuǐ",
+     "pāi",
+     "yún",
+     "yá",
+     "nuǎn",
+     null,
+     "dà",
+     "dù",
+     "qiáo",
+     "héng",
+     "tiě",
+     "suǒ",
+     "hán",
+     null
+    ]
+   },
+   {
+    "text": "更喜岷山千里雪，三军过后尽开颜。",
+    "pinyin": [
+     "gèng",
+     "xǐ",
+     "mín",
+     "shān",
+     "qiān",
+     "lǐ",
+     "xuě",
+     null,
+     "sān",
+     "jūn",
+     "guò",
+     "hòu",
+     "jǐn",
+     "kāi",
+     "yán",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "七律": "七言律诗",
+   "长征": "红军长征",
+   "远征": "长途行军",
+   "难": "艰难",
+   "五岭": "五座山岭",
+   "逶迤": "弯弯曲曲连绵不断",
+   "腾细浪": "像细小的波浪在翻腾",
+   "乌蒙": "乌蒙山",
+   "磅礴": "气势盛大",
+   "走泥丸": "像小泥球在滚动",
+   "金沙": "金沙江",
+   "水拍云崖暖": "浪花拍打高耸的悬崖",
+   "大渡桥": "大渡河上的桥",
+   "铁索寒": "铁索让人感到寒意",
+   "更喜": "更加高兴",
+   "岷山": "岷山",
+   "千里雪": "终年积雪",
+   "三军": "红军队伍",
+   "尽开颜": "个个都笑开了颜"
+  }
+ },
+ {
+  "id": "g6上_102",
+  "title": "浪淘沙·其一",
+  "dynasty": "唐代",
+  "author": "刘禹锡",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_857567307e6a.aspx",
+  "lines": [
+   {
+    "text": "九曲黄河万里沙，浪淘风簸自天涯。",
+    "pinyin": [
+     "jiǔ",
+     "qū",
+     "huáng",
+     "hé",
+     "wàn",
+     "lǐ",
+     "shā",
+     null,
+     "làng",
+     "táo",
+     "fēng",
+     "bǒ",
+     "zì",
+     "tiān",
+     "yá",
+     null
+    ]
+   },
+   {
+    "text": "如今直上银河去，同到牵牛织女家。",
+    "pinyin": [
+     "rú",
+     "jīn",
+     "zhí",
+     "shàng",
+     "yín",
+     "hé",
+     "qù",
+     null,
+     "tóng",
+     "dào",
+     "qiān",
+     "niú",
+     "zhī",
+     "nǚ",
+     "jiā",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "浪淘沙": "词牌名",
+   "九曲": "弯弯曲曲很多道弯",
+   "黄河": "黄河",
+   "万里沙": "带着万里的泥沙",
+   "浪淘": "波浪淘洗",
+   "风簸": "风浪颠簸",
+   "自天涯": "从天边而来",
+   "如今": "现在",
+   "直上": "一直向上",
+   "银河": "天上的星河",
+   "同到": "一起去到",
+   "牵牛织女": "牛郎织女",
+   "家": "家里"
+  }
+ },
+ {
+  "id": "g6上_103",
+  "title": "江南春",
+  "dynasty": "唐代",
+  "author": "杜牧",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_33cbdb2cf9b3.aspx",
+  "lines": [
+   {
+    "text": "千里莺啼绿映红，水村山郭酒旗风。",
+    "pinyin": [
+     "qiān",
+     "lǐ",
+     "yīng",
+     "tí",
+     "lǜ",
+     "yìng",
+     "hóng",
+     null,
+     "shuǐ",
+     "cūn",
+     "shān",
+     "guō",
+     "jiǔ",
+     "qí",
+     "fēng",
+     null
+    ]
+   },
+   {
+    "text": "南朝四百八十寺，多少楼台烟雨中。",
+    "pinyin": [
+     "nán",
+     "cháo",
+     "sì",
+     "bǎi",
+     "bā",
+     "shí",
+     "sì",
+     null,
+     "duō",
+     "shǎo",
+     "lóu",
+     "tái",
+     "yān",
+     "yǔ",
+     "zhōng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "江南春": "江南的春天",
+   "千里": "辽阔的范围内",
+   "莺啼": "黄莺鸣叫",
+   "绿映红": "绿树映着红花",
+   "水村": "水边的村庄",
+   "山郭": "山边的城郭",
+   "酒旗": "酒店门口的旗子",
+   "风": "迎风飘动",
+   "南朝": "南朝各个朝代",
+   "四百八十寺": "形容寺庙很多",
+   "多少": "不知有多少",
+   "楼台": "楼阁亭台",
+   "烟雨中": "蒙蒙细雨之中"
+  }
+ },
+ {
+  "id": "g6上_104",
+  "title": "书湖阴先生壁",
+  "dynasty": "宋代",
+  "author": "王安石",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_3d787de04152.aspx",
+  "lines": [
+   {
+    "text": "茅檐长扫净无苔，花木成畦手自栽。",
+    "pinyin": [
+     "máo",
+     "yán",
+     "zhǎng",
+     "sǎo",
+     "jìng",
+     "wú",
+     "tái",
+     null,
+     "huā",
+     "mù",
+     "chéng",
+     "qí",
+     "shǒu",
+     "zì",
+     "zāi",
+     null
+    ]
+   },
+   {
+    "text": "一水护田将绿绕，两山排闼送青来。",
+    "pinyin": [
+     "yī",
+     "shuǐ",
+     "hù",
+     "tián",
+     "jiāng",
+     "lǜ",
+     "rào",
+     null,
+     "liǎng",
+     "shān",
+     "pái",
+     "tà",
+     "sòng",
+     "qīng",
+     "lái",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "书": "题写",
+   "湖阴先生": "作者的朋友",
+   "壁": "墙壁",
+   "茅檐": "茅草屋顶",
+   "长扫": "经常打扫",
+   "净无苔": "干净得没有青苔",
+   "花木": "花草树木",
+   "成畦": "长成一畦一畦",
+   "手自栽": "亲手栽种",
+   "一水": "一条溪水",
+   "护田": "环绕着田地",
+   "将绿绕": "把绿色环绕起来",
+   "两山": "两座山",
+   "排闼": "推门而入",
+   "送青来": "送来了青翠的颜色"
+  }
+ },
+ {
+  "id": "g6上_105",
+  "title": "两小儿辩日",
+  "dynasty": "先秦",
+  "author": "列子",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_b4a451fa375a.aspx",
+  "lines": [
+   {
+    "text": "孔子东游，见两小儿辩斗，问其故。",
+    "pinyin": [
+     "kǒng",
+     "zi",
+     "dōng",
+     "yóu",
+     null,
+     "jiàn",
+     "liǎng",
+     "xiǎo",
+     "ér",
+     "biàn",
+     "dòu",
+     null,
+     "wèn",
+     "qí",
+     "gù",
+     null
+    ]
+   },
+   {
+    "text": "一儿曰：“我以日始出时去人近，而日中时远也。”",
+    "pinyin": [
+     "yī",
+     "ér",
+     "yuē",
+     null,
+     null,
+     "wǒ",
+     "yǐ",
+     "rì",
+     "shǐ",
+     "chū",
+     "shí",
+     "qù",
+     "rén",
+     "jìn",
+     null,
+     "ér",
+     "rì",
+     "zhōng",
+     "shí",
+     "yuǎn",
+     "yě",
+     null,
+     null
+    ]
+   },
+   {
+    "text": "一儿曰：“我以日初出远，而日中时近也。”",
+    "pinyin": [
+     "yī",
+     "ér",
+     "yuē",
+     null,
+     null,
+     "wǒ",
+     "yǐ",
+     "rì",
+     "chū",
+     "chū",
+     "yuǎn",
+     null,
+     "ér",
+     "rì",
+     "zhōng",
+     "shí",
+     "jìn",
+     "yě",
+     null,
+     null
+    ]
+   },
+   {
+    "text": "一儿曰：“日初出大如车盖，及日中则如盘盂，此不为远者小而近者大乎？”",
+    "pinyin": [
+     "yī",
+     "ér",
+     "yuē",
+     null,
+     null,
+     "rì",
+     "chū",
+     "chū",
+     "dà",
+     "rú",
+     "chē",
+     "gài",
+     null,
+     "jí",
+     "rì",
+     "zhōng",
+     "zé",
+     "rú",
+     "pán",
+     "yú",
+     null,
+     "cǐ",
+     "bù",
+     "wèi",
+     "yuǎn",
+     "zhě",
+     "xiǎo",
+     "ér",
+     "jìn",
+     "zhě",
+     "dà",
+     "hū",
+     null,
+     null
+    ]
+   },
+   {
+    "text": "一儿曰：“日初出沧沧凉凉，及其日中如探汤，此不为近者热而远者凉乎？”",
+    "pinyin": [
+     "yī",
+     "ér",
+     "yuē",
+     null,
+     null,
+     "rì",
+     "chū",
+     "chū",
+     "cāng",
+     "cāng",
+     "liáng",
+     "liáng",
+     null,
+     "jí",
+     "qí",
+     "rì",
+     "zhōng",
+     "rú",
+     "tàn",
+     "tāng",
+     null,
+     "cǐ",
+     "bù",
+     "wèi",
+     "jìn",
+     "zhě",
+     "rè",
+     "ér",
+     "yuǎn",
+     "zhě",
+     "liáng",
+     "hū",
+     null,
+     null
+    ]
+   },
+   {
+    "text": "孔子不能决也。",
+    "pinyin": [
+     "kǒng",
+     "zi",
+     "bù",
+     "néng",
+     "jué",
+     "yě",
+     null
+    ]
+   },
+   {
+    "text": "两小儿笑曰：“孰为汝多知乎？”",
+    "pinyin": [
+     "liǎng",
+     "xiǎo",
+     "ér",
+     "xiào",
+     "yuē",
+     null,
+     null,
+     "shú",
+     "wèi",
+     "rǔ",
+     "duō",
+     "zhī",
+     "hū",
+     null,
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "辩日": "争论太阳的问题",
+   "东游": "向东游历",
+   "辩斗": "辩论争斗",
+   "问其故": "问他们原因",
+   "一儿": "一个小孩",
+   "日初出": "太阳刚出来",
+   "大如车盖": "大得像车上的伞盖",
+   "及日中": "到了中午",
+   "则如盘盂": "就像盘子和盂",
+   "此不为": "这不是",
+   "远者小": "远的看起来小",
+   "近者大乎": "近的看起来大吗",
+   "沧沧凉凉": "清凉的感觉",
+   "探汤": "把手伸进热水里",
+   "近者热": "近的觉得热",
+   "远者凉乎": "远的觉得凉吗",
+   "孰": "谁",
+   "汝": "你",
+   "多知乎": "知识丰富呢"
+  }
+ },
+ {
+  "id": "g6上_106",
+  "title": "曹冲称象",
+  "dynasty": "魏晋",
+  "author": "《三国志》",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_31b814913b16.aspx",
+  "lines": [
+   {
+    "text": "邓哀王冲字仓舒，少聪察岐嶷，生五六岁，智意所及，有若成人之智。时孙权曾致巨象，太祖欲知其斤重，访之群下，咸莫能出其理。冲曰：“置象大船之上，而刻其水痕所至，称物以载之，则校可知矣。”太祖大悦，即施行焉。",
+    "pinyin": [
+     "dèng",
+     "āi",
+     "wáng",
+     "chōng",
+     "zì",
+     "cāng",
+     "shū",
+     null,
+     "shǎo",
+     "cōng",
+     "chá",
+     "qí",
+     "yí",
+     null,
+     "shēng",
+     "wǔ",
+     "liù",
+     "suì",
+     null,
+     "zhì",
+     "yì",
+     "suǒ",
+     "jí",
+     null,
+     "yǒu",
+     "ruò",
+     "chéng",
+     "rén",
+     "zhī",
+     "zhì",
+     null,
+     "shí",
+     "sūn",
+     "quán",
+     "céng",
+     "zhì",
+     "jù",
+     "xiàng",
+     null,
+     "tài",
+     "zǔ",
+     "yù",
+     "zhī",
+     "qí",
+     "jīn",
+     "zhòng",
+     null,
+     "fǎng",
+     "zhī",
+     "qún",
+     "xià",
+     null,
+     "xián",
+     "mò",
+     "néng",
+     "chū",
+     "qí",
+     "lǐ",
+     null,
+     "chōng",
+     "yuē",
+     null,
+     null,
+     "zhì",
+     "xiàng",
+     "dà",
+     "chuán",
+     "zhī",
+     "shàng",
+     null,
+     "ér",
+     "kè",
+     "qí",
+     "shuǐ",
+     "hén",
+     "suǒ",
+     "zhì",
+     null,
+     "chēng",
+     "wù",
+     "yǐ",
+     "zài",
+     "zhī",
+     null,
+     "zé",
+     "xiào",
+     "kě",
+     "zhī",
+     "yǐ",
+     null,
+     null,
+     "tài",
+     "zǔ",
+     "dà",
+     "yuè",
+     null,
+     "jí",
+     "shī",
+     "xíng",
+     "yān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "邓哀王冲": "曹冲",
+   "字仓舒": "字叫仓舒",
+   "少": "小时候",
+   "聪察岐嶷": "聪明懂事",
+   "生五六岁": "长到五六岁时",
+   "智意": "智慧",
+   "所及": "所能达到的",
+   "有若": "好像",
+   "成人之智": "成年人的智力",
+   "曾致": "曾经送来",
+   "巨象": "很大的象",
+   "太祖": "曹操",
+   "欲知其斤重": "想知道它的重量",
+   "访之群下": "询问手下的人",
+   "咸莫能出其理": "谁都想不出办法",
+   "冲曰": "曹冲说",
+   "置象大船之上": "把象放到大船上",
+   "刻其水痕所至": "在水面的位置刻下记号",
+   "称物以载之": "用其他东西装到船上",
+   "则校可知矣": "就能比较出来了",
+   "太祖大悦": "曹操非常高兴",
+   "即施行焉": "立刻照着做了"
+  }
+ },
+ {
+  "id": "g6上_107",
+  "title": "观书有感·其二",
+  "dynasty": "宋代",
+  "author": "朱熹",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_dd1c97accf6e.aspx",
+  "lines": [
+   {
+    "text": "昨夜江边春水生，蒙冲巨舰一毛轻。",
+    "pinyin": [
+     "zuó",
+     "yè",
+     "jiāng",
+     "biān",
+     "chūn",
+     "shuǐ",
+     "shēng",
+     null,
+     "méng",
+     "chōng",
+     "jù",
+     "jiàn",
+     "yī",
+     "máo",
+     "qīng",
+     null
+    ]
+   },
+   {
+    "text": "向来枉费推移力，此日中流自在行。",
+    "pinyin": [
+     "xiàng",
+     "lái",
+     "wǎng",
+     "fèi",
+     "tuī",
+     "yí",
+     "lì",
+     null,
+     "cǐ",
+     "rì",
+     "zhōng",
+     "liú",
+     "zì",
+     "zài",
+     "háng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "观书有感": "读书后的感想",
+   "向来": "过去",
+   "枉费": "白白花费",
+   "推移力": "推船的力量",
+   "此日": "今天",
+   "中流": "水流中央",
+   "自在行": "自由自在地行进"
+  }
+ },
+ {
+  "id": "g6上_108",
+  "title": "送元二使安西",
+  "dynasty": "唐代",
+  "author": "王维",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_12a2295aa76b.aspx",
+  "lines": [
+   {
+    "text": "渭城朝雨浥轻尘，客舍青青柳色新。",
+    "pinyin": [
+     "wèi",
+     "chéng",
+     "zhāo",
+     "yǔ",
+     "yì",
+     "qīng",
+     "chén",
+     null,
+     "kè",
+     "shě",
+     "qīng",
+     "qīng",
+     "liǔ",
+     "sè",
+     "xīn",
+     null
+    ]
+   },
+   {
+    "text": "劝君更尽一杯酒，西出阳关无故人。",
+    "pinyin": [
+     "quàn",
+     "jūn",
+     "gèng",
+     "jìn",
+     "yī",
+     "bēi",
+     "jiǔ",
+     null,
+     "xī",
+     "chū",
+     "yáng",
+     "guān",
+     "wú",
+     "gù",
+     "rén",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "朝雨",
+    "pinyin": "zhāo",
+    "why": "早晨"
+   },
+   {
+    "anchor": "更尽",
+    "pinyin": "jìn",
+    "why": "喝完"
+   }
+  ],
+  "notes": {
+   "送元二": "送别元二",
+   "使安西": "出使安西",
+   "渭城": "地名",
+   "朝雨": "早晨的雨",
+   "浥": "湿润",
+   "轻尘": "细小的尘土",
+   "客舍": "旅店",
+   "青青": "清新",
+   "柳色新": "柳树的颜色很新鲜",
+   "劝君": "请你",
+   "更尽": "再喝完",
+   "一杯酒": "一杯酒",
+   "西出": "向西走出",
+   "阳关": "关的名字",
+   "无故人": "没有老朋友了"
+  }
+ },
+ {
+  "id": "g6上_109",
+  "title": "过故人庄",
+  "dynasty": "唐代",
+  "author": "孟浩然",
+  "stage": "六年级上",
+  "grade": 6,
+  "term": "上",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_4a0d548bebb3.aspx",
+  "lines": [
+   {
+    "text": "故人具鸡黍，邀我至田家。",
+    "pinyin": [
+     "gù",
+     "rén",
+     "jù",
+     "jī",
+     "shǔ",
+     null,
+     "yāo",
+     "wǒ",
+     "zhì",
+     "tián",
+     "jiā",
+     null
+    ]
+   },
+   {
+    "text": "绿树村边合，青山郭外斜。",
+    "pinyin": [
+     "lǜ",
+     "shù",
+     "cūn",
+     "biān",
+     "hé",
+     null,
+     "qīng",
+     "shān",
+     "guō",
+     "wài",
+     "xié",
+     null
+    ]
+   },
+   {
+    "text": "开轩面场圃，把酒话桑麻。",
+    "pinyin": [
+     "kāi",
+     "xuān",
+     "miàn",
+     "chǎng",
+     "pǔ",
+     null,
+     "bǎ",
+     "jiǔ",
+     "huà",
+     "sāng",
+     "má",
+     null
+    ]
+   },
+   {
+    "text": "待到重阳日，还来就菊花。",
+    "pinyin": [
+     "dài",
+     "dào",
+     "chóng",
+     "yáng",
+     "rì",
+     null,
+     "huán",
+     "lái",
+     "jiù",
+     "jú",
+     "huā",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "重阳",
+    "pinyin": "chóng",
+    "why": "节日名"
+   },
+   {
+    "anchor": "还来",
+    "pinyin": "huán",
+    "why": "再来"
+   }
+  ],
+  "notes": {
+   "过": "拜访",
+   "故人庄": "老朋友的农庄",
+   "具": "准备",
+   "鸡黍": "鸡肉和黄米饭",
+   "邀": "邀请",
+   "至": "到",
+   "田家": "农家",
+   "绿树村边合": "绿树环绕着村庄",
+   "青山郭外斜": "青山在城外横斜着",
+   "开轩": "打开窗户",
+   "面场圃": "面对着打谷场和菜园",
+   "把酒": "端起酒杯",
+   "话桑麻": "谈论庄稼",
+   "待到": "等到",
+   "重阳日": "重阳节",
+   "还来": "再来",
+   "就菊花": "观赏菊花"
+  }
+ },
+ {
+  "id": "g6下_110",
+  "title": "寒食",
+  "dynasty": "唐代",
+  "author": "韩翃",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_f26e62f4bfc8.aspx",
+  "lines": [
+   {
+    "text": "春城无处不飞花，寒食东风御柳斜。",
+    "pinyin": [
+     "chūn",
+     "chéng",
+     "wú",
+     "chǔ",
+     "bù",
+     "fēi",
+     "huā",
+     null,
+     "hán",
+     "shí",
+     "dōng",
+     "fēng",
+     "yù",
+     "liǔ",
+     "xié",
+     null
+    ]
+   },
+   {
+    "text": "日暮汉宫传蜡烛，轻烟散入五侯家。",
+    "pinyin": [
+     "rì",
+     "mù",
+     "hàn",
+     "gōng",
+     "chuán",
+     "là",
+     "zhú",
+     null,
+     "qīng",
+     "yān",
+     "sàn",
+     "rù",
+     "wǔ",
+     "hóu",
+     "jiā",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "御柳斜",
+    "pinyin": "xié",
+    "why": "倾斜"
+   }
+  ],
+  "notes": {
+   "寒食": "节日名，这天不生火做饭",
+   "春城": "春天的京城",
+   "无处不飞花": "到处都飞舞着落花",
+   "东风": "春风",
+   "御柳": "皇宫里的柳树",
+   "斜": "倾斜、飘动",
+   "日暮": "傍晚",
+   "汉宫": "汉朝的宫殿，这里指唐朝皇宫",
+   "传蜡烛": "传送蜡烛",
+   "轻烟": "淡淡的烟",
+   "散入": "飘散进",
+   "五侯家": "权贵人家"
+  }
+ },
+ {
+  "id": "g6下_111",
+  "title": "迢迢牵牛星",
+  "dynasty": "两汉",
+  "author": "佚名",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_7f09a756c9c0.aspx",
+  "lines": [
+   {
+    "text": "迢迢牵牛星，皎皎河汉女。",
+    "pinyin": [
+     "tiáo",
+     "tiáo",
+     "qiān",
+     "niú",
+     "xīng",
+     null,
+     "jiǎo",
+     "jiǎo",
+     "hé",
+     "hàn",
+     "nǚ",
+     null
+    ]
+   },
+   {
+    "text": "纤纤擢素手，札札弄机杼。",
+    "pinyin": [
+     "xiān",
+     "xiān",
+     "zhuó",
+     "sù",
+     "shǒu",
+     null,
+     "zhá",
+     "zhá",
+     "nòng",
+     "jī",
+     "zhù",
+     null
+    ]
+   },
+   {
+    "text": "终日不成章，泣涕零如雨。",
+    "pinyin": [
+     "zhōng",
+     "rì",
+     "bù",
+     "chéng",
+     "zhāng",
+     null,
+     "qì",
+     "tì",
+     "líng",
+     "rú",
+     "yǔ",
+     null
+    ]
+   },
+   {
+    "text": "河汉清且浅，相去复几许。",
+    "pinyin": [
+     "hé",
+     "hàn",
+     "qīng",
+     "qiě",
+     "qiǎn",
+     null,
+     "xiāng",
+     "qù",
+     "fù",
+     "jǐ",
+     "xǔ",
+     null
+    ]
+   },
+   {
+    "text": "盈盈一水间，脉脉不得语。",
+    "pinyin": [
+     "yíng",
+     "yíng",
+     "yī",
+     "shuǐ",
+     "jiān",
+     null,
+     "mò",
+     "mò",
+     "bù",
+     "dé",
+     "yǔ",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "迢迢": "很远很远",
+   "牵牛星": "牛郎星",
+   "皎皎": "明亮",
+   "河汉女": "织女星",
+   "纤纤": "细细的",
+   "擢": "伸出",
+   "素手": "白皙的手",
+   "札札": "织布机的声音",
+   "弄机杼": "摆弄织布机",
+   "终日": "整天",
+   "不成章": "织不成花纹",
+   "泣涕": "眼泪",
+   "零如雨": "像雨一样落下",
+   "河汉": "银河",
+   "清且浅": "又清又浅",
+   "相去": "相隔",
+   "复几许": "又有多少呢",
+   "盈盈": "水波荡漾的样子",
+   "一水间": "隔着一条水",
+   "脉脉": "含情注视的样子",
+   "不得语": "不能说话"
+  }
+ },
+ {
+  "id": "g6下_112",
+  "title": "十五夜望月",
+  "dynasty": "唐代",
+  "author": "王建",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_2367f5ae6dee.aspx",
+  "lines": [
+   {
+    "text": "中庭地白树栖鸦，冷露无声湿桂花。",
+    "pinyin": [
+     "zhōng",
+     "tíng",
+     "dì",
+     "bái",
+     "shù",
+     "qī",
+     "yā",
+     null,
+     "lěng",
+     "lù",
+     "wú",
+     "shēng",
+     "shī",
+     "guì",
+     "huā",
+     null
+    ]
+   },
+   {
+    "text": "今夜月明人尽望，不知秋思落谁家。",
+    "pinyin": [
+     "jīn",
+     "yè",
+     "yuè",
+     "míng",
+     "rén",
+     "jìn",
+     "wàng",
+     null,
+     "bù",
+     "zhī",
+     "qiū",
+     "sī",
+     "luò",
+     "shuí",
+     "jiā",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "人尽望",
+    "pinyin": "jìn",
+    "why": "都"
+   }
+  ],
+  "notes": {
+   "十五夜": "农历八月十五夜里",
+   "望月": "赏月",
+   "中庭": "院子当中",
+   "地白": "月光把地面照白了",
+   "树栖鸦": "树上栖息着乌鸦",
+   "冷露": "冰冷的露水",
+   "无声": "悄悄地",
+   "湿桂花": "打湿了桂花",
+   "今夜": "今天夜里",
+   "月明": "月光明亮",
+   "人尽望": "人人都在仰望",
+   "不知": "不知道",
+   "秋思": "秋天的思念",
+   "落谁家": "落到谁家"
+  }
+ },
+ {
+  "id": "g6下_113",
+  "title": "马诗二十三首·其五",
+  "dynasty": "唐代",
+  "author": "李贺",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_55174e6ebe20.aspx",
+  "lines": [
+   {
+    "text": "大漠沙如雪，燕山月似钩。",
+    "pinyin": [
+     "dà",
+     "mò",
+     "shā",
+     "rú",
+     "xuě",
+     null,
+     "yān",
+     "shān",
+     "yuè",
+     "sì",
+     "gōu",
+     null
+    ]
+   },
+   {
+    "text": "何当金络脑，快走踏清秋。",
+    "pinyin": [
+     "hé",
+     "dāng",
+     "jīn",
+     "luò",
+     "nǎo",
+     null,
+     "kuài",
+     "zǒu",
+     "tà",
+     "qīng",
+     "qiū",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "月似钩",
+    "pinyin": "sì",
+    "why": "好像"
+   }
+  ],
+  "notes": {
+   "马诗": "写马的诗",
+   "大漠": "广阔的沙漠",
+   "沙如雪": "沙子白得像雪",
+   "燕山": "燕山山脉",
+   "月似钩": "月亮像弯钩",
+   "何当": "什么时候才能够",
+   "金络脑": "金色的马笼头",
+   "快走": "飞快地奔跑",
+   "踏清秋": "踏着清朗的秋天"
+  }
+ },
+ {
+  "id": "g6下_114",
+  "title": "石灰吟",
+  "dynasty": "明代",
+  "author": "于谦",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_c6c93895df0a.aspx",
+  "lines": [
+   {
+    "text": "千锤万凿出深山，烈火焚烧若等闲。",
+    "pinyin": [
+     "qiān",
+     "chuí",
+     "wàn",
+     "záo",
+     "chū",
+     "shēn",
+     "shān",
+     null,
+     "liè",
+     "huǒ",
+     "fén",
+     "shāo",
+     "ruò",
+     "děng",
+     "xián",
+     null
+    ]
+   },
+   {
+    "text": "粉骨碎身浑不怕，要留清白在人间。",
+    "pinyin": [
+     "fěn",
+     "gǔ",
+     "suì",
+     "shēn",
+     "hún",
+     "bù",
+     "pà",
+     null,
+     "yào",
+     "liú",
+     "qīng",
+     "bái",
+     "zài",
+     "rén",
+     "jiān",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "石灰吟": "歌咏石灰",
+   "千锤万凿": "经过千万次敲打开采",
+   "出深山": "从深山里运出来",
+   "烈火焚烧": "被烈火烧炼",
+   "若等闲": "好像很平常",
+   "粉骨碎身": "粉身碎骨",
+   "浑不怕": "一点也不怕",
+   "要留": "要留下",
+   "清白": "纯洁的品格",
+   "在人间": "在世界上"
+  }
+ },
+ {
+  "id": "g6下_115",
+  "title": "竹石",
+  "dynasty": "清代",
+  "author": "郑燮",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_e5c9337524b7.aspx",
+  "lines": [
+   {
+    "text": "咬定青山不放松，立根原在破岩中。",
+    "pinyin": [
+     "yǎo",
+     "dìng",
+     "qīng",
+     "shān",
+     "bù",
+     "fàng",
+     "sōng",
+     null,
+     "lì",
+     "gēn",
+     "yuán",
+     "zài",
+     "pò",
+     "yán",
+     "zhōng",
+     null
+    ]
+   },
+   {
+    "text": "千磨万击还坚劲，任尔东西南北风。",
+    "pinyin": [
+     "qiān",
+     "mó",
+     "wàn",
+     "jī",
+     "hái",
+     "jiān",
+     "jìn",
+     null,
+     "rèn",
+     "ěr",
+     "dōng",
+     "xī",
+     "nán",
+     "běi",
+     "fēng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "还坚劲",
+    "pinyin": "hái",
+    "why": "仍然"
+   }
+  ],
+  "notes": {
+   "竹石": "画在石头上的竹子",
+   "咬定": "紧紧地扎根",
+   "青山": "青色的山",
+   "不放松": "一点也不放松",
+   "立根": "把根扎住",
+   "原": "本来",
+   "破岩": "裂开的岩石",
+   "中": "中间",
+   "千磨万击": "无数的磨难打击",
+   "还坚劲": "依然坚韧挺拔",
+   "任": "任凭",
+   "尔": "你",
+   "东西南北风": "各个方向的风"
+  }
+ },
+ {
+  "id": "g6下_116",
+  "title": "学弈",
+  "dynasty": "先秦",
+  "author": "孟子",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "课文",
+  "url": "https://www.guwendao.net/shiwenv_7dddb391682f.aspx",
+  "lines": [
+   {
+    "text": "弈秋，通国之善弈者也。使弈秋诲二人弈，其一人专心致志，惟弈秋之为听；一人虽听之，一心以为有鸿鹄将至，思援弓缴而射之。虽与之俱学，弗若之矣。为是其智弗若与？曰：非然也。",
+    "pinyin": [
+     "yì",
+     "qiū",
+     null,
+     "tōng",
+     "guó",
+     "zhī",
+     "shàn",
+     "yì",
+     "zhě",
+     "yě",
+     null,
+     "shǐ",
+     "yì",
+     "qiū",
+     "huì",
+     "èr",
+     "rén",
+     "yì",
+     null,
+     "qí",
+     "yī",
+     "rén",
+     "zhuān",
+     "xīn",
+     "zhì",
+     "zhì",
+     null,
+     "wéi",
+     "yì",
+     "qiū",
+     "zhī",
+     "wèi",
+     "tīng",
+     null,
+     "yī",
+     "rén",
+     "suī",
+     "tīng",
+     "zhī",
+     null,
+     "yī",
+     "xīn",
+     "yǐ",
+     "wéi",
+     "yǒu",
+     "hóng",
+     "hú",
+     "jiāng",
+     "zhì",
+     null,
+     "sī",
+     "yuán",
+     "gōng",
+     "jiǎo",
+     "ér",
+     "shè",
+     "zhī",
+     null,
+     "suī",
+     "yǔ",
+     "zhī",
+     "jù",
+     "xué",
+     null,
+     "fú",
+     "ruò",
+     "zhī",
+     "yǐ",
+     null,
+     "wèi",
+     "shì",
+     "qí",
+     "zhì",
+     "fú",
+     "ruò",
+     "yǔ",
+     null,
+     "yuē",
+     null,
+     "fēi",
+     "rán",
+     "yě",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "弈": "下棋",
+   "弈秋": "一位叫秋的下棋高手",
+   "通国": "全国",
+   "善弈者": "擅长下棋的人",
+   "使": "让",
+   "诲": "教",
+   "二人弈": "两个人下棋",
+   "其一人": "其中一个人",
+   "专心致志": "一心一意",
+   "惟弈秋之为听": "只听弈秋的指导",
+   "一人虽听之": "另一个人虽然也在听",
+   "一心以为有鸿鹄将至": "心里总想着有天鹅要飞来",
+   "思援弓缴而射之": "想着拉弓去射它",
+   "虽与之俱学": "虽然和他一起学习",
+   "弗若之矣": "却不如他了",
+   "为是其智弗若与": "是因为他的智力不如吗",
+   "曰非然也": "说不是这样的"
+  }
+ },
+ {
+  "id": "g6下_117",
+  "title": "长歌行",
+  "dynasty": "两汉",
+  "author": "汉乐府",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "日积月累",
+  "url": "https://www.guwendao.net/shiwenv_183d69f50755.aspx",
+  "lines": [
+   {
+    "text": "青青园中葵，朝露待日晞。",
+    "pinyin": [
+     "qīng",
+     "qīng",
+     "yuán",
+     "zhōng",
+     "kuí",
+     null,
+     "zhāo",
+     "lù",
+     "dài",
+     "rì",
+     "xī",
+     null
+    ]
+   },
+   {
+    "text": "阳春布德泽，万物生光辉。",
+    "pinyin": [
+     "yáng",
+     "chūn",
+     "bù",
+     "dé",
+     "zé",
+     null,
+     "wàn",
+     "wù",
+     "shēng",
+     "guāng",
+     "huī",
+     null
+    ]
+   },
+   {
+    "text": "常恐秋节至，焜黄华叶衰。",
+    "pinyin": [
+     "cháng",
+     "kǒng",
+     "qiū",
+     "jié",
+     "zhì",
+     null,
+     "kūn",
+     "huáng",
+     "huá",
+     "yè",
+     "shuāi",
+     null
+    ]
+   },
+   {
+    "text": "百川东到海，何时复西归？",
+    "pinyin": [
+     "bǎi",
+     "chuān",
+     "dōng",
+     "dào",
+     "hǎi",
+     null,
+     "hé",
+     "shí",
+     "fù",
+     "xī",
+     "guī",
+     null
+    ]
+   },
+   {
+    "text": "少壮不努力，老大徒伤悲！",
+    "pinyin": [
+     "shào",
+     "zhuàng",
+     "bù",
+     "nǔ",
+     "lì",
+     null,
+     "lǎo",
+     "dà",
+     "tú",
+     "shāng",
+     "bēi",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "朝露",
+    "pinyin": "zhāo",
+    "why": "早晨"
+   },
+   {
+    "anchor": "华叶衰",
+    "pinyin": "huá",
+    "why": "同「花」"
+   },
+   {
+    "anchor": "华叶衰",
+    "pinyin": "shuāi",
+    "why": "枯萎"
+   },
+   {
+    "anchor": "少壮",
+    "pinyin": "shào",
+    "why": "年轻"
+   }
+  ],
+  "notes": {
+   "长歌行": "一首乐府诗",
+   "青青": "茂盛的样子",
+   "园中葵": "园子里的向日葵",
+   "朝露": "早晨的露水",
+   "待日晞": "等太阳晒干",
+   "阳春": "温暖的春天",
+   "布德泽": "散布恩泽",
+   "万物生光辉": "万物都生机勃勃",
+   "常恐": "常常担心",
+   "秋节至": "秋天到来",
+   "焜黄": "枯黄",
+   "华叶衰": "花叶凋谢",
+   "百川": "众多河流",
+   "东到海": "向东流入大海",
+   "何时复西归": "什么时候能再向西流回来",
+   "少壮": "年轻力壮时",
+   "不努力": "不努力",
+   "老大": "年老时",
+   "徒伤悲": "白白地伤心"
+  }
+ },
+ {
+  "id": "g6下_118",
+  "title": "采薇(节选)",
+  "dynasty": "先秦",
+  "author": "佚名",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "古诗词诵读",
+  "url": "https://www.guwendao.net/shiwenv_fa087546c81b.aspx",
+  "lines": [
+   {
+    "text": "昔我往矣，杨柳依依。",
+    "pinyin": [
+     "xī",
+     "wǒ",
+     "wǎng",
+     "yǐ",
+     null,
+     "yáng",
+     "liǔ",
+     "yī",
+     "yī",
+     null
+    ]
+   },
+   {
+    "text": "今我来思，雨雪霏霏。",
+    "pinyin": [
+     "jīn",
+     "wǒ",
+     "lái",
+     "sī",
+     null,
+     "yǔ",
+     "xuě",
+     "fēi",
+     "fēi",
+     null
+    ]
+   },
+   {
+    "text": "行道迟迟，载渴载饥。",
+    "pinyin": [
+     "háng",
+     "dào",
+     "chí",
+     "chí",
+     null,
+     "zài",
+     "kě",
+     "zài",
+     "jī",
+     null
+    ]
+   },
+   {
+    "text": "我心伤悲，莫知我哀！",
+    "pinyin": [
+     "wǒ",
+     "xīn",
+     "shāng",
+     "bēi",
+     null,
+     "mò",
+     "zhī",
+     "wǒ",
+     "āi",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "采薇": "采摘野豌豆苗",
+   "昔我往矣": "当初我出发的时候",
+   "杨柳依依": "柳枝轻柔地摇摆",
+   "今我来思": "如今我回来了",
+   "雨雪霏霏": "大雪纷纷飘落",
+   "行道迟迟": "在路上走得很慢",
+   "载渴载饥": "又渴又饿",
+   "我心伤悲": "我心里很悲伤",
+   "莫知我哀": "没有人知道我的哀伤"
+  }
+ },
+ {
+  "id": "g6下_119",
+  "title": "春夜喜雨",
+  "dynasty": "唐代",
+  "author": "杜甫",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "古诗词诵读",
+  "url": "https://www.guwendao.net/shiwenv_d48451f00541.aspx",
+  "lines": [
+   {
+    "text": "好雨知时节，当春乃发生。",
+    "pinyin": [
+     "hǎo",
+     "yǔ",
+     "zhī",
+     "shí",
+     "jié",
+     null,
+     "dāng",
+     "chūn",
+     "nǎi",
+     "fā",
+     "shēng",
+     null
+    ]
+   },
+   {
+    "text": "随风潜入夜，润物细无声。",
+    "pinyin": [
+     "suí",
+     "fēng",
+     "qián",
+     "rù",
+     "yè",
+     null,
+     "rùn",
+     "wù",
+     "xì",
+     "wú",
+     "shēng",
+     null
+    ]
+   },
+   {
+    "text": "野径云俱黑，江船火独明。",
+    "pinyin": [
+     "yě",
+     "jìng",
+     "yún",
+     "jù",
+     "hēi",
+     null,
+     "jiāng",
+     "chuán",
+     "huǒ",
+     "dú",
+     "míng",
+     null
+    ]
+   },
+   {
+    "text": "晓看红湿处，花重锦官城。",
+    "pinyin": [
+     "xiǎo",
+     "kàn",
+     "hóng",
+     "shī",
+     "chù",
+     null,
+     "huā",
+     "zhòng",
+     "jǐn",
+     "guān",
+     "chéng",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "乃发生",
+    "pinyin": "fā",
+    "why": "萌发"
+   },
+   {
+    "anchor": "花重",
+    "pinyin": "zhòng",
+    "why": "沉甸甸"
+   }
+  ],
+  "notes": {
+   "好雨": "好雨",
+   "知时节": "知道季节的需要",
+   "当春": "正当春天",
+   "乃发生": "就发生了",
+   "随风": "随着风",
+   "潜入夜": "悄悄地在夜里到来",
+   "润物": "滋润万物",
+   "细无声": "细细的没有声音",
+   "野径": "田野间的小路",
+   "云俱黑": "云都是黑的",
+   "江船": "江上的船",
+   "火独明": "只有一点火光",
+   "晓看": "天亮后看",
+   "红湿处": "被雨水打湿的红花",
+   "花重": "花朵沉甸甸的",
+   "锦官城": "成都"
+  }
+ },
+ {
+  "id": "g6下_120",
+  "title": "泊船瓜洲",
+  "dynasty": "宋代",
+  "author": "王安石",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "古诗词诵读",
+  "url": "https://www.guwendao.net/shiwenv_df14e6fd217b.aspx",
+  "lines": [
+   {
+    "text": "京口瓜洲一水间，钟山只隔数重山。",
+    "pinyin": [
+     "jīng",
+     "kǒu",
+     "guā",
+     "zhōu",
+     "yī",
+     "shuǐ",
+     "jiān",
+     null,
+     "zhōng",
+     "shān",
+     "zhǐ",
+     "gé",
+     "shù",
+     "chóng",
+     "shān",
+     null
+    ]
+   },
+   {
+    "text": "春风又绿江南岸，明月何时照我还。",
+    "pinyin": [
+     "chūn",
+     "fēng",
+     "yòu",
+     "lǜ",
+     "jiāng",
+     "nán",
+     "àn",
+     null,
+     "míng",
+     "yuè",
+     "hé",
+     "shí",
+     "zhào",
+     "wǒ",
+     "huán",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "数重山",
+    "pinyin": "chóng",
+    "why": "层层"
+   },
+   {
+    "anchor": "照我还",
+    "pinyin": "huán",
+    "why": "回家"
+   }
+  ],
+  "notes": {
+   "泊船": "停船",
+   "瓜洲": "地名",
+   "京口": "地名",
+   "一水间": "隔着一条水",
+   "钟山": "南京紫金山，作者的家乡",
+   "只隔": "只隔着",
+   "数重山": "几座山",
+   "春风": "春风",
+   "又绿": "又吹绿了",
+   "江南岸": "长江南岸",
+   "明月": "明月",
+   "何时": "什么时候",
+   "照我还": "照着我回家"
+  }
+ },
+ {
+  "id": "g6下_121",
+  "title": "游园不值",
+  "dynasty": "宋代",
+  "author": "叶绍翁",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "古诗词诵读",
+  "url": "https://www.guwendao.net/shiwenv_a31b957aba53.aspx",
+  "lines": [
+   {
+    "text": "应怜屐齿印苍苔，小扣柴扉久不开。",
+    "pinyin": [
+     "yīng",
+     "lián",
+     "jī",
+     "chǐ",
+     "yìn",
+     "cāng",
+     "tái",
+     null,
+     "xiǎo",
+     "kòu",
+     "chái",
+     "fēi",
+     "jiǔ",
+     "bù",
+     "kāi",
+     null
+    ]
+   },
+   {
+    "text": "春色满园关不住，一枝红杏出墙来。",
+    "pinyin": [
+     "chūn",
+     "sè",
+     "mǎn",
+     "yuán",
+     "guān",
+     "bú",
+     "zhù",
+     null,
+     "yī",
+     "zhī",
+     "hóng",
+     "xìng",
+     "chū",
+     "qiáng",
+     "lái",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "游园": "游花园",
+   "不值": "没有遇到主人",
+   "应怜": "大概是爱惜",
+   "屐齿": "木屐底部的齿",
+   "印苍苔": "踩出印子在青苔上",
+   "小扣": "轻轻敲门",
+   "柴扉": "柴门",
+   "久不开": "很久没有人开",
+   "春色": "春天的景色",
+   "满园": "满园子",
+   "关不住": "关不住",
+   "一枝红杏": "一枝红色的杏花",
+   "出墙来": "伸出墙外来"
+  }
+ },
+ {
+  "id": "g6下_122",
+  "title": "卜算子·送鲍浩然之浙东",
+  "dynasty": "宋代",
+  "author": "王观",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "古诗词诵读",
+  "url": "https://www.guwendao.net/shiwenv_ee1bd6238d4a.aspx",
+  "lines": [
+   {
+    "text": "水是眼波横，山是眉峰聚。欲问行人去那边？眉眼盈盈处。",
+    "pinyin": [
+     "shuǐ",
+     "shì",
+     "yǎn",
+     "bō",
+     "héng",
+     null,
+     "shān",
+     "shì",
+     "méi",
+     "fēng",
+     "jù",
+     null,
+     "yù",
+     "wèn",
+     "xíng",
+     "rén",
+     "qù",
+     "nà",
+     "biān",
+     null,
+     "méi",
+     "yǎn",
+     "yíng",
+     "yíng",
+     "chù",
+     null
+    ]
+   },
+   {
+    "text": "才始送春归，又送君归去。若到江南赶上春，千万和春住。",
+    "pinyin": [
+     "cái",
+     "shǐ",
+     "sòng",
+     "chūn",
+     "guī",
+     null,
+     "yòu",
+     "sòng",
+     "jūn",
+     "guī",
+     "qù",
+     null,
+     "ruò",
+     "dào",
+     "jiāng",
+     "nán",
+     "gǎn",
+     "shàng",
+     "chūn",
+     null,
+     "qiān",
+     "wàn",
+     "hé",
+     "chūn",
+     "zhù",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "卜算子": "词牌名",
+   "送鲍浩然": "送别鲍浩然",
+   "之浙东": "去浙东",
+   "水是眼波横": "水像流动的眼波",
+   "山是眉峰聚": "山像皱起的眉头",
+   "欲问": "想问",
+   "行人": "远行的人",
+   "去那边": "去哪里",
+   "眉眼盈盈处": "山清水秀的地方",
+   "才始": "刚刚",
+   "送春归": "送走春天",
+   "又送君归去": "又送你回去",
+   "若到": "如果到了",
+   "赶上春": "赶上了春天",
+   "千万": "一定要",
+   "和春住": "和春天同住"
+  }
+ },
+ {
+  "id": "g6下_123",
+  "title": "浣溪沙·游蕲水清泉寺",
+  "dynasty": "宋代",
+  "author": "苏轼",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "古诗词诵读",
+  "url": "https://www.guwendao.net/shiwenv_a9a16104dd1b.aspx",
+  "lines": [
+   {
+    "text": "游蕲水清泉寺，寺临兰溪，溪水西流。",
+    "pinyin": [
+     "yóu",
+     "qí",
+     "shuǐ",
+     "qīng",
+     "quán",
+     "sì",
+     null,
+     "sì",
+     "lín",
+     "lán",
+     "xī",
+     null,
+     "xī",
+     "shuǐ",
+     "xī",
+     "liú",
+     null
+    ]
+   },
+   {
+    "text": "山下兰芽短浸溪，松间沙路净无泥，萧萧暮雨子规啼。",
+    "pinyin": [
+     "shān",
+     "xià",
+     "lán",
+     "yá",
+     "duǎn",
+     "jìn",
+     "xī",
+     null,
+     "sōng",
+     "jiān",
+     "shā",
+     "lù",
+     "jìng",
+     "wú",
+     "ní",
+     null,
+     "xiāo",
+     "xiāo",
+     "mù",
+     "yǔ",
+     "zi",
+     "guī",
+     "tí",
+     null
+    ]
+   },
+   {
+    "text": "谁道人生无再少？门前流水尚能西！休将白发唱黄鸡。",
+    "pinyin": [
+     "shuí",
+     "dào",
+     "rén",
+     "shēng",
+     "wú",
+     "zài",
+     "shào",
+     null,
+     "mén",
+     "qián",
+     "liú",
+     "shuǐ",
+     "shàng",
+     "néng",
+     "xī",
+     null,
+     "xiū",
+     "jiāng",
+     "bái",
+     "fà",
+     "chàng",
+     "huáng",
+     "jī",
+     null
+    ]
+   }
+  ],
+  "polyphones": [
+   {
+    "anchor": "无再少",
+    "pinyin": "shào",
+    "why": "年轻"
+   },
+   {
+    "anchor": "白发",
+    "pinyin": "fà",
+    "why": "头发"
+   }
+  ],
+  "notes": {
+   "浣溪沙": "词牌名",
+   "蕲水": "地名",
+   "清泉寺": "寺庙的名字",
+   "山下": "山下",
+   "兰芽": "兰草的嫩芽",
+   "短浸溪": "短短地泡在溪水里",
+   "松间": "松林间",
+   "沙路": "沙石铺的路",
+   "净无泥": "干净没有泥土",
+   "萧萧": "形容雨声",
+   "暮雨": "傍晚的雨",
+   "子规啼": "杜鹃鸟叫",
+   "谁道": "谁说",
+   "人生无再少": "人生不能再年轻",
+   "门前流水尚能西": "门前的流水还能向西流",
+   "休将": "不要",
+   "白发": "白头发",
+   "唱黄鸡": "唱黄鸡的悲歌，感叹时光流逝"
+  }
+ },
+ {
+  "id": "g6下_124",
+  "title": "清平乐·春归何处",
+  "dynasty": "宋代",
+  "author": "黄庭坚",
+  "stage": "六年级下",
+  "grade": 6,
+  "term": "下",
+  "source": "古诗词诵读",
+  "url": "https://www.guwendao.net/shiwenv_315cf2d8892b.aspx",
+  "lines": [
+   {
+    "text": "春归何处？寂寞无行路。若有人知春去处，唤取归来同住。",
+    "pinyin": [
+     "chūn",
+     "guī",
+     "hé",
+     "chù",
+     null,
+     "jì",
+     "mò",
+     "wú",
+     "xíng",
+     "lù",
+     null,
+     "ruò",
+     "yǒu",
+     "rén",
+     "zhī",
+     "chūn",
+     "qù",
+     "chù",
+     null,
+     "huàn",
+     "qǔ",
+     "guī",
+     "lái",
+     "tóng",
+     "zhù",
+     null
+    ]
+   },
+   {
+    "text": "春无踪迹谁知？除非问取黄鹂。百啭无人能解，因风飞过蔷薇。",
+    "pinyin": [
+     "chūn",
+     "wú",
+     "zōng",
+     "jì",
+     "shuí",
+     "zhī",
+     null,
+     "chú",
+     "fēi",
+     "wèn",
+     "qǔ",
+     "huáng",
+     "lí",
+     null,
+     "bǎi",
+     "zhuàn",
+     "wú",
+     "rén",
+     "néng",
+     "jiě",
+     null,
+     "yīn",
+     "fēng",
+     "fēi",
+     "guò",
+     "qiáng",
+     "wēi",
+     null
+    ]
+   }
+  ],
+  "polyphones": [],
+  "notes": {
+   "清平乐": "词牌名",
+   "春归何处": "春天回到哪里去了",
+   "寂寞": "冷清",
+   "无行路": "没有行走的道路",
+   "若有人": "如果有人",
+   "知春去处": "知道春天去的地方",
+   "唤取": "呼唤",
+   "归来同住": "回来一起住",
+   "春无踪迹": "春天没有踪迹",
+   "谁知": "有谁知道",
+   "除非": "除非",
+   "问取黄鹂": "去问黄鹂鸟",
+   "百啭": "鸟叫很多声",
+   "无人能解": "没有人能听懂",
+   "因风": "趁着风",
+   "飞过蔷薇": "飞过蔷薇花丛"
+  }
+ }
+];
+</script>
+<script>
+/* 古诗文朗读识字 MVP —— 朗读用 Web Speech API，字级高亮用 boundary 事件 + 时间估算兜底 */
+(function () {
+  'use strict';
+
+  var poems = window.POEMS || [];
+  var $ = function (id) { return document.getElementById(id); };
+
+  var state = {
+    poem: null,
+    line: -1,
+    char: -1,
+    playing: false,
+    paused: false,
+    loopLine: false,
+    showPinyin: false,
+    rate: 1,
+    voices: [],
+    voice: null,
+    timer: null,
+    boundarySeen: false,
+    estPerChar: 280,      // 每字估算毫秒，播放中按 boundary 校正
+    lastBoundaryAt: 0
+  };
+
+  var CJK = /[\u3400-\u9fff]/;
+  var PUNCT = /[，。！？；：、,.'"“”‘’（）()《》—…·]/;
+
+  // ---------- 初始化 ----------
+  function init() {
+    renderStageFilters();
+    renderList();
+    bindToolbar();
+    loadVoices();
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = loadVoices;
+    } else {
+      setHint('当前浏览器不支持语音朗读，请换用 Chrome / Edge / Safari。');
+    }
+    if (poems.length) selectPoem(poems[0].id);
+  }
+
+  function loadVoices() {
+    if (!('speechSynthesis' in window)) return;
+    state.voices = window.speechSynthesis.getVoices() || [];
+    var zh = state.voices.filter(function (v) { return /^zh/i.test(v.lang); });
+    state.voice = zh.find(function (v) { return /zh[-_]CN/i.test(v.lang); }) || zh[0] || null;
+  }
+
+  function setHint(txt) {
+    var el = $('hint');
+    if (el) el.textContent = txt;
+  }
+
+  // ---------- 篇目列表 ----------
+  function stageOrder() {
+    var out = [];
+    for (var g = 1; g <= 6; g++) {
+      out.push(['一', '二', '三', '四', '五', '六'][g - 1] + '年级上');
+      out.push(['一', '二', '三', '四', '五', '六'][g - 1] + '年级下');
+    }
+    return out;
+  }
+
+  function renderStageFilters() {
+    var box = $('stages');
+    var all = document.createElement('button');
+    all.className = 'stage-btn active';
+    all.textContent = '全部';
+    all.onclick = function () {
+      setActiveStage(this);
+      state.stageFilter = null;
+      renderList();
+    };
+    box.appendChild(all);
+    stageOrder().forEach(function (s) {
+      var b = document.createElement('button');
+      b.className = 'stage-btn';
+      b.textContent = s.replace('年级', '');
+      b.dataset.stage = s;
+      b.onclick = function () {
+        setActiveStage(this);
+        state.stageFilter = this.dataset.stage;
+        renderList();
+      };
+      box.appendChild(b);
+    });
+  }
+
+  function setActiveStage(el) {
+    Array.prototype.forEach.call($('stages').children, function (b) { b.classList.remove('active'); });
+    el.classList.add('active');
+  }
+
+  function renderList() {
+    var q = ($('search') ? $('search').value : '').trim();
+    var stage = state.stageFilter;
+    var list = poems.filter(function (p) {
+      if (stage && p.stage !== stage) return false;
+      if (q && p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return false;
+      return true;
+    });
+    // 按年级册次排序
+    var order = stageOrder();
+    list.sort(function (a, b) {
+      var d = order.indexOf(a.stage) - order.indexOf(b.stage);
+      return d !== 0 ? d : a.id.localeCompare(b.id);
+    });
+
+    var box = $('list');
+    box.innerHTML = '';
+    if (!list.length) {
+      box.innerHTML = '<div class="list-empty">没有匹配的篇目</div>';
+      return;
+    }
+    var lastStage = null;
+    list.forEach(function (p) {
+      if (p.stage !== lastStage) {
+        var h = document.createElement('div');
+        h.className = 'list-empty';
+        h.style.padding = '12px 18px 4px';
+        h.style.fontWeight = '600';
+        h.style.color = 'var(--accent)';
+        h.textContent = p.stage;
+        box.appendChild(h);
+        lastStage = p.stage;
+      }
+      var d = document.createElement('div');
+      d.className = 'poem-item' + (state.poem && state.poem.id === p.id ? ' active' : '');
+      d.dataset.id = p.id;
+      var t = document.createElement('span');
+      t.className = 't';
+      t.textContent = p.title;
+      var a = document.createElement('span');
+      a.className = 'a';
+      a.textContent = p.dynasty + '·' + p.author;
+      d.appendChild(t); d.appendChild(a);
+      d.onclick = function () { selectPoem(p.id); };
+      box.appendChild(d);
+    });
+  }
+
+  // ---------- 选中与渲染 ----------
+  function selectPoem(id) {
+    stopSpeech();
+    var p = poems.find(function (x) { return x.id === id; });
+    if (!p) return;
+    state.poem = p;
+    state.line = -1;
+    state.char = -1;
+    Array.prototype.forEach.call(document.querySelectorAll('.poem-item'), function (el) {
+      el.classList.toggle('active', el.dataset.id === id);
+    });
+    renderPoem(p);
+  }
+
+  function renderPoem(p) {
+    $('title').textContent = p.title;
+    $('author').textContent = p.dynasty + ' · ' + (p.author || '佚名');
+    $('stage').textContent = p.stage;
+    $('source').textContent = p.source;
+    var box = $('text');
+    box.innerHTML = '';
+    p.lines.forEach(function (line, li) {
+      var row = document.createElement('div');
+      row.className = 'line';
+      row.dataset.line = li;
+      row.onclick = function (e) {
+        if (e.target.closest('.ch')) return; // 点字交给释义
+        playFrom(li);
+      };
+      Array.prototype.forEach.call(line.text, function (ch, ci) {
+        var s = document.createElement('span');
+        s.className = 'ch' + (CJK.test(ch) ? '' : ' punct');
+        s.dataset.line = li;
+        s.dataset.char = ci;
+        s.textContent = ch;
+        var py = line.pinyin && line.pinyin[ci];
+        if (py && CJK.test(ch)) {
+          var r = document.createElement('span');
+          r.className = 'py';
+          r.textContent = py;
+          s.appendChild(r);
+        }
+        s.onclick = function (e) { e.stopPropagation(); showNote(ch, s); };
+        row.appendChild(s);
+      });
+      box.appendChild(row);
+    });
+    updateProgress();
+    setHint('');
+  }
+
+  function showNote(ch, el) {
+    if (!state.poem || !state.poem.notes) return;
+    var notes = state.poem.notes;
+    var meaning = notes[ch];
+    var word = ch;
+    if (!meaning) {
+      Object.keys(notes).some(function (w) {
+        if (w.length > 1 && w.indexOf(ch) >= 0) { meaning = notes[w]; word = w; return true; }
+        return false;
+      });
+    }
+    var pop = $('notepop');
+    if (!meaning) { pop.style.display = 'none'; return; }
+    pop.innerHTML = '<span class="close">×</span><b>' + word + '</b>：' + meaning;
+    pop.querySelector('.close').onclick = function () { pop.style.display = 'none'; };
+    var r = el.getBoundingClientRect();
+    pop.style.left = Math.min(r.left, window.innerWidth - 280) + 'px';
+    pop.style.top = (r.bottom + 6) + 'px';
+    pop.style.display = 'block';
+  }
+
+  // ---------- 朗读控制 ----------
+  function bindToolbar() {
+    $('play').onclick = function () { if (state.playing && !state.paused) pauseSpeech(); else resumeOrStart(); };
+    $('stop').onclick = function () { stopSpeech(); };
+    $('loop').onclick = function () {
+      state.loopLine = !state.loopLine;
+      this.classList.toggle('on', state.loopLine);
+    };
+    $('pinyin').onclick = function () {
+      state.showPinyin = !state.showPinyin;
+      document.body.classList.toggle('show-pinyin', state.showPinyin);
+      this.classList.toggle('on', state.showPinyin);
+    };
+    $('rate').onchange = function () { state.rate = parseFloat(this.value); };
+    $('search').oninput = renderList;
+    document.addEventListener('keydown', function (e) {
+      if (e.code === 'Space' && e.target.tagName !== 'INPUT' && e.target.tagName !== 'SELECT') {
+        e.preventDefault();
+        if (state.playing && !state.paused) pauseSpeech(); else resumeOrStart();
+      }
+    });
+  }
+
+  function resumeOrStart() {
+    if (!state.poem) return;
+    if (state.paused && state.playing) {
+      state.paused = false;
+      if ('speechSynthesis' in window) window.speechSynthesis.resume();
+      $('play').textContent = '⏸ 暂停';
+      return;
+    }
+    startFrom(state.line >= 0 ? state.line : 0);
+  }
+
+  function pauseSpeech() {
+    state.paused = true;
+    if ('speechSynthesis' in window) window.speechSynthesis.pause();
+    $('play').textContent = '▶ 继续';
+  }
+
+  function stopSpeech() {
+    state.playing = false;
+    state.paused = false;
+    clearTimeout(state.timer);
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    if ($('play')) $('play').textContent = '▶ 播放';
+    clearHighlight();
+  }
+
+  function playFrom(li) {
+    stopSpeech();
+    startFrom(li);
+  }
+
+  function startFrom(li) {
+    if (!state.poem || li >= state.poem.lines.length) return;
+    state.playing = true;
+    state.paused = false;
+    $('play').textContent = '⏸ 暂停';
+    speakLine(li);
+  }
+
+  function speakLine(li) {
+    if (!state.playing || !state.poem) return;
+    state.line = li;
+    state.char = -1;
+    markLine(li);
+    var line = state.poem.lines[li];
+    var text = line.text;
+
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    u.rate = state.rate;
+    if (state.voice) u.voice = state.voice;
+
+    state.boundarySeen = false;
+    state.lastBoundaryAt = Date.now();
+    var startAt = Date.now();
+    var chars = Array.prototype.slice.call(text);
+    var cjkCount = chars.filter(function (c) { return CJK.test(c); }).length || 1;
+    var est = Math.max(1200, cjkCount * state.estPerChar / state.rate);
+
+    u.onboundary = function (e) {
+      if (!state.playing || state.paused) return;
+      var ci = e.charIndex;
+      if (typeof ci !== 'number' || ci < 0 || ci >= chars.length) return;
+      state.boundarySeen = true;
+      // 用实测首字时间校正估算速度
+      if (!state._firstBoundaryAt) {
+        state._firstBoundaryAt = Date.now();
+        var elapsed = state._firstBoundaryAt - startAt;
+        if (elapsed > 200 && ci > 0) {
+          state.estPerChar = Math.round(elapsed / ci);
+          if (state.estPerChar < 120) state.estPerChar = 120;
+          if (state.estPerChar > 500) state.estPerChar = 500;
+        }
+      }
+      state.lastBoundaryAt = Date.now();
+      setChar(li, ci);
+    };
+
+    u.onend = function () {
+      if (!state.playing || state.paused) return;
+      setChar(li, chars.length - 1);
+      if (state.loopLine) {
+        state.timer = setTimeout(function () { if (state.playing) speakLine(li); }, 700);
+      } else if (li + 1 < state.poem.lines.length) {
+        state.timer = setTimeout(function () { if (state.playing) speakLine(li + 1); }, 260);
+      } else {
+        stopSpeech();
+      }
+    };
+
+    u.onerror = function (e) {
+      if (e.error === 'interrupted' || e.error === 'canceled') return;
+      setHint('朗读出错：' + e.error + '（可尝试更换浏览器）');
+    };
+
+    if ('speechSynthesis' in window) window.speechSynthesis.speak(u);
+
+    // 兜底：若 boundary 长时间不触发，按字数推进高亮
+    var tick = function () {
+      if (!state.playing || state.paused || state.line !== li) return;
+      var quiet = Date.now() - state.lastBoundaryAt > 900;
+      if (quiet && !state.boundarySeen) {
+        var prog = (Date.now() - startAt) / est;
+        var idx = Math.min(chars.length - 1, Math.floor(prog * cjkCount));
+        var ci2 = 0, seen = 0;
+        for (var i = 0; i < chars.length && seen <= idx; i++) {
+          ci2 = i;
+          if (CJK.test(chars[i])) seen++;
+        }
+        if (ci2 !== state.char) setChar(li, ci2);
+      }
+      state.timer = setTimeout(tick, 90);
+    };
+    clearTimeout(state.timer);
+    state.timer = setTimeout(tick, 200);
+  }
+
+  // ---------- 高亮 ----------
+  function clearHighlight() {
+    Array.prototype.forEach.call(document.querySelectorAll('.ch.active'), function (el) { el.classList.remove('active'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.line.current, .line.played'), function (el) {
+      el.classList.remove('current', 'played');
+    });
+  }
+
+  function markLine(li) {
+    Array.prototype.forEach.call(document.querySelectorAll('.line'), function (el) {
+      var i = parseInt(el.dataset.line, 10);
+      el.classList.toggle('current', i === li);
+      el.classList.toggle('played', i < li);
+    });
+    updateProgress();
+  }
+
+  function setChar(li, ci) {
+    Array.prototype.forEach.call(document.querySelectorAll('.ch.active'), function (el) { el.classList.remove('active'); });
+    var el = document.querySelector('.ch[data-line="' + li + '"][data-char="' + ci + '"]');
+    if (el) {
+      el.classList.add('active');
+      state.char = ci;
+      updateProgress();
+    }
+  }
+
+  function updateProgress() {
+    if (!state.poem) return;
+    var total = state.poem.lines.length;
+    var li = state.line < 0 ? 0 : state.line;
+    var pct = total ? (li / total) * 100 : 0;
+    $('bar').style.width = pct + '%';
+    $('progress').textContent = (li + 1) + ' / ' + total + ' 句';
+  }
+
+  init();
+})();
+
+</script>
+</body>
+</html>

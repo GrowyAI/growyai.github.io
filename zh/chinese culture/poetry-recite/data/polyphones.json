@@ -1,0 +1,401 @@
+[
+  {
+    "title": "咏鹅",
+    "anchor": "曲项",
+    "target": "曲",
+    "pinyin": "qū",
+    "why": "弯着脖子"
+  },
+  {
+    "title": "画",
+    "anchor": "花还在",
+    "target": "还",
+    "pinyin": "hái",
+    "why": "仍然"
+  },
+  {
+    "title": "敕勒歌",
+    "anchor": "天似穹庐",
+    "target": "似",
+    "pinyin": "sì",
+    "why": "好像"
+  },
+  {
+    "title": "敕勒歌",
+    "anchor": "低见牛羊",
+    "target": "见",
+    "pinyin": "xiàn",
+    "why": "同「现」，显现"
+  },
+  {
+    "title": "梅花",
+    "anchor": "为有暗香",
+    "target": "为",
+    "pinyin": "wèi",
+    "why": "因为"
+  },
+  {
+    "title": "村居",
+    "anchor": "草长莺飞",
+    "target": "长",
+    "pinyin": "zhǎng",
+    "why": "生长"
+  },
+  {
+    "title": "绝句",
+    "anchor": "一行白鹭",
+    "target": "行",
+    "pinyin": "háng",
+    "why": "行列"
+  },
+  {
+    "title": "赋得古原草送别(节选)",
+    "anchor": "烧不尽",
+    "target": "尽",
+    "pinyin": "jìn",
+    "why": "完"
+  },
+  {
+    "title": "山行",
+    "anchor": "石径斜",
+    "target": "斜",
+    "pinyin": "xié",
+    "why": "教材规范读音"
+  },
+  {
+    "title": "望洞庭",
+    "anchor": "两相和",
+    "target": "和",
+    "pinyin": "hé",
+    "why": "和谐"
+  },
+  {
+    "title": "鹿柴",
+    "anchor": "空山",
+    "target": "空",
+    "pinyin": "kōng",
+    "why": "空旷"
+  },
+  {
+    "title": "早发白帝城",
+    "anchor": "朝辞",
+    "target": "朝",
+    "pinyin": "zhāo",
+    "why": "早晨"
+  },
+  {
+    "title": "早发白帝城",
+    "anchor": "一日还",
+    "target": "还",
+    "pinyin": "huán",
+    "why": "返回"
+  },
+  {
+    "title": "早发白帝城",
+    "anchor": "万重山",
+    "target": "重",
+    "pinyin": "chóng",
+    "why": "层层"
+  },
+  {
+    "title": "九月九日忆山东兄弟",
+    "anchor": "为异客",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "作为"
+  },
+  {
+    "title": "九月九日忆山东兄弟",
+    "anchor": "少一人",
+    "target": "少",
+    "pinyin": "shǎo",
+    "why": "缺少"
+  },
+  {
+    "title": "大林寺桃花",
+    "anchor": "芳菲尽",
+    "target": "尽",
+    "pinyin": "jìn",
+    "why": "凋谢完"
+  },
+  {
+    "title": "大林寺桃花",
+    "anchor": "长恨",
+    "target": "长",
+    "pinyin": "cháng",
+    "why": "常常"
+  },
+  {
+    "title": "暮江吟",
+    "anchor": "露似真珠",
+    "target": "似",
+    "pinyin": "sì",
+    "why": "好像"
+  },
+  {
+    "title": "暮江吟",
+    "anchor": "月似弓",
+    "target": "似",
+    "pinyin": "sì",
+    "why": "好像"
+  },
+  {
+    "title": "出塞",
+    "anchor": "人未还",
+    "target": "还",
+    "pinyin": "huán",
+    "why": "返回"
+  },
+  {
+    "title": "出塞",
+    "anchor": "飞将",
+    "target": "将",
+    "pinyin": "jiàng",
+    "why": "将领"
+  },
+  {
+    "title": "出塞",
+    "anchor": "不教",
+    "target": "教",
+    "pinyin": "jiào",
+    "why": "不让"
+  },
+  {
+    "title": "夏日绝句",
+    "anchor": "当作人杰",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "作为"
+  },
+  {
+    "title": "四时田园杂兴·其二十五",
+    "anchor": "日长",
+    "target": "长",
+    "pinyin": "cháng",
+    "why": "白天长"
+  },
+  {
+    "title": "悯农二首·其一",
+    "anchor": "春种",
+    "target": "种",
+    "pinyin": "zhòng",
+    "why": "播种"
+  },
+  {
+    "title": "清平乐·村居",
+    "anchor": "白发",
+    "target": "发",
+    "pinyin": "fà",
+    "why": "头发"
+  },
+  {
+    "title": "塞下曲",
+    "anchor": "欲将轻骑",
+    "target": "将",
+    "pinyin": "jiàng",
+    "why": "率领"
+  },
+  {
+    "title": "蜂",
+    "anchor": "为谁辛苦为谁甜",
+    "target": "为",
+    "pinyin": "wèi",
+    "why": "替、给"
+  },
+  {
+    "title": "独坐敬亭山",
+    "anchor": "高飞尽",
+    "target": "尽",
+    "pinyin": "jìn",
+    "why": "完"
+  },
+  {
+    "title": "示儿",
+    "anchor": "不见九州同",
+    "target": "见",
+    "pinyin": "jiàn",
+    "why": "看见"
+  },
+  {
+    "title": "己亥杂诗",
+    "anchor": "重抖擞",
+    "target": "重",
+    "pinyin": "chóng",
+    "why": "重新"
+  },
+  {
+    "title": "少年中国说(节选)",
+    "anchor": "少年",
+    "target": "少",
+    "pinyin": "shào",
+    "why": "年少"
+  },
+  {
+    "title": "山居秋暝",
+    "anchor": "空山",
+    "target": "空",
+    "pinyin": "kōng",
+    "why": "空旷"
+  },
+  {
+    "title": "游子吟",
+    "anchor": "临行",
+    "target": "行",
+    "pinyin": "xíng",
+    "why": "出行"
+  },
+  {
+    "title": "观书有感·其一",
+    "anchor": "为有源头",
+    "target": "为",
+    "pinyin": "wèi",
+    "why": "因为"
+  },
+  {
+    "title": "四时田园杂兴·其三十一",
+    "anchor": "学种瓜",
+    "target": "种",
+    "pinyin": "zhòng",
+    "why": "种植"
+  },
+  {
+    "title": "从军行七首·其四",
+    "anchor": "长云",
+    "target": "长",
+    "pinyin": "cháng",
+    "why": "绵长"
+  },
+  {
+    "title": "从军行七首·其四",
+    "anchor": "终不还",
+    "target": "还",
+    "pinyin": "huán",
+    "why": "返回"
+  },
+  {
+    "title": "泊船瓜洲",
+    "anchor": "数重山",
+    "target": "重",
+    "pinyin": "chóng",
+    "why": "层层"
+  },
+  {
+    "title": "泊船瓜洲",
+    "anchor": "照我还",
+    "target": "还",
+    "pinyin": "huán",
+    "why": "回家"
+  },
+  {
+    "title": "寒食",
+    "anchor": "御柳斜",
+    "target": "斜",
+    "pinyin": "xié",
+    "why": "倾斜"
+  },
+  {
+    "title": "马诗二十三首·其五",
+    "anchor": "月似钩",
+    "target": "似",
+    "pinyin": "sì",
+    "why": "好像"
+  },
+  {
+    "title": "竹石",
+    "anchor": "还坚劲",
+    "target": "还",
+    "pinyin": "hái",
+    "why": "仍然"
+  },
+  {
+    "title": "长歌行",
+    "anchor": "朝露",
+    "target": "朝",
+    "pinyin": "zhāo",
+    "why": "早晨"
+  },
+  {
+    "title": "长歌行",
+    "anchor": "华叶衰",
+    "target": "华",
+    "pinyin": "huá",
+    "why": "同「花」"
+  },
+  {
+    "title": "长歌行",
+    "anchor": "华叶衰",
+    "target": "衰",
+    "pinyin": "shuāi",
+    "why": "枯萎"
+  },
+  {
+    "title": "长歌行",
+    "anchor": "少壮",
+    "target": "少",
+    "pinyin": "shào",
+    "why": "年轻"
+  },
+  {
+    "title": "春夜喜雨",
+    "anchor": "乃发生",
+    "target": "发",
+    "pinyin": "fā",
+    "why": "萌发"
+  },
+  {
+    "title": "春夜喜雨",
+    "anchor": "花重",
+    "target": "重",
+    "pinyin": "zhòng",
+    "why": "沉甸甸"
+  },
+  {
+    "title": "送元二使安西",
+    "anchor": "朝雨",
+    "target": "朝",
+    "pinyin": "zhāo",
+    "why": "早晨"
+  },
+  {
+    "title": "送元二使安西",
+    "anchor": "更尽",
+    "target": "尽",
+    "pinyin": "jìn",
+    "why": "喝完"
+  },
+  {
+    "title": "过故人庄",
+    "anchor": "重阳",
+    "target": "重",
+    "pinyin": "chóng",
+    "why": "节日名"
+  },
+  {
+    "title": "过故人庄",
+    "anchor": "还来",
+    "target": "还",
+    "pinyin": "huán",
+    "why": "再来"
+  },
+  {
+    "title": "十五夜望月",
+    "anchor": "人尽望",
+    "target": "尽",
+    "pinyin": "jìn",
+    "why": "都"
+  },
+  {
+    "title": "浣溪沙·游蕲水清泉寺",
+    "anchor": "无再少",
+    "target": "少",
+    "pinyin": "shào",
+    "why": "年轻"
+  },
+  {
+    "title": "浣溪沙·游蕲水清泉寺",
+    "anchor": "白发",
+    "target": "发",
+    "pinyin": "fà",
+    "why": "头发"
+  }
+]
