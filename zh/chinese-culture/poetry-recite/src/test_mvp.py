@@ -22,7 +22,7 @@ def main():
 
         ok = True
         ok &= check("标题渲染", page.locator("#title").inner_text() == "江南")
-        ok &= check("篇目数量", page.locator(".poem-item").count() == 125,
+        ok &= check("篇目数量", page.locator(".poem-item").count() == 123,
                     str(page.locator(".poem-item").count()))
         ok &= check("汉字拆分", page.locator(".ch").count() > 10,
                     str(page.locator(".ch").count()))
@@ -38,6 +38,14 @@ def main():
         ok &= check("拼音显示", page.locator(".py").count() > 0 and
                     page.locator(".py").first.is_visible(),
                     str(page.locator(".py").count()))
+
+        # 词语小注开关（默认隐藏）
+        ok &= check("词语小注默认隐藏", page.locator(".wi").count() > 0 and
+                    not page.locator(".wi").first.is_visible())
+        page.locator("#notes").click()
+        ok &= check("词语小注可显示", page.locator(".wi").first.is_visible())
+        page.locator("#notes").click()
+        ok &= check("词语小注可隐藏", not page.locator(".wi").first.is_visible())
 
         # 点字释义
         page.locator('.ch[data-line="0"][data-char="0"]').click()
@@ -55,11 +63,24 @@ def main():
         page.locator('.stage-btn[data-stage="六年级下"]').click()
         page.wait_for_timeout(150)
         cnt = page.locator(".poem-item").count()
-        ok &= check("年级筛选", cnt > 0 and cnt < 125, str(cnt))
+        ok &= check("年级筛选", cnt > 0 and cnt < 123, str(cnt))
 
-        # 循环按钮
-        page.locator("#loop").click()
-        ok &= check("单句循环开关", "on" in (page.locator("#loop").get_attribute("class") or ""))
+        # 循环模式下拉（4 种，默认不循环）
+        opts = page.locator("#loopMode option").all_text_contents()
+        ok &= check("循环模式四种", len(opts) == 4 and opts[0] == "不循环", str(opts))
+        ok &= check("默认不循环", page.locator("#loopMode").input_value() == "off")
+        page.locator("#loopMode").select_option("book3")
+        ok &= check("循环模式可切换", page.locator("#loopMode").input_value() == "book3")
+
+        # 语速三档：0.5 / 0.7 / 1.0，默认 0.7
+        rates = page.locator("#rate option").evaluate_all("els => els.map(e => e.value)")
+        ok &= check("语速数值", rates == ["0.5", "0.7", "1"], str(rates))
+        ok &= check("默认语速 0.7", page.locator("#rate").input_value() == "0.7")
+
+        # 播放/停止已合并为单一按钮；从头链接存在
+        ok &= check("仅一个播放按钮", page.locator("#play").count() == 1 and
+                    page.locator("#stop").count() == 0)
+        ok &= check("从头链接存在", page.locator("#restart").count() == 1)
 
         # 高亮 DOM 结构（不触发朗读）
         ok &= check("高亮单元存在", page.locator(".ch[data-char]").count() > 0)

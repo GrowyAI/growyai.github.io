@@ -11,6 +11,22 @@ from pypinyin import pinyin, Style
 CJK = re.compile(r"[\u3400-\u9fff]")
 
 
+def load_copyright_filter():
+    """返回 (cutoff_year, death_years, anonymous_policy)。作者逝世年份 > cutoff 的篇目排除。"""
+    cfg = json.load(open("copyright.json", encoding="utf-8"))
+    return cfg["publicDomainDeathYearMax"], cfg.get("knownDeathYears", {}), cfg.get("anonymousPolicy", "")
+
+
+def is_public_domain(item, cutoff, death_years):
+    """按作者逝世年份判断原文是否进入公有领域；古代作者与佚名默认可用。"""
+    author = (item.get("author") or "").strip()
+    if author in death_years:
+        return death_years[author] <= cutoff
+    if author == "佚名" or not author:
+        return True
+    return True  # 其余均为清代及以前作者，逝世年份远早于 cutoff
+
+
 def make_id(title, grade, term, idx):
     slug = re.sub(r"[^a-zA-Z0-9]", "", unicodedata.normalize("NFKD", title))
     return f"g{grade}{term}_{slug or idx}"
@@ -55,10 +71,15 @@ def main():
     for r in poly_rules:
         poly.setdefault(r["title"], []).append(r)
     notes = json.load(open("notes.json", encoding="utf-8"))
+    cutoff, death_years, _ = load_copyright_filter()
+    excluded = []
 
     seen = {}
     poems = []
     for i, item in enumerate(raw):
+        if not is_public_domain(item, cutoff, death_years):
+            excluded.append((item["title"], item["author"]))
+            continue
         title_note = item["title"]
         pid = make_id(title_note, item["grade"], item["term"], i)
         if pid in seen:
@@ -101,6 +122,8 @@ def main():
     with open("poems.json", "w", encoding="utf-8") as f:
         json.dump(poems, f, ensure_ascii=False, indent=1)
     print("wrote poems.json", len(poems))
+    if excluded:
+        print("excluded by copyright:", excluded)
 
 
 if __name__ == "__main__":

@@ -55,6 +55,32 @@ def main():
         txt = active.first.inner_text() if cnt else ""
         print("PASS" if cnt == 1 and txt == "可" else "FAIL", "boundary 高亮", str(cnt), txt)
 
+        # 移动矩形高亮：覆盖当前字、字本身颜色/大小不变
+        visual = page.evaluate("""() => {
+          var rect = document.getElementById('hlrect');
+          var ch = document.querySelector('.ch.active');
+          if (!rect || !ch) return null;
+          var rr = rect.getBoundingClientRect(), cr = ch.getBoundingClientRect();
+          var cs = getComputedStyle(ch);
+          return {
+            on: rect.classList.contains('on'),
+            overlaps: rr.left <= cr.left && rr.right >= cr.right && rr.top <= cr.top && rr.bottom >= cr.bottom,
+            color: cs.color, transform: cs.transform
+          };
+        }""")
+        ok_visual = bool(visual and visual["on"] and visual["overlaps"] and
+                         visual["transform"] in ("none", ""))
+        print("PASS" if ok_visual else "FAIL", "圆角矩形高亮覆盖当前字", str(visual))
+
+        # 浅下划线标注可释义字
+        underlined = page.locator(".ch.has-note").count()
+        deco = page.evaluate("""() => {
+          var el = document.querySelector('.ch.has-note');
+          return el ? getComputedStyle(el).textDecorationLine : '';
+        }""")
+        print("PASS" if underlined > 0 and "underline" in deco else "FAIL",
+              "可释义字浅下划线", str(underlined), deco)
+
         page.evaluate("""() => { var u=window.__last; if(u&&u.handlers.end) u.handlers.end(); }""")
         page.wait_for_timeout(500)
         spoken2 = page.evaluate("window.__spoken.length")

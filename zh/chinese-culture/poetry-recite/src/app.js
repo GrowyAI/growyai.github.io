@@ -11,15 +11,18 @@
     char: -1,
     playing: false,
     paused: false,
-    loopLine: false,
+    loopMode: 'off',        // off | poem | book | book3
+    repeatTimes: 0,         // 当前篇已读完的遍数（book3 用）
     showPinyin: false,
-    rate: 1,
+    showNotes: false,
+    rate: 0.7,
     voices: [],
     voice: null,
     timer: null,
     boundarySeen: false,
     estPerChar: 280,      // 每字估算毫秒，播放中按 boundary 校正
-    lastBoundaryAt: 0
+    lastBoundaryAt: 0,
+    lastHlLine: -1
   };
 
   var CJK = /[\u3400-\u9fff]/;
@@ -59,6 +62,15 @@
       out.push(['一', '二', '三', '四', '五', '六'][g - 1] + '年级下');
     }
     return out;
+  }
+
+  // 同一册（如"一年级下"）按篇目顺序排列，供整本书循环使用
+  function stagePoems(stage) {
+    var order = stageOrder();
+    return poems.filter(function (p) { return p.stage === stage; }).sort(function (a, b) {
+      var d = order.indexOf(a.stage) - order.indexOf(b.stage);
+      return d !== 0 ? d : a.id.localeCompare(b.id);
+    });
   }
 
   function renderStageFilters() {
@@ -147,6 +159,7 @@
     state.poem = p;
     state.line = -1;
     state.char = -1;
+    state.repeatTimes = 0;
     Array.prototype.forEach.call(document.querySelectorAll('.poem-item'), function (el) {
       el.classList.toggle('active', el.dataset.id === id);
     });
@@ -160,17 +173,23 @@
     $('source').textContent = p.source;
     var box = $('text');
     box.innerHTML = '';
+    var rect = document.createElement('div');
+    rect.id = 'hlrect';
+    rect.className = 'hl-rect';
+    box.appendChild(rect);
+    state.lastHlLine = -1;
     p.lines.forEach(function (line, li) {
       var row = document.createElement('div');
       row.className = 'line';
       row.dataset.line = li;
       row.onclick = function (e) {
-        if (e.target.closest('.ch')) return; // 点字交给释义
+        if (e.target.closest('.ch.has-note')) return; // 有释义的字交给释义弹窗
         playFrom(li);
       };
       Array.prototype.forEach.call(line.text, function (ch, ci) {
+        var note = findNote(ch, p.notes);
         var s = document.createElement('span');
-        s.className = 'ch' + (CJK.test(ch) ? '' : ' punct');
+        s.className = 'ch' + (CJK.test(ch) ? '' : ' punct') + (note ? ' has-note' : '');
         s.dataset.line = li;
         s.dataset.char = ci;
         s.textContent = ch;
@@ -181,7 +200,13 @@
           r.textContent = py;
           s.appendChild(r);
         }
-        s.onclick = function (e) { e.stopPropagation(); showNote(ch, s); };
+        if (note) {
+          var wi = document.createElement('span');
+          wi.className = 'wi';
+          wi.textContent = note.meaning.length > 6 ? note.meaning.slice(0, 6) + '…' : note.meaning;
+          s.appendChild(wi);
+          s.onclick = function (e) { e.stopPropagation(); showNote(note, s); };
+        }
         row.appendChild(s);
       });
       box.appendChild(row);
@@ -190,20 +215,24 @@
     setHint('');
   }
 
-  function showNote(ch, el) {
-    if (!state.poem || !state.poem.notes) return;
-    var notes = state.poem.notes;
-    var meaning = notes[ch];
-    var word = ch;
-    if (!meaning) {
-      Object.keys(notes).some(function (w) {
-        if (w.length > 1 && w.indexOf(ch) >= 0) { meaning = notes[w]; word = w; return true; }
-        return false;
-      });
-    }
+  function findNote(ch, notes) {
+    if (!notes) return null;
+    if (notes[ch]) return { word: ch, meaning: notes[ch] };
+    var found = null;
+    Object.keys(notes).some(function (w) {
+      if (w.length > 1 && w.indexOf(ch) >= 0) {
+        found = { word: w, meaning: notes[w] };
+        return true;
+      }
+      return false;
+    });
+    return found;
+  }
+
+  function showNote(note, el) {
     var pop = $('notepop');
-    if (!meaning) { pop.style.display = 'none'; return; }
-    pop.innerHTML = '<span class="close">×</span><b>' + word + '</b>：' + meaning;
+    if (!note) { pop.style.display = 'none'; return; }
+    pop.innerHTML = '<span class="close">×</span><b>' + note.word + '</b>：' + note.meaning;
     pop.querySelector('.close').onclick = function () { pop.style.display = 'none'; };
     var r = el.getBoundingClientRect();
     pop.style.left = Math.min(r.left, window.innerWidth - 280) + 'px';
@@ -214,18 +243,23 @@
   // ---------- 朗读控制 ----------
   function bindToolbar() {
     $('play').onclick = function () { if (state.playing && !state.paused) pauseSpeech(); else resumeOrStart(); };
-    $('stop').onclick = function () { stopSpeech(); };
-    $('loop').onclick = function () {
-      state.loopLine = !state.loopLine;
-      this.classList.toggle('on', state.loopLine);
-    };
+    $('restart').onclick = function () { playFrom(0); };
+    $('loopMode').onchange = function () { state.loopMode = this.value; state.repeatTimes = 0; };
     $('pinyin').onclick = function () {
       state.showPinyin = !state.showPinyin;
       document.body.classList.toggle('show-pinyin', state.showPinyin);
       this.classList.toggle('on', state.showPinyin);
+      repositionHighlight();
+    };
+    $('notes').onclick = function () {
+      state.showNotes = !state.showNotes;
+      document.body.classList.toggle('show-notes', state.showNotes);
+      this.classList.toggle('on', state.showNotes);
+      repositionHighlight();
     };
     $('rate').onchange = function () { state.rate = parseFloat(this.value); };
     $('search').oninput = renderList;
+    window.addEventListener('resize', repositionHighlight);
     document.addEventListener('keydown', function (e) {
       if (e.code === 'Space' && e.target.tagName !== 'INPUT' && e.target.tagName !== 'SELECT') {
         e.preventDefault();
@@ -262,7 +296,36 @@
 
   function playFrom(li) {
     stopSpeech();
+    state.repeatTimes = 0;
     startFrom(li);
+  }
+
+  // 一篇读完：按循环模式决定停止、重读本篇或切到同册下一篇
+  function finishPoem() {
+    var mode = state.loopMode;
+    if (mode === 'off') {
+      stopSpeech();
+      return;
+    }
+    if (mode === 'poem') {
+      state.timer = setTimeout(function () { if (state.playing) startFrom(0); }, 700);
+      return;
+    }
+    state.repeatTimes += 1;
+    updateProgress();
+    if (mode === 'book3' && state.repeatTimes < 3) {
+      state.timer = setTimeout(function () { if (state.playing) startFrom(0); }, 700);
+      return;
+    }
+    var list = stagePoems(state.poem.stage);
+    var idx = -1;
+    list.forEach(function (p, i) { if (p.id === state.poem.id) idx = i; });
+    var next = list.length ? list[(idx + 1) % list.length] : state.poem;
+    state.timer = setTimeout(function () {
+      if (!state.playing) return;
+      selectPoem(next.id);   // 内部会 stopSpeech 并重置 repeatTimes
+      startFrom(0);
+    }, 700);
   }
 
   function startFrom(li) {
@@ -315,12 +378,10 @@
     u.onend = function () {
       if (!state.playing || state.paused) return;
       setChar(li, chars.length - 1);
-      if (state.loopLine) {
-        state.timer = setTimeout(function () { if (state.playing) speakLine(li); }, 700);
-      } else if (li + 1 < state.poem.lines.length) {
+      if (li + 1 < state.poem.lines.length) {
         state.timer = setTimeout(function () { if (state.playing) speakLine(li + 1); }, 260);
       } else {
-        stopSpeech();
+        finishPoem();
       }
     };
 
@@ -351,31 +412,56 @@
     state.timer = setTimeout(tick, 200);
   }
 
-  // ---------- 高亮 ----------
+  // ---------- 高亮：单个圆角矩形背景滑到当前字 ----------
   function clearHighlight() {
-    Array.prototype.forEach.call(document.querySelectorAll('.ch.active'), function (el) { el.classList.remove('active'); });
-    Array.prototype.forEach.call(document.querySelectorAll('.line.current, .line.played'), function (el) {
-      el.classList.remove('current', 'played');
+    var rect = $('hlrect');
+    if (rect) rect.classList.remove('on');
+    Array.prototype.forEach.call(document.querySelectorAll('.ch.active'), function (el) {
+      el.classList.remove('active');
     });
+    state.lastHlLine = -1;
   }
 
   function markLine(li) {
-    Array.prototype.forEach.call(document.querySelectorAll('.line'), function (el) {
-      var i = parseInt(el.dataset.line, 10);
-      el.classList.toggle('current', i === li);
-      el.classList.toggle('played', i < li);
-    });
     updateProgress();
   }
 
   function setChar(li, ci) {
     Array.prototype.forEach.call(document.querySelectorAll('.ch.active'), function (el) { el.classList.remove('active'); });
     var el = document.querySelector('.ch[data-line="' + li + '"][data-char="' + ci + '"]');
-    if (el) {
-      el.classList.add('active');
-      state.char = ci;
-      updateProgress();
+    if (!el) return;
+    el.classList.add('active');   // 仅作状态标记，视觉由 .hl-rect 承担
+    state.char = ci;
+    moveHighlightRect(el, li);
+    updateProgress();
+  }
+
+  function moveHighlightRect(el, li) {
+    var rect = $('hlrect');
+    var host = $('text');
+    if (!rect || !host) return;
+    var er = el.getBoundingClientRect();
+    var hr = host.getBoundingClientRect();
+    // 首字/换行时直接就位，不跨行滑行；同一行内平滑移动
+    if (li !== state.lastHlLine) {
+      rect.style.transition = 'none';
+      state.lastHlLine = li;
     }
+    rect.style.left = (er.left - hr.left - 3) + 'px';
+    rect.style.top = (er.top - hr.top - 3) + 'px';
+    rect.style.width = (er.width + 6) + 'px';
+    rect.style.height = (er.height + 6) + 'px';
+    rect.classList.add('on');
+    if (rect.style.transition === 'none') {
+      void rect.offsetWidth;               // 强制重排，使"不动画"生效
+      rect.style.transition = '';          // 恢复 CSS 中的过渡
+    }
+  }
+
+  function repositionHighlight() {
+    if (!state.playing || state.line < 0 || state.char < 0) return;
+    var el = document.querySelector('.ch[data-line="' + state.line + '"][data-char="' + state.char + '"]');
+    if (el) moveHighlightRect(el, state.line);
   }
 
   function updateProgress() {
@@ -384,7 +470,9 @@
     var li = state.line < 0 ? 0 : state.line;
     var pct = total ? (li / total) * 100 : 0;
     $('bar').style.width = pct + '%';
-    $('progress').textContent = (li + 1) + ' / ' + total + ' 句';
+    var extra = state.loopMode === 'book3' && state.repeatTimes > 0
+      ? ' · 已读 ' + state.repeatTimes + ' / 3 遍' : '';
+    $('progress').textContent = (li + 1) + ' / ' + total + ' 句' + extra;
   }
 
   init();
