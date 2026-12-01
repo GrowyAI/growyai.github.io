@@ -350,7 +350,7 @@
             speakPatternIntro(level) {
                 const names = level.patternPrefix.split('').map(l => this.patternFruitName(level.patternTypes[l])).filter(Boolean);
                 if (!names.length) return;
-                if (isEnglish) this.speak(names.join(', ') + '. What comes next?', 'en');
+                if (isEnglish) this.speak(names.join(', ') + ". What's next?", 'en');
                 else this.speak(names.join('，') + '。下一个是什么？', 'zh');
             },
 
@@ -358,7 +358,7 @@
             speakPatternPlacement(type, hasMore) {
                 const name = this.patternFruitName(type);
                 if (!name) return;
-                if (isEnglish) this.speak(name + (hasMore ? '. What comes next?' : '.'), 'en');
+                if (isEnglish) this.speak(name + (hasMore ? ". What's next?" : '.'), 'en');
                 else this.speak(name + (hasMore ? '。下一个是什么？' : '。'), 'zh');
             },
 
@@ -1392,7 +1392,7 @@
         (function buildPatternLevels() {
             const defs = [
                 { prefix: 'ABABA', blanks: 1 },     // 下一个是 B
-                { prefix: 'ABABAB',  blanks: 2 },   // A、B
+                { prefix: 'ABAB',    blanks: 2 },   // A、B
                 { prefix: 'AABAABA', blanks: 2 },   // A、B
                 { prefix: 'ABBABB',  blanks: 3 },   // A、B、B
                 { prefix: 'ABCABCA', blanks: 2 },   // B、C
@@ -2029,13 +2029,23 @@
 
             // 把刚做完的那一题收成淡色快照：位置不变，水果和数字都保留
             captureGhost() {
+                // 落位动画还在跑，先按最终格子坐标取快照，避免淡色图像停在半路
+                const settled = new Map();
+                ContainerManager.containers.forEach(c => {
+                    c.items.forEach((it, i) => settled.set(it, ContainerManager.slotPosition(c, i)));
+                });
                 this.ghost = {
                     containers: ContainerManager.containers.map(c => Object.assign({}, c, {
                         slots: c.slots.map(s => Object.assign({}, s)),
                         items: c.items.map(i => Object.assign({}, i))
                     })),
                     // 只保留已经落位的那题，干扰项不留在淡色快照里
-                    items: ItemManager.items.filter(i => i.boxed).map(i => Object.assign({}, i))
+                    items: ItemManager.items.filter(i => i.boxed).map(i => {
+                        const copy = Object.assign({}, i);
+                        const slot = settled.get(i);
+                        if (slot) { copy.x = slot.x; copy.y = slot.y; copy.scale = 1; }
+                        return copy;
+                    })
                 };
             },
 
@@ -2628,18 +2638,21 @@
                     ctx.restore();
                 }
 
-                ContainerManager.containers.forEach(c => Config.containerTypes[c.type].draw(ctx, c));
+                // 等待下一题的两秒里只显示淡色快照；实时物品还在播落位动画，别再画一遍造成位移
+                if (!LevelManager.stepPending) {
+                    ContainerManager.containers.forEach(c => Config.containerTypes[c.type].draw(ctx, c));
 
-                ItemManager.items.forEach(item => {
-                    if (item.hidden) return;
-                    ctx.save();
-                    ctx.translate(item.x, item.y);
-                    ctx.scale(item.scale, item.scale);
-                    drawItem(ctx, item);
-                    ctx.restore();
-                });
+                    ItemManager.items.forEach(item => {
+                        if (item.hidden) return;
+                        ctx.save();
+                        ctx.translate(item.x, item.y);
+                        ctx.scale(item.scale, item.scale);
+                        drawItem(ctx, item);
+                        ctx.restore();
+                    });
 
-                ContainerManager.containers.forEach(c => Config.containerTypes[c.type].drawLabel(ctx, c));
+                    ContainerManager.containers.forEach(c => Config.containerTypes[c.type].drawLabel(ctx, c));
+                }
 
                 if (UI.complete) {
                     UI.drawPatternThumb(ctx);
