@@ -30,6 +30,7 @@
     showPinyin: false,
     readVern: false,       // 「读解说」开关，默认关
     vernReadFor: null,     // 本篇正文后是否已读过解说（每篇只读一次）
+    pendingLine: null,     // 句间空隙暂停时记住下一句
     explainOpen: false,
     rate: 0.8,
     voices: [],
@@ -46,6 +47,10 @@
   var PUNCT = /[，。！？；：、,.'"“”‘’（）()《》—…·]/;
   var EXPLAIN_KEY = 'growy-poetry-recite-explain-open';
   var READ_VERN_KEY = 'growy-poetry-recite-read-vern';
+  var LOOP_KEY = 'growy-poetry-recite-loop-mode';
+  // TTS 音频末尾常带 ~0.8s 静音；截断到末字后这点尾音，再加很短的句间间隔
+  var LINE_TAIL_MS = 120;
+  var LINE_GAP_MS = 120;
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -53,10 +58,19 @@
     });
   }
 
+  function metaText(p, sep) {
+    return [p.dynasty, p.author || '佚名'].filter(Boolean).join(sep || ' · ');
+  }
+
+  function introText(p) {
+    return [p.title, p.dynasty, p.author || '佚名'].filter(Boolean).join('，') + '。';
+  }
+
   // ---------- 初始化 ----------
   function init() {
     loadExplainState();
     loadReadVernState();
+    loadLoopState();
     renderCorpusTabs();
     renderStageFilters();
     renderList();
@@ -207,7 +221,7 @@
       t.textContent = p.title;
       var a = document.createElement('span');
       a.className = 'a';
-      a.textContent = p.dynasty + '·' + p.author;
+      a.textContent = metaText(p, '·');
       d.appendChild(t); d.appendChild(a);
       d.onclick = function () { selectPoem(p.id); };
       box.appendChild(d);
@@ -262,7 +276,7 @@
 
   function renderPoem(p) {
     $('title').textContent = p.title;
-    $('author').textContent = p.dynasty + ' · ' + (p.author || '佚名');
+    $('author').textContent = metaText(p);
     $('stage').textContent = p.stage;
     $('source').textContent = p.source;
     var box = $('text');
@@ -325,6 +339,14 @@
     var saved = null;
     try { saved = localStorage.getItem(READ_VERN_KEY); } catch (e) {}
     state.readVern = saved === '1';
+  }
+
+  function loadLoopState() {
+    var saved = null;
+    try { saved = localStorage.getItem(LOOP_KEY); } catch (e) {}
+    if (['off', 'poem', 'book', 'book3'].indexOf(saved) >= 0) state.loopMode = saved;
+    var select = $('loopMode');
+    if (select) select.value = state.loopMode;
   }
 
   // ---------- 正文下方：词语注释 + 大白话（收起状态跨篇保留） ----------
@@ -404,7 +426,7 @@
       if (window.MediaMetadata && state.poem) {
         navigator.mediaSession.metadata = new MediaMetadata({
           title: state.poem.title,
-          artist: state.poem.dynasty + ' · ' + state.poem.author,
+          artist: metaText(state.poem),
           album: state.poem.stage
         });
       }
@@ -483,8 +505,9 @@
     if (pr && typeof pr.catch === 'function') {
       pr.catch(function (e) { logAudio('playerror', String(e)); });
     }
-    if (kind === 'line') startAudioLineMotion(li || 0, part);
-    else { stopMotion(); clearHighlight(); }
+    if (kind === 'line') {
+      startAudioLineMotion(li || 0, partIdx, part, partIdx === seg.parts.length - 1);
+    } else { stopMotion(); clearHighlight(); }
     setMediaSession();
   }
 
@@ -507,10 +530,13 @@
     audioSegment = null;
     setChar(li, (state.poem.lines[li].text || '').length - 1);
     if (li + 1 < state.poem.lines.length) {
-      startGapMotion(li, li + 1, 260);
+      state.pendingLine = li + 1;
+      startGapMotion(li, li + 1, LINE_GAP_MS);
       state.timer = setTimeout(function () {
-        if (state.playing && token === state.seq) playAudioSegment('line', li + 1, 0);
-      }, 260);
+        if (!state.playing || token !== state.seq || state.paused) return;
+        state.pendingLine = null;
+        playAudioSegment('line', li + 1, 0);
+      }, LINE_GAP_MS);
     } else {
       finishPoem();
     }
@@ -525,14 +551,20 @@
     else playAudioSegment('line', li, 0);
   }
 
-  function startAudioLineMotion(li, part) {
+  function startAudioLineMotion(li, partIdx, part, isLastPart) {
     stopMotion();
     var a = state.anim;
+    var marks = part.marks || [];
     a.phase = 'audio';
     a.li = li;
-    a.marks = part.marks || [];
+    a.partIdx = partIdx;
+    a.marks = marks;
     a.offset = part.offset || 0;
     a.duration = part.duration || 1;
+    a.cutoffMs = 0;
+    if (isLastPart && marks.length) {
+      a.cutoffMs = Math.min(a.duration, marks[marks.length - 1][1] + LINE_TAIL_MS);
+    }
     a.start = performance.now();
     a.pausedAt = 0;
     a.raf = requestAnimationFrame(audioMotionStep);
@@ -544,6 +576,17 @@
     var rate = audioEl ? audioEl.playbackRate : 1;
     var sourceMs = audioEl ? audioEl.currentTime * 1000 : 0;
     if (sourceMs > a.duration) sourceMs = a.duration;
+    // 末字读完就不再等待 TTS 附带的长静音，直接进入句间过渡
+    if (a.cutoffMs && sourceMs >= a.cutoffMs) {
+      var seg = audioSegment;
+      if (seg && seg.token === state.seq && seg.kind === 'line' && seg.partIdx === a.partIdx) {
+        logAudio('trim', seg.kind + ':' + seg.li + ':' + seg.partIdx + ' ' +
+          Math.round(sourceMs) + '/' + a.duration);
+        if (audioEl) { try { audioEl.pause(); } catch (e) {} }
+        onAudioEnded();
+        return;
+      }
+    }
     var marks = a.marks || [];
     var idx = 0;
     for (var i = 0; i < marks.length; i++) {
@@ -565,7 +608,11 @@
   function bindToolbar() {
     $('play').onclick = function () { if (state.playing && !state.paused) pauseSpeech(); else resumeOrStart(); };
     $('restart').onclick = function () { playFrom(0); };
-    $('loopMode').onchange = function () { state.loopMode = this.value; state.repeatTimes = 0; };
+    $('loopMode').onchange = function () {
+      state.loopMode = this.value;
+      state.repeatTimes = 0;
+      try { localStorage.setItem(LOOP_KEY, state.loopMode); } catch (e) {}
+    };
     $('pinyin').onclick = function () {
       state.showPinyin = !state.showPinyin;
       document.body.classList.toggle('show-pinyin', state.showPinyin);
@@ -609,6 +656,18 @@
     if (!state.poem) return;
     if (state.paused && state.playing) {
       state.paused = false;
+      // 若在句间空隙暂停，下一句还没启动；继续时接上它，而不是恢复一个不存在的音频段
+      if (state.pendingLine !== null && !audioSegment) {
+        var nextLine = state.pendingLine;
+        state.pendingLine = null;
+        clearTimeout(state.timer);
+        if (AUDIO) playAudioSegment('line', nextLine, 0);
+        else speakLine(nextLine);
+        acquireWakeLock();
+        setMediaSession();
+        $('play').textContent = '⏸ 暂停';
+        return;
+      }
       var a = state.anim;
       if (a.phase === 'audio') {
         a.pausedAt = 0;
@@ -656,6 +715,7 @@
     // 停止后回到篇首：否则"不循环"读完后再次播放会从最后一句开始
     state.line = -1;
     state.char = -1;
+    state.pendingLine = null;
     clearTimeout(state.timer);
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     if ($('play')) $('play').textContent = '▶ 播放';
@@ -731,7 +791,7 @@
 
   function speakIntro(seq) {
     var p = state.poem;
-    var text = p.title + '，' + (p.dynasty || '') + '，' + (p.author || '') + '。';
+    var text = introText(p);
     var u = new SpeechSynthesisUtterance(text);
     u.lang = 'zh-CN';
     u.rate = state.rate;
@@ -807,8 +867,13 @@
       }
       setChar(li, chars.length - 1);
       if (li + 1 < state.poem.lines.length) {
-        startGapMotion(li, li + 1, 260);
-        state.timer = setTimeout(function () { if (state.playing) speakLine(li + 1); }, 260);
+        state.pendingLine = li + 1;
+        startGapMotion(li, li + 1, LINE_GAP_MS);
+        state.timer = setTimeout(function () {
+          if (!state.playing || state.paused) return;
+          state.pendingLine = null;
+          speakLine(li + 1);
+        }, LINE_GAP_MS);
       } else {
         finishPoem();
       }

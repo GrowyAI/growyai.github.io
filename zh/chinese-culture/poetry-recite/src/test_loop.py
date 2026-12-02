@@ -110,6 +110,18 @@ def main():
         print("PASS" if ok_replay else "FAIL", "不循环重播整篇",
               "朗读条数", len(texts2), "/", (lines + 1) * 2)
 
+        # 循环设置：换篇与刷新页面后仍保留
+        page.locator("#loopMode").select_option("poem")
+        page.locator('.poem-item[data-id="g1上_1"]').click()
+        page.wait_for_timeout(100)
+        ok_loop_switch = page.locator("#loopMode").input_value() == "poem"
+        page.reload()
+        page.wait_for_timeout(300)
+        ok_loop_reload = page.locator("#loopMode").input_value() == "poem"
+        print("PASS" if ok_loop_switch and ok_loop_reload else "FAIL",
+              "循环设置换篇/刷新保留", str((ok_loop_switch, ok_loop_reload)))
+        page.locator("#loopMode").select_option("off")
+
         # 单篇循环：第一篇（江南）读完后仍回到本篇
         page.reload()
         page.wait_for_timeout(300)

@@ -79,6 +79,10 @@ def main():
         ok &= check("逐字高亮随时间推进", b["on"] and (b["left"] > a["left"] or b["ch"] != a["ch"]),
                     str((a, b)))
 
+        page.wait_for_function("window.__audioLog.some(function(e){return e.ev==='trim';})", timeout=6000)
+        trims = [x for x in audio_events(page) if x.startswith("trim:line:0:0")]
+        ok &= check("句尾静音被截断", bool(trims), str(trims[:1]))
+
         page.locator("#play").click()
         page.wait_for_timeout(120)
         ok &= check("暂停暂停音频", page.evaluate("window.__audioEl.paused") is True)

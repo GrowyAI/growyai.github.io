@@ -82,7 +82,11 @@ def main():
         ok &= check("词语开关已移除", page.locator("#notes").count() == 0 and
                     page.locator(".wi").count() == 0)
 
-        # 正文放大 2 号、注释下划线调浅
+        # 只改间距不改字号：标题 30px / 正文 28px / 解说 15px 均保持原值
+        title_fs = page.locator("#title").evaluate("e => getComputedStyle(e).fontSize")
+        ok &= check("标题字号30px", title_fs == "30px", title_fs)
+        title_lh = page.locator("#title").evaluate("e => getComputedStyle(e).lineHeight")
+        ok &= check("标题行高1.5", title_lh == "45px", title_lh)
         ch_fs = page.locator(".ch").first.evaluate("e => getComputedStyle(e).fontSize")
         ok &= check("正文字号28px", ch_fs == "28px", ch_fs)
         ul_color = page.locator(".ch").first.evaluate(
@@ -101,6 +105,8 @@ def main():
         ok &= check("注释每词一行", ni_display == "block", ni_display)
         body_fs = page.locator("#explainBody").evaluate("e => getComputedStyle(e).fontSize")
         ok &= check("注释解说字号15px", body_fs == "15px", body_fs)
+        copyright_align = page.locator(".copyright-note").evaluate("e => getComputedStyle(e).textAlign")
+        ok &= check("版权声明居中", copyright_align == "center", copyright_align)
 
         # 切换篇目后保持展开状态
         page.locator('.poem-item[data-id="g1上_2"]').click()

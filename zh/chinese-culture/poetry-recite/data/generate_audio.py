@@ -258,7 +258,7 @@ def main():
     for p, is_primary in items:
         folder = AUDIO / p["id"]
         piece = {}
-        intro = p["title"] + "，" + (p.get("dynasty") or "") + "，" + (p.get("author") or "") + "。"
+        intro = "，".join(x for x in [p["title"], p.get("dynasty"), p.get("author") or "佚名"] if x) + "。"
         rules = rules_by_id.get(p["id"], [])
         piece["intro"] = build_segment(client, intro, folder, "intro", rules, with_marks=False)
         lines = []
