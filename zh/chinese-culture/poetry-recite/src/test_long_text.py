@@ -30,10 +30,14 @@ def main():
         ok &= check("课文标题", page.locator("#title").inner_text() == "落花生")
         ok &= check("长文本模式开启", page.locator("#text").evaluate(
             "e => e.classList.contains('long-text')"))
-        ok &= check("段落数", page.locator("#text .para").count() == 11,
+        ok &= check("段落数", page.locator("#text .para").count() == 15,
                     str(page.locator("#text .para").count()))
-        ok &= check("进度按段", page.locator("#progress").inner_text() == "1 / 11 段",
+        ok &= check("进度按段", page.locator("#progress").inner_text() == "1 / 15 段",
                     page.locator("#progress").inner_text())
+        body = page.locator("#text").inner_text()
+        ok &= check("正文用统编版课文", "我们家的后园有半亩空地" in body
+                    and "花生的味道很美" in body and "争着回答" in body)
+        ok &= check("无旧版原文字样", not any(s in body for s in ("隙地", "爹爹", "底食品", "夜阑")))
 
         fs = page.locator(".ch").first.evaluate("e => getComputedStyle(e).fontSize")
         lh = page.locator(".para").first.evaluate("e => getComputedStyle(e).lineHeight")

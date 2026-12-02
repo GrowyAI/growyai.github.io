@@ -718,5 +718,21 @@
     "target": "卷",
     "pinyin": "juǎn",
     "why": "人名"
+  },
+  {
+    "id": "p5上_0",
+    "title": "落花生",
+    "anchor": "买种",
+    "target": "种",
+    "pinyin": "zhǒng",
+    "why": "种子"
+  },
+  {
+    "id": "p5上_0",
+    "title": "落花生",
+    "anchor": "播种",
+    "target": "种",
+    "pinyin": "zhǒng",
+    "why": "种子（课文读音）"
   }
 ]
