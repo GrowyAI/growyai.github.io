@@ -4,398 +4,719 @@
     "anchor": "曲项",
     "target": "曲",
     "pinyin": "qū",
-    "why": "弯着脖子"
+    "why": "弯着脖子",
+    "id": "g1上_2"
   },
   {
     "title": "画",
     "anchor": "花还在",
     "target": "还",
     "pinyin": "hái",
-    "why": "仍然"
+    "why": "仍然",
+    "id": "g1上_3"
   },
   {
     "title": "敕勒歌",
     "anchor": "天似穹庐",
     "target": "似",
     "pinyin": "sì",
-    "why": "好像"
+    "why": "好像",
+    "id": "g2上_19"
   },
   {
     "title": "敕勒歌",
     "anchor": "低见牛羊",
     "target": "见",
     "pinyin": "xiàn",
-    "why": "同「现」，显现"
+    "why": "同「现」，显现",
+    "id": "g2上_19"
   },
   {
     "title": "梅花",
     "anchor": "为有暗香",
     "target": "为",
     "pinyin": "wèi",
-    "why": "因为"
+    "why": "因为",
+    "id": "g2上_20"
   },
   {
     "title": "村居",
     "anchor": "草长莺飞",
     "target": "长",
     "pinyin": "zhǎng",
-    "why": "生长"
+    "why": "生长",
+    "id": "g2下_24"
   },
   {
     "title": "绝句",
     "anchor": "一行白鹭",
     "target": "行",
     "pinyin": "háng",
-    "why": "行列"
+    "why": "行列",
+    "id": "g2下_25"
   },
   {
     "title": "赋得古原草送别(节选)",
     "anchor": "烧不尽",
     "target": "尽",
     "pinyin": "jìn",
-    "why": "完"
+    "why": "完",
+    "id": "g2下_27"
   },
   {
     "title": "山行",
     "anchor": "石径斜",
     "target": "斜",
     "pinyin": "xié",
-    "why": "教材规范读音"
+    "why": "教材规范读音",
+    "id": "g3上_31"
   },
   {
     "title": "望洞庭",
     "anchor": "两相和",
     "target": "和",
     "pinyin": "hé",
-    "why": "和谐"
+    "why": "和谐",
+    "id": "g3上_30"
   },
   {
     "title": "鹿柴",
     "anchor": "空山",
     "target": "空",
     "pinyin": "kōng",
-    "why": "空旷"
+    "why": "空旷",
+    "id": "g3上_33"
   },
   {
     "title": "早发白帝城",
     "anchor": "朝辞",
     "target": "朝",
     "pinyin": "zhāo",
-    "why": "早晨"
+    "why": "早晨",
+    "id": "g3上_39"
   },
   {
     "title": "早发白帝城",
     "anchor": "一日还",
     "target": "还",
     "pinyin": "huán",
-    "why": "返回"
+    "why": "返回",
+    "id": "g3上_39"
   },
   {
     "title": "早发白帝城",
     "anchor": "万重山",
     "target": "重",
     "pinyin": "chóng",
-    "why": "层层"
+    "why": "层层",
+    "id": "g3上_39"
   },
   {
     "title": "九月九日忆山东兄弟",
     "anchor": "为异客",
     "target": "为",
     "pinyin": "wéi",
-    "why": "作为"
+    "why": "作为",
+    "id": "g3下_47"
   },
   {
     "title": "九月九日忆山东兄弟",
     "anchor": "少一人",
     "target": "少",
     "pinyin": "shǎo",
-    "why": "缺少"
+    "why": "缺少",
+    "id": "g3下_47"
   },
   {
     "title": "大林寺桃花",
     "anchor": "芳菲尽",
     "target": "尽",
     "pinyin": "jìn",
-    "why": "凋谢完"
+    "why": "凋谢完",
+    "id": "g3下_50"
   },
   {
     "title": "大林寺桃花",
     "anchor": "长恨",
     "target": "长",
     "pinyin": "cháng",
-    "why": "常常"
+    "why": "常常",
+    "id": "g3下_50"
   },
   {
     "title": "暮江吟",
     "anchor": "露似真珠",
     "target": "似",
     "pinyin": "sì",
-    "why": "好像"
+    "why": "好像",
+    "id": "g4上_51"
   },
   {
     "title": "暮江吟",
     "anchor": "月似弓",
     "target": "似",
     "pinyin": "sì",
-    "why": "好像"
+    "why": "好像",
+    "id": "g4上_51"
   },
   {
     "title": "出塞",
     "anchor": "人未还",
     "target": "还",
     "pinyin": "huán",
-    "why": "返回"
+    "why": "返回",
+    "id": "g4上_57"
   },
   {
     "title": "出塞",
     "anchor": "飞将",
     "target": "将",
     "pinyin": "jiàng",
-    "why": "将领"
+    "why": "将领",
+    "id": "g4上_57"
   },
   {
     "title": "出塞",
     "anchor": "不教",
     "target": "教",
     "pinyin": "jiào",
-    "why": "不让"
-  },
-  {
-    "title": "夏日绝句",
-    "anchor": "当作人杰",
-    "target": "为",
-    "pinyin": "wéi",
-    "why": "作为"
+    "why": "不让",
+    "id": "g4上_57"
   },
   {
     "title": "四时田园杂兴·其二十五",
     "anchor": "日长",
     "target": "长",
     "pinyin": "cháng",
-    "why": "白天长"
+    "why": "白天长",
+    "id": "g4下_62"
   },
   {
     "title": "悯农二首·其一",
     "anchor": "春种",
     "target": "种",
     "pinyin": "zhòng",
-    "why": "播种"
+    "why": "播种",
+    "id": "g2下_28"
   },
   {
     "title": "清平乐·村居",
     "anchor": "白发",
     "target": "发",
     "pinyin": "fà",
-    "why": "头发"
+    "why": "头发",
+    "id": "g4下_64"
   },
   {
     "title": "塞下曲",
     "anchor": "欲将轻骑",
     "target": "将",
     "pinyin": "jiàng",
-    "why": "率领"
+    "why": "率领",
+    "id": "g4下_66"
   },
   {
     "title": "蜂",
     "anchor": "为谁辛苦为谁甜",
     "target": "为",
     "pinyin": "wèi",
-    "why": "替、给"
+    "why": "替、给",
+    "id": "g4下_72"
   },
   {
     "title": "独坐敬亭山",
     "anchor": "高飞尽",
     "target": "尽",
     "pinyin": "jìn",
-    "why": "完"
+    "why": "完",
+    "id": "g4下_73"
   },
   {
     "title": "示儿",
     "anchor": "不见九州同",
     "target": "见",
     "pinyin": "jiàn",
-    "why": "看见"
+    "why": "看见",
+    "id": "g5上_74"
   },
   {
     "title": "己亥杂诗",
     "anchor": "重抖擞",
     "target": "重",
     "pinyin": "chóng",
-    "why": "重新"
+    "why": "重新",
+    "id": "g5上_76"
   },
   {
     "title": "少年中国说(节选)",
     "anchor": "少年",
     "target": "少",
     "pinyin": "shào",
-    "why": "年少"
+    "why": "年少",
+    "id": "g5上_77"
   },
   {
     "title": "山居秋暝",
     "anchor": "空山",
     "target": "空",
     "pinyin": "kōng",
-    "why": "空旷"
+    "why": "空旷",
+    "id": "g5上_78"
   },
   {
     "title": "游子吟",
     "anchor": "临行",
     "target": "行",
     "pinyin": "xíng",
-    "why": "出行"
+    "why": "出行",
+    "id": "g5上_83"
   },
   {
     "title": "观书有感·其一",
     "anchor": "为有源头",
     "target": "为",
     "pinyin": "wèi",
-    "why": "因为"
+    "why": "因为",
+    "id": "g5上_85"
   },
   {
     "title": "四时田园杂兴·其三十一",
     "anchor": "学种瓜",
     "target": "种",
     "pinyin": "zhòng",
-    "why": "种植"
+    "why": "种植",
+    "id": "g5下_86"
   },
   {
     "title": "从军行七首·其四",
     "anchor": "长云",
     "target": "长",
     "pinyin": "cháng",
-    "why": "绵长"
+    "why": "绵长",
+    "id": "g5下_89"
   },
   {
     "title": "从军行七首·其四",
     "anchor": "终不还",
     "target": "还",
     "pinyin": "huán",
-    "why": "返回"
+    "why": "返回",
+    "id": "g5下_89"
   },
   {
     "title": "泊船瓜洲",
     "anchor": "数重山",
     "target": "重",
     "pinyin": "chóng",
-    "why": "层层"
+    "why": "层层",
+    "id": "g6下_120"
   },
   {
     "title": "泊船瓜洲",
     "anchor": "照我还",
     "target": "还",
     "pinyin": "huán",
-    "why": "回家"
+    "why": "回家",
+    "id": "g6下_120"
   },
   {
     "title": "寒食",
     "anchor": "御柳斜",
     "target": "斜",
     "pinyin": "xié",
-    "why": "倾斜"
+    "why": "倾斜",
+    "id": "g6下_110"
   },
   {
     "title": "马诗二十三首·其五",
     "anchor": "月似钩",
     "target": "似",
     "pinyin": "sì",
-    "why": "好像"
+    "why": "好像",
+    "id": "g6下_113"
   },
   {
     "title": "竹石",
     "anchor": "还坚劲",
     "target": "还",
     "pinyin": "hái",
-    "why": "仍然"
+    "why": "仍然",
+    "id": "g6下_115"
   },
   {
     "title": "长歌行",
     "anchor": "朝露",
     "target": "朝",
     "pinyin": "zhāo",
-    "why": "早晨"
+    "why": "早晨",
+    "id": "g6下_117"
   },
   {
     "title": "长歌行",
     "anchor": "华叶衰",
     "target": "华",
-    "pinyin": "huá",
-    "why": "同「花」"
+    "pinyin": "huā",
+    "why": "同「花」",
+    "id": "g6下_117"
   },
   {
     "title": "长歌行",
     "anchor": "华叶衰",
     "target": "衰",
     "pinyin": "shuāi",
-    "why": "枯萎"
+    "why": "现代教材读音",
+    "id": "g6下_117"
   },
   {
     "title": "长歌行",
     "anchor": "少壮",
     "target": "少",
     "pinyin": "shào",
-    "why": "年轻"
+    "why": "年轻",
+    "id": "g6下_117"
   },
   {
     "title": "春夜喜雨",
     "anchor": "乃发生",
     "target": "发",
     "pinyin": "fā",
-    "why": "萌发"
+    "why": "萌发",
+    "id": "g6下_119"
   },
   {
     "title": "春夜喜雨",
     "anchor": "花重",
     "target": "重",
     "pinyin": "zhòng",
-    "why": "沉甸甸"
+    "why": "沉甸甸",
+    "id": "g6下_119"
   },
   {
     "title": "送元二使安西",
     "anchor": "朝雨",
     "target": "朝",
     "pinyin": "zhāo",
-    "why": "早晨"
+    "why": "早晨",
+    "id": "g6上_108"
   },
   {
     "title": "送元二使安西",
     "anchor": "更尽",
     "target": "尽",
     "pinyin": "jìn",
-    "why": "喝完"
+    "why": "喝完",
+    "id": "g6上_108"
   },
   {
     "title": "过故人庄",
     "anchor": "重阳",
     "target": "重",
     "pinyin": "chóng",
-    "why": "节日名"
+    "why": "节日名",
+    "id": "g6上_109"
   },
   {
     "title": "过故人庄",
     "anchor": "还来",
     "target": "还",
     "pinyin": "huán",
-    "why": "再来"
+    "why": "再来",
+    "id": "g6上_109"
   },
   {
     "title": "十五夜望月",
     "anchor": "人尽望",
     "target": "尽",
     "pinyin": "jìn",
-    "why": "都"
+    "why": "都",
+    "id": "g6下_112"
   },
   {
     "title": "浣溪沙·游蕲水清泉寺",
     "anchor": "无再少",
     "target": "少",
     "pinyin": "shào",
-    "why": "年轻"
+    "why": "年轻",
+    "id": "g6下_123"
   },
   {
     "title": "浣溪沙·游蕲水清泉寺",
     "anchor": "白发",
     "target": "发",
     "pinyin": "fà",
-    "why": "头发"
+    "why": "头发",
+    "id": "g6下_123"
+  },
+  {
+    "id": "g4上_58",
+    "title": "夏日绝句",
+    "anchor": "死亦为鬼雄",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "成为"
+  },
+  {
+    "id": "g1下_9",
+    "title": "人之初",
+    "anchor": "老何为",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "做"
+  },
+  {
+    "id": "g2上_21",
+    "title": "小儿垂钓",
+    "anchor": "不应人",
+    "target": "应",
+    "pinyin": "yìng",
+    "why": "回应"
+  },
+  {
+    "id": "g2下_26",
+    "title": "晓出净慈寺送林子方",
+    "anchor": "六月中",
+    "target": "中",
+    "pinyin": "zhōng",
+    "why": "六月里"
+  },
+  {
+    "id": "g3下_44",
+    "title": "守株待兔",
+    "anchor": "身为宋国笑",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "被"
+  },
+  {
+    "id": "g4上_53",
+    "title": "雪梅",
+    "anchor": "未肯降",
+    "target": "降",
+    "pinyin": "xiáng",
+    "why": "服输"
+  },
+  {
+    "id": "g4上_53",
+    "title": "雪梅",
+    "anchor": "阁笔",
+    "target": "阁",
+    "pinyin": "gē",
+    "why": "同「搁」，放下"
+  },
+  {
+    "id": "g4上_54",
+    "title": "精卫填海",
+    "anchor": "故为精卫",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "成为"
+  },
+  {
+    "id": "g4下_63",
+    "title": "宿新市徐公店",
+    "anchor": "无处寻",
+    "target": "处",
+    "pinyin": "chù",
+    "why": "地方"
+  },
+  {
+    "id": "g4下_64",
+    "title": "清平乐·村居",
+    "anchor": "亡赖",
+    "target": "亡",
+    "pinyin": "wú",
+    "why": "同「无」"
+  },
+  {
+    "id": "g4下_64",
+    "title": "清平乐·村居",
+    "anchor": "清平乐",
+    "target": "乐",
+    "pinyin": "yuè",
+    "why": "词牌名"
+  },
+  {
+    "id": "g4下_69",
+    "title": "铁杵成针",
+    "anchor": "祝穆",
+    "target": "祝",
+    "pinyin": "zhù",
+    "why": "人名"
+  },
+  {
+    "id": "g5上_77",
+    "title": "少年中国说(节选)",
+    "anchor": "干将",
+    "target": "干",
+    "pinyin": "gān",
+    "why": "古代宝剑名"
+  },
+  {
+    "id": "g5上_81",
+    "title": "古人谈读书",
+    "anchor": "默而识之",
+    "target": "识",
+    "pinyin": "zhì",
+    "why": "记住"
+  },
+  {
+    "id": "g5上_81",
+    "title": "古人谈读书",
+    "anchor": "是知也",
+    "target": "知",
+    "pinyin": "zhì",
+    "why": "同「智」"
+  },
+  {
+    "id": "g5上_81",
+    "title": "古人谈读书",
+    "anchor": "不知为不知",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "就是"
+  },
+  {
+    "id": "g5上_81",
+    "title": "古人谈读书",
+    "anchor": "朱熹",
+    "target": "熹",
+    "pinyin": "xī",
+    "why": "人名"
+  },
+  {
+    "id": "g5下_92",
+    "title": "自相矛盾",
+    "anchor": "弗能应",
+    "target": "应",
+    "pinyin": "yìng",
+    "why": "回答"
+  },
+  {
+    "id": "g5下_93",
+    "title": "杨氏之子",
+    "anchor": "应声",
+    "target": "应",
+    "pinyin": "yìng",
+    "why": "随着声音"
+  },
+  {
+    "id": "g6上_100",
+    "title": "西江月·夜行黄沙道中",
+    "anchor": "忽见",
+    "target": "见",
+    "pinyin": "xiàn",
+    "why": "同「现」"
+  },
+  {
+    "id": "g6上_105",
+    "title": "两小儿辩日",
+    "anchor": "孔子",
+    "target": "子",
+    "pinyin": "zǐ",
+    "why": "尊称"
+  },
+  {
+    "id": "g6上_105",
+    "title": "两小儿辩日",
+    "anchor": "此不为",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "是"
+  },
+  {
+    "id": "g6上_105",
+    "title": "两小儿辩日",
+    "anchor": "多知乎",
+    "target": "知",
+    "pinyin": "zhì",
+    "why": "同「智」"
+  },
+  {
+    "id": "g6上_107",
+    "title": "观书有感·其二",
+    "anchor": "自在行",
+    "target": "行",
+    "pinyin": "xíng",
+    "why": "流动"
+  },
+  {
+    "id": "g6下_110",
+    "title": "寒食",
+    "anchor": "无处不飞花",
+    "target": "处",
+    "pinyin": "chù",
+    "why": "地方"
+  },
+  {
+    "id": "g6下_116",
+    "title": "学弈",
+    "anchor": "弈秋之为听",
+    "target": "为",
+    "pinyin": "wéi",
+    "why": "宾语前置标志"
+  },
+  {
+    "id": "g6下_116",
+    "title": "学弈",
+    "anchor": "弓缴",
+    "target": "缴",
+    "pinyin": "zhuó",
+    "why": "系在箭上的丝绳"
+  },
+  {
+    "id": "g6下_118",
+    "title": "采薇(节选)",
+    "anchor": "雨雪",
+    "target": "雨",
+    "pinyin": "yù",
+    "why": "下雨（动词）"
+  },
+  {
+    "id": "g6下_118",
+    "title": "采薇(节选)",
+    "anchor": "行道",
+    "target": "行",
+    "pinyin": "xíng",
+    "why": "行走"
+  },
+  {
+    "id": "g6下_124",
+    "title": "清平乐·春归何处",
+    "anchor": "清平乐",
+    "target": "乐",
+    "pinyin": "yuè",
+    "why": "词牌名"
+  },
+  {
+    "id": "g3上_33",
+    "title": "鹿柴",
+    "anchor": "鹿柴",
+    "target": "柴",
+    "pinyin": "zhài",
+    "why": "地名用字"
+  },
+  {
+    "id": "g3上_38",
+    "title": "舟夜书所见",
+    "anchor": "查慎行",
+    "target": "查",
+    "pinyin": "zhā",
+    "why": "姓氏"
+  },
+  {
+    "id": "g3下_43",
+    "title": "三衢道中",
+    "anchor": "曾几",
+    "target": "几",
+    "pinyin": "jǐ",
+    "why": "人名"
+  },
+  {
+    "id": "g5下_97",
+    "title": "乡村四月",
+    "anchor": "翁卷",
+    "target": "卷",
+    "pinyin": "juǎn",
+    "why": "人名"
   }
 ]

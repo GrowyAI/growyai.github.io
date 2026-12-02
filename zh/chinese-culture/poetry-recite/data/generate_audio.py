@@ -3,6 +3,7 @@
 
 Usage:
     python generate_audio.py            # 8-piece pilot
+    python generate_audio.py --primary  # all 123 primary poems (intro + lines + vernacular)
     python generate_audio.py --all      # all primary + junior poems
 
 Credentials are read from user-level environment variables (setx) or the
@@ -53,11 +54,12 @@ def pinyin_to_ssml(pinyin):
 
 
 def load_rules():
+    """Rules are scoped by poem id so duplicate titles cannot cross-apply."""
     rules = json.load(open(DATA / "polyphones.json", encoding="utf-8"))
-    by_title = {}
+    by_id = {}
     for r in rules:
-        by_title.setdefault(r["title"], []).append(r)
-    return by_title
+        by_id.setdefault(r["id"], []).append(r)
+    return by_id
 
 
 def xml_escape(text):
@@ -223,12 +225,13 @@ def all_poems():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true", help="generate all primary + junior poems")
+    ap.add_argument("--primary", action="store_true", help="generate all 123 primary poems only")
     ap.add_argument("--ids", help="comma separated piece ids to (re)generate; merged into existing manifest")
     args = ap.parse_args()
 
     out = DATA / "audio_manifest.json"
     client = make_client()
-    rules_by_title = load_rules()
+    rules_by_id = load_rules()
     items = all_poems()
     if args.ids:
         wanted = set(x.strip() for x in args.ids.split(",") if x.strip())
@@ -237,25 +240,27 @@ def main():
         if missing:
             raise SystemExit("Unknown ids: " + ", ".join(sorted(missing)))
         items = [(p, is_primary) for p, is_primary in items if p["id"] in wanted]
+    elif args.primary:
+        items = [(p, is_primary) for p, is_primary in items if is_primary]
     elif not args.all:
         items = [(p, is_primary) for p, is_primary in items if p["id"] in PILOT_IDS]
 
-    if args.ids and out.exists():
+    # Always merge into the existing manifest: a primary-only or pilot run must
+    # not silently drop audio entries generated for other corpora.
+    if out.exists():
         manifest = json.load(open(out, encoding="utf-8"))
     else:
-        manifest = {
-            "version": 1,
-            "voice": VOICE_TYPE,
-            "voiceName": VOICE_NAME,
-            "baseRate": BASE_RATE,
-            "pieces": {},
-        }
+        manifest = {"version": 1, "pieces": {}}
+    manifest.setdefault("pieces", {})
+    manifest["voice"] = VOICE_TYPE
+    manifest["voiceName"] = VOICE_NAME
+    manifest["baseRate"] = BASE_RATE
     for p, is_primary in items:
         folder = AUDIO / p["id"]
         piece = {}
         intro = p["title"] + "，" + (p.get("dynasty") or "") + "，" + (p.get("author") or "") + "。"
-        piece["intro"] = build_segment(client, intro, folder, "intro", with_marks=False)
-        rules = rules_by_title.get(p["title"], [])
+        rules = rules_by_id.get(p["id"], [])
+        piece["intro"] = build_segment(client, intro, folder, "intro", rules, with_marks=False)
         lines = []
         for li, line in enumerate(p["lines"]):
             lines.append(build_segment(client, line["text"], folder, "line" + str(li), rules))

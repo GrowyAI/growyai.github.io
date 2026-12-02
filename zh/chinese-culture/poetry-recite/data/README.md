@@ -6,11 +6,11 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| `poems.json` | **成品数据**，网页直接引用 |
+| `poems.json` | **成品数据**，网页直接引用；正文/标题/朝代/作者均有逐字拼音数组 |
 | `fetch_source.py` | 从古文岛抓取篇目与原文（一次性生成脚本） |
 | `raw_source.json` | 抓取的原始数据（含 URL、年级册次） |
 | `make_polyphones.py` | 多音字覆盖规则（`anchor` 锚点方式） |
-| `polyphones.json` | 生成的多音字规则 |
+| `polyphones.json` | 多音字规则，含 `id` 按篇目限定；题注和正文共用 |
 | `make_notes.py` | 字词白话解析（自撰） |
 | `notes.json` | 生成的解析数据 |
 | `VERNACULAR_PROMPT.md` | 解说生成 / 修订的 LLM 提示词与规范（含反幻觉要求） |
@@ -23,7 +23,8 @@
 | `build_junior.py` | 生成 `poems_junior.json`（版权过滤 + 逐字拼音） |
 | `poems_junior.json` | 初中成品数据（当前阶段：原文 + 拼音；注释 / 解说待补） |
 | `generate_voice_samples.py` | 用腾讯云 TTS 生成四音色试听样本（试听页在 `samples/`） |
-| `generate_audio.py` | 批量生成 MP3 + 逐字时间戳；默认 8 篇试点，`--ids` 指定篇目重生成并合并，`--all` 全量；SSML 统一包 `<speak>`，否则 `<phoneme>` 会被逐字读出 |
+| `generate_audio.py` | 批量生成 MP3 + 逐字时间戳；默认 8 篇试点，`--primary` 全量小学，`--ids` 指定篇目重生成，`--all` 全量；所有模式均合并进现有清单；SSML 统一包 `<speak>`，规则按 `id` 读取并同时作用于题注/正文 |
+| `audit_fix_primary.py` | 2026-12-02 小学数据专项复核修正：元数据、正文拼音、解说反幻觉；幂等，可重复运行 |
 | `audio_manifest.json` | 音频清单：题注 / 正文 / 解说的文件路径、时长、逐字 timestamps |
 
 ## 数据概况
