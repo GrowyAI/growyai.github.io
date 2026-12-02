@@ -137,6 +137,32 @@ def main():
         print("PASS" if ok_book3 else "FAIL", "每篇读3遍",
               "本篇首句", repeats, "次，题注", intros, "次")
 
+        # 读解说：默认关；开启后正文读完才读，每篇只读一次
+        page.reload()
+        page.wait_for_timeout(300)
+        ok_vern_default = "on" not in (page.locator("#readVern").get_attribute("class") or "")
+        page.locator("#loopMode").select_option("poem")
+        page.locator("#readVern").click()
+        page.locator("#play").click()
+        page.wait_for_timeout(150)
+        fire_intro(page)
+        vern = page.evaluate("window.POEMS[0].vernacular")
+        fire_poem_end(page)
+        texts = spoken_texts(page)
+        ok_vern = (ok_vern_default and texts[-1] == vern and texts.count(vern) == 1)
+        print("PASS" if ok_vern else "FAIL", "读解说在正文后",
+              "默认关", ok_vern_default, "末条", texts[-1][:24] if texts else "-")
+
+        # 循环回本篇不再重复读解说
+        end_current(page)   # 解说读完 → 进入下一遍
+        page.wait_for_timeout(850)
+        fire_intro(page)
+        fire_poem_end(page)
+        page.wait_for_timeout(200)
+        ok_once = spoken_texts(page).count(vern) == 1
+        print("PASS" if ok_once else "FAIL", "解说每篇只读一次",
+              "出现", spoken_texts(page).count(vern), "次")
+
         print("JS errors:", errors[:3])
         browser.close()
 

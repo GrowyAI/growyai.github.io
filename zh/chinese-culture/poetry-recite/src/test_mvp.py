@@ -73,6 +73,12 @@ def main():
                     str(page.locator(".py").count()))
 
         ok &= check("拼音按钮文案", page.locator("#pinyin").inner_text() == "拼音")
+        ok &= check("读解说按钮紧跟拼音", page.locator("#pinyin + #readVern").count() == 1 and
+                    page.locator("#readVern").inner_text() == "读解说")
+        ok &= check("读解说默认关", "on" not in (page.locator("#readVern").get_attribute("class") or ""))
+        page.locator("#readVern").click()
+        ok &= check("读解说可开启", "on" in (page.locator("#readVern").get_attribute("class") or ""))
+        page.locator("#readVern").click()
         ok &= check("词语开关已移除", page.locator("#notes").count() == 0 and
                     page.locator(".wi").count() == 0)
 

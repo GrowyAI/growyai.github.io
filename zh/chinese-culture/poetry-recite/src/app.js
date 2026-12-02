@@ -14,6 +14,8 @@
     loopMode: 'off',        // off | poem | book | book3
     repeatTimes: 0,         // 当前篇已读完的遍数（book3 用）
     showPinyin: false,
+    readVern: false,       // 「读解说」开关，默认关
+    vernReadFor: null,     // 本篇正文后是否已读过解说（每篇只读一次）
     explainOpen: false,
     rate: 0.7,
     voices: [],
@@ -28,6 +30,7 @@
   var CJK = /[\u3400-\u9fff]/;
   var PUNCT = /[，。！？；：、,.'"“”‘’（）()《》—…·]/;
   var EXPLAIN_KEY = 'growy-poetry-recite-explain-open';
+  var READ_VERN_KEY = 'growy-poetry-recite-read-vern';
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -38,6 +41,7 @@
   // ---------- 初始化 ----------
   function init() {
     loadExplainState();
+    loadReadVernState();
     renderStageFilters();
     renderList();
     bindToolbar();
@@ -168,6 +172,7 @@
     state.line = -1;
     state.char = -1;
     state.repeatTimes = 0;
+    state.vernReadFor = null;   // 换篇后可再读一次解说
     Array.prototype.forEach.call(document.querySelectorAll('.poem-item'), function (el) {
       el.classList.toggle('active', el.dataset.id === id);
     });
@@ -265,6 +270,12 @@
     pop.style.display = 'block';
   }
 
+  function loadReadVernState() {
+    var saved = null;
+    try { saved = localStorage.getItem(READ_VERN_KEY); } catch (e) {}
+    state.readVern = saved === '1';
+  }
+
   // ---------- 正文下方：词语注释 + 大白话（收起状态跨篇保留） ----------
   function loadExplainState() {
     var saved = null;
@@ -310,6 +321,12 @@
       document.body.classList.toggle('show-pinyin', state.showPinyin);
       this.classList.toggle('on', state.showPinyin);
       repositionHighlight();
+    };
+    $('readVern').classList.toggle('on', state.readVern);
+    $('readVern').onclick = function () {
+      state.readVern = !state.readVern;
+      this.classList.toggle('on', state.readVern);
+      try { localStorage.setItem(READ_VERN_KEY, state.readVern ? '1' : '0'); } catch (e) {}
     };
     $('rate').onchange = function () { state.rate = parseFloat(this.value); };
     $('explainToggle').onclick = function () { setExplainOpen(!state.explainOpen, true); };
@@ -366,9 +383,22 @@
     startFrom(li);
   }
 
-  // 一篇读完：按循环模式决定停止、重读本篇或切到同册下一篇
+  // 一篇读完：先按需读一次解说，再按循环模式停止、重读本篇或切到同册下一篇
   function finishPoem() {
     var mode = state.loopMode;
+    var seq = state.seq;
+    if (state.readVern && state.poem && state.poem.vernacular &&
+        state.vernReadFor !== state.poem.id) {
+      state.vernReadFor = state.poem.id;
+      speakVernacular(seq, function () {
+        if (seq === state.seq && state.playing) finishLoop(mode);
+      });
+      return;
+    }
+    finishLoop(mode);
+  }
+
+  function finishLoop(mode) {
     if (mode === 'off') {
       stopSpeech();
       return;
@@ -423,6 +453,23 @@
     };
     if ('speechSynthesis' in window) window.speechSynthesis.speak(u);
     else proceed();
+  }
+
+  // 正文之后朗读本篇大白话解说；不驱动正文高亮，读完后才继续循环逻辑
+  function speakVernacular(seq, done) {
+    var text = (state.poem && state.poem.vernacular) || '';
+    if (!text) { done(); return; }
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    u.rate = state.rate;
+    if (state.voice) u.voice = state.voice;
+    u.onend = function () { if (seq === state.seq && state.playing) done(); };
+    u.onerror = function (e) {
+      if (e.error === 'interrupted' || e.error === 'canceled') return;
+      if (seq === state.seq && state.playing) done();
+    };
+    if ('speechSynthesis' in window) window.speechSynthesis.speak(u);
+    else done();
   }
 
   function speakLine(li) {
