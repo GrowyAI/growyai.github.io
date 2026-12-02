@@ -19,6 +19,7 @@
     voices: [],
     voice: null,
     timer: null,
+    seq: 0,               // 朗读代次：停止/切篇后作废旧回调，防止插读
     estPerChar: 280,      // 每字估算毫秒，每句读完按实测时长校正
     lastHlLine: -1,
     anim: { phase: 'idle', raf: 0, start: 0, duration: 0, li: -1, from: null, to: null, pausedAt: 0 }
@@ -347,6 +348,7 @@
   }
 
   function stopSpeech() {
+    state.seq += 1;
     state.playing = false;
     state.paused = false;
     // 停止后回到篇首：否则"不循环"读完后再次播放会从最后一句开始
@@ -397,7 +399,30 @@
     state.playing = true;
     state.paused = false;
     $('play').textContent = '⏸ 暂停';
-    speakLine(li);
+    var seq = state.seq;
+    // 每篇正文前先读一次「标题，朝代，作者。」；UI 不显示这行字，避免与正文重复
+    if (li === 0) speakIntro(seq);
+    else speakLine(li);
+  }
+
+  function speakIntro(seq) {
+    var p = state.poem;
+    var text = p.title + '，' + (p.dynasty || '') + '，' + (p.author || '') + '。';
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    u.rate = state.rate;
+    if (state.voice) u.voice = state.voice;
+    var proceed = function () {
+      if (seq !== state.seq || !state.playing) return;
+      speakLine(0);
+    };
+    u.onend = proceed;
+    u.onerror = function (e) {
+      if (e.error === 'interrupted' || e.error === 'canceled') return;
+      proceed();  // 引擎读不出题注时仍继续正文，不让朗读卡住
+    };
+    if ('speechSynthesis' in window) window.speechSynthesis.speak(u);
+    else proceed();
   }
 
   function speakLine(li) {

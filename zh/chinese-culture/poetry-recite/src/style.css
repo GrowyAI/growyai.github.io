@@ -129,7 +129,7 @@ body {
 .line:hover { background: #fbf8f3; }
 .ch {
   position: relative; z-index: 1; display: inline-block;
-  font-size: 26px; letter-spacing: 2px; padding: 0 1px;
+  font-size: 28px; letter-spacing: 2px; padding: 0 1px;
 }
 .ch.punct { color: var(--ink-soft); font-size: 22px; }
 /* 实线下划线：单词首尾各留 10%，词内字相连形成一条不间断的线 */
@@ -137,7 +137,7 @@ body {
   content: '';
   position: absolute;
   left: 0; right: 0; bottom: 0.16em;
-  border-bottom: 2px solid #b6aa9c;
+  border-bottom: 2px solid #d7cec2;
   pointer-events: none;
 }
 .ch.note-first::after { left: 10%; right: -2px; }  /* 向右多延伸 2px，盖住字间距 */
@@ -196,5 +196,5 @@ body {
   .sidebar { width: 100%; height: auto; position: static; border-right: 0; border-bottom: 1px solid var(--line); }
   .poem-list { max-height: 180px; }
   .main { padding: 20px 16px 40px; }
-  .ch { font-size: 22px; }
+  .ch { font-size: 24px; }
 }

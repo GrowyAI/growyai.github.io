@@ -73,6 +73,12 @@ def main():
         spoken = page.evaluate("window.__spoken.length")
         print("PASS" if spoken > 0 else "FAIL", "朗读被调用", spoken)
 
+        # 先读完题注（标题，朝代，作者。），正文才开始高亮
+        page.evaluate("""() => { var u=window.__last; if(u&&u.handlers.end) u.handlers.end(); }""")
+        page.wait_for_timeout(120)
+        print("PASS" if page.evaluate("window.__spoken.length") >= 2 else "FAIL",
+              "题注后进入正文", page.evaluate("window.__spoken.map(function(u){return u.text;})")[:2])
+
         # 逐帧采样矩形位置：应随时间单调向右、连续移动
         samples = []
         for _ in range(6):

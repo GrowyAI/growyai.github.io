@@ -21,6 +21,10 @@ def main():
             return cond
 
         ok = True
+        ok &= check("侧栏副标题已移除", page.locator(".brand p").count() == 0)
+        ok &= check("底部提示精简", page.locator(".hint").last.inner_text().strip() ==
+                    "多音字按2026年现行教材规范注音。",
+                    page.locator(".hint").last.inner_text())
         ok &= check("标题渲染", page.locator("#title").inner_text() == "江南")
         ok &= check("篇目数量", page.locator(".poem-item").count() == 123,
                     str(page.locator(".poem-item").count()))
@@ -71,6 +75,13 @@ def main():
         ok &= check("拼音按钮文案", page.locator("#pinyin").inner_text() == "拼音")
         ok &= check("词语开关已移除", page.locator("#notes").count() == 0 and
                     page.locator(".wi").count() == 0)
+
+        # 正文放大 2 号、注释下划线调浅
+        ch_fs = page.locator(".ch").first.evaluate("e => getComputedStyle(e).fontSize")
+        ok &= check("正文字号28px", ch_fs == "28px", ch_fs)
+        ul_color = page.locator(".ch").first.evaluate(
+            "e => getComputedStyle(e, '::after').borderBottomColor")
+        ok &= check("下划线浅色", ul_color == "rgb(215, 206, 194)", ul_color)
 
         # 注释和解说栏：默认收起，可展开，注释每词一行，解说有内容，字号 15px
         ok &= check("注释和解说标题", page.locator("#explainToggle").inner_text().strip().startswith("注释和解说"))

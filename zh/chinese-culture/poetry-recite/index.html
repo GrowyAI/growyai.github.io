@@ -136,7 +136,7 @@ body {
 .line:hover { background: #fbf8f3; }
 .ch {
   position: relative; z-index: 1; display: inline-block;
-  font-size: 26px; letter-spacing: 2px; padding: 0 1px;
+  font-size: 28px; letter-spacing: 2px; padding: 0 1px;
 }
 .ch.punct { color: var(--ink-soft); font-size: 22px; }
 /* 实线下划线：单词首尾各留 10%，词内字相连形成一条不间断的线 */
@@ -144,7 +144,7 @@ body {
   content: '';
   position: absolute;
   left: 0; right: 0; bottom: 0.16em;
-  border-bottom: 2px solid #b6aa9c;
+  border-bottom: 2px solid #d7cec2;
   pointer-events: none;
 }
 .ch.note-first::after { left: 10%; right: -2px; }  /* 向右多延伸 2px，盖住字间距 */
@@ -203,7 +203,7 @@ body {
   .sidebar { width: 100%; height: auto; position: static; border-right: 0; border-bottom: 1px solid var(--line); }
   .poem-list { max-height: 180px; }
   .main { padding: 20px 16px 40px; }
-  .ch { font-size: 22px; }
+  .ch { font-size: 24px; }
 }
 
 </style>
@@ -213,7 +213,6 @@ body {
   <aside class="sidebar">
     <div class="brand">
       <h1>古诗文跟读</h1>
-      <p>边听边看 · 逐字高亮识字</p>
     </div>
     <div class="search-wrap">
       <input id="search" class="search" type="search" placeholder="搜索篇目或作者">
@@ -279,7 +278,7 @@ body {
         </div>
 
         <p class="hint" id="hint"></p>
-        <p class="hint">提示：带实线下划线的字词可点看释义；点句子可从该句开始读；空格键播放/暂停。多音字按现行教材规范注音。</p>
+        <p class="hint">多音字按2026年现行教材规范注音。</p>
       </div>
     </div>
   </main>
@@ -10378,6 +10377,7 @@ window.POEMS = [
     voices: [],
     voice: null,
     timer: null,
+    seq: 0,               // 朗读代次：停止/切篇后作废旧回调，防止插读
     estPerChar: 280,      // 每字估算毫秒，每句读完按实测时长校正
     lastHlLine: -1,
     anim: { phase: 'idle', raf: 0, start: 0, duration: 0, li: -1, from: null, to: null, pausedAt: 0 }
@@ -10706,6 +10706,7 @@ window.POEMS = [
   }
 
   function stopSpeech() {
+    state.seq += 1;
     state.playing = false;
     state.paused = false;
     // 停止后回到篇首：否则"不循环"读完后再次播放会从最后一句开始
@@ -10756,7 +10757,30 @@ window.POEMS = [
     state.playing = true;
     state.paused = false;
     $('play').textContent = '⏸ 暂停';
-    speakLine(li);
+    var seq = state.seq;
+    // 每篇正文前先读一次「标题，朝代，作者。」；UI 不显示这行字，避免与正文重复
+    if (li === 0) speakIntro(seq);
+    else speakLine(li);
+  }
+
+  function speakIntro(seq) {
+    var p = state.poem;
+    var text = p.title + '，' + (p.dynasty || '') + '，' + (p.author || '') + '。';
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    u.rate = state.rate;
+    if (state.voice) u.voice = state.voice;
+    var proceed = function () {
+      if (seq !== state.seq || !state.playing) return;
+      speakLine(0);
+    };
+    u.onend = proceed;
+    u.onerror = function (e) {
+      if (e.error === 'interrupted' || e.error === 'canceled') return;
+      proceed();  // 引擎读不出题注时仍继续正文，不让朗读卡住
+    };
+    if ('speechSynthesis' in window) window.speechSynthesis.speak(u);
+    else proceed();
   }
 
   function speakLine(li) {

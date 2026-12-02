@@ -32,6 +32,12 @@ def spoken_texts(page):
     return page.evaluate("window.__spoken.map(function(u){return u.text;})")
 
 
+def fire_intro(page):
+    """结束一篇开头的题注（标题，朝代，作者。），让正文开始。"""
+    end_current(page)
+    page.wait_for_timeout(120)
+
+
 def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -54,21 +60,27 @@ def main():
         lines = page.locator(".line").count()
         page.locator("#play").click()
         page.wait_for_timeout(150)
+        ok_intro = spoken_texts(page)[0] == "江南，两汉，汉乐府。"
+        print("PASS" if ok_intro else "FAIL", "题注格式", spoken_texts(page)[:1])
+        fire_intro(page)
         fire_poem_end(page)
         page.wait_for_timeout(850)
         texts = spoken_texts(page)
-        ok_off = ok_default and len(texts) == lines and "播放" in page.locator("#play").inner_text()
-        print("PASS" if ok_off else "FAIL", "不循环（默认）", "朗读句数", len(texts), "/", lines)
+        ok_off = (ok_default and ok_intro and len(texts) == lines + 1 and
+                  "播放" in page.locator("#play").inner_text())
+        print("PASS" if ok_off else "FAIL", "不循环（默认）", "朗读条数", len(texts), "/", lines + 1)
 
-        # 不循环读完后再次点播放，应从篇首完整重读一遍，而不是只从最后一句开始
+        # 不循环读完后再次点播放，应从篇首完整重读一遍（含题注），而不是只从最后一句开始
         page.locator("#play").click()
         page.wait_for_timeout(150)
+        fire_intro(page)
         fire_poem_end(page)
         page.wait_for_timeout(850)
         texts2 = spoken_texts(page)
-        ok_replay = len(texts2) == lines * 2 and texts2[lines] == texts[0]
+        ok_replay = (len(texts2) == (lines + 1) * 2 and
+                     texts2[lines + 1] == "江南，两汉，汉乐府。" and texts2[lines + 2] == texts[1])
         print("PASS" if ok_replay else "FAIL", "不循环重播整篇",
-              "朗读句数", len(texts2), "/", lines * 2, "首句", texts2[lines] if len(texts2) > lines else "-")
+              "朗读条数", len(texts2), "/", (lines + 1) * 2)
 
         # 单篇循环：第一篇（江南）读完后仍回到本篇
         page.reload()
@@ -76,11 +88,14 @@ def main():
         page.locator("#loopMode").select_option("poem")
         page.locator("#play").click()
         page.wait_for_timeout(150)
-        first_text = spoken_texts(page)[0]
+        fire_intro(page)
+        first_text = spoken_texts(page)[1]
         fire_poem_end(page)
         page.wait_for_timeout(850)
+        fire_intro(page)   # 循环回来后先读题注，再进正文
         titles = spoken_texts(page)
-        ok_poem = len(titles) >= 3 and titles[2] == first_text and page.locator("#title").inner_text() == "江南"
+        ok_poem = (len(titles) >= lines + 3 and titles[0] == titles[lines + 1] and
+                   titles[lines + 2] == first_text and page.locator("#title").inner_text() == "江南")
         print("PASS" if ok_poem else "FAIL", "单篇循环", str(titles[:4]))
 
         # 整本书循环：一年级上最后一篇读完后回到一年级上第一篇
@@ -93,10 +108,12 @@ def main():
         page.locator("#loopMode").select_option("book")
         page.locator("#play").click()
         page.wait_for_timeout(150)
+        fire_intro(page)
         fire_poem_end(page)
         page.wait_for_timeout(850)
         new_title = page.locator("#title").inner_text()
-        ok_book = last_title != "江南" and new_title == "江南"
+        ok_book = (last_title != "江南" and new_title == "江南" and
+                   any(t == "江南，两汉，汉乐府。" for t in spoken_texts(page)))
         print("PASS" if ok_book else "FAIL", "整本书循环回绕", last_title, "->", new_title)
 
         # 每篇读3遍：同一篇被朗读 3 次后才切下一篇
@@ -105,14 +122,20 @@ def main():
         page.locator("#loopMode").select_option("book3")
         page.locator("#play").click()
         page.wait_for_timeout(150)
-        first_text = spoken_texts(page)[0]
+        fire_intro(page)
+        intro_text = spoken_texts(page)[0]
+        first_text = spoken_texts(page)[1]
         for _ in range(2):
             fire_poem_end(page)
             page.wait_for_timeout(850)
+            fire_intro(page)   # 每遍开头都要读题注
         texts = spoken_texts(page)
         repeats = texts.count(first_text)
-        ok_book3 = repeats >= 3 and page.locator("#title").inner_text() == "江南"
-        print("PASS" if ok_book3 else "FAIL", "每篇读3遍", "本篇首句出现", repeats, "次")
+        intros = texts.count(intro_text)
+        ok_book3 = (repeats >= 3 and intros >= 3 and
+                    page.locator("#title").inner_text() == "江南")
+        print("PASS" if ok_book3 else "FAIL", "每篇读3遍",
+              "本篇首句", repeats, "次，题注", intros, "次")
 
         print("JS errors:", errors[:3])
         browser.close()
