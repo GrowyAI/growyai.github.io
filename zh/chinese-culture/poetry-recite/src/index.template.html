@@ -27,9 +27,15 @@
       <div id="empty" class="empty-main">从左侧选一篇古诗文开始</div>
       <div id="content" style="display:none">
         <div class="poem-head">
-          <h2 id="title"></h2>
+          <div class="title-wrap">
+            <div id="titlePy" class="head-py title-py"></div>
+            <h2 id="title"></h2>
+          </div>
           <div class="poem-meta">
-            <span id="author"></span>
+            <span class="author-wrap">
+              <span id="authorPy" class="head-py author-py"></span>
+              <span id="author"></span>
+            </span>
             <span id="stage" class="badge"></span>
             <span id="source"></span>
           </div>
@@ -40,18 +46,16 @@
           <button id="pinyin" class="btn">拼音</button>
           <button id="readVern" class="btn">读解说</button>
           <div class="sep"></div>
-          <label for="loopMode">循环</label>
           <select id="loopMode">
             <option value="off" selected>不循环</option>
             <option value="poem">单篇循环</option>
             <option value="book">整本书循环</option>
             <option value="book3">每篇读3遍（整本书循环）</option>
           </select>
-          <label for="rate">语速</label>
           <select id="rate">
-            <option value="0.6">慢</option>
-            <option value="0.8" selected>正常</option>
-            <option value="1">快</option>
+            <option value="0.6">慢速</option>
+            <option value="0.8" selected>中速</option>
+            <option value="1">快速</option>
           </select>
         </div>
 
@@ -80,7 +84,7 @@
         </div>
 
         <p class="hint" id="hint"></p>
-        <p class="hint">多音字按2026年现行教材规范注音。</p>
+        <p class="hint" id="polyphoneHint">多音字按2026年现行教材规范注音。</p>
         <p class="copyright-note">© 2026 GrowyAI · <a href="copyright.html">版权与说明</a></p>
       </div>
     </div>

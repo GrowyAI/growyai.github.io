@@ -71,6 +71,10 @@ def main():
         ok &= check("拼音显示", page.locator(".py").count() > 0 and
                     page.locator(".py").first.is_visible(),
                     str(page.locator(".py").count()))
+        head_py = page.locator("#titlePy span").all_text_contents()
+        ok &= check("标题拼音", head_py == ["jìng", "yè", "sī"], str(head_py))
+        author_py = page.locator("#authorPy").inner_text()
+        ok &= check("朝代作者拼音", author_py == "táng dài lǐ bái", author_py)
 
         ok &= check("拼音按钮文案", page.locator("#pinyin").inner_text() == "拼音")
         ok &= check("读解说按钮紧跟拼音", page.locator("#pinyin + #readVern").count() == 1 and
@@ -92,6 +96,20 @@ def main():
         ul_color = page.locator(".ch").first.evaluate(
             "e => getComputedStyle(e, '::after').borderBottomColor")
         ok &= check("下划线浅色", ul_color == "rgb(215, 206, 194)", ul_color)
+        py_fs = page.locator(".py").first.evaluate("e => getComputedStyle(e).fontSize")
+        ok &= check("拼音字号11px", py_fs == "11px", py_fs)
+        py_top = page.locator(".py").first.evaluate("e => getComputedStyle(e).top")
+        ok &= check("拼音 top -0.32em", py_top == "-3.52px", py_top)
+        py_line_h = page.locator(".line").first.evaluate("e => getComputedStyle(e).lineHeight")
+        ok &= check("拼音模式行高2", py_line_h == "30px", py_line_h)
+        page.locator("#pinyin").click()  # 关拼音，量基础值
+        ul_bottom = page.locator(".ch").first.evaluate(
+            "e => getComputedStyle(e, '::after').bottom")
+        ok &= check("下划线基础 0.08em", ul_bottom == "2.24px", ul_bottom)
+        page.locator("#pinyin").click()  # 开拼音，量补偿后的值
+        ul_bottom_py = page.locator(".ch").first.evaluate(
+            "e => getComputedStyle(e, '::after').bottom")
+        ok &= check("拼音模式下划线补偿", ul_bottom_py == "9.24px", ul_bottom_py)
 
         # 注释和解说栏：默认收起，可展开，注释每词一行，解说有内容，字号 15px
         ok &= check("注释和解说标题", page.locator("#explainToggle").inner_text().strip().startswith("注释和解说"))
@@ -107,6 +125,8 @@ def main():
         ok &= check("注释解说字号15px", body_fs == "15px", body_fs)
         copyright_align = page.locator(".copyright-note").evaluate("e => getComputedStyle(e).textAlign")
         ok &= check("版权声明居中", copyright_align == "center", copyright_align)
+        polyphone_align = page.locator("#polyphoneHint").evaluate("e => getComputedStyle(e).textAlign")
+        ok &= check("多音字提示居中", polyphone_align == "center", polyphone_align)
 
         # 切换篇目后保持展开状态
         page.locator('.poem-item[data-id="g1上_2"]').click()
@@ -133,6 +153,8 @@ def main():
         cnt = page.locator(".poem-item").count()
         ok &= check("年级筛选", cnt > 0 and cnt < 123, str(cnt))
 
+        ok &= check("循环/语速标签已移除", page.locator(".toolbar label").count() == 0)
+
         # 循环模式下拉（4 种，默认不循环）
         opts = page.locator("#loopMode option").all_text_contents()
         ok &= check("循环模式四种", len(opts) == 4 and opts[0] == "不循环", str(opts))
@@ -143,6 +165,8 @@ def main():
         # 语速三档：0.6 / 0.8 / 1.0，默认 0.8
         rates = page.locator("#rate option").evaluate_all("els => els.map(e => e.value)")
         ok &= check("语速数值", rates == ["0.6", "0.8", "1"], str(rates))
+        rate_texts = page.locator("#rate option").all_text_contents()
+        ok &= check("语速档位文案", rate_texts == ["慢速", "中速", "快速"], str(rate_texts))
         ok &= check("默认语速 0.8", page.locator("#rate").input_value() == "0.8")
 
         # 播放/停止已合并为单一按钮；从头链接存在

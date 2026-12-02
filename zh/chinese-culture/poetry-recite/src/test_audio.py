@@ -70,7 +70,10 @@ def main():
           var r=document.getElementById('hlrect').getBoundingClientRect();
           return {ch:el ? el.textContent : null, left:r.left, on:document.getElementById('hlrect').classList.contains('on')};
         }""")
-        page.wait_for_timeout(900)
+        # 等实际字变化，而不是固定等 900ms：headless 媒体时钟偶发偏慢
+        page.wait_for_function(
+            "prev => { var el=document.querySelector('.ch.active'); return el && el.textContent !== prev; }",
+            arg=a["ch"], timeout=4000)
         b = page.evaluate("""() => {
           var el=document.querySelector('.ch.active');
           var r=document.getElementById('hlrect').getBoundingClientRect();

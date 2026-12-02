@@ -66,6 +66,43 @@
     return [p.title, p.dynasty, p.author || '佚名'].filter(Boolean).join('，') + '。';
   }
 
+  // 标题 / 朝代作者上方的拼音：与正文逐字拼音同一套数据，按字对齐。
+  function appendPinyinCells(target, chars, pys) {
+    for (var i = 0; i < chars.length; i++) {
+      var cell = document.createElement('span');
+      cell.textContent = (pys && pys[i]) || '';
+      target.appendChild(cell);
+    }
+  }
+
+  function renderHeadPinyin(p) {
+    var titlePy = $('titlePy');
+    var authorPy = $('authorPy');
+    titlePy.innerHTML = '';
+    authorPy.innerHTML = '';
+    if (p.titlePinyin && p.titlePinyin.length) {
+      appendPinyinCells(titlePy, Array.from(p.title), p.titlePinyin);
+    }
+    if (p.dynastyPinyin && p.authorPinyin) {
+      var chars = [];
+      var pys = [];
+      if (p.dynasty) {
+        Array.from(p.dynasty).forEach(function (ch, i) {
+          chars.push(ch); pys.push(p.dynastyPinyin[i] || '');
+        });
+      }
+      if (p.dynasty && p.author) {
+        Array.from(' · ').forEach(function (ch) { chars.push(ch); pys.push(''); });
+      }
+      var author = p.author || '佚名';
+      Array.from(author).forEach(function (ch, i) {
+        chars.push(ch); pys.push(p.authorPinyin[i] || '');
+      });
+      // 作者行字号只有 14px，逐字放拼音会挤在一起；用一整行带空格的拼音更清楚。
+      authorPy.textContent = pys.filter(Boolean).join(' ');
+    }
+  }
+
   // ---------- 初始化 ----------
   function init() {
     loadExplainState();
@@ -277,6 +314,7 @@
   function renderPoem(p) {
     $('title').textContent = p.title;
     $('author').textContent = metaText(p);
+    renderHeadPinyin(p);
     $('stage').textContent = p.stage;
     $('source').textContent = p.source;
     var box = $('text');
