@@ -71,6 +71,7 @@ def main():
     for r in poly_rules:
         poly.setdefault(r["title"], []).append(r)
     notes = json.load(open("notes.json", encoding="utf-8"))
+    vernacular = json.load(open("vernacular.json", encoding="utf-8"))
     cutoff, death_years, _ = load_copyright_filter()
     excluded = []
 
@@ -94,7 +95,8 @@ def main():
             })
 
         applied = apply_polyphones(lines, poly.get(title_note, []))
-        notes_rules = notes.get(title_note, {})
+        # 同名篇目按"标题|年级册次"取专属注释，否则回退到通用标题注释
+        notes_rules = notes.get(title_note + "|" + item["stage"], notes.get(title_note, {}))
 
         # 源站把两段不同来源的选文合编，作者标注需修正
         author = item["author"]
@@ -117,6 +119,7 @@ def main():
             "lines": lines,
             "polyphones": applied,
             "notes": notes_rules,
+            "vernacular": vernacular.get(pid, ""),
         })
 
     with open("poems.json", "w", encoding="utf-8") as f:

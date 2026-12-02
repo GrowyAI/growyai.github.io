@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""模拟 Web Speech boundary 事件，验证逐字高亮链路。"""
+"""匀速高亮测试：验证圆角矩形按字数比例连续移动，boundary 不再造成跳跃。"""
 import os
 from playwright.sync_api import sync_playwright
 
@@ -30,6 +30,34 @@ Object.defineProperty(window, 'speechSynthesis', {
 """
 
 
+def rect_state(page):
+    return page.evaluate("""() => {
+      var r = document.getElementById('hlrect');
+      if (!r) return null;
+      var b = r.getBoundingClientRect();
+      var s = getComputedStyle(r);
+      return {left: b.left, top: b.top, width: b.width, height: b.height,
+              on: r.classList.contains('on'), transition: s.transitionProperty};
+    }""")
+
+
+def nearest_active(page):
+    return page.evaluate("""() => {
+      var r = document.getElementById('hlrect').getBoundingClientRect();
+      var cx = r.left + r.width/2, cy = r.top + r.height/2;
+      var best = null, bd = 1e9;
+      document.querySelectorAll('.ch').forEach(function(el){
+        var b = el.getBoundingClientRect();
+        var d = Math.abs(b.left+b.width/2-cx) + Math.abs(b.top+b.height/2-cy);
+        if (d < bd) { bd = d; best = el; }
+      });
+      var act = document.querySelector('.ch.active');
+      return {nearest: best ? best.textContent : null,
+              active: act ? act.textContent : null,
+              same: best === act};
+    }""")
+
+
 def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -41,48 +69,72 @@ def main():
         page.wait_for_timeout(300)
 
         page.locator("#play").click()
-        page.wait_for_timeout(200)
+        page.wait_for_timeout(150)
         spoken = page.evaluate("window.__spoken.length")
         print("PASS" if spoken > 0 else "FAIL", "朗读被调用", spoken)
 
+        # 逐帧采样矩形位置：应随时间单调向右、连续移动
+        samples = []
+        for _ in range(6):
+            r = rect_state(page)
+            samples.append(r["left"] if r else 0)
+            page.wait_for_timeout(120)
+        deltas = [round(samples[i + 1] - samples[i], 1) for i in range(len(samples) - 1)]
+        smooth = (all(d >= -1 for d in deltas) and max(deltas) < 25 and
+                  samples[-1] - samples[0] > 20)
+        print("PASS" if smooth else "FAIL", "矩形匀速连续右移", deltas)
+
+        r = rect_state(page)
+        ok_rect = bool(r and r["on"] and r["width"] > 20 and r["transition"] == "opacity")
+        print("PASS" if ok_rect else "FAIL", "无 CSS 位置过渡", str(r))
+
+        near = nearest_active(page)
+        print("PASS" if near["same"] else "FAIL", "活动字跟随矩形", str(near))
+
+        # boundary 事件不应造成视觉跳跃（只用于校准时长）
+        before = rect_state(page)["left"]
         page.evaluate("""() => {
           var u = window.__last;
           if (u && u.handlers.boundary) u.handlers.boundary({charIndex:2});
         }""")
-        page.wait_for_timeout(100)
-        active = page.locator(".ch.active")
-        cnt = active.count()
-        txt = active.first.inner_text() if cnt else ""
-        print("PASS" if cnt == 1 and txt == "可" else "FAIL", "boundary 高亮", str(cnt), txt)
+        page.wait_for_timeout(60)
+        after = rect_state(page)["left"]
+        print("PASS" if abs(after - before) < 14 else "FAIL",
+              "boundary 不引起跳跃", round(after - before, 1))
 
-        # 移动矩形高亮：覆盖当前字、字本身颜色/大小不变
-        visual = page.evaluate("""() => {
-          var rect = document.getElementById('hlrect');
-          var ch = document.querySelector('.ch.active');
-          if (!rect || !ch) return null;
-          var rr = rect.getBoundingClientRect(), cr = ch.getBoundingClientRect();
-          var cs = getComputedStyle(ch);
-          return {
-            on: rect.classList.contains('on'),
-            overlaps: rr.left <= cr.left && rr.right >= cr.right && rr.top <= cr.top && rr.bottom >= cr.bottom,
-            color: cs.color, transform: cs.transform
-          };
-        }""")
-        ok_visual = bool(visual and visual["on"] and visual["overlaps"] and
-                         visual["transform"] in ("none", ""))
-        print("PASS" if ok_visual else "FAIL", "圆角矩形高亮覆盖当前字", str(visual))
-
-        # 浅下划线标注可释义字
+        # 实线下划线：首字 5 处、整词覆盖 7 字；采/莲两段首尾相接
         underlined = page.locator(".ch.has-note").count()
+        seg_count = page.locator(".ch.note-seg").count()
         deco = page.evaluate("""() => {
-          var el = document.querySelector('.ch.has-note');
-          return el ? getComputedStyle(el).textDecorationLine : '';
+          var first = document.querySelector('.ch[data-line="0"][data-char="3"]');
+          var last = document.querySelector('.ch[data-line="0"][data-char="4"]');
+          if (!first || !last) return null;
+          var a = getComputedStyle(first, '::after');
+          var b = getComputedStyle(last, '::after');
+          return {style: a.borderBottomStyle, width: a.borderBottomWidth,
+                  bottom: a.bottom, firstLeft: a.left, firstRight: a.right,
+                  lastLeft: b.left, lastRight: b.right,
+                  hasClassFirst: first.classList.contains('note-first'),
+                  hasClassLast: last.classList.contains('note-last')};
         }""")
-        print("PASS" if underlined > 0 and "underline" in deco else "FAIL",
-              "可释义字浅下划线", str(underlined), deco)
+        ok_underline = (underlined == 5 and seg_count == 7 and deco and
+                        deco["style"] == "solid" and deco["width"] == "2px" and
+                        deco["hasClassFirst"] and deco["hasClassLast"] and
+                        deco["firstLeft"] != "0px" and deco["lastRight"] != "0px")
+        print("PASS" if ok_underline else "FAIL",
+              "整词连续实线下划线", str(underlined), str(seg_count), str(deco))
 
+        # 句末：先平滑过渡到下一行首字，再开始下一句朗读
         page.evaluate("""() => { var u=window.__last; if(u&&u.handlers.end) u.handlers.end(); }""")
-        page.wait_for_timeout(500)
+        mid = rect_state(page)
+        page.wait_for_timeout(120)
+        later = rect_state(page)
+        gap_moved = bool(mid and later and (abs(later["left"] - mid["left"]) > 2 or
+                                            abs(later["top"] - mid["top"]) > 2))
+        print("PASS" if gap_moved else "FAIL", "换行间隙连续移动",
+              str((round(mid["left"], 1), round(mid["top"], 1))),
+              str((round(later["left"], 1), round(later["top"], 1))))
+        page.wait_for_timeout(450)
         spoken2 = page.evaluate("window.__spoken.length")
         print("PASS" if spoken2 > spoken else "FAIL", "自动进入下一句", spoken2)
 

@@ -60,6 +60,16 @@ def main():
         ok_off = ok_default and len(texts) == lines and "播放" in page.locator("#play").inner_text()
         print("PASS" if ok_off else "FAIL", "不循环（默认）", "朗读句数", len(texts), "/", lines)
 
+        # 不循环读完后再次点播放，应从篇首完整重读一遍，而不是只从最后一句开始
+        page.locator("#play").click()
+        page.wait_for_timeout(150)
+        fire_poem_end(page)
+        page.wait_for_timeout(850)
+        texts2 = spoken_texts(page)
+        ok_replay = len(texts2) == lines * 2 and texts2[lines] == texts[0]
+        print("PASS" if ok_replay else "FAIL", "不循环重播整篇",
+              "朗读句数", len(texts2), "/", lines * 2, "首句", texts2[lines] if len(texts2) > lines else "-")
+
         # 单篇循环：第一篇（江南）读完后仍回到本篇
         page.reload()
         page.wait_for_timeout(300)

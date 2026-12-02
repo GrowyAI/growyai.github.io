@@ -14,22 +14,29 @@
     loopMode: 'off',        // off | poem | book | book3
     repeatTimes: 0,         // 当前篇已读完的遍数（book3 用）
     showPinyin: false,
-    showNotes: false,
+    explainOpen: false,
     rate: 0.7,
     voices: [],
     voice: null,
     timer: null,
-    boundarySeen: false,
-    estPerChar: 280,      // 每字估算毫秒，播放中按 boundary 校正
-    lastBoundaryAt: 0,
-    lastHlLine: -1
+    estPerChar: 280,      // 每字估算毫秒，每句读完按实测时长校正
+    lastHlLine: -1,
+    anim: { phase: 'idle', raf: 0, start: 0, duration: 0, li: -1, from: null, to: null, pausedAt: 0 }
   };
 
   var CJK = /[\u3400-\u9fff]/;
   var PUNCT = /[，。！？；：、,.'"“”‘’（）()《》—…·]/;
+  var EXPLAIN_KEY = 'growy-poetry-recite-explain-open';
+
+  function escapeHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
 
   // ---------- 初始化 ----------
   function init() {
+    loadExplainState();
     renderStageFilters();
     renderList();
     bindToolbar();
@@ -166,6 +173,36 @@
     renderPoem(p);
   }
 
+  // 每篇每词只出现一次；marks 只给首字（用于点击释义），spans 覆盖整个词（用于连续下划线）
+  function buildNoteMap(p) {
+    var result = { marks: {}, spans: {} };
+    if (!p.notes) return result;
+    var keys = Object.keys(p.notes).filter(function (k) { return !!k; });
+    keys.sort(function (a, b) { return b.length - a.length; });
+    var used = {};
+    p.lines.forEach(function (line, li) {
+      var text = line.text;
+      for (var ci = 0; ci < text.length; ci++) {
+        var matched = null;
+        for (var ki = 0; ki < keys.length; ki++) {
+          var k = keys[ki];
+          if (used[k]) continue;
+          if (text.substr(ci, k.length) === k) { matched = k; break; }
+        }
+        if (matched) {
+          result.marks[li + ':' + ci] = { word: matched, meaning: p.notes[matched] };
+          for (var j = 0; j < matched.length; j++) {
+            result.spans[li + ':' + (ci + j)] =
+              matched.length === 1 ? 'single' : (j === 0 ? 'first' : (j === matched.length - 1 ? 'last' : 'mid'));
+          }
+          used[matched] = true;
+          ci += matched.length - 1;
+        }
+      }
+    });
+    return result;
+  }
+
   function renderPoem(p) {
     $('title').textContent = p.title;
     $('author').textContent = p.dynasty + ' · ' + (p.author || '佚名');
@@ -173,6 +210,7 @@
     $('source').textContent = p.source;
     var box = $('text');
     box.innerHTML = '';
+    var noteData = buildNoteMap(p);
     var rect = document.createElement('div');
     rect.id = 'hlrect';
     rect.className = 'hl-rect';
@@ -187,9 +225,12 @@
         playFrom(li);
       };
       Array.prototype.forEach.call(line.text, function (ch, ci) {
-        var note = findNote(ch, p.notes);
+        var key = li + ':' + ci;
+        var note = noteData.marks[key];
+        var role = noteData.spans[key];
         var s = document.createElement('span');
-        s.className = 'ch' + (CJK.test(ch) ? '' : ' punct') + (note ? ' has-note' : '');
+        s.className = 'ch' + (CJK.test(ch) ? '' : ' punct') +
+          (role ? ' note-seg note-' + role : '') + (note ? ' has-note' : '');
         s.dataset.line = li;
         s.dataset.char = ci;
         s.textContent = ch;
@@ -201,43 +242,61 @@
           s.appendChild(r);
         }
         if (note) {
-          var wi = document.createElement('span');
-          wi.className = 'wi';
-          wi.textContent = note.meaning.length > 6 ? note.meaning.slice(0, 6) + '…' : note.meaning;
-          s.appendChild(wi);
           s.onclick = function (e) { e.stopPropagation(); showNote(note, s); };
         }
         row.appendChild(s);
       });
       box.appendChild(row);
     });
+    renderExplain(p);
     updateProgress();
     setHint('');
-  }
-
-  function findNote(ch, notes) {
-    if (!notes) return null;
-    if (notes[ch]) return { word: ch, meaning: notes[ch] };
-    var found = null;
-    Object.keys(notes).some(function (w) {
-      if (w.length > 1 && w.indexOf(ch) >= 0) {
-        found = { word: w, meaning: notes[w] };
-        return true;
-      }
-      return false;
-    });
-    return found;
   }
 
   function showNote(note, el) {
     var pop = $('notepop');
     if (!note) { pop.style.display = 'none'; return; }
-    pop.innerHTML = '<span class="close">×</span><b>' + note.word + '</b>：' + note.meaning;
+    pop.innerHTML = '<span class="close">×</span><b>' + escapeHtml(note.word) + '</b>：' + escapeHtml(note.meaning);
     pop.querySelector('.close').onclick = function () { pop.style.display = 'none'; };
     var r = el.getBoundingClientRect();
     pop.style.left = Math.min(r.left, window.innerWidth - 280) + 'px';
     pop.style.top = (r.bottom + 6) + 'px';
     pop.style.display = 'block';
+  }
+
+  // ---------- 正文下方：词语注释 + 大白话（收起状态跨篇保留） ----------
+  function loadExplainState() {
+    var saved = null;
+    try { saved = localStorage.getItem(EXPLAIN_KEY); } catch (e) {}
+    state.explainOpen = saved === '1';
+  }
+
+  function setExplainOpen(open, persist) {
+    state.explainOpen = !!open;
+    var panel = $('explainPanel');
+    if (panel) panel.classList.toggle('open', state.explainOpen);
+    if (persist) {
+      try { localStorage.setItem(EXPLAIN_KEY, state.explainOpen ? '1' : '0'); } catch (e) {}
+    }
+  }
+
+  function renderExplain(p) {
+    var notes = p.notes || {};
+    var keys = Object.keys(notes).filter(function (k) { return !!k && !!notes[k]; });
+    var notesEl = $('explainNotes');
+    if (notesEl) {
+      notesEl.innerHTML = keys.length
+        ? keys.map(function (k) {
+            return '<span class="ni"><b>' + escapeHtml(k) + '</b>：' + escapeHtml(notes[k]) + '</span>';
+          }).join('')
+        : '（本篇暂无词语注释）';
+    }
+    var vern = p.vernacular || '';
+    var vernEl = $('explainVernacular');
+    var vernSection = $('explainVernSection');
+    if (vernEl) vernEl.textContent = vern;
+    if (vernSection) vernSection.style.display = vern ? '' : 'none';
+    setExplainOpen(state.explainOpen, false);
   }
 
   // ---------- 朗读控制 ----------
@@ -251,13 +310,8 @@
       this.classList.toggle('on', state.showPinyin);
       repositionHighlight();
     };
-    $('notes').onclick = function () {
-      state.showNotes = !state.showNotes;
-      document.body.classList.toggle('show-notes', state.showNotes);
-      this.classList.toggle('on', state.showNotes);
-      repositionHighlight();
-    };
     $('rate').onchange = function () { state.rate = parseFloat(this.value); };
+    $('explainToggle').onclick = function () { setExplainOpen(!state.explainOpen, true); };
     $('search').oninput = renderList;
     window.addEventListener('resize', repositionHighlight);
     document.addEventListener('keydown', function (e) {
@@ -272,6 +326,12 @@
     if (!state.poem) return;
     if (state.paused && state.playing) {
       state.paused = false;
+      var a = state.anim;
+      if (a.phase !== 'idle' && a.pausedAt) {
+        a.start += performance.now() - a.pausedAt;  // 补偿暂停时长，进度不跳
+        a.pausedAt = 0;
+        a.raf = requestAnimationFrame(motionStep);
+      }
       if ('speechSynthesis' in window) window.speechSynthesis.resume();
       $('play').textContent = '⏸ 暂停';
       return;
@@ -281,6 +341,7 @@
 
   function pauseSpeech() {
     state.paused = true;
+    if (state.anim.phase !== 'idle') state.anim.pausedAt = performance.now();
     if ('speechSynthesis' in window) window.speechSynthesis.pause();
     $('play').textContent = '▶ 继续';
   }
@@ -288,6 +349,9 @@
   function stopSpeech() {
     state.playing = false;
     state.paused = false;
+    // 停止后回到篇首：否则"不循环"读完后再次播放会从最后一句开始
+    state.line = -1;
+    state.char = -1;
     clearTimeout(state.timer);
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     if ($('play')) $('play').textContent = '▶ 播放';
@@ -349,36 +413,35 @@
     u.rate = state.rate;
     if (state.voice) u.voice = state.voice;
 
-    state.boundarySeen = false;
-    state.lastBoundaryAt = Date.now();
+    state._firstBoundaryAt = null;
     var startAt = Date.now();
     var chars = Array.prototype.slice.call(text);
     var cjkCount = chars.filter(function (c) { return CJK.test(c); }).length || 1;
     var est = Math.max(1200, cjkCount * state.estPerChar / state.rate);
 
+    // boundary 只用于校准后续句的估算时长，不驱动视觉位置
     u.onboundary = function (e) {
-      if (!state.playing || state.paused) return;
+      if (!state.playing || state.paused || state._firstBoundaryAt) return;
       var ci = e.charIndex;
-      if (typeof ci !== 'number' || ci < 0 || ci >= chars.length) return;
-      state.boundarySeen = true;
-      // 用实测首字时间校正估算速度
-      if (!state._firstBoundaryAt) {
-        state._firstBoundaryAt = Date.now();
-        var elapsed = state._firstBoundaryAt - startAt;
-        if (elapsed > 200 && ci > 0) {
-          state.estPerChar = Math.round(elapsed / ci);
-          if (state.estPerChar < 120) state.estPerChar = 120;
-          if (state.estPerChar > 500) state.estPerChar = 500;
-        }
+      if (typeof ci !== 'number' || ci <= 0 || ci >= chars.length) return;
+      state._firstBoundaryAt = Date.now();
+      var elapsed = state._firstBoundaryAt - startAt;
+      if (elapsed > 200) {
+        var per = Math.round(elapsed * state.rate / ci);
+        state.estPerChar = Math.max(120, Math.min(500, per));
       }
-      state.lastBoundaryAt = Date.now();
-      setChar(li, ci);
     };
 
     u.onend = function () {
       if (!state.playing || state.paused) return;
+      var actual = Date.now() - startAt;
+      if (actual > 400) {
+        var per = Math.round(actual * state.rate / cjkCount);
+        state.estPerChar = Math.max(120, Math.min(500, per));
+      }
       setChar(li, chars.length - 1);
       if (li + 1 < state.poem.lines.length) {
+        startGapMotion(li, li + 1, 260);
         state.timer = setTimeout(function () { if (state.playing) speakLine(li + 1); }, 260);
       } else {
         finishPoem();
@@ -391,29 +454,117 @@
     };
 
     if ('speechSynthesis' in window) window.speechSynthesis.speak(u);
-
-    // 兜底：若 boundary 长时间不触发，按字数推进高亮
-    var tick = function () {
-      if (!state.playing || state.paused || state.line !== li) return;
-      var quiet = Date.now() - state.lastBoundaryAt > 900;
-      if (quiet && !state.boundarySeen) {
-        var prog = (Date.now() - startAt) / est;
-        var idx = Math.min(chars.length - 1, Math.floor(prog * cjkCount));
-        var ci2 = 0, seen = 0;
-        for (var i = 0; i < chars.length && seen <= idx; i++) {
-          ci2 = i;
-          if (CJK.test(chars[i])) seen++;
-        }
-        if (ci2 !== state.char) setChar(li, ci2);
-      }
-      state.timer = setTimeout(tick, 90);
-    };
-    clearTimeout(state.timer);
-    state.timer = setTimeout(tick, 200);
+    startLineMotion(li, est);
   }
 
-  // ---------- 高亮：单个圆角矩形背景滑到当前字 ----------
+  // ---------- 高亮：按字符数比例匀速连续移动的圆角矩形 ----------
+  function stopMotion() {
+    var a = state.anim;
+    if (a.raf) cancelAnimationFrame(a.raf);
+    a.raf = 0;
+    a.phase = 'idle';
+    a.pausedAt = 0;
+  }
+
+  function charRect(li, ci) {
+    var host = $('text');
+    var el = document.querySelector('.ch[data-line="' + li + '"][data-char="' + ci + '"]');
+    if (!host || !el) return null;
+    var er = el.getBoundingClientRect();
+    var hr = host.getBoundingClientRect();
+    return {
+      left: er.left - hr.left - 3, top: er.top - hr.top - 3,
+      width: er.width + 6, height: er.height + 6
+    };
+  }
+
+  function lerpRect(a, b, t) {
+    if (!a) return b;
+    if (!b) return a;
+    return {
+      left: a.left + (b.left - a.left) * t,
+      top: a.top + (b.top - a.top) * t,
+      width: a.width + (b.width - a.width) * t,
+      height: a.height + (b.height - a.height) * t
+    };
+  }
+
+  function applyOverlay(r) {
+    var rect = $('hlrect');
+    if (!rect || !r) return;
+    rect.style.left = r.left + 'px';
+    rect.style.top = r.top + 'px';
+    rect.style.width = r.width + 'px';
+    rect.style.height = r.height + 'px';
+    rect.classList.add('on');
+  }
+
+  function setActiveChar(li, ci) {
+    if (ci === state.char && li === state.line) return;
+    Array.prototype.forEach.call(document.querySelectorAll('.ch.active'), function (el) {
+      el.classList.remove('active');
+    });
+    var el = document.querySelector('.ch[data-line="' + li + '"][data-char="' + ci + '"]');
+    if (el) el.classList.add('active');
+    state.char = ci;
+    state.line = li;
+    updateProgress();
+  }
+
+  // 兼容旧调用：只更新状态标记，视觉位置交给匀速动画
+  function setChar(li, ci) { setActiveChar(li, ci); }
+
+  function motionStep(now) {
+    var a = state.anim;
+    if (!state.playing || state.paused || a.phase === 'idle') { a.raf = 0; return; }
+    var t = a.duration > 0 ? Math.min(1, (now - a.start) / a.duration) : 1;
+    if (a.phase === 'line') {
+      var line = state.poem && state.poem.lines[a.li];
+      var n = line ? Array.prototype.slice.call(line.text).length : 0;
+      if (n > 0) {
+        var pos = t * (n - 1);
+        var i0 = Math.floor(pos), i1 = Math.min(i0 + 1, n - 1);
+        var f = pos - i0;
+        // 相邻字符之间线性插值，整句按时间匀速扫过
+        applyOverlay(lerpRect(charRect(a.li, i0), charRect(a.li, i1), f));
+        setActiveChar(a.li, f < 0.5 ? i0 : i1);
+      }
+    } else if (a.phase === 'gap') {
+      applyOverlay(lerpRect(a.from, a.to, t));
+    }
+    if (t < 1) {
+      a.raf = requestAnimationFrame(motionStep);
+    } else {
+      a.raf = 0;
+      a.phase = 'idle';
+    }
+  }
+
+  function startMotion(phase, duration, extra) {
+    stopMotion();
+    var a = state.anim;
+    a.phase = phase;
+    a.start = performance.now();
+    a.duration = Math.max(1, duration);
+    if (extra) { a.li = extra.li; a.from = extra.from || null; a.to = extra.to || null; }
+    a.raf = requestAnimationFrame(motionStep);
+  }
+
+  function startLineMotion(li, duration) {
+    startMotion('line', duration, { li: li, from: null, to: null });
+  }
+
+  function startGapMotion(fromLi, toLi, duration) {
+    var n = state.poem ? Array.prototype.slice.call(state.poem.lines[fromLi].text).length : 1;
+    startMotion('gap', duration, {
+      li: toLi,
+      from: charRect(fromLi, n - 1),
+      to: charRect(toLi, 0)
+    });
+  }
+
   function clearHighlight() {
+    stopMotion();
     var rect = $('hlrect');
     if (rect) rect.classList.remove('on');
     Array.prototype.forEach.call(document.querySelectorAll('.ch.active'), function (el) {
@@ -426,42 +577,10 @@
     updateProgress();
   }
 
-  function setChar(li, ci) {
-    Array.prototype.forEach.call(document.querySelectorAll('.ch.active'), function (el) { el.classList.remove('active'); });
-    var el = document.querySelector('.ch[data-line="' + li + '"][data-char="' + ci + '"]');
-    if (!el) return;
-    el.classList.add('active');   // 仅作状态标记，视觉由 .hl-rect 承担
-    state.char = ci;
-    moveHighlightRect(el, li);
-    updateProgress();
-  }
-
-  function moveHighlightRect(el, li) {
-    var rect = $('hlrect');
-    var host = $('text');
-    if (!rect || !host) return;
-    var er = el.getBoundingClientRect();
-    var hr = host.getBoundingClientRect();
-    // 首字/换行时直接就位，不跨行滑行；同一行内平滑移动
-    if (li !== state.lastHlLine) {
-      rect.style.transition = 'none';
-      state.lastHlLine = li;
-    }
-    rect.style.left = (er.left - hr.left - 3) + 'px';
-    rect.style.top = (er.top - hr.top - 3) + 'px';
-    rect.style.width = (er.width + 6) + 'px';
-    rect.style.height = (er.height + 6) + 'px';
-    rect.classList.add('on');
-    if (rect.style.transition === 'none') {
-      void rect.offsetWidth;               // 强制重排，使"不动画"生效
-      rect.style.transition = '';          // 恢复 CSS 中的过渡
-    }
-  }
-
   function repositionHighlight() {
-    if (!state.playing || state.line < 0 || state.char < 0) return;
-    var el = document.querySelector('.ch[data-line="' + state.line + '"][data-char="' + state.char + '"]');
-    if (el) moveHighlightRect(el, state.line);
+    // 逐帧读取 DOM 矩形，切换拼音/词语或窗口缩放后下一帧自动适配
+    if (state.anim.phase !== 'idle') return;
+    if (state.line >= 0 && state.char >= 0) applyOverlay(charRect(state.line, state.char));
   }
 
   function updateProgress() {

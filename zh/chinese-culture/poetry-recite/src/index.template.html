@@ -37,8 +37,7 @@
 
         <div class="toolbar">
           <button id="play" class="btn primary">▶ 播放</button>
-          <button id="pinyin" class="btn">拼 拼音</button>
-          <button id="notes" class="btn">释 词语</button>
+          <button id="pinyin" class="btn">拼音</button>
           <div class="sep"></div>
           <label for="loopMode">循环</label>
           <select id="loopMode">
@@ -62,8 +61,25 @@
         </div>
 
         <div id="text" class="poem-text"></div>
+
+        <div id="explainPanel" class="explain-panel">
+          <button id="explainToggle" class="explain-toggle" type="button">
+            <span>注释和解说</span><span id="explainArrow" class="explain-arrow">▸</span>
+          </button>
+          <div id="explainBody" class="explain-body">
+            <div class="explain-section">
+              <div class="explain-heading">注释</div>
+              <div id="explainNotes" class="explain-notes"></div>
+            </div>
+            <div class="explain-section" id="explainVernSection">
+              <div class="explain-heading">解说</div>
+              <div id="explainVernacular" class="explain-vernacular"></div>
+            </div>
+          </div>
+        </div>
+
         <p class="hint" id="hint"></p>
-        <p class="hint">提示：带浅虚下划线的字可点看释义；「词语」开关可显示小字简注；点句子可从该句开始读；空格键播放/暂停。多音字按现行教材规范注音。</p>
+        <p class="hint">提示：带实线下划线的字词可点看释义；点句子可从该句开始读；空格键播放/暂停。多音字按现行教材规范注音。</p>
       </div>
     </div>
   </main>

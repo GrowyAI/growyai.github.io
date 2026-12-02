@@ -27,6 +27,35 @@ def main():
         ok &= check("汉字拆分", page.locator(".ch").count() > 10,
                     str(page.locator(".ch").count()))
 
+        # 注释：每篇每词只标首字的第一次出现（江南应为 5 处）
+        marked = page.locator(".ch.has-note").count()
+        ok &= check("江南注释去重", marked == 5, str(marked))
+        seg = page.locator(".ch.note-seg").count()
+        ok &= check("词语整词下划线", seg == 7, str(seg))
+        cls3 = page.locator('.ch[data-line="0"][data-char="3"]').get_attribute("class") or ""
+        cls4 = page.locator('.ch[data-line="0"][data-char="4"]').get_attribute("class") or ""
+        cls6 = page.locator('.ch[data-line="0"][data-char="6"]').get_attribute("class") or ""
+        ok &= check("词语首字标注", "has-note" in cls3)
+        ok &= check("词内字不标注", "has-note" not in cls4)
+        ok &= check("重复字不标注", "has-note" not in cls6)
+        cls7 = page.locator('.ch[data-line="1"][data-char="7"]').get_attribute("class") or ""
+        ok &= check("重复戏不标注", "has-note" not in cls7)
+
+        page.locator('.ch[data-line="0"][data-char="3"]').click()
+        ok &= check("首字显示整词注释", "采莲" in page.locator("#notepop").inner_text(),
+                    page.locator("#notepop").inner_text())
+        page.locator("#notepop .close").click()
+        page.locator('.ch[data-line="0"][data-char="4"]').click()
+        ok &= check("莲字不再显示采莲注释", not page.locator("#notepop").is_visible())
+
+        # 同名《绝句》两篇的注释互不串用
+        page.locator('.poem-item[data-id="g3下_41"]').click()
+        page.wait_for_timeout(150)
+        page.locator('.ch[data-line="0"][data-char="0"]').click()
+        ok &= check("同名篇目注释独立", "迟日" in page.locator("#notepop").inner_text(),
+                    page.locator("#notepop").inner_text())
+        page.locator("#notepop .close").click()
+
         # 切换篇目
         page.locator('.poem-item[data-id="g1下_7"]').click()
         page.wait_for_timeout(200)
@@ -39,13 +68,29 @@ def main():
                     page.locator(".py").first.is_visible(),
                     str(page.locator(".py").count()))
 
-        # 词语小注开关（默认隐藏）
-        ok &= check("词语小注默认隐藏", page.locator(".wi").count() > 0 and
-                    not page.locator(".wi").first.is_visible())
-        page.locator("#notes").click()
-        ok &= check("词语小注可显示", page.locator(".wi").first.is_visible())
-        page.locator("#notes").click()
-        ok &= check("词语小注可隐藏", not page.locator(".wi").first.is_visible())
+        ok &= check("拼音按钮文案", page.locator("#pinyin").inner_text() == "拼音")
+        ok &= check("词语开关已移除", page.locator("#notes").count() == 0 and
+                    page.locator(".wi").count() == 0)
+
+        # 注释和解说栏：默认收起，可展开，注释每词一行，解说有内容，字号 15px
+        ok &= check("注释和解说标题", page.locator("#explainToggle").inner_text().strip().startswith("注释和解说"))
+        ok &= check("栏默认收起", "open" not in (page.locator("#explainPanel").get_attribute("class") or ""))
+        page.locator("#explainToggle").click()
+        ok &= check("栏可展开", "open" in (page.locator("#explainPanel").get_attribute("class") or ""))
+        ok &= check("解说小节标题", page.locator("#explainVernSection .explain-heading").inner_text() == "解说")
+        ok &= check("解说有内容", len(page.locator("#explainVernacular").inner_text()) > 20,
+                    page.locator("#explainVernacular").inner_text()[:40])
+        ni_display = page.locator("#explainNotes .ni").first.evaluate("e => getComputedStyle(e).display")
+        ok &= check("注释每词一行", ni_display == "block", ni_display)
+        body_fs = page.locator("#explainBody").evaluate("e => getComputedStyle(e).fontSize")
+        ok &= check("注释解说字号15px", body_fs == "15px", body_fs)
+
+        # 切换篇目后保持展开状态
+        page.locator('.poem-item[data-id="g1上_2"]').click()
+        page.wait_for_timeout(150)
+        ok &= check("展开状态跨篇保留", "open" in (page.locator("#explainPanel").get_attribute("class") or ""))
+        page.locator('.poem-item[data-id="g1下_7"]').click()
+        page.wait_for_timeout(150)
 
         # 点字释义
         page.locator('.ch[data-line="0"][data-char="0"]').click()
