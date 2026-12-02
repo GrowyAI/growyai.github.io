@@ -1,12 +1,26 @@
-/* 古诗文朗读识字 MVP —— 朗读用 Web Speech API，字级高亮用 boundary 事件 + 时间估算兜底 */
+/* 古诗文朗读识字 —— 有预生成音频时走 <audio> + 逐字时间戳；否则回退 Web Speech API */
 (function () {
   'use strict';
 
-  var poems = window.POEMS || [];
+  // 三套数据分别存放：小学古诗（默认）、初中古诗文、小学课文
+  var CORPORA = window.CORPORA || { primary: window.POEMS || [] };
+  var CORPUS_LABELS = { primary: '小学古诗', junior: '初中古诗文', prose: '小学课文' };
+  var poems = CORPORA.primary || [];
   var $ = function (id) { return document.getElementById(id); };
+
+  // 预生成音频清单；?noaudio=1 仅用于回归测试，强制走浏览器朗读
+  var AUDIO = null;
+  try {
+    if (window.AUDIO_MANIFEST && window.AUDIO_MANIFEST.pieces &&
+        /[?&]noaudio=1/.test(location.search) === false) AUDIO = window.AUDIO_MANIFEST;
+  } catch (e) {}
+  var audioEl = null;
+  var audioSegment = null;
 
   var state = {
     poem: null,
+    corpus: 'primary',
+    stageFilter: null,
     line: -1,
     char: -1,
     playing: false,
@@ -17,10 +31,11 @@
     readVern: false,       // 「读解说」开关，默认关
     vernReadFor: null,     // 本篇正文后是否已读过解说（每篇只读一次）
     explainOpen: false,
-    rate: 0.7,
+    rate: 0.8,
     voices: [],
     voice: null,
     timer: null,
+    wakeLock: null,       // 屏幕常亮锁（移动端息屏会挂起语音合成）
     seq: 0,               // 朗读代次：停止/切篇后作废旧回调，防止插读
     estPerChar: 280,      // 每字估算毫秒，每句读完按实测时长校正
     lastHlLine: -1,
@@ -42,6 +57,7 @@
   function init() {
     loadExplainState();
     loadReadVernState();
+    renderCorpusTabs();
     renderStageFilters();
     renderList();
     bindToolbar();
@@ -67,13 +83,47 @@
   }
 
   // ---------- 篇目列表 ----------
+  var CN_NUM = { '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9 };
+  function stageRank(stage) {
+    var m = /([一二三四五六七八九])年级(上|下)/.exec(stage || '');
+    return m ? CN_NUM[m[1]] * 2 + (m[2] === '上' ? 0 : 1) : 999;
+  }
+
+  // 按当前数据集实际出现的册次排序（小学 1-6 年级 / 初中 7-9 年级）
   function stageOrder() {
-    var out = [];
-    for (var g = 1; g <= 6; g++) {
-      out.push(['一', '二', '三', '四', '五', '六'][g - 1] + '年级上');
-      out.push(['一', '二', '三', '四', '五', '六'][g - 1] + '年级下');
-    }
+    var seen = {}, out = [];
+    poems.forEach(function (p) {
+      if (p.stage && !seen[p.stage]) { seen[p.stage] = 1; out.push(p.stage); }
+    });
+    out.sort(function (a, b) { return stageRank(a) - stageRank(b); });
     return out;
+  }
+
+  function renderCorpusTabs() {
+    var box = $('corpora');
+    if (!box) return;
+    box.innerHTML = '';
+    Object.keys(CORPORA).forEach(function (key) {
+      var b = document.createElement('button');
+      b.className = 'corpus-btn' + (key === state.corpus ? ' active' : '');
+      b.textContent = CORPUS_LABELS[key] || key;
+      b.dataset.corpus = key;
+      b.onclick = function () { switchCorpus(key); };
+      box.appendChild(b);
+    });
+  }
+
+  function switchCorpus(key) {
+    if (!CORPORA[key] || key === state.corpus) return;
+    stopSpeech();
+    state.corpus = key;
+    poems = CORPORA[key];
+    state.stageFilter = null;
+    if ($('search')) $('search').value = '';
+    renderCorpusTabs();
+    renderStageFilters();
+    renderList();
+    if (poems.length) selectPoem(poems[0].id);
   }
 
   // 同一册（如"一年级下"）按篇目顺序排列，供整本书循环使用
@@ -87,6 +137,7 @@
 
   function renderStageFilters() {
     var box = $('stages');
+    box.innerHTML = '';
     var all = document.createElement('button');
     all.className = 'stage-btn active';
     all.textContent = '全部';
@@ -311,6 +362,205 @@
     setExplainOpen(state.explainOpen, false);
   }
 
+  // ---------- 屏幕常亮 ----------
+  // 移动端锁屏会挂起 speechSynthesis；播放期间申请 Wake Lock 尽量阻止熄屏。
+  // 不支持或被系统拒绝时静默降级，不影响朗读本身。
+  function acquireWakeLock() {
+    if (!('wakeLock' in navigator) || state.wakeLock) return;
+    var p;
+    try { p = navigator.wakeLock.request('screen'); } catch (e) { return; }
+    if (!p || typeof p.then !== 'function') return;
+    p.then(function (lock) {
+      if (!state.playing || state.paused) {
+        try { if (lock) lock.release(); } catch (e) {}
+        return;
+      }
+      state.wakeLock = lock;
+      if (lock && typeof lock.addEventListener === 'function') {
+        lock.addEventListener('release', function () { state.wakeLock = null; });
+      }
+    }).catch(function () {});
+  }
+
+  function releaseWakeLock() {
+    var lock = state.wakeLock;
+    state.wakeLock = null;
+    if (lock && typeof lock.release === 'function') {
+      try { lock.release(); } catch (e) {}
+    }
+  }
+
+  // ---------- 预生成音频（<audio> + 逐字时间戳） ----------
+  function hasAudio(id) { return !!(AUDIO && AUDIO.pieces[id]); }
+  function audioPiece() { return hasAudio(state.poem.id) ? AUDIO.pieces[state.poem.id] : null; }
+  function audioRate() { return Math.max(0.25, Math.min(2, state.rate / (AUDIO.baseRate || 0.8))); }
+  function logAudio(ev, detail) {
+    if (window.__audioLog) window.__audioLog.push({ ev: ev, detail: detail });
+  }
+
+  function setMediaSession() {
+    if (!('mediaSession' in navigator)) return;
+    try {
+      if (window.MediaMetadata && state.poem) {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: state.poem.title,
+          artist: state.poem.dynasty + ' · ' + state.poem.author,
+          album: state.poem.stage
+        });
+      }
+      navigator.mediaSession.playbackState = state.playing
+        ? (state.paused ? 'paused' : 'playing') : 'none';
+      if (!setMediaSession.bound) {
+        setMediaSession.bound = true;
+        navigator.mediaSession.setActionHandler('play', function () {
+          if (state.playing && state.paused) resumeOrStart();
+        });
+        navigator.mediaSession.setActionHandler('pause', function () {
+          if (state.playing && !state.paused) pauseSpeech();
+        });
+        navigator.mediaSession.setActionHandler('previoustrack', function () { playFrom(0); });
+      }
+    } catch (e) {}
+  }
+
+  function getAudioEl() {
+    if (audioEl) return audioEl;
+    audioEl = document.createElement('audio');
+    audioEl.id = 'player';
+    audioEl.preload = 'auto';
+    audioEl.style.display = 'none';
+    audioEl.addEventListener('ended', onAudioEnded);
+    audioEl.addEventListener('error', onAudioError);
+    document.body.appendChild(audioEl);
+    window.__audioEl = audioEl;
+    return audioEl;
+  }
+
+  function stopAudio() {
+    audioSegment = null;
+    if (!audioEl) return;
+    try {
+      audioEl.pause();
+      audioEl.currentTime = 0;
+      audioEl.removeAttribute('src');
+      audioEl.load();
+    } catch (e) {}
+    setMediaSession();
+  }
+
+  function onAudioError() {
+    var seg = audioSegment;
+    if (!seg || seg.token !== state.seq) return;
+    audioSegment = null;
+    setHint('音频加载失败，已切换到浏览器朗读。');
+    if (seg.kind === 'intro') speakIntro(seg.token);
+    else if (seg.kind === 'line') speakLine(seg.li);
+    else if (seg.kind === 'vern') speakVernacular(seg.token, function () { finishLoop(state.loopMode); });
+  }
+
+  function playAudioSegment(kind, li, partIdx, done) {
+    var piece = audioPiece();
+    if (!piece || !state.playing || state.paused) return;
+    var seg = kind === 'intro' ? piece.intro
+      : (kind === 'vern' ? piece.vern : piece.lines[li]);
+    if (!seg || !seg.parts || partIdx >= seg.parts.length) {
+      if (kind === 'intro') { playAudioSegment('line', 0, 0); return; }
+      if (kind === 'line') { lineAudioDone(li || 0); return; }
+      if (done) done();
+      return;
+    }
+    var part = seg.parts[partIdx];
+    var token = state.seq;
+    audioSegment = {
+      kind: kind, li: li || 0, partIdx: partIdx, token: token, done: done, part: part
+    };
+    var a = getAudioEl();
+    a.src = part.file;
+    a.playbackRate = audioRate();
+    try { a.currentTime = 0; } catch (e) {}
+    logAudio('play', kind + ':' + (li || 0) + ':' + partIdx + ' ' + part.file);
+    var pr = a.play();
+    if (pr && typeof pr.catch === 'function') {
+      pr.catch(function (e) { logAudio('playerror', String(e)); });
+    }
+    if (kind === 'line') startAudioLineMotion(li || 0, part);
+    else { stopMotion(); clearHighlight(); }
+    setMediaSession();
+  }
+
+  function onAudioEnded() {
+    var seg = audioSegment;
+    if (!seg || seg.token !== state.seq || !state.playing) return;
+    audioSegment = null;   // 同一段只消费一次，避免重复 ended 造成重播
+    logAudio('ended', seg.kind + ':' + seg.li + ':' + seg.partIdx);
+    if (seg.kind === 'intro') playAudioSegment('line', 0, 0);
+    else if (seg.kind === 'line') playAudioSegment('line', seg.li, seg.partIdx + 1);
+    else if (seg.kind === 'vern') {
+      var d = seg.done;
+      audioSegment = null;
+      if (d) d();
+    }
+  }
+
+  function lineAudioDone(li) {
+    var token = state.seq;
+    audioSegment = null;
+    setChar(li, (state.poem.lines[li].text || '').length - 1);
+    if (li + 1 < state.poem.lines.length) {
+      startGapMotion(li, li + 1, 260);
+      state.timer = setTimeout(function () {
+        if (state.playing && token === state.seq) playAudioSegment('line', li + 1, 0);
+      }, 260);
+    } else {
+      finishPoem();
+    }
+  }
+
+  function startAudioFrom(li) {
+    state.playing = true;
+    state.paused = false;
+    $('play').textContent = '⏸ 暂停';
+    acquireWakeLock();
+    if (li === 0) playAudioSegment('intro', 0, 0);
+    else playAudioSegment('line', li, 0);
+  }
+
+  function startAudioLineMotion(li, part) {
+    stopMotion();
+    var a = state.anim;
+    a.phase = 'audio';
+    a.li = li;
+    a.marks = part.marks || [];
+    a.offset = part.offset || 0;
+    a.duration = part.duration || 1;
+    a.start = performance.now();
+    a.pausedAt = 0;
+    a.raf = requestAnimationFrame(audioMotionStep);
+  }
+
+  function audioMotionStep() {
+    var a = state.anim;
+    if (!state.playing || state.paused || a.phase !== 'audio') { a.raf = 0; return; }
+    var rate = audioEl ? audioEl.playbackRate : 1;
+    var sourceMs = audioEl ? audioEl.currentTime * 1000 : 0;
+    if (sourceMs > a.duration) sourceMs = a.duration;
+    var marks = a.marks || [];
+    var idx = 0;
+    for (var i = 0; i < marks.length; i++) {
+      if (sourceMs < marks[i][1]) { idx = i; break; }
+      idx = i;
+    }
+    var line = state.poem && state.poem.lines[a.li];
+    var total = line ? Array.prototype.slice.call(line.text).length : 1;
+    var gi = Math.min(total - 1, (a.offset || 0) + idx);
+    var b = marks[idx] ? marks[idx][0] : 0;
+    var e = marks[idx] ? marks[idx][1] : b + 200;
+    var f = e > b ? Math.max(0, Math.min(1, (sourceMs - b) / (e - b))) : 0;
+    applyOverlay(lerpRect(charRect(a.li, gi), charRect(a.li, Math.min(total - 1, gi + 1)), f));
+    setActiveChar(a.li, gi);
+    a.raf = requestAnimationFrame(audioMotionStep);
+  }
+
   // ---------- 朗读控制 ----------
   function bindToolbar() {
     $('play').onclick = function () { if (state.playing && !state.paused) pauseSpeech(); else resumeOrStart(); };
@@ -328,10 +578,25 @@
       this.classList.toggle('on', state.readVern);
       try { localStorage.setItem(READ_VERN_KEY, state.readVern ? '1' : '0'); } catch (e) {}
     };
-    $('rate').onchange = function () { state.rate = parseFloat(this.value); };
+    $('rate').onchange = function () {
+      state.rate = parseFloat(this.value);
+      if (audioEl && audioSegment) {
+        audioEl.playbackRate = audioRate();
+        logAudio('rate', String(audioEl.playbackRate));
+        if (state.anim.phase === 'audio') state.anim.raf = requestAnimationFrame(audioMotionStep);
+      }
+    };
     $('explainToggle').onclick = function () { setExplainOpen(!state.explainOpen, true); };
     $('search').oninput = renderList;
     window.addEventListener('resize', repositionHighlight);
+    // 切后台时浏览器会自动释放锁，切回来且仍在播放则重新申请
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') {
+        if (state.playing && !state.paused) acquireWakeLock();
+      } else {
+        releaseWakeLock();
+      }
+    });
     document.addEventListener('keydown', function (e) {
       if (e.code === 'Space' && e.target.tagName !== 'INPUT' && e.target.tagName !== 'SELECT') {
         e.preventDefault();
@@ -345,12 +610,23 @@
     if (state.paused && state.playing) {
       state.paused = false;
       var a = state.anim;
-      if (a.phase !== 'idle' && a.pausedAt) {
+      if (a.phase === 'audio') {
+        a.pausedAt = 0;
+        a.raf = requestAnimationFrame(audioMotionStep);
+      } else if (a.phase !== 'idle' && a.pausedAt) {
         a.start += performance.now() - a.pausedAt;  // 补偿暂停时长，进度不跳
         a.pausedAt = 0;
         a.raf = requestAnimationFrame(motionStep);
       }
-      if ('speechSynthesis' in window) window.speechSynthesis.resume();
+      if (audioSegment && audioEl) {
+        var pr = audioEl.play();
+        if (pr && typeof pr.catch === 'function') pr.catch(function () {});
+        logAudio('resume', '');
+      } else if ('speechSynthesis' in window) {
+        window.speechSynthesis.resume();
+      }
+      acquireWakeLock();
+      setMediaSession();
       $('play').textContent = '⏸ 暂停';
       return;
     }
@@ -359,15 +635,24 @@
 
   function pauseSpeech() {
     state.paused = true;
+    releaseWakeLock();
     if (state.anim.phase !== 'idle') state.anim.pausedAt = performance.now();
-    if ('speechSynthesis' in window) window.speechSynthesis.pause();
+    if (audioSegment && audioEl) {
+      audioEl.pause();
+      logAudio('pause', '');
+    } else if ('speechSynthesis' in window) {
+      window.speechSynthesis.pause();
+    }
+    setMediaSession();
     $('play').textContent = '▶ 继续';
   }
 
   function stopSpeech() {
+    releaseWakeLock();
     state.seq += 1;
     state.playing = false;
     state.paused = false;
+    stopAudio();
     // 停止后回到篇首：否则"不循环"读完后再次播放会从最后一句开始
     state.line = -1;
     state.char = -1;
@@ -390,9 +675,16 @@
     if (state.readVern && state.poem && state.poem.vernacular &&
         state.vernReadFor !== state.poem.id) {
       state.vernReadFor = state.poem.id;
-      speakVernacular(seq, function () {
-        if (seq === state.seq && state.playing) finishLoop(mode);
-      });
+      var piece = audioPiece();
+      if (piece && piece.vern) {
+        playAudioSegment('vern', 0, 0, function () {
+          if (seq === state.seq && state.playing) finishLoop(mode);
+        });
+      } else {
+        speakVernacular(seq, function () {
+          if (seq === state.seq && state.playing) finishLoop(mode);
+        });
+      }
       return;
     }
     finishLoop(mode);
@@ -426,9 +718,11 @@
 
   function startFrom(li) {
     if (!state.poem || li >= state.poem.lines.length) return;
+    if (hasAudio(state.poem.id)) { startAudioFrom(li); return; }
     state.playing = true;
     state.paused = false;
     $('play').textContent = '⏸ 暂停';
+    acquireWakeLock();
     var seq = state.seq;
     // 每篇正文前先读一次「标题，朝代，作者。」；UI 不显示这行字，避免与正文重复
     if (li === 0) speakIntro(seq);
@@ -588,7 +882,7 @@
 
   function motionStep(now) {
     var a = state.anim;
-    if (!state.playing || state.paused || a.phase === 'idle') { a.raf = 0; return; }
+    if (!state.playing || state.paused || a.phase === 'idle' || a.phase === 'audio') { a.raf = 0; return; }
     var t = a.duration > 0 ? Math.min(1, (now - a.start) / a.duration) : 1;
     if (a.phase === 'line') {
       var line = state.poem && state.poem.lines[a.li];

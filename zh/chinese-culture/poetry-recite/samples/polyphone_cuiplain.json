@@ -1,0 +1,106 @@
+{
+ "subtitles": [
+  {
+   "text": "少",
+   "begin": 69,
+   "end": 452,
+   "phoneme": "shao4"
+  },
+  {
+   "text": "小",
+   "begin": 452,
+   "end": 673,
+   "phoneme": "xiao3"
+  },
+  {
+   "text": "离",
+   "begin": 673,
+   "end": 870,
+   "phoneme": "li2"
+  },
+  {
+   "text": "家",
+   "begin": 870,
+   "end": 1126,
+   "phoneme": "jia1"
+  },
+  {
+   "text": "老",
+   "begin": 1126,
+   "end": 1381,
+   "phoneme": "lao3"
+  },
+  {
+   "text": "大",
+   "begin": 1381,
+   "end": 1648,
+   "phoneme": "da4"
+  },
+  {
+   "text": "回",
+   "begin": 1648,
+   "end": 2101,
+   "phoneme": "hui2"
+  },
+  {
+   "text": "，",
+   "begin": 2101,
+   "end": 2786,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "乡",
+   "begin": 2786,
+   "end": 3274,
+   "phoneme": "xiang1"
+  },
+  {
+   "text": "音",
+   "begin": 3274,
+   "end": 3494,
+   "phoneme": "yin1"
+  },
+  {
+   "text": "无",
+   "begin": 3494,
+   "end": 3703,
+   "phoneme": "wu2"
+  },
+  {
+   "text": "改",
+   "begin": 3703,
+   "end": 3993,
+   "phoneme": "gai3"
+  },
+  {
+   "text": "鬓",
+   "begin": 3993,
+   "end": 4249,
+   "phoneme": "bin4"
+  },
+  {
+   "text": "毛",
+   "begin": 4249,
+   "end": 4493,
+   "phoneme": "mao2"
+  },
+  {
+   "text": "衰",
+   "begin": 4493,
+   "end": 4911,
+   "phoneme": "shuai1"
+  },
+  {
+   "text": "。",
+   "begin": 4911,
+   "end": 5003,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "",
+   "begin": 5003,
+   "end": 6007,
+   "phoneme": "SIL"
+  }
+ ]
+}

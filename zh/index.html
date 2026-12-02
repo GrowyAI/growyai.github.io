@@ -233,6 +233,13 @@
         .subdot.cn { background: #8B4C4C; }
         .subdot.cmp { background: #6B5B95; }
         .subarrow { margin-left: auto; color: var(--gray); font-weight: 400; }
+        .sublinks .soon {
+            display: flex; align-items: center; gap: 8px;
+            padding: 8px 10px; border: 1px dashed #e5e7eb; border-radius: 10px;
+            color: var(--gray); font-size: 0.9rem; font-weight: 600; background: #fafafa;
+        }
+        .soon-badge { margin-left: auto; font-size: 0.72rem; font-weight: 500; color: #9ca3af; }
+        .card.china .sublinks a:hover { border-color: #8B4C4C; background: rgba(139,76,76,.06); }
 
         /* Footer */
         footer {
@@ -364,6 +371,22 @@
                     <a href="core-knowledge/index.html"><span class="subdot us"></span><span>美国 PreK-G8 核心知识点</span><span class="subarrow">→</span></a>
                     <a href="china-curriculum/index.html"><span class="subdot cn"></span><span>中国幼儿园 / 小学 / 初中课程标准</span><span class="subarrow">→</span></a>
                     <a href="curriculum-compare/data/index.html"><span class="subdot cmp"></span><span>中美课程标准，有什么区别？</span><span class="subarrow">→</span></a>
+                </div>
+            </div>
+
+            <div class="card china hub">
+                <div class="card-head">
+                    <div class="icon">
+                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <h3>一起学中国文化</h3>
+                </div>
+                <p>从课文朗读识字开始，慢慢建立孩子的文化底子。</p>
+                <div class="sublinks">
+                    <a href="chinese-culture/poetry-recite/index.html"><span class="subdot cn"></span><span>中小学必背古诗文/语文课文</span><span class="subarrow">→</span></a>
+                    <span class="soon"><span class="subdot cn"></span><span>双语节气</span><span class="soon-badge">coming soon</span></span>
                 </div>
             </div>
 

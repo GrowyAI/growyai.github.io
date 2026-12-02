@@ -4,7 +4,7 @@ import os
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-URL = "file:///" + (os.path.join(ROOT, "index.html").replace("\\", "/"))
+URL = "file:///" + (os.path.join(ROOT, "index.html").replace("\\", "/")) + "?noaudio=1"
 
 # 在页面脚本执行前注入语音引擎桩
 STUB = """

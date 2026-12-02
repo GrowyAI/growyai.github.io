@@ -1,0 +1,196 @@
+{
+ "subtitles": [
+  {
+   "text": "朝",
+   "begin": 100,
+   "end": 520,
+   "phoneme": "zhao1"
+  },
+  {
+   "text": "辞",
+   "begin": 520,
+   "end": 890,
+   "phoneme": "ci2"
+  },
+  {
+   "text": "白",
+   "begin": 890,
+   "end": 1300,
+   "phoneme": "bai2"
+  },
+  {
+   "text": "帝",
+   "begin": 1300,
+   "end": 1560,
+   "phoneme": "di4"
+  },
+  {
+   "text": "彩",
+   "begin": 1560,
+   "end": 2060,
+   "phoneme": "cai3"
+  },
+  {
+   "text": "云",
+   "begin": 2060,
+   "end": 2400,
+   "phoneme": "yvn2"
+  },
+  {
+   "text": "间",
+   "begin": 2400,
+   "end": 3150,
+   "phoneme": "jian1"
+  },
+  {
+   "text": "，",
+   "begin": 3150,
+   "end": 4050,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "千",
+   "begin": 4050,
+   "end": 4510,
+   "phoneme": "qian1"
+  },
+  {
+   "text": "里",
+   "begin": 4510,
+   "end": 4800,
+   "phoneme": "li3"
+  },
+  {
+   "text": "江",
+   "begin": 4800,
+   "end": 5220,
+   "phoneme": "jiang1"
+  },
+  {
+   "text": "陵",
+   "begin": 5220,
+   "end": 5900,
+   "phoneme": "ling2"
+  },
+  {
+   "text": "一",
+   "begin": 5900,
+   "end": 6210,
+   "phoneme": "yi2"
+  },
+  {
+   "text": "日",
+   "begin": 6210,
+   "end": 6470,
+   "phoneme": "ri4"
+  },
+  {
+   "text": "还",
+   "begin": 6470,
+   "end": 7330,
+   "phoneme": "huan2"
+  },
+  {
+   "text": "。",
+   "begin": 7330,
+   "end": 7710,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "两",
+   "begin": 7820,
+   "end": 8270,
+   "phoneme": "liang3"
+  },
+  {
+   "text": "岸",
+   "begin": 8270,
+   "end": 8560,
+   "phoneme": "an4"
+  },
+  {
+   "text": "猿",
+   "begin": 8560,
+   "end": 8920,
+   "phoneme": "yuan2"
+  },
+  {
+   "text": "声",
+   "begin": 8920,
+   "end": 9310,
+   "phoneme": "sheng1"
+  },
+  {
+   "text": "啼",
+   "begin": 9310,
+   "end": 9700,
+   "phoneme": "ti2"
+  },
+  {
+   "text": "不",
+   "begin": 9700,
+   "end": 9960,
+   "phoneme": "bu2"
+  },
+  {
+   "text": "住",
+   "begin": 9960,
+   "end": 10690,
+   "phoneme": "zhu4"
+  },
+  {
+   "text": "，",
+   "begin": 10690,
+   "end": 11610,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "轻",
+   "begin": 11610,
+   "end": 12170,
+   "phoneme": "qing1"
+  },
+  {
+   "text": "舟",
+   "begin": 12170,
+   "end": 12560,
+   "phoneme": "zhou1"
+  },
+  {
+   "text": "已",
+   "begin": 12560,
+   "end": 12800,
+   "phoneme": "yi3"
+  },
+  {
+   "text": "过",
+   "begin": 12800,
+   "end": 13100,
+   "phoneme": "guo4"
+  },
+  {
+   "text": "万",
+   "begin": 13100,
+   "end": 13430,
+   "phoneme": "wan4"
+  },
+  {
+   "text": "重",
+   "begin": 13430,
+   "end": 13820,
+   "phoneme": "chong2"
+  },
+  {
+   "text": "山",
+   "begin": 13820,
+   "end": 14460,
+   "phoneme": "shan1"
+  },
+  {
+   "text": "。",
+   "begin": 14460,
+   "end": 14850,
+   "phoneme": "PPP"
+  }
+ ]
+}

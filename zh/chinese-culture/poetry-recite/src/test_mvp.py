@@ -4,7 +4,7 @@ import os
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-URL = "file:///" + (os.path.join(ROOT, "index.html").replace("\\", "/"))
+URL = "file:///" + (os.path.join(ROOT, "index.html").replace("\\", "/")) + "?noaudio=1"
 
 
 def main():
@@ -134,10 +134,10 @@ def main():
         page.locator("#loopMode").select_option("book3")
         ok &= check("循环模式可切换", page.locator("#loopMode").input_value() == "book3")
 
-        # 语速三档：0.5 / 0.7 / 1.0，默认 0.7
+        # 语速三档：0.6 / 0.8 / 1.0，默认 0.8
         rates = page.locator("#rate option").evaluate_all("els => els.map(e => e.value)")
-        ok &= check("语速数值", rates == ["0.5", "0.7", "1"], str(rates))
-        ok &= check("默认语速 0.7", page.locator("#rate").input_value() == "0.7")
+        ok &= check("语速数值", rates == ["0.6", "0.8", "1"], str(rates))
+        ok &= check("默认语速 0.8", page.locator("#rate").input_value() == "0.8")
 
         # 播放/停止已合并为单一按钮；从头链接存在
         ok &= check("仅一个播放按钮", page.locator("#play").count() == 1 and
@@ -146,6 +146,23 @@ def main():
 
         # 高亮 DOM 结构（不触发朗读）
         ok &= check("高亮单元存在", page.locator(".ch[data-char]").count() > 0)
+
+        # 三套数据切换：小学（默认）/ 初中 / 小学课文
+        tabs = page.locator(".corpus-btn").all_inner_texts()
+        ok &= check("三套数据入口", tabs == ["小学古诗", "初中古诗文", "小学课文"], str(tabs))
+        page.locator('.corpus-btn[data-corpus="junior"]').click()
+        page.wait_for_timeout(150)
+        ok &= check("初中篇目 126", page.locator(".poem-item").count() == 126,
+                    str(page.locator(".poem-item").count()))
+        ok &= check("初中首篇", page.locator("#title").inner_text() == "观沧海")
+        page.locator('.corpus-btn[data-corpus="prose"]').click()
+        page.wait_for_timeout(150)
+        ok &= check("小学课文 1 篇", page.locator(".poem-item").count() == 1,
+                    str(page.locator(".poem-item").count()))
+        page.locator('.corpus-btn[data-corpus="primary"]').click()
+        page.wait_for_timeout(150)
+        ok &= check("切回小学 123 篇", page.locator(".poem-item").count() == 123,
+                    str(page.locator(".poem-item").count()))
 
         ok &= check("无 JS 异常", len(errors) == 0, "; ".join(errors[:3]))
         browser.close()

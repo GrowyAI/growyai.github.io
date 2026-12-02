@@ -16,11 +16,23 @@ def main():
     tpl = read(os.path.join(HERE, "index.template.html"))
     css = read(os.path.join(HERE, "style.css"))
     js = read(os.path.join(HERE, "app.js"))
-    data = read(os.path.join(ROOT, "data", "poems.json"))
-    json.loads(data)  # 校验
+    corpus_files = [
+        ("primary", "poems.json"),
+        ("junior", "poems_junior.json"),
+        ("prose", "poems_primary_prose.json"),
+    ]
+    corpora = []
+    for key, name in corpus_files:
+        data = read(os.path.join(ROOT, "data", name))
+        json.loads(data)  # 校验
+        corpora.append('"' + key + '":' + data)
+    audio_path = os.path.join(ROOT, "data", "audio_manifest.json")
+    audio = read(audio_path) if os.path.exists(audio_path) else "{}"
+    json.loads(audio)  # 校验
 
     out = tpl.replace("/*__CSS__*/", css)
-    out = out.replace("/*__DATA__*/", data)
+    out = out.replace("/*__CORPORA__*/", "{" + ",".join(corpora) + "}")
+    out = out.replace("/*__AUDIO__*/", audio)
     out = out.replace("/*__JS__*/", js)
     out = out.replace('<div id="empty" class="empty-main">从左侧选一篇古诗文开始</div>', "")
     out = out.replace('<div id="content" style="display:none">', '<div id="content">')

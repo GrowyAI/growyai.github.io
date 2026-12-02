@@ -14,6 +14,7 @@
     <div class="brand">
       <h1>古诗文跟读</h1>
     </div>
+    <div id="corpora" class="corpora"></div>
     <div class="search-wrap">
       <input id="search" class="search" type="search" placeholder="搜索篇目或作者">
     </div>
@@ -48,8 +49,8 @@
           </select>
           <label for="rate">语速</label>
           <select id="rate">
-            <option value="0.5">慢</option>
-            <option value="0.7" selected>正常</option>
+            <option value="0.6">慢</option>
+            <option value="0.8" selected>正常</option>
             <option value="1">快</option>
           </select>
         </div>
@@ -80,6 +81,7 @@
 
         <p class="hint" id="hint"></p>
         <p class="hint">多音字按2026年现行教材规范注音。</p>
+        <p class="copyright-note">© 2026 GrowyAI · <a href="copyright.html">版权与说明</a></p>
       </div>
     </div>
   </main>
@@ -88,7 +90,9 @@
 <div id="notepop" class="note-pop"></div>
 
 <script>
-window.POEMS = /*__DATA__*/;
+window.CORPORA = /*__CORPORA__*/;
+window.POEMS = window.CORPORA.primary;
+window.AUDIO_MANIFEST = /*__AUDIO__*/;
 </script>
 <script>
 /*__JS__*/

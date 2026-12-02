@@ -1,0 +1,436 @@
+{
+ "subtitles": [
+  {
+   "text": "花",
+   "begin": 92,
+   "end": 615,
+   "phoneme": "hua1"
+  },
+  {
+   "text": "生",
+   "begin": 615,
+   "end": 905,
+   "phoneme": "sheng1"
+  },
+  {
+   "text": "底",
+   "begin": 905,
+   "end": 1346,
+   "phoneme": "di3"
+  },
+  {
+   "text": "用",
+   "begin": 1346,
+   "end": 1985,
+   "phoneme": "yong4"
+  },
+  {
+   "text": "处",
+   "begin": 1985,
+   "end": 2275,
+   "phoneme": "chu4"
+  },
+  {
+   "text": "固",
+   "begin": 2275,
+   "end": 2670,
+   "phoneme": "gu4"
+  },
+  {
+   "text": "然",
+   "begin": 2670,
+   "end": 2914,
+   "phoneme": "ran2"
+  },
+  {
+   "text": "很",
+   "begin": 2914,
+   "end": 3285,
+   "phoneme": "hen3"
+  },
+  {
+   "text": "多",
+   "begin": 3285,
+   "end": 3784,
+   "phoneme": "duo1"
+  },
+  {
+   "text": "；",
+   "begin": 3784,
+   "end": 3912,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "但",
+   "begin": 4432,
+   "end": 4711,
+   "phoneme": "dan4"
+  },
+  {
+   "text": "有",
+   "begin": 4711,
+   "end": 5024,
+   "phoneme": "you3"
+  },
+  {
+   "text": "一",
+   "begin": 5024,
+   "end": 5291,
+   "phoneme": "yi2"
+  },
+  {
+   "text": "样",
+   "begin": 5291,
+   "end": 5639,
+   "phoneme": "yang4"
+  },
+  {
+   "text": "是",
+   "begin": 5639,
+   "end": 6092,
+   "phoneme": "shi4"
+  },
+  {
+   "text": "很",
+   "begin": 6092,
+   "end": 6464,
+   "phoneme": "hen2"
+  },
+  {
+   "text": "可",
+   "begin": 6464,
+   "end": 6917,
+   "phoneme": "ke3"
+  },
+  {
+   "text": "贵",
+   "begin": 6917,
+   "end": 7404,
+   "phoneme": "gui4"
+  },
+  {
+   "text": "的",
+   "begin": 7404,
+   "end": 7799,
+   "phoneme": "de5"
+  },
+  {
+   "text": "。",
+   "begin": 7799,
+   "end": 7892,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "这",
+   "begin": 8699,
+   "end": 8966,
+   "phoneme": "zhe4"
+  },
+  {
+   "text": "小",
+   "begin": 8966,
+   "end": 9395,
+   "phoneme": "xiao2"
+  },
+  {
+   "text": "小",
+   "begin": 9395,
+   "end": 9662,
+   "phoneme": "xiao3"
+  },
+  {
+   "text": "的",
+   "begin": 9662,
+   "end": 9813,
+   "phoneme": "de5"
+  },
+  {
+   "text": "豆",
+   "begin": 9813,
+   "end": 10255,
+   "phoneme": "dou4"
+  },
+  {
+   "text": "不",
+   "begin": 10255,
+   "end": 10847,
+   "phoneme": "bu2"
+  },
+  {
+   "text": "像",
+   "begin": 10847,
+   "end": 11148,
+   "phoneme": "xiang4"
+  },
+  {
+   "text": "那",
+   "begin": 11148,
+   "end": 11323,
+   "phoneme": "na4"
+  },
+  {
+   "text": "好",
+   "begin": 11323,
+   "end": 11752,
+   "phoneme": "hao3"
+  },
+  {
+   "text": "看",
+   "begin": 11752,
+   "end": 11996,
+   "phoneme": "kan4"
+  },
+  {
+   "text": "的",
+   "begin": 11996,
+   "end": 12089,
+   "phoneme": "de5"
+  },
+  {
+   "text": "苹",
+   "begin": 12089,
+   "end": 12553,
+   "phoneme": "ping2"
+  },
+  {
+   "text": "果",
+   "begin": 12553,
+   "end": 13076,
+   "phoneme": "guo3"
+  },
+  {
+   "text": "、",
+   "begin": 13076,
+   "end": 13378,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "桃",
+   "begin": 13378,
+   "end": 13958,
+   "phoneme": "tao2"
+  },
+  {
+   "text": "子",
+   "begin": 13958,
+   "end": 14167,
+   "phoneme": "zi5"
+  },
+  {
+   "text": "、",
+   "begin": 14167,
+   "end": 14469,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "石",
+   "begin": 14469,
+   "end": 14910,
+   "phoneme": "shi2"
+  },
+  {
+   "text": "榴",
+   "begin": 14910,
+   "end": 15316,
+   "phoneme": "liu2"
+  },
+  {
+   "text": "，",
+   "begin": 15316,
+   "end": 15885,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "把",
+   "begin": 15885,
+   "end": 16489,
+   "phoneme": "ba3"
+  },
+  {
+   "text": "他",
+   "begin": 16489,
+   "end": 16710,
+   "phoneme": "ta1"
+  },
+  {
+   "text": "们",
+   "begin": 16710,
+   "end": 16837,
+   "phoneme": "men5"
+  },
+  {
+   "text": "底",
+   "begin": 16837,
+   "end": 17128,
+   "phoneme": "di2"
+  },
+  {
+   "text": "果",
+   "begin": 17128,
+   "end": 17429,
+   "phoneme": "guo3"
+  },
+  {
+   "text": "实",
+   "begin": 17429,
+   "end": 17940,
+   "phoneme": "shi2"
+  },
+  {
+   "text": "悬",
+   "begin": 17940,
+   "end": 18358,
+   "phoneme": "xvan2"
+  },
+  {
+   "text": "在",
+   "begin": 18358,
+   "end": 18649,
+   "phoneme": "zai4"
+  },
+  {
+   "text": "枝",
+   "begin": 18649,
+   "end": 18950,
+   "phoneme": "zhi1"
+  },
+  {
+   "text": "上",
+   "begin": 18950,
+   "end": 19357,
+   "phoneme": "shang4"
+  },
+  {
+   "text": "，",
+   "begin": 19357,
+   "end": 19519,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "鲜",
+   "begin": 19764,
+   "end": 20298,
+   "phoneme": "xian1"
+  },
+  {
+   "text": "红",
+   "begin": 20298,
+   "end": 20647,
+   "phoneme": "hong2"
+  },
+  {
+   "text": "嫩",
+   "begin": 20647,
+   "end": 20925,
+   "phoneme": "nen4"
+  },
+  {
+   "text": "绿",
+   "begin": 20925,
+   "end": 21181,
+   "phoneme": "lv4"
+  },
+  {
+   "text": "的",
+   "begin": 21181,
+   "end": 21332,
+   "phoneme": "de5"
+  },
+  {
+   "text": "颜",
+   "begin": 21332,
+   "end": 21657,
+   "phoneme": "yan2"
+  },
+  {
+   "text": "色",
+   "begin": 21657,
+   "end": 22121,
+   "phoneme": "se4"
+  },
+  {
+   "text": "，",
+   "begin": 22121,
+   "end": 22493,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "令",
+   "begin": 22493,
+   "end": 23050,
+   "phoneme": "ling4"
+  },
+  {
+   "text": "人",
+   "begin": 23050,
+   "end": 23259,
+   "phoneme": "ren2"
+  },
+  {
+   "text": "一",
+   "begin": 23259,
+   "end": 23619,
+   "phoneme": "yi2"
+  },
+  {
+   "text": "望",
+   "begin": 23619,
+   "end": 23932,
+   "phoneme": "wang4"
+  },
+  {
+   "text": "而",
+   "begin": 23932,
+   "end": 24141,
+   "phoneme": "er2"
+  },
+  {
+   "text": "发",
+   "begin": 24141,
+   "end": 24501,
+   "phoneme": "fa1"
+  },
+  {
+   "text": "生",
+   "begin": 24501,
+   "end": 24977,
+   "phoneme": "sheng1"
+  },
+  {
+   "text": "羡",
+   "begin": 24977,
+   "end": 25581,
+   "phoneme": "xian4"
+  },
+  {
+   "text": "慕",
+   "begin": 25581,
+   "end": 25871,
+   "phoneme": "mu4"
+  },
+  {
+   "text": "底",
+   "begin": 25871,
+   "end": 26184,
+   "phoneme": "di3"
+  },
+  {
+   "text": "心",
+   "begin": 26184,
+   "end": 26660,
+   "phoneme": "xin1"
+  },
+  {
+   "text": "。",
+   "begin": 26660,
+   "end": 26765,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "",
+   "begin": 26765,
+   "end": 27668,
+   "phoneme": "SIL"
+  }
+ ]
+}

@@ -4,7 +4,7 @@ import os
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-URL = "file:///" + (os.path.join(ROOT, "index.html").replace("\\", "/"))
+URL = "file:///" + (os.path.join(ROOT, "index.html").replace("\\", "/")) + "?noaudio=1"
 
 STUB = """
 window.__spoken = [];
@@ -21,6 +21,22 @@ window.__fakeSynth = {
 Object.defineProperty(window, 'speechSynthesis', {
   configurable: true, get:function(){ return window.__fakeSynth; }
 });
+window.__wakeLog = [];
+try {
+  Object.defineProperty(navigator, 'wakeLock', {
+    configurable: true,
+    value: {
+      request: function () {
+        window.__wakeLog.push('request');
+        var lock = {
+          release: function () { window.__wakeLog.push('release'); },
+          addEventListener: function () {}
+        };
+        return Promise.resolve(lock);
+      }
+    }
+  });
+} catch (e) {}
 """
 
 
@@ -62,6 +78,18 @@ def main():
         page.wait_for_timeout(150)
         ok_intro = spoken_texts(page)[0] == "江南，两汉，汉乐府。"
         print("PASS" if ok_intro else "FAIL", "题注格式", spoken_texts(page)[:1])
+        wake_log = page.evaluate("window.__wakeLog")
+        ok_wake = wake_log.count("request") >= 1
+        print("PASS" if ok_wake else "FAIL", "播放时请求屏幕常亮", str(wake_log))
+        page.locator("#play").click()   # 暂停应释放屏幕常亮
+        page.wait_for_timeout(100)
+        wake_log = page.evaluate("window.__wakeLog")
+        ok_wake_release = wake_log.count("release") >= 1
+        print("PASS" if ok_wake_release else "FAIL", "暂停时释放屏幕常亮", str(wake_log))
+        page.locator("#play").click()   # 继续应重新申请
+        page.wait_for_timeout(100)
+        ok_wake_resume = page.evaluate("window.__wakeLog").count("request") >= 2
+        print("PASS" if ok_wake_resume else "FAIL", "继续时重新申请屏幕常亮")
         fire_intro(page)
         fire_poem_end(page)
         page.wait_for_timeout(850)
