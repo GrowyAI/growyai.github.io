@@ -7,6 +7,7 @@ import json
 import re
 import unicodedata
 from pypinyin import pinyin, Style
+from key_pinyin import apply_key_pinyin, build_key_chars
 
 CJK = re.compile(r"[\u3400-\u9fff]")
 
@@ -122,6 +123,7 @@ def main():
             "vernacular": vernacular.get(pid, ""),
         })
 
+    print("key pinyin applied to", apply_key_pinyin(poems, build_key_chars()), "long pieces")
     with open("poems.json", "w", encoding="utf-8") as f:
         json.dump(poems, f, ensure_ascii=False, indent=1)
     print("wrote poems.json", len(poems))

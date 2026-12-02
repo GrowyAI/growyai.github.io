@@ -97,11 +97,47 @@ def main():
             "e => getComputedStyle(e, '::after').borderBottomColor")
         ok &= check("下划线浅色", ul_color == "rgb(215, 206, 194)", ul_color)
         py_fs = page.locator(".py").first.evaluate("e => getComputedStyle(e).fontSize")
-        ok &= check("拼音字号11px", py_fs == "11px", py_fs)
+        ok &= check("拼音字号12px", py_fs == "12px", py_fs)
         py_top = page.locator(".py").first.evaluate("e => getComputedStyle(e).top")
-        ok &= check("拼音 top -0.32em", py_top == "-3.52px", py_top)
+        ok &= check("拼音 top -0.2em", py_top == "-2.4px", py_top)
         py_line_h = page.locator(".line").first.evaluate("e => getComputedStyle(e).lineHeight")
         ok &= check("拼音模式行高2", py_line_h == "30px", py_line_h)
+        py_gap = page.locator(".ch:has(.py)").first.evaluate("""e => {
+            var py = e.querySelector('.py');
+            var range = document.createRange();
+            range.selectNodeContents(e.childNodes[0]);
+            var tr = range.getBoundingClientRect(), pr = py.getBoundingClientRect();
+            var canvas = document.createElement('canvas'), ctx = canvas.getContext('2d');
+            var cs = getComputedStyle(e), ps = getComputedStyle(py);
+            ctx.font = cs.font;
+            var m1 = ctx.measureText(e.childNodes[0].textContent);
+            var base1 = tr.top + (m1.fontBoundingBoxAscent || parseFloat(cs.fontSize));
+            var glyphTop = base1 - (m1.actualBoundingBoxAscent || m1.fontBoundingBoxAscent);
+            ctx.font = ps.font;
+            var m2 = ctx.measureText(py.textContent);
+            var base2 = pr.top + (m2.fontBoundingBoxAscent || parseFloat(ps.fontSize));
+            var pyBottom = base2 + (m2.actualBoundingBoxDescent || 0);
+            return glyphTop - pyBottom;
+        }""")
+        ok &= check("短诗词拼音间距约5px", 4 <= py_gap <= 6, "gap=" + str(round(py_gap, 1)))
+        bad_pairs = page.evaluate("""() => {
+            var bad = [];
+            document.querySelectorAll('#text .line').forEach(function (row) {
+                var prev = null;
+                row.querySelectorAll('.ch').forEach(function (ch) {
+                    var py = ch.querySelector('.py');
+                    if (!py) { prev = null; return; }
+                    if (prev) {
+                        var a = prev.getBoundingClientRect();
+                        var b = py.getBoundingClientRect();
+                        if (b.left < a.right - 0.5) bad.push([prev.textContent, py.textContent]);
+                    }
+                    prev = py;
+                });
+            });
+            return bad;
+        }""")
+        ok &= check("短诗词相邻拼音不重叠", not bad_pairs, str(bad_pairs[:3]))
         page.locator("#pinyin").click()  # 关拼音，量基础值
         ul_bottom = page.locator(".ch").first.evaluate(
             "e => getComputedStyle(e, '::after').bottom")

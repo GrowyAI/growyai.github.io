@@ -5,6 +5,9 @@
   // 三套数据分别存放：小学古诗（默认）、初中古诗文、小学课文
   var CORPORA = window.CORPORA || { primary: window.POEMS || [] };
   var CORPUS_LABELS = { primary: '小学古诗', junior: '初中古诗文', prose: '小学课文' };
+  // 超过 200 字符（含标点）的古文/文章自动进入长文模式；短诗词不会触及。
+  // 数据可用 textMode:'short'/'poem' 显式关闭，或用 'long' 显式开启。
+  var LONG_TEXT_MIN_CHARS = 200;
   var poems = CORPORA.primary || [];
   var $ = function (id) { return document.getElementById(id); };
 
@@ -32,6 +35,7 @@
     vernReadFor: null,     // 本篇正文后是否已读过解说（每篇只读一次）
     pendingLine: null,     // 句间空隙暂停时记住下一句
     explainOpen: false,
+    sentenceRanges: [],    // 长文本每段的句子区间 [{start,end}]，用于按句高亮
     rate: 0.8,
     voices: [],
     voice: null,
@@ -64,6 +68,37 @@
 
   function introText(p) {
     return [p.title, p.dynasty, p.author || '佚名'].filter(Boolean).join('，') + '。';
+  }
+
+  function textCharCount(p) {
+    if (!p || !p.lines) return 0;
+    return p.lines.reduce(function (n, line) {
+      return n + ((line && line.text) ? line.text.length : 0);
+    }, 0);
+  }
+
+  function isLongText(p) {
+    if (!p) return false;
+    if (p.textMode === 'long') return true;
+    if (p.textMode === 'short' || p.textMode === 'poem') return false;
+    return textCharCount(p) > LONG_TEXT_MIN_CHARS;
+  }
+
+  // 把一段长文本切成句子区间；结束标点后若紧跟右引号，引号归入本句。
+  function splitSentenceRanges(text) {
+    var out = [], start = 0;
+    for (var i = 0; i < text.length; i++) {
+      var ch = text.charAt(i);
+      if ('。！？；!?;'.indexOf(ch) >= 0) {
+        var end = i + 1;
+        while (end < text.length && '”’"\''.indexOf(text.charAt(end)) >= 0) end++;
+        out.push({ start: start, end: end });
+        start = end;
+      }
+    }
+    if (start < text.length) out.push({ start: start, end: text.length });
+    if (!out.length) out.push({ start: 0, end: text.length });
+    return out;
   }
 
   // 标题 / 朝代作者上方的拼音：与正文逐字拼音同一套数据，按字对齐。
@@ -103,6 +138,31 @@
     }
   }
 
+  // 相邻两个字都有拼音时，后一个拼音必须排在前一个拼音之后。
+  // 前一个字没有拼音就正常居中；这里只做水平避让，不改字数和高亮。
+  function layoutPinyinOverlaps() {
+    var box = $('text');
+    if (!box) return;
+    var gap = 2;
+    Array.prototype.forEach.call(box.querySelectorAll('.line, .para'), function (row) {
+      var prev = null;
+      Array.prototype.forEach.call(row.querySelectorAll('.ch'), function (ch) {
+        var py = ch.querySelector('.py');
+        if (!py) { prev = null; return; }
+        py.style.left = '';
+        if (prev && state.showPinyin) {
+          var a = prev.getBoundingClientRect();
+          var b = py.getBoundingClientRect();
+          var shift = a.right + gap - b.left;
+          if (shift > 0.5) {
+            py.style.left = 'calc(50% + ' + (Math.round(shift * 10) / 10) + 'px)';
+          }
+        }
+        prev = py;
+      });
+    });
+  }
+
   // ---------- 初始化 ----------
   function init() {
     loadExplainState();
@@ -119,6 +179,9 @@
       setHint('当前浏览器不支持语音朗读，请换用 Chrome / Edge / Safari。');
     }
     if (poems.length) selectPoem(poems[0].id);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(layoutPinyinOverlaps);
+    }
   }
 
   function loadVoices() {
@@ -318,7 +381,12 @@
     $('stage').textContent = p.stage;
     $('source').textContent = p.source;
     var box = $('text');
+    var long = isLongText(p);
+    box.classList.toggle('long-text', long);
     box.innerHTML = '';
+    state.sentenceRanges = p.lines.map(function (line) {
+      return long ? splitSentenceRanges(line.text) : [{ start: 0, end: line.text.length }];
+    });
     var noteData = buildNoteMap(p);
     var rect = document.createElement('div');
     rect.id = 'hlrect';
@@ -327,7 +395,7 @@
     state.lastHlLine = -1;
     p.lines.forEach(function (line, li) {
       var row = document.createElement('div');
-      row.className = 'line';
+      row.className = long ? 'para' : 'line';
       row.dataset.line = li;
       row.onclick = function (e) {
         if (e.target.closest('.ch.has-note')) return; // 有释义的字交给释义弹窗
@@ -343,6 +411,7 @@
         s.dataset.line = li;
         s.dataset.char = ci;
         s.textContent = ch;
+        // 长文本只给关键点注音：数据里非目标字的拼音置 null，普通字不再铺满。
         var py = line.pinyin && line.pinyin[ci];
         if (py && CJK.test(ch)) {
           var r = document.createElement('span');
@@ -359,6 +428,7 @@
     });
     renderExplain(p);
     updateProgress();
+    layoutPinyinOverlaps();
     setHint('');
   }
 
@@ -419,6 +489,11 @@
     var vernSection = $('explainVernSection');
     if (vernEl) vernEl.textContent = vern;
     if (vernSection) vernSection.style.display = vern ? '' : 'none';
+    // 长文本没有注释也没有解说时，整块面板隐藏，不留「暂无」空占位。
+    var panel = $('explainPanel');
+    if (panel) panel.style.display = (keys.length || vern) ? '' : 'none';
+    var readBtn = $('readVern');
+    if (readBtn) readBtn.style.display = vern ? '' : 'none';
     setExplainOpen(state.explainOpen, false);
   }
 
@@ -637,7 +712,12 @@
     var b = marks[idx] ? marks[idx][0] : 0;
     var e = marks[idx] ? marks[idx][1] : b + 200;
     var f = e > b ? Math.max(0, Math.min(1, (sourceMs - b) / (e - b))) : 0;
-    applyOverlay(lerpRect(charRect(a.li, gi), charRect(a.li, Math.min(total - 1, gi + 1)), f));
+    if (isLongText(state.poem)) {
+      // 长文本按句整块高亮，避免几百字逐字跳动。
+      applyOverlay(sentenceRect(a.li, gi));
+    } else {
+      applyOverlay(lerpRect(charRect(a.li, gi), charRect(a.li, Math.min(total - 1, gi + 1)), f));
+    }
     setActiveChar(a.li, gi);
     a.raf = requestAnimationFrame(audioMotionStep);
   }
@@ -655,6 +735,7 @@
       state.showPinyin = !state.showPinyin;
       document.body.classList.toggle('show-pinyin', state.showPinyin);
       this.classList.toggle('on', state.showPinyin);
+      layoutPinyinOverlaps();
       repositionHighlight();
     };
     $('readVern').classList.toggle('on', state.readVern);
@@ -673,7 +754,10 @@
     };
     $('explainToggle').onclick = function () { setExplainOpen(!state.explainOpen, true); };
     $('search').oninput = renderList;
-    window.addEventListener('resize', repositionHighlight);
+    window.addEventListener('resize', function () {
+      repositionHighlight();
+      layoutPinyinOverlaps();
+    });
     // 切后台时浏览器会自动释放锁，切回来且仍在播放则重新申请
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState === 'visible') {
@@ -947,6 +1031,33 @@
     };
   }
 
+  function sentenceIndexFor(li, ci) {
+    var ranges = state.sentenceRanges[li] || [];
+    for (var i = 0; i < ranges.length; i++) {
+      if (ci >= ranges[i].start && ci < ranges[i].end) return i;
+    }
+    return Math.max(0, ranges.length - 1);
+  }
+
+  // 长文本按句高亮：只取当前字所在视觉行内的句子范围，跨行句子不会铺满整段。
+  function sentenceRect(li, ci) {
+    var ranges = state.sentenceRanges[li] || [];
+    var s = ranges[sentenceIndexFor(li, ci)];
+    if (!s) return charRect(li, ci);
+    var cur = charRect(li, ci);
+    var left = cur ? cur.left : 0, right = cur ? cur.left + cur.width : 0;
+    var top = cur ? cur.top : 0, bottom = cur ? cur.top + cur.height : 0;
+    for (var i = s.start; i < s.end; i++) {
+      var r = charRect(li, i);
+      if (!r || (cur && Math.abs(r.top - cur.top) > 4)) continue;
+      left = Math.min(left, r.left);
+      right = Math.max(right, r.left + r.width);
+      top = Math.min(top, r.top);
+      bottom = Math.max(bottom, r.top + r.height);
+    }
+    return { left: left, top: top, width: Math.max(1, right - left), height: Math.max(1, bottom - top) };
+  }
+
   function lerpRect(a, b, t) {
     if (!a) return b;
     if (!b) return a;
@@ -986,17 +1097,30 @@
   function motionStep(now) {
     var a = state.anim;
     if (!state.playing || state.paused || a.phase === 'idle' || a.phase === 'audio') { a.raf = 0; return; }
-    var t = a.duration > 0 ? Math.min(1, (now - a.start) / a.duration) : 1;
+    // rAF 的 now 可能早于 performance.now() 起点，钳到 [0,1] 避免负索引。
+    var t = a.duration > 0 ? Math.max(0, Math.min(1, (now - a.start) / a.duration)) : 1;
     if (a.phase === 'line') {
-      var line = state.poem && state.poem.lines[a.li];
-      var n = line ? Array.prototype.slice.call(line.text).length : 0;
-      if (n > 0) {
-        var pos = t * (n - 1);
-        var i0 = Math.floor(pos), i1 = Math.min(i0 + 1, n - 1);
-        var f = pos - i0;
-        // 相邻字符之间线性插值，整句按时间匀速扫过
-        applyOverlay(lerpRect(charRect(a.li, i0), charRect(a.li, i1), f));
-        setActiveChar(a.li, f < 0.5 ? i0 : i1);
+      if (isLongText(state.poem)) {
+        var ranges = state.sentenceRanges[a.li] || [];
+        var m = ranges.length;
+        if (m > 0) {
+          var spos = t * (m - 1);
+          var s0 = Math.floor(spos), s1 = Math.min(s0 + 1, m - 1);
+          applyOverlay(lerpRect(sentenceRect(a.li, ranges[s0].start),
+                                sentenceRect(a.li, ranges[s1].start), spos - s0));
+          setActiveChar(a.li, ranges[s0].start);
+        }
+      } else {
+        var line = state.poem && state.poem.lines[a.li];
+        var n = line ? Array.prototype.slice.call(line.text).length : 0;
+        if (n > 0) {
+          var pos = t * (n - 1);
+          var i0 = Math.floor(pos), i1 = Math.min(i0 + 1, n - 1);
+          var f = pos - i0;
+          // 相邻字符之间线性插值，整句按时间匀速扫过
+          applyOverlay(lerpRect(charRect(a.li, i0), charRect(a.li, i1), f));
+          setActiveChar(a.li, f < 0.5 ? i0 : i1);
+        }
       }
     } else if (a.phase === 'gap') {
       applyOverlay(lerpRect(a.from, a.to, t));
@@ -1025,10 +1149,11 @@
 
   function startGapMotion(fromLi, toLi, duration) {
     var n = state.poem ? Array.prototype.slice.call(state.poem.lines[fromLi].text).length : 1;
+    var long = isLongText(state.poem);
     startMotion('gap', duration, {
       li: toLi,
-      from: charRect(fromLi, n - 1),
-      to: charRect(toLi, 0)
+      from: long ? sentenceRect(fromLi, n - 1) : charRect(fromLi, n - 1),
+      to: long ? sentenceRect(toLi, 0) : charRect(toLi, 0)
     });
   }
 
@@ -1049,7 +1174,11 @@
   function repositionHighlight() {
     // 逐帧读取 DOM 矩形，切换拼音/词语或窗口缩放后下一帧自动适配
     if (state.anim.phase !== 'idle') return;
-    if (state.line >= 0 && state.char >= 0) applyOverlay(charRect(state.line, state.char));
+    if (state.line >= 0 && state.char >= 0) {
+      applyOverlay(isLongText(state.poem)
+        ? sentenceRect(state.line, state.char)
+        : charRect(state.line, state.char));
+    }
   }
 
   function updateProgress() {
@@ -1060,7 +1189,7 @@
     $('bar').style.width = pct + '%';
     var extra = state.loopMode === 'book3' && state.repeatTimes > 0
       ? ' · 已读 ' + state.repeatTimes + ' / 3 遍' : '';
-    $('progress').textContent = (li + 1) + ' / ' + total + ' 句' + extra;
+    $('progress').textContent = (li + 1) + ' / ' + total + (isLongText(state.poem) ? ' 段' : ' 句') + extra;
   }
 
   init();
