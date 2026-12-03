@@ -2,9 +2,15 @@
 (function () {
   'use strict';
 
-  // 三套数据分别存放：小学古诗（默认）、初中古诗文、小学课文
+  // 六个板块：小学/初中/高中各有「必背古诗文」和「经典课文」（作者逝世 50 年以上的课文）
   var CORPORA = window.CORPORA || { primary: window.POEMS || [] };
-  var CORPUS_LABELS = { primary: '小学古诗', junior: '初中古诗文', prose: '小学课文' };
+  var CORPUS_LABELS = {
+    primary: '小学·必背古诗文', prose: '小学·经典课文',
+    junior: '初中·必背古诗文', juniorProse: '初中·经典课文',
+    senior: '高中·必背古诗文', seniorProse: '高中·经典课文'
+  };
+  // 经典课文每个学段不足 20 篇，不再按册次显示二级筛选，合并为一个列表。
+  var CLASSIC_CORPORA = { prose: 1, juniorProse: 1, seniorProse: 1 };
   // 超过 200 字符（含标点）的古文/文章自动进入长文模式；短诗词不会触及。
   // 数据可用 textMode:'short'/'poem' 显式关闭，或用 'long' 显式开启。
   var LONG_TEXT_MIN_CHARS = 200;
@@ -200,7 +206,16 @@
   var CN_NUM = { '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9 };
   function stageRank(stage) {
     var m = /([一二三四五六七八九])年级(上|下)/.exec(stage || '');
-    return m ? CN_NUM[m[1]] * 2 + (m[2] === '上' ? 0 : 1) : 999;
+    if (m) return CN_NUM[m[1]] * 2 + (m[2] === '上' ? 0 : 1);
+    // 高中按 必修上/下 → 选择性必修上/中/下 → 选修 排序
+    var s = stage || '';
+    if (s.indexOf('必修上') === 0 && s.indexOf('选择性') !== 0) return 100;
+    if (s.indexOf('必修下') === 0 && s.indexOf('选择性') !== 0) return 101;
+    if (s.indexOf('选择性必修上') === 0) return 102;
+    if (s.indexOf('选择性必修中') === 0) return 103;
+    if (s.indexOf('选择性必修下') === 0) return 104;
+    if (s.indexOf('选修') === 0) return 105;
+    return 999;
   }
 
   // 按当前数据集实际出现的册次排序（小学 1-6 年级 / 初中 7-9 年级）
@@ -252,6 +267,13 @@
   function renderStageFilters() {
     var box = $('stages');
     box.innerHTML = '';
+    if (CLASSIC_CORPORA[state.corpus]) {
+      // 经典课文篇数少，隐藏册次按钮，统一按册次分组列在一个列表里。
+      state.stageFilter = null;
+      box.style.display = 'none';
+      return;
+    }
+    box.style.display = '';
     var all = document.createElement('button');
     all.className = 'stage-btn active';
     all.textContent = '全部';

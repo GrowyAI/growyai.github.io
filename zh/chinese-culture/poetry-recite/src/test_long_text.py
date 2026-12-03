@@ -121,7 +121,7 @@ def main():
         fs_mulan = page.locator(".ch").first.evaluate("e => getComputedStyle(e).fontSize")
         ok &= check("木兰诗字号16px", fs_mulan == "16px", fs_mulan)
         mulan_py = page.locator(".py").count()
-        ok &= check("木兰诗只标重点拼音", mulan_py == 65, str(mulan_py))
+        ok &= check("木兰诗只标重点拼音", mulan_py == 66, str(mulan_py))
         mulan_bad = page.evaluate("""() => {
             var bad = [];
             document.querySelectorAll('#text .para').forEach(function (row) {

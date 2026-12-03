@@ -213,22 +213,34 @@ def main():
         # 高亮 DOM 结构（不触发朗读）
         ok &= check("高亮单元存在", page.locator(".ch[data-char]").count() > 0)
 
-        # 三套数据切换：小学（默认）/ 初中 / 小学课文
+        # 六个板块：小学/初中/高中 各「必背古诗文」「经典课文」
         tabs = page.locator(".corpus-btn").all_inner_texts()
-        ok &= check("三套数据入口", tabs == ["小学古诗", "初中古诗文", "小学课文"], str(tabs))
+        ok &= check("六板块入口", tabs == [
+            "小学·必背古诗文", "小学·经典课文", "初中·必背古诗文",
+            "初中·经典课文", "高中·必背古诗文", "高中·经典课文"], str(tabs))
         page.locator('.corpus-btn[data-corpus="junior"]').click()
         page.wait_for_timeout(150)
-        ok &= check("初中篇目 126", page.locator(".poem-item").count() == 126,
+        ok &= check("初中必背 126", page.locator(".poem-item").count() == 126,
                     str(page.locator(".poem-item").count()))
         ok &= check("初中首篇", page.locator("#title").inner_text() == "观沧海")
         page.locator('.corpus-btn[data-corpus="prose"]').click()
         page.wait_for_timeout(150)
-        ok &= check("小学课文 1 篇", page.locator(".poem-item").count() == 1,
+        ok &= check("小学课文 8 篇", page.locator(".poem-item").count() == 8,
                     str(page.locator(".poem-item").count()))
+        ok &= check("经典课文无册次按钮", not page.locator("#stages").is_visible(),
+                    str(page.locator(".stage-btn").count()))
+        for key, label in [("juniorProse", "初中经典课文"), ("senior", "高中必背"),
+                           ("seniorProse", "高中经典课文")]:
+            page.locator(f'.corpus-btn[data-corpus="{key}"]').click()
+            page.wait_for_timeout(150)
+            ok &= check(label + " 非空", page.locator(".poem-item").count() > 0,
+                        str(page.locator(".poem-item").count()))
         page.locator('.corpus-btn[data-corpus="primary"]').click()
         page.wait_for_timeout(150)
         ok &= check("切回小学 123 篇", page.locator(".poem-item").count() == 123,
                     str(page.locator(".poem-item").count()))
+        ok &= check("必背古诗文恢复册次按钮", page.locator("#stages").is_visible(),
+                    str(page.locator(".stage-btn").count()))
 
         ok &= check("无 JS 异常", len(errors) == 0, "; ".join(errors[:3]))
         browser.close()

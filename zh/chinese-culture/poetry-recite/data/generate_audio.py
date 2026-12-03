@@ -4,7 +4,8 @@
 Usage:
     python generate_audio.py            # 8-piece pilot
     python generate_audio.py --primary  # all 123 primary poems (intro + lines + vernacular)
-    python generate_audio.py --all      # all primary + junior poems
+    python generate_audio.py --all      # all primary + junior poems + primary prose
+    python generate_audio.py --ids p5上_0  # one prose piece (intro + lines only)
 
 Credentials are read from user-level environment variables (setx) or the
 process environment. Secret values are never printed or written to disk.
@@ -216,8 +217,9 @@ def build_segment(client, text, folder, stem, rules=None, with_marks=True):
 
 def all_poems():
     items = []
-    for name in ["poems.json", "poems_junior.json"]:
+    for name in ["poems.json", "poems_junior.json", "poems_primary_prose.json"]:
         for p in json.load(open(DATA / name, encoding="utf-8")):
+            # 只有小学古诗生成解说音频；课文不生成解说。
             items.append((p, name == "poems.json"))
     return items
 

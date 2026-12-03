@@ -18,8 +18,11 @@ def main():
     js = read(os.path.join(HERE, "app.js"))
     corpus_files = [
         ("primary", "poems.json"),
-        ("junior", "poems_junior.json"),
         ("prose", "poems_primary_prose.json"),
+        ("junior", "poems_junior.json"),
+        ("juniorProse", "poems_junior_prose.json"),
+        ("senior", "poems_senior.json"),
+        ("seniorProse", "poems_senior_prose.json"),
     ]
     corpora = []
     for key, name in corpus_files:

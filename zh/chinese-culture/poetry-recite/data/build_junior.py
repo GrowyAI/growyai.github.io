@@ -7,6 +7,7 @@ import re
 import unicodedata
 from pypinyin import pinyin, Style
 from key_pinyin import apply_key_pinyin, build_key_chars
+from junior_pinyin_rules import to_pinyin_array as header_pinyin_array, apply_body_fixes
 
 CJK = re.compile(r"[\u3400-\u9fff]")
 
@@ -66,12 +67,16 @@ def main():
             "term": item["term"],
             "source": item["source"],
             "url": item["url"],
+            "titlePinyin": header_pinyin_array(item["title"], "title"),
+            "dynastyPinyin": header_pinyin_array(item["dynasty"], "dynasty"),
+            "authorPinyin": header_pinyin_array(item["author"], "author"),
             "lines": lines,
             "polyphones": [],
             "notes": {},
             "vernacular": "",
         })
     print("key pinyin applied to", apply_key_pinyin(poems, build_key_chars()), "long pieces")
+    print("body pinyin corrections:", apply_body_fixes(poems))
     with open("poems_junior.json", "w", encoding="utf-8") as f:
         json.dump(poems, f, ensure_ascii=False, indent=1)
     print("wrote poems_junior.json", len(poems),
