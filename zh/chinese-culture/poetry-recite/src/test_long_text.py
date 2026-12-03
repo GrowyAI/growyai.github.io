@@ -82,11 +82,10 @@ def main():
                 row.querySelectorAll('.ch').forEach(function (ch) {
                     var py = ch.querySelector('.py');
                     if (!py) { prev = null; return; }
-                    if (prev) {
-                        var a = prev.getBoundingClientRect();
-                        var b = py.getBoundingClientRect();
-                        if (b.left < a.right - 0.5) bad.push([prev.textContent, py.textContent]);
-                    }
+                    var a = prev ? prev.getBoundingClientRect() : null;
+                    var b = py.getBoundingClientRect();
+                    if (a && b.top - a.top > 4) { prev = null; a = null; }
+                    if (prev && b.left < a.right - 0.5) bad.push([prev.textContent, py.textContent]);
                     prev = py;
                 });
             });
@@ -129,17 +128,45 @@ def main():
                 row.querySelectorAll('.ch').forEach(function (ch) {
                     var py = ch.querySelector('.py');
                     if (!py) { prev = null; return; }
-                    if (prev) {
-                        var a = prev.getBoundingClientRect();
-                        var b = py.getBoundingClientRect();
-                        if (b.left < a.right - 0.5) bad.push([prev.textContent, py.textContent]);
-                    }
+                    var a = prev ? prev.getBoundingClientRect() : null;
+                    var b = py.getBoundingClientRect();
+                    if (a && b.top - a.top > 4) { prev = null; a = null; }
+                    if (prev && b.left < a.right - 0.5) bad.push([prev.textContent, py.textContent]);
                     prev = py;
                 });
             });
             return bad;
         }""")
         ok &= check("木兰诗相邻拼音不重叠", not mulan_bad, str(mulan_bad[:3]))
+
+        # 窄屏强制长文折行：视觉行首字的拼音应该正常居中，不去躲上一行的拼音
+        page.set_viewport_size({"width": 420, "height": 1000})
+        page.wait_for_timeout(180)
+        wrap = page.evaluate("""() => {
+            var bad = [], heads = 0;
+            document.querySelectorAll('#text .para').forEach(function (row) {
+                var mins = {};
+                var chars = Array.prototype.slice.call(row.querySelectorAll('.ch'));
+                chars.forEach(function (ch) {
+                    var r = ch.getBoundingClientRect(), top = Math.round(r.top);
+                    if (mins[top] === undefined || r.left < mins[top]) mins[top] = r.left;
+                });
+                chars.forEach(function (ch) {
+                    var py = ch.querySelector('.py');
+                    if (!py) return;
+                    var r = ch.getBoundingClientRect();
+                    if (r.left - mins[Math.round(r.top)] <= 1) {
+                        heads += 1;
+                        if (py.style.left) bad.push(py.textContent);
+                    }
+                });
+            });
+            return {bad: bad, heads: heads};
+        }""")
+        ok &= check("窄屏存在行首拼音", wrap["heads"] > 0, str(wrap["heads"]))
+        ok &= check("视觉行首拼音不右移", not wrap["bad"], str(wrap["bad"][:5]))
+        page.set_viewport_size({"width": 1280, "height": 1000})
+        page.wait_for_timeout(150)
 
         # 短诗词保持普通模式
         page.locator("#search").fill("观沧海")

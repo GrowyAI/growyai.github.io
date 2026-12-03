@@ -145,20 +145,26 @@
   }
 
   // 相邻两个字都有拼音时，后一个拼音必须排在前一个拼音之后。
-  // 前一个字没有拼音就正常居中；这里只做水平避让，不改字数和高亮。
+  // 前一个字没有拼音、或当前字已换到下一视觉行，就正常居中；只做水平避让，不改字数和高亮。
   function layoutPinyinOverlaps() {
     var box = $('text');
     if (!box) return;
     var gap = 2;
+    var lineBreakPx = 4;   // 拼音盒换行后的纵向落差远大于 4px
     Array.prototype.forEach.call(box.querySelectorAll('.line, .para'), function (row) {
       var prev = null;
       Array.prototype.forEach.call(row.querySelectorAll('.ch'), function (ch) {
         var py = ch.querySelector('.py');
         if (!py) { prev = null; return; }
         py.style.left = '';
+        var b = py.getBoundingClientRect();
+        var a = prev ? prev.getBoundingClientRect() : null;
+        // 一个 .para 可能折成多个视觉行；行首字不该去躲上一行的拼音。
+        if (a && b.top - a.top > lineBreakPx) {
+          prev = null;
+          a = null;
+        }
         if (prev && state.showPinyin) {
-          var a = prev.getBoundingClientRect();
-          var b = py.getBoundingClientRect();
           var shift = a.right + gap - b.left;
           if (shift > 0.5) {
             py.style.left = 'calc(50% + ' + (Math.round(shift * 10) / 10) + 'px)';
@@ -255,13 +261,22 @@
     if (poems.length) selectPoem(poems[0].id);
   }
 
-  // 同一册（如"一年级下"）按篇目顺序排列，供整本书循环使用
-  function stagePoems(stage) {
+  // 当前可见列表：册次筛选 + 搜索，顺序与左侧列表一致。
+  // 循环也走这份列表：用户选「全部」时就跨年级一气读完；经典课文自然跨册次循环。
+  function visiblePoems() {
+    var q = ($('search') ? $('search').value : '').trim();
+    var stage = state.stageFilter;
+    var list = poems.filter(function (p) {
+      if (stage && p.stage !== stage) return false;
+      if (q && p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return false;
+      return true;
+    });
     var order = stageOrder();
-    return poems.filter(function (p) { return p.stage === stage; }).sort(function (a, b) {
+    list.sort(function (a, b) {
       var d = order.indexOf(a.stage) - order.indexOf(b.stage);
       return d !== 0 ? d : a.id.localeCompare(b.id);
     });
+    return list;
   }
 
   function renderStageFilters() {
@@ -303,20 +318,7 @@
   }
 
   function renderList() {
-    var q = ($('search') ? $('search').value : '').trim();
-    var stage = state.stageFilter;
-    var list = poems.filter(function (p) {
-      if (stage && p.stage !== stage) return false;
-      if (q && p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return false;
-      return true;
-    });
-    // 按年级册次排序
-    var order = stageOrder();
-    list.sort(function (a, b) {
-      var d = order.indexOf(a.stage) - order.indexOf(b.stage);
-      return d !== 0 ? d : a.id.localeCompare(b.id);
-    });
-
+    var list = visiblePoems();
     var box = $('list');
     box.innerHTML = '';
     if (!list.length) {
@@ -872,7 +874,7 @@
     startFrom(li);
   }
 
-  // 一篇读完：先按需读一次解说，再按循环模式停止、重读本篇或切到同册下一篇
+  // 一篇读完：先按需读一次解说，再按循环模式停止、重读本篇或切到当前列表下一篇
   function finishPoem() {
     var mode = state.loopMode;
     var seq = state.seq;
@@ -909,7 +911,7 @@
       state.timer = setTimeout(function () { if (state.playing) startFrom(0); }, 700);
       return;
     }
-    var list = stagePoems(state.poem.stage);
+    var list = visiblePoems();
     var idx = -1;
     list.forEach(function (p, i) { if (p.id === state.poem.id) idx = i; });
     var next = list.length ? list[(idx + 1) % list.length] : state.poem;

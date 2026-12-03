@@ -99,7 +99,7 @@ def main():
         py_fs = page.locator(".py").first.evaluate("e => getComputedStyle(e).fontSize")
         ok &= check("拼音字号12px", py_fs == "12px", py_fs)
         py_top = page.locator(".py").first.evaluate("e => getComputedStyle(e).top")
-        ok &= check("拼音 top -0.2em", py_top == "-2.4px", py_top)
+        ok &= check("拼音 top -0.24em", py_top == "-2.88px", py_top)
         py_line_h = page.locator(".line").first.evaluate("e => getComputedStyle(e).lineHeight")
         ok &= check("拼音模式行高2", py_line_h == "30px", py_line_h)
         py_gap = page.locator(".ch:has(.py)").first.evaluate("""e => {
@@ -194,6 +194,8 @@ def main():
         # 循环模式下拉（4 种，默认不循环）
         opts = page.locator("#loopMode option").all_text_contents()
         ok &= check("循环模式四种", len(opts) == 4 and opts[0] == "不循环", str(opts))
+        ok &= check("列表循环文案", opts[2] == "列表循环" and
+                    opts[3] == "每篇读3遍（列表循环）", str(opts))
         ok &= check("默认不循环", page.locator("#loopMode").input_value() == "off")
         page.locator("#loopMode").select_option("book3")
         ok &= check("循环模式可切换", page.locator("#loopMode").input_value() == "book3")

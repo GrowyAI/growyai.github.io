@@ -48,9 +48,11 @@ body {
 .brand h1 { margin: 0; font-size: 19px; letter-spacing: 1px; }
 .brand p { margin: 4px 0 0; font-size: 12px; color: var(--ink-soft); }
 
-.corpora { display: flex; gap: 5px; padding: 10px 16px 2px; }
+/* 六个一级板块允许换行成多行；按钮本身不折行，保证标签一眼读通。 */
+.corpora { display: flex; flex-wrap: wrap; gap: 5px; padding: 10px 16px 2px; }
 .corpus-btn {
-  flex: 1; padding: 6px 2px; font-size: 12px; cursor: pointer;
+  flex: 1 0 auto; min-width: 0; white-space: nowrap;
+  padding: 6px 7px; font-size: 12px; cursor: pointer;
   border: 1px solid var(--line); border-radius: 8px;
   background: #fff; color: var(--ink-soft);
 }
@@ -175,8 +177,9 @@ body {
    补偿 bottom，使下划线相对汉字基线位置在开/关拼音时保持一致。 */
 .show-pinyin .ch.note-seg::after { bottom: calc(0.08em + 0.25em); }
 /* 高亮只由 .hl-rect 的背景块表示；字本身的大小、颜色保持不变 */
+/* 短文/诗词的拼音比长文略贴近汉字；上移 0.04em，留约 5.5px 可见间距。 */
 .py {
-  position: absolute; left: 50%; top: -0.2em; transform: translateX(-50%);
+  position: absolute; left: 50%; top: -0.24em; transform: translateX(-50%);
   font-size: 12px; color: var(--accent); white-space: nowrap;
   letter-spacing: 0; display: none; font-family: Arial, sans-serif; text-decoration: none;
 }
@@ -296,8 +299,8 @@ body {
           <select id="loopMode">
             <option value="off" selected>不循环</option>
             <option value="poem">单篇循环</option>
-            <option value="book">整本书循环</option>
-            <option value="book3">每篇读3遍（整本书循环）</option>
+            <option value="book">列表循环</option>
+            <option value="book3">每篇读3遍（列表循环）</option>
           </select>
           <select id="rate">
             <option value="0.6">慢速</option>
@@ -176189,20 +176192,26 @@ window.AUDIO_MANIFEST = {"version":1,"voice":501003,"voiceName":"智宇","baseRa
   }
 
   // 相邻两个字都有拼音时，后一个拼音必须排在前一个拼音之后。
-  // 前一个字没有拼音就正常居中；这里只做水平避让，不改字数和高亮。
+  // 前一个字没有拼音、或当前字已换到下一视觉行，就正常居中；只做水平避让，不改字数和高亮。
   function layoutPinyinOverlaps() {
     var box = $('text');
     if (!box) return;
     var gap = 2;
+    var lineBreakPx = 4;   // 拼音盒换行后的纵向落差远大于 4px
     Array.prototype.forEach.call(box.querySelectorAll('.line, .para'), function (row) {
       var prev = null;
       Array.prototype.forEach.call(row.querySelectorAll('.ch'), function (ch) {
         var py = ch.querySelector('.py');
         if (!py) { prev = null; return; }
         py.style.left = '';
+        var b = py.getBoundingClientRect();
+        var a = prev ? prev.getBoundingClientRect() : null;
+        // 一个 .para 可能折成多个视觉行；行首字不该去躲上一行的拼音。
+        if (a && b.top - a.top > lineBreakPx) {
+          prev = null;
+          a = null;
+        }
         if (prev && state.showPinyin) {
-          var a = prev.getBoundingClientRect();
-          var b = py.getBoundingClientRect();
           var shift = a.right + gap - b.left;
           if (shift > 0.5) {
             py.style.left = 'calc(50% + ' + (Math.round(shift * 10) / 10) + 'px)';
@@ -176299,13 +176308,22 @@ window.AUDIO_MANIFEST = {"version":1,"voice":501003,"voiceName":"智宇","baseRa
     if (poems.length) selectPoem(poems[0].id);
   }
 
-  // 同一册（如"一年级下"）按篇目顺序排列，供整本书循环使用
-  function stagePoems(stage) {
+  // 当前可见列表：册次筛选 + 搜索，顺序与左侧列表一致。
+  // 循环也走这份列表：用户选「全部」时就跨年级一气读完；经典课文自然跨册次循环。
+  function visiblePoems() {
+    var q = ($('search') ? $('search').value : '').trim();
+    var stage = state.stageFilter;
+    var list = poems.filter(function (p) {
+      if (stage && p.stage !== stage) return false;
+      if (q && p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return false;
+      return true;
+    });
     var order = stageOrder();
-    return poems.filter(function (p) { return p.stage === stage; }).sort(function (a, b) {
+    list.sort(function (a, b) {
       var d = order.indexOf(a.stage) - order.indexOf(b.stage);
       return d !== 0 ? d : a.id.localeCompare(b.id);
     });
+    return list;
   }
 
   function renderStageFilters() {
@@ -176347,20 +176365,7 @@ window.AUDIO_MANIFEST = {"version":1,"voice":501003,"voiceName":"智宇","baseRa
   }
 
   function renderList() {
-    var q = ($('search') ? $('search').value : '').trim();
-    var stage = state.stageFilter;
-    var list = poems.filter(function (p) {
-      if (stage && p.stage !== stage) return false;
-      if (q && p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return false;
-      return true;
-    });
-    // 按年级册次排序
-    var order = stageOrder();
-    list.sort(function (a, b) {
-      var d = order.indexOf(a.stage) - order.indexOf(b.stage);
-      return d !== 0 ? d : a.id.localeCompare(b.id);
-    });
-
+    var list = visiblePoems();
     var box = $('list');
     box.innerHTML = '';
     if (!list.length) {
@@ -176916,7 +176921,7 @@ window.AUDIO_MANIFEST = {"version":1,"voice":501003,"voiceName":"智宇","baseRa
     startFrom(li);
   }
 
-  // 一篇读完：先按需读一次解说，再按循环模式停止、重读本篇或切到同册下一篇
+  // 一篇读完：先按需读一次解说，再按循环模式停止、重读本篇或切到当前列表下一篇
   function finishPoem() {
     var mode = state.loopMode;
     var seq = state.seq;
@@ -176953,7 +176958,7 @@ window.AUDIO_MANIFEST = {"version":1,"voice":501003,"voiceName":"智宇","baseRa
       state.timer = setTimeout(function () { if (state.playing) startFrom(0); }, 700);
       return;
     }
-    var list = stagePoems(state.poem.stage);
+    var list = visiblePoems();
     var idx = -1;
     list.forEach(function (p, i) { if (p.id === state.poem.id) idx = i; });
     var next = list.length ? list[(idx + 1) % list.length] : state.poem;

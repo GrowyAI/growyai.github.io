@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""循环模式测试：模拟语音结束事件，验证不循环/单篇/整本书/每篇3遍四种模式。"""
+"""循环模式测试：模拟语音结束事件，验证不循环/单篇/列表/每篇3遍四种模式。"""
 import os
 from playwright.sync_api import sync_playwright
 
@@ -138,7 +138,7 @@ def main():
                    titles[lines + 2] == first_text and page.locator("#title").inner_text() == "江南")
         print("PASS" if ok_poem else "FAIL", "单篇循环", str(titles[:4]))
 
-        # 整本书循环：一年级上最后一篇读完后回到一年级上第一篇
+        # 列表循环（有册次筛选）：一年级上最后一篇读完后回到一年级上第一篇
         page.reload()
         page.wait_for_timeout(300)
         page.locator('.stage-btn[data-stage="一年级上"]').click()
@@ -154,7 +154,48 @@ def main():
         new_title = page.locator("#title").inner_text()
         ok_book = (last_title != "江南" and new_title == "江南" and
                    any(t == "江南，两汉，汉乐府。" for t in spoken_texts(page)))
-        print("PASS" if ok_book else "FAIL", "整本书循环回绕", last_title, "->", new_title)
+        print("PASS" if ok_book else "FAIL", "列表循环回绕（册次筛选）", last_title, "->", new_title)
+
+        # 列表循环（选「全部」）：全学段最后一篇读完后回到全学段第一篇，而不是只回绕本册
+        page.reload()
+        page.wait_for_timeout(300)
+        first_title = page.locator(".poem-item").first.locator(".t").inner_text()
+        page.locator(".poem-item").last.click()
+        page.wait_for_timeout(150)
+        last_title = page.locator("#title").inner_text()
+        page.locator("#loopMode").select_option("book")
+        page.locator("#play").click()
+        page.wait_for_timeout(150)
+        fire_intro(page)
+        fire_poem_end(page)
+        page.wait_for_timeout(850)
+        new_title = page.locator("#title").inner_text()
+        ok_all = (last_title != first_title and new_title == first_title)
+        print("PASS" if ok_all else "FAIL", "列表循环回绕（全部）", last_title, "->", new_title)
+
+        # 经典课文没有册次按钮：搜索结果里跨册次回绕（女娲造人 → 中国人失掉自信力了吗）
+        page.reload()
+        page.wait_for_timeout(300)
+        page.locator('.corpus-btn[data-corpus="juniorProse"]').click()
+        page.wait_for_timeout(150)
+        page.locator("#search").fill("人")
+        page.wait_for_timeout(120)
+        first_title = page.locator(".poem-item").first.locator(".t").inner_text()
+        page.locator(".poem-item").last.click()
+        page.wait_for_timeout(150)
+        last_title = page.locator("#title").inner_text()
+        line_count = page.locator("#text .para, #text .line").count()
+        page.locator("#loopMode").select_option("book")
+        page.locator("#play").click()
+        page.wait_for_timeout(150)
+        fire_intro(page)
+        for _ in range(line_count):
+            end_current(page)            # 长文用 .para，不能用只数 .line 的 fire_poem_end
+            page.wait_for_timeout(160)   # 段间 gap 为 120ms，留余量等下一段开读
+        page.wait_for_timeout(1200)
+        new_title = page.locator("#title").inner_text()
+        ok_classic = (last_title != first_title and new_title == first_title)
+        print("PASS" if ok_classic else "FAIL", "经典课文列表循环回绕", last_title, "->", new_title)
 
         # 每篇读3遍：同一篇被朗读 3 次后才切下一篇
         page.reload()
