@@ -1,0 +1,87 @@
+# 二十四节气中英双语结构化数据 / 24 Solar Terms Bilingual Dataset
+
+第一步成果：把微信公众号「陪伴与新生」的 24 篇节气文章中英介绍整理为结构化数据，供后续交互式学习网页使用。
+
+## 文件
+
+- `solar-terms.json` — 全部 24 个节气，按传统顺序（立春 → 大寒）排列。**唯一事实源**。
+- `terms/<slug>.json` — 每个节气一份，字段相同，便于按需加载 / 单篇调试。
+- `sources/<slug>.md` — 从原文抽取的中英对照文本，保留原始措辞，供校对与溯源。
+- `index.html` / `app.js` / `style.css` — 交互式学习网页（第一期），直接打开 `index.html` 即可。
+- `ui-data.js` — 由 `build_ui_data.py` 从 `solar-terms.json` 派生的界面数据：emoji、拼音、搜索关键词、完整单元中英对照，以及小挑战用的 `short` 精简短答案。
+- `build_ui_data.py` — 重新生成 `ui-data.js` 的脚本；`python build_ui_data.py` 即可。
+- `REQUIREMENTS.md` / `DECISIONS.md` — 需求稿 v0.3 与已确认的 6 项决策。
+
+## 数据来源
+
+- 入口文章：https://mp.weixin.qq.com/s/MuSrZJ9ky_A5ve5IR7VCsw （立冬）
+- 其余 23 篇由入口文章内嵌链接取得，作者公众号：陪伴与新生。
+- 每份 JSON 的 `source_url` 记录了对应原文地址，`published` 是原文发布日期（YYYY-MM-DD）。
+
+微信对频繁访问有验证拦截，抓取时部分链接需更换查询参数重试；最终 24 篇正文全部取得，没有用外部资料补写。
+
+## 字段说明
+
+```json
+{
+  "id": "lichun",
+  "order": 1,
+  "name_zh": "立春",
+  "name_en": "Beginning of Spring",
+  "season": "spring",
+  "title": "立春 Beginning of Spring | 与孩子一起中英双语学节气",
+  "source_url": "https://mp.weixin.qq.com/s?...",
+  "published": "2026-02-04",
+  "intro": { "zh": "...", "en": "..." },
+  "why_name": { "zh": "...", "en": "..." },
+  "three_pentads": [
+    {
+      "order": 1,
+      "name_zh": "东风解冻",
+      "desc_zh": "...",
+      "name_en": "East wind melts the ice",
+      "desc_en": "..."
+    }
+  ],
+  "customs": [
+    { "name_zh": "迎春", "desc_zh": "...", "name_en": "Welcome Spring", "desc_en": "..." }
+  ],
+  "closing": { "zh": "...", "en": "..." },
+  "note": { "zh": "（本文撰写过程中借助了AI查询资料……）", "en": null }
+}
+```
+
+- `order`：1–24，按立春为第 1 个的传统顺序；四季各 6 个。
+- `season`：`spring` / `summer` / `autumn` / `winter`。
+- `three_pentads`：固定 3 条，“三候”；`name_zh` 去掉了“一候/二候/三候”前缀，但保留原文中的拼音标注（如「蛰（zhé）虫始振」）。
+- `customs`：2–4 条不等，视原文篇幅而定。
+- `note`：作者文末的 AI 辅助说明，英文原文未提供，故 `en` 为 `null`。
+- `appendix`：仅 `bailu.json` 有，对应原文末尾的「五行对应季节和颜色」附录。
+- 中文里的弯引号、英文原文中的语法/措辞（包括个别不完整句）均按原文保留，未做润色或纠错。
+
+## 校验
+
+`terms/` 下 24 份 JSON 均通过校验：JSON 可解析、`order` 覆盖 1–24 且无重复、四季各 6 个、每份恰好 3 候且中英字段齐全、`intro` / `why_name` / `closing` 中英均非空。
+
+## 交互式网页（第一期已实现）
+
+本地预览：
+
+```bash
+cd zh/chinese-culture/solar-terms
+python -m http.server 8000
+# 打开 http://localhost:8000/
+```
+
+- 首页：24 张 emoji 卡片、中英文关键词搜索（含正文检索）、季节筛选。
+- 详情页两个 tab：「学一学 / Learn」与「小挑战 / Challenge」。
+- 学一学：四种显示模式（中英对照 / 仅中文 / 仅英文 / 双语全文）、单元点读、全文朗读（浏览器 TTS，按单元高亮）。
+- 小挑战：每节气 3 道题（名称释义单选 + 三候/习俗多选），4 选项、提交后反馈、计分与再试一次。选项用自动派生的精简短答案：名称释义是一句不含节气名的话，候/习俗只用名称。
+- 对照粒度按作者意图：**完整单元对照，单元内部不切句**（见 `DECISIONS.md` 第 2 项）。
+- 季节色：春绿、夏红、秋棕、冬蓝；内容页英文用同色系更深的颜色。
+
+语音朗读依赖 Web Speech API，无支持时按钮禁用并提示；不预生成音频、不接后端。首页入口已从 `zh/index.html` 的「双语节气」链接进入本页面。
+
+## 第二期（未做）
+
+图片 / 图片生成 API、预录音频、跨节气综合测验与错题本、逐字点读与拼音。句子级人工对齐按作者写作意图不做。

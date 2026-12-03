@@ -1,0 +1,69 @@
+{
+  "id": "lixia",
+  "order": 7,
+  "name_zh": "立夏",
+  "name_en": "Beginning of Summer",
+  "season": "summer",
+  "title": "立夏 Beginning of Summer | 中英双语学节气",
+  "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485473&idx=1&sn=6d013aeb9db8291a2898919794b0424a&scene=21",
+  "published": "2026-05-04",
+  "intro": {
+    "zh": "夏季的第一个节气——立夏",
+    "en": "Beginning of Summer, the first solar term of summer."
+  },
+  "why_name": {
+    "zh": "“立”是“开始”的意思，“夏”在古时候是“大”的意思，表示万物在这个时候都长大了。从立夏这天起，春天结束，万物茂盛生长的夏天正式开始了，所以叫作“立夏”。",
+    "en": "\"Li\" means \"start,\" and \"Xia\" in ancient Chinese meant \"big,\" telling us that everything is growing big and tall. From this day on, spring comes to an end, and the season of lush, bursting growth officially begins. That's why it's called \"Beginning of Summer.\""
+  },
+  "three_pentads": [
+    {
+      "order": 1,
+      "name_zh": "蝼（lóu）蝈（guō）鸣",
+      "desc_zh": "田间能听到蝼蝈（一种小虫）的叫声，它们好像在唱歌，告诉大家夏天来了。",
+      "name_en": "Mole crickets chirp",
+      "desc_en": "You can hear mole crickets singing in the fields, as if they are telling everyone that summer is here."
+    },
+    {
+      "order": 2,
+      "name_zh": "蚯（qiū）蚓（yǐn）出",
+      "desc_zh": "泥土里的蚯蚓感受到地表的温热，纷纷爬出来透透气，帮农民伯伯给大地松土。",
+      "name_en": "Earthworms come out",
+      "desc_en": "The earthworms underground feel the warmth and crawl out to breathe, helping farmers loosen the soil naturally."
+    },
+    {
+      "order": 3,
+      "name_zh": "王瓜生",
+      "desc_zh": "一种叫王瓜的藤蔓植物开始飞快地攀爬生长，结出绿绿的果实，充满了生命力。",
+      "name_en": "King melons grow",
+      "desc_en": "A vine plant called King Melon begins to climb fast and grow green fruits, full of life and energy."
+    }
+  ],
+  "customs": [
+    {
+      "name_zh": "斗蛋",
+      "desc_zh": "小朋友们把煮熟的鸡蛋涂上漂亮的颜色，互相碰一碰，看谁的蛋壳最硬、坚持到最后，开心又有趣。",
+      "name_en": "Egg-fighting game",
+      "desc_en": "Children color boiled eggs and gently knock them together. The one whose egg doesn't crack at the end wins — it's a simple, joyful game."
+    },
+    {
+      "name_zh": "吃立夏饭",
+      "desc_zh": "人们用红豆、黄豆、黑豆等五色豆子和米饭一起煮成“五色饭”，祈求平安健康，五谷丰登。",
+      "name_en": "Eat Beginning of Summer rice",
+      "desc_en": "People cook rice with five colorful beans, such as red beans, soybeans, and black beans, and pray for health, safety, and a good harvest for the year."
+    },
+    {
+      "name_zh": "立夏称人",
+      "desc_zh": "从前，人们会在立夏这天用大秤称一称体重，希望整个夏天都身体健康，不会因为天热而掉肉消瘦。",
+      "name_en": "Weighing people",
+      "desc_en": "Long ago, people would weigh themselves on this day, wishing for good health and strength throughout the hot summer, without losing too much weight."
+    }
+  ],
+  "closing": {
+    "zh": "立夏，是植物长大的时节。它标志着春天结束，夏天开始。万物轰轰烈烈的竞相生长，毫无保留的展示着勃勃生机。",
+    "en": "Beginning of Summer is the season when plants grow big and tall. It marks the end of spring and the beginning of summer. Everything bursts into life, growing wildly and freely, showing its vibrant energy without holding back."
+  },
+  "note": {
+    "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+    "en": null
+  }
+}

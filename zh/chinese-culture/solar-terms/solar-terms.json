@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "lichun",
+    "order": 1,
+    "name_zh": "立春",
+    "name_en": "Beginning of Spring",
+    "season": "spring",
+    "title": "立春 Beginning of Spring | 与孩子一起中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484572&idx=1&sn=ff1bd0a1ff5d7e7c0478f7bd7ec4ace7&scene=21",
+    "published": "2026-02-04",
+    "intro": {
+      "zh": "春季的第一个节气——立春。",
+      "en": "Beginning of Spring, the first solar term of the year."
+    },
+    "why_name": {
+      "zh": "“立”是“开始”的意思。从这一天起，寒冷的冬天慢慢离开，温暖的春天正式开始了，所以叫作“立春”。",
+      "en": "“Li” means “start” or “beginning.” From this day on, the cold winter steps back, and the warm spring officially begins. That’s why it’s called “Beginning of Spring.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "东风解冻",
+        "desc_zh": "温暖的东风吹来，大地开始解冻，冰雪渐渐融化。",
+        "name_en": "East wind melts the ice",
+        "desc_en": "A warm east wind blows, and the frozen earth begins to thaw."
+      },
+      {
+        "order": 2,
+        "name_zh": "蛰（zhé）虫始振",
+        "desc_zh": "在地下冬眠的小虫子感受到暖意，懒洋洋地伸伸身体，准备醒来。",
+        "name_en": "Hibernating insects stir",
+        "desc_en": "Insects sleeping underground feel the warmth and start to stretch, getting ready to wake up."
+      },
+      {
+        "order": 3,
+        "name_zh": "鱼陟（zhì）负冰",
+        "desc_zh": "河里的鱼儿游到接近冰层的地方，好像背着冰块在游泳，说明水面已经开始融化。",
+        "name_en": "Fish swim near the ice",
+        "desc_en": "Fish swim up to the layer of ice at the water’s surface, as if carrying the ice on their backs, a sign that the ice is starting to melt."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "迎春",
+        "desc_zh": "人们会去郊外走走，感受春天的气息，这叫“踏青”或“迎春”，庆祝春天的到来。",
+        "name_en": "Welcome Spring",
+        "desc_en": "People take walks in the countryside to feel the spring air, a tradition called “welcoming spring.”"
+      },
+      {
+        "name_zh": "吃春饼和春卷",
+        "desc_zh": "北方人常吃薄薄的春饼，卷上新鲜的蔬菜；南方人喜欢吃炸得金黄的春卷，这些都被称为“咬春”，意思是咬住春天的味道。",
+        "name_en": "Eat spring pancakes and rolls",
+        "desc_en": "In the north, people eat thin spring pancakes wrapped with fresh vegetables. In the south, people enjoy crispy fried spring rolls (egg rolls). This is often called “biting the spring,” meaning to taste the freshness of the season."
+      }
+    ],
+    "closing": {
+      "zh": "立春，是春天的信使。它带着温暖的风，悄悄叫醒了沉睡的泥土和小虫。你看，枝头是不是已经准备好要发芽了？",
+      "en": "Beginning of Spring is the messenger of the new season. It brings the warm wind that quietly wakes up the sleeping soil and little creatures. Look around—are the tree branches getting ready to sprout?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "yushui",
+    "order": 2,
+    "name_zh": "雨水",
+    "name_en": "Rain Water",
+    "season": "spring",
+    "title": "雨水 Rain Water | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484630&idx=1&sn=2294c59cc7db56d3db3b7ee4a682ec10&scene=21",
+    "published": "2026-02-18",
+    "intro": {
+      "zh": "春天的第二个节气——雨水。",
+      "en": "Rain Water, the second solar term in spring."
+    },
+    "why_name": {
+      "zh": "“雨水”时节天气回暖，降雪减少，降雨增多。随着春风吹来，冰雪开始融化成水，大自然变得湿润起来，所以叫作“雨水”。",
+      "en": "“Rain Water” means the weather is getting warmer. Instead of snow, we start to see more rain. As the spring breeze blows, ice and snow melt into water, and the earth becomes moist. That’s why it’s called “Rain Water.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "獭（tǎ）祭鱼",
+        "desc_zh": "水里的冰化了，水獭开始捕鱼。它们喜欢把捕到的鱼整齐地摆在岸边，就像在举行一场隆重的祭祀仪式。",
+        "name_en": "Otters sacrifice fish",
+        "desc_en": "The ice on the rivers melts, and otters start to catch fish. They like to line up the fish on the shore, which looks like they are holding a grand ceremony."
+      },
+      {
+        "order": 2,
+        "name_zh": "候雁北",
+        "desc_zh": "感知到南方的天气变暖，大雁成群结队地从南方飞回北方，回到它们温暖的家。",
+        "name_en": "Wild geese fly north",
+        "desc_en": "Feeling the warmth, wild geese fly in groups from the south back to the north, returning to their homes."
+      },
+      {
+        "order": 3,
+        "name_zh": "草木萌动",
+        "desc_zh": "在春雨的滋润下，小草和树木悄悄地在地底下伸懒腰，准备破土而出，露出嫩绿的新芽。",
+        "name_en": "Plants start to sprout",
+        "desc_en": "Nourished by the spring rain, grass and trees start to stretch underground, getting ready to push through the soil and show their tiny green buds."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "忙春耕",
+        "desc_zh": "雨水节气意味着农忙的开始。农民伯伯们开始整理土地，准备播种，期待秋天的好收成。",
+        "name_en": "Spring farming",
+        "desc_en": "Rain Water marks the beginning of busy farm work. Farmers start to prepare the soil and seeds, hoping for a good harvest in autumn."
+      },
+      {
+        "name_zh": "回娘家",
+        "desc_zh": "在一些地方，出嫁的女儿会带着礼物（比如炖好的罐罐肉）回父母家看望，表达对长辈的感恩和爱。",
+        "name_en": "Visiting parents",
+        "desc_en": "In some areas, married daughters return to their parents’ home with gifts, such as Guàn Guàn Ròu (stewed meat in a jar), to show love and thanks to their elders."
+      },
+      {
+        "name_zh": "喝粥养生",
+        "desc_zh": "雨水季节空气潮湿，人们喜欢喝点红枣粥或山药粥，既能温暖身体，又能保护脾胃，让身体棒棒的。",
+        "name_en": "Eating porridge",
+        "desc_en": "Since the air is damp, people like to eat warm red date or yam porridge. It helps keep the body warm and healthy during the changing season."
+      }
+    ],
+    "closing": {
+      "zh": "雨水，是大地的甘露。它用细细的雨丝滋润着万物，让生命重新焕发活力。",
+      "en": "Rain Water is the gift of the earth. It uses soft raindrops to nourish everything and bring life back to the world."
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "jingzhe",
+    "order": 3,
+    "name_zh": "惊蛰",
+    "name_en": "Awakening of Insects",
+    "season": "spring",
+    "title": "惊蛰 Awakening of Insects | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484721&idx=1&sn=7e97cd0fa8b0ae6565e017acf5dd9187&scene=21",
+    "published": "2026-03-05",
+    "intro": {
+      "zh": "春季的第三个节气——惊蛰。",
+      "en": "Awakening of Insects, the third solar term of spring."
+    },
+    "why_name": {
+      "zh": "“惊”是惊醒，“蛰（zhé）”是冬眠的小虫。春雷响了，轰隆隆的声音把土里睡觉的小虫子都吵醒了。它们钻出泥土，开始迎接春天，所以叫作“惊蛰”。",
+      "en": "“Jing” means to wake up, and “Zhe” means hibernating insects. When the first spring thunder rumbles, it “wakes up” the little bugs sleeping underground. They crawl out of the soil and begin to welcome spring. That’s why it’s called “Awakening of Insects.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "桃始华",
+        "desc_zh": "粉红色的桃花开始绽放，春天变得越来越漂亮了。",
+        "name_en": "Peach blossoms bloom",
+        "desc_en": "Pink peach flowers begin to open, making spring even more beautiful."
+      },
+      {
+        "order": 2,
+        "name_zh": "仓庚（gēng）鸣",
+        "desc_zh": "黄鹂鸟感受到了暖意，开始在枝头叽叽喳喳地唱歌，声音清脆好听。",
+        "name_en": "Orioles sing",
+        "desc_en": "Yellow orioles feel the warmth and start singing in the trees. Their songs are clear and lovely."
+      },
+      {
+        "order": 3,
+        "name_zh": "鹰化为鸠（jiū）",
+        "desc_zh": "老鹰飞走躲起来繁育后代，布谷鸟飞了出来。古人以为老鹰变成了温柔的小鸟，这说明天气越来越暖和、轻柔了。",
+        "name_en": "Hawks turn into doves",
+        "desc_en": "Ancient people noticed fewer hawks and more gentle birds like cuckoos. They thought the hawks had changed form—a sign that the weather is growing warmer and softer."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "吃梨，求平安",
+        "desc_zh": "惊蛰时节气候比较干燥，容易口渴，吃梨可以滋润嗓子。而且“梨”和“离”谐音，寓意让害虫和疾病都远离我们。",
+        "name_en": "Eat pears",
+        "desc_en": "The air is dry around this time, so eating pears (Lí) helps soothe our throats. Plus, “Lí” sounds like “to leave,” which means we hope pests and sickness will stay away from us."
+      },
+      {
+        "name_zh": "驱赶小虫",
+        "desc_zh": "因为小虫子们都醒了，以前的人们会手持清香、艾草，熏一熏家里的角落，希望赶走蚊虫，让家里干净又清爽。",
+        "name_en": "Drive away bugs",
+        "desc_en": "Since the insects are waking up, people used to burn herbs like wormwood in the corners of their homes. This was a way to chase away bugs and keep their homes fresh and clean."
+      }
+    ],
+    "closing": {
+      "zh": "惊蛰，是春天的“闹钟”。它用响亮的雷声唤醒了大地，告诉万物：春天已经生机勃勃地跑过来了。你听见春雷的声音了吗？",
+      "en": "Awakening of Insects is like spring’s “alarm clock.” It wakes up the earth with its thunder, telling everyone: spring is running toward us, full of life! Can you hear the spring thunder?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "chunfen",
+    "order": 4,
+    "name_zh": "春分",
+    "name_en": "Spring Equinox",
+    "season": "spring",
+    "title": "春分 Spring Equinox | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484860&idx=1&sn=a7b08e95129f9f2b5a85cd387f466899&scene=21",
+    "published": "2026-03-19",
+    "intro": {
+      "zh": "春季的第四个节气——春分。",
+      "en": "Spring Equinox, the fourth solar term of spring."
+    },
+    "why_name": {
+      "zh": "“分”是“平分”的意思。这一天白天和黑夜一样长，各占12个小时。而且，春分正好把春天分成两半，所以叫作“春分”。",
+      "en": "“Fen” means “to divide.” On this day, day and night are exactly the same length — 12 hours each. Spring Equinox also marks the middle of spring."
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "玄鸟至",
+        "desc_zh": "在南方过冬的燕子飞回了北方，在屋檐下叽叽喳喳地筑巢。",
+        "name_en": "Swallows return",
+        "desc_en": "Swallows fly back from the warm south and start building their nests under the eaves."
+      },
+      {
+        "order": 2,
+        "name_zh": "雷乃发声",
+        "desc_zh": "天气变暖，雨水增多，雷公公开始敲响他的大鼓，轰隆隆的声音从天空传来。",
+        "name_en": "Thunder sounds",
+        "desc_en": "The weather gets warmer and rain falls more often. Thunder begins to rumble in the sky."
+      },
+      {
+        "order": 3,
+        "name_zh": "始电",
+        "desc_zh": "下雨的时候，天空不仅打雷，还开始出现闪电，像天上的灯一闪一闪的。",
+        "name_en": "Lightning appears",
+        "desc_en": "When it rains, lightning flashes across the sky, like blinking lights up above."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "竖蛋",
+        "desc_zh": "“春分到，蛋儿俏。”这一天很多人玩竖蛋游戏——把鸡蛋轻轻立在桌子上，谁能立起来，谁就迎来好运。",
+        "name_en": "Stand eggs upright",
+        "desc_en": "There’s a saying: “On Spring Equinox, eggs are lovely and upright.” People play the fun game of balancing eggs — if you can make one stand, you’ll have good luck."
+      },
+      {
+        "name_zh": "吃春菜",
+        "desc_zh": "在岭南地区，人们会去田野里采摘新鲜的野苋菜，煮成“春汤”，祈求全家平安健康。",
+        "name_en": "Eat spring vegetables",
+        "desc_en": "In southern China, people pick fresh wild greens in the fields and cook them into “spring soup,” wishing for health and peace for the whole family."
+      }
+    ],
+    "closing": {
+      "zh": "春分，是春天最“公平”的日子——白天和黑夜一样长，天气也暖和起来了。再过不久就是复活节了——春分竖蛋，复活节画彩蛋，不管在哪，大家都在用“蛋”迎接春天呢！",
+      "en": "Spring Equinox is the “fairest” day of spring — day and night are perfectly balanced. Spring is getting lively! Oh, and speaking of eggs — Easter isn’t far away either. Balancing eggs on Spring Equinox, painting eggs for Easter… no matter where you are, people love to celebrate spring with eggs!"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "qingming",
+    "order": 5,
+    "name_zh": "清明",
+    "name_en": "Clear and Bright",
+    "season": "spring",
+    "title": "清明 Clear and Bright | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485134&idx=1&sn=44afd123a0dc21e26c163359f143f76c&scene=21",
+    "published": "2026-04-04",
+    "intro": {
+      "zh": "春季的第五个节气——清明。",
+      "en": "Clear and Bright, the fifth solar term of spring."
+    },
+    "why_name": {
+      "zh": "“清”是清澈，“明”是明亮。这时候，天气变得清爽明朗，空气干净，阳光温暖，草木茂盛，到处生机勃勃，所以古人叫它“清明”。",
+      "en": "“Clear” means fresh and clean, “Bright” means light and sunny. At this time, the weather becomes clear and bright — the air is fresh, the sun is warm, and the plants grow lush and green. That’s why it’s called “Clear and Bright.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "桐始华",
+        "desc_zh": "白桐树开出了紫色或白色的花朵，一串串挂在枝头，散发着淡淡的香气。",
+        "name_en": "Tung trees blossom",
+        "desc_en": "The white tung tree blooms with purple or white flowers, hanging in clusters with a light sweet smell."
+      },
+      {
+        "order": 2,
+        "name_zh": "田鼠化为鴽（rú）",
+        "desc_zh": "古人看到田间的老鼠变少了，鹌鹑多了起来，以为是老鼠变成了小鸟。其实是天气暖和了，老鼠躲回洞里，小鸟出来活动啦。",
+        "name_en": "Mice turn into quails",
+        "desc_en": "Ancient people saw fewer mice in the fields and more quails, so they thought mice had turned into little birds. Actually, mice go back into their holes when it gets warm, while quails come out to play."
+      },
+      {
+        "order": 3,
+        "name_zh": "虹始见（xiàn）",
+        "desc_zh": "雨水增多，雨过天晴之后，太阳一照，天空中常常会出现美丽的彩虹。",
+        "name_en": "Rainbows appear",
+        "desc_en": "With more rain showers, after the rain stops and the sun shines, beautiful rainbows often appear in the sky."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "扫墓祭祖",
+        "desc_zh": "清明节是祭拜祖先、缅怀逝去亲人的日子。人们会去墓地清扫、献花，表达对先人的思念。",
+        "name_en": "Honor ancestors",
+        "desc_en": "Qingming is a day to remember and honor family members who have passed away. People visit graves, clean them, and bring flowers to show love and respect."
+      },
+      {
+        "name_zh": "踏青郊游",
+        "desc_zh": "清明时节春光明媚，草木吐绿，一家人去郊外散步、放风筝，感受大自然的美好。",
+        "name_en": "Go on spring outings",
+        "desc_en": "The weather is perfect for walking in the countryside, flying kites, and enjoying the blooming world."
+      },
+      {
+        "name_zh": "吃青团",
+        "desc_zh": "江南一带的人会用艾草汁和糯米粉做成绿色的团子，里面包上豆沙或芝麻，软软糯糯，又香又甜。",
+        "name_en": "Eat green rice balls",
+        "desc_en": "In Jiangnan (the region south of the Yangtze River), people make green sticky rice dumplings with mugwort juice, filled with sweet red bean or sesame paste. They’re soft, chewy, and delicious."
+      }
+    ],
+    "closing": {
+      "zh": "清明，是二十四节气中唯一一个既是节气又是传统节日的日子。它一边教我们怀念过去，一边带我们拥抱春天。",
+      "en": "Clear and Bright is the only solar term that is also a traditional holiday. It reminds us to remember the past while embracing spring."
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "guyu",
+    "order": 6,
+    "name_zh": "谷雨",
+    "name_en": "Grain Rain",
+    "season": "spring",
+    "title": "谷雨 Grain Rain | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485344&idx=1&sn=ad3122a40f03d399a8dedccc5ad6abf5&scene=21",
+    "published": "2026-04-19",
+    "intro": {
+      "zh": "春季的最后一个节气——谷雨",
+      "en": "Grain Rain, the last solar term of spring"
+    },
+    "why_name": {
+      "zh": "谷雨的意思就是“雨生百谷”。谷雨时节雨水增多，田里的庄稼咕咚咕咚喝饱了水，长得又快又壮。古人说“清明断雪，谷雨断霜”，到了谷雨，天气彻底变暖，寒潮不会再来了。",
+      "en": "“Grain Rain” means “rain brings up the grains.” During this time, rain falls more often, and the crops in the fields drink up the water, growing strong and fast. As an old saying goes, “Winter jasmine ends the snow, and Grain Rain ends the frost.” By Grain Rain, the weather is fully warm and cold spells are gone."
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "萍始生",
+        "desc_zh": "谷雨之后，雨水越来越多，池塘和水面上开始长出了绿绿的浮萍，像是铺了一层绿色的地毯。",
+        "name_en": "Duckweed starts to grow",
+        "desc_en": "After Grain Rain, rain falls more and more, and green duckweed spreads across ponds and water surfaces like a green carpet."
+      },
+      {
+        "order": 2,
+        "name_zh": "鸣鸠（jiū）拂其羽",
+        "desc_zh": "布谷鸟抖动着羽毛，在枝头“布谷、布谷”地叫，好像在提醒人们：该播种啦！",
+        "name_en": "Cuckoos shake their feathers",
+        "desc_en": "Cuckoos ruffle their feathers and call “cuckoo, cuckoo” from the branches, as if reminding people: it’s time to plant seeds!"
+      },
+      {
+        "order": 3,
+        "name_zh": "戴胜降于桑",
+        "desc_zh": "戴胜鸟飞来飞去，落在桑树枝头。这时候，蚕宝宝也快要出生了，养蚕的人开始忙碌起来。",
+        "name_en": "Hoopoes land on mulberry trees",
+        "desc_en": "Hoopoes fly and land on mulberry branches. Around this time, silkworm eggs are about to hatch, and silk farmers start to get busy."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "喝谷雨茶",
+        "desc_zh": "在南方，人们有谷雨摘茶的习俗。谷雨这天采的春茶叫“谷雨茶”，喝起来清香可口。",
+        "name_en": "Drink Grain Rain tea",
+        "desc_en": "In southern China, people pick tea leaves on Grain Rain day. The spring tea picked this day is called “Grain Rain tea.” It smells fresh and tastes sweet."
+      },
+      {
+        "name_zh": "吃香椿",
+        "desc_zh": "北方有谷雨吃香椿的习俗。谷雨前后的香椿嫩嫩的、香香的，可以做香椿炒鸡蛋、炸香椿鱼。",
+        "name_en": "Eat Chinese toon",
+        "desc_en": "In the north, people eat Chinese toon (xiāng chūn) during Grain Rain. The leaves around this time are tender and fragrant. People make scrambled eggs with toon or fry crispy toon fish."
+      },
+      {
+        "name_zh": "赏牡丹",
+        "desc_zh": "谷雨时节也是牡丹花盛开的时候，牡丹花又叫“谷雨花”。这时候去公园看牡丹，正是最好的时节。",
+        "name_en": "Admire peonies",
+        "desc_en": "Grain Rain is also the best time to see peonies in full bloom. Peonies are called “Grain Rain flowers.” Now is the perfect time to visit the park and enjoy them."
+      }
+    ],
+    "closing": {
+      "zh": "谷雨，是春天的最后一个节气。雨水滋润大地，万物繁茂地生长。春天的生机，正灿烂地绽放着。",
+      "en": "Grain Rain is the last solar term of spring. Rain nourishes the earth, and all living things grow lush and strong. The energy of spring is blooming brightly."
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "lixia",
+    "order": 7,
+    "name_zh": "立夏",
+    "name_en": "Beginning of Summer",
+    "season": "summer",
+    "title": "立夏 Beginning of Summer | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485473&idx=1&sn=6d013aeb9db8291a2898919794b0424a&scene=21",
+    "published": "2026-05-04",
+    "intro": {
+      "zh": "夏季的第一个节气——立夏",
+      "en": "Beginning of Summer, the first solar term of summer."
+    },
+    "why_name": {
+      "zh": "“立”是“开始”的意思，“夏”在古时候是“大”的意思，表示万物在这个时候都长大了。从立夏这天起，春天结束，万物茂盛生长的夏天正式开始了，所以叫作“立夏”。",
+      "en": "\"Li\" means \"start,\" and \"Xia\" in ancient Chinese meant \"big,\" telling us that everything is growing big and tall. From this day on, spring comes to an end, and the season of lush, bursting growth officially begins. That's why it's called \"Beginning of Summer.\""
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "蝼（lóu）蝈（guō）鸣",
+        "desc_zh": "田间能听到蝼蝈（一种小虫）的叫声，它们好像在唱歌，告诉大家夏天来了。",
+        "name_en": "Mole crickets chirp",
+        "desc_en": "You can hear mole crickets singing in the fields, as if they are telling everyone that summer is here."
+      },
+      {
+        "order": 2,
+        "name_zh": "蚯（qiū）蚓（yǐn）出",
+        "desc_zh": "泥土里的蚯蚓感受到地表的温热，纷纷爬出来透透气，帮农民伯伯给大地松土。",
+        "name_en": "Earthworms come out",
+        "desc_en": "The earthworms underground feel the warmth and crawl out to breathe, helping farmers loosen the soil naturally."
+      },
+      {
+        "order": 3,
+        "name_zh": "王瓜生",
+        "desc_zh": "一种叫王瓜的藤蔓植物开始飞快地攀爬生长，结出绿绿的果实，充满了生命力。",
+        "name_en": "King melons grow",
+        "desc_en": "A vine plant called King Melon begins to climb fast and grow green fruits, full of life and energy."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "斗蛋",
+        "desc_zh": "小朋友们把煮熟的鸡蛋涂上漂亮的颜色，互相碰一碰，看谁的蛋壳最硬、坚持到最后，开心又有趣。",
+        "name_en": "Egg-fighting game",
+        "desc_en": "Children color boiled eggs and gently knock them together. The one whose egg doesn't crack at the end wins — it's a simple, joyful game."
+      },
+      {
+        "name_zh": "吃立夏饭",
+        "desc_zh": "人们用红豆、黄豆、黑豆等五色豆子和米饭一起煮成“五色饭”，祈求平安健康，五谷丰登。",
+        "name_en": "Eat Beginning of Summer rice",
+        "desc_en": "People cook rice with five colorful beans, such as red beans, soybeans, and black beans, and pray for health, safety, and a good harvest for the year."
+      },
+      {
+        "name_zh": "立夏称人",
+        "desc_zh": "从前，人们会在立夏这天用大秤称一称体重，希望整个夏天都身体健康，不会因为天热而掉肉消瘦。",
+        "name_en": "Weighing people",
+        "desc_en": "Long ago, people would weigh themselves on this day, wishing for good health and strength throughout the hot summer, without losing too much weight."
+      }
+    ],
+    "closing": {
+      "zh": "立夏，是植物长大的时节。它标志着春天结束，夏天开始。万物轰轰烈烈的竞相生长，毫无保留的展示着勃勃生机。",
+      "en": "Beginning of Summer is the season when plants grow big and tall. It marks the end of spring and the beginning of summer. Everything bursts into life, growing wildly and freely, showing its vibrant energy without holding back."
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "xiaoman",
+    "order": 8,
+    "name_zh": "小满",
+    "name_en": "Grain Buds",
+    "season": "summer",
+    "title": "小满 Grain Buds | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485661&idx=1&sn=a6602cdf494b2fd6c581a09d583749db&scene=21",
+    "published": "2026-05-22",
+    "intro": {
+      "zh": "夏季的第二个节气——小满。",
+      "en": "Grain Buds, the second solar term of summer."
+    },
+    "why_name": {
+      "zh": "“满”有“饱满”和“雨水满”两层意思。在北方，小满时节麦子开始灌浆，籽粒渐渐饱满，但还没有完全成熟，所以叫“小满”。在南方，“满”指雨水充沛，江河渐渐涨满。\n\n为什么有小满没有大满？古人觉得“满招损，谦受益”，事情太圆满了就会往不好的方向转变，“小满”将满未满，才是最舒服的状态。",
+      "en": "The Chinese name of Grain Buds is \"Xiaoman,\" meaning \"a little full.\" It describes the moment when wheat and other grains are beginning to swell with milky sap but are not yet fully ripe.\n\nWhy \"a little full\" instead of \"Great Fullness\"? Ancient Chinese believed that \"extreme fullness brings loss.\" The state of being just full enough is seen as the most comfortable and hopeful balance."
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "苦菜秀",
+        "desc_zh": "苦菜在田里长得枝叶茂盛。这时候天气渐热，多吃苦菜可以清热去火。",
+        "name_en": "Sowthistles flourish",
+        "desc_en": "Sowthistles grow lush and leafy in the fields. As the weather turns hot, eating these slightly bitter greens helps cool the body."
+      },
+      {
+        "order": 2,
+        "name_zh": "靡（mí）草死",
+        "desc_zh": "一些喜欢阴凉、枝条细软的小草，经不住夏天越来越强的阳光，慢慢枯萎了。",
+        "name_en": "Tender grasses wither",
+        "desc_en": "Some shade-loving, soft-stemmed grasses cannot withstand the growing strength of the summer sun and begin to fade."
+      },
+      {
+        "order": 3,
+        "name_zh": "麦秋至",
+        "desc_zh": "小满最后几天，麦子渐渐成熟，虽然是夏天，但对麦子来说却是收获的“秋天”。",
+        "name_en": "Wheat harvest arrives",
+        "desc_en": "In the final days of Grain Buds, the wheat begins to ripen. Though it's still summer, for the wheat it is already \"autumn\" — harvest time."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "食苦菜",
+        "desc_zh": "小满前后是吃苦菜的好时节，新鲜苦菜焯水后拌着吃，既清爽也有益健康，是古人“顺应天时”的饮食智慧。",
+        "name_en": "Eat sowthistles",
+        "desc_en": "Grain Buds is the perfect time to eat fresh sowthistles. Quickly blanched and tossed with a simple dressing, they are a refreshing, healthy treat — a taste of nature's summer wisdom."
+      },
+      {
+        "name_zh": "祭蚕神",
+        "desc_zh": "江浙一带的蚕农会在小满时祭祀蚕神，因为这时候蚕宝宝刚好结茧，大家祈求蚕丝丰收，生活富足美满。",
+        "name_en": "Worship the silkworm god",
+        "desc_en": "In Jiangsu and Zhejiang, silkworm farmers hold ceremonies to honor the silkworm god around this time, when silkworms spin their cocoons. They pray for a bountiful silk harvest and a prosperous life."
+      },
+      {
+        "name_zh": "抢水",
+        "desc_zh": "旧时南方用水车灌溉，小满时节人们会“抢水”，踩动水车把河水引到田里，确保稻田喝饱水，为秋天的好收成打好基础。",
+        "name_en": "Water race",
+        "desc_en": "In the old days, southern farmers used waterwheels to irrigate their fields. During Grain Buds, people would \"race for water,\" pedaling waterwheels to channel river water into the rice paddies, making sure the thirsty fields had enough water for a good autumn harvest."
+      }
+    ],
+    "closing": {
+      "zh": "小满，是夏天的第二个乐章。将满未满，是最有希望的状态：一切都在向上生长。",
+      "en": "Grain Buds is the second chapter of summer. Being almost full but not quite is the most hopeful state of all: everything is growing upward."
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "mangzhong",
+    "order": 9,
+    "name_zh": "芒种",
+    "name_en": "Grain in Ear",
+    "season": "summer",
+    "title": "芒种 Grain in Ear | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485762&idx=1&sn=bc5211acd9257ba8f0861828f08cd4dc&scene=21",
+    "published": "2026-06-07",
+    "intro": {
+      "zh": "夏季的第三个节气——芒种",
+      "en": "Grain in Ear, the third solar term of summer."
+    },
+    "why_name": {
+      "zh": "“芒”指一些有尖尖小刺的庄稼，比如麦子、水稻。“种”是播种的意思。这个时候，长着“芒”的麦子要赶快收割，有“芒”的稻子要赶快播种，所以叫“芒种”。",
+      "en": "“Grain” means crops with tiny prickly tips, like wheat and rice. “Ear” means the head of the grain. At this time, the wheat must be harvested quickly, and the rice must be planted quickly. That’s why it’s called “Grain in Ear.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "螳螂（táng láng）生",
+        "desc_zh": "螳螂卵在小麦成熟的季节孵化了，一只只小螳螂爬了出来。",
+        "name_en": "Praying mantises hatch",
+        "desc_en": "Mantis eggs hatch when the wheat ripens, and little mantises crawl out."
+      },
+      {
+        "order": 2,
+        "name_zh": "鵙（jú）始鸣",
+        "desc_zh": "一种叫伯劳鸟的小鸟开始在枝头欢快地鸣叫。",
+        "name_en": "The shrike starts to sing",
+        "desc_en": "A small bird called the shrike begins to sing cheerfully in the branches."
+      },
+      {
+        "order": 3,
+        "name_zh": "反舌无声",
+        "desc_zh": "反舌鸟叫声婉转，但这个时节它却安静下来，不再唱歌。",
+        "name_en": "The mockingbird falls silent",
+        "desc_en": "The mockingbird has a beautiful voice, but at this time it stops singing."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "抢收抢种",
+        "desc_zh": "芒种是农民最忙的时候。一边要抢收成熟的麦子，一边要赶紧种下晚稻、玉米等秋收作物。",
+        "name_en": "Harvest and plant quickly",
+        "desc_en": "Farmers are busiest during Grain in Ear. They harvest ripe wheat and quickly plant late rice, corn, and other autumn crops."
+      },
+      {
+        "name_zh": "送花神",
+        "desc_zh": "古人相信花神在春天掌管百花。到了芒种，百花开始凋谢，人们会举行仪式送别花神，感谢她带来的一春美景。",
+        "name_en": "Say farewell to the Flower Goddess",
+        "desc_en": "Ancient people believed the Flower Goddess ruled over spring flowers. When flowers begin to fade during Grain in Ear, they held a ceremony to thank her and say goodbye."
+      },
+      {
+        "name_zh": "煮梅子酒",
+        "desc_zh": "南方有芒种煮青梅的习俗。新鲜的青梅用糖或酒腌泡，做成酸甜的梅子汤或梅子酒，清爽解暑。",
+        "name_en": "Boil green plums",
+        "desc_en": "In southern China, people boil fresh green plums with sugar or wine to make sweet-and-sour plum juice or plum wine. It’s refreshing and cools the summer heat."
+      }
+    ],
+    "closing": {
+      "zh": "芒种，是虽然忙碌但充满意义的时节：丰收的是喜悦，播种的是希望",
+      "en": "Grain in Ear is a busy but meaningful season: we harvest joy, and we plant hope."
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "xiazhi",
+    "order": 10,
+    "name_zh": "夏至",
+    "name_en": "Summer Solstice",
+    "season": "summer",
+    "title": "夏至 Summer Solstice | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485815&idx=1&sn=48adaa3503391227ad9d999bbcacb3ff&scene=21",
+    "published": "2026-06-22",
+    "intro": {
+      "zh": "夏季的第四个节气——夏至。",
+      "en": "The fourth solar term of summer — Summer Solstice."
+    },
+    "why_name": {
+      "zh": "“夏至”的“至”，是“极致”的意思。这一天，北半球的白天最长，正午的影子也最短。所以古人说：“日长之至，日影短至，故曰夏至。”",
+      "en": "The character “至” (zhì) means “extreme” or “ultimate.” On this day, the Northern Hemisphere experiences the longest daylight and the shortest shadow at noon. That’s why ancient people said: “The day is longest, the shadow is shortest — therefore it’s called Summer Solstice.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "鹿角解（jiě）",
+        "desc_zh": "鹿角开始脱落。古人认为夏至阳气开始减弱，鹿角属阳，所以开始脱落。",
+        "name_en": "Deer shed their antlers",
+        "desc_en": "Deer antlers begin to fall off. Ancient people believed that the yang (warm, active) energy starts to weaken after Summer Solstice, and since deer antlers belong to yang, they start to shed."
+      },
+      {
+        "order": 2,
+        "name_zh": "蝉（chán）始鸣",
+        "desc_zh": "天气越来越热，树上的蝉，开始一声一声地鸣叫起来。",
+        "name_en": "Cicadas begin to sing",
+        "desc_en": "As the weather grows hotter, cicadas in the trees start to chirp, one after another, filling the air with their summer song."
+      },
+      {
+        "order": 3,
+        "name_zh": "半夏生",
+        "desc_zh": "半夏是一种喜欢阴凉的药草，在夏天到一半时开始生长。",
+        "name_en": "Ban Xia starts to grow",
+        "desc_en": "Ban Xia is a medicinal herb that prefers cool, shady places. It begins to grow right in the middle of summer — which is exactly why it’s named “Ban Xia” (meaning “half-summer”)."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "吃夏至面",
+        "desc_zh": "民间有“冬至饺子夏至面”的说法。新麦收获后做成面条，庆祝丰收。",
+        "name_en": "Eat Summer Solstice noodles",
+        "desc_en": "There is a folk saying: “Eat dumplings on Winter Solstice and noodles on Summer Solstice.” People make noodles from freshly harvested wheat to celebrate the grain harvest."
+      },
+      {
+        "name_zh": "互赠折扇",
+        "desc_zh": "天气炎热，古人会互相赠送折扇，扇风纳凉。",
+        "name_en": "Give folding fans as gifts",
+        "desc_en": "Since it’s hot, people in ancient times would give each other folding fans to help cool down and show care."
+      }
+    ],
+    "closing": {
+      "zh": "夏至，是阳光最慷慨的时节。白昼最长，万物最盛，生命在热烈的阳光下尽情绽放。你听到蝉鸣的声音了吗？",
+      "en": "Summer Solstice is the most generous season of sunlight. The day is longest, all living things are at their fullest, and life blooms brightly under the warm sun. Can you hear the cicadas singing?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "xiaoshu",
+    "order": 11,
+    "name_zh": "小暑",
+    "name_en": "Minor Heat",
+    "season": "summer",
+    "title": "小暑 Minor Heat | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485874&idx=1&sn=3677df78eb0931da99ed4ca7518b277f&scene=21",
+    "published": "2026-07-07",
+    "intro": {
+      "zh": "夏季的第五个节气——小暑。",
+      "en": "The fifth solar term of summer — Minor Heat."
+    },
+    "why_name": {
+      "zh": "“暑”就是“热”的意思。小暑，就是“小热”。天气开始变得很热很热，但还没有到最热的时候。古人说：“月初为小，月中为大。”小暑过后还有大暑，那才是一年中最热的日子呢！",
+      "en": "\"Shǔ\" means \"heat.\" Minor Heat means \"a little heat.\" The weather is getting very, very warm, but it's not yet the hottest time. The ancients said: \"The beginning of the month is minor, the middle is major.\" After Minor Heat comes Major Heat, which is the hottest time of the year!"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "温风至",
+        "desc_zh": "小暑一到，就没有凉凉的风了，每一阵风都带着热浪。",
+        "name_en": "Warm wind arrives",
+        "desc_en": "After Minor Heat begins, there is no more cool breeze. Every wind brings waves of heat."
+      },
+      {
+        "order": 2,
+        "name_zh": "蟋蟀（xī shuài）居宇",
+        "desc_zh": "天气太热了，蟋蟀躲在阴凉的屋檐下避暑。",
+        "name_en": "Crickets stay under the eaves",
+        "desc_en": "It's so hot that crickets hide in the cool shade under the eaves."
+      },
+      {
+        "order": 3,
+        "name_zh": "鹰始鸷（zhì）",
+        "desc_zh": "年幼的鹰长大了，开始学习飞翔和捕猎。",
+        "name_en": "Young eagles learn to fly",
+        "desc_en": "Young eagles have grown up and begin to learn flying and hunting."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "尝新米",
+        "desc_zh": "南方很多地方有小暑“食新”的习俗，把新收割的稻谷碾成米，做成香喷喷的米饭。",
+        "name_en": "Taste the new rice",
+        "desc_en": "In many parts of southern China, people have the custom of \"eating new grain.\" They grind freshly harvested rice and cook it into fragrant rice."
+      },
+      {
+        "name_zh": "吃藕",
+        "desc_zh": "小暑时节莲藕脆嫩，吃起来清爽开胃。",
+        "name_en": "Eat lotus root",
+        "desc_en": "Lotus roots are tender and crisp during Minor Heat, making them a refreshing appetizer."
+      },
+      {
+        "name_zh": "晒伏防潮",
+        "desc_zh": "人们会把衣柜里的衣服、被子、书画都搬出来晒太阳，去掉潮气，防止虫蛀。",
+        "name_en": "Sun-dry belongings",
+        "desc_en": "People take clothes, quilts, and books out into the sun to remove dampness and keep away bugs."
+      }
+    ],
+    "closing": {
+      "zh": "小暑，是夏天最热烈的前奏。太阳慷慨的撒下光芒，风都是热热的。你会和小蟋蟀一起在屋檐下乘凉吗？",
+      "en": "Minor Heat is the warm prelude to summer's peak. The sun generously pours down its light, and even the wind feels warm. Will you rest in the shade under the eaves with the little crickets?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "dashu",
+    "order": 12,
+    "name_zh": "大暑",
+    "name_en": "Great Heat",
+    "season": "summer",
+    "title": "大暑 Great Heat | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485912&idx=1&sn=86aa0c101291d65a6cded3a590f6b250&scene=21",
+    "published": "2026-07-23",
+    "intro": {
+      "zh": "夏季的最后一个节气——大暑",
+      "en": "Great Heat, the last solar term of summer."
+    },
+    "why_name": {
+      "zh": "“暑”就是“热”的意思。小暑的时候，天气已经很热了，而大暑比小暑还要热，是一年中最热的时候。所以，人们把它叫作“大暑”。",
+      "en": "“Shu” means “heat.” During Minor Heat, it’s already very hot. But Great Heat is even hotter – it’s the hottest time of the whole year. That’s why people call it “Great Heat.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "腐草为萤（yíng）",
+        "desc_zh": "枯草堆里会有萤火虫飞出来。古人觉得，它们是腐草变成的。其实，是萤火虫把卵产在枯草上，这时候孵化出来了，在夜晚闪闪发光。",
+        "name_en": "Fireflies rise from grass",
+        "desc_en": "Fireflies fly out from piles of rotting grass. Ancient people thought the grass itself turned into fireflies. In fact, fireflies lay their eggs on dead grass, and the eggs hatch around this time, glowing in the dark."
+      },
+      {
+        "order": 2,
+        "name_zh": "土润溽（rù）暑",
+        "desc_zh": "这个时候，天气又闷又热，像一个大蒸笼，土地也被晒得湿湿热热的，踩上去都感觉有热气往上冒。",
+        "name_en": "Earth becomes damp and steamy",
+        "desc_en": "The weather feels muggy and hot, like a giant steamer. The soil gets warm and wet, and you can almost feel heat rising from the ground when you step on it."
+      },
+      {
+        "order": 3,
+        "name_zh": "大雨时行",
+        "desc_zh": "因为热气太多，常常会突然下起大雷雨。这大雨虽然来去匆匆，但能给大地降降温，暑热也会暂时消退一些。",
+        "name_en": "Heavy rains fall suddenly",
+        "desc_en": "With so much heat building up, sudden thunderstorms often pour down. They come and go quickly, but they briefly cool the earth and ease the heat."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "晒伏姜",
+        "desc_zh": "在山西、河南等地，人们会把生姜和红糖放在太阳下暴晒，做成“伏姜”。天热时泡一杯喝，可以帮助身体驱散寒气。",
+        "name_en": "Make Fu Ginger",
+        "desc_en": "In Shanxi and Henan, people dry ginger and brown sugar under the blazing sun to make “Fu Ginger.” On hot days, they brew it into tea to warm the body from inside."
+      },
+      {
+        "name_zh": "吃仙草",
+        "desc_zh": "在广东地区，人们爱吃一种像黑色果冻一样的甜品，叫“烧仙草”。它由一种叫“仙草”的植物做成，吃起来冰冰凉凉，非常解暑。",
+        "name_en": "Eat grass jelly",
+        "desc_en": "In Guangdong, people enjoy a sweet, jelly-like dessert called “Shao Xian Cao” (grass jelly). Made from a special plant, it’s cool and refreshing – perfect for beating the summer heat."
+      },
+      {
+        "name_zh": "喝暑羊",
+        "desc_zh": "在山东一些地方，有大暑“喝暑羊”的习俗，也就是喝羊肉汤。人们相信在天气最热的时候喝一碗热汤，可以排出体内的湿气，让身体更健康。",
+        "name_en": "Drink mutton soup",
+        "desc_en": "In parts of Shandong, there’s a tradition of drinking hot mutton soup during Great Heat. People believe a warm bowl of soup helps the body sweat out dampness and stay healthy."
+      }
+    ],
+    "closing": {
+      "zh": "大暑，是夏天最热烈奔放的篇章。你们那里，夜晚有发光的萤火虫吗？",
+      "en": "Great Heat is summer’s most vibrant chapter. Do you see glowing fireflies in the grass at night, where you live?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "liqiu",
+    "order": 13,
+    "name_zh": "立秋",
+    "name_en": "Beginning of Autumn",
+    "season": "autumn",
+    "title": "立秋 Beginning of Autumn | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485966&idx=1&sn=9351880cabc3f2c9a9e14bc60108641a&scene=21",
+    "published": "2026-08-06",
+    "intro": {
+      "zh": "秋季的第一个节气——立秋。",
+      "en": "Beginning of Autumn, the first solar term of autumn."
+    },
+    "why_name": {
+      "zh": "“立”是“开始”的意思。从这一天起，夏天慢慢退场，秋天正式来到。天气开始变得凉爽了，所以叫作“立秋”。",
+      "en": "“Li” means “start” or “beginning.” From this day on, summer slowly steps back and autumn officially arrives. The weather starts to turn cool, so it’s called “Beginning of Autumn.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "凉风至",
+        "desc_zh": "炎热的夏风渐渐变成凉爽的秋风，吹在脸上，让人感觉很舒服。",
+        "name_en": "Cool wind arrives",
+        "desc_en": "The hot summer wind turns into a cool autumn breeze. It feels pleasant against your face."
+      },
+      {
+        "order": 2,
+        "name_zh": "白露降",
+        "desc_zh": "夜晚让草叶变得凉爽。清晨，空气中的水蒸气会在草叶上凝结成亮晶晶的露珠。",
+        "name_en": "White dew appears",
+        "desc_en": "The night cools the grass and leaves. In the early morning, water vapor in the air turns into shiny dewdrops on the grass."
+      },
+      {
+        "order": 3,
+        "name_zh": "寒蝉鸣",
+        "desc_zh": "树上的蝉儿感觉到秋天来了，叫声变得轻柔了一些，好像在说：“夏天要结束啦。”",
+        "name_en": "Cold cicadas sing",
+        "desc_en": "The cicadas in the trees feel that autumn is coming. Their chirping becomes softer, as if they are saying, “Summer is about to end.”"
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "贴秋膘",
+        "desc_zh": "夏天天热，人们吃得少、瘦了一些。立秋这天，大家会做些好吃的，比如炖肉、烧鱼，给身体补一补，这叫“贴秋膘”。",
+        "name_en": "Tie Qiu Biao (fattening up in autumn)",
+        "desc_en": "In summer, people eat less due to the heat and may lose some weight. On Beginning of Autumn, people cook delicious food like stewed meat or braised fish to nourish their bodies. This is called “Tie Qiu Biao.”"
+      },
+      {
+        "name_zh": "啃秋",
+        "desc_zh": "很多地方有立秋吃西瓜的习俗，叫作“啃秋”。大口吃西瓜，寓意啃掉夏天的暑气，清清爽爽迎接秋天。",
+        "name_en": "Ken Qiu (biting autumn)",
+        "desc_en": "In many places, there is a custom of eating watermelon on Beginning of Autumn, called “Ken Qiu.” Taking big bites of watermelon symbolizes biting away the summer heat and welcoming autumn with freshness."
+      },
+      {
+        "name_zh": "晒秋",
+        "desc_zh": "在山区的农村，人们会把红辣椒、黄玉米、绿豆子晒在屋外，五颜六色的，非常好看。",
+        "name_en": "Drying crops in the sun",
+        "desc_en": "In rural mountain areas, people dry red peppers, yellow corn, and green beans outside their houses. The colorful scene is very beautiful."
+      }
+    ],
+    "closing": {
+      "zh": "立秋，是夏天的告别，也是秋天的序曲。风变凉了，蝉的叫声也安静了一些。一起来吃甜甜的西瓜，迎接秋天吧！",
+      "en": "Beginning of Autumn is summer’s farewell and autumn’s prelude. The wind turns cooler, and the cicadas’ song grows quieter. Let’s enjoy sweet watermelon together and welcome autumn!"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "chushu",
+    "order": 14,
+    "name_zh": "处暑",
+    "name_en": "End of Heat",
+    "season": "autumn",
+    "title": "处暑 End of Heat | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247486039&idx=1&sn=f5d960b585fb6f11d16988c055745258&scene=21",
+    "published": "2026-08-24",
+    "intro": {
+      "zh": "秋季的第二个节气——处暑。",
+      "en": "End of Heat, the second solar term of autumn."
+    },
+    "why_name": {
+      "zh": "“处”是“停止”的意思。“处暑”就是说：炎热的天气到这里就要停下来了。从这天开始，天气就真的凉爽起来了。",
+      "en": "“Chu” means “to stop” or “to end”. “End of Heat” means that the hot weather stops here. From this day on, the weather really turns cool."
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "鹰乃祭鸟",
+        "desc_zh": "老鹰开始抓很多的鸟，抓住后把它们排成一排，好像在举行祭祀仪式。",
+        "name_en": "Eagles offer birds",
+        "desc_en": "Eagles start to catch many birds and line them up as if they are holding a ceremony."
+      },
+      {
+        "order": 2,
+        "name_zh": "天地始肃",
+        "desc_zh": "天气渐渐变凉，地上的植物慢慢变黄、凋落，空气变得安静又凉爽，有了秋天的味道。",
+        "name_en": "Heaven and earth turn solemn",
+        "desc_en": "The weather gets cooler, plants turn yellow and wither, the air becomes quiet and cool, with the feel of autumn."
+      },
+      {
+        "order": 3,
+        "name_zh": "禾乃登",
+        "desc_zh": "“禾”是稻子、高粱这些粮食作物，“登”就是成熟。田野里的庄稼慢慢都熟了，丰收的季节到来啦。",
+        "name_en": "Crops ripen",
+        "desc_en": "“He” means grains like rice and sorghum, “Deng” means to ripen. The crops in the fields gradually ripen. The harvest season is coming!"
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "吃鸭子",
+        "desc_zh": "民间有“处暑送鸭，无病各家”的说法。这时候的鸭子很肥美，怎么做都好吃，而且对身体也好。",
+        "name_en": "Eat duck",
+        "desc_en": "Ducks are plump and delicious at this time, and they are good for your health. It’s a tradition to share duck dishes with neighbors on End of Heat, wishing everyone freedom from illness."
+      },
+      {
+        "name_zh": "放河灯",
+        "desc_zh": "处暑前后，人们会把荷花灯放在水面上，让它顺着水漂走，代表对美好生活的祝愿。",
+        "name_en": "Release river lanterns",
+        "desc_en": "Around End of Heat, people place lotus lanterns on the water and let them float away, as a way to send good wishes for a better life."
+      },
+      {
+        "name_zh": "开渔节",
+        "desc_zh": "对海边的渔民来说，处暑是出海捕鱼的好时候。休渔期结束了，渔民们开始出海捕鱼。",
+        "name_en": "Celebrate the Fishing Festival",
+        "desc_en": "For coastal fishermen, End of Heat is a good time to go fishing. The fishing ban is over, and they set out to sea."
+      }
+    ],
+    "closing": {
+      "zh": "处暑，意味着炎热的天气结束了。你们那里的树叶，开始飘落了吗？",
+      "en": "End of Heat means the hot days are over. Have the leaves started to fall where you live?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "bailu",
+    "order": 15,
+    "name_zh": "白露",
+    "name_en": "White Dew",
+    "season": "autumn",
+    "title": "白露 White Dew | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247486072&idx=1&sn=9d1901cf8b87e65f1b5c3822920503a3&scene=21",
+    "published": "2026-09-07",
+    "intro": {
+      "zh": "秋季的第三个节气——白露。",
+      "en": "White Dew – the third solar term of autumn."
+    },
+    "why_name": {
+      "zh": "白露时节，天气渐渐转凉，清晨的草地上、树叶上，会出现一颗颗晶莹的露珠。古人认为秋天在五行（金木水火土）中属“金”，而“金”对应的颜色是白色，所以“白露”就是“秋天的露水”。",
+      "en": "Around White Dew, the weather slowly turns cooler. In the early morning, you can see sparkling dewdrops on the grass and leaves. The ancient Chinese believed that autumn belongs to the “Metal” element in the Five Elements (Metal, Wood, Water, Fire, Earth). And the color corresponds to Metal is white. So “White Dew” simply means “autumn’s dewdrops.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "鸿雁来",
+        "desc_zh": "天气凉了，大雁们从北方飞到南方去过冬。",
+        "name_en": "Wild geese arrive",
+        "desc_en": "The weather cools down, and wild geese fly from the north to the south to spend the winter there."
+      },
+      {
+        "order": 2,
+        "name_zh": "玄鸟归",
+        "desc_zh": "玄鸟就是小燕子，春天从南方飞到北方的小燕子，现在也要飞回南方了。",
+        "name_en": "Swallows return",
+        "desc_en": "Swallows are little birds that came north in spring. Now they fly back to the south as well."
+      },
+      {
+        "order": 3,
+        "name_zh": "群鸟养羞",
+        "desc_zh": "“羞”在这里是“馐”，也就是“美食”的意思。小鸟储存果实和种子，为寒冷的冬天准备粮食。",
+        "name_en": "Birds store food",
+        "desc_en": "Here, “xiu” means “delicious food.” Small birds begin to collect nuts and seeds to prepare for the cold winter."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "收露水",
+        "desc_zh": "古时候的人认为露水是天地精华，他们会在清晨收集露水，用来泡茶或煮药。",
+        "name_en": "Collect dew",
+        "desc_en": "In the old days, people believed that dew was the pure essence of nature. They would collect it early in the morning to make tea or medicine."
+      },
+      {
+        "name_zh": "喝白露茶",
+        "desc_zh": "白露时节的茶叶不像春天和夏天时那么苦涩，味道更甘醇，特别好喝。",
+        "name_en": "Drink White Dew tea",
+        "desc_en": "Tea leaves picked during White Dew are not as bitter as those from spring or summer. They have a smooth, mellow flavor that is especially tasty."
+      },
+      {
+        "name_zh": "吃龙眼",
+        "desc_zh": "在福建等地，人们有白露吃龙眼的习俗，认为可以滋补身体。",
+        "name_en": "Eat longan",
+        "desc_en": "In places like Fujian, people have the custom of eating longan fruit during White Dew. They believe it helps nourish the body."
+      },
+      {
+        "name_zh": "注意保暖",
+        "desc_zh": "白露过后，夜晚和清晨变凉了，人们常说“白露身不露”，意思是不要再光着胳膊和腿，要开始注意保暖了。",
+        "name_en": "Keep warm",
+        "desc_en": "After White Dew, nights and mornings get cooler. There’s a saying: “When White Dew comes, don’t show your skin.” It means you should start wearing long sleeves and pants and protect yourself from the chill."
+      }
+    ],
+    "closing": {
+      "zh": "白露，天气凉了，果实熟了，小动物们开始准备过冬了。清晨的时候看一看，你能在叶子上发现晶莹的露珠吗？",
+      "en": "White Dew is here. The weather turns cool, fruits ripen, and animals begin getting ready for winter. Take a look outside in the morning – can you find sparkling dewdrops on the leaves?"
+    },
+    "appendix": {
+      "title_zh": "附录：五行对应的季节和颜色",
+      "title_en": "Appendix: The Five Elements and their seasons and colors",
+      "items_zh": [
+        "古人把世界上的万事万物分成五大类：“金、木、水、火、土”。",
+        "木对应春天，颜色是青色（绿色）。",
+        "火对应夏天，颜色是红色。",
+        "土对应长夏（夏秋之间），颜色是黄色。",
+        "金对应秋天，颜色是白色。",
+        "水对应冬天，颜色是黑色（深色）。"
+      ],
+      "items_en": [
+        "The ancient Chinese grouped everything in the world into five categories called the Five Elements: Wood, Fire, Earth, Metal, and Water.",
+        "Wood corresponds to spring, and its color is green.",
+        "Fire corresponds to summer, and its color is red.",
+        "Earth corresponds to late summer (between summer and autumn), and its color is yellow.",
+        "Metal corresponds to autumn, and its color is white.",
+        "Water corresponds to winter, and its color is black (dark)."
+      ]
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "qiufen",
+    "order": 16,
+    "name_zh": "秋分",
+    "name_en": "Autumn Equinox",
+    "season": "autumn",
+    "title": "秋分 Autumn Equinox | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247486079&idx=1&sn=248a7413d9d4ae89c04b7828e1b11d27&scene=21",
+    "published": "2026-09-23",
+    "intro": {
+      "zh": "秋季的第四个节气——秋分。",
+      "en": "Autumn Equinox, the fourth solar term of autumn."
+    },
+    "why_name": {
+      "zh": "“分”是“平分”的意思。这一天，白天和黑夜一样长，各十二个小时。从这天起，白天慢慢变短，夜晚慢慢变长，秋天也正好过去了一半，所以叫作“秋分”。",
+      "en": "“Fen” means “to divide equally.” On this day, daytime and nighttime are the same length — twelve hours each. From this day on, the days slowly get shorter and the nights slowly get longer. Autumn is also exactly halfway through. That’s why it’s called “Autumn Equinox.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "雷始收声",
+        "desc_zh": "秋分之后，雷声渐渐少了，天空变得安静下来。",
+        "name_en": "Thunder begins to fade",
+        "desc_en": "After Autumn Equinox, there is less and less thunder. The sky becomes quiet."
+      },
+      {
+        "order": 2,
+        "name_zh": "蛰（zhé）虫坯（pī）户",
+        "desc_zh": "天气变凉，小虫子开始用泥土把自己的洞口封起来，准备躲进温暖的家里，度过即将到来的冬天。",
+        "name_en": "Insects seal their holes",
+        "desc_en": "The weather turns cool. Little insects begin to use mud to close up their holes. They get ready to stay in their warm homes for the coming winter."
+      },
+      {
+        "order": 3,
+        "name_zh": "水始涸（hé）",
+        "desc_zh": "雨水变少了，小河和池塘里的水慢慢变浅，有些地方露出了干干的泥底。",
+        "name_en": "Water starts to dry up",
+        "desc_en": "There is less rain. The water in small rivers and ponds slowly becomes shallow. In some places, the dry mud at the bottom can be seen."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "竖鸡蛋",
+        "desc_zh": "秋分这天，白天夜晚一样长，古人认为鸡蛋在这天更容易竖起来。大家把鸡蛋轻轻立在桌子上，看谁能成功。还记得另一个竖鸡蛋的节气吗？是春分，也是白天黑夜一样长的一天。",
+        "name_en": "Stand eggs upright",
+        "desc_en": "On Autumn Equinox, day and night are the same length. Ancient people believed eggs were easier to stand up on this day. People gently stand eggs on a table and see who can do it. Do you remember another solar term for standing eggs? It’s Spring Equinox, also a day when day and night are the same length."
+      },
+      {
+        "name_zh": "放风筝",
+        "desc_zh": "秋分时节，风不大不小，天气不冷不热，正是放风筝的好时候。",
+        "name_en": "Fly kites",
+        "desc_en": "During Autumn Equinox, the wind is not too strong and not too weak. The weather is not too hot and not too cold. It’s a great time to fly kites."
+      },
+      {
+        "name_zh": "粘雀子嘴",
+        "desc_zh": "在一些地方，人们会煮一些没有馅的小汤圆，用竹签串起来，插在田边。这叫“粘雀子嘴”，意思是希望粘住麻雀的嘴，让它们不要来吃庄稼。",
+        "name_en": "Stick the sparrows’ beaks",
+        "desc_en": "In some places, people cook small plain sticky rice balls (Tangyuan). They put them on bamboo sticks and place them at the edge of the fields. This is called “sticking the sparrows’ beaks.” It means they hope to stick the sparrows’ beaks so they won’t eat the crops."
+      }
+    ],
+    "closing": {
+      "zh": "秋分，是白天和黑夜一样长的一天。如果有机会，就去和朋友们一起竖鸡蛋、放风筝，享受美好的秋天吧！",
+      "en": "Autumn Equinox is a day when day and night are the same length. If you have a chance, go stand eggs and fly kites with your friends, and enjoy the beautiful autumn!"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "hanlu",
+    "order": 17,
+    "name_zh": "寒露",
+    "name_en": "Cold Dew",
+    "season": "autumn",
+    "title": "寒露 Cold Dew | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247486094&idx=1&sn=7a249b0a58319aefc1aa22c9772d9fab&scene=21",
+    "published": "2026-10-08",
+    "intro": {
+      "zh": "秋季的第五个节气——寒露。",
+      "en": "Cold Dew, the fifth solar term of autumn."
+    },
+    "why_name": {
+      "zh": "到了寒露，天气比“白露”更冷了。夜晚，草叶上的露水越来越多，摸上去凉凉的，快要变成霜了。古人看到这晶莹又寒凉的露珠，就给它取名叫“寒露”。",
+      "en": "During Cold Dew, the weather turns colder than in \"White Dew.\" At night, more and more dew forms on the grass. It feels cool to the touch — almost like frost. When people in ancient times saw these clear, cold dew drops, they named this time \"Cold Dew.\""
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "鸿雁来宾",
+        "desc_zh": "最后一批大雁排成“人”字或“一”字，从北方飞到南方来过冬，就像来做客的客人一样。",
+        "name_en": "Wild geese arrive as guests",
+        "desc_en": "The last group of wild geese lines up in a \"V\" or a straight line, flying from the north to the south for winter, just like guests coming to visit."
+      },
+      {
+        "order": 2,
+        "name_zh": "雀入大水为蛤（gé）",
+        "desc_zh": "天气越来越冷，小鸟渐渐少了。古人看到海边出现很多蛤蜊，壳上的花纹和小鸟有点像，就以为是鸟儿钻进海里变成了蛤蜊。",
+        "name_en": "Sparrows enter the sea and become clams",
+        "desc_en": "As it gets colder, fewer little birds are seen. People in ancient times saw many clams appear on the beach. The shells looked a bit like little birds, so they believed the birds had gone into the sea and turned into clams."
+      },
+      {
+        "order": 3,
+        "name_zh": "菊有黄华",
+        "desc_zh": "这里“华”就是“花”。金黄色的菊花迎着凉风盛开，告诉大家，现在已经是深秋了。",
+        "name_en": "Chrysanthemums bloom yellow",
+        "desc_en": "\"Hua\" means \"flower.\" Golden chrysanthemums bloom in the cool wind, telling everyone that late autumn has arrived."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "赏菊、饮菊花酒",
+        "desc_zh": "寒露前后正是菊花盛开的时候。人们会去赏菊花，还会泡一杯菊花茶或菊花酒，清香又暖身。",
+        "name_en": "Enjoy chrysanthemums and drink chrysanthemum wine",
+        "desc_en": "Chrysanthemums are in full bloom around Cold Dew. People go to see them and enjoy a warm cup of chrysanthemum tea or wine. It smells fresh and warms the body."
+      },
+      {
+        "name_zh": "登高望远",
+        "desc_zh": "秋高气爽，天特别蓝，人们喜欢爬上高处，看看远处的山和树，感受秋天的美。",
+        "name_en": "Climb high and look far",
+        "desc_en": "The autumn sky is clear and blue. People like to climb up high to see the mountains and trees in the distance, and enjoy the beauty of autumn."
+      },
+      {
+        "name_zh": "吃螃蟹",
+        "desc_zh": "天气变凉，此时的螃蟹也最肥美，很多地方有寒露吃螃蟹的习俗。",
+        "name_en": "Eat crabs",
+        "desc_en": "When the weather turns cool, crabs are at their best. In many places, people have the tradition of eating crabs during Cold Dew."
+      }
+    ],
+    "closing": {
+      "zh": "寒露，露水冰凉，菊花盛开，大雁飞向远方。如果有机会，可以去郊外爬爬山，这时候的秋景，正是美丽的时候呢。",
+      "en": "Cold Dew — the dew is cold, the chrysanthemums are in bloom, and the wild geese fly far away. If you have a chance, go climb a hill outside the city. The autumn view is at its most beautiful right now."
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "shuangjiang",
+    "order": 18,
+    "name_zh": "霜降",
+    "name_en": "Frost's Descent",
+    "season": "autumn",
+    "title": "霜降 Frost's Descent | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247486143&idx=1&sn=45c20033aefda9693d49b0aba3aad1f0&scene=21",
+    "published": "2026-10-23",
+    "intro": {
+      "zh": "秋季的最后一个节气——霜降。",
+      "en": "Frost's Descent, the last solar term of autumn."
+    },
+    "why_name": {
+      "zh": "这个时候，天气越来越冷，特别是夜晚和清晨。草叶上结出的已经不是露水，而是白白的霜。所以叫它“霜降”。",
+      "en": "During this time, the weather gets colder and colder, especially at night and early in the morning. What forms on the grass and leaves is no longer dew — it's white frost. That's why it's called \"Frost's Descent.\""
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "豺（chái）乃祭兽",
+        "desc_zh": "豺狼捕到猎物后，会把猎物摆放开来，像是在“祭祀”，然后再慢慢吃掉。",
+        "name_en": "Jackals make offerings",
+        "desc_en": "After jackals catch their prey, they lay it out as if making an offering, and then eat it slowly."
+      },
+      {
+        "order": 2,
+        "name_zh": "草木黄落",
+        "desc_zh": "树叶变黄，一片片落下来，大地像铺上了金色的地毯。",
+        "name_en": "Grass and trees turn yellow and lose their leaves",
+        "desc_en": "Leaves turn yellow and fall one by one, covering the ground like a golden carpet."
+      },
+      {
+        "order": 3,
+        "name_zh": "蜇（zhé）虫咸俯",
+        "desc_zh": "“咸”是“全都”的意思。小虫子躲进洞里，全都低下头一动不动，准备睡过整个冬天。",
+        "name_en": "Insects hide away",
+        "desc_en": "Little bugs go into their holes, put their heads down, and stay very still, getting ready to sleep through the whole winter."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "吃柿子",
+        "desc_zh": "柿子熟透了，甜甜的，正是最好吃的时候。",
+        "name_en": "Eat persimmons",
+        "desc_en": "The persimmons are ripe and sweet. This is the best time to enjoy them."
+      },
+      {
+        "name_zh": "拔萝卜",
+        "desc_zh": "以前有“霜降拔萝卜”的说法。霜降前后萝卜长得最饱满，再晚就容易冻坏，所以人们赶在霜冻前把萝卜拔回家。",
+        "name_en": "Pull up radishes",
+        "desc_en": "People used to say, \"Pull radishes at Frost's Descent.\" Around this time, radishes are at their plumpest. If you wait too long, they can get damaged by frost. So people pull them up before the frost comes."
+      },
+      {
+        "name_zh": "收秋菜",
+        "desc_zh": "天冷了，农民收好最后的庄稼，给蔬菜盖草防霜冻，准备过冬。",
+        "name_en": "Harvest autumn vegetables",
+        "desc_en": "As it gets colder, farmers bring in the last crops, cover the vegetables with grass to keep off the frost, and get ready for winter."
+      }
+    ],
+    "closing": {
+      "zh": "霜降，是秋天的尾声。天气冷了，树叶落了，小虫躲起来了，大自然要休息了。这个秋天，你吃到甜甜的柿子了吗？",
+      "en": "Frost's Descent is the end of autumn. The weather turns cold, the leaves fall, the little bugs hide away, and nature gets ready to rest. Have you eaten a sweet persimmon this fall?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "lidong",
+    "order": 19,
+    "name_zh": "立冬",
+    "name_en": "Beginning of Winter",
+    "season": "winter",
+    "title": "立冬 Beginning of Winter | 中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s/MuSrZJ9ky_A5ve5IR7VCsw",
+    "published": "2026-11-06",
+    "intro": {
+      "zh": "冬季的第一个节气——立冬。",
+      "en": "Beginning of Winter, the first solar term in winter."
+    },
+    "why_name": {
+      "zh": "“立”是“开始”的意思。从这一天起，秋天已经走远，寒冷的冬天正式开始了，所以叫作“立冬”。古人还说，“冬”有“收藏”的意思，这时候万物把能量好好藏起来，准备过冬。",
+      "en": "“Li” means “start.” From this day on, autumn is gone, and cold winter officially begins. That's why it's called “Beginning of Winter.” Ancient people also said “Dong” means “to store,” all living things to keep their energy and get ready for winter."
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "水始冰",
+        "desc_zh": "天气越来越冷，小河和池塘的水面上，开始结出薄薄的冰。",
+        "name_en": "Water begins to freeze",
+        "desc_en": "The weather gets colder, and thin ice starts to form on rivers and ponds."
+      },
+      {
+        "order": 2,
+        "name_zh": "地始冻",
+        "desc_zh": "大地也感到寒冷，泥土慢慢冻起来，变得硬硬的。",
+        "name_en": "The ground begins to freeze",
+        "desc_en": "The earth feels the cold too. The soil slowly freezes and becomes hard."
+      },
+      {
+        "order": 3,
+        "name_zh": "雉（zhì）入大水为蜃（shèn）",
+        "desc_zh": "野鸡一类的大鸟渐渐躲起来，海边却出现大蛤。古人想象，是野鸡变成了大蛤，藏进水里过冬。",
+        "name_en": "Pheasants hide, clams appear",
+        "desc_en": "Large birds such as pheasants are seen less often, while big clams appear by the sea. Ancient people imagined that pheasants turned into clams and hid in the water for winter."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "迎冬祭祖",
+        "desc_zh": "古代立冬时，天子会到北郊举行迎冬仪式；民间会祭拜祖先，感谢秋收，祈求冬天平安。",
+        "name_en": "Welcome winter and honor ancestors",
+        "desc_en": "Long ago, the emperor went to the northern suburbs to welcome winter. People honored their ancestors, gave thanks for the harvest, and prayed for a safe winter."
+      },
+      {
+        "name_zh": "吃饺子",
+        "desc_zh": "立冬是秋冬交替的时候，饺子谐音“交子”。北方一些地方有立冬吃饺子的习惯，热腾腾的饺子暖身又应景。",
+        "name_en": "Eat dumplings",
+        "desc_en": "Beginning of Winter is when autumn and winter meet. The word jiaozi sounds like “the meeting of seasons.” In some northern places, people eat hot dumplings on this day. They warm the body and fit the season."
+      },
+      {
+        "name_zh": "储藏冬菜",
+        "desc_zh": "人们把大白菜、萝卜等蔬菜收好、藏好，为寒冷的冬天准备食物。",
+        "name_en": "Store winter vegetables",
+        "desc_en": "People collect and store cabbage, radishes, and other vegetables to prepare food for the cold winter."
+      }
+    ],
+    "closing": {
+      "zh": "立冬，万物开始“收藏”，在安静中积蓄力量。你们那里，河流或者池塘里的水 ，开始结冰了吗？",
+      "en": "Beginning of Winter is winter's opening. Nature is tucking things away and quietly building strength. Where you live, has the water in the river or pond started to freeze?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "xiaoxue",
+    "order": 20,
+    "name_zh": "小雪",
+    "name_en": "Minor Snow",
+    "season": "winter",
+    "title": "小雪 Minor Snow | 与孩子一起中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247483999&idx=1&sn=442ca9a1747e195be3556563c7d1a501&scene=21",
+    "published": "2025-11-21",
+    "intro": {
+      "zh": "冬天的第二个节气——小雪。",
+      "en": "Minor Snow, the second solar term in winter."
+    },
+    "why_name": {
+      "zh": "这个时候，天气越来越冷，雨水慢慢变成了雪花。但因为大地还没有冻得特别结实，下的雪往往不大，所以古人亲切地称它为“小雪”。",
+      "en": "During this time, the weather turns cold, and rain turns into snow. But because the ground is not yet frozen hard, the snow is still light — not too heavy. That's why it's called “Minor Snow.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "虹藏不见",
+        "desc_zh": "进入小雪，雨水减少，雪花增多，天上的彩虹也藏起来休息了。",
+        "name_en": "Rainbows hide away",
+        "desc_en": "There's less rain and more snow, so rainbows are no longer seen in the sky."
+      },
+      {
+        "order": 2,
+        "name_zh": "天腾地降",
+        "desc_zh": "天空中的阳气向上升，地面的寒气向下降，天地之间渐渐安静，大自然开始休息。",
+        "name_en": "The sky rises, the earth descends",
+        "desc_en": "Ancient people believed that around this time, the energy of the sky went upward and the energy of the earth went downward. Nature entered a quiet, restful time."
+      },
+      {
+        "order": 3,
+        "name_zh": "闭塞成冬",
+        "desc_zh": "万物仿佛都关上了门，动物躲起来冬眠，植物停止生长，真正的冬天来到了。",
+        "name_en": "Everything closes up, winter begins",
+        "desc_en": "Animals hide, plants stop growing, and winter truly settles in."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "准备冬藏食物",
+        "desc_zh": "寒冷干燥的天气非常适合制作和风干腊肉、香肠，为过冬储备食物。",
+        "name_en": "Make cured meats",
+        "desc_en": "The cold, dry weather is perfect for making bacon and sausages."
+      },
+      {
+        "name_zh": "吃糍粑，暖身心",
+        "desc_zh": "在南方，人们有农历十月吃糍粑的习俗。软糯香甜的糍粑，既能带来好心情，也能在寒冷中补充能量。",
+        "name_en": "Eat Cí Ba",
+        "desc_en": "In southern China, people eat sweet sticky rice balls called Cí Ba. They bring warmth and happiness in the cold."
+      }
+    ],
+    "closing": {
+      "zh": "小雪，是冬日的第二个乐章。它提醒我们：天地在休养，生命在积蓄。出门走一走，你感受到的小雪是怎样的呢？",
+      "en": "Minor Snow is the second solar term in winter. It reminds us that sky and earth are at rest, and life is gathering strength. Let's go outside for a walk, and feel the Minor Snow."
+    },
+    "note": {
+      "zh": "（借助AI，基于我对国内外语言习惯的了解进行调整）",
+      "en": null
+    }
+  },
+  {
+    "id": "daxue",
+    "order": 21,
+    "name_zh": "大雪",
+    "name_en": "Major Snow",
+    "season": "winter",
+    "title": "大雪 Major Snow | 与孩子一起中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484103&idx=1&sn=7194e1f55ffbc006dced4419545211ec&scene=21",
+    "published": "2025-12-06",
+    "intro": {
+      "zh": "冬季的第三个节气——大雪。",
+      "en": "Major Snow, the third solar term in winter."
+    },
+    "why_name": {
+      "zh": "到了这个时节，天气更加寒冷，降雪的机会增多，雪量也逐渐变大。地面上开始出现积雪，正是大雪纷飞的时候，所以古人形象地称它为“大雪”。",
+      "en": "During this time, the weather becomes much colder, and snow falls more often and heavily. Snow begins to accumulate on the ground, making everything white. That's why it's called \"Major Snow.\""
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "鹖旦（hé dàn）不鸣",
+        "desc_zh": "天气寒冷，连鸟儿也安静下来，不再鸣叫。",
+        "name_en": "Birds stop singing",
+        "desc_en": "The weather is so cold that birds become quiet and stop singing."
+      },
+      {
+        "order": 2,
+        "name_zh": "虎始交",
+        "desc_zh": "老虎开始寻找伙伴，准备生育虎宝宝。",
+        "name_en": "Tigers find mates",
+        "desc_en": "Tigers begin to look for partners to have baby tigers."
+      },
+      {
+        "order": 3,
+        "name_zh": "荔挺出",
+        "desc_zh": "一种叫“荔”的兰草感受到地下的温暖，开始发出新芽。",
+        "name_en": "Li plant grows",
+        "desc_en": "A grass-like plant called \"Li\" feels the warmth deep in the earth and starts to grow new leaves."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "忙着腌肉备年货",
+        "desc_zh": "这时家家户户开始腌制咸肉、香肠，准备过年。",
+        "name_en": "Make preserved meats",
+        "desc_en": "Families are busy making cured meats and sausages for the New Year."
+      },
+      {
+        "name_zh": "吃红薯粥暖胃",
+        "desc_zh": "寒冷的早晨，一碗热乎乎的红薯粥最能温暖身心，补充能量。",
+        "name_en": "Eat sweet potato porridge",
+        "desc_en": "A warm bowl of sweet potato porridge in the morning brings comfort and energy on cold days."
+      },
+      {
+        "name_zh": "欣赏封河美景",
+        "desc_zh": "北方地区“千里冰封，万里雪飘”，河面结冰，成了天然的滑冰场。",
+        "name_en": "Enjoy the frozen rivers",
+        "desc_en": "In northern China, rivers freeze over, creating perfect natural ice skating rinks."
+      }
+    ],
+    "closing": {
+      "zh": "大雪，用洁白的雪花为大地盖上一层厚厚的棉被，保护着万物安然过冬。你那里下雪了吗？",
+      "en": "Major Snow covers the earth with a thick, white blanket, protecting all life until spring. Has it snowed where you live?"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  },
+  {
+    "id": "dongzhi",
+    "order": 22,
+    "name_zh": "冬至",
+    "name_en": "Winter Solstice",
+    "season": "winter",
+    "title": "冬至 Winter Solstice | 与孩子一起中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484345&idx=1&sn=39db4c8c89ba04b193ca9c23c779ccd0&scene=21",
+    "published": "2025-12-21",
+    "intro": {
+      "zh": "冬季的第四个节气——冬至",
+      "en": "Winter Solstice, the fourth solar term in winter"
+    },
+    "why_name": {
+      "zh": "“至”是“极、最”的意思。这一天，太阳离我们所在的北半球最远，所以是一年中白天最短、夜晚最长的一天。古人认为，寒冷的冬天到了极点，故称“冬至”。",
+      "en": "On this day, the sun is farthest from the Northern Hemisphere, making it the shortest day and the longest night of the year. Ancient Chinese believed winter's cold had reached its peak, so they called it “Dong Zhi” (Winter's Extreme)."
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "蚯蚓结",
+        "desc_zh": "土里的蚯蚓蜷缩着身体，像打结一样，抵御严寒。",
+        "name_en": "Earthworms curl up",
+        "desc_en": "To fight the cold, earthworms in the soil curl their bodies into tight knots."
+      },
+      {
+        "order": 2,
+        "name_zh": "麋角解",
+        "desc_zh": "麋鹿感受到阴气减退，阳气萌生，头上的旧角开始脱落。",
+        "name_en": "Deer shed their horns",
+        "desc_en": "Deer can feel the warm energy growing, so their old horns begin to fall off."
+      },
+      {
+        "order": 3,
+        "name_zh": "水泉动",
+        "desc_zh": "虽然地面寒冷，但深井或地下的泉水开始微微流动，预示着阳气已在深处苏醒。",
+        "name_en": "Spring water moves",
+        "desc_en": "Deep underground, the water in wells and springs starts to flow gently, a sign that warm energy is waking up beneath the frozen surface."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "冬至大如年",
+        "desc_zh": "在古代，冬至是个重要的节日，人们会祭拜祖先、和家人团聚。",
+        "name_en": "A day as important as New Year",
+        "desc_en": "In ancient times, this was a major festival for family get-togethers and honoring ancestors."
+      },
+      {
+        "name_zh": "吃饺子或汤圆",
+        "desc_zh": "北方人吃热腾腾的饺子驱走寒冷。南方人吃汤圆，象征着“团团圆圆”，祈求家庭美满和睦。",
+        "name_en": "Eat dumplings or Tangyuan",
+        "desc_en": "In the north, warm dumpling soup is the perfect comfort food. In the South, families eat sweet glutinous rice balls called Tangyuan, which symbolize family togetherness and happiness."
+      },
+      {
+        "name_zh": "数九迎春",
+        "desc_zh": "从冬至这天起，人们开始“数九”，每九天为一个“九”，数完九个“九”，春天就来了。",
+        "name_en": "Count the “Nines”",
+        "desc_en": "Starting from Winter Solstice, people count nine sets of nine days until spring arrives."
+      }
+    ],
+    "closing": {
+      "zh": "冬至，是黑夜最长的一天，却也意味从这天起，白昼会慢慢变长。祝你冬至安康！",
+      "en": "The Winter Solstice brings the longest night. From this day forward, the days will grow longer. Wishing you a warm, peaceful, and cozy Winter Solstice."
+    },
+    "note": {
+      "zh": null,
+      "en": null
+    }
+  },
+  {
+    "id": "xiaohan",
+    "order": 23,
+    "name_zh": "小寒",
+    "name_en": "Minor Cold",
+    "season": "winter",
+    "title": "小寒 Minor Cold | 与孩子一起中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484415&idx=1&sn=f982b906f5727f64d147433aaf4c36a7&scene=21",
+    "published": "2026-01-05",
+    "intro": {
+      "zh": "冬季的第五个节气——小寒",
+      "en": "Minor Cold, the fifth solar term in winter"
+    },
+    "why_name": {
+      "zh": "“寒”就是寒冷。这时天气已经很冷，但还没有到一年中最冷的时候，所以称为“小寒”。不过，偷偷告诉你，虽然这个时节很冷，但白天已经开始慢慢变长啦。",
+      "en": "At this time, it's already very cold, but not yet the coldest time of the year. So it's called “Minor Cold.” But here's a secret: even though it's chilly, the days are already starting to get longer!"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "雁北乡（xiàng）",
+        "desc_zh": "在温暖南部过冬的大雁开始向北方的家乡飞去。",
+        "name_en": "Wild geese fly north",
+        "desc_en": "The geese that spent winter in the warm south begin to fly back to their homes in the north."
+      },
+      {
+        "order": 2,
+        "name_zh": "鹊始巢",
+        "desc_zh": "喜鹊感受到春天的气息临近，开始筑巢。",
+        "name_en": "Magpies build nests",
+        "desc_en": "Magpies sense that spring is coming near, so they start to build their nests."
+      },
+      {
+        "order": 3,
+        "name_zh": "雉始鸲（gòu）",
+        "desc_zh": "野鸡也感觉到了春天的气息，开始发出响亮的鸣叫声。",
+        "name_en": "Pheasants start to sing",
+        "desc_en": "Pheasants also feel the breath of spring and begin to sing out loud."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "准备年货迎新春",
+        "desc_zh": "这时离农历新年不远了，人们开始忙着写春联、剪窗花、买年货，大家开始盼望过年。",
+        "name_en": "Get ready for the New Year",
+        "desc_en": "The Lunar New Year is coming soon. People start to write Spring Festival couplets, make paper-cuts, and buy special foods. Everyone looks forward to the new year."
+      },
+      {
+        "name_zh": "吃菜饭，补身体",
+        "desc_zh": "在南京等地，人们会用糯米加上黄青菜、咸肉等，一起煮成香喷喷的“菜饭”，营养又暖和。",
+        "name_en": "Eat “Vegetable Rice”",
+        "desc_en": "In places like Nanjing, people cook a warm and tasty dish called “Cai Fan” with sticky rice, green vegetables, and salted meat. It's good for your body in the cold weather."
+      }
+    ],
+    "closing": {
+      "zh": "小寒，是一年中非常冷的时节，却也是白天慢慢变长，阳气暗暗生长的时节。最热闹的春节也快到了，让我们一起期盼吧！",
+      "en": "Minor Cold is a very cold time of the year, but it's also when the days slowly get longer and warm energy quietly grows. A major festival, the Spring Festival, is almost here too. Let's look forward to it together!"
+    },
+    "note": {
+      "zh": null,
+      "en": null
+    }
+  },
+  {
+    "id": "dahan",
+    "order": 24,
+    "name_zh": "大寒",
+    "name_en": "Major Cold",
+    "season": "winter",
+    "title": "大寒 Major Cold | 与孩子一起中英双语学节气",
+    "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484493&idx=1&sn=91e499fbf4f257192ead8df917c395f2&scene=21",
+    "published": "2026-01-20",
+    "intro": {
+      "zh": "冬季的第六个节气——大寒。",
+      "en": "Major Cold, the sixth and last solar term of winter."
+    },
+    "why_name": {
+      "zh": "“大”在这里是“很、非常”的意思。这个时节是一年里最冷的时候，所以叫作“大寒”。",
+      "en": "Here, “Major” means “very.” This is the coldest time of the whole year, so it’s called “Major Cold.”"
+    },
+    "three_pentads": [
+      {
+        "order": 1,
+        "name_zh": "鸡始乳",
+        "desc_zh": "鸡妈妈感觉到天气就要转暖，开始准备孵小鸡宝宝了。",
+        "name_en": "Hens get ready for chicks",
+        "desc_en": "Mother hens sense that warm days are coming and begin to prepare for their babies."
+      },
+      {
+        "order": 2,
+        "name_zh": "征鸟厉疾",
+        "desc_zh": "鹰、隼这些猛禽，为了在寒冷中寻找食物，飞得更加迅猛、敏捷。",
+        "name_en": "Birds of prey hunt hard",
+        "desc_en": "Hawks and eagles fly faster and hunt more to find food in the deep cold."
+      },
+      {
+        "order": 3,
+        "name_zh": "水泽腹坚",
+        "desc_zh": "河水或湖水的冰层冻得又厚又结实，一直结到水中央。",
+        "name_en": "Ice is thick in the middle",
+        "desc_en": "The ice on rivers and lakes becomes thick and strong, all the way to the center."
+      }
+    ],
+    "customs": [
+      {
+        "name_zh": "除尘",
+        "desc_zh": "家家户户忙着大扫除，清洗器具，拆洗被褥，这叫“除尘”，是为了干干净净迎接春节。",
+        "name_en": "Clean the house",
+        "desc_en": "Every family does a big cleaning, washing things and airing out bedding. It’s called “sweeping away the dust” to welcome the Spring Festival fresh and clean."
+      },
+      {
+        "name_zh": "吃消寒糕或年糕",
+        "desc_zh": "北方一些地方会用糯米做成香甜的“消寒糕”，寓意驱走寒冷；南方很多地方吃用糯米做的年糕，软软糯糯，寓意“年年高升”。",
+        "name_en": "Eat special cakes",
+        "desc_en": "In some northern places, people eat sweet “Cold-Dispersing Cakes” made from sticky rice, hoping to send the cold away. In the south, many eat soft and sticky “Nian Gao” (rice cakes), wishing for a better year ahead."
+      }
+    ],
+    "closing": {
+      "zh": "大寒，是一年中最冷的时节，但也是冬天最后的脚步。春天，就要来了！",
+      "en": "Major Cold is the coldest time of the year, but it also means winter is almost over. Spring is coming soon!"
+    },
+    "note": {
+      "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+      "en": null
+    }
+  }
+]

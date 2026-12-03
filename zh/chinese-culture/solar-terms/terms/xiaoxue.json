@@ -1,0 +1,63 @@
+{
+  "id": "xiaoxue",
+  "order": 20,
+  "name_zh": "小雪",
+  "name_en": "Minor Snow",
+  "season": "winter",
+  "title": "小雪 Minor Snow | 与孩子一起中英双语学节气",
+  "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247483999&idx=1&sn=442ca9a1747e195be3556563c7d1a501&scene=21",
+  "published": "2025-11-21",
+  "intro": {
+    "zh": "冬天的第二个节气——小雪。",
+    "en": "Minor Snow, the second solar term in winter."
+  },
+  "why_name": {
+    "zh": "这个时候，天气越来越冷，雨水慢慢变成了雪花。但因为大地还没有冻得特别结实，下的雪往往不大，所以古人亲切地称它为“小雪”。",
+    "en": "During this time, the weather turns cold, and rain turns into snow. But because the ground is not yet frozen hard, the snow is still light — not too heavy. That's why it's called “Minor Snow.”"
+  },
+  "three_pentads": [
+    {
+      "order": 1,
+      "name_zh": "虹藏不见",
+      "desc_zh": "进入小雪，雨水减少，雪花增多，天上的彩虹也藏起来休息了。",
+      "name_en": "Rainbows hide away",
+      "desc_en": "There's less rain and more snow, so rainbows are no longer seen in the sky."
+    },
+    {
+      "order": 2,
+      "name_zh": "天腾地降",
+      "desc_zh": "天空中的阳气向上升，地面的寒气向下降，天地之间渐渐安静，大自然开始休息。",
+      "name_en": "The sky rises, the earth descends",
+      "desc_en": "Ancient people believed that around this time, the energy of the sky went upward and the energy of the earth went downward. Nature entered a quiet, restful time."
+    },
+    {
+      "order": 3,
+      "name_zh": "闭塞成冬",
+      "desc_zh": "万物仿佛都关上了门，动物躲起来冬眠，植物停止生长，真正的冬天来到了。",
+      "name_en": "Everything closes up, winter begins",
+      "desc_en": "Animals hide, plants stop growing, and winter truly settles in."
+    }
+  ],
+  "customs": [
+    {
+      "name_zh": "准备冬藏食物",
+      "desc_zh": "寒冷干燥的天气非常适合制作和风干腊肉、香肠，为过冬储备食物。",
+      "name_en": "Make cured meats",
+      "desc_en": "The cold, dry weather is perfect for making bacon and sausages."
+    },
+    {
+      "name_zh": "吃糍粑，暖身心",
+      "desc_zh": "在南方，人们有农历十月吃糍粑的习俗。软糯香甜的糍粑，既能带来好心情，也能在寒冷中补充能量。",
+      "name_en": "Eat Cí Ba",
+      "desc_en": "In southern China, people eat sweet sticky rice balls called Cí Ba. They bring warmth and happiness in the cold."
+    }
+  ],
+  "closing": {
+    "zh": "小雪，是冬日的第二个乐章。它提醒我们：天地在休养，生命在积蓄。出门走一走，你感受到的小雪是怎样的呢？",
+    "en": "Minor Snow is the second solar term in winter. It reminds us that sky and earth are at rest, and life is gathering strength. Let's go outside for a walk, and feel the Minor Snow."
+  },
+  "note": {
+    "zh": "（借助AI，基于我对国内外语言习惯的了解进行调整）",
+    "en": null
+  }
+}

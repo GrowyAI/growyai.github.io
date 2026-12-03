@@ -1,0 +1,69 @@
+{
+  "id": "xiaoman",
+  "order": 8,
+  "name_zh": "小满",
+  "name_en": "Grain Buds",
+  "season": "summer",
+  "title": "小满 Grain Buds | 中英双语学节气",
+  "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485661&idx=1&sn=a6602cdf494b2fd6c581a09d583749db&scene=21",
+  "published": "2026-05-22",
+  "intro": {
+    "zh": "夏季的第二个节气——小满。",
+    "en": "Grain Buds, the second solar term of summer."
+  },
+  "why_name": {
+    "zh": "“满”有“饱满”和“雨水满”两层意思。在北方，小满时节麦子开始灌浆，籽粒渐渐饱满，但还没有完全成熟，所以叫“小满”。在南方，“满”指雨水充沛，江河渐渐涨满。\n\n为什么有小满没有大满？古人觉得“满招损，谦受益”，事情太圆满了就会往不好的方向转变，“小满”将满未满，才是最舒服的状态。",
+    "en": "The Chinese name of Grain Buds is \"Xiaoman,\" meaning \"a little full.\" It describes the moment when wheat and other grains are beginning to swell with milky sap but are not yet fully ripe.\n\nWhy \"a little full\" instead of \"Great Fullness\"? Ancient Chinese believed that \"extreme fullness brings loss.\" The state of being just full enough is seen as the most comfortable and hopeful balance."
+  },
+  "three_pentads": [
+    {
+      "order": 1,
+      "name_zh": "苦菜秀",
+      "desc_zh": "苦菜在田里长得枝叶茂盛。这时候天气渐热，多吃苦菜可以清热去火。",
+      "name_en": "Sowthistles flourish",
+      "desc_en": "Sowthistles grow lush and leafy in the fields. As the weather turns hot, eating these slightly bitter greens helps cool the body."
+    },
+    {
+      "order": 2,
+      "name_zh": "靡（mí）草死",
+      "desc_zh": "一些喜欢阴凉、枝条细软的小草，经不住夏天越来越强的阳光，慢慢枯萎了。",
+      "name_en": "Tender grasses wither",
+      "desc_en": "Some shade-loving, soft-stemmed grasses cannot withstand the growing strength of the summer sun and begin to fade."
+    },
+    {
+      "order": 3,
+      "name_zh": "麦秋至",
+      "desc_zh": "小满最后几天，麦子渐渐成熟，虽然是夏天，但对麦子来说却是收获的“秋天”。",
+      "name_en": "Wheat harvest arrives",
+      "desc_en": "In the final days of Grain Buds, the wheat begins to ripen. Though it's still summer, for the wheat it is already \"autumn\" — harvest time."
+    }
+  ],
+  "customs": [
+    {
+      "name_zh": "食苦菜",
+      "desc_zh": "小满前后是吃苦菜的好时节，新鲜苦菜焯水后拌着吃，既清爽也有益健康，是古人“顺应天时”的饮食智慧。",
+      "name_en": "Eat sowthistles",
+      "desc_en": "Grain Buds is the perfect time to eat fresh sowthistles. Quickly blanched and tossed with a simple dressing, they are a refreshing, healthy treat — a taste of nature's summer wisdom."
+    },
+    {
+      "name_zh": "祭蚕神",
+      "desc_zh": "江浙一带的蚕农会在小满时祭祀蚕神，因为这时候蚕宝宝刚好结茧，大家祈求蚕丝丰收，生活富足美满。",
+      "name_en": "Worship the silkworm god",
+      "desc_en": "In Jiangsu and Zhejiang, silkworm farmers hold ceremonies to honor the silkworm god around this time, when silkworms spin their cocoons. They pray for a bountiful silk harvest and a prosperous life."
+    },
+    {
+      "name_zh": "抢水",
+      "desc_zh": "旧时南方用水车灌溉，小满时节人们会“抢水”，踩动水车把河水引到田里，确保稻田喝饱水，为秋天的好收成打好基础。",
+      "name_en": "Water race",
+      "desc_en": "In the old days, southern farmers used waterwheels to irrigate their fields. During Grain Buds, people would \"race for water,\" pedaling waterwheels to channel river water into the rice paddies, making sure the thirsty fields had enough water for a good autumn harvest."
+    }
+  ],
+  "closing": {
+    "zh": "小满，是夏天的第二个乐章。将满未满，是最有希望的状态：一切都在向上生长。",
+    "en": "Grain Buds is the second chapter of summer. Being almost full but not quite is the most hopeful state of all: everything is growing upward."
+  },
+  "note": {
+    "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+    "en": null
+  }
+}

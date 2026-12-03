@@ -1,0 +1,69 @@
+{
+  "id": "hanlu",
+  "order": 17,
+  "name_zh": "寒露",
+  "name_en": "Cold Dew",
+  "season": "autumn",
+  "title": "寒露 Cold Dew | 中英双语学节气",
+  "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247486094&idx=1&sn=7a249b0a58319aefc1aa22c9772d9fab&scene=21",
+  "published": "2026-10-08",
+  "intro": {
+    "zh": "秋季的第五个节气——寒露。",
+    "en": "Cold Dew, the fifth solar term of autumn."
+  },
+  "why_name": {
+    "zh": "到了寒露，天气比“白露”更冷了。夜晚，草叶上的露水越来越多，摸上去凉凉的，快要变成霜了。古人看到这晶莹又寒凉的露珠，就给它取名叫“寒露”。",
+    "en": "During Cold Dew, the weather turns colder than in \"White Dew.\" At night, more and more dew forms on the grass. It feels cool to the touch — almost like frost. When people in ancient times saw these clear, cold dew drops, they named this time \"Cold Dew.\""
+  },
+  "three_pentads": [
+    {
+      "order": 1,
+      "name_zh": "鸿雁来宾",
+      "desc_zh": "最后一批大雁排成“人”字或“一”字，从北方飞到南方来过冬，就像来做客的客人一样。",
+      "name_en": "Wild geese arrive as guests",
+      "desc_en": "The last group of wild geese lines up in a \"V\" or a straight line, flying from the north to the south for winter, just like guests coming to visit."
+    },
+    {
+      "order": 2,
+      "name_zh": "雀入大水为蛤（gé）",
+      "desc_zh": "天气越来越冷，小鸟渐渐少了。古人看到海边出现很多蛤蜊，壳上的花纹和小鸟有点像，就以为是鸟儿钻进海里变成了蛤蜊。",
+      "name_en": "Sparrows enter the sea and become clams",
+      "desc_en": "As it gets colder, fewer little birds are seen. People in ancient times saw many clams appear on the beach. The shells looked a bit like little birds, so they believed the birds had gone into the sea and turned into clams."
+    },
+    {
+      "order": 3,
+      "name_zh": "菊有黄华",
+      "desc_zh": "这里“华”就是“花”。金黄色的菊花迎着凉风盛开，告诉大家，现在已经是深秋了。",
+      "name_en": "Chrysanthemums bloom yellow",
+      "desc_en": "\"Hua\" means \"flower.\" Golden chrysanthemums bloom in the cool wind, telling everyone that late autumn has arrived."
+    }
+  ],
+  "customs": [
+    {
+      "name_zh": "赏菊、饮菊花酒",
+      "desc_zh": "寒露前后正是菊花盛开的时候。人们会去赏菊花，还会泡一杯菊花茶或菊花酒，清香又暖身。",
+      "name_en": "Enjoy chrysanthemums and drink chrysanthemum wine",
+      "desc_en": "Chrysanthemums are in full bloom around Cold Dew. People go to see them and enjoy a warm cup of chrysanthemum tea or wine. It smells fresh and warms the body."
+    },
+    {
+      "name_zh": "登高望远",
+      "desc_zh": "秋高气爽，天特别蓝，人们喜欢爬上高处，看看远处的山和树，感受秋天的美。",
+      "name_en": "Climb high and look far",
+      "desc_en": "The autumn sky is clear and blue. People like to climb up high to see the mountains and trees in the distance, and enjoy the beauty of autumn."
+    },
+    {
+      "name_zh": "吃螃蟹",
+      "desc_zh": "天气变凉，此时的螃蟹也最肥美，很多地方有寒露吃螃蟹的习俗。",
+      "name_en": "Eat crabs",
+      "desc_en": "When the weather turns cool, crabs are at their best. In many places, people have the tradition of eating crabs during Cold Dew."
+    }
+  ],
+  "closing": {
+    "zh": "寒露，露水冰凉，菊花盛开，大雁飞向远方。如果有机会，可以去郊外爬爬山，这时候的秋景，正是美丽的时候呢。",
+    "en": "Cold Dew — the dew is cold, the chrysanthemums are in bloom, and the wild geese fly far away. If you have a chance, go climb a hill outside the city. The autumn view is at its most beautiful right now."
+  },
+  "note": {
+    "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+    "en": null
+  }
+}

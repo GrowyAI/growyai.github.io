@@ -1,0 +1,63 @@
+{
+  "id": "xiazhi",
+  "order": 10,
+  "name_zh": "夏至",
+  "name_en": "Summer Solstice",
+  "season": "summer",
+  "title": "夏至 Summer Solstice | 中英双语学节气",
+  "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247485815&idx=1&sn=48adaa3503391227ad9d999bbcacb3ff&scene=21",
+  "published": "2026-06-22",
+  "intro": {
+    "zh": "夏季的第四个节气——夏至。",
+    "en": "The fourth solar term of summer — Summer Solstice."
+  },
+  "why_name": {
+    "zh": "“夏至”的“至”，是“极致”的意思。这一天，北半球的白天最长，正午的影子也最短。所以古人说：“日长之至，日影短至，故曰夏至。”",
+    "en": "The character “至” (zhì) means “extreme” or “ultimate.” On this day, the Northern Hemisphere experiences the longest daylight and the shortest shadow at noon. That’s why ancient people said: “The day is longest, the shadow is shortest — therefore it’s called Summer Solstice.”"
+  },
+  "three_pentads": [
+    {
+      "order": 1,
+      "name_zh": "鹿角解（jiě）",
+      "desc_zh": "鹿角开始脱落。古人认为夏至阳气开始减弱，鹿角属阳，所以开始脱落。",
+      "name_en": "Deer shed their antlers",
+      "desc_en": "Deer antlers begin to fall off. Ancient people believed that the yang (warm, active) energy starts to weaken after Summer Solstice, and since deer antlers belong to yang, they start to shed."
+    },
+    {
+      "order": 2,
+      "name_zh": "蝉（chán）始鸣",
+      "desc_zh": "天气越来越热，树上的蝉，开始一声一声地鸣叫起来。",
+      "name_en": "Cicadas begin to sing",
+      "desc_en": "As the weather grows hotter, cicadas in the trees start to chirp, one after another, filling the air with their summer song."
+    },
+    {
+      "order": 3,
+      "name_zh": "半夏生",
+      "desc_zh": "半夏是一种喜欢阴凉的药草，在夏天到一半时开始生长。",
+      "name_en": "Ban Xia starts to grow",
+      "desc_en": "Ban Xia is a medicinal herb that prefers cool, shady places. It begins to grow right in the middle of summer — which is exactly why it’s named “Ban Xia” (meaning “half-summer”)."
+    }
+  ],
+  "customs": [
+    {
+      "name_zh": "吃夏至面",
+      "desc_zh": "民间有“冬至饺子夏至面”的说法。新麦收获后做成面条，庆祝丰收。",
+      "name_en": "Eat Summer Solstice noodles",
+      "desc_en": "There is a folk saying: “Eat dumplings on Winter Solstice and noodles on Summer Solstice.” People make noodles from freshly harvested wheat to celebrate the grain harvest."
+    },
+    {
+      "name_zh": "互赠折扇",
+      "desc_zh": "天气炎热，古人会互相赠送折扇，扇风纳凉。",
+      "name_en": "Give folding fans as gifts",
+      "desc_en": "Since it’s hot, people in ancient times would give each other folding fans to help cool down and show care."
+    }
+  ],
+  "closing": {
+    "zh": "夏至，是阳光最慷慨的时节。白昼最长，万物最盛，生命在热烈的阳光下尽情绽放。你听到蝉鸣的声音了吗？",
+    "en": "Summer Solstice is the most generous season of sunlight. The day is longest, all living things are at their fullest, and life blooms brightly under the warm sun. Can you hear the cicadas singing?"
+  },
+  "note": {
+    "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+    "en": null
+  }
+}

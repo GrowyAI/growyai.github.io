@@ -1,0 +1,63 @@
+{
+  "id": "xiaohan",
+  "order": 23,
+  "name_zh": "小寒",
+  "name_en": "Minor Cold",
+  "season": "winter",
+  "title": "小寒 Minor Cold | 与孩子一起中英双语学节气",
+  "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484415&idx=1&sn=f982b906f5727f64d147433aaf4c36a7&scene=21",
+  "published": "2026-01-05",
+  "intro": {
+    "zh": "冬季的第五个节气——小寒",
+    "en": "Minor Cold, the fifth solar term in winter"
+  },
+  "why_name": {
+    "zh": "“寒”就是寒冷。这时天气已经很冷，但还没有到一年中最冷的时候，所以称为“小寒”。不过，偷偷告诉你，虽然这个时节很冷，但白天已经开始慢慢变长啦。",
+    "en": "At this time, it's already very cold, but not yet the coldest time of the year. So it's called “Minor Cold.” But here's a secret: even though it's chilly, the days are already starting to get longer!"
+  },
+  "three_pentads": [
+    {
+      "order": 1,
+      "name_zh": "雁北乡（xiàng）",
+      "desc_zh": "在温暖南部过冬的大雁开始向北方的家乡飞去。",
+      "name_en": "Wild geese fly north",
+      "desc_en": "The geese that spent winter in the warm south begin to fly back to their homes in the north."
+    },
+    {
+      "order": 2,
+      "name_zh": "鹊始巢",
+      "desc_zh": "喜鹊感受到春天的气息临近，开始筑巢。",
+      "name_en": "Magpies build nests",
+      "desc_en": "Magpies sense that spring is coming near, so they start to build their nests."
+    },
+    {
+      "order": 3,
+      "name_zh": "雉始鸲（gòu）",
+      "desc_zh": "野鸡也感觉到了春天的气息，开始发出响亮的鸣叫声。",
+      "name_en": "Pheasants start to sing",
+      "desc_en": "Pheasants also feel the breath of spring and begin to sing out loud."
+    }
+  ],
+  "customs": [
+    {
+      "name_zh": "准备年货迎新春",
+      "desc_zh": "这时离农历新年不远了，人们开始忙着写春联、剪窗花、买年货，大家开始盼望过年。",
+      "name_en": "Get ready for the New Year",
+      "desc_en": "The Lunar New Year is coming soon. People start to write Spring Festival couplets, make paper-cuts, and buy special foods. Everyone looks forward to the new year."
+    },
+    {
+      "name_zh": "吃菜饭，补身体",
+      "desc_zh": "在南京等地，人们会用糯米加上黄青菜、咸肉等，一起煮成香喷喷的“菜饭”，营养又暖和。",
+      "name_en": "Eat “Vegetable Rice”",
+      "desc_en": "In places like Nanjing, people cook a warm and tasty dish called “Cai Fan” with sticky rice, green vegetables, and salted meat. It's good for your body in the cold weather."
+    }
+  ],
+  "closing": {
+    "zh": "小寒，是一年中非常冷的时节，却也是白天慢慢变长，阳气暗暗生长的时节。最热闹的春节也快到了，让我们一起期盼吧！",
+    "en": "Minor Cold is a very cold time of the year, but it's also when the days slowly get longer and warm energy quietly grows. A major festival, the Spring Festival, is almost here too. Let's look forward to it together!"
+  },
+  "note": {
+    "zh": null,
+    "en": null
+  }
+}

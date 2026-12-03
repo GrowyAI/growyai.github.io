@@ -1,0 +1,795 @@
+(function () {
+  'use strict';
+
+  var DATA = window.SOLAR_TERM_UI_DATA;
+  var app = document.getElementById('app');
+  var live = document.getElementById('live');
+
+  if (!DATA || !DATA.terms) {
+    app.innerHTML = '<div class="wrap"><p class="empty">无法加载数据。请通过本地静态服务器打开本页面，并确认 ui-data.js 存在。</p></div>';
+    return;
+  }
+
+  var TERMS = DATA.terms.slice().sort(function (a, b) { return a.order - b.order; });
+  var BY_ID = {};
+  TERMS.forEach(function (t) { BY_ID[t.id] = t; });
+
+  var I18N = {
+    brand: { zh: '二十四节气', en: '24 Solar Terms' },
+    brandSub: { zh: '中英亲子共学', en: 'Learn together in two languages' },
+    title: { zh: '二十四节气', en: 'The 24 Solar Terms' },
+    subtitle: {
+      zh: '一起来用中英文认识四季的变化。搜一搜、读一读，再挑战一下。',
+      en: 'Let’s explore how the four seasons change, in Chinese and English. Search, read, challenge.'
+    },
+    search: { zh: '搜节气，也可以搜正文里的词，比如 饺子 / dumpling', en: 'Search a term or a word inside, e.g. 饺子 / dumpling' },
+    all: { zh: '全部', en: 'All' },
+    spring: { zh: '春', en: 'Spring' },
+    summer: { zh: '夏', en: 'Summer' },
+    autumn: { zh: '秋', en: 'Autumn' },
+    winter: { zh: '冬', en: 'Winter' },
+    continueLabel: { zh: '接着学：', en: 'Continue: ' },
+    emptyTitle: { zh: '没有找到节气', en: 'No solar term found' },
+    emptyHint: { zh: '换个关键词，或点季节筛选看看。', en: 'Try another keyword or a season filter.' },
+    back: { zh: '返回全部节气', en: 'All terms' },
+    learn: { zh: '学一学', en: 'Learn' },
+    challenge: { zh: '小挑战', en: 'Challenge' },
+    modeAligned: { zh: '中英对照', en: 'Aligned' },
+    modeZh: { zh: '仅中文', en: 'Chinese' },
+    modeEn: { zh: '仅英文', en: 'English' },
+    modeBoth: { zh: '双语全文', en: 'Both texts' },
+    play: { zh: '朗读全文', en: 'Read all' },
+    pause: { zh: '暂停', en: 'Pause' },
+    resume: { zh: '继续', en: 'Resume' },
+    restart: { zh: '重头播放', en: 'From start' },
+    stop: { zh: '停止', en: 'Stop' },
+    rate: { zh: '语速', en: 'Speed' },
+    speechTip: { zh: '点任意一段文字即可听它；再点一次停止。', en: 'Tap any paragraph to hear it; tap again to stop.' },
+    noSpeech: { zh: '当前浏览器不支持语音朗读，请换用 Chrome / Edge / Safari。', en: 'Speech is unavailable here. Try Chrome, Edge, or Safari.' },
+    readDone: { zh: '朗读完成', en: 'Finished reading' },
+    paused: { zh: '已暂停', en: 'Paused' },
+    resumed: { zh: '继续朗读', en: 'Resumed' },
+    about: { zh: '关于本文', en: 'About this article' },
+    source: { zh: '查看原文', en: 'Source' },
+    challengeIntro: { zh: '3 道小题，选完再提交。答错也没关系。', en: 'Three quick questions. Choose, then submit. It is fine to get one wrong.' },
+    badgeWhy: { zh: '名称释义', en: 'Name' },
+    badgePentad: { zh: '三候', en: 'Pentads' },
+    badgeCustom: { zh: '习俗', en: 'Customs' },
+    submit: { zh: '提交答案', en: 'Submit' },
+    submitted: { zh: '已作答', en: 'Answered' },
+    correct: { zh: '答对了！', en: 'Correct!' },
+    incorrect: { zh: '再看看原文', en: 'Not quite' },
+    backToText: { zh: '回原文看看', en: 'See in the text' },
+    expand: { zh: '展开全文', en: 'Expand' },
+    collapse: { zh: '收起', en: 'Collapse' },
+    next: { zh: '学下一个节气', en: 'Next term' },
+    retry: { zh: '再试一次', en: 'Try again' },
+    summaryTitle: { zh: '完成啦！', en: 'Well done!' },
+    chooseFirst: { zh: '先选一个答案再提交。', en: 'Choose an answer first.' }
+  };
+
+  var MODES = ['aligned', 'zh', 'en', 'both'];
+
+  function stored(key, fallback) {
+    try { return localStorage.getItem(key) || fallback; } catch (e) { return fallback; }
+  }
+  function save(key, value) {
+    try { localStorage.setItem(key, value); } catch (e) {}
+  }
+
+  var state = {
+    uiLang: stored('solar-terms.ui-lang', 'zh') === 'en' ? 'en' : 'zh',
+    mode: MODES.indexOf(stored('solar-terms.read-mode', 'aligned')) >= 0
+      ? stored('solar-terms.read-mode', 'aligned') : 'aligned',
+    rate: parseFloat(stored('solar-terms.rate', '0.9')) || 0.9,
+    season: 'all',
+    query: '',
+    tab: 'learn',
+    focusUnit: null,
+    currentTerm: null,
+    challenge: null,
+    lastRoute: null
+  };
+
+  var speech = {
+    seq: 0, playing: false, paused: false,
+    queue: [], index: 0, single: false, last: null,
+    wakeLock: null, keepAlive: 0
+  };
+
+  var synth = window.speechSynthesis || null;
+  var voices = [];
+
+  function t(key) { return (I18N[key] && I18N[key][state.uiLang]) || key; }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function termName(term) { return state.uiLang === 'zh' ? term.name_zh : term.name_en; }
+  function seasonName(term) { return term.seasonLabel[state.uiLang]; }
+  function unitLabel(unit) { return unit.label[state.uiLang]; }
+  function termNo(n) { return String(n); }
+  function progressLabel(i, total) {
+    return state.uiLang === 'zh'
+      ? '第 ' + (i + 1) + ' / ' + total + ' 单元'
+      : 'Unit ' + (i + 1) + ' of ' + total;
+  }
+  function scoreLabel(done, score) {
+    return state.uiLang === 'zh'
+      ? '已完成 ' + done + '/3 · 答对 ' + score
+      : done + '/3 done · ' + score + ' correct';
+  }
+  function whyStem(name) {
+    return state.uiLang === 'zh' ? '为什么叫「' + name + '」？' : 'Why is it called "' + name + '"?';
+  }
+  function pentadStem(name) {
+    return state.uiLang === 'zh' ? '下面哪些是「' + name + '」的三候？' : 'Which are the three pentads of "' + name + '"?';
+  }
+  function customStem(name) {
+    return state.uiLang === 'zh' ? '下面哪些是「' + name + '」的习俗？' : 'Which are customs of "' + name + '"?';
+  }
+
+  function announce(msg) {
+    if (live) live.textContent = msg || '';
+    var el = document.getElementById('speechStatus');
+    if (el) el.textContent = msg || '';
+  }
+
+  // ---------- Speech ----------
+
+  function loadVoices() {
+    if (!synth) return;
+    voices = synth.getVoices() || [];
+  }
+  function pickVoice(lang) {
+    var re = lang === 'zh' ? /^zh/i : /^en/i;
+    var list = voices.filter(function (v) { return re.test(v.lang || ''); });
+    if (!list.length) return null;
+    var pref = lang === 'zh' ? /zh[-_]CN/i : /en[-_]US/i;
+    for (var i = 0; i < list.length; i++) if (pref.test(list[i].lang || '')) return list[i];
+    return list[0];
+  }
+  function makeUtterance(text, lang) {
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = lang === 'zh' ? 'zh-CN' : 'en-US';
+    var v = pickVoice(lang);
+    if (v) u.voice = v;
+    u.rate = state.rate;
+    u.pitch = 1;
+    return u;
+  }
+  function acquireWakeLock() {
+    if (!('wakeLock' in navigator) || speech.wakeLock) return;
+    var p;
+    try { p = navigator.wakeLock.request('screen'); } catch (e) { return; }
+    if (!p || typeof p.then !== 'function') return;
+    p.then(function (lock) {
+      if (!speech.playing) { try { if (lock) lock.release(); } catch (e) {} return; }
+      speech.wakeLock = lock;
+      if (lock && typeof lock.addEventListener === 'function') {
+        lock.addEventListener('release', function () { speech.wakeLock = null; });
+      }
+    }).catch(function () {});
+  }
+  function releaseWakeLock() {
+    var lock = speech.wakeLock;
+    speech.wakeLock = null;
+    if (lock && typeof lock.release === 'function') { try { lock.release(); } catch (e) {} }
+  }
+  function setMediaSession(term) {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: term.name_zh + ' / ' + term.name_en,
+        artist: '24 Solar Terms'
+      });
+      navigator.mediaSession.setActionHandler('play', function () { togglePlay(); });
+      navigator.mediaSession.setActionHandler('pause', function () { togglePlay(); });
+      navigator.mediaSession.setActionHandler('stop', function () { stopSpeech(); });
+    } catch (e) {}
+  }
+  function keepAlive() {
+    clearInterval(speech.keepAlive);
+    speech.keepAlive = setInterval(function () {
+      if (speech.playing && !speech.paused && synth && synth.speaking) {
+        try { synth.resume(); } catch (e) {}
+      }
+    }, 10000);
+  }
+  function clearHighlight() {
+    var els = document.querySelectorAll('.unit-text.speaking');
+    for (var i = 0; i < els.length; i++) els[i].classList.remove('speaking');
+  }
+  function highlight(unit, lang) {
+    clearHighlight();
+    var el = document.querySelector('.unit-text[data-unit="' + unit + '"][data-lang="' + lang + '"]');
+    if (el) el.classList.add('speaking');
+  }
+  function updatePlayButton() {
+    var btn = document.getElementById('playBtn');
+    if (!btn) return;
+    btn.textContent = (speech.playing && !speech.paused) ? '❚❚ ' + t('pause')
+      : (speech.playing && speech.paused) ? '▶ ' + t('resume') : '▶ ' + t('play');
+  }
+  function stopSpeech(silent) {
+    speech.seq++;
+    speech.playing = false;
+    speech.paused = false;
+    speech.queue = [];
+    speech.index = 0;
+    speech.single = false;
+    speech.last = null;
+    clearInterval(speech.keepAlive);
+    speech.keepAlive = 0;
+    releaseWakeLock();
+    if (synth) { try { synth.cancel(); } catch (e) {} }
+    clearHighlight();
+    updatePlayButton();
+    if (!silent) announce('');
+  }
+  function buildQueue(term) {
+    var q = [];
+    if (state.mode === 'both') {
+      term.units.forEach(function (u, i) { if (u.zh) q.push({ unit: i, lang: 'zh', text: u.zh }); });
+      term.units.forEach(function (u, i) { if (u.en) q.push({ unit: i, lang: 'en', text: u.en }); });
+      return q;
+    }
+    term.units.forEach(function (u, i) {
+      if (state.mode === 'aligned') {
+        if (u.zh) q.push({ unit: i, lang: 'zh', text: u.zh });
+        if (u.en) q.push({ unit: i, lang: 'en', text: u.en });
+      } else if (state.mode === 'zh' && u.zh) {
+        q.push({ unit: i, lang: 'zh', text: u.zh });
+      } else if (state.mode === 'en' && u.en) {
+        q.push({ unit: i, lang: 'en', text: u.en });
+      }
+    });
+    return q;
+  }
+  function step(seq) {
+    var s = speech;
+    if (seq !== s.seq || !s.playing || s.paused) return;
+    if (s.index >= s.queue.length) {
+      stopSpeech(true);
+      announce(t('readDone'));
+      return;
+    }
+    var item = s.queue[s.index];
+    highlight(item.unit, item.lang);
+    announce(progressLabel(item.unit, state.currentTerm.units.length));
+    var u = makeUtterance(item.text, item.lang);
+    u.onend = function () {
+      if (seq !== s.seq || !s.playing || s.paused) return;
+      s.index++;
+      step(seq);
+    };
+    u.onerror = function (e) {
+      if (e.error === 'interrupted' || e.error === 'canceled') return;
+      if (seq === s.seq && s.playing && !s.paused) { s.index++; step(seq); }
+    };
+    try { synth.speak(u); } catch (e) { stopSpeech(); }
+  }
+  function playFrom(start) {
+    if (!synth) { announce(t('noSpeech')); return; }
+    stopSpeech(true);
+    var s = speech;
+    s.queue = buildQueue(state.currentTerm);
+    if (!s.queue.length) { announce(t('readDone')); return; }
+    s.index = Math.max(0, Math.min(start || 0, s.queue.length - 1));
+    s.playing = true;
+    s.paused = false;
+    s.single = false;
+    acquireWakeLock();
+    setMediaSession(state.currentTerm);
+    keepAlive();
+    updatePlayButton();
+    step(s.seq);
+  }
+  function togglePlay() {
+    if (!synth) { announce(t('noSpeech')); return; }
+    if (speech.playing && !speech.paused) {
+      try { synth.pause(); } catch (e) {}
+      speech.paused = true;
+      updatePlayButton();
+      announce(t('paused'));
+    } else if (speech.playing && speech.paused) {
+      try { synth.resume(); } catch (e) {}
+      speech.paused = false;
+      updatePlayButton();
+      announce(t('resumed'));
+    } else {
+      playFrom(0);
+    }
+  }
+  function speakOnce(unit, lang) {
+    if (!synth) { announce(t('noSpeech')); return; }
+    var s = speech;
+    if (s.single && s.last && s.last.unit === unit && s.last.lang === lang) {
+      stopSpeech();
+      return;
+    }
+    stopSpeech(true);
+    s.single = true;
+    s.playing = true;
+    s.paused = false;
+    s.last = { unit: unit, lang: lang };
+    acquireWakeLock();
+    keepAlive();
+    updatePlayButton();
+    var seq = s.seq;
+    var text = state.currentTerm.units[unit][lang];
+    highlight(unit, lang);
+    announce(progressLabel(unit, state.currentTerm.units.length));
+    var u = makeUtterance(text, lang);
+    u.onend = function () { if (seq === s.seq) stopSpeech(true); };
+    u.onerror = function (e) {
+      if (e.error === 'interrupted' || e.error === 'canceled') return;
+      if (seq === s.seq) stopSpeech(true);
+    };
+    try { synth.speak(u); } catch (e) { stopSpeech(); }
+  }
+
+  // ---------- Routing ----------
+
+  function parseRoute() {
+    var raw = location.hash.replace(/^#\/?/, '');
+    var parts = raw.split('/').filter(Boolean);
+    if (parts[0] === 'term' && parts[1]) {
+      return {
+        term: parts[1],
+        tab: parts[2] === 'challenge' ? 'challenge' : 'learn',
+        unit: parts.length > 3 ? parseInt(parts[3], 10) : null
+      };
+    }
+    return { term: null, tab: 'learn', unit: null };
+  }
+
+  function render() {
+    var routeKey = location.hash || '#/';
+    var changed = routeKey !== state.lastRoute;
+    var y = changed ? 0 : (window.scrollY || 0);
+    stopSpeech(true);
+    state.lastRoute = routeKey;
+    if (changed) state.challenge = null;
+
+    var route = parseRoute();
+    if (route.term && BY_ID[route.term]) {
+      state.currentTerm = BY_ID[route.term];
+      state.tab = route.tab;
+      state.focusUnit = route.unit;
+      save('solar-terms.last-term', route.term);
+      renderDetail();
+    } else {
+      state.currentTerm = null;
+      renderHome();
+    }
+    window.scrollTo(0, y);
+  }
+
+  // ---------- Home ----------
+
+  function filteredTerms() {
+    var q = state.query.trim().toLowerCase();
+    var list = TERMS.filter(function (term) {
+      if (state.season !== 'all' && term.season !== state.season) return false;
+      return !q || term.search.indexOf(q) >= 0;
+    });
+    if (q) {
+      list.sort(function (a, b) {
+        var an = (a.name_zh + ' ' + a.name_en + ' ' + a.id).toLowerCase().indexOf(q) >= 0 ? 0 : 1;
+        var bn = (b.name_zh + ' ' + b.name_en + ' ' + b.id).toLowerCase().indexOf(q) >= 0 ? 0 : 1;
+        return an - bn || a.order - b.order;
+      });
+    }
+    return list;
+  }
+
+  function headerHtml() {
+    return '<header class="topbar">' +
+      '<div class="brand"><span class="brand-mark">🌿</span><div>' +
+      '<div class="brand-text">' + esc(t('brand')) + '</div>' +
+      '<div class="brand-sub">' + esc(t('brandSub')) + '</div></div></div>' +
+      '<div class="lang-switch" role="group" aria-label="Language">' +
+      '<button type="button" data-lang="zh" class="' + (state.uiLang === 'zh' ? 'active' : '') + '">中文</button>' +
+      '<button type="button" data-lang="en" class="' + (state.uiLang === 'en' ? 'active' : '') + '">EN</button>' +
+      '</div></header>';
+  }
+
+  function cardHtml(term) {
+    return '<a class="term-card season-' + term.season + '" href="#/term/' + term.id + '">' +
+      '<div class="card-emoji">' + esc(term.emoji) + '</div>' +
+      '<div class="card-name">' + esc(term.name_zh) + '</div>' +
+      '<div class="card-en">' + esc(term.name_en) + '</div>' +
+      '<div class="card-meta"><span class="season-tag">' + esc(term.seasonLabel.zh) + ' · ' + esc(term.seasonLabel.en) + '</span>' +
+      '<span>' + esc(termNo(term.order)) + '</span></div></a>';
+  }
+
+  function renderGrid() {
+    var list = filteredTerms();
+    var grid = document.getElementById('cardGrid');
+    var line = document.getElementById('resultLine');
+    if (!grid) return;
+    grid.innerHTML = list.length ? list.map(cardHtml).join('')
+      : '<div class="empty"><div class="empty-title">' + esc(t('emptyTitle')) + '</div>' +
+        '<div>' + esc(t('emptyHint')) + '</div></div>';
+    if (line) {
+      line.textContent = state.uiLang === 'zh'
+        ? list.length + ' / 24 个节气'
+        : list.length + ' of 24 terms';
+    }
+  }
+
+  function renderHome() {
+    var seasons = [['all', t('all')], ['spring', t('spring')], ['summer', t('summer')],
+      ['autumn', t('autumn')], ['winter', t('winter')]];
+    var last = stored('solar-terms.last-term', '');
+    var lastTerm = BY_ID[last];
+    app.innerHTML = headerHtml() + '<main class="wrap">' +
+      '<h1 class="page-title">' + esc(t('title')) + '</h1>' +
+      '<p class="page-sub">' + esc(t('subtitle')) + '</p>' +
+      (lastTerm ? '<p class="continue-row">' + esc(t('continueLabel')) +
+        '<a href="#/term/' + lastTerm.id + '">' + esc(lastTerm.emoji + ' ' + termName(lastTerm)) + '</a></p>' : '') +
+      '<div class="search-row"><input id="searchInput" type="search" autocomplete="off" value="' + esc(state.query) +
+        '" placeholder="' + esc(t('search')) + '" aria-label="' + esc(t('search')) + '"><span class="search-icon">⌕</span></div>' +
+      '<div class="chips">' + seasons.map(function (s) {
+        return '<button type="button" class="chip ' + (state.season === s[0] ? 'active' : '') +
+          '" data-season="' + s[0] + '">' + esc(s[1]) + '</button>';
+      }).join('') + '</div>' +
+      '<p class="result-line" id="resultLine"></p>' +
+      '<div class="grid" id="cardGrid"></div></main>';
+
+    renderGrid();
+    bindLangSwitch();
+
+    var input = document.getElementById('searchInput');
+    var timer = null;
+    input.addEventListener('input', function () {
+      var value = this.value;
+      clearTimeout(timer);
+      timer = setTimeout(function () { state.query = value; renderGrid(); }, 150);
+    });
+    var chips = document.querySelectorAll('.chip');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].addEventListener('click', function () {
+        state.season = this.getAttribute('data-season');
+        var all = document.querySelectorAll('.chip');
+        for (var j = 0; j < all.length; j++) all[j].classList.toggle('active', all[j] === this);
+        renderGrid();
+      });
+    }
+  }
+
+  function bindLangSwitch() {
+    var buttons = document.querySelectorAll('.lang-switch button');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () {
+        state.uiLang = this.getAttribute('data-lang') === 'en' ? 'en' : 'zh';
+        save('solar-terms.ui-lang', state.uiLang);
+        render();
+      });
+    }
+  }
+
+  // ---------- Learn ----------
+
+  function unitsHtml(term) {
+    var mode = state.mode;
+    var units = term.units;
+    if (mode === 'both') {
+      return ['zh', 'en'].map(function (lang) {
+        return '<section class="full-lang"><h2>' + esc(lang === 'zh' ? '中文' : 'English') + '</h2>' +
+          '<div class="single-list">' + units.map(function (u, i) {
+            if (!u[lang]) return '';
+            return '<article class="unit-card season-' + term.season + '" data-unit="' + i + '"><div class="unit-label">' + esc(unitLabel(u)) + '</div>' +
+              '<button type="button" class="unit-text" data-unit="' + i + '" data-lang="' + lang + '">' +
+              esc(u[lang]) + '<span class="speaker">🔊</span></button></article>';
+          }).join('') + '</div></section>';
+      }).join('');
+    }
+    return '<div class="single-list">' + units.map(function (u, i) {
+      var cols;
+      if (mode === 'aligned') {
+        cols = '<div class="unit-cols">' +
+          '<button type="button" class="unit-text zh" data-unit="' + i + '" data-lang="zh">' + esc(u.zh) + '<span class="speaker">🔊</span></button>' +
+          '<button type="button" class="unit-text en" data-unit="' + i + '" data-lang="en">' + esc(u.en) + '<span class="speaker">🔊</span></button>' +
+          '</div>';
+      } else {
+        var lang = mode;
+        cols = '<button type="button" class="unit-text" data-unit="' + i + '" data-lang="' + lang + '">' +
+          esc(u[lang]) + '<span class="speaker">🔊</span></button>';
+      }
+      return '<article class="unit-card season-' + term.season + '" data-unit="' + i + '"><div class="unit-label">' + esc(unitLabel(u)) + '</div>' + cols + '</article>';
+    }).join('') + '</div>';
+  }
+
+  function renderLearn(term) {
+    var panel = document.getElementById('tabPanel');
+    var modes = [['aligned', t('modeAligned')], ['zh', t('modeZh')], ['en', t('modeEn')], ['both', t('modeBoth')]];
+    var rateOptions = [0.7, 0.9, 1.1];
+    var noteHtml = term.note && term.note.zh
+      ? '<details class="note"><summary>' + esc(t('about')) + '</summary><p>' + esc(term.note.zh) + '</p></details>' : '';
+
+    panel.innerHTML = '<section class="learn-toolbar">' +
+      '<div class="segment" role="group" aria-label="Reading mode">' + modes.map(function (m) {
+        return '<button type="button" data-mode="' + m[0] + '" class="' + (state.mode === m[0] ? 'active' : '') + '">' + esc(m[1]) + '</button>';
+      }).join('') + '</div>' +
+      '<div class="speech-bar">' +
+      '<button type="button" class="btn primary" id="playBtn">' + esc(t('play')) + '</button>' +
+      '<button type="button" class="btn" id="restartBtn">' + esc(t('restart')) + '</button>' +
+      '<label class="rate-label">' + esc(t('rate')) +
+      '<select id="rateSel">' + rateOptions.map(function (r) {
+        return '<option value="' + r + '"' + (Math.abs(state.rate - r) < 0.01 ? ' selected' : '') + '>' + r + '×</option>';
+      }).join('') + '</select></label>' +
+      '<span class="status" id="speechStatus" aria-live="polite"></span></div>' +
+      '<p class="hint">' + esc(t('speechTip')) + '</p></section>' +
+      '<div class="units">' + unitsHtml(term) + '</div>' + noteHtml;
+
+    updatePlayButton();
+    if (!synth) {
+      document.getElementById('playBtn').disabled = true;
+      document.getElementById('restartBtn').disabled = true;
+      var hint = panel.querySelector('.hint');
+      if (hint) hint.textContent = t('noSpeech');
+    }
+
+    var modeButtons = panel.querySelectorAll('.segment button');
+    for (var i = 0; i < modeButtons.length; i++) {
+      modeButtons[i].addEventListener('click', function () {
+        var mode = this.getAttribute('data-mode');
+        if (mode === state.mode) return;
+        stopSpeech(true);
+        state.mode = mode;
+        save('solar-terms.read-mode', mode);
+        var y = window.scrollY;
+        renderLearn(term);
+        window.scrollTo(0, y);
+      });
+    }
+    document.getElementById('playBtn').addEventListener('click', togglePlay);
+    document.getElementById('restartBtn').addEventListener('click', function () { playFrom(0); });
+    document.getElementById('rateSel').addEventListener('change', function () {
+      state.rate = parseFloat(this.value) || 0.9;
+      save('solar-terms.rate', String(state.rate));
+      stopSpeech();
+    });
+    var texts = panel.querySelectorAll('.unit-text');
+    for (var j = 0; j < texts.length; j++) {
+      texts[j].addEventListener('click', function () {
+        speakOnce(parseInt(this.getAttribute('data-unit'), 10), this.getAttribute('data-lang'));
+      });
+    }
+
+    if (state.focusUnit != null) {
+      var target = panel.querySelector('.unit-card[data-unit="' + state.focusUnit + '"]');
+      if (target) setTimeout(function () { target.scrollIntoView({ block: 'center' }); }, 60);
+      state.focusUnit = null;
+    }
+  }
+
+  // ---------- Challenge ----------
+
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+  }
+  function shortText(unit) { return (unit.short && unit.short.zh) || unit.zh; }
+  function unitOption(unit, correct) {
+    var idx = state.currentTerm.units.indexOf(unit);
+    var short = unit.short || {};
+    return {
+      text: short.zh || unit.zh,
+      sub: short.en || '',
+      correct: correct,
+      unitIndex: idx
+    };
+  }
+  function generateQuestions(term) {
+    var otherTerms = TERMS.filter(function (x) { return x.id !== term.id; });
+    var ownWhy = term.units.filter(function (u) { return u.type === 'why'; })[0];
+    var otherWhys = shuffle(otherTerms).slice(0, 3).map(function (x) {
+      return x.units.filter(function (u) { return u.type === 'why'; })[0];
+    });
+    var whyOptions = shuffle([ownWhy].concat(otherWhys)).map(function (u) {
+      return unitOption(u, u === ownWhy);
+    });
+
+    var ownPentads = term.units.filter(function (u) { return /^pentad/.test(u.type); });
+    var chosenP = shuffle(ownPentads).slice(0, 2);
+    var seenP = {};
+    chosenP.forEach(function (u) { seenP[shortText(u)] = true; });
+    var poolP = [];
+    shuffle(otherTerms).forEach(function (x) {
+      x.units.filter(function (u) { return /^pentad/.test(u.type); }).forEach(function (u) {
+        if (!seenP[shortText(u)]) { seenP[shortText(u)] = true; poolP.push(u); }
+      });
+    });
+    var pentadOpts = shuffle(chosenP.concat(poolP.slice(0, 2))).map(function (u) {
+      return unitOption(u, chosenP.indexOf(u) >= 0);
+    });
+
+    var ownCustoms = term.units.filter(function (u) { return u.type === 'custom'; });
+    var chosenC = shuffle(ownCustoms).slice(0, 2);
+    var seenC = {};
+    chosenC.forEach(function (u) { seenC[shortText(u)] = true; });
+    var poolC = [];
+    shuffle(otherTerms).forEach(function (x) {
+      x.units.filter(function (u) { return u.type === 'custom'; }).forEach(function (u) {
+        if (!seenC[shortText(u)]) { seenC[shortText(u)] = true; poolC.push(u); }
+      });
+    });
+    var customOpts = shuffle(chosenC.concat(poolC.slice(0, 2))).map(function (u) {
+      return unitOption(u, chosenC.indexOf(u) >= 0);
+    });
+
+    return {
+      termId: term.id,
+      questions: [
+        {
+          type: 'why', multi: false, stem: whyStem(term.name_zh),
+          badge: t('badgeWhy'), options: whyOptions,
+          linkUnit: term.units.indexOf(ownWhy)
+        },
+        {
+          type: 'pentad', multi: true, stem: pentadStem(term.name_zh),
+          badge: t('badgePentad'), options: pentadOpts,
+          linkUnit: term.units.indexOf(chosenP[0])
+        },
+        {
+          type: 'custom', multi: true, stem: customStem(term.name_zh),
+          badge: t('badgeCustom'), options: customOpts,
+          linkUnit: term.units.indexOf(chosenC[0])
+        }
+      ],
+      selected: [new Set(), new Set(), new Set()],
+      submitted: [false, false, false],
+      score: 0
+    };
+  }
+
+  function isAnswerCorrect(q, selected) {
+    var expected = {};
+    q.options.forEach(function (o, i) { if (o.correct) expected[i] = true; });
+    if (selected.size !== Object.keys(expected).length) return false;
+    var ok = true;
+    selected.forEach(function (i) { if (!expected[i]) ok = false; });
+    return ok;
+  }
+
+  function questionHtml(q, qi, term) {
+    var c = state.challenge;
+    var submitted = c.submitted[qi];
+    var correct = submitted && isAnswerCorrect(q, c.selected[qi]);
+    var letters = ['A', 'B', 'C', 'D'];
+    var options = q.options.map(function (o, oi) {
+      var selected = c.selected[qi].has(oi);
+      var cls = ['option'];
+      if (q.multi) cls.push('multi');
+      if (q.type === 'why') cls.push('clamped');
+      if (selected) cls.push('selected');
+      if (submitted) {
+        cls.push('locked');
+        if (o.correct) cls.push(selected ? 'right' : 'missed');
+        else if (selected) cls.push('wrong');
+      }
+      return '<button type="button" class="' + cls.join(' ') + '" data-q="' + qi + '" data-o="' + oi + '"' +
+        (submitted ? ' aria-disabled="true"' : '') + '>' +
+        '<span class="marker">' + letters[oi] + '</span><span class="body">' +
+        '<strong>' + esc(o.text) + '</strong>' + (o.sub ? '<small>' + esc(o.sub) + '</small>' : '') +
+        '</span></button>';
+    }).join('');
+
+    return '<section class="question" id="q' + qi + '">' +
+      '<div class="q-top"><span class="q-badge">' + esc(q.badge) + '</span>' +
+      '<span class="q-badge">' + (qi + 1) + ' / 3</span></div>' +
+      '<h3 class="q-stem">' + esc(q.stem) + '</h3>' +
+      '<div class="options">' + options + '</div>' +
+      '<div class="q-actions">' +
+      '<button type="button" class="btn primary submit" data-q="' + qi + '"' + (submitted ? ' disabled' : '') + '>' +
+      esc(submitted ? t('submitted') : t('submit')) + '</button>' +
+      (q.type === 'why' ? '<button type="button" class="link-btn expand" data-q="' + qi + '">' + esc(t('expand')) + '</button>' : '') +
+      '<a class="link-btn" href="#/term/' + term.id + '/learn/' + q.linkUnit + '">' + esc(t('backToText')) + '</a>' +
+      (submitted ? '<span class="feedback ' + (correct ? 'good' : 'bad') + '">' +
+        esc(correct ? t('correct') : t('incorrect')) + '</span>' : '') +
+      '</div></section>';
+  }
+
+  function renderChallenge(term) {
+    var panel = document.getElementById('tabPanel');
+    if (!state.challenge || state.challenge.termId !== term.id) {
+      state.challenge = generateQuestions(term);
+    }
+    var c = state.challenge;
+    var done = c.submitted.filter(Boolean).length;
+    var html = '<div class="challenge-head"><p>' + esc(t('challengeIntro')) + '</p>' +
+      '<span class="score-pill">' + esc(scoreLabel(done, c.score)) + '</span></div>' +
+      '<div class="questions">' + c.questions.map(function (q, i) { return questionHtml(q, i, term); }).join('') + '</div>';
+    if (done === 3) {
+      var next = TERMS.filter(function (x) { return x.order === term.order % 24 + 1; })[0] || TERMS[0];
+      html += '<div class="summary"><h3>' + esc(t('summaryTitle')) + '</h3>' +
+        '<p>' + esc(scoreLabel(done, c.score)) + '</p>' +
+        '<button type="button" class="btn" id="retryBtn">' + esc(t('retry')) + '</button>' +
+        '<a class="btn primary" href="#/term/' + next.id + '">' + esc(t('next')) + '</a></div>';
+    }
+    panel.innerHTML = html;
+
+    var opts = panel.querySelectorAll('.option');
+    for (var i = 0; i < opts.length; i++) {
+      opts[i].addEventListener('click', function () {
+        var qi = parseInt(this.getAttribute('data-q'), 10);
+        var oi = parseInt(this.getAttribute('data-o'), 10);
+        var ch = state.challenge;
+        if (ch.submitted[qi]) return;
+        if (ch.selected[qi].has(oi)) ch.selected[qi].delete(oi);
+        else ch.selected[qi].add(oi);
+        renderChallenge(term);
+      });
+    }
+    var submits = panel.querySelectorAll('.submit');
+    for (var j = 0; j < submits.length; j++) {
+      submits[j].addEventListener('click', function () {
+        var qi = parseInt(this.getAttribute('data-q'), 10);
+        var ch = state.challenge;
+        var q = ch.questions[qi];
+        if (!ch.selected[qi].size) { announce(t('chooseFirst')); return; }
+        if (isAnswerCorrect(q, ch.selected[qi])) ch.score++;
+        ch.submitted[qi] = true;
+        renderChallenge(term);
+      });
+    }
+    var expands = panel.querySelectorAll('.expand');
+    for (var k = 0; k < expands.length; k++) {
+      expands[k].addEventListener('click', function () {
+        var qi = parseInt(this.getAttribute('data-q'), 10);
+        var box = document.getElementById('q' + qi);
+        var expanded = box.classList.toggle('expanded');
+        this.textContent = expanded ? t('collapse') : t('expand');
+      });
+    }
+    var retry = document.getElementById('retryBtn');
+    if (retry) retry.addEventListener('click', function () {
+      state.challenge = generateQuestions(term);
+      renderChallenge(term);
+    });
+  }
+
+  // ---------- Detail ----------
+
+  function renderDetail() {
+    var term = state.currentTerm;
+    app.innerHTML = headerHtml() + '<main class="wrap season-' + term.season + '">' +
+      '<a class="back" href="#/">← ' + esc(t('back')) + '</a>' +
+      '<section class="hero season-' + term.season + '">' +
+      '<div class="hero-emoji">' + esc(term.emoji) + '</div>' +
+      '<div><h1>' + esc(term.name_zh) + '<small>' + esc(term.name_en) + '</small></h1>' +
+      '<p class="hero-meta">' + esc(seasonName(term) + ' · ' + termNo(term.order) + ' · ' + term.published) +
+      (term.source_url ? ' · <a href="' + esc(term.source_url) + '" target="_blank" rel="noopener">' + esc(t('source')) + '</a>' : '') +
+      '</p></div></section>' +
+      '<nav class="tabs" role="tablist">' +
+      '<button type="button" data-tab="learn" class="' + (state.tab === 'learn' ? 'active' : '') + '" role="tab">' + esc(t('learn')) + '</button>' +
+      '<button type="button" data-tab="challenge" class="' + (state.tab === 'challenge' ? 'active' : '') + '" role="tab">' + esc(t('challenge')) + '</button>' +
+      '</nav><div id="tabPanel"></div></main>';
+
+    bindLangSwitch();
+    var tabs = document.querySelectorAll('.tabs button');
+    for (var i = 0; i < tabs.length; i++) {
+      tabs[i].addEventListener('click', function () {
+        location.hash = '#/term/' + term.id + '/' + this.getAttribute('data-tab');
+      });
+    }
+    if (state.tab === 'challenge') renderChallenge(term);
+    else renderLearn(term);
+  }
+
+  if (synth) {
+    loadVoices();
+    if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = loadVoices;
+  }
+  window.addEventListener('hashchange', render);
+  window.addEventListener('pagehide', function () { stopSpeech(true); });
+  render();
+})();

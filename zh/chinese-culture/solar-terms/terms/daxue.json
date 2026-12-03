@@ -1,0 +1,69 @@
+{
+  "id": "daxue",
+  "order": 21,
+  "name_zh": "大雪",
+  "name_en": "Major Snow",
+  "season": "winter",
+  "title": "大雪 Major Snow | 与孩子一起中英双语学节气",
+  "source_url": "https://mp.weixin.qq.com/s?__biz=MzYzNTA0ODkwNA==&mid=2247484103&idx=1&sn=7194e1f55ffbc006dced4419545211ec&scene=21",
+  "published": "2025-12-06",
+  "intro": {
+    "zh": "冬季的第三个节气——大雪。",
+    "en": "Major Snow, the third solar term in winter."
+  },
+  "why_name": {
+    "zh": "到了这个时节，天气更加寒冷，降雪的机会增多，雪量也逐渐变大。地面上开始出现积雪，正是大雪纷飞的时候，所以古人形象地称它为“大雪”。",
+    "en": "During this time, the weather becomes much colder, and snow falls more often and heavily. Snow begins to accumulate on the ground, making everything white. That's why it's called \"Major Snow.\""
+  },
+  "three_pentads": [
+    {
+      "order": 1,
+      "name_zh": "鹖旦（hé dàn）不鸣",
+      "desc_zh": "天气寒冷，连鸟儿也安静下来，不再鸣叫。",
+      "name_en": "Birds stop singing",
+      "desc_en": "The weather is so cold that birds become quiet and stop singing."
+    },
+    {
+      "order": 2,
+      "name_zh": "虎始交",
+      "desc_zh": "老虎开始寻找伙伴，准备生育虎宝宝。",
+      "name_en": "Tigers find mates",
+      "desc_en": "Tigers begin to look for partners to have baby tigers."
+    },
+    {
+      "order": 3,
+      "name_zh": "荔挺出",
+      "desc_zh": "一种叫“荔”的兰草感受到地下的温暖，开始发出新芽。",
+      "name_en": "Li plant grows",
+      "desc_en": "A grass-like plant called \"Li\" feels the warmth deep in the earth and starts to grow new leaves."
+    }
+  ],
+  "customs": [
+    {
+      "name_zh": "忙着腌肉备年货",
+      "desc_zh": "这时家家户户开始腌制咸肉、香肠，准备过年。",
+      "name_en": "Make preserved meats",
+      "desc_en": "Families are busy making cured meats and sausages for the New Year."
+    },
+    {
+      "name_zh": "吃红薯粥暖胃",
+      "desc_zh": "寒冷的早晨，一碗热乎乎的红薯粥最能温暖身心，补充能量。",
+      "name_en": "Eat sweet potato porridge",
+      "desc_en": "A warm bowl of sweet potato porridge in the morning brings comfort and energy on cold days."
+    },
+    {
+      "name_zh": "欣赏封河美景",
+      "desc_zh": "北方地区“千里冰封，万里雪飘”，河面结冰，成了天然的滑冰场。",
+      "name_en": "Enjoy the frozen rivers",
+      "desc_en": "In northern China, rivers freeze over, creating perfect natural ice skating rinks."
+    }
+  ],
+  "closing": {
+    "zh": "大雪，用洁白的雪花为大地盖上一层厚厚的棉被，保护着万物安然过冬。你那里下雪了吗？",
+    "en": "Major Snow covers the earth with a thick, white blanket, protecting all life until spring. Has it snowed where you live?"
+  },
+  "note": {
+    "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
+    "en": null
+  }
+}
