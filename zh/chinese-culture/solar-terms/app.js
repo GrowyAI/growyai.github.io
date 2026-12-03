@@ -32,12 +32,15 @@
     back: { zh: '返回', en: 'Back' },
     backHomeAria: { zh: '返回首页', en: 'Back to home' },
     backTermsAria: { zh: '返回全部节气', en: 'Back to all terms' },
+    prevTerm: { zh: '上一个节气', en: 'Previous term' },
+    nextTerm: { zh: '下一个节气', en: 'Next term' },
+    readRow: { zh: '朗读这个词', en: 'Read this word' },
     learn: { zh: '学一学', en: 'Learn' },
     challenge: { zh: '小挑战', en: 'Challenge' },
     modeAligned: { zh: '中英对照', en: 'Aligned' },
     modeZh: { zh: '仅中文', en: 'Chinese' },
     modeEn: { zh: '仅英文', en: 'English' },
-    modeBoth: { zh: '双语全文', en: 'Both texts' },
+    modeGlossary: { zh: '词汇表', en: 'Glossary' },
     play: { zh: '朗读全文', en: 'Read all' },
     pause: { zh: '暂停', en: 'Pause' },
     resume: { zh: '继续', en: 'Resume' },
@@ -59,15 +62,13 @@
     correct: { zh: '答对了！', en: 'Correct!' },
     incorrect: { zh: '再看看原文', en: 'Not quite' },
     backToText: { zh: '回原文看看', en: 'See in the text' },
-    expand: { zh: '展开全文', en: 'Expand' },
-    collapse: { zh: '收起', en: 'Collapse' },
     next: { zh: '学下一个节气', en: 'Next term' },
     retry: { zh: '再试一次', en: 'Try again' },
     summaryTitle: { zh: '完成啦！', en: 'Well done!' },
     chooseFirst: { zh: '先选一个答案再提交。', en: 'Choose an answer first.' }
   };
 
-  var MODES = ['aligned', 'zh', 'en', 'both'];
+  var MODES = ['aligned', 'zh', 'en', 'glossary'];
 
   function stored(key, fallback) {
     try { return localStorage.getItem(key) || fallback; } catch (e) { return fallback; }
@@ -197,12 +198,17 @@
     }, 10000);
   }
   function clearHighlight() {
-    var els = document.querySelectorAll('.unit-text.speaking');
+    var els = document.querySelectorAll('.speaking');
     for (var i = 0; i < els.length; i++) els[i].classList.remove('speaking');
   }
   function highlight(unit, lang) {
     clearHighlight();
     var el = document.querySelector('.unit-text[data-unit="' + unit + '"][data-lang="' + lang + '"]');
+    if (el) el.classList.add('speaking');
+  }
+  function highlightGlossary(index, lang) {
+    clearHighlight();
+    var el = document.querySelector('.glossary-item[data-index="' + index + '"] .glossary-' + lang);
     if (el) el.classList.add('speaking');
   }
   function updatePlayButton() {
@@ -229,11 +235,6 @@
   }
   function buildQueue(term) {
     var q = [];
-    if (state.mode === 'both') {
-      term.units.forEach(function (u, i) { if (u.zh) q.push({ unit: i, lang: 'zh', text: u.zh }); });
-      term.units.forEach(function (u, i) { if (u.en) q.push({ unit: i, lang: 'en', text: u.en }); });
-      return q;
-    }
     term.units.forEach(function (u, i) {
       if (state.mode === 'aligned') {
         if (u.zh) q.push({ unit: i, lang: 'zh', text: u.zh });
@@ -255,8 +256,13 @@
       return;
     }
     var item = s.queue[s.index];
-    highlight(item.unit, item.lang);
-    announce(progressLabel(item.unit, state.currentTerm.units.length));
+    if (item.glossary != null) {
+      highlightGlossary(item.glossary, item.lang);
+      announce('');
+    } else {
+      highlight(item.unit, item.lang);
+      announce(progressLabel(item.unit, state.currentTerm.units.length));
+    }
     var u = makeUtterance(item.text, item.lang);
     u.onend = function () {
       if (seq !== s.seq || !s.playing || s.paused) return;
@@ -327,6 +333,30 @@
       if (seq === s.seq) stopSpeech(true);
     };
     try { synth.speak(u); } catch (e) { stopSpeech(); }
+  }
+  function speakGlossaryRow(index) {
+    if (!synth) { announce(t('noSpeech')); return; }
+    var s = speech;
+    if (s.single && s.last && s.last.glossary === index) {
+      stopSpeech();
+      return;
+    }
+    var item = state.currentTerm.vocabulary[index];
+    if (!item) return;
+    stopSpeech(true);
+    s.queue = [
+      { glossary: index, lang: 'zh', text: item.zh },
+      { glossary: index, lang: 'en', text: item.en }
+    ];
+    s.index = 0;
+    s.single = true;
+    s.playing = true;
+    s.paused = false;
+    s.last = { glossary: index };
+    acquireWakeLock();
+    keepAlive();
+    updatePlayButton();
+    step(s.seq);
   }
 
   // ---------- Routing ----------
@@ -474,17 +504,6 @@
   function unitsHtml(term) {
     var mode = state.mode;
     var units = term.units;
-    if (mode === 'both') {
-      return ['zh', 'en'].map(function (lang) {
-        return '<section class="full-lang"><h2>' + esc(lang === 'zh' ? '中文' : 'English') + '</h2>' +
-          '<div class="single-list">' + units.map(function (u, i) {
-            if (!u[lang]) return '';
-            return '<article class="unit-card season-' + term.season + '" data-unit="' + i + '"><div class="unit-label">' + esc(unitLabel(u)) + '</div>' +
-              '<button type="button" class="unit-text" data-unit="' + i + '" data-lang="' + lang + '">' +
-              esc(u[lang]) + '<span class="speaker">🔊</span></button></article>';
-          }).join('') + '</div></section>';
-      }).join('');
-    }
     return '<div class="single-list">' + units.map(function (u, i) {
       var cols;
       if (mode === 'aligned') {
@@ -501,32 +520,60 @@
     }).join('') + '</div>';
   }
 
+  function glossaryHtml(term) {
+    return '<div class="glossary">' + (term.vocabulary || []).map(function (item, i) {
+      return '<div class="glossary-item' + (i === 0 ? ' primary' : '') + '" data-index="' + i + '">' +
+        '<div class="glossary-words">' +
+        '<span class="glossary-zh">' + esc(item.zh) + '</span>' +
+        '<span class="glossary-en">' + esc(item.en) + '</span>' +
+        '</div>' +
+        '<button type="button" class="glossary-speak" data-index="' + i + '" aria-label="' + esc(t('readRow')) + '">' +
+        '<span aria-hidden="true">🔊</span></button>' +
+        '</div>';
+    }).join('') + '</div>';
+  }
+
   function renderLearn(term) {
     var panel = document.getElementById('tabPanel');
-    var modes = [['aligned', t('modeAligned')], ['zh', t('modeZh')], ['en', t('modeEn')], ['both', t('modeBoth')]];
+    var modes = [['aligned', t('modeAligned')], ['zh', t('modeZh')], ['en', t('modeEn')], ['glossary', t('modeGlossary')]];
     var rateOptions = [0.7, 0.9, 1.1];
+    var isGlossary = state.mode === 'glossary';
 
-    panel.innerHTML = '<section class="learn-toolbar">' +
+    var toolbar = '<section class="learn-toolbar">' +
       '<div class="segment" role="group" aria-label="Reading mode">' + modes.map(function (m) {
         return '<button type="button" data-mode="' + m[0] + '" class="' + (state.mode === m[0] ? 'active' : '') + '">' + esc(m[1]) + '</button>';
-      }).join('') + '</div>' +
-      '<div class="speech-bar">' +
-      '<button type="button" class="btn primary" id="playBtn">' + esc(t('play')) + '</button>' +
-      '<button type="button" class="btn" id="restartBtn">' + esc(t('restart')) + '</button>' +
-      '<label class="rate-label">' + esc(t('rate')) +
-      '<select id="rateSel">' + rateOptions.map(function (r) {
-        return '<option value="' + r + '"' + (Math.abs(state.rate - r) < 0.01 ? ' selected' : '') + '>' + r + '×</option>';
-      }).join('') + '</select></label>' +
-      '<span class="status" id="speechStatus" aria-live="polite"></span></div>' +
-      '<p class="hint">' + esc(t('speechTip')) + '</p></section>' +
-      '<div class="units">' + unitsHtml(term) + '</div>';
+      }).join('') + '</div>';
+    if (!isGlossary) {
+      toolbar += '<div class="speech-bar">' +
+        '<button type="button" class="btn primary" id="playBtn">' + esc(t('play')) + '</button>' +
+        '<button type="button" class="btn" id="restartBtn">' + esc(t('restart')) + '</button>' +
+        '<label class="rate-label">' + esc(t('rate')) +
+        '<select id="rateSel">' + rateOptions.map(function (r) {
+          return '<option value="' + r + '"' + (Math.abs(state.rate - r) < 0.01 ? ' selected' : '') + '>' + r + '×</option>';
+        }).join('') + '</select></label>' +
+        '<span class="status" id="speechStatus" aria-live="polite"></span></div>' +
+        '<p class="hint">' + esc(t('speechTip')) + '</p>';
+    }
+    toolbar += '</section>';
 
-    updatePlayButton();
-    if (!synth) {
-      document.getElementById('playBtn').disabled = true;
-      document.getElementById('restartBtn').disabled = true;
-      var hint = panel.querySelector('.hint');
-      if (hint) hint.textContent = t('noSpeech');
+    panel.innerHTML = toolbar + (isGlossary
+      ? glossaryHtml(term)
+      : '<div class="units">' + unitsHtml(term) + '</div>');
+
+    if (!isGlossary) {
+      updatePlayButton();
+      if (!synth) {
+        document.getElementById('playBtn').disabled = true;
+        document.getElementById('restartBtn').disabled = true;
+        var hint = panel.querySelector('.hint');
+        if (hint) hint.textContent = t('noSpeech');
+      }
+    } else if (!synth) {
+      var buttons = panel.querySelectorAll('.glossary-speak');
+      for (var n = 0; n < buttons.length; n++) {
+        buttons[n].disabled = true;
+        buttons[n].title = t('noSpeech');
+      }
     }
 
     var modeButtons = panel.querySelectorAll('.segment button');
@@ -542,24 +589,34 @@
         window.scrollTo(0, y);
       });
     }
-    document.getElementById('playBtn').addEventListener('click', togglePlay);
-    document.getElementById('restartBtn').addEventListener('click', function () { playFrom(0); });
-    document.getElementById('rateSel').addEventListener('change', function () {
-      state.rate = parseFloat(this.value) || 0.9;
-      save('solar-terms.rate', String(state.rate));
-      stopSpeech();
-    });
-    var texts = panel.querySelectorAll('.unit-text');
-    for (var j = 0; j < texts.length; j++) {
-      texts[j].addEventListener('click', function () {
-        speakOnce(parseInt(this.getAttribute('data-unit'), 10), this.getAttribute('data-lang'));
-      });
+    if (isGlossary) {
+      var speakButtons = panel.querySelectorAll('.glossary-speak');
+      for (var k = 0; k < speakButtons.length; k++) {
+        speakButtons[k].addEventListener('click', function () {
+          speakGlossaryRow(parseInt(this.getAttribute('data-index'), 10));
+        });
+      }
     }
+    if (!isGlossary) {
+      document.getElementById('playBtn').addEventListener('click', togglePlay);
+      document.getElementById('restartBtn').addEventListener('click', function () { playFrom(0); });
+      document.getElementById('rateSel').addEventListener('change', function () {
+        state.rate = parseFloat(this.value) || 0.9;
+        save('solar-terms.rate', String(state.rate));
+        stopSpeech();
+      });
+      var texts = panel.querySelectorAll('.unit-text');
+      for (var j = 0; j < texts.length; j++) {
+        texts[j].addEventListener('click', function () {
+          speakOnce(parseInt(this.getAttribute('data-unit'), 10), this.getAttribute('data-lang'));
+        });
+      }
 
-    if (state.focusUnit != null) {
-      var target = panel.querySelector('.unit-card[data-unit="' + state.focusUnit + '"]');
-      if (target) setTimeout(function () { target.scrollIntoView({ block: 'center' }); }, 60);
-      state.focusUnit = null;
+      if (state.focusUnit != null) {
+        var target = panel.querySelector('.unit-card[data-unit="' + state.focusUnit + '"]');
+        if (target) setTimeout(function () { target.scrollIntoView({ block: 'center' }); }, 60);
+        state.focusUnit = null;
+      }
     }
   }
 
@@ -586,11 +643,12 @@
   }
   function generateQuestions(term) {
     var otherTerms = TERMS.filter(function (x) { return x.id !== term.id; });
+    var sameSeasonTerms = otherTerms.filter(function (x) { return x.season === term.season; });
     var ownWhy = term.units.filter(function (u) { return u.type === 'why'; })[0];
     var seenWhy = {};
     seenWhy[shortText(ownWhy)] = true;
     var otherWhys = [];
-    shuffle(otherTerms).forEach(function (x) {
+    shuffle(sameSeasonTerms).forEach(function (x) {
       var u = x.units.filter(function (v) { return v.type === 'why'; })[0];
       if (!u || seenWhy[shortText(u)]) return;
       seenWhy[shortText(u)] = true;
@@ -672,7 +730,6 @@
       var selected = c.selected[qi].has(oi);
       var cls = ['option'];
       if (q.multi) cls.push('multi');
-      if (q.type === 'why') cls.push('clamped');
       if (selected) cls.push('selected');
       if (submitted) {
         cls.push('locked');
@@ -694,7 +751,6 @@
       '<div class="q-actions">' +
       '<button type="button" class="btn primary submit" data-q="' + qi + '"' + (submitted ? ' disabled' : '') + '>' +
       esc(submitted ? t('submitted') : t('submit')) + '</button>' +
-      (q.type === 'why' ? '<button type="button" class="link-btn expand" data-q="' + qi + '">' + esc(t('expand')) + '</button>' : '') +
       '<a class="link-btn" href="#/term/' + term.id + '/learn/' + q.linkUnit + '">' + esc(t('backToText')) + '</a>' +
       (submitted ? '<span class="feedback ' + (correct ? 'good' : 'bad') + '">' +
         esc(correct ? t('correct') : t('incorrect')) + '</span>' : '') +
@@ -744,15 +800,6 @@
         renderChallenge(term);
       });
     }
-    var expands = panel.querySelectorAll('.expand');
-    for (var k = 0; k < expands.length; k++) {
-      expands[k].addEventListener('click', function () {
-        var qi = parseInt(this.getAttribute('data-q'), 10);
-        var box = document.getElementById('q' + qi);
-        var expanded = box.classList.toggle('expanded');
-        this.textContent = expanded ? t('collapse') : t('expand');
-      });
-    }
     var retry = document.getElementById('retryBtn');
     if (retry) retry.addEventListener('click', function () {
       state.challenge = generateQuestions(term);
@@ -764,8 +811,14 @@
 
   function renderDetail() {
     var term = state.currentTerm;
+    var idx = TERMS.indexOf(term);
+    var prev = TERMS[(idx - 1 + TERMS.length) % TERMS.length];
+    var next = TERMS[(idx + 1) % TERMS.length];
+    var termHash = function (t) { return '#/term/' + t.id + '/' + state.tab; };
     app.innerHTML = headerHtml('#/', 'backTermsAria') + '<main class="wrap season-' + term.season + '">' +
       '<section class="hero season-' + term.season + '">' +
+      '<a class="term-nav prev" href="' + termHash(prev) + '" aria-label="' + esc(t('prevTerm') + '：' + termName(prev)) + '">‹</a>' +
+      '<a class="term-nav next" href="' + termHash(next) + '" aria-label="' + esc(t('nextTerm') + '：' + termName(next)) + '">›</a>' +
       '<div class="hero-emoji">' + esc(term.emoji) + '</div>' +
       '<div><h1>' + esc(term.name_zh) + '<small>' + esc(term.name_en) + '</small></h1>' +
       '<p class="hero-meta">' + esc(seasonName(term) + ' · ' + termNo(term.order) + ' · ' + term.published) +

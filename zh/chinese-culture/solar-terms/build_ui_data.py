@@ -41,6 +41,38 @@ SEASON_LABELS = {
     "winter": ("冬", "Winter"),
 }
 
+# Curated concise answers for the "Why this name?" quiz question.
+# Each entry answers the question directly (what happens around this time),
+# rather than decoding the characters of the term name. The season characters
+# 春/夏/秋/冬 are allowed; other name characters are avoided so the option
+# does not give away the answer. Distractors are drawn from the same season.
+WHY_SHORT = {
+    "lichun": ("春天开始了。", "Spring begins."),
+    "yushui": ("天气回暖，冰雪融化。", "The weather warms up, and ice and snow melt."),
+    "jingzhe": ("春雷把土里冬眠的小虫叫醒了。", "Spring thunder wakes the sleeping insects underground."),
+    "chunfen": ("白天和黑夜一样长，春天过了一半。", "Day and night are the same length, and spring is halfway through."),
+    "qingming": ("天气晴朗，空气干净，草木茂盛。", "The weather is clear and bright, and plants grow lush."),
+    "guyu": ("降水增多，庄稼喝饱水，长得又快又壮。", "More rain falls, and the crops drink it up and grow strong."),
+    "lixia": ("夏天开始了。", "Summer begins."),
+    "xiaoman": ("麦粒鼓起来了，但还没有熟透。", "The grains swell, but they are not fully ripe yet."),
+    "mangzhong": ("有尖刺的麦子要收，稻子要赶紧播下。", "Prickly wheat is harvested, and rice is sown."),
+    "xiazhi": ("夏天白天最长，影子最短。", "Summer has the longest day and the shortest shadow."),
+    "xiaoshu": ("天气很热，但还没到最热的时候。", "It is very hot, but not yet the hottest time."),
+    "dashu": ("天气非常非常热，是一年里最热的时候。", "It is extremely hot — the hottest time of the year."),
+    "liqiu": ("秋天开始了。", "Autumn begins."),
+    "chushu": ("炎热的天气到此停下，天气真的凉了。", "The hot weather stops here, and it really turns cool."),
+    "bailu": ("颜色来自古人的五行说法，清晨草叶上结满小水珠。", "The color comes from ancient Five Elements ideas, and cool mornings bring tiny drops."),
+    "qiufen": ("白天和黑夜一样长，秋天过了一半。", "Day and night are the same length, and autumn is halfway through."),
+    "hanlu": ("天气比前一个节气更冷，清晨的小水珠摸起来凉凉的，快变成霜了。", "It is colder than before, and the morning drops feel cool — almost frost."),
+    "shuangjiang": ("天气越来越冷，草叶上结出白白的冰晶，不再是小水珠。", "It gets so cold that white ice crystals form on grass instead of drops."),
+    "lidong": ("冬天开始了。", "Winter begins."),
+    "xiaoxue": ("天气变冷，天上落下白色薄片，地面还没有冻硬。", "It turns cold, and thin white flakes fall while the ground is not frozen hard yet."),
+    "daxue": ("天气更冷，白色小片下得又急又密，地上很快积了一层。", "It is colder, and white flakes fall thick and fast, soon covering the ground."),
+    "dongzhi": ("冬天白天最短、夜晚最长，寒意到了极点。", "Winter has the shortest day and the longest night, with cold at its peak."),
+    "xiaohan": ("天气已经很冷，但还不是一年里最冷的时候。", "It is already very cold, but not yet the coldest time."),
+    "dahan": ("天气非常非常冷，是一年里最冷的时候。", "It is extremely cold — the coldest time of the year."),
+}
+
 
 def strip_tones(text):
     return "".join(
@@ -156,10 +188,17 @@ def build_units(term):
             "short": short or {"zh": "", "en": ""},
         })
 
+    why_short = WHY_SHORT.get(term["id"])
+    if why_short is None:
+        why_short = (
+            short_from(term["why_name"]["zh"], term["name_zh"], "zh"),
+            short_from(term["why_name"]["en"], term["name_en"], "en"),
+        )
+
     add("intro", "开篇", "Introduction", term["intro"]["zh"], term["intro"]["en"])
     add("why", "名字由来", "Why this name", term["why_name"]["zh"], term["why_name"]["en"], {
-        "zh": short_from(term["why_name"]["zh"], term["name_zh"], "zh"),
-        "en": short_from(term["why_name"]["en"], term["name_en"], "en"),
+        "zh": why_short[0],
+        "en": why_short[1],
     })
     for i, p in enumerate(term["three_pentads"]):
         zh, en = paired(p["name_zh"], p["desc_zh"], p["name_en"], p["desc_en"])
@@ -213,6 +252,7 @@ def main():
             "pinyin": pinyin,
             "search": search_blob(term, pinyin),
             "units": build_units(term),
+            "vocabulary": term.get("vocabulary", []),
             "note": term.get("note"),
             "source_url": term.get("source_url"),
             "published": term.get("published"),

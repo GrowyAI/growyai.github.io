@@ -39,8 +39,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“立”是“开始”的意思。从这一天起，寒冷的冬天慢慢离开，温暖的春天正式开始了，所以叫作“立春”。",
           "en": "“Li” means “start” or “beginning.” From this day on, the cold winter steps back, and the warm spring officially begins. That’s why it’s called “Beginning of Spring.”",
           "short": {
-            "zh": "“立”是“开始”的意思",
-            "en": "Li means start or beginning"
+            "zh": "春天开始了。",
+            "en": "Spring begins."
           }
         },
         {
@@ -122,6 +122,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "立春",
+          "en": "Beginning of Spring"
+        },
+        {
+          "zh": "东风",
+          "en": "east wind"
+        },
+        {
+          "zh": "解冻",
+          "en": "thaw"
+        },
+        {
+          "zh": "春饼",
+          "en": "spring pancake"
+        },
+        {
+          "zh": "春卷",
+          "en": "spring roll"
+        },
+        {
+          "zh": "迎春",
+          "en": "welcome spring"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -165,8 +191,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“雨水”时节天气回暖，降雪减少，降雨增多。随着春风吹来，冰雪开始融化成水，大自然变得湿润起来，所以叫作“雨水”。",
           "en": "“Rain Water” means the weather is getting warmer. Instead of snow, we start to see more rain. As the spring breeze blows, ice and snow melt into water, and the earth becomes moist. That’s why it’s called “Rain Water.”",
           "short": {
-            "zh": "天气回暖，降雪减少",
-            "en": "means the weather is getting warmer"
+            "zh": "天气回暖，冰雪融化。",
+            "en": "The weather warms up, and ice and snow melt."
           }
         },
         {
@@ -261,6 +287,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "雨水",
+          "en": "Rain Water"
+        },
+        {
+          "zh": "春雨",
+          "en": "spring rain"
+        },
+        {
+          "zh": "大雁",
+          "en": "wild goose"
+        },
+        {
+          "zh": "春耕",
+          "en": "spring farming"
+        },
+        {
+          "zh": "回娘家",
+          "en": "visit one's parents"
+        },
+        {
+          "zh": "红枣粥",
+          "en": "red date porridge"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -304,8 +356,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“惊”是惊醒，“蛰（zhé）”是冬眠的小虫。春雷响了，轰隆隆的声音把土里睡觉的小虫子都吵醒了。它们钻出泥土，开始迎接春天，所以叫作“惊蛰”。",
           "en": "“Jing” means to wake up, and “Zhe” means hibernating insects. When the first spring thunder rumbles, it “wakes up” the little bugs sleeping underground. They crawl out of the soil and begin to welcome spring. That’s why it’s called “Awakening of Insects.”",
           "short": {
-            "zh": "“惊”是惊醒，“蛰（zhé）”是冬眠的小虫",
-            "en": "Jing means to wake up, and Zhe means hibernating insects"
+            "zh": "春雷把土里冬眠的小虫叫醒了。",
+            "en": "Spring thunder wakes the sleeping insects underground."
           }
         },
         {
@@ -387,6 +439,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "惊蛰",
+          "en": "Awakening of Insects"
+        },
+        {
+          "zh": "春雷",
+          "en": "spring thunder"
+        },
+        {
+          "zh": "桃花",
+          "en": "peach blossom"
+        },
+        {
+          "zh": "吃梨",
+          "en": "eat pears"
+        },
+        {
+          "zh": "害虫",
+          "en": "pests"
+        },
+        {
+          "zh": "艾草",
+          "en": "mugwort"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -430,8 +508,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“分”是“平分”的意思。这一天白天和黑夜一样长，各占12个小时。而且，春分正好把春天分成两半，所以叫作“春分”。",
           "en": "“Fen” means “to divide.” On this day, day and night are exactly the same length — 12 hours each. Spring Equinox also marks the middle of spring.",
           "short": {
-            "zh": "“分”是“平分”的意思",
-            "en": "Fen means to divide"
+            "zh": "白天和黑夜一样长，春天过了一半。",
+            "en": "Day and night are the same length, and spring is halfway through."
           }
         },
         {
@@ -513,6 +591,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "春分",
+          "en": "Spring Equinox"
+        },
+        {
+          "zh": "燕子",
+          "en": "swallow"
+        },
+        {
+          "zh": "竖蛋",
+          "en": "stand an egg upright"
+        },
+        {
+          "zh": "春菜",
+          "en": "spring vegetables"
+        },
+        {
+          "zh": "白天",
+          "en": "daytime"
+        },
+        {
+          "zh": "黑夜",
+          "en": "nighttime"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -556,8 +660,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“清”是清澈，“明”是明亮。这时候，天气变得清爽明朗，空气干净，阳光温暖，草木茂盛，到处生机勃勃，所以古人叫它“清明”。",
           "en": "“Clear” means fresh and clean, “Bright” means light and sunny. At this time, the weather becomes clear and bright — the air is fresh, the sun is warm, and the plants grow lush and green. That’s why it’s called “Clear and Bright.”",
           "short": {
-            "zh": "“清”是清澈，“明”是明亮",
-            "en": "Clear means fresh and clean, Bright means light and sunny"
+            "zh": "天气晴朗，空气干净，草木茂盛。",
+            "en": "The weather is clear and bright, and plants grow lush."
           }
         },
         {
@@ -652,6 +756,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "清明",
+          "en": "Clear and Bright"
+        },
+        {
+          "zh": "扫墓",
+          "en": "tomb sweeping"
+        },
+        {
+          "zh": "祭祖",
+          "en": "honor ancestors"
+        },
+        {
+          "zh": "踏青",
+          "en": "spring outing"
+        },
+        {
+          "zh": "放风筝",
+          "en": "fly a kite"
+        },
+        {
+          "zh": "青团",
+          "en": "green rice ball"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -695,8 +825,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "谷雨的意思就是“雨生百谷”。谷雨时节雨水增多，田里的庄稼咕咚咕咚喝饱了水，长得又快又壮。古人说“清明断雪，谷雨断霜”，到了谷雨，天气彻底变暖，寒潮不会再来了。",
           "en": "“Grain Rain” means “rain brings up the grains.” During this time, rain falls more often, and the crops in the fields drink up the water, growing strong and fast. As an old saying goes, “Winter jasmine ends the snow, and Grain Rain ends the frost.” By Grain Rain, the weather is fully warm and cold spells are gone.",
           "short": {
-            "zh": "意思就是“雨生百谷”",
-            "en": "means rain brings up the grains"
+            "zh": "降水增多，庄稼喝饱水，长得又快又壮。",
+            "en": "More rain falls, and the crops drink it up and grow strong."
           }
         },
         {
@@ -791,6 +921,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "谷雨",
+          "en": "Grain Rain"
+        },
+        {
+          "zh": "谷雨茶",
+          "en": "Grain Rain tea"
+        },
+        {
+          "zh": "香椿",
+          "en": "Chinese toon"
+        },
+        {
+          "zh": "牡丹",
+          "en": "peony"
+        },
+        {
+          "zh": "播种",
+          "en": "sowing"
+        },
+        {
+          "zh": "布谷鸟",
+          "en": "cuckoo"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -834,8 +990,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“立”是“开始”的意思，“夏”在古时候是“大”的意思，表示万物在这个时候都长大了。从立夏这天起，春天结束，万物茂盛生长的夏天正式开始了，所以叫作“立夏”。",
           "en": "\"Li\" means \"start,\" and \"Xia\" in ancient Chinese meant \"big,\" telling us that everything is growing big and tall. From this day on, spring comes to an end, and the season of lush, bursting growth officially begins. That's why it's called \"Beginning of Summer.\"",
           "short": {
-            "zh": "“立”是“开始”的意思，“夏”在古时候是“大”的意思",
-            "en": "Li means start, and Xia in ancient Chinese meant big"
+            "zh": "夏天开始了。",
+            "en": "Summer begins."
           }
         },
         {
@@ -930,6 +1086,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "立夏",
+          "en": "Beginning of Summer"
+        },
+        {
+          "zh": "斗蛋",
+          "en": "egg-fighting game"
+        },
+        {
+          "zh": "五色饭",
+          "en": "five-color rice"
+        },
+        {
+          "zh": "称人",
+          "en": "weighing people"
+        },
+        {
+          "zh": "蚯蚓",
+          "en": "earthworm"
+        },
+        {
+          "zh": "生长",
+          "en": "growth"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -973,8 +1155,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“满”有“饱满”和“雨水满”两层意思。在北方，小满时节麦子开始灌浆，籽粒渐渐饱满，但还没有完全成熟，所以叫“小满”。在南方，“满”指雨水充沛，江河渐渐涨满。\n\n为什么有小满没有大满？古人觉得“满招损，谦受益”，事情太圆满了就会往不好的方向转变，“小满”将满未满，才是最舒服的状态。",
           "en": "The Chinese name of Grain Buds is \"Xiaoman,\" meaning \"a little full.\" It describes the moment when wheat and other grains are beginning to swell with milky sap but are not yet fully ripe.\n\nWhy \"a little full\" instead of \"Great Fullness\"? Ancient Chinese believed that \"extreme fullness brings loss.\" The state of being just full enough is seen as the most comfortable and hopeful balance.",
           "short": {
-            "zh": "“满”有“饱满”和“雨水满”两层意思",
-            "en": "The Chinese name is Xiaoman, meaning a little full"
+            "zh": "麦粒鼓起来了，但还没有熟透。",
+            "en": "The grains swell, but they are not fully ripe yet."
           }
         },
         {
@@ -1069,6 +1251,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "小满",
+          "en": "Grain Buds"
+        },
+        {
+          "zh": "麦子",
+          "en": "wheat"
+        },
+        {
+          "zh": "苦菜",
+          "en": "sow thistle"
+        },
+        {
+          "zh": "蚕宝宝",
+          "en": "silkworm"
+        },
+        {
+          "zh": "水车",
+          "en": "waterwheel"
+        },
+        {
+          "zh": "收获",
+          "en": "harvest"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -1112,8 +1320,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“芒”指一些有尖尖小刺的庄稼，比如麦子、水稻。“种”是播种的意思。这个时候，长着“芒”的麦子要赶快收割，有“芒”的稻子要赶快播种，所以叫“芒种”。",
           "en": "“Grain” means crops with tiny prickly tips, like wheat and rice. “Ear” means the head of the grain. At this time, the wheat must be harvested quickly, and the rice must be planted quickly. That’s why it’s called “Grain in Ear.”",
           "short": {
-            "zh": "“芒”指一些有尖尖小刺的庄稼，比如麦子、水稻",
-            "en": "Ear means the head of the grain"
+            "zh": "有尖刺的麦子要收，稻子要赶紧播下。",
+            "en": "Prickly wheat is harvested, and rice is sown."
           }
         },
         {
@@ -1208,6 +1416,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "芒种",
+          "en": "Grain in Ear"
+        },
+        {
+          "zh": "麦子",
+          "en": "wheat"
+        },
+        {
+          "zh": "水稻",
+          "en": "rice"
+        },
+        {
+          "zh": "抢收",
+          "en": "rush harvest"
+        },
+        {
+          "zh": "播种",
+          "en": "sowing"
+        },
+        {
+          "zh": "梅子酒",
+          "en": "plum wine"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -1251,8 +1485,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“夏至”的“至”，是“极致”的意思。这一天，北半球的白天最长，正午的影子也最短。所以古人说：“日长之至，日影短至，故曰夏至。”",
           "en": "The character “至” (zhì) means “extreme” or “ultimate.” On this day, the Northern Hemisphere experiences the longest daylight and the shortest shadow at noon. That’s why ancient people said: “The day is longest, the shadow is shortest — therefore it’s called Summer Solstice.”",
           "short": {
-            "zh": "“至”，是“极致”的意思",
-            "en": "The character 至 (zhì) means extreme or ultimate"
+            "zh": "夏天白天最长，影子最短。",
+            "en": "Summer has the longest day and the shortest shadow."
           }
         },
         {
@@ -1334,6 +1568,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "夏至",
+          "en": "Summer Solstice"
+        },
+        {
+          "zh": "蝉",
+          "en": "cicada"
+        },
+        {
+          "zh": "夏至面",
+          "en": "Summer Solstice noodles"
+        },
+        {
+          "zh": "折扇",
+          "en": "folding fan"
+        },
+        {
+          "zh": "白昼",
+          "en": "daylight"
+        },
+        {
+          "zh": "影子",
+          "en": "shadow"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -1377,8 +1637,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“暑”就是“热”的意思。小暑，就是“小热”。天气开始变得很热很热，但还没有到最热的时候。古人说：“月初为小，月中为大。”小暑过后还有大暑，那才是一年中最热的日子呢！",
           "en": "\"Shǔ\" means \"heat.\" Minor Heat means \"a little heat.\" The weather is getting very, very warm, but it's not yet the hottest time. The ancients said: \"The beginning of the month is minor, the middle is major.\" After Minor Heat comes Major Heat, which is the hottest time of the year!",
           "short": {
-            "zh": "“暑”就是“热”的意思",
-            "en": "Shǔ means heat"
+            "zh": "天气很热，但还没到最热的时候。",
+            "en": "It is very hot, but not yet the hottest time."
           }
         },
         {
@@ -1473,6 +1733,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "小暑",
+          "en": "Minor Heat"
+        },
+        {
+          "zh": "蟋蟀",
+          "en": "cricket"
+        },
+        {
+          "zh": "新米",
+          "en": "new rice"
+        },
+        {
+          "zh": "莲藕",
+          "en": "lotus root"
+        },
+        {
+          "zh": "晒伏",
+          "en": "sun-drying"
+        },
+        {
+          "zh": "乘凉",
+          "en": "enjoy the cool"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -1516,8 +1802,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“暑”就是“热”的意思。小暑的时候，天气已经很热了，而大暑比小暑还要热，是一年中最热的时候。所以，人们把它叫作“大暑”。",
           "en": "“Shu” means “heat.” During Minor Heat, it’s already very hot. But Great Heat is even hotter – it’s the hottest time of the whole year. That’s why people call it “Great Heat.”",
           "short": {
-            "zh": "“暑”就是“热”的意思",
-            "en": "Shu means heat"
+            "zh": "天气非常非常热，是一年里最热的时候。",
+            "en": "It is extremely hot — the hottest time of the year."
           }
         },
         {
@@ -1612,6 +1898,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "大暑",
+          "en": "Great Heat"
+        },
+        {
+          "zh": "萤火虫",
+          "en": "firefly"
+        },
+        {
+          "zh": "雷雨",
+          "en": "thunderstorm"
+        },
+        {
+          "zh": "仙草",
+          "en": "grass jelly"
+        },
+        {
+          "zh": "羊肉汤",
+          "en": "mutton soup"
+        },
+        {
+          "zh": "伏姜",
+          "en": "Fu ginger"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -1655,8 +1967,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“立”是“开始”的意思。从这一天起，夏天慢慢退场，秋天正式来到。天气开始变得凉爽了，所以叫作“立秋”。",
           "en": "“Li” means “start” or “beginning.” From this day on, summer slowly steps back and autumn officially arrives. The weather starts to turn cool, so it’s called “Beginning of Autumn.”",
           "short": {
-            "zh": "“立”是“开始”的意思",
-            "en": "Li means start or beginning"
+            "zh": "秋天开始了。",
+            "en": "Autumn begins."
           }
         },
         {
@@ -1751,6 +2063,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "立秋",
+          "en": "Beginning of Autumn"
+        },
+        {
+          "zh": "凉风",
+          "en": "cool wind"
+        },
+        {
+          "zh": "西瓜",
+          "en": "watermelon"
+        },
+        {
+          "zh": "贴秋膘",
+          "en": "fattening up in autumn"
+        },
+        {
+          "zh": "啃秋",
+          "en": "biting autumn"
+        },
+        {
+          "zh": "晒秋",
+          "en": "drying crops in the sun"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -1794,8 +2132,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“处”是“停止”的意思。“处暑”就是说：炎热的天气到这里就要停下来了。从这天开始，天气就真的凉爽起来了。",
           "en": "“Chu” means “to stop” or “to end”. “End of Heat” means that the hot weather stops here. From this day on, the weather really turns cool.",
           "short": {
-            "zh": "“处”是“停止”的意思",
-            "en": "Chu means to stop or to end"
+            "zh": "炎热的天气到此停下，天气真的凉了。",
+            "en": "The hot weather stops here, and it really turns cool."
           }
         },
         {
@@ -1890,6 +2228,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "处暑",
+          "en": "End of Heat"
+        },
+        {
+          "zh": "鸭子",
+          "en": "duck"
+        },
+        {
+          "zh": "河灯",
+          "en": "river lantern"
+        },
+        {
+          "zh": "开渔节",
+          "en": "Fishing Festival"
+        },
+        {
+          "zh": "庄稼",
+          "en": "crops"
+        },
+        {
+          "zh": "丰收",
+          "en": "harvest"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -1933,8 +2297,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "白露时节，天气渐渐转凉，清晨的草地上、树叶上，会出现一颗颗晶莹的露珠。古人认为秋天在五行（金木水火土）中属“金”，而“金”对应的颜色是白色，所以“白露”就是“秋天的露水”。",
           "en": "Around White Dew, the weather slowly turns cooler. In the early morning, you can see sparkling dewdrops on the grass and leaves. The ancient Chinese believed that autumn belongs to the “Metal” element in the Five Elements (Metal, Wood, Water, Fire, Earth). And the color corresponds to Metal is white. So “White Dew” simply means “autumn’s dewdrops.”",
           "short": {
-            "zh": "天气渐渐转凉，清晨的草地上、树叶上",
-            "en": "simply means autumn’s dewdrops"
+            "zh": "颜色来自古人的五行说法，清晨草叶上结满小水珠。",
+            "en": "The color comes from ancient Five Elements ideas, and cool mornings bring tiny drops."
           }
         },
         {
@@ -2055,6 +2419,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "白露",
+          "en": "White Dew"
+        },
+        {
+          "zh": "露水",
+          "en": "dew"
+        },
+        {
+          "zh": "白露茶",
+          "en": "White Dew tea"
+        },
+        {
+          "zh": "龙眼",
+          "en": "longan"
+        },
+        {
+          "zh": "大雁",
+          "en": "wild goose"
+        },
+        {
+          "zh": "保暖",
+          "en": "keep warm"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -2098,8 +2488,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“分”是“平分”的意思。这一天，白天和黑夜一样长，各十二个小时。从这天起，白天慢慢变短，夜晚慢慢变长，秋天也正好过去了一半，所以叫作“秋分”。",
           "en": "“Fen” means “to divide equally.” On this day, daytime and nighttime are the same length — twelve hours each. From this day on, the days slowly get shorter and the nights slowly get longer. Autumn is also exactly halfway through. That’s why it’s called “Autumn Equinox.”",
           "short": {
-            "zh": "“分”是“平分”的意思",
-            "en": "Fen means to divide equally"
+            "zh": "白天和黑夜一样长，秋天过了一半。",
+            "en": "Day and night are the same length, and autumn is halfway through."
           }
         },
         {
@@ -2194,6 +2584,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "秋分",
+          "en": "Autumn Equinox"
+        },
+        {
+          "zh": "竖蛋",
+          "en": "stand an egg upright"
+        },
+        {
+          "zh": "风筝",
+          "en": "kite"
+        },
+        {
+          "zh": "汤圆",
+          "en": "sweet rice balls"
+        },
+        {
+          "zh": "麻雀",
+          "en": "sparrow"
+        },
+        {
+          "zh": "白天",
+          "en": "daytime"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -2237,8 +2653,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "到了寒露，天气比“白露”更冷了。夜晚，草叶上的露水越来越多，摸上去凉凉的，快要变成霜了。古人看到这晶莹又寒凉的露珠，就给它取名叫“寒露”。",
           "en": "During Cold Dew, the weather turns colder than in \"White Dew.\" At night, more and more dew forms on the grass. It feels cool to the touch — almost like frost. When people in ancient times saw these clear, cold dew drops, they named this time \"Cold Dew.\"",
           "short": {
-            "zh": "天气比“白露”更冷了",
-            "en": "the weather turns colder than in White Dew"
+            "zh": "天气比前一个节气更冷，清晨的小水珠摸起来凉凉的，快变成霜了。",
+            "en": "It is colder than before, and the morning drops feel cool — almost frost."
           }
         },
         {
@@ -2333,6 +2749,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "寒露",
+          "en": "Cold Dew"
+        },
+        {
+          "zh": "菊花",
+          "en": "chrysanthemum"
+        },
+        {
+          "zh": "登高",
+          "en": "climb high"
+        },
+        {
+          "zh": "螃蟹",
+          "en": "crab"
+        },
+        {
+          "zh": "大雁",
+          "en": "wild goose"
+        },
+        {
+          "zh": "露水",
+          "en": "dew"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -2376,8 +2818,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "这个时候，天气越来越冷，特别是夜晚和清晨。草叶上结出的已经不是露水，而是白白的霜。所以叫它“霜降”。",
           "en": "During this time, the weather gets colder and colder, especially at night and early in the morning. What forms on the grass and leaves is no longer dew — it's white frost. That's why it's called \"Frost's Descent.\"",
           "short": {
-            "zh": "这个时候，天气越来越冷",
-            "en": "During this time, the weather gets colder and colder"
+            "zh": "天气越来越冷，草叶上结出白白的冰晶，不再是小水珠。",
+            "en": "It gets so cold that white ice crystals form on grass instead of drops."
           }
         },
         {
@@ -2472,6 +2914,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "霜降",
+          "en": "Frost's Descent"
+        },
+        {
+          "zh": "柿子",
+          "en": "persimmon"
+        },
+        {
+          "zh": "萝卜",
+          "en": "radish"
+        },
+        {
+          "zh": "霜冻",
+          "en": "frost"
+        },
+        {
+          "zh": "树叶",
+          "en": "leaves"
+        },
+        {
+          "zh": "冬眠",
+          "en": "hibernate"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -2515,8 +2983,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“立”是“开始”的意思。从这一天起，秋天已经走远，寒冷的冬天正式开始了，所以叫作“立冬”。古人还说，“冬”有“收藏”的意思，这时候万物把能量好好藏起来，准备过冬。",
           "en": "“Li” means “start.” From this day on, autumn is gone, and cold winter officially begins. That's why it's called “Beginning of Winter.” Ancient people also said “Dong” means “to store,” all living things to keep their energy and get ready for winter.",
           "short": {
-            "zh": "“立”是“开始”的意思",
-            "en": "Li means start"
+            "zh": "冬天开始了。",
+            "en": "Winter begins."
           }
         },
         {
@@ -2611,6 +3079,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "立冬",
+          "en": "Beginning of Winter"
+        },
+        {
+          "zh": "饺子",
+          "en": "dumplings"
+        },
+        {
+          "zh": "祭祖",
+          "en": "honor ancestors"
+        },
+        {
+          "zh": "冬菜",
+          "en": "winter vegetables"
+        },
+        {
+          "zh": "结冰",
+          "en": "freeze over"
+        },
+        {
+          "zh": "白菜",
+          "en": "Chinese cabbage"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -2654,8 +3148,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "这个时候，天气越来越冷，雨水慢慢变成了雪花。但因为大地还没有冻得特别结实，下的雪往往不大，所以古人亲切地称它为“小雪”。",
           "en": "During this time, the weather turns cold, and rain turns into snow. But because the ground is not yet frozen hard, the snow is still light — not too heavy. That's why it's called “Minor Snow.”",
           "short": {
-            "zh": "这个时候，天气越来越冷",
-            "en": "During this time, the weather turns cold"
+            "zh": "天气变冷，天上落下白色薄片，地面还没有冻硬。",
+            "en": "It turns cold, and thin white flakes fall while the ground is not frozen hard yet."
           }
         },
         {
@@ -2737,6 +3231,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "小雪",
+          "en": "Minor Snow"
+        },
+        {
+          "zh": "腊肉",
+          "en": "cured meat"
+        },
+        {
+          "zh": "香肠",
+          "en": "sausage"
+        },
+        {
+          "zh": "糍粑",
+          "en": "glutinous rice cake"
+        },
+        {
+          "zh": "雪花",
+          "en": "snowflake"
+        },
+        {
+          "zh": "冬眠",
+          "en": "hibernate"
+        }
+      ],
       "note": {
         "zh": "（借助AI，基于我对国内外语言习惯的了解进行调整）",
         "en": null
@@ -2780,8 +3300,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "到了这个时节，天气更加寒冷，降雪的机会增多，雪量也逐渐变大。地面上开始出现积雪，正是大雪纷飞的时候，所以古人形象地称它为“大雪”。",
           "en": "During this time, the weather becomes much colder, and snow falls more often and heavily. Snow begins to accumulate on the ground, making everything white. That's why it's called \"Major Snow.\"",
           "short": {
-            "zh": "这个时节，天气更加寒冷",
-            "en": "During this time, the weather becomes much colder"
+            "zh": "天气更冷，白色小片下得又急又密，地上很快积了一层。",
+            "en": "It is colder, and white flakes fall thick and fast, soon covering the ground."
           }
         },
         {
@@ -2876,6 +3396,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "大雪",
+          "en": "Major Snow"
+        },
+        {
+          "zh": "腌肉",
+          "en": "cured meat"
+        },
+        {
+          "zh": "红薯粥",
+          "en": "sweet potato porridge"
+        },
+        {
+          "zh": "结冰",
+          "en": "freeze over"
+        },
+        {
+          "zh": "雪花",
+          "en": "snowflake"
+        },
+        {
+          "zh": "年货",
+          "en": "New Year goods"
+        }
+      ],
       "note": {
         "zh": "（本文撰写过程中借助了AI查询资料。我已尽力求证了内容细节，语句也基于中英文语言习惯进行了打磨。如有不足之处，欢迎指正）",
         "en": null
@@ -2919,8 +3465,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“至”是“极、最”的意思。这一天，太阳离我们所在的北半球最远，所以是一年中白天最短、夜晚最长的一天。古人认为，寒冷的冬天到了极点，故称“冬至”。",
           "en": "On this day, the sun is farthest from the Northern Hemisphere, making it the shortest day and the longest night of the year. Ancient Chinese believed winter's cold had reached its peak, so they called it “Dong Zhi” (Winter's Extreme).",
           "short": {
-            "zh": "“至”是“极、最”的意思",
-            "en": "On this day, the sun is farthest from the Northern"
+            "zh": "冬天白天最短、夜晚最长，寒意到了极点。",
+            "en": "Winter has the shortest day and the longest night, with cold at its peak."
           }
         },
         {
@@ -3015,6 +3561,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "冬至",
+          "en": "Winter Solstice"
+        },
+        {
+          "zh": "饺子",
+          "en": "dumplings"
+        },
+        {
+          "zh": "汤圆",
+          "en": "sweet rice balls"
+        },
+        {
+          "zh": "数九",
+          "en": "counting the nines"
+        },
+        {
+          "zh": "团聚",
+          "en": "reunion"
+        },
+        {
+          "zh": "白昼",
+          "en": "daylight"
+        }
+      ],
       "note": {
         "zh": null,
         "en": null
@@ -3058,8 +3630,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“寒”就是寒冷。这时天气已经很冷，但还没有到一年中最冷的时候，所以称为“小寒”。不过，偷偷告诉你，虽然这个时节很冷，但白天已经开始慢慢变长啦。",
           "en": "At this time, it's already very cold, but not yet the coldest time of the year. So it's called “Minor Cold.” But here's a secret: even though it's chilly, the days are already starting to get longer!",
           "short": {
-            "zh": "“寒”就是寒冷",
-            "en": "At this time, it's already very cold"
+            "zh": "天气已经很冷，但还不是一年里最冷的时候。",
+            "en": "It is already very cold, but not yet the coldest time."
           }
         },
         {
@@ -3141,6 +3713,32 @@ window.SOLAR_TERM_UI_DATA = {
           }
         }
       ],
+      "vocabulary": [
+        {
+          "zh": "小寒",
+          "en": "Minor Cold"
+        },
+        {
+          "zh": "春联",
+          "en": "Spring Festival couplets"
+        },
+        {
+          "zh": "窗花",
+          "en": "paper cuttings"
+        },
+        {
+          "zh": "年货",
+          "en": "New Year goods"
+        },
+        {
+          "zh": "菜饭",
+          "en": "vegetable rice"
+        },
+        {
+          "zh": "白天",
+          "en": "daytime"
+        }
+      ],
       "note": {
         "zh": null,
         "en": null
@@ -3184,8 +3782,8 @@ window.SOLAR_TERM_UI_DATA = {
           "zh": "“大”在这里是“很、非常”的意思。这个时节是一年里最冷的时候，所以叫作“大寒”。",
           "en": "Here, “Major” means “very.” This is the coldest time of the whole year, so it’s called “Major Cold.”",
           "short": {
-            "zh": "“大”在这里是“很、非常”的意思",
-            "en": "Here, Major means very"
+            "zh": "天气非常非常冷，是一年里最冷的时候。",
+            "en": "It is extremely cold — the coldest time of the year."
           }
         },
         {
@@ -3265,6 +3863,32 @@ window.SOLAR_TERM_UI_DATA = {
             "zh": "",
             "en": ""
           }
+        }
+      ],
+      "vocabulary": [
+        {
+          "zh": "大寒",
+          "en": "Major Cold"
+        },
+        {
+          "zh": "除尘",
+          "en": "house cleaning"
+        },
+        {
+          "zh": "年糕",
+          "en": "rice cake"
+        },
+        {
+          "zh": "消寒糕",
+          "en": "cold-dispelling cake"
+        },
+        {
+          "zh": "春节",
+          "en": "Spring Festival"
+        },
+        {
+          "zh": "冰层",
+          "en": "ice layer"
         }
       ],
       "note": {
