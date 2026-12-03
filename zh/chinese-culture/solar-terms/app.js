@@ -2,6 +2,8 @@
   'use strict';
 
   var DATA = window.SOLAR_TERM_UI_DATA;
+  var AUDIO = window.SOLAR_TERM_AUDIO || null;
+  var AUDIO_TERMS = (AUDIO && AUDIO.terms) || {};
   var app = document.getElementById('app');
   var live = document.getElementById('live');
 
@@ -48,7 +50,7 @@
     stop: { zh: '停止', en: 'Stop' },
     rate: { zh: '语速', en: 'Speed' },
     speechTip: { zh: '点任意一段文字即可听它；再点一次停止。', en: 'Tap any paragraph to hear it; tap again to stop.' },
-    noSpeech: { zh: '当前浏览器不支持语音朗读，请换用 Chrome / Edge / Safari。', en: 'Speech is unavailable here. Try Chrome, Edge, or Safari.' },
+    noAudio: { zh: '音频文件未找到，请确认 audio 目录与 audio-manifest.js 已一起部署。', en: 'Audio files are missing. Check the audio folder and audio-manifest.js.' },
     readDone: { zh: '朗读完成', en: 'Finished reading' },
     paused: { zh: '已暂停', en: 'Paused' },
     resumed: { zh: '继续朗读', en: 'Resumed' },
@@ -81,7 +83,7 @@
     uiLang: stored('solar-terms.ui-lang', 'zh') === 'en' ? 'en' : 'zh',
     mode: MODES.indexOf(stored('solar-terms.read-mode', 'aligned')) >= 0
       ? stored('solar-terms.read-mode', 'aligned') : 'aligned',
-    rate: parseFloat(stored('solar-terms.rate', '0.9')) || 0.9,
+    rate: parseFloat(stored('solar-terms.audio-rate', '1')) || 1,
     season: 'all',
     query: '',
     tab: 'learn',
@@ -93,12 +95,19 @@
 
   var speech = {
     seq: 0, playing: false, paused: false,
-    queue: [], index: 0, single: false, last: null,
-    wakeLock: null, keepAlive: 0
+    queue: [], index: 0, part: 0, single: false, last: null,
+    wakeLock: null
   };
 
-  var synth = window.speechSynthesis || null;
-  var voices = [];
+  // Pre-generated MP3s replace the browser SpeechSynthesis voice.
+  var audioEl = null;
+  if (typeof Audio !== 'undefined') {
+    audioEl = new Audio();
+    audioEl.id = 'solar-audio';
+    audioEl.preload = 'auto';
+    audioEl.hidden = true;
+    if (document.body) document.body.appendChild(audioEl);
+  }
 
   function t(key) { return (I18N[key] && I18N[key][state.uiLang]) || key; }
   function esc(s) {
@@ -138,26 +147,13 @@
 
   // ---------- Speech ----------
 
-  function loadVoices() {
-    if (!synth) return;
-    voices = synth.getVoices() || [];
+  function termAudio(term) {
+    return (term && AUDIO_TERMS[term.id]) || null;
   }
-  function pickVoice(lang) {
-    var re = lang === 'zh' ? /^zh/i : /^en/i;
-    var list = voices.filter(function (v) { return re.test(v.lang || ''); });
-    if (!list.length) return null;
-    var pref = lang === 'zh' ? /zh[-_]CN/i : /en[-_]US/i;
-    for (var i = 0; i < list.length; i++) if (pref.test(list[i].lang || '')) return list[i];
-    return list[0];
-  }
-  function makeUtterance(text, lang) {
-    var u = new SpeechSynthesisUtterance(text);
-    u.lang = lang === 'zh' ? 'zh-CN' : 'en-US';
-    var v = pickVoice(lang);
-    if (v) u.voice = v;
-    u.rate = state.rate;
-    u.pitch = 1;
-    return u;
+  function partsForUnit(term, unit, lang) {
+    var au = termAudio(term);
+    var entry = au && au.units[unit];
+    return (entry && entry.audio[lang] && entry.audio[lang].parts) || [];
   }
   function acquireWakeLock() {
     if (!('wakeLock' in navigator) || speech.wakeLock) return;
@@ -189,14 +185,6 @@
       navigator.mediaSession.setActionHandler('stop', function () { stopSpeech(); });
     } catch (e) {}
   }
-  function keepAlive() {
-    clearInterval(speech.keepAlive);
-    speech.keepAlive = setInterval(function () {
-      if (speech.playing && !speech.paused && synth && synth.speaking) {
-        try { synth.resume(); } catch (e) {}
-      }
-    }, 10000);
-  }
   function clearHighlight() {
     var els = document.querySelectorAll('.speaking');
     for (var i = 0; i < els.length; i++) els[i].classList.remove('speaking');
@@ -223,140 +211,176 @@
     speech.paused = false;
     speech.queue = [];
     speech.index = 0;
+    speech.part = 0;
     speech.single = false;
     speech.last = null;
-    clearInterval(speech.keepAlive);
-    speech.keepAlive = 0;
     releaseWakeLock();
-    if (synth) { try { synth.cancel(); } catch (e) {} }
+    if (audioEl) {
+      try { audioEl.pause(); } catch (e) {}
+      try { audioEl.removeAttribute('src'); audioEl.load(); } catch (e) {}
+    }
     clearHighlight();
     updatePlayButton();
     if (!silent) announce('');
   }
   function buildQueue(term) {
     var q = [];
+    var au = termAudio(term);
+    if (!au) return q;
     term.units.forEach(function (u, i) {
-      if (state.mode === 'aligned') {
-        if (u.zh) q.push({ unit: i, lang: 'zh', text: u.zh });
-        if (u.en) q.push({ unit: i, lang: 'en', text: u.en });
-      } else if (state.mode === 'zh' && u.zh) {
-        q.push({ unit: i, lang: 'zh', text: u.zh });
-      } else if (state.mode === 'en' && u.en) {
-        q.push({ unit: i, lang: 'en', text: u.en });
-      }
+      var auUnit = au.units[i];
+      if (!auUnit) return;
+      ['zh', 'en'].forEach(function (lang) {
+        if (state.mode === 'aligned' || state.mode === lang) {
+          var parts = auUnit.audio[lang] && auUnit.audio[lang].parts;
+          if (parts && parts.length) q.push({ unit: i, lang: lang, parts: parts });
+        }
+      });
     });
     return q;
   }
-  function step(seq) {
+  function finish(seq) {
+    if (seq !== speech.seq) return;
+    stopSpeech(true);
+    announce(t('readDone'));
+  }
+  function playPart(seq) {
     var s = speech;
-    if (seq !== s.seq || !s.playing || s.paused) return;
-    if (s.index >= s.queue.length) {
-      stopSpeech(true);
-      announce(t('readDone'));
+    while (seq === s.seq && s.playing && !s.paused) {
+      var item = s.queue[s.index];
+      if (!item) { finish(seq); return; }
+      var part = item.parts[s.part];
+      if (!part) { s.index++; s.part = 0; continue; }
+      if (item.glossary != null) {
+        highlightGlossary(item.glossary, item.lang);
+        announce('');
+      } else {
+        highlight(item.unit, item.lang);
+        announce(progressLabel(item.unit, state.currentTerm.units.length));
+      }
+      try {
+        audioEl.playbackRate = state.rate;
+        audioEl.src = part.file;
+        audioEl.currentTime = 0;
+        var src = part.file;
+        var p = audioEl.play();
+        if (p && typeof p.catch === 'function') {
+          // A newer src aborts this play() promise; only stop on the active one.
+          p.catch(function () {
+            if (seq === speech.seq && audioEl.getAttribute('src') === src) stopSpeech();
+          });
+        }
+      } catch (e) { stopSpeech(); }
       return;
     }
-    var item = s.queue[s.index];
-    if (item.glossary != null) {
-      highlightGlossary(item.glossary, item.lang);
-      announce('');
-    } else {
-      highlight(item.unit, item.lang);
-      announce(progressLabel(item.unit, state.currentTerm.units.length));
-    }
-    var u = makeUtterance(item.text, item.lang);
-    u.onend = function () {
-      if (seq !== s.seq || !s.playing || s.paused) return;
-      s.index++;
-      step(seq);
-    };
-    u.onerror = function (e) {
-      if (e.error === 'interrupted' || e.error === 'canceled') return;
-      if (seq === s.seq && s.playing && !s.paused) { s.index++; step(seq); }
-    };
-    try { synth.speak(u); } catch (e) { stopSpeech(); }
   }
+  function onEnded() {
+    var s = speech;
+    if (!s.playing || s.paused) return;
+    var seq = s.seq;
+    var item = s.queue[s.index];
+    if (!item) return;
+    s.part++;
+    if (s.part >= item.parts.length) { s.index++; s.part = 0; }
+    if (s.index >= s.queue.length) finish(seq);
+    else playPart(seq);
+  }
+  function onAudioError() { onEnded(); }
   function playFrom(start) {
-    if (!synth) { announce(t('noSpeech')); return; }
+    if (!audioEl || !termAudio(state.currentTerm)) { announce(t('noAudio')); return; }
     stopSpeech(true);
     var s = speech;
     s.queue = buildQueue(state.currentTerm);
-    if (!s.queue.length) { announce(t('readDone')); return; }
+    if (!s.queue.length) { announce(t('noAudio')); return; }
     s.index = Math.max(0, Math.min(start || 0, s.queue.length - 1));
+    s.part = 0;
     s.playing = true;
     s.paused = false;
     s.single = false;
+    s.last = null;
     acquireWakeLock();
     setMediaSession(state.currentTerm);
-    keepAlive();
     updatePlayButton();
-    step(s.seq);
+    playPart(s.seq);
   }
   function togglePlay() {
-    if (!synth) { announce(t('noSpeech')); return; }
+    if (!audioEl || !termAudio(state.currentTerm)) { announce(t('noAudio')); return; }
     if (speech.playing && !speech.paused) {
-      try { synth.pause(); } catch (e) {}
+      try { audioEl.pause(); } catch (e) {}
       speech.paused = true;
       updatePlayButton();
       announce(t('paused'));
     } else if (speech.playing && speech.paused) {
-      try { synth.resume(); } catch (e) {}
+      var seq = speech.seq;
+      var src = audioEl.getAttribute('src');
       speech.paused = false;
       updatePlayButton();
       announce(t('resumed'));
+      var p;
+      try { p = audioEl.play(); } catch (e) { stopSpeech(); return; }
+      if (p && typeof p.catch === 'function') {
+        p.catch(function () {
+          if (seq === speech.seq && audioEl.getAttribute('src') === src) stopSpeech();
+        });
+      }
+      acquireWakeLock();
     } else {
       playFrom(0);
     }
   }
   function speakOnce(unit, lang) {
-    if (!synth) { announce(t('noSpeech')); return; }
+    if (!audioEl) { announce(t('noAudio')); return; }
     var s = speech;
     if (s.single && s.last && s.last.unit === unit && s.last.lang === lang) {
       stopSpeech();
       return;
     }
+    var parts = partsForUnit(state.currentTerm, unit, lang);
+    if (!parts.length) { announce(t('noAudio')); return; }
     stopSpeech(true);
+    s.queue = [{ unit: unit, lang: lang, parts: parts }];
+    s.index = 0;
+    s.part = 0;
     s.single = true;
     s.playing = true;
     s.paused = false;
     s.last = { unit: unit, lang: lang };
     acquireWakeLock();
-    keepAlive();
     updatePlayButton();
-    var seq = s.seq;
-    var text = state.currentTerm.units[unit][lang];
-    highlight(unit, lang);
-    announce(progressLabel(unit, state.currentTerm.units.length));
-    var u = makeUtterance(text, lang);
-    u.onend = function () { if (seq === s.seq) stopSpeech(true); };
-    u.onerror = function (e) {
-      if (e.error === 'interrupted' || e.error === 'canceled') return;
-      if (seq === s.seq) stopSpeech(true);
-    };
-    try { synth.speak(u); } catch (e) { stopSpeech(); }
+    playPart(s.seq);
   }
   function speakGlossaryRow(index) {
-    if (!synth) { announce(t('noSpeech')); return; }
+    if (!audioEl) { announce(t('noAudio')); return; }
     var s = speech;
     if (s.single && s.last && s.last.glossary === index) {
       stopSpeech();
       return;
     }
-    var item = state.currentTerm.vocabulary[index];
-    if (!item) return;
+    var au = termAudio(state.currentTerm);
+    var item = au && au.vocabulary[index];
+    if (!item || !item.audio.zh.parts.length || !item.audio.en.parts.length) {
+      announce(t('noAudio'));
+      return;
+    }
     stopSpeech(true);
     s.queue = [
-      { glossary: index, lang: 'zh', text: item.zh },
-      { glossary: index, lang: 'en', text: item.en }
+      { glossary: index, lang: 'zh', parts: item.audio.zh.parts },
+      { glossary: index, lang: 'en', parts: item.audio.en.parts }
     ];
     s.index = 0;
+    s.part = 0;
     s.single = true;
     s.playing = true;
     s.paused = false;
     s.last = { glossary: index };
     acquireWakeLock();
-    keepAlive();
     updatePlayButton();
-    step(s.seq);
+    playPart(s.seq);
+  }
+
+  if (audioEl) {
+    audioEl.addEventListener('ended', onEnded);
+    audioEl.addEventListener('error', onAudioError);
   }
 
   // ---------- Routing ----------
@@ -536,7 +560,7 @@
   function renderLearn(term) {
     var panel = document.getElementById('tabPanel');
     var modes = [['aligned', t('modeAligned')], ['zh', t('modeZh')], ['en', t('modeEn')], ['glossary', t('modeGlossary')]];
-    var rateOptions = [0.7, 0.9, 1.1];
+    var rateOptions = [0.9, 1, 1.1];
     var isGlossary = state.mode === 'glossary';
 
     var toolbar = '<section class="learn-toolbar">' +
@@ -562,17 +586,17 @@
 
     if (!isGlossary) {
       updatePlayButton();
-      if (!synth) {
+      if (!audioEl || !termAudio(term)) {
         document.getElementById('playBtn').disabled = true;
         document.getElementById('restartBtn').disabled = true;
         var hint = panel.querySelector('.hint');
-        if (hint) hint.textContent = t('noSpeech');
+        if (hint) hint.textContent = t('noAudio');
       }
-    } else if (!synth) {
+    } else if (!audioEl || !termAudio(term)) {
       var buttons = panel.querySelectorAll('.glossary-speak');
       for (var n = 0; n < buttons.length; n++) {
         buttons[n].disabled = true;
-        buttons[n].title = t('noSpeech');
+        buttons[n].title = t('noAudio');
       }
     }
 
@@ -601,8 +625,8 @@
       document.getElementById('playBtn').addEventListener('click', togglePlay);
       document.getElementById('restartBtn').addEventListener('click', function () { playFrom(0); });
       document.getElementById('rateSel').addEventListener('change', function () {
-        state.rate = parseFloat(this.value) || 0.9;
-        save('solar-terms.rate', String(state.rate));
+        state.rate = parseFloat(this.value) || 1;
+        save('solar-terms.audio-rate', String(state.rate));
         stopSpeech();
       });
       var texts = panel.querySelectorAll('.unit-text');
@@ -840,10 +864,6 @@
     else renderLearn(term);
   }
 
-  if (synth) {
-    loadVoices();
-    if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = loadVoices;
-  }
   window.addEventListener('hashchange', render);
   window.addEventListener('pagehide', function () { stopSpeech(true); });
   render();
