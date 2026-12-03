@@ -50,7 +50,9 @@ def pinyin_to_ssml(pinyin):
             tone = TONE_MARKS[ch]
         else:
             out.append(ch)
-    text = "".join(out).replace("ü", "v").replace("ê", "e")
+    # NFD 会把 ü/ǜ 拆成 u + U+0308；腾讯 py 音素只接受 v。
+    text = ("".join(out).replace("u\u0308", "v").replace("\u0308", "")
+            .replace("ü", "v").replace("ê", "e"))
     return text + str(tone)
 
 

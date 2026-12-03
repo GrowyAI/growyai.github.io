@@ -173,7 +173,7 @@ def main():
         ok_all = (last_title != first_title and new_title == first_title)
         print("PASS" if ok_all else "FAIL", "列表循环回绕（全部）", last_title, "->", new_title)
 
-        # 经典课文没有册次按钮：搜索结果里跨册次回绕（女娲造人 → 中国人失掉自信力了吗）
+        # 经典课文在「全部」下跨分组回绕（女娲造人 → 中国人失掉自信力了吗）
         page.reload()
         page.wait_for_timeout(300)
         page.locator('.corpus-btn[data-corpus="juniorProse"]').click()

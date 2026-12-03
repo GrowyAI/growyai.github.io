@@ -62,6 +62,10 @@ def parse_md(raw):
         # 版式残留：注释块、签名 div、HTML 标签、Markdown 注释
         block = re.sub(r"<!--[\s\S]*?-->", "", block)
         block = re.sub(r'<div[^>]*article-signature[^>]*>[\s\S]*?</div>', "", block)
+        # 题注式成文日期 div（如「（1939年12月21日）」）单独成段时非正文，整块丢弃；
+        # 仅匹配全角括号 + 阿拉伯数字年月日，避免误删「1856年4月14日在伦敦」等正文行
+        if re.fullmatch(r'<div class="article-date"[^>]*>\s*（\d{4}年\d{1,2}月\d{1,2}日）\s*</div>', block):
+            continue
         block = re.sub(r"</?(?:p|div|br|span|strong|em)[^>]*>", "", block)
         parts = []
         for x in block.split("\n"):
@@ -172,7 +176,14 @@ PUBLIC_DOMAIN_TITLES = {
 }
 
 
+# 用户 2026-12-03 明确确认纳入的两篇（作者逝世 1976，恰满 50 年临界）。
+# 策略 A 默认 ≤1975，此处按用户决定对这两篇单独放行；重跑本脚本不会被过滤掉。
+FORCE_INCLUDE_TITLES = {"纪念白求恩", "回忆我的母亲"}
+
+
 def copyright_ok(title, author):
+    if title in FORCE_INCLUDE_TITLES:
+        return True
     a = author or AUTHOR_BY_TITLE.get(title, "")
     if a in DEATH:
         return DEATH[a] <= 1975

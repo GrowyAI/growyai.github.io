@@ -24,11 +24,11 @@ def main():
 
         expected = {
             "primary": (123, "小学·必背古诗文"),
-            "prose": (8, "小学·经典课文"),
+            "prose": (11, "小学·经典课文"),
             "junior": (126, "初中·必背古诗文"),
-            "juniorProse": (18, "初中·经典课文"),
+            "juniorProse": (20, "初中·经典课文"),
             "senior": (98, "高中·必背古诗文"),
-            "seniorProse": (11, "高中·经典课文"),
+            "seniorProse": (13, "高中·经典课文"),
         }
         tabs = page.locator(".corpus-btn").all_inner_texts()
         ok &= check("六个板块入口", len(tabs) == 6, str(tabs))
@@ -39,11 +39,33 @@ def main():
             active = page.locator(".corpus-btn.active").inner_text()
             ok &= check(label + f" {count} 篇", n == count and active == label,
                         f"n={n} active={active}")
-            is_classic = key in ("prose", "juniorProse", "seniorProse")
             stage_visible = page.locator("#stages").is_visible()
-            ok &= check(label + (" 无册次按钮" if is_classic else " 有册次按钮"),
-                        stage_visible != is_classic,
-                        f"stageVisible={stage_visible}")
+            labels = page.locator(".stage-btn").all_inner_texts()
+            ok &= check(label + " 有二级筛选", stage_visible and len(labels) > 1,
+                        f"stageVisible={stage_visible} labels={labels}")
+
+        # 经典课文按学段分组，且「全部」保留
+        classic_groups = {
+            "prose": (["全部", "1-3年级", "4-6年级"], [4, 7]),
+            "juniorProse": (["全部", "七年级", "八年级", "九年级"], [12, 5, 3]),
+            "seniorProse": (["全部", "必修上册", "必修下册", "选择性必修下册"], [4, 7, 2]),
+        }
+        for key, (groups, counts) in classic_groups.items():
+            page.locator(f'.corpus-btn[data-corpus="{key}"]').click()
+            page.wait_for_timeout(120)
+            actual = page.locator(".stage-btn").all_inner_texts()
+            ok &= check(key + " 分组按钮", actual == groups, str(actual))
+            for group, n in zip(groups[1:], counts):
+                page.locator(f'.stage-btn[data-group="{group}"]').click()
+                page.wait_for_timeout(100)
+                got = page.locator(".poem-item").count()
+                heads = page.evaluate("() => Array.from(document.querySelectorAll('#list > .list-empty')).map(e=>e.textContent)")
+                ok &= check(key + " " + group + f" {n} 篇", got == n and heads == [group],
+                            f"n={got} heads={heads}")
+            page.locator(".stage-btn").first.click()
+            page.wait_for_timeout(100)
+            ok &= check(key + " 全部恢复", page.locator(".poem-item").count() ==
+                        expected[key][0], str(page.locator(".poem-item").count()))
 
         # 高中必背：古文体裁进入长文模式（>200 字），短诗词不进入
         page.locator('.corpus-btn[data-corpus="senior"]').click()

@@ -9,7 +9,8 @@
     junior: '初中·必背古诗文', juniorProse: '初中·经典课文',
     senior: '高中·必背古诗文', seniorProse: '高中·经典课文'
   };
-  // 经典课文每个学段不足 20 篇，不再按册次显示二级筛选，合并为一个列表。
+  // 经典课文按学段自定义分组（小学 1-3 / 4-6 年级，初中按年级，高中按有数据的册次）；
+  // 必背古诗文仍按原始册次筛选。
   var CLASSIC_CORPORA = { prose: 1, juniorProse: 1, seniorProse: 1 };
   // 超过 200 字符（含标点）的古文/文章自动进入长文模式；短诗词不会触及。
   // 数据可用 textMode:'short'/'poem' 显式关闭，或用 'long' 显式开启。
@@ -224,13 +225,36 @@
     return 999;
   }
 
-  // 按当前数据集实际出现的册次排序（小学 1-6 年级 / 初中 7-9 年级）
-  function stageOrder() {
+  // 经典课文的分组：小学按 1-3 / 4-6 年级，初中按年级（不分上下册），
+  // 高中按册次但去掉「高中」前缀；必背古诗文沿用原始册次。
+  var CLASSIC_GROUPS = {
+    prose: function (stage) {
+      var m = /([一二三四五六七八九])年级/.exec(stage || '');
+      var g = m ? CN_NUM[m[1]] : 0;
+      return g > 0 && g <= 3 ? '1-3年级' : '4-6年级';
+    },
+    juniorProse: function (stage) {
+      var m = /([一二三四五六七八九])年级/.exec(stage || '');
+      return m ? m[1] + '年级' : (stage || '其他');
+    },
+    seniorProse: function (stage) {
+      return (stage || '').replace(/^高中/, '') || '其他';
+    }
+  };
+  function groupOf(p) {
+    var fn = CLASSIC_GROUPS[state.corpus];
+    return fn ? fn(p.stage) : p.stage;
+  }
+
+  // 分组顺序按组内最早册次排，只列数据中实际出现的分组。
+  function groupOrder() {
     var seen = {}, out = [];
-    poems.forEach(function (p) {
-      if (p.stage && !seen[p.stage]) { seen[p.stage] = 1; out.push(p.stage); }
+    poems.slice().sort(function (a, b) {
+      return stageRank(a.stage) - stageRank(b.stage);
+    }).forEach(function (p) {
+      var g = groupOf(p);
+      if (g && !seen[g]) { seen[g] = 1; out.push(g); }
     });
-    out.sort(function (a, b) { return stageRank(a) - stageRank(b); });
     return out;
   }
 
@@ -261,19 +285,21 @@
     if (poems.length) selectPoem(poems[0].id);
   }
 
-  // 当前可见列表：册次筛选 + 搜索，顺序与左侧列表一致。
-  // 循环也走这份列表：用户选「全部」时就跨年级一气读完；经典课文自然跨册次循环。
+  // 当前可见列表：分组筛选 + 搜索，顺序与左侧列表一致。
+  // 循环也走这份列表：用户选「全部」时就跨分组一气读完。
   function visiblePoems() {
     var q = ($('search') ? $('search').value : '').trim();
-    var stage = state.stageFilter;
+    var group = state.stageFilter;
     var list = poems.filter(function (p) {
-      if (stage && p.stage !== stage) return false;
+      if (group && groupOf(p) !== group) return false;
       if (q && p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return false;
       return true;
     });
-    var order = stageOrder();
+    var order = groupOrder();
     list.sort(function (a, b) {
-      var d = order.indexOf(a.stage) - order.indexOf(b.stage);
+      var d = order.indexOf(groupOf(a)) - order.indexOf(groupOf(b));
+      if (d !== 0) return d;
+      d = stageRank(a.stage) - stageRank(b.stage);
       return d !== 0 ? d : a.id.localeCompare(b.id);
     });
     return list;
@@ -282,15 +308,11 @@
   function renderStageFilters() {
     var box = $('stages');
     box.innerHTML = '';
-    if (CLASSIC_CORPORA[state.corpus]) {
-      // 经典课文篇数少，隐藏册次按钮，统一按册次分组列在一个列表里。
-      state.stageFilter = null;
-      box.style.display = 'none';
-      return;
-    }
     box.style.display = '';
+    var groups = groupOrder();
+    if (state.stageFilter && groups.indexOf(state.stageFilter) < 0) state.stageFilter = null;
     var all = document.createElement('button');
-    all.className = 'stage-btn active';
+    all.className = 'stage-btn' + (state.stageFilter ? '' : ' active');
     all.textContent = '全部';
     all.onclick = function () {
       setActiveStage(this);
@@ -298,14 +320,15 @@
       renderList();
     };
     box.appendChild(all);
-    stageOrder().forEach(function (s) {
+    groups.forEach(function (g) {
       var b = document.createElement('button');
-      b.className = 'stage-btn';
-      b.textContent = s.replace('年级', '');
-      b.dataset.stage = s;
+      b.className = 'stage-btn' + (state.stageFilter === g ? ' active' : '');
+      b.textContent = CLASSIC_CORPORA[state.corpus] ? g : g.replace('年级', '');
+      b.dataset.stage = g;
+      b.dataset.group = g;
       b.onclick = function () {
         setActiveStage(this);
-        state.stageFilter = this.dataset.stage;
+        state.stageFilter = this.dataset.group;
         renderList();
       };
       box.appendChild(b);
@@ -325,17 +348,18 @@
       box.innerHTML = '<div class="list-empty">没有匹配的篇目</div>';
       return;
     }
-    var lastStage = null;
+    var lastGroup = null;
     list.forEach(function (p) {
-      if (p.stage !== lastStage) {
+      var g = groupOf(p);
+      if (g !== lastGroup) {
         var h = document.createElement('div');
         h.className = 'list-empty';
         h.style.padding = '12px 18px 4px';
         h.style.fontWeight = '600';
         h.style.color = 'var(--accent)';
-        h.textContent = p.stage;
+        h.textContent = g;
         box.appendChild(h);
-        lastStage = p.stage;
+        lastGroup = g;
       }
       var d = document.createElement('div');
       d.className = 'poem-item' + (state.poem && state.poem.id === p.id ? ' active' : '');

@@ -227,10 +227,12 @@ def main():
         ok &= check("初中首篇", page.locator("#title").inner_text() == "观沧海")
         page.locator('.corpus-btn[data-corpus="prose"]').click()
         page.wait_for_timeout(150)
-        ok &= check("小学课文 8 篇", page.locator(".poem-item").count() == 8,
+        ok &= check("小学课文 11 篇", page.locator(".poem-item").count() == 11,
                     str(page.locator(".poem-item").count()))
-        ok &= check("经典课文无册次按钮", not page.locator("#stages").is_visible(),
-                    str(page.locator(".stage-btn").count()))
+        ok &= check("经典课文分组按钮", page.locator("#stages").is_visible() and
+                    page.locator(".stage-btn").all_inner_texts() ==
+                    ["全部", "1-3年级", "4-6年级"],
+                    str(page.locator(".stage-btn").all_inner_texts()))
         for key, label in [("juniorProse", "初中经典课文"), ("senior", "高中必背"),
                            ("seniorProse", "高中经典课文")]:
             page.locator(f'.corpus-btn[data-corpus="{key}"]').click()
