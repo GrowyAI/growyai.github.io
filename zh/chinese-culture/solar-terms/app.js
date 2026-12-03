@@ -15,8 +15,6 @@
   TERMS.forEach(function (t) { BY_ID[t.id] = t; });
 
   var I18N = {
-    brand: { zh: '二十四节气', en: '24 Solar Terms' },
-    brandSub: { zh: '中英亲子共学', en: 'Learn together in two languages' },
     title: { zh: '二十四节气', en: 'The 24 Solar Terms' },
     subtitle: {
       zh: '一起来用中英文认识四季的变化。搜一搜、读一读，再挑战一下。',
@@ -31,7 +29,9 @@
     continueLabel: { zh: '接着学：', en: 'Continue: ' },
     emptyTitle: { zh: '没有找到节气', en: 'No solar term found' },
     emptyHint: { zh: '换个关键词，或点季节筛选看看。', en: 'Try another keyword or a season filter.' },
-    back: { zh: '返回全部节气', en: 'All terms' },
+    back: { zh: '返回', en: 'Back' },
+    backHomeAria: { zh: '返回首页', en: 'Back to home' },
+    backTermsAria: { zh: '返回全部节气', en: 'Back to all terms' },
     learn: { zh: '学一学', en: 'Learn' },
     challenge: { zh: '小挑战', en: 'Challenge' },
     modeAligned: { zh: '中英对照', en: 'Aligned' },
@@ -49,7 +49,6 @@
     readDone: { zh: '朗读完成', en: 'Finished reading' },
     paused: { zh: '已暂停', en: 'Paused' },
     resumed: { zh: '继续朗读', en: 'Resumed' },
-    about: { zh: '关于本文', en: 'About this article' },
     source: { zh: '查看原文', en: 'Source' },
     challengeIntro: { zh: '3 道小题，选完再提交。答错也没关系。', en: 'Three quick questions. Choose, then submit. It is fine to get one wrong.' },
     badgeWhy: { zh: '名称释义', en: 'Name' },
@@ -385,11 +384,10 @@
     return list;
   }
 
-  function headerHtml() {
+  function headerHtml(backHref, ariaKey) {
     return '<header class="topbar">' +
-      '<div class="brand"><span class="brand-mark">🌿</span><div>' +
-      '<div class="brand-text">' + esc(t('brand')) + '</div>' +
-      '<div class="brand-sub">' + esc(t('brandSub')) + '</div></div></div>' +
+      '<a class="back-link" href="' + esc(backHref) + '" aria-label="' + esc(t(ariaKey)) + '">' +
+      esc(t('back')) + '</a>' +
       '<div class="lang-switch" role="group" aria-label="Language">' +
       '<button type="button" data-lang="zh" class="' + (state.uiLang === 'zh' ? 'active' : '') + '">中文</button>' +
       '<button type="button" data-lang="en" class="' + (state.uiLang === 'en' ? 'active' : '') + '">EN</button>' +
@@ -398,11 +396,11 @@
 
   function cardHtml(term) {
     return '<a class="term-card season-' + term.season + '" href="#/term/' + term.id + '">' +
+      '<span class="season-tag">' + esc(term.seasonLabel.zh) + ' · ' + esc(term.seasonLabel.en) + '</span>' +
       '<div class="card-emoji">' + esc(term.emoji) + '</div>' +
       '<div class="card-name">' + esc(term.name_zh) + '</div>' +
-      '<div class="card-en">' + esc(term.name_en) + '</div>' +
-      '<div class="card-meta"><span class="season-tag">' + esc(term.seasonLabel.zh) + ' · ' + esc(term.seasonLabel.en) + '</span>' +
-      '<span>' + esc(termNo(term.order)) + '</span></div></a>';
+      '<div class="card-en"><span class="card-en-name">' + esc(term.name_en) + '</span>' +
+      '<span class="card-num">' + esc(termNo(term.order)) + '</span></div></a>';
   }
 
   function renderGrid() {
@@ -425,7 +423,7 @@
       ['autumn', t('autumn')], ['winter', t('winter')]];
     var last = stored('solar-terms.last-term', '');
     var lastTerm = BY_ID[last];
-    app.innerHTML = headerHtml() + '<main class="wrap">' +
+    app.innerHTML = headerHtml('/zh/', 'backHomeAria') + '<main class="wrap">' +
       '<h1 class="page-title">' + esc(t('title')) + '</h1>' +
       '<p class="page-sub">' + esc(t('subtitle')) + '</p>' +
       (lastTerm ? '<p class="continue-row">' + esc(t('continueLabel')) +
@@ -507,8 +505,6 @@
     var panel = document.getElementById('tabPanel');
     var modes = [['aligned', t('modeAligned')], ['zh', t('modeZh')], ['en', t('modeEn')], ['both', t('modeBoth')]];
     var rateOptions = [0.7, 0.9, 1.1];
-    var noteHtml = term.note && term.note.zh
-      ? '<details class="note"><summary>' + esc(t('about')) + '</summary><p>' + esc(term.note.zh) + '</p></details>' : '';
 
     panel.innerHTML = '<section class="learn-toolbar">' +
       '<div class="segment" role="group" aria-label="Reading mode">' + modes.map(function (m) {
@@ -523,7 +519,7 @@
       }).join('') + '</select></label>' +
       '<span class="status" id="speechStatus" aria-live="polite"></span></div>' +
       '<p class="hint">' + esc(t('speechTip')) + '</p></section>' +
-      '<div class="units">' + unitsHtml(term) + '</div>' + noteHtml;
+      '<div class="units">' + unitsHtml(term) + '</div>';
 
     updatePlayButton();
     if (!synth) {
@@ -591,9 +587,16 @@
   function generateQuestions(term) {
     var otherTerms = TERMS.filter(function (x) { return x.id !== term.id; });
     var ownWhy = term.units.filter(function (u) { return u.type === 'why'; })[0];
-    var otherWhys = shuffle(otherTerms).slice(0, 3).map(function (x) {
-      return x.units.filter(function (u) { return u.type === 'why'; })[0];
+    var seenWhy = {};
+    seenWhy[shortText(ownWhy)] = true;
+    var otherWhys = [];
+    shuffle(otherTerms).forEach(function (x) {
+      var u = x.units.filter(function (v) { return v.type === 'why'; })[0];
+      if (!u || seenWhy[shortText(u)]) return;
+      seenWhy[shortText(u)] = true;
+      otherWhys.push(u);
     });
+    otherWhys = otherWhys.slice(0, 3);
     var whyOptions = shuffle([ownWhy].concat(otherWhys)).map(function (u) {
       return unitOption(u, u === ownWhy);
     });
@@ -761,8 +764,7 @@
 
   function renderDetail() {
     var term = state.currentTerm;
-    app.innerHTML = headerHtml() + '<main class="wrap season-' + term.season + '">' +
-      '<a class="back" href="#/">← ' + esc(t('back')) + '</a>' +
+    app.innerHTML = headerHtml('#/', 'backTermsAria') + '<main class="wrap season-' + term.season + '">' +
       '<section class="hero season-' + term.season + '">' +
       '<div class="hero-emoji">' + esc(term.emoji) + '</div>' +
       '<div><h1>' + esc(term.name_zh) + '<small>' + esc(term.name_en) + '</small></h1>' +
