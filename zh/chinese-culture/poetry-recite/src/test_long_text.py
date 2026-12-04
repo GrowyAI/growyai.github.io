@@ -27,6 +27,8 @@ def main():
 
         page.locator('[data-corpus="prose"]').click()
         page.wait_for_timeout(150)
+        page.locator('.poem-item', has_text="落花生").first.click()
+        page.wait_for_timeout(150)
         ok &= check("课文标题", page.locator("#title").inner_text() == "落花生")
         ok &= check("长文本模式开启", page.locator("#text").evaluate(
             "e => e.classList.contains('long-text')"))
@@ -95,7 +97,9 @@ def main():
 
         disp = page.locator("#explainPanel").evaluate("e => getComputedStyle(e).display")
         vbtn = page.locator("#readVern").evaluate("e => getComputedStyle(e).display")
-        ok &= check("无注释解说时面板隐藏", disp == "none", disp)
+        ok &= check("有注释时面板显示", disp != "none", disp)
+        ok &= check("落花生注释 11 条", page.locator("#explainNotes .ni").count() == 11,
+                    str(page.locator("#explainNotes .ni").count()))
         ok &= check("无解说时读解说按钮隐藏", vbtn == "none", vbtn)
 
         # 点击第二段直接进入朗读，验证按句整块高亮（无音频回退路径）

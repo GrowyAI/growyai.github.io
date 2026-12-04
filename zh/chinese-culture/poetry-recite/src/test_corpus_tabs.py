@@ -27,7 +27,7 @@ def main():
             "prose": (11, "小学·经典课文"),
             "junior": (126, "初中·必背古诗文"),
             "juniorProse": (20, "初中·经典课文"),
-            "senior": (98, "高中·必背古诗文"),
+            "senior": (70, "高中·必背古诗文"),  # 旧选修 28 篇（h选修_71~98）按 hidden_ids.json 全部隐藏
             "seniorProse": (13, "高中·经典课文"),
         }
         tabs = page.locator(".corpus-btn").all_inner_texts()

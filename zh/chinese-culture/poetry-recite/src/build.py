@@ -32,10 +32,14 @@ def main():
     audio_path = os.path.join(ROOT, "data", "audio_manifest.json")
     audio = read(audio_path) if os.path.exists(audio_path) else "{}"
     json.loads(audio)  # 校验
+    hidden_path = os.path.join(ROOT, "data", "hidden_ids.json")
+    hidden = read(hidden_path) if os.path.exists(hidden_path) else "[]"
+    json.loads(hidden)  # 校验
 
     out = tpl.replace("/*__CSS__*/", css)
     out = out.replace("/*__CORPORA__*/", "{" + ",".join(corpora) + "}")
     out = out.replace("/*__AUDIO__*/", audio)
+    out = out.replace("/*__HIDDEN__*/", hidden)
     out = out.replace("/*__JS__*/", js)
     out = out.replace('<div id="empty" class="empty-main">从左侧选一篇古诗文开始</div>', "")
     out = out.replace('<div id="content" style="display:none">', '<div id="content">')

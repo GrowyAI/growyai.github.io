@@ -4,6 +4,10 @@
 
   // 六个板块：小学/初中/高中各有「必背古诗文」和「经典课文」（作者逝世 50 年以上的课文）
   var CORPORA = window.CORPORA || { primary: window.POEMS || [] };
+  // 原文尚未可靠确认的篇目仍在数据中，但不进入列表、分组、循环和初始选中。
+  var HIDDEN_IDS = {};
+  (window.HIDDEN_IDS || []).forEach(function (id) { HIDDEN_IDS[id] = 1; });
+  function isHidden(p) { return !!(p && HIDDEN_IDS[p.id]); }
   var CORPUS_LABELS = {
     primary: '小学·必背古诗文', prose: '小学·经典课文',
     junior: '初中·必背古诗文', juniorProse: '初中·经典课文',
@@ -191,7 +195,8 @@
     } else {
       setHint('当前浏览器不支持语音朗读，请换用 Chrome / Edge / Safari。');
     }
-    if (poems.length) selectPoem(poems[0].id);
+    var first = visiblePoems()[0];
+    if (first) selectPoem(first.id);
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(layoutPinyinOverlaps);
     }
@@ -252,6 +257,7 @@
     poems.slice().sort(function (a, b) {
       return stageRank(a.stage) - stageRank(b.stage);
     }).forEach(function (p) {
+      if (isHidden(p)) return;
       var g = groupOf(p);
       if (g && !seen[g]) { seen[g] = 1; out.push(g); }
     });
@@ -282,7 +288,8 @@
     renderCorpusTabs();
     renderStageFilters();
     renderList();
-    if (poems.length) selectPoem(poems[0].id);
+    var first = visiblePoems()[0];
+    if (first) selectPoem(first.id);
   }
 
   // 当前可见列表：分组筛选 + 搜索，顺序与左侧列表一致。
@@ -291,6 +298,7 @@
     var q = ($('search') ? $('search').value : '').trim();
     var group = state.stageFilter;
     var list = poems.filter(function (p) {
+      if (isHidden(p)) return false;
       if (group && groupOf(p) !== group) return false;
       if (q && p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return false;
       return true;

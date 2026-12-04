@@ -1,0 +1,3181 @@
+{
+ "g1上_0": {
+  "corpus": "poems.json",
+  "length": 35,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第五单元/江南.md",
+  "status": "verified",
+  "title": "江南",
+  "volume": "01a-一年级上册"
+ },
+ "g1上_1": {
+  "corpus": "poems.json",
+  "length": 22,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第六单元/对韵歌.md",
+  "status": "verified",
+  "title": "对韵歌",
+  "volume": "01a-一年级上册"
+ },
+ "g1上_2": {
+  "corpus": "poems.json",
+  "length": 18,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第一单元/语文园地一.md",
+  "status": "verified",
+  "title": "咏鹅",
+  "volume": "01a-一年级上册"
+ },
+ "g1上_3": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第二单元/语文园地二.md",
+  "status": "verified",
+  "title": "画",
+  "volume": "01a-一年级上册"
+ },
+ "g1上_4": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第四单元/语文园地四.md",
+  "status": "verified",
+  "title": "悯农二首·其二",
+  "volume": "01a-一年级上册"
+ },
+ "g1上_5": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第六单元/语文园地六.md",
+  "status": "verified",
+  "title": "古朗月行(节选)",
+  "volume": "01a-一年级上册"
+ },
+ "g1上_6": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第八单元/语文园地八.md",
+  "status": "verified",
+  "title": "风",
+  "volume": "01a-一年级上册"
+ },
+ "g1下_10": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第六单元/古诗二首.md",
+  "status": "verified",
+  "title": "池上",
+  "volume": "01b-一年级下册"
+ },
+ "g1下_11": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第六单元/古诗二首.md",
+  "status": "verified",
+  "title": "小池",
+  "volume": "01b-一年级下册"
+ },
+ "g1下_12": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第一单元/语文园地一.md",
+  "status": "verified",
+  "title": "春晓",
+  "volume": "01b-一年级下册"
+ },
+ "g1下_13": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第二单元/语文园地二.md",
+  "status": "verified",
+  "title": "寻隐者不遇",
+  "volume": "01b-一年级下册"
+ },
+ "g1下_14": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第三单元/语文园地三.md",
+  "status": "verified",
+  "title": "赠汪伦",
+  "volume": "01b-一年级下册"
+ },
+ "g1下_15": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第八单元/语文园地八.md",
+  "status": "verified",
+  "title": "画鸡",
+  "volume": "01b-一年级下册"
+ },
+ "g1下_7": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第四单元/静夜思.md",
+  "status": "verified",
+  "title": "静夜思",
+  "volume": "01b-一年级下册"
+ },
+ "g1下_8": {
+  "corpus": "poems.json",
+  "length": 48,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第五单元/古对今.md",
+  "status": "verified",
+  "title": "古对今",
+  "volume": "01b-一年级下册"
+ },
+ "g1下_9": {
+  "corpus": "poems.json",
+  "length": 48,
+  "method": "md",
+  "source": "yuwen-docs/01b-一年级下册/text/第五单元/人之初.md",
+  "status": "verified",
+  "title": "人之初",
+  "volume": "01b-一年级下册"
+ },
+ "g2上_16": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/02a-二年级上册/text/第四单元/古诗二首.md",
+  "status": "verified",
+  "title": "登鹳雀楼",
+  "volume": "02a-二年级上册"
+ },
+ "g2上_17": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/02a-二年级上册/text/第四单元/古诗二首.md",
+  "status": "verified",
+  "title": "望庐山瀑布",
+  "volume": "02a-二年级上册"
+ },
+ "g2上_18": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/02a-二年级上册/text/第七单元/古诗二首.md",
+  "status": "verified",
+  "title": "江雪",
+  "volume": "02a-二年级上册"
+ },
+ "g2上_19": {
+  "corpus": "poems.json",
+  "length": 27,
+  "method": "md",
+  "source": "yuwen-docs/02a-二年级上册/text/第七单元/古诗二首.md",
+  "status": "verified",
+  "title": "敕勒歌",
+  "volume": "02a-二年级上册"
+ },
+ "g2上_20": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/02a-二年级上册/text/第一单元/语文园地一.md",
+  "status": "verified",
+  "title": "梅花",
+  "volume": "02a-二年级上册"
+ },
+ "g2上_21": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/02a-二年级上册/text/第三单元/语文园地三.md",
+  "status": "verified",
+  "title": "小儿垂钓",
+  "volume": "02a-二年级上册"
+ },
+ "g2上_22": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "夜宿山寺"
+ },
+ "g2下_23": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "咏柳"
+ },
+ "g2下_24": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "村居"
+ },
+ "g2下_25": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "绝句"
+ },
+ "g2下_26": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "晓出净慈寺送林子方"
+ },
+ "g2下_27": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "赋得古原草送别(节选)"
+ },
+ "g2下_28": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "悯农二首·其一"
+ },
+ "g2下_29": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "江上渔者"
+ },
+ "g3上_30": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第二单元/古诗三首.md",
+  "status": "verified",
+  "title": "望洞庭",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_31": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第二单元/古诗三首.md",
+  "status": "verified",
+  "title": "山行",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_32": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第二单元/古诗三首.md",
+  "status": "verified",
+  "title": "夜书所见",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_33": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第七单元/古诗三首.md",
+  "status": "verified",
+  "title": "鹿柴",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_34": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第七单元/古诗三首.md",
+  "status": "verified",
+  "title": "望天门山",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_35": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第七单元/古诗三首.md",
+  "status": "verified",
+  "title": "饮湖上初晴后雨",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_36": {
+  "corpus": "poems.json",
+  "length": 30,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第八单元/司马光.md",
+  "status": "verified",
+  "title": "司马光",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_37": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第一单元/语文园地.md",
+  "status": "verified",
+  "title": "所见",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_38": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第二单元/语文园地.md",
+  "status": "verified",
+  "title": "舟夜书所见",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_39": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第六单元/语文园地.md",
+  "status": "verified",
+  "title": "早发白帝城",
+  "volume": "03a-三年级上册"
+ },
+ "g3上_40": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第七单元/语文园地.md",
+  "status": "verified",
+  "title": "采莲曲",
+  "volume": "03a-三年级上册"
+ },
+ "g3下_41": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "绝句"
+ },
+ "g3下_42": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "惠崇春江晚景"
+ },
+ "g3下_43": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "三衢道中"
+ },
+ "g3下_44": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "守株待兔"
+ },
+ "g3下_45": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "元日"
+ },
+ "g3下_46": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "清明"
+ },
+ "g3下_47": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "九月九日忆山东兄弟"
+ },
+ "g3下_48": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "忆江南"
+ },
+ "g3下_49": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "滁州西涧"
+ },
+ "g3下_50": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "大林寺桃花"
+ },
+ "g4上_51": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "暮江吟"
+ },
+ "g4上_52": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "题西林壁"
+ },
+ "g4上_53": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "雪梅"
+ },
+ "g4上_54": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "精卫填海"
+ },
+ "g4上_55": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "王戎不取道旁李"
+ },
+ "g4上_56": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "凉州词"
+ },
+ "g4上_57": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "出塞"
+ },
+ "g4上_58": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "夏日绝句"
+ },
+ "g4上_59": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "赠刘景文"
+ },
+ "g4上_60": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "嫦娥"
+ },
+ "g4上_61": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "别董大"
+ },
+ "g4下_62": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第一单元/古诗词三首.md",
+  "status": "verified",
+  "title": "四时田园杂兴·其二十五",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_63": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第一单元/古诗词三首.md",
+  "status": "verified",
+  "title": "宿新市徐公店",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_64": {
+  "corpus": "poems.json",
+  "length": 46,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第一单元/古诗词三首.md",
+  "status": "verified",
+  "title": "清平乐·村居",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_65": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第七单元/古诗三首.md",
+  "status": "verified",
+  "title": "芙蓉楼送辛渐",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_66": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第七单元/古诗三首.md",
+  "status": "verified",
+  "title": "塞下曲",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_67": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第七单元/古诗三首.md",
+  "status": "verified",
+  "title": "墨梅",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_68": {
+  "corpus": "poems.json",
+  "length": 33,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第六单元/文言文二则.md",
+  "status": "verified",
+  "title": "囊萤夜读",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_69": {
+  "corpus": "poems.json",
+  "length": 45,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第六单元/文言文二则.md",
+  "status": "verified",
+  "title": "铁杵成针",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_71": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第二单元/语文园地.md",
+  "status": "verified",
+  "title": "江畔独步寻花·其五",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_72": {
+  "corpus": "poems.json",
+  "length": 28,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第四单元/语文园地.md",
+  "status": "verified",
+  "title": "蜂",
+  "volume": "04x-四年级下册"
+ },
+ "g4下_73": {
+  "corpus": "poems.json",
+  "length": 20,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第六单元/语文园地.md",
+  "status": "verified",
+  "title": "独坐敬亭山",
+  "volume": "04x-四年级下册"
+ },
+ "g5上_74": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "示儿"
+ },
+ "g5上_75": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "题临安邸"
+ },
+ "g5上_76": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "己亥杂诗"
+ },
+ "g5上_77": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "少年中国说(节选)"
+ },
+ "g5上_78": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "山居秋暝"
+ },
+ "g5上_79": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "枫桥夜泊"
+ },
+ "g5上_80": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "早春呈水部张十八员外"
+ },
+ "g5上_81": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "古人谈读书"
+ },
+ "g5上_82": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "乞巧"
+ },
+ "g5上_83": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "游子吟"
+ },
+ "g5上_84": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "渔歌子·西塞山前白鹭飞"
+ },
+ "g5上_85": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "观书有感·其一"
+ },
+ "g5下_86": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "四时田园杂兴·其三十一"
+ },
+ "g5下_87": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "稚子弄冰"
+ },
+ "g5下_88": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "村晚"
+ },
+ "g5下_89": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "从军行七首·其四"
+ },
+ "g5下_90": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "秋夜将晓出篱门迎凉有感二首·其二"
+ },
+ "g5下_91": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "闻官军收河南河北"
+ },
+ "g5下_92": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "自相矛盾"
+ },
+ "g5下_93": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "杨氏之子"
+ },
+ "g5下_94": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "鸟鸣涧"
+ },
+ "g5下_95": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "凉州词二首·其一"
+ },
+ "g5下_96": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "黄鹤楼送孟浩然之广陵"
+ },
+ "g5下_97": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "乡村四月"
+ },
+ "g6上_100": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "西江月·夜行黄沙道中"
+ },
+ "g6上_102": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "浪淘沙·其一"
+ },
+ "g6上_103": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "江南春"
+ },
+ "g6上_104": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "书湖阴先生壁"
+ },
+ "g6上_105": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "两小儿辩日"
+ },
+ "g6上_106": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "曹冲称象"
+ },
+ "g6上_107": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "观书有感·其二"
+ },
+ "g6上_108": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "送元二使安西"
+ },
+ "g6上_109": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "过故人庄"
+ },
+ "g6上_98": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "宿建德江"
+ },
+ "g6上_99": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "六月二十七日望湖楼醉书"
+ },
+ "g6下_110": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "寒食"
+ },
+ "g6下_111": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "迢迢牵牛星"
+ },
+ "g6下_112": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "十五夜望月"
+ },
+ "g6下_113": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "马诗二十三首·其五"
+ },
+ "g6下_114": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "石灰吟"
+ },
+ "g6下_115": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "竹石"
+ },
+ "g6下_116": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "学弈"
+ },
+ "g6下_117": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "长歌行"
+ },
+ "g6下_118": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "采薇(节选)"
+ },
+ "g6下_119": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "春夜喜雨"
+ },
+ "g6下_120": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "泊船瓜洲"
+ },
+ "g6下_121": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "游园不值"
+ },
+ "g6下_122": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "卜算子·送鲍浩然之浙东"
+ },
+ "g6下_123": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "浣溪沙·游蕲水清泉寺"
+ },
+ "g6下_124": {
+  "corpus": "poems.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "清平乐·春归何处"
+ },
+ "hP_变形记节选": {
+  "corpus": "poems_senior_prose.json",
+  "length": 9867,
+  "method": "md",
+  "source": "yuwen-docs/10b-高中必修下册/text/第六单元/14/变形记（节选）.md",
+  "status": "verified",
+  "title": "变形记（节选）",
+  "volume": "10b-高中必修下册"
+ },
+ "hP_哈姆莱特节选": {
+  "corpus": "poems_senior_prose.json",
+  "length": 2726,
+  "method": "md",
+  "source": "yuwen-docs/10b-高中必修下册/text/第二单元/哈姆莱特（节选）.md",
+  "status": "verified",
+  "title": "哈姆莱特（节选）",
+  "volume": "10b-高中必修下册"
+ },
+ "hP_在人民报创刊纪念会上的演说": {
+  "corpus": "poems_senior_prose.json",
+  "length": 1155,
+  "method": "md",
+  "source": "yuwen-docs/10b-高中必修下册/text/第五单元/10/在《人民报》创刊纪念会上的演说.md",
+  "status": "verified",
+  "title": "在《人民报》创刊纪念会上的演说",
+  "volume": "10b-高中必修下册"
+ },
+ "hP_在马克思墓前的讲话": {
+  "corpus": "poems_senior_prose.json",
+  "length": 1109,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "在马克思墓前的讲话",
+  "volume": "10b"
+ },
+ "hP_拿来主义": {
+  "corpus": "poems_senior_prose.json",
+  "length": 1078,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "拿来主义",
+  "volume": "10a"
+ },
+ "hP_故都的秋": {
+  "corpus": "poems_senior_prose.json",
+  "length": 1535,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "故都的秋",
+  "volume": "10a"
+ },
+ "hP_林教头风雪山神庙": {
+  "corpus": "poems_senior_prose.json",
+  "length": 3906,
+  "method": "md",
+  "source": "yuwen-docs/10b-高中必修下册/text/第六单元/13/林教头风雪山神庙.md",
+  "status": "verified",
+  "title": "林教头风雪山神庙",
+  "volume": "10b-高中必修下册"
+ },
+ "hP_祝福": {
+  "corpus": "poems_senior_prose.json",
+  "length": 7834,
+  "method": "md",
+  "source": "yuwen-docs/10b-高中必修下册/text/第六单元/祝福.md",
+  "status": "verified",
+  "title": "祝福",
+  "volume": "10b-高中必修下册"
+ },
+ "hP_红烛": {
+  "corpus": "poems_senior_prose.json",
+  "length": 286,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "红烛",
+  "volume": "10a"
+ },
+ "hP_茶馆节选": {
+  "corpus": "poems_senior_prose.json",
+  "length": 5657,
+  "method": "pdf",
+  "ratio": 0.82,
+  "run": 4640,
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "diff",
+  "title": "茶馆（节选）",
+  "volume": "11c"
+ },
+ "hP_荷塘月色": {
+  "corpus": "poems_senior_prose.json",
+  "length": 1179,
+  "method": "md",
+  "source": "yuwen-docs/10a-高中必修上册/text/第七单元/14/荷塘月色.md",
+  "status": "verified",
+  "title": "荷塘月色",
+  "volume": "10a-高中必修上册"
+ },
+ "hP_装在套子里的人": {
+  "corpus": "poems_senior_prose.json",
+  "length": 3468,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "装在套子里的人",
+  "volume": "10b"
+ },
+ "hP_阿Q正传节选": {
+  "corpus": "poems_senior_prose.json",
+  "length": 3653,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "阿Q正传（节选）",
+  "volume": "11c"
+ },
+ "h必上_1": {
+  "corpus": "poems_senior.json",
+  "length": 48,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "芣苢",
+  "volume": "10a"
+ },
+ "h必上_10": {
+  "corpus": "poems_senior.json",
+  "length": 97,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "声声慢·寻寻觅觅",
+  "volume": "10a"
+ },
+ "h必上_11": {
+  "corpus": "poems_senior.json",
+  "length": 289,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "劝学(节选)",
+  "volume": "10a"
+ },
+ "h必上_12": {
+  "corpus": "poems_senior.json",
+  "length": 456,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "师说",
+  "volume": "10a"
+ },
+ "h必上_13": {
+  "corpus": "poems_senior.json",
+  "length": 537,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "赤壁赋",
+  "volume": "10a"
+ },
+ "h必上_14": {
+  "corpus": "poems_senior.json",
+  "length": 448,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "登泰山记",
+  "volume": "10a"
+ },
+ "h必上_15": {
+  "corpus": "poems_senior.json",
+  "length": 50,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "静女",
+  "volume": "10a"
+ },
+ "h必上_16": {
+  "corpus": "poems_senior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "涉江采芙蓉",
+  "volume": "10a"
+ },
+ "h必上_17": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "虞美人·春花秋月何时了",
+  "volume": "10a"
+ },
+ "h必上_18": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "鹊桥仙·纤云弄巧",
+  "volume": "10a"
+ },
+ "h必上_2": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "插秧歌",
+  "volume": "10a"
+ },
+ "h必上_3": {
+  "corpus": "poems_senior.json",
+  "length": 128,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "短歌行",
+  "volume": "10a"
+ },
+ "h必上_4": {
+  "corpus": "poems_senior.json",
+  "length": 100,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "归园田居·其一",
+  "volume": "10a"
+ },
+ "h必上_5": {
+  "corpus": "poems_senior.json",
+  "length": 285,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "梦游天姥吟留别",
+  "volume": "10a"
+ },
+ "h必上_6": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "登高",
+  "volume": "10a"
+ },
+ "h必上_7": {
+  "corpus": "poems_senior.json",
+  "length": 754,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "琵琶行",
+  "volume": "10a"
+ },
+ "h必上_8": {
+  "corpus": "poems_senior.json",
+  "length": 100,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "念奴娇·赤壁怀古",
+  "volume": "10a"
+ },
+ "h必上_9": {
+  "corpus": "poems_senior.json",
+  "length": 104,
+  "method": "pdf",
+  "source": "yuwen-docs/10a-高中必修上册/普通高中教科书·语文必修 上册.pdf",
+  "status": "verified",
+  "title": "永遇乐·京口北固亭怀古",
+  "volume": "10a"
+ },
+ "h必下_19": {
+  "corpus": "poems_senior.json",
+  "length": 315,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "volume": "10b"
+ },
+ "h必下_20": {
+  "corpus": "poems_senior.json",
+  "length": 1313,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "齐桓晋文之事",
+  "volume": "10b"
+ },
+ "h必下_21": {
+  "corpus": "poems_senior.json",
+  "length": 292,
+  "method": "pdf",
+  "ratio": 0.503,
+  "run": 147,
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "diff",
+  "title": "庖丁解牛",
+  "volume": "10b"
+ },
+ "h必下_22": {
+  "corpus": "poems_senior.json",
+  "length": 294,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "烛之武退秦师",
+  "volume": "10b"
+ },
+ "h必下_23": {
+  "corpus": "poems_senior.json",
+  "length": 1484,
+  "method": "pdf",
+  "ratio": 0.972,
+  "run": 1442,
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "diff",
+  "title": "鸿门宴",
+  "volume": "10b"
+ },
+ "h必下_24": {
+  "corpus": "poems_senior.json",
+  "length": 1576,
+  "method": "pdf",
+  "ratio": 0.642,
+  "run": 1012,
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "diff",
+  "title": "窦娥冤(节选)",
+  "volume": "10b"
+ },
+ "h必下_25": {
+  "corpus": "poems_senior.json",
+  "length": 705,
+  "method": "pdf",
+  "ratio": 0.533,
+  "run": 376,
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "diff",
+  "title": "谏逐客书",
+  "volume": "10b"
+ },
+ "h必下_26": {
+  "corpus": "poems_senior.json",
+  "length": 1073,
+  "method": "pdf",
+  "ratio": 0.616,
+  "run": 661,
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "diff",
+  "title": "与妻书",
+  "volume": "10b"
+ },
+ "h必下_27": {
+  "corpus": "poems_senior.json",
+  "length": 1475,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "促织",
+  "volume": "10b"
+ },
+ "h必下_28": {
+  "corpus": "poems_senior.json",
+  "length": 467,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "谏太宗十思疏",
+  "volume": "10b"
+ },
+ "h必下_29": {
+  "corpus": "poems_senior.json",
+  "length": 359,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "答司马谏议书",
+  "volume": "10b"
+ },
+ "h必下_30": {
+  "corpus": "poems_senior.json",
+  "length": 513,
+  "method": "md",
+  "source": "yuwen-docs/10b-高中必修下册/text/第八单元/16/阿房宫赋.md",
+  "status": "verified",
+  "title": "阿房宫赋",
+  "volume": "10b-高中必修下册"
+ },
+ "h必下_31": {
+  "corpus": "poems_senior.json",
+  "length": 543,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "六国论",
+  "volume": "10b"
+ },
+ "h必下_32": {
+  "corpus": "poems_senior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "登岳阳楼",
+  "volume": "10b"
+ },
+ "h必下_33": {
+  "corpus": "poems_senior.json",
+  "length": 101,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "桂枝香·金陵怀古",
+  "volume": "10b"
+ },
+ "h必下_34": {
+  "corpus": "poems_senior.json",
+  "length": 100,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "念奴娇·过洞庭",
+  "volume": "10b"
+ },
+ "h必下_35": {
+  "corpus": "poems_senior.json",
+  "length": 58,
+  "method": "pdf",
+  "source": "yuwen-docs/10b-高中必修下册/普通高中教科书·语文必修 下册.pdf",
+  "status": "verified",
+  "title": "皂罗袍·原来姹紫嫣红开遍",
+  "volume": "10b"
+ },
+ "h选上_36": {
+  "corpus": "poems_senior.json",
+  "length": 312,
+  "method": "pdf",
+  "ratio": 0.221,
+  "run": 69,
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "diff",
+  "title": "论语十二章",
+  "volume": "11a"
+ },
+ "h选上_37": {
+  "corpus": "poems_senior.json",
+  "length": 181,
+  "method": "pdf",
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "verified",
+  "title": "大学之道",
+  "volume": "11a"
+ },
+ "h选上_38": {
+  "corpus": "poems_senior.json",
+  "length": 255,
+  "method": "pdf",
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "verified",
+  "title": "人皆有不忍人之心",
+  "volume": "11a"
+ },
+ "h选上_39": {
+  "corpus": "poems_senior.json",
+  "length": 278,
+  "method": "pdf",
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "verified",
+  "title": "老子四章",
+  "volume": "11a"
+ },
+ "h选上_40": {
+  "corpus": "poems_senior.json",
+  "length": 214,
+  "method": "pdf",
+  "ratio": 0.397,
+  "run": 85,
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "diff",
+  "title": "五石之瓠",
+  "volume": "11a"
+ },
+ "h选上_41": {
+  "corpus": "poems_senior.json",
+  "length": 582,
+  "method": "pdf",
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "verified",
+  "title": "兼爱",
+  "volume": "11a"
+ },
+ "h选上_42": {
+  "corpus": "poems_senior.json",
+  "length": 60,
+  "method": "pdf",
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "verified",
+  "title": "无衣",
+  "volume": "11a"
+ },
+ "h选上_43": {
+  "corpus": "poems_senior.json",
+  "length": 252,
+  "method": "pdf",
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "verified",
+  "title": "春江花月夜",
+  "volume": "11a"
+ },
+ "h选上_44": {
+  "corpus": "poems_senior.json",
+  "length": 176,
+  "method": "pdf",
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "verified",
+  "title": "将进酒",
+  "volume": "11a"
+ },
+ "h选上_45": {
+  "corpus": "poems_senior.json",
+  "length": 70,
+  "method": "pdf",
+  "source": "yuwen-docs/11a-高中选择性必修上册/普通高中教科书·语文选择性必修 上册.pdf",
+  "status": "verified",
+  "title": "江城子·乙卯正月二十日夜记梦",
+  "volume": "11a"
+ },
+ "h选下_54": {
+  "corpus": "poems_senior.json",
+  "length": 240,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "氓",
+  "volume": "11c"
+ },
+ "h选下_55": {
+  "corpus": "poems_senior.json",
+  "length": 504,
+  "method": "pdf",
+  "ratio": 0.625,
+  "run": 315,
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "diff",
+  "title": "离骚·节选",
+  "volume": "11c"
+ },
+ "h选下_56": {
+  "corpus": "poems_senior.json",
+  "length": 1838,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "孔雀东南飞",
+  "volume": "11c"
+ },
+ "h选下_57": {
+  "corpus": "poems_senior.json",
+  "length": 294,
+  "method": "pdf",
+  "ratio": 0.527,
+  "run": 155,
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "diff",
+  "title": "蜀道难",
+  "volume": "11c"
+ },
+ "h选下_58": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "蜀相",
+  "volume": "11c"
+ },
+ "h选下_59": {
+  "corpus": "poems_senior.json",
+  "length": 106,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "望海潮·东南形胜",
+  "volume": "11c"
+ },
+ "h选下_60": {
+  "corpus": "poems_senior.json",
+  "length": 161,
+  "method": "pdf",
+  "ratio": 0.609,
+  "run": 98,
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "diff",
+  "title": "扬州慢·淮左名都",
+  "volume": "11c"
+ },
+ "h选下_61": {
+  "corpus": "poems_senior.json",
+  "length": 475,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "陈情表",
+  "volume": "11c"
+ },
+ "h选下_62": {
+  "corpus": "poems_senior.json",
+  "length": 547,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "项脊轩志",
+  "volume": "11c"
+ },
+ "h选下_63": {
+  "corpus": "poems_senior.json",
+  "length": 324,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "兰亭集序",
+  "volume": "11c"
+ },
+ "h选下_64": {
+  "corpus": "poems_senior.json",
+  "length": 537,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "归去来兮辞",
+  "volume": "11c"
+ },
+ "h选下_65": {
+  "corpus": "poems_senior.json",
+  "length": 471,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "种树郭橐驼传",
+  "volume": "11c"
+ },
+ "h选下_66": {
+  "corpus": "poems_senior.json",
+  "length": 503,
+  "method": "pdf",
+  "ratio": 0.553,
+  "run": 278,
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "diff",
+  "title": "石钟山记",
+  "volume": "11c"
+ },
+ "h选下_67": {
+  "corpus": "poems_senior.json",
+  "length": 50,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "拟行路难·其四",
+  "volume": "11c"
+ },
+ "h选下_68": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "客至",
+  "volume": "11c"
+ },
+ "h选下_69": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "登快阁",
+  "volume": "11c"
+ },
+ "h选下_70": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/11c-高中选择性必修下册/普通高中教科书·语文选择性必修 下册.pdf",
+  "status": "verified",
+  "title": "临安春雨初霁",
+  "volume": "11c"
+ },
+ "h选中_46": {
+  "corpus": "poems_senior.json",
+  "length": 1366,
+  "method": "pdf",
+  "ratio": 0.831,
+  "run": 1135,
+  "source": "yuwen-docs/11b-高中选择性必修中册/普通高中教科书·语文选择性必修 中册.pdf",
+  "status": "diff",
+  "title": "屈原列传",
+  "volume": "11b"
+ },
+ "h选中_47": {
+  "corpus": "poems_senior.json",
+  "length": 1468,
+  "method": "pdf",
+  "source": "yuwen-docs/11b-高中选择性必修中册/普通高中教科书·语文选择性必修 中册.pdf",
+  "status": "verified",
+  "title": "苏武传(节选)",
+  "volume": "11b"
+ },
+ "h选中_48": {
+  "corpus": "poems_senior.json",
+  "length": 894,
+  "method": "pdf",
+  "source": "yuwen-docs/11b-高中选择性必修中册/普通高中教科书·语文选择性必修 中册.pdf",
+  "status": "verified",
+  "title": "过秦论·上篇",
+  "volume": "11b"
+ },
+ "h选中_49": {
+  "corpus": "poems_senior.json",
+  "length": 328,
+  "method": "pdf",
+  "source": "yuwen-docs/11b-高中选择性必修中册/普通高中教科书·语文选择性必修 中册.pdf",
+  "status": "verified",
+  "title": "五代史伶官传序",
+  "volume": "11b"
+ },
+ "h选中_50": {
+  "corpus": "poems_senior.json",
+  "length": 229,
+  "method": "pdf",
+  "ratio": 0.734,
+  "run": 168,
+  "source": "yuwen-docs/11b-高中选择性必修中册/普通高中教科书·语文选择性必修 中册.pdf",
+  "status": "diff",
+  "title": "燕歌行·并序",
+  "volume": "11b"
+ },
+ "h选中_51": {
+  "corpus": "poems_senior.json",
+  "length": 98,
+  "method": "pdf",
+  "source": "yuwen-docs/11b-高中选择性必修中册/普通高中教科书·语文选择性必修 中册.pdf",
+  "status": "verified",
+  "title": "李凭箜篌引",
+  "volume": "11b"
+ },
+ "h选中_52": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/11b-高中选择性必修中册/普通高中教科书·语文选择性必修 中册.pdf",
+  "status": "verified",
+  "title": "锦瑟",
+  "volume": "11b"
+ },
+ "h选中_53": {
+  "corpus": "poems_senior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/11b-高中选择性必修中册/普通高中教科书·语文选择性必修 中册.pdf",
+  "status": "verified",
+  "title": "书愤",
+  "volume": "11b"
+ },
+ "h选修_71": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "长恨歌"
+ },
+ "h选修_72": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "九歌·湘夫人"
+ },
+ "h选修_73": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "咏怀八十二首·其一"
+ },
+ "h选修_74": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "杂诗十二首·其二"
+ },
+ "h选修_75": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "越中览古"
+ },
+ "h选修_76": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "一剪梅·红藕香残玉簟秋"
+ },
+ "h选修_77": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "今别离·其一"
+ },
+ "h选修_78": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "夜归鹿门山歌"
+ },
+ "h选修_79": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "菩萨蛮·人人尽说江南好"
+ },
+ "h选修_80": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "积雨辋川庄作"
+ },
+ "h选修_81": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "旅夜书怀"
+ },
+ "h选修_82": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "新城道中·其一"
+ },
+ "h选修_83": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "阁夜"
+ },
+ "h选修_84": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "苏幕遮·燎沉香"
+ },
+ "h选修_85": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "九歌·国殇"
+ },
+ "h选修_86": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "登柳州城楼寄漳汀封连四州"
+ },
+ "h选修_87": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "菩萨蛮·小山重叠金明灭"
+ },
+ "h选修_88": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "般涉调·哨遍·高祖还乡"
+ },
+ "h选修_89": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "过小孤山大孤山"
+ },
+ "h选修_90": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "项羽之死"
+ },
+ "h选修_91": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "方山子传"
+ },
+ "h选修_92": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "大铁椎传"
+ },
+ "h选修_93": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "祭十二郎文"
+ },
+ "h选修_94": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "狱中杂记"
+ },
+ "h选修_95": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "陶庵梦忆序"
+ },
+ "h选修_96": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "春夜宴从弟桃花园序"
+ },
+ "h选修_97": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "游沙湖"
+ },
+ "h选修_98": {
+  "corpus": "poems_senior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "苦斋记"
+ },
+ "j7上_0": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "观沧海",
+  "volume": "07a"
+ },
+ "j7上_1": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "次北固山下",
+  "volume": "07a"
+ },
+ "j7上_10": {
+  "corpus": "poems_junior.json",
+  "length": 1366,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "小圣施威降大圣",
+  "volume": "07a"
+ },
+ "j7上_11": {
+  "corpus": "poems_junior.json",
+  "length": 89,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "穿井得一人",
+  "volume": "07a"
+ },
+ "j7上_12": {
+  "corpus": "poems_junior.json",
+  "length": 152,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "杞人忧天",
+  "volume": "07a"
+ },
+ "j7上_13": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "峨眉山月歌",
+  "volume": "07a"
+ },
+ "j7上_14": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "江南逢李龟年",
+  "volume": "07a"
+ },
+ "j7上_15": {
+  "corpus": "poems_junior.json",
+  "length": 20,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "行军九日思长安故园",
+  "volume": "07a"
+ },
+ "j7上_16": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "夜上受降城闻笛",
+  "volume": "07a"
+ },
+ "j7上_17": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "秋词·其一",
+  "volume": "07a"
+ },
+ "j7上_18": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "夜雨寄北",
+  "volume": "07a"
+ },
+ "j7上_19": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "十一月四日风雨大作·其二",
+  "volume": "07a"
+ },
+ "j7上_2": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "闻王昌龄左迁龙标遥有此寄",
+  "volume": "07a"
+ },
+ "j7上_20": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "潼关",
+  "volume": "07a"
+ },
+ "j7上_3": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "天净沙·秋思",
+  "volume": "07a"
+ },
+ "j7上_4": {
+  "corpus": "poems_junior.json",
+  "length": 71,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "咏雪",
+  "volume": "07a"
+ },
+ "j7上_5": {
+  "corpus": "poems_junior.json",
+  "length": 103,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "陈太丘与友期行",
+  "volume": "07a"
+ },
+ "j7上_6": {
+  "corpus": "poems_junior.json",
+  "length": 298,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "论语十二章",
+  "volume": "07a"
+ },
+ "j7上_7": {
+  "corpus": "poems_junior.json",
+  "length": 119,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第四单元/梅岭三章.md",
+  "status": "verified",
+  "title": "梅岭三章",
+  "volume": "07a-七年级上册"
+ },
+ "j7上_8": {
+  "corpus": "poems_junior.json",
+  "length": 86,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "诫子书",
+  "volume": "07a"
+ },
+ "j7上_9": {
+  "corpus": "poems_junior.json",
+  "length": 202,
+  "method": "pdf",
+  "source": "yuwen-docs/07a-七年级上册/（根据2022年版课程标准修订）义务教育教科书·语文七年级上册.pdf",
+  "status": "verified",
+  "title": "狼",
+  "volume": "07a"
+ },
+ "j7下_21": {
+  "corpus": "poems_junior.json",
+  "length": 119,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "孙权劝学",
+  "volume": "07b"
+ },
+ "j7下_22": {
+  "corpus": "poems_junior.json",
+  "length": 330,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "木兰诗",
+  "volume": "07b"
+ },
+ "j7下_23": {
+  "corpus": "poems_junior.json",
+  "length": 133,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "卖油翁",
+  "volume": "07b"
+ },
+ "j7下_24": {
+  "corpus": "poems_junior.json",
+  "length": 81,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "陋室铭",
+  "volume": "07b"
+ },
+ "j7下_25": {
+  "corpus": "poems_junior.json",
+  "length": 119,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "爱莲说",
+  "volume": "07b"
+ },
+ "j7下_26": {
+  "corpus": "poems_junior.json",
+  "length": 22,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "登幽州台歌",
+  "volume": "07b"
+ },
+ "j7下_27": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "望岳",
+  "volume": "07b"
+ },
+ "j7下_28": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "登飞来峰",
+  "volume": "07b"
+ },
+ "j7下_29": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "游山西村",
+  "volume": "07b"
+ },
+ "j7下_30": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "己亥杂诗·其五",
+  "volume": "07b"
+ },
+ "j7下_31": {
+  "corpus": "poems_junior.json",
+  "length": 301,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "活板",
+  "volume": "07b"
+ },
+ "j7下_32": {
+  "corpus": "poems_junior.json",
+  "length": 20,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "竹里馆",
+  "volume": "07b"
+ },
+ "j7下_33": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "春夜洛城闻笛",
+  "volume": "07b"
+ },
+ "j7下_34": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "逢入京使",
+  "volume": "07b"
+ },
+ "j7下_35": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "晚春二首·其一",
+  "volume": "07b"
+ },
+ "j7下_36": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "泊秦淮",
+  "volume": "07b"
+ },
+ "j7下_37": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "贾生",
+  "volume": "07b"
+ },
+ "j7下_38": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "过松源晨炊漆公店",
+  "volume": "07b"
+ },
+ "j7下_39": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/07b-七年级下册/（根据2022年版课程标准修订）义务教育教科书·语文七年级下册.pdf",
+  "status": "verified",
+  "title": "约客",
+  "volume": "07b"
+ },
+ "j8上_40": {
+  "corpus": "poems_junior.json",
+  "length": 154,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "三峡",
+  "volume": "08a"
+ },
+ "j8上_41": {
+  "corpus": "poems_junior.json",
+  "length": 68,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "答谢中书书",
+  "volume": "08a"
+ },
+ "j8上_42": {
+  "corpus": "poems_junior.json",
+  "length": 85,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "记承天寺夜游",
+  "volume": "08a"
+ },
+ "j8上_43": {
+  "corpus": "poems_junior.json",
+  "length": 144,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "与朱元思书",
+  "volume": "08a"
+ },
+ "j8上_44": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "野望",
+  "volume": "08a"
+ },
+ "j8上_45": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "黄鹤楼",
+  "volume": "08a"
+ },
+ "j8上_46": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "使至塞上",
+  "volume": "08a"
+ },
+ "j8上_47": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "渡荆门送别",
+  "volume": "08a"
+ },
+ "j8上_48": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "钱塘湖春行",
+  "volume": "08a"
+ },
+ "j8上_49": {
+  "corpus": "poems_junior.json",
+  "length": 162,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "得道多助，失道寡助",
+  "volume": "08a"
+ },
+ "j8上_50": {
+  "corpus": "poems_junior.json",
+  "length": 140,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "富贵不能淫",
+  "volume": "08a"
+ },
+ "j8上_51": {
+  "corpus": "poems_junior.json",
+  "length": 143,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "生于忧患，死于安乐",
+  "volume": "08a"
+ },
+ "j8上_52": {
+  "corpus": "poems_junior.json",
+  "length": 310,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "愚公移山",
+  "volume": "08a"
+ },
+ "j8上_53": {
+  "corpus": "poems_junior.json",
+  "length": 279,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "周亚夫军细柳",
+  "volume": "08a"
+ },
+ "j8上_54": {
+  "corpus": "poems_junior.json",
+  "length": 50,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "饮酒·其五",
+  "volume": "08a"
+ },
+ "j8上_55": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "春望",
+  "volume": "08a"
+ },
+ "j8上_56": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "雁门太守行",
+  "volume": "08a"
+ },
+ "j8上_57": {
+  "corpus": "poems_junior.json",
+  "length": 28,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "赤壁",
+  "volume": "08a"
+ },
+ "j8上_58": {
+  "corpus": "poems_junior.json",
+  "length": 62,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "渔家傲·记梦",
+  "volume": "08a"
+ },
+ "j8上_59": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "庭中有奇树",
+  "volume": "08a"
+ },
+ "j8上_60": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "龟虽寿",
+  "volume": "08a"
+ },
+ "j8上_61": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "赠从弟·其二",
+  "volume": "08a"
+ },
+ "j8上_62": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08a-八年级上册/（根据2022年版课程标准修订）义务教育教科书·语文八年级上册.pdf",
+  "status": "verified",
+  "title": "梁甫行",
+  "volume": "08a"
+ },
+ "j8上_63": {
+  "corpus": "poems_junior.json",
+  "length": 42,
+  "method": "md",
+  "source": "yuwen-docs/08a-八年级上册/text/第六单元/课外古诗词诵读.md",
+  "status": "verified",
+  "title": "浣溪沙·一曲新词酒一杯",
+  "volume": "08a-八年级上册"
+ },
+ "j8上_64": {
+  "corpus": "poems_junior.json",
+  "length": 44,
+  "method": "md",
+  "source": "yuwen-docs/08a-八年级上册/text/第六单元/课外古诗词诵读.md",
+  "status": "verified",
+  "title": "采桑子·轻舟短棹西湖好",
+  "volume": "08a-八年级上册"
+ },
+ "j8上_65": {
+  "corpus": "poems_junior.json",
+  "length": 36,
+  "method": "md",
+  "source": "yuwen-docs/08a-八年级上册/text/第六单元/课外古诗词诵读.md",
+  "status": "verified",
+  "title": "相见欢·金陵城上西楼",
+  "volume": "08a-八年级上册"
+ },
+ "j8上_66": {
+  "corpus": "poems_junior.json",
+  "length": 33,
+  "method": "md",
+  "source": "yuwen-docs/08a-八年级上册/text/第六单元/课外古诗词诵读.md",
+  "status": "verified",
+  "title": "如梦令·常记溪亭日暮",
+  "volume": "08a-八年级上册"
+ },
+ "j8下_67": {
+  "corpus": "poems_junior.json",
+  "length": 320,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "桃花源记",
+  "volume": "08b"
+ },
+ "j8下_68": {
+  "corpus": "poems_junior.json",
+  "length": 193,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "小石潭记",
+  "volume": "08b"
+ },
+ "j8下_69": {
+  "corpus": "poems_junior.json",
+  "length": 433,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "核舟记",
+  "volume": "08b"
+ },
+ "j8下_70": {
+  "corpus": "poems_junior.json",
+  "length": 80,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "关雎",
+  "volume": "08b"
+ },
+ "j8下_71": {
+  "corpus": "poems_junior.json",
+  "length": 99,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "蒹葭",
+  "volume": "08b"
+ },
+ "j8下_72": {
+  "corpus": "poems_junior.json",
+  "length": 142,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "北冥有鱼",
+  "volume": "08b"
+ },
+ "j8下_73": {
+  "corpus": "poems_junior.json",
+  "length": 106,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "庄子与惠子游于濠梁之上",
+  "volume": "08b"
+ },
+ "j8下_74": {
+  "corpus": "poems_junior.json",
+  "length": 70,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "虽有嘉肴",
+  "volume": "08b"
+ },
+ "j8下_75": {
+  "corpus": "poems_junior.json",
+  "length": 107,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "大道之行也",
+  "volume": "08b"
+ },
+ "j8下_76": {
+  "corpus": "poems_junior.json",
+  "length": 151,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "马说",
+  "volume": "08b"
+ },
+ "j8下_77": {
+  "corpus": "poems_junior.json",
+  "length": 120,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "石壕吏",
+  "volume": "08b"
+ },
+ "j8下_78": {
+  "corpus": "poems_junior.json",
+  "length": 171,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "茅屋为秋风所破歌",
+  "volume": "08b"
+ },
+ "j8下_79": {
+  "corpus": "poems_junior.json",
+  "length": 135,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "卖炭翁",
+  "volume": "08b"
+ },
+ "j8下_80": {
+  "corpus": "poems_junior.json",
+  "length": 32,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "式微",
+  "volume": "08b"
+ },
+ "j8下_81": {
+  "corpus": "poems_junior.json",
+  "length": 49,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "子衿",
+  "volume": "08b"
+ },
+ "j8下_82": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "送杜少府之任蜀州",
+  "volume": "08b"
+ },
+ "j8下_83": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "望洞庭湖上张丞相",
+  "volume": "08b"
+ },
+ "j8下_84": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "题破山寺后禅院",
+  "volume": "08b"
+ },
+ "j8下_85": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "送友人",
+  "volume": "08b"
+ },
+ "j8下_86": {
+  "corpus": "poems_junior.json",
+  "length": 44,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "卜算子·黄州定慧院寓居作",
+  "volume": "08b"
+ },
+ "j8下_87": {
+  "corpus": "poems_junior.json",
+  "length": 44,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "卜算子·咏梅",
+  "volume": "08b"
+ },
+ "j9上_100": {
+  "corpus": "poems_junior.json",
+  "length": 126,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "白雪歌送武判官归京",
+  "volume": "09a"
+ },
+ "j9上_101": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "南乡子·登京口北固亭有怀",
+  "volume": "09a"
+ },
+ "j9上_102": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "过零丁洋",
+  "volume": "09a"
+ },
+ "j9上_103": {
+  "corpus": "poems_junior.json",
+  "length": 44,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "山坡羊·潼关怀古",
+  "volume": "09a"
+ },
+ "j9上_104": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "月夜忆舍弟",
+  "volume": "09a"
+ },
+ "j9上_105": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "长沙过贾谊宅",
+  "volume": "09a"
+ },
+ "j9上_106": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "左迁至蓝关示侄孙湘",
+  "volume": "09a"
+ },
+ "j9上_107": {
+  "corpus": "poems_junior.json",
+  "length": 40,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "商山早行",
+  "volume": "09a"
+ },
+ "j9上_108": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "咸阳城东楼",
+  "volume": "09a"
+ },
+ "j9上_109": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "无题·相见时难别亦难",
+  "volume": "09a"
+ },
+ "j9上_110": {
+  "corpus": "poems_junior.json",
+  "length": 42,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "浣溪沙·漠漠轻寒上小楼",
+  "volume": "09a"
+ },
+ "j9上_111": {
+  "corpus": "poems_junior.json",
+  "length": 44,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "丑奴儿·书博山道中壁",
+  "volume": "09a"
+ },
+ "j9上_89": {
+  "corpus": "poems_junior.json",
+  "length": 368,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "岳阳楼记",
+  "volume": "09a"
+ },
+ "j9上_90": {
+  "corpus": "poems_junior.json",
+  "length": 402,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "醉翁亭记",
+  "volume": "09a"
+ },
+ "j9上_91": {
+  "corpus": "poems_junior.json",
+  "length": 159,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "湖心亭看雪",
+  "volume": "09a"
+ },
+ "j9上_92": {
+  "corpus": "poems_junior.json",
+  "length": 82,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "行路难·其一",
+  "volume": "09a"
+ },
+ "j9上_93": {
+  "corpus": "poems_junior.json",
+  "length": 56,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "酬乐天扬州初逢席上见赠",
+  "volume": "09a"
+ },
+ "j9上_94": {
+  "corpus": "poems_junior.json",
+  "length": 112,
+  "method": "pdf",
+  "ratio": 0.848,
+  "run": 95,
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "diff",
+  "title": "水调歌头·明月几时有",
+  "volume": "09a"
+ },
+ "j9上_95": {
+  "corpus": "poems_junior.json",
+  "length": 222,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "曹刿论战",
+  "volume": "09a"
+ },
+ "j9上_96": {
+  "corpus": "poems_junior.json",
+  "length": 344,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "邹忌讽齐王纳谏",
+  "volume": "09a"
+ },
+ "j9上_97": {
+  "corpus": "poems_junior.json",
+  "length": 660,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "陈涉世家",
+  "volume": "09a"
+ },
+ "j9上_98": {
+  "corpus": "poems_junior.json",
+  "length": 624,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "出师表",
+  "volume": "09a"
+ },
+ "j9上_99": {
+  "corpus": "poems_junior.json",
+  "length": 80,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "十五从军征",
+  "volume": "09a"
+ },
+ "j9下_112": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "鱼我所欲也"
+ },
+ "j9下_113": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "唐雎不辱使命"
+ },
+ "j9下_114": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "送东阳马生序"
+ },
+ "j9下_115": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "渔家傲·秋思"
+ },
+ "j9下_116": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "江城子·密州出猎"
+ },
+ "j9下_117": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "破阵子·为陈同甫赋壮词以寄之"
+ },
+ "j9下_118": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "满江红·小住京华"
+ },
+ "j9下_119": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "定风波·莫听穿林打叶声"
+ },
+ "j9下_120": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "临江仙·夜登小阁忆洛中旧游"
+ },
+ "j9下_121": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "太常引·建康中秋夜为吕叔潜赋"
+ },
+ "j9下_122": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "浣溪沙·身向云山那畔行"
+ },
+ "j9下_123": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "南安军"
+ },
+ "j9下_124": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "别云间"
+ },
+ "j9下_125": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "山坡羊·骊山怀古"
+ },
+ "j9下_126": {
+  "corpus": "poems_junior.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "朝天子·咏喇叭"
+ },
+ "jP_中国人失掉自信力了吗": {
+  "corpus": "poems_junior_prose.json",
+  "length": 587,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "中国人失掉自信力了吗",
+  "volume": "09a"
+ },
+ "jP_从百草园到三味书屋": {
+  "corpus": "poems_junior_prose.json",
+  "length": 2131,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第三单元/从百草园到三味书屋.md",
+  "status": "verified",
+  "title": "从百草园到三味书屋",
+  "volume": "07a-七年级上册"
+ },
+ "jP_回忆我的母亲": {
+  "corpus": "poems_junior_prose.json",
+  "length": 2245,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第四单元/回忆我的母亲.md",
+  "status": "verified",
+  "title": "回忆我的母亲",
+  "volume": "07a-七年级上册"
+ },
+ "jP_回忆鲁迅先生节选": {
+  "corpus": "poems_junior_prose.json",
+  "length": 3171,
+  "method": "md",
+  "source": "yuwen-docs/08a-八年级上册/text/第二单元/回忆鲁迅先生（节选）.md",
+  "status": "verified",
+  "title": "回忆鲁迅先生（节选）",
+  "volume": "08a-八年级上册"
+ },
+ "jP_大自然的语言": {
+  "corpus": "poems_junior_prose.json",
+  "length": 1476,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "大自然的语言",
+  "volume": "08b"
+ },
+ "jP_女娲造人": {
+  "corpus": "poems_junior_prose.json",
+  "length": 1019,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第六单元/女娲造人.md",
+  "status": "verified",
+  "title": "女娲造人",
+  "volume": "07a-七年级上册"
+ },
+ "jP_我的叔叔于勒": {
+  "corpus": "poems_junior_prose.json",
+  "length": 2698,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "我的叔叔于勒",
+  "volume": "09a"
+ },
+ "jP_故乡": {
+  "corpus": "poems_junior_prose.json",
+  "length": 4232,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "故乡",
+  "volume": "09a"
+ },
+ "jP_春": {
+  "corpus": "poems_junior_prose.json",
+  "length": 635,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第一单元/春.md",
+  "status": "verified",
+  "title": "春",
+  "volume": "07a-七年级上册"
+ },
+ "jP_济南的冬天": {
+  "corpus": "poems_junior_prose.json",
+  "length": 789,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第一单元/济南的冬天.md",
+  "status": "verified",
+  "title": "济南的冬天",
+  "volume": "07a-七年级上册"
+ },
+ "jP_猫": {
+  "corpus": "poems_junior_prose.json",
+  "length": 1942,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第五单元/猫.md",
+  "status": "verified",
+  "title": "猫",
+  "volume": "07a-七年级上册"
+ },
+ "jP_皇帝的新装": {
+  "corpus": "poems_junior_prose.json",
+  "length": 2670,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第六单元/皇帝的新装.md",
+  "status": "verified",
+  "title": "皇帝的新装",
+  "volume": "07a-七年级上册"
+ },
+ "jP_社戏": {
+  "corpus": "poems_junior_prose.json",
+  "length": 3751,
+  "method": "pdf",
+  "source": "yuwen-docs/08b-八年级下册/（根据2022年版课程标准修订）义务教育教科书·语文八年级下册.pdf",
+  "status": "verified",
+  "title": "社戏",
+  "volume": "08b"
+ },
+ "jP_纪念白求恩": {
+  "corpus": "poems_junior_prose.json",
+  "length": 901,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第四单元/纪念白求恩.md",
+  "status": "verified",
+  "title": "纪念白求恩",
+  "volume": "07a-七年级上册"
+ },
+ "jP_背影": {
+  "corpus": "poems_junior_prose.json",
+  "length": 1139,
+  "method": "md",
+  "source": "yuwen-docs/08a-八年级上册/text/第四单元/背影.md",
+  "status": "verified",
+  "title": "背影",
+  "volume": "08a-八年级上册"
+ },
+ "jP_藤野先生": {
+  "corpus": "poems_junior_prose.json",
+  "length": 2827,
+  "method": "md",
+  "source": "yuwen-docs/08a-八年级上册/text/第二单元/藤野先生.md",
+  "status": "verified",
+  "title": "藤野先生",
+  "volume": "08a-八年级上册"
+ },
+ "jP_蚊子和狮子": {
+  "corpus": "poems_junior_prose.json",
+  "length": 200,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第六单元/寓言四则/蚊子和狮子.md",
+  "status": "verified",
+  "title": "蚊子和狮子",
+  "volume": "07a-七年级上册"
+ },
+ "jP_赫耳墨斯和雕像者": {
+  "corpus": "poems_junior_prose.json",
+  "length": 171,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第六单元/寓言四则/赫耳墨斯和雕像者.md",
+  "status": "verified",
+  "title": "赫耳墨斯和雕像者",
+  "volume": "07a-七年级上册"
+ },
+ "jP_金色花": {
+  "corpus": "poems_junior_prose.json",
+  "length": 293,
+  "method": "md",
+  "source": "yuwen-docs/07a-七年级上册/text/第二单元/散文诗二首/金色花.md",
+  "status": "verified",
+  "title": "金色花",
+  "volume": "07a-七年级上册"
+ },
+ "jP_阿长与山海经": {
+  "corpus": "poems_junior_prose.json",
+  "length": 2708,
+  "method": "md",
+  "source": "yuwen-docs/07b-七年级下册/text/第三单元/阿长与《山海经》.md",
+  "status": "verified",
+  "title": "阿长与《山海经》",
+  "volume": "07b-七年级下册"
+ },
+ "p5上_0": {
+  "corpus": "poems_primary_prose.json",
+  "length": 428,
+  "method": "pdf",
+  "ratio": 0.1,
+  "run": 43,
+  "source": "yuwen-docs/05a-五年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_五年级_上册.pdf",
+  "status": "diff",
+  "title": "落花生",
+  "volume": "05a"
+ },
+ "pP_两件宝": {
+  "corpus": "poems_primary_prose.json",
+  "length": 50,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第七单元/两件宝.md",
+  "status": "verified",
+  "title": "两件宝",
+  "volume": "01a-一年级上册"
+ },
+ "pP_乌鸦喝水": {
+  "corpus": "poems_primary_prose.json",
+  "length": 97,
+  "method": "md",
+  "source": "yuwen-docs/01a-一年级上册/text/第八单元/乌鸦喝水.md",
+  "status": "verified",
+  "title": "乌鸦喝水",
+  "volume": "01a-一年级上册"
+ },
+ "pP_匆匆": {
+  "corpus": "poems_primary_prose.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "匆匆"
+ },
+ "pP_在天晴了的时候": {
+  "corpus": "poems_primary_prose.json",
+  "length": 174,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第三单元/在天晴了的时候.md",
+  "status": "verified",
+  "title": "在天晴了的时候",
+  "volume": "04x-四年级下册"
+ },
+ "pP_少年闰土": {
+  "corpus": "poems_primary_prose.json",
+  "length": 990,
+  "method": "pdf",
+  "source": "yuwen-docs/09a-九年级上册/（根据2022年版课程标准修订）义务教育教科书•语文_九年级_上册.pdf",
+  "status": "verified",
+  "title": "少年闰土",
+  "volume": "09a"
+ },
+ "pP_母鸡": {
+  "corpus": "poems_primary_prose.json",
+  "length": 588,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第四单元/母鸡.md",
+  "status": "verified",
+  "title": "母鸡",
+  "volume": "04x-四年级下册"
+ },
+ "pP_燕子": {
+  "corpus": "poems_primary_prose.json",
+  "reason": "no_local_source",
+  "status": "unmatched",
+  "title": "燕子"
+ },
+ "pP_猫": {
+  "corpus": "poems_primary_prose.json",
+  "length": 514,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第四单元/猫.md",
+  "status": "verified",
+  "title": "猫",
+  "volume": "04x-四年级下册"
+ },
+ "pP_白鹅": {
+  "corpus": "poems_primary_prose.json",
+  "length": 724,
+  "method": "md",
+  "source": "yuwen-docs/04x-四年级下册/text/第四单元/白鹅.md",
+  "status": "verified",
+  "title": "白鹅",
+  "volume": "04x-四年级下册"
+ },
+ "pP_花的学校": {
+  "corpus": "poems_primary_prose.json",
+  "length": 269,
+  "method": "md",
+  "source": "yuwen-docs/03a-三年级上册/text/第一单元/花的学校.md",
+  "status": "verified",
+  "title": "花的学校",
+  "volume": "03a-三年级上册"
+ }
+}
