@@ -267,8 +267,11 @@
         announce(progressLabel(item.unit, state.currentTerm.units.length));
       }
       try {
-        audioEl.playbackRate = state.rate;
         audioEl.src = part.file;
+        // Setting src runs the media load algorithm, which resets playbackRate
+        // to defaultPlaybackRate. Set both AFTER src, or the rate is lost.
+        audioEl.defaultPlaybackRate = state.rate;
+        audioEl.playbackRate = state.rate;
         audioEl.currentTime = 0;
         var src = part.file;
         var p = audioEl.play();
