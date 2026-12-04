@@ -96,11 +96,73 @@ def load_terms():
     return data["terms"]
 
 
+# 朗读文本专用处理：页面文字与源数据一律不动。
+# 中文：源文「蛰（zhé）虫始振」会被 TTS 读成「蛰 zhe 虫始振」，拼音重复。
+#   处理 = 删掉括号拼音；多音字/生僻字按注音换成同音常见字，确保读音以拼音为准。
+PINYIN_BODY = r"[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüêńňǹ]+(?:\s+[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüêńňǹ]+)*"
+PINYIN_PAREN = re.compile(r"（" + PINYIN_BODY + r"）")
+ZH_ANNOTATED = re.compile(r"([\u4e00-\u9fff]{1,2})（(" + PINYIN_BODY + r")）")
+
+# 生僻字：TTS 按字形读错或读不出，换成拼音对应的常见同音字
+ZH_READ_AS = {
+    "鴽": "如", "鵙": "菊", "鹖": "河", "鸲": "够", "溽": "入",
+    "陟": "至", "蜃": "慎", "雉": "至", "蜇": "蛰", "獭": "塔",
+}
+# 多音字：仅当注音与常用读音不同时替换
+ZH_POLYPHONE = {
+    ("见", "xiàn"): "现", ("乡", "xiàng"): "向",
+    ("蛤", "gé"): "革", ("靡", "mí"): "迷",
+}
+
+# 英文：页面里的拼音转写会被 WeJames 按英文自然拼读读坏。
+# 朗读时替换为文中已有的英文释义，页面文字不变。
+EN_SPEECH_FIX = [
+    ("such as Guàn Guàn Ròu (stewed meat in a jar)",
+     "such as stewed meat in a jar"),
+    ("eating pears (Lí)", "eating pears"),
+    ("“Lí” sounds like “to leave,”",
+     "the Chinese word for pears sounds like “to leave,”"),
+    ("Chinese toon (xiāng chūn)", "Chinese toon"),
+    ("The character “至” (zhì) means", "This name means"),
+    ('"Shǔ" means "heat."', 'The Chinese name means "heat."'),
+    ("Eat Cí Ba – In southern China, people eat sweet sticky rice balls called Cí Ba.",
+     "Eat sweet sticky rice balls – In southern China, people enjoy a sweet, sticky rice treat."),
+    ("called “Shao Xian Cao” (grass jelly)", "called grass jelly"),
+    ("Tie Qiu Biao (fattening up in autumn)", "Fattening up in autumn"),
+    ("This is called “Tie Qiu Biao.”", "This is called “fattening up in autumn.”"),
+    ("Ken Qiu (biting autumn)", "Biting autumn"),
+    ("called “Ken Qiu.”", "called “biting autumn.”"),
+    ("small plain sticky rice balls (Tangyuan)", "small plain sweet rice balls"),
+    ("they called it “Dong Zhi” (Winter's Extreme).",
+     "they called it “Winter's Extreme.”"),
+    ("Eat dumplings or Tangyuan –", "Eat dumplings or sweet rice balls –"),
+    ("called Tangyuan, which", "called sweet rice balls, which"),
+    ("soft and sticky “Nian Gao” (rice cakes)", "soft and sticky rice cakes"),
+    ("Ban Xia starts to grow – Ban Xia is a medicinal herb",
+     "A medicinal herb starts to grow – This herb prefers"),
+    ("named “Ban Xia” (meaning “half-summer”)",
+     "named for growing in the middle of summer"),
+]
+
+
 def normalize_speech(text, lang):
-    """Separators become periods for TTS only; in-word hyphens are preserved."""
+    """Source text -> speech text. Separators, pinyin and transliterations only."""
     text = re.sub(r"\s+", " ", text).strip()
     if lang == "zh":
-        return text.replace("——", "。").replace("—", "。")
+        text = text.replace("——", "。").replace("—", "。")
+
+        def zh_repl(match):
+            hanzi, pinyin = match.group(1), match.group(2)
+            return "".join(
+                ZH_POLYPHONE.get((ch, pinyin), ZH_READ_AS.get(ch, ch))
+                for ch in hanzi
+            )
+
+        text = ZH_ANNOTATED.sub(zh_repl, text)
+        return PINYIN_PAREN.sub("", text)
+
+    for src, dst in EN_SPEECH_FIX:
+        text = text.replace(src, dst)
 
     def repl(match):
         tail = match.group(1) or ""

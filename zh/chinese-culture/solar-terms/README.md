@@ -95,10 +95,14 @@ python -m http.server 8000
 
 - 中文 `501003 智宇`、英文 `501008 WeJames`，均为大模型音色，24kHz MP3，语速 `-1`（0.8×）。
 - 24 个节气 × 每个单元中英双语音频 + 6 条词汇中英双语音频 + 每节气中/英整篇朗读，共 965 个 MP3。
-- 朗读时把破折号分隔符替换为句号（中文 `—— → 。`，英文 `– / — → . `，下一字母大写）；单词内部连字符不变。**只改 TTS 输入，页面文字和 JSON 数据不变。**
+- 朗读文本只在 TTS 输入中做三类处理，**页面文字和 JSON 数据一律不变**：
+  - 破折号分隔符替换为句号（中文 `—— / — → 。`，英文 `– / — → . `，下一字母大写）；单词内部连字符不变。
+  - 中文括号拼音（如「蛰（zhé）虫始振」）会被 TTS 把汉字和拼音各读一遍。朗读时删掉括号，生僻字按注音换成同音常见字（`ZH_READ_AS` / `ZH_POLYPHONE`，如「雉（zhì）→至」「见（xiàn）→现」），保证只读一遍且读音以拼音为准。
+  - 英文里的拼音转写（如 `(Lí)`、`Cí Ba`、`Nian Gao`）会被 WeJames 按英文拼读读坏。朗读时替换为文中已有的英文释义（见 `EN_SPEECH_FIX`），例如 `eating pears (Lí)` → `eating pears`。
 - `audio_manifest.json` / `audio-manifest.js`：文件路径、时长、原文与朗读文本；`audio/index.html`：可试听的预览页。
 - `index.html` 引入 `audio-manifest.js`；`app.js` 用单个隐藏 `<audio>` 顺序播放各片段，按单元高亮，并保留暂停 / 重头播放 / 语速控制。语速是叠加在已生成 0.8× 音频上的倍率（0.9× / 1× / 1.1×，默认 1×）。
 - 重新生成：`python generate_audio.py`；只重做某几个节气：`python generate_audio.py --ids lichun,yushui`；覆盖已有文件加 `--force`。凭证取自环境变量或用户级 Windows 环境变量。
+- 音频没有字级时间戳（生成时 `EnableSubtitle=False`），MP3 无法按字替换；修文案只能整段重合成。改过朗读文本后需 `python generate_audio.py --ids <受影响的节气> --force` 才会覆盖旧文件；整篇 MP3 由各单元片段拼接，会一起更新。
 
 ## 第二期（未做）
 
