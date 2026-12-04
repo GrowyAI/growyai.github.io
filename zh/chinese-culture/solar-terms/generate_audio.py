@@ -116,6 +116,25 @@ ZH_POLYPHONE = {
 
 # 英文：页面里的拼音转写会被 WeJames 按英文自然拼读读坏。
 # 朗读时替换为文中已有的英文释义，页面文字不变。
+# 例外：引号内、后面跟 means / meant / in 的拼音是「某个汉字的意思」，
+# 换成对应汉字，让英文音色读出汉字音而不是逐个念拼音字母。
+#   “zhi” means ... → “至” means ...
+EN_PINYIN_HANZI = {
+    "li": "立", "jing": "惊", "zhe": "蛰", "fen": "分", "xia": "夏",
+    "shu": "暑", "shǔ": "暑", "chu": "处", "he": "禾", "deng": "登",
+    "xiu": "羞", "hua": "花", "dong": "冬", "zhi": "至",
+}
+EN_PINYIN_MEANS = re.compile(
+    r'(["“])([A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+)(["”])(?=\s+(?:means|meant|in\b))',
+    re.I,
+)
+
+
+def en_pinyin_repl(match):
+    hanzi = EN_PINYIN_HANZI.get(match.group(2).lower())
+    return match.group(1) + hanzi + match.group(3) if hanzi else match.group(0)
+
+
 EN_SPEECH_FIX = [
     ("such as Guàn Guàn Ròu (stewed meat in a jar)",
      "such as stewed meat in a jar"),
@@ -124,7 +143,6 @@ EN_SPEECH_FIX = [
      "the Chinese word for pears sounds like “to leave,”"),
     ("Chinese toon (xiāng chūn)", "Chinese toon"),
     ("The character “至” (zhì) means", "This name means"),
-    ('"Shǔ" means "heat."', 'The Chinese name means "heat."'),
     ("Eat Cí Ba – In southern China, people eat sweet sticky rice balls called Cí Ba.",
      "Eat sweet sticky rice balls – In southern China, people enjoy a sweet, sticky rice treat."),
     ("called “Shao Xian Cao” (grass jelly)", "called grass jelly"),
@@ -163,6 +181,7 @@ def normalize_speech(text, lang):
 
     for src, dst in EN_SPEECH_FIX:
         text = text.replace(src, dst)
+    text = EN_PINYIN_MEANS.sub(en_pinyin_repl, text)
 
     def repl(match):
         tail = match.group(1) or ""

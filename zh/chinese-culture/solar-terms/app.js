@@ -49,6 +49,9 @@
     restart: { zh: '重头播放', en: 'From start' },
     stop: { zh: '停止', en: 'Stop' },
     rate: { zh: '语速', en: 'Speed' },
+    rateSlow: { zh: '慢', en: 'Slow' },
+    rateNormal: { zh: '中', en: 'Normal' },
+    rateFast: { zh: '快', en: 'Fast' },
     speechTip: { zh: '点任意一段文字即可听它；再点一次停止。', en: 'Tap any paragraph to hear it; tap again to stop.' },
     noAudio: { zh: '音频文件未找到，请确认 audio 目录与 audio-manifest.js 已一起部署。', en: 'Audio files are missing. Check the audio folder and audio-manifest.js.' },
     readDone: { zh: '朗读完成', en: 'Finished reading' },
@@ -71,6 +74,8 @@
   };
 
   var MODES = ['aligned', 'zh', 'en', 'glossary'];
+  var RATE_OPTIONS = [0.9, 1.1, 1.4];
+  var RATE_KEYS = ['rateSlow', 'rateNormal', 'rateFast'];
 
   function stored(key, fallback) {
     try { return localStorage.getItem(key) || fallback; } catch (e) { return fallback; }
@@ -83,7 +88,10 @@
     uiLang: stored('solar-terms.ui-lang', 'zh') === 'en' ? 'en' : 'zh',
     mode: MODES.indexOf(stored('solar-terms.read-mode', 'aligned')) >= 0
       ? stored('solar-terms.read-mode', 'aligned') : 'aligned',
-    rate: parseFloat(stored('solar-terms.audio-rate', '1')) || 1,
+    rate: (function () {
+      var r = parseFloat(stored('solar-terms.audio-rate', '1.1'));
+      return RATE_OPTIONS.indexOf(r) >= 0 ? r : 1.1;
+    })(),
     season: 'all',
     query: '',
     tab: 'learn',
@@ -560,7 +568,6 @@
   function renderLearn(term) {
     var panel = document.getElementById('tabPanel');
     var modes = [['aligned', t('modeAligned')], ['zh', t('modeZh')], ['en', t('modeEn')], ['glossary', t('modeGlossary')]];
-    var rateOptions = [0.9, 1, 1.1];
     var isGlossary = state.mode === 'glossary';
 
     var toolbar = '<section class="learn-toolbar">' +
@@ -572,8 +579,9 @@
         '<button type="button" class="btn primary" id="playBtn">' + esc(t('play')) + '</button>' +
         '<button type="button" class="btn" id="restartBtn">' + esc(t('restart')) + '</button>' +
         '<label class="rate-label">' + esc(t('rate')) +
-        '<select id="rateSel">' + rateOptions.map(function (r) {
-          return '<option value="' + r + '"' + (Math.abs(state.rate - r) < 0.01 ? ' selected' : '') + '>' + r + '×</option>';
+        '<select id="rateSel">' + RATE_OPTIONS.map(function (r, ri) {
+          return '<option value="' + r + '"' + (Math.abs(state.rate - r) < 0.01 ? ' selected' : '') + '>' +
+            esc(t(RATE_KEYS[ri])) + '</option>';
         }).join('') + '</select></label>' +
         '<span class="status" id="speechStatus" aria-live="polite"></span></div>' +
         '<p class="hint">' + esc(t('speechTip')) + '</p>';
@@ -625,7 +633,7 @@
       document.getElementById('playBtn').addEventListener('click', togglePlay);
       document.getElementById('restartBtn').addEventListener('click', function () { playFrom(0); });
       document.getElementById('rateSel').addEventListener('change', function () {
-        state.rate = parseFloat(this.value) || 1;
+        state.rate = parseFloat(this.value) || 1.1;
         save('solar-terms.audio-rate', String(state.rate));
         stopSpeech();
       });

@@ -99,8 +99,10 @@ python -m http.server 8000
   - 破折号分隔符替换为句号（中文 `—— / — → 。`，英文 `– / — → . `，下一字母大写）；单词内部连字符不变。
   - 中文括号拼音（如「蛰（zhé）虫始振」）会被 TTS 把汉字和拼音各读一遍。朗读时删掉括号，生僻字按注音换成同音常见字（`ZH_READ_AS` / `ZH_POLYPHONE`，如「雉（zhì）→至」「见（xiàn）→现」），保证只读一遍且读音以拼音为准。
   - 英文里的拼音转写（如 `(Lí)`、`Cí Ba`、`Nian Gao`）会被 WeJames 按英文拼读读坏。朗读时替换为文中已有的英文释义（见 `EN_SPEECH_FIX`），例如 `eating pears (Lí)` → `eating pears`。
+  - 但引号内、后面跟 `means / meant / in` 的拼音是「某个汉字的意思」，换成对应汉字（见 `EN_PINYIN_HANZI`），让英文音色读汉字而非逐个念拼音字母。例如 `"zhi" means ...` → `"至" means ...`；本地已生效 14 处：`"Li" → "立"`、`"Jing" → "惊"`、`"Xia" → "夏"`、`"Shǔ" → "暑"`、`"Chu" → "处"`、`"He" → "禾"`、`"Deng" → "登"`、`"xiu" → "羞"`、`"Hua" → "花"`、`"Dong" → "冬"` 等。英文词（`Clear` / `Grain` / `Major`）不替换。
 - `audio_manifest.json` / `audio-manifest.js`：文件路径、时长、原文与朗读文本；`audio/index.html`：可试听的预览页。
-- `index.html` 引入 `audio-manifest.js`；`app.js` 用单个隐藏 `<audio>` 顺序播放各片段，按单元高亮，并保留暂停 / 重头播放 / 语速控制。语速是叠加在已生成 0.8× 音频上的倍率（0.9× / 1× / 1.1×，默认 1×）。
+- `index.html` 引入 `audio-manifest.js`；`app.js` 用单个隐藏 `<audio>` 顺序播放各片段，按单元高亮，并保留暂停 / 重头播放 / 语速控制。语速是叠加在已生成 0.8× 音频上的倍率，界面显示「慢 / 中 / 快」= `0.9× / 1.1× / 1.4×`，默认中档 `1.1×`；旧存档值（0.9 / 1 / 1.1）自动归一到中档或对应档位。
+- **待复核（换默认语速后必看）：** 现有 965 个 MP3 是中文智宇、英文 WeJames 统一 `Speed=-1`（脚本按 0.8× 计）生成，播放档位叠加后实际约 `0.72× / 0.88× / 1.12×`。若将来改用默认 `Speed=0` 重新生成，中英文基准语速都变快，需重新试听并调整播放档位；用户倾向中英文可分别设「慢 / 中 / 快」，不必共用一组倍率。当前先不动音频和 UI。
 - 重新生成：`python generate_audio.py`；只重做某几个节气：`python generate_audio.py --ids lichun,yushui`；覆盖已有文件加 `--force`。凭证取自环境变量或用户级 Windows 环境变量。
 - 音频没有字级时间戳（生成时 `EnableSubtitle=False`），MP3 无法按字替换；修文案只能整段重合成。改过朗读文本后需 `python generate_audio.py --ids <受影响的节气> --force` 才会覆盖旧文件；整篇 MP3 由各单元片段拼接，会一起更新。
 
