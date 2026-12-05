@@ -103,12 +103,12 @@ def main():
         ev = audio_events(page)
         ok &= check("解说走音频", any(x.startswith("play:vern") for x in ev), str(ev[-3:]))
 
-        # 无音频篇目回退浏览器朗读（小学已全量覆盖，改用初中试点外的篇目）
+        # 无音频篇目回退浏览器朗读（小学与初中必背已全量覆盖，改用高中必背）
         page.goto(URL)
         page.wait_for_timeout(300)
-        page.locator('.corpus-btn[data-corpus="junior"]').click()
+        page.locator('.corpus-btn[data-corpus="senior"]').click()
         page.wait_for_timeout(150)
-        page.locator('.poem-item[data-id="j7上_0"]').click()
+        page.locator('.poem-item[data-id="h必上_1"]').click()
         page.wait_for_timeout(150)
         page.locator("#play").click()
         page.wait_for_timeout(200)

@@ -1,0 +1,310 @@
+{
+ "subtitles": [
+  {
+   "text": "壬",
+   "begin": 250,
+   "end": 490,
+   "phoneme": "ren2"
+  },
+  {
+   "text": "戌",
+   "begin": 490,
+   "end": 690,
+   "phoneme": "xv1"
+  },
+  {
+   "text": "之",
+   "begin": 690,
+   "end": 790,
+   "phoneme": "zhi1"
+  },
+  {
+   "text": "秋",
+   "begin": 790,
+   "end": 970,
+   "phoneme": "qiu1"
+  },
+  {
+   "text": "，",
+   "begin": 970,
+   "end": 1080,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "七",
+   "begin": 1080,
+   "end": 1340,
+   "phoneme": "qi1"
+  },
+  {
+   "text": "月",
+   "begin": 1340,
+   "end": 1490,
+   "phoneme": "yve4"
+  },
+  {
+   "text": "既",
+   "begin": 1490,
+   "end": 1640,
+   "phoneme": "ji4"
+  },
+  {
+   "text": "望",
+   "begin": 1640,
+   "end": 1840,
+   "phoneme": "wang4"
+  },
+  {
+   "text": "，",
+   "begin": 1840,
+   "end": 1840,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "苏",
+   "begin": 1840,
+   "end": 2140,
+   "phoneme": "su1"
+  },
+  {
+   "text": "子",
+   "begin": 2140,
+   "end": 2340,
+   "phoneme": "zi2"
+  },
+  {
+   "text": "与",
+   "begin": 2340,
+   "end": 2490,
+   "phoneme": "yv3"
+  },
+  {
+   "text": "客",
+   "begin": 2490,
+   "end": 2690,
+   "phoneme": "ke4"
+  },
+  {
+   "text": "泛",
+   "begin": 2690,
+   "end": 2840,
+   "phoneme": "fan4"
+  },
+  {
+   "text": "舟",
+   "begin": 2840,
+   "end": 2990,
+   "phoneme": "zhou1"
+  },
+  {
+   "text": "游",
+   "begin": 2990,
+   "end": 3140,
+   "phoneme": "you2"
+  },
+  {
+   "text": "于",
+   "begin": 3140,
+   "end": 3290,
+   "phoneme": "yv2"
+  },
+  {
+   "text": "赤",
+   "begin": 3290,
+   "end": 3490,
+   "phoneme": "chi4"
+  },
+  {
+   "text": "壁",
+   "begin": 3490,
+   "end": 3690,
+   "phoneme": "bi4"
+  },
+  {
+   "text": "之",
+   "begin": 3690,
+   "end": 3790,
+   "phoneme": "zhi1"
+  },
+  {
+   "text": "下",
+   "begin": 3790,
+   "end": 3990,
+   "phoneme": "xia4"
+  },
+  {
+   "text": "。",
+   "begin": 3990,
+   "end": 3990,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "清",
+   "begin": 4490,
+   "end": 4780,
+   "phoneme": "qing1"
+  },
+  {
+   "text": "风",
+   "begin": 4780,
+   "end": 4930,
+   "phoneme": "feng1"
+  },
+  {
+   "text": "徐",
+   "begin": 4930,
+   "end": 5130,
+   "phoneme": "xv2"
+  },
+  {
+   "text": "来",
+   "begin": 5130,
+   "end": 5280,
+   "phoneme": "lai2"
+  },
+  {
+   "text": "，",
+   "begin": 5280,
+   "end": 5360,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "水",
+   "begin": 5360,
+   "end": 5730,
+   "phoneme": "shui3"
+  },
+  {
+   "text": "波",
+   "begin": 5730,
+   "end": 5880,
+   "phoneme": "bo1"
+  },
+  {
+   "text": "不",
+   "begin": 5880,
+   "end": 5980,
+   "phoneme": "bu4"
+  },
+  {
+   "text": "兴",
+   "begin": 5980,
+   "end": 6280,
+   "phoneme": "xing1"
+  },
+  {
+   "text": "。",
+   "begin": 6280,
+   "end": 6280,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "举",
+   "begin": 6740,
+   "end": 6980,
+   "phoneme": "jv2"
+  },
+  {
+   "text": "酒",
+   "begin": 6980,
+   "end": 7130,
+   "phoneme": "jiu2"
+  },
+  {
+   "text": "属",
+   "begin": 7130,
+   "end": 7330,
+   "phoneme": "shu3"
+  },
+  {
+   "text": "客",
+   "begin": 7330,
+   "end": 7570,
+   "phoneme": "ke4"
+  },
+  {
+   "text": "，",
+   "begin": 7570,
+   "end": 7580,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "诵",
+   "begin": 7580,
+   "end": 7930,
+   "phoneme": "song4"
+  },
+  {
+   "text": "明",
+   "begin": 7930,
+   "end": 8080,
+   "phoneme": "ming2"
+  },
+  {
+   "text": "月",
+   "begin": 8080,
+   "end": 8230,
+   "phoneme": "yve4"
+  },
+  {
+   "text": "之",
+   "begin": 8230,
+   "end": 8380,
+   "phoneme": "zhi1"
+  },
+  {
+   "text": "诗",
+   "begin": 8380,
+   "end": 8530,
+   "phoneme": "shi1"
+  },
+  {
+   "text": "，",
+   "begin": 8530,
+   "end": 8640,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "歌",
+   "begin": 8640,
+   "end": 8930,
+   "phoneme": "ge1"
+  },
+  {
+   "text": "窈",
+   "begin": 8930,
+   "end": 9080,
+   "phoneme": "yao2"
+  },
+  {
+   "text": "窕",
+   "begin": 9080,
+   "end": 9330,
+   "phoneme": "tiao3"
+  },
+  {
+   "text": "之",
+   "begin": 9330,
+   "end": 9480,
+   "phoneme": "zhi1"
+  },
+  {
+   "text": "章",
+   "begin": 9480,
+   "end": 9730,
+   "phoneme": "zhang1"
+  },
+  {
+   "text": "。",
+   "begin": 9730,
+   "end": 9730,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "",
+   "begin": 9730,
+   "end": 9920,
+   "phoneme": "SIL"
+  }
+ ]
+}

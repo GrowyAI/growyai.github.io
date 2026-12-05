@@ -584,7 +584,12 @@
   // ---------- 预生成音频（<audio> + 逐字时间戳） ----------
   function hasAudio(id) { return !!(AUDIO && AUDIO.pieces[id]); }
   function audioPiece() { return hasAudio(state.poem.id) ? AUDIO.pieces[state.poem.id] : null; }
-  function audioRate() { return Math.max(0.25, Math.min(2, state.rate / (AUDIO.baseRate || 0.8))); }
+  function audioRate() {
+    // 逐条归一化：旧条目智宇 0.8x 生成，新条目亲和女声 1.0x 生成。
+    var piece = audioPiece();
+    var base = (piece && piece.baseRate) || AUDIO.baseRate || 0.8;
+    return Math.max(0.25, Math.min(2, state.rate / base));
+  }
   function logAudio(ev, detail) {
     if (window.__audioLog) window.__audioLog.push({ ev: ev, detail: detail });
   }

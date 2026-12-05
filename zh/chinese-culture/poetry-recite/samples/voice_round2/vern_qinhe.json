@@ -1,0 +1,358 @@
+{
+ "subtitles": [
+  {
+   "text": "一",
+   "begin": 250,
+   "end": 430,
+   "phoneme": "yi4"
+  },
+  {
+   "text": "条",
+   "begin": 430,
+   "end": 630,
+   "phoneme": "tiao2"
+  },
+  {
+   "text": "小",
+   "begin": 630,
+   "end": 830,
+   "phoneme": "xiao3"
+  },
+  {
+   "text": "溪",
+   "begin": 830,
+   "end": 1030,
+   "phoneme": "xi1"
+  },
+  {
+   "text": "边",
+   "begin": 1030,
+   "end": 1220,
+   "phoneme": "bian1"
+  },
+  {
+   "text": "，",
+   "begin": 1220,
+   "end": 1310,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "有",
+   "begin": 1310,
+   "end": 1580,
+   "phoneme": "you3"
+  },
+  {
+   "text": "一",
+   "begin": 1580,
+   "end": 1680,
+   "phoneme": "yi2"
+  },
+  {
+   "text": "座",
+   "begin": 1680,
+   "end": 1980,
+   "phoneme": "zuo4"
+  },
+  {
+   "text": "又",
+   "begin": 1980,
+   "end": 2180,
+   "phoneme": "you4"
+  },
+  {
+   "text": "低",
+   "begin": 2180,
+   "end": 2380,
+   "phoneme": "di1"
+  },
+  {
+   "text": "又",
+   "begin": 2380,
+   "end": 2530,
+   "phoneme": "you4"
+  },
+  {
+   "text": "小",
+   "begin": 2530,
+   "end": 2730,
+   "phoneme": "xiao3"
+  },
+  {
+   "text": "的",
+   "begin": 2730,
+   "end": 2830,
+   "phoneme": "de5"
+  },
+  {
+   "text": "茅",
+   "begin": 2830,
+   "end": 3030,
+   "phoneme": "mao2"
+  },
+  {
+   "text": "草",
+   "begin": 3030,
+   "end": 3230,
+   "phoneme": "cao3"
+  },
+  {
+   "text": "屋",
+   "begin": 3230,
+   "end": 3430,
+   "phoneme": "wu1"
+  },
+  {
+   "text": "，",
+   "begin": 3430,
+   "end": 3430,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "屋",
+   "begin": 3760,
+   "end": 4040,
+   "phoneme": "wu1"
+  },
+  {
+   "text": "旁",
+   "begin": 4040,
+   "end": 4340,
+   "phoneme": "pang2"
+  },
+  {
+   "text": "长",
+   "begin": 4340,
+   "end": 4540,
+   "phoneme": "zhang2"
+  },
+  {
+   "text": "满",
+   "begin": 4540,
+   "end": 4740,
+   "phoneme": "man3"
+  },
+  {
+   "text": "了",
+   "begin": 4740,
+   "end": 4840,
+   "phoneme": "le5"
+  },
+  {
+   "text": "绿",
+   "begin": 4840,
+   "end": 4990,
+   "phoneme": "lv4"
+  },
+  {
+   "text": "油",
+   "begin": 4990,
+   "end": 5190,
+   "phoneme": "you2"
+  },
+  {
+   "text": "油",
+   "begin": 5190,
+   "end": 5390,
+   "phoneme": "you2"
+  },
+  {
+   "text": "的",
+   "begin": 5390,
+   "end": 5490,
+   "phoneme": "de5"
+  },
+  {
+   "text": "青",
+   "begin": 5490,
+   "end": 5740,
+   "phoneme": "qing1"
+  },
+  {
+   "text": "草",
+   "begin": 5740,
+   "end": 5990,
+   "phoneme": "cao3"
+  },
+  {
+   "text": "。",
+   "begin": 5990,
+   "end": 5990,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "一",
+   "begin": 6470,
+   "end": 6650,
+   "phoneme": "yi2"
+  },
+  {
+   "text": "对",
+   "begin": 6650,
+   "end": 6850,
+   "phoneme": "dui4"
+  },
+  {
+   "text": "白",
+   "begin": 6850,
+   "end": 7050,
+   "phoneme": "bai2"
+  },
+  {
+   "text": "发",
+   "begin": 7050,
+   "end": 7200,
+   "phoneme": "fa4"
+  },
+  {
+   "text": "老",
+   "begin": 7200,
+   "end": 7350,
+   "phoneme": "lao3"
+  },
+  {
+   "text": "爷",
+   "begin": 7350,
+   "end": 7550,
+   "phoneme": "ye2"
+  },
+  {
+   "text": "爷",
+   "begin": 7550,
+   "end": 7700,
+   "phoneme": "ye5"
+  },
+  {
+   "text": "和",
+   "begin": 7700,
+   "end": 7850,
+   "phoneme": "he2"
+  },
+  {
+   "text": "老",
+   "begin": 7850,
+   "end": 8000,
+   "phoneme": "lao2"
+  },
+  {
+   "text": "奶",
+   "begin": 8000,
+   "end": 8200,
+   "phoneme": "nai3"
+  },
+  {
+   "text": "奶",
+   "begin": 8200,
+   "end": 8340,
+   "phoneme": "nai5"
+  },
+  {
+   "text": "，",
+   "begin": 8340,
+   "end": 8420,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "带",
+   "begin": 8420,
+   "end": 8650,
+   "phoneme": "dai4"
+  },
+  {
+   "text": "着",
+   "begin": 8650,
+   "end": 8800,
+   "phoneme": "zhe5"
+  },
+  {
+   "text": "几",
+   "begin": 8800,
+   "end": 8900,
+   "phoneme": "ji3"
+  },
+  {
+   "text": "分",
+   "begin": 8900,
+   "end": 9100,
+   "phoneme": "fen1"
+  },
+  {
+   "text": "醉",
+   "begin": 9100,
+   "end": 9300,
+   "phoneme": "zui4"
+  },
+  {
+   "text": "意",
+   "begin": 9300,
+   "end": 9510,
+   "phoneme": "yi4"
+  },
+  {
+   "text": "，",
+   "begin": 9510,
+   "end": 9620,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "用",
+   "begin": 9620,
+   "end": 9900,
+   "phoneme": "yong4"
+  },
+  {
+   "text": "本",
+   "begin": 9900,
+   "end": 10050,
+   "phoneme": "ben3"
+  },
+  {
+   "text": "地",
+   "begin": 10050,
+   "end": 10250,
+   "phoneme": "di4"
+  },
+  {
+   "text": "话",
+   "begin": 10250,
+   "end": 10450,
+   "phoneme": "hua4"
+  },
+  {
+   "text": "有",
+   "begin": 10450,
+   "end": 10600,
+   "phoneme": "you3"
+  },
+  {
+   "text": "说",
+   "begin": 10600,
+   "end": 10800,
+   "phoneme": "shuo1"
+  },
+  {
+   "text": "有",
+   "begin": 10800,
+   "end": 11000,
+   "phoneme": "you3"
+  },
+  {
+   "text": "笑",
+   "begin": 11000,
+   "end": 11250,
+   "phoneme": "xiao4"
+  },
+  {
+   "text": "。",
+   "begin": 11250,
+   "end": 11250,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "",
+   "begin": 11250,
+   "end": 11450,
+   "phoneme": "SIL"
+  }
+ ]
+}

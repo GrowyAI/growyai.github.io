@@ -1,0 +1,190 @@
+{
+ "subtitles": [
+  {
+   "text": "山",
+   "begin": 250,
+   "end": 590,
+   "phoneme": "shan1"
+  },
+  {
+   "text": "不",
+   "begin": 590,
+   "end": 740,
+   "phoneme": "bu2"
+  },
+  {
+   "text": "在",
+   "begin": 740,
+   "end": 940,
+   "phoneme": "zai4"
+  },
+  {
+   "text": "高",
+   "begin": 940,
+   "end": 1140,
+   "phoneme": "gao1"
+  },
+  {
+   "text": "，",
+   "begin": 1140,
+   "end": 1210,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "有",
+   "begin": 1210,
+   "end": 1490,
+   "phoneme": "you3"
+  },
+  {
+   "text": "仙",
+   "begin": 1490,
+   "end": 1740,
+   "phoneme": "xian1"
+  },
+  {
+   "text": "则",
+   "begin": 1740,
+   "end": 1890,
+   "phoneme": "ze2"
+  },
+  {
+   "text": "名",
+   "begin": 1890,
+   "end": 2190,
+   "phoneme": "ming2"
+  },
+  {
+   "text": "。",
+   "begin": 2190,
+   "end": 2190,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "水",
+   "begin": 2640,
+   "end": 3030,
+   "phoneme": "shui3"
+  },
+  {
+   "text": "不",
+   "begin": 3030,
+   "end": 3130,
+   "phoneme": "bu2"
+  },
+  {
+   "text": "在",
+   "begin": 3130,
+   "end": 3330,
+   "phoneme": "zai4"
+  },
+  {
+   "text": "深",
+   "begin": 3330,
+   "end": 3530,
+   "phoneme": "shen1"
+  },
+  {
+   "text": "，",
+   "begin": 3530,
+   "end": 3620,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "有",
+   "begin": 3620,
+   "end": 3930,
+   "phoneme": "you3"
+  },
+  {
+   "text": "龙",
+   "begin": 3930,
+   "end": 4130,
+   "phoneme": "long2"
+  },
+  {
+   "text": "则",
+   "begin": 4130,
+   "end": 4280,
+   "phoneme": "ze2"
+  },
+  {
+   "text": "灵",
+   "begin": 4280,
+   "end": 4580,
+   "phoneme": "ling2"
+  },
+  {
+   "text": "。",
+   "begin": 4580,
+   "end": 4580,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "斯",
+   "begin": 5070,
+   "end": 5360,
+   "phoneme": "si1"
+  },
+  {
+   "text": "是",
+   "begin": 5360,
+   "end": 5560,
+   "phoneme": "shi4"
+  },
+  {
+   "text": "陋",
+   "begin": 5560,
+   "end": 5760,
+   "phoneme": "lou4"
+  },
+  {
+   "text": "室",
+   "begin": 5760,
+   "end": 5980,
+   "phoneme": "shi4"
+  },
+  {
+   "text": "，",
+   "begin": 5980,
+   "end": 6010,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "惟",
+   "begin": 6010,
+   "end": 6260,
+   "phoneme": "wei2"
+  },
+  {
+   "text": "吾",
+   "begin": 6260,
+   "end": 6510,
+   "phoneme": "wu2"
+  },
+  {
+   "text": "德",
+   "begin": 6510,
+   "end": 6660,
+   "phoneme": "de2"
+  },
+  {
+   "text": "馨",
+   "begin": 6660,
+   "end": 6910,
+   "phoneme": "xin1"
+  },
+  {
+   "text": "。",
+   "begin": 6910,
+   "end": 6910,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "",
+   "begin": 6910,
+   "end": 7140,
+   "phoneme": "SIL"
+  }
+ ]
+}

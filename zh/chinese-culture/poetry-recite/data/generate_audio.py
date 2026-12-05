@@ -65,6 +65,12 @@ def load_rules():
     return by_id
 
 
+def load_vernacular_rules():
+    """Global polyphone rules for vernacular/summary audio (not id-scoped)."""
+    path = DATA / "polyphones_vernacular.json"
+    return json.load(open(path, encoding="utf-8")) if path.exists() else []
+
+
 def xml_escape(text):
     return (text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
@@ -236,6 +242,7 @@ def main():
     out = DATA / "audio_manifest.json"
     client = make_client()
     rules_by_id = load_rules()
+    vern_rules = load_vernacular_rules()
     items = all_poems()
     if args.ids:
         wanted = set(x.strip() for x in args.ids.split(",") if x.strip())
@@ -271,7 +278,8 @@ def main():
         piece["lines"] = lines
         vern = p.get("vernacular") or ""
         if is_primary and vern:
-            piece["vern"] = build_segment(client, vern, folder, "vern", with_marks=False)
+            piece["vern"] = build_segment(client, vern, folder, "vern",
+                                          vern_rules, with_marks=False)
         manifest["pieces"][p["id"]] = piece
         print("OK", p["id"], p["title"], "lines", len(lines), "vern", bool(vern))
 

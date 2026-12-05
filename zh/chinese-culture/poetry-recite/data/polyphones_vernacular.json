@@ -1,0 +1,122 @@
+[
+ {
+  "anchor": "买种",
+  "target": "种",
+  "pinyin": "zhǒng",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "播种",
+  "target": "种",
+  "pinyin": "zhǒng",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "种花生",
+  "target": "种",
+  "pinyin": "zhòng",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "单于",
+  "target": "单",
+  "pinyin": "chán",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "单于",
+  "target": "于",
+  "pinyin": "yú",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "阏氏",
+  "target": "阏",
+  "pinyin": "yān",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "阏氏",
+  "target": "氏",
+  "pinyin": "zhī",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "阿房",
+  "target": "阿",
+  "pinyin": "ē",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "阿房",
+  "target": "房",
+  "pinyin": "páng",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "鹿柴",
+  "target": "柴",
+  "pinyin": "zhài",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "傅说",
+  "target": "说",
+  "pinyin": "yuè",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "可汗",
+  "target": "可",
+  "pinyin": "kè",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "可汗",
+  "target": "汗",
+  "pinyin": "hán",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "重阳",
+  "target": "重",
+  "pinyin": "chóng",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "华山",
+  "target": "华",
+  "pinyin": "huà",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "孔子",
+  "target": "子",
+  "pinyin": "zǐ",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "曾子",
+  "target": "子",
+  "pinyin": "zǐ",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "子路",
+  "target": "子",
+  "pinyin": "zǐ",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "庄子",
+  "target": "子",
+  "pinyin": "zǐ",
+  "scope": "vernacular"
+ },
+ {
+  "anchor": "孟子",
+  "target": "子",
+  "pinyin": "zǐ",
+  "scope": "vernacular"
+ }
+]

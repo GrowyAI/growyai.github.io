@@ -1,0 +1,166 @@
+{
+ "subtitles": [
+  {
+   "text": "茅",
+   "begin": 250,
+   "end": 490,
+   "phoneme": "mao2"
+  },
+  {
+   "text": "檐",
+   "begin": 490,
+   "end": 690,
+   "phoneme": "yan2"
+  },
+  {
+   "text": "低",
+   "begin": 690,
+   "end": 840,
+   "phoneme": "di1"
+  },
+  {
+   "text": "小",
+   "begin": 840,
+   "end": 1180,
+   "phoneme": "xiao3"
+  },
+  {
+   "text": "，",
+   "begin": 1180,
+   "end": 1190,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "溪",
+   "begin": 1190,
+   "end": 1440,
+   "phoneme": "xi1"
+  },
+  {
+   "text": "上",
+   "begin": 1440,
+   "end": 1690,
+   "phoneme": "shang4"
+  },
+  {
+   "text": "青",
+   "begin": 1690,
+   "end": 1840,
+   "phoneme": "qing1"
+  },
+  {
+   "text": "青",
+   "begin": 1840,
+   "end": 2090,
+   "phoneme": "qing1"
+  },
+  {
+   "text": "草",
+   "begin": 2090,
+   "end": 2340,
+   "phoneme": "cao3"
+  },
+  {
+   "text": "。",
+   "begin": 2340,
+   "end": 2340,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "醉",
+   "begin": 2810,
+   "end": 3100,
+   "phoneme": "zui4"
+  },
+  {
+   "text": "里",
+   "begin": 3100,
+   "end": 3200,
+   "phoneme": "li3"
+  },
+  {
+   "text": "吴",
+   "begin": 3200,
+   "end": 3350,
+   "phoneme": "wu2"
+  },
+  {
+   "text": "音",
+   "begin": 3350,
+   "end": 3600,
+   "phoneme": "yin1"
+  },
+  {
+   "text": "相",
+   "begin": 3600,
+   "end": 3850,
+   "phoneme": "xiang1"
+  },
+  {
+   "text": "媚",
+   "begin": 3850,
+   "end": 3950,
+   "phoneme": "mei4"
+  },
+  {
+   "text": "好",
+   "begin": 3950,
+   "end": 4210,
+   "phoneme": "hao3"
+  },
+  {
+   "text": "，",
+   "begin": 4210,
+   "end": 4310,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "白",
+   "begin": 4310,
+   "end": 4550,
+   "phoneme": "bai2"
+  },
+  {
+   "text": "发",
+   "begin": 4550,
+   "end": 4800,
+   "phoneme": "fa4"
+  },
+  {
+   "text": "谁",
+   "begin": 4800,
+   "end": 5000,
+   "phoneme": "shui2"
+  },
+  {
+   "text": "家",
+   "begin": 5000,
+   "end": 5200,
+   "phoneme": "jia1"
+  },
+  {
+   "text": "翁",
+   "begin": 5200,
+   "end": 5400,
+   "phoneme": "weng1"
+  },
+  {
+   "text": "媪",
+   "begin": 5400,
+   "end": 5600,
+   "phoneme": "ao3"
+  },
+  {
+   "text": "？",
+   "begin": 5600,
+   "end": 5600,
+   "phoneme": "PPP"
+  },
+  {
+   "text": "",
+   "begin": 5600,
+   "end": 5830,
+   "phoneme": "SIL"
+  }
+ ]
+}
