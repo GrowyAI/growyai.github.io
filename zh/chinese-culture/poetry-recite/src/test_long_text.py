@@ -100,7 +100,7 @@ def main():
         ok &= check("有注释时面板显示", disp != "none", disp)
         ok &= check("落花生注释 11 条", page.locator("#explainNotes .ni").count() == 11,
                     str(page.locator("#explainNotes .ni").count()))
-        ok &= check("无解说时读解说按钮隐藏", vbtn == "none", vbtn)
+        ok &= check("有总结时读解说按钮显示", vbtn != "none", vbtn)
 
         # 点击第二段直接进入朗读，验证按句整块高亮（无音频回退路径）
         page.locator(".para").nth(1).click()
