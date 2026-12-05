@@ -928,7 +928,7 @@
            这样 categories 列表里可以放几百上千个字，而不用在源码里手写每一笔的坐标。
            真正用到某个字（进入它所在分类 / 点开它）时，才去 CDN 拉那一个字的 JSON，
            拉到后写回 items[char].medians，并存一份到 localStorage，下次直接读缓存，不用重新联网。
-           数据源同前面手动贴的一样：hanzi-writer-data（MIT，衍生自 Make Me a Hanzi），
+           数据源同前面手动贴的一样：hanzi-writer-data（Arphic Public License，衍生自 Make Me a Hanzi），
            这是这个游戏跑在用户自己浏览器里时发起的请求，不受这次对话里我这边工具沙盒的网络限制。
            如果 jsdelivr 在某些网络环境下不通，会自动试 unpkg 兜底；两个都失败就报错、不影响其他字。 */
         const HANZI_CACHE_KEY = 'traceGameHanziCache_v1';

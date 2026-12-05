@@ -1,5 +1,9 @@
 // 汉字描红笔画数据（medians）。
-// 来源：hanzi-writer-data（MIT License，衍生自 Make Me a Hanzi 项目）。
+// 来源：hanzi-writer-data (https://github.com/chanind/hanzi-writer-data)，
+//       其数据衍生自 Make Me a Hanzi 项目，最初提取自 Arphic Technology 字体。
+// 许可：Arphic Public License (APL)，不是 MIT；完整许可原文见同目录 ARPHICPL.TXT。
+// 修改记录（APL 第 2 条要求）：2026-12-05，从上游数据提取 39 个汉字的 medians 字段，
+//       按本文件 JS 对象格式整理；原始笔画坐标未改动。提取工具：hanzi-fetch-tool.html。
 // 格式：{ 汉字: { medians: [ [[x,y],...]笔画1的骨架点, [[x,y],...]笔画2, ... ] } }
 // 坐标系是原始数据自带的 1024x1024、y 向上为正（跟字体 glyph 一样），
 // 游戏里 generateHanziStrokes() 负责把它转换、居中、缩放到画布上，这里不用关心。
