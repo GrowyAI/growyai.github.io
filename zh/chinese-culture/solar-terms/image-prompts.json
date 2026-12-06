@@ -163,7 +163,7 @@
   "prompt_flat": "Minimalist flat vector illustration of a diamond-shaped kite with a long tail and a thin flying string, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a diamond-shaped kite with a long tail and a thin flying string, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
   "subject_cn": "菱形风筝，带一条长尾巴和一根细细的风筝线。",
-  "subject_en_short": "A kite"
+  "subject_en_short": "Fly a kite"
  },
  {
   "id": "qingming",
@@ -469,7 +469,7 @@
   "prompt_flat": "Minimalist flat vector illustration of a whole roasted duck on a plate on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a whole roasted duck on a plate on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
   "subject_cn": "一盘完整的烤鸭，置于简单桌面。",
-  "subject_en_short": "Roast duck"
+  "subject_en_short": "Duck meat"
  },
  {
   "id": "chushu",
@@ -608,7 +608,7 @@
   "prompt_flat": "Minimalist flat vector illustration of several ripe orange persimmons on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several ripe orange persimmons on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
   "subject_cn": "几个成熟的橙色柿子，置于简单桌面。",
-  "subject_en_short": "Ripe persimmons"
+  "subject_en_short": "Eating persimmons"
  },
  {
   "id": "shuangjiang",
@@ -621,7 +621,7 @@
   "prompt_flat": "Minimalist flat vector illustration of a fresh white radish with green leaves, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a fresh white radish with green leaves, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
   "subject_cn": "一根带着绿叶的新鲜白萝卜。",
-  "subject_en_short": "White radish"
+  "subject_en_short": "Pull up radishes"
  },
  {
   "id": "shuangjiang",
@@ -763,7 +763,7 @@
   "prompt_flat": "Minimalist flat vector illustration of red paper-cut decorations on a window pane, no letters, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of red paper-cut decorations on a window pane, no letters, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
   "subject_cn": "窗玻璃上的红色剪纸窗花，不含文字。",
-  "subject_en_short": "Red paper window flower"
+  "subject_en_short": "Paper window flower"
  },
  {
   "id": "xiaohan",

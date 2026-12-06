@@ -86,8 +86,8 @@
  },
  "18": {
   "term_zh": "霜降",
-  "subject_zh": "熟柿子",
-  "subject_en_short": "Ripe persimmons"
+  "subject_zh": "吃柿子",
+  "subject_en_short": "Eating persimmons"
  },
  "19": {
   "term_zh": "立冬",
@@ -121,7 +121,7 @@
  },
  "25": {
   "term_zh": "立春",
-  "subject_zh": "春饼春卷",
+  "subject_zh": "炸春卷",
   "subject_en_short": "Fried spring rolls"
  },
  "26": {
@@ -141,8 +141,8 @@
  },
  "29": {
   "term_zh": "清明",
-  "subject_zh": "风筝",
-  "subject_en_short": "A kite"
+  "subject_zh": "放风筝",
+  "subject_en_short": "Fly a kite"
  },
  "30": {
   "term_zh": "谷雨",
@@ -186,8 +186,8 @@
  },
  "38": {
   "term_zh": "处暑",
-  "subject_zh": "烤鸭",
-  "subject_en_short": "Roast duck"
+  "subject_zh": "鸭肉",
+  "subject_en_short": "Duck meat"
  },
  "39": {
   "term_zh": "白露",
@@ -206,8 +206,8 @@
  },
  "42": {
   "term_zh": "霜降",
-  "subject_zh": "白萝卜",
-  "subject_en_short": "White radish"
+  "subject_zh": "拔萝卜",
+  "subject_en_short": "Pull up radishes"
  },
  "43": {
   "term_zh": "立冬",
@@ -231,8 +231,8 @@
  },
  "47": {
   "term_zh": "小寒",
-  "subject_zh": "红色窗花",
-  "subject_en_short": "Red paper window flower"
+  "subject_zh": "窗花",
+  "subject_en_short": "Paper window flower"
  },
  "48": {
   "term_zh": "大寒",

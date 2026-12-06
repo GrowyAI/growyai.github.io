@@ -23,7 +23,7 @@ window.SOLAR_TERM_UI_DATA = {
         },
         {
           "src": "../../../images/solar-terms/25.png",
-          "zh": "春饼春卷",
+          "zh": "炸春卷",
           "en": "Fried spring rolls"
         }
       ],
@@ -770,8 +770,8 @@ window.SOLAR_TERM_UI_DATA = {
         },
         {
           "src": "../../../images/solar-terms/29.png",
-          "zh": "风筝",
-          "en": "A kite"
+          "zh": "放风筝",
+          "en": "Fly a kite"
         }
       ],
       "pinyin": "qīng míng",
@@ -2539,8 +2539,8 @@ window.SOLAR_TERM_UI_DATA = {
         },
         {
           "src": "../../../images/solar-terms/38.png",
-          "zh": "烤鸭",
-          "en": "Roast duck"
+          "zh": "鸭肉",
+          "en": "Duck meat"
         }
       ],
       "pinyin": "chǔ shǔ",
@@ -3352,13 +3352,13 @@ window.SOLAR_TERM_UI_DATA = {
       "illustrations": [
         {
           "src": "../../../images/solar-terms/18.png",
-          "zh": "熟柿子",
-          "en": "Ripe persimmons"
+          "zh": "吃柿子",
+          "en": "Eating persimmons"
         },
         {
           "src": "../../../images/solar-terms/42.png",
-          "zh": "白萝卜",
-          "en": "White radish"
+          "zh": "拔萝卜",
+          "en": "Pull up radishes"
         }
       ],
       "pinyin": "shuāng jiàng",
@@ -4328,8 +4328,8 @@ window.SOLAR_TERM_UI_DATA = {
         },
         {
           "src": "../../../images/solar-terms/47.png",
-          "zh": "红色窗花",
-          "en": "Red paper window flower"
+          "zh": "窗花",
+          "en": "Paper window flower"
         }
       ],
       "pinyin": "xiǎo hán",
