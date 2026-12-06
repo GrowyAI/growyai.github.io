@@ -37,7 +37,6 @@
     prevTerm: { zh: '上一个节气', en: 'Previous term' },
     nextTerm: { zh: '下一个节气', en: 'Next term' },
     readRow: { zh: '朗读这个词', en: 'Read this word' },
-    illustrations: { zh: '插画', en: 'Illustrations' },
     learn: { zh: '学一学', en: 'Learn' },
     challenge: { zh: '小挑战', en: 'Challenge' },
     modeAligned: { zh: '中英对照', en: 'Aligned' },
@@ -464,7 +463,6 @@
     var list = term.illustrations || [];
     if (!list.length) return '';
     return '<section class="illustrations">' +
-      '<h2 class="illustrations-title">' + esc(t('illustrations')) + '</h2>' +
       '<div class="illustration-grid">' + list.map(function (item) {
         return '<figure class="illustration">' +
           '<img src="' + esc(item.src) + '" alt="' + esc(item.zh) + '" loading="lazy">' +
