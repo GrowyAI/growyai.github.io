@@ -16,6 +16,7 @@ REPO = HERE.parents[2]
 SOURCE = HERE / "solar-terms.json"
 WORDS_DATA = REPO / "zh" / "games" / "words" / "data.js"
 OUTPUT = HERE / "ui-data.js"
+CAPTIONS = HERE / "image-captions.json"
 
 PINYIN = {
     "lichun": "lì chūn", "yushui": "yǔ shuǐ", "jingzhe": "jīng zhé",
@@ -235,9 +236,19 @@ def search_blob(term, pinyin):
 def main():
     terms = json.loads(SOURCE.read_text(encoding="utf-8"))
     emoji = read_emoji()
+    captions = json.loads(CAPTIONS.read_text(encoding="utf-8"))
     out = []
     for term in terms:
         pinyin = PINYIN.get(term["id"], "")
+        illustrations = []
+        for offset in (0, 24):
+            n = term["order"] + offset
+            cap = captions[str(n)]
+            illustrations.append({
+                "src": "../../../images/solar-terms/%02d.png" % n,
+                "zh": cap["subject_zh"],
+                "en": cap["subject_en_short"],
+            })
         out.append({
             "id": term["id"],
             "order": term["order"],
@@ -250,6 +261,7 @@ def main():
             },
             "emoji": emoji.get(term["name_zh"], ""),
             "image": "../../../images/solar-terms/%02d.png" % term["order"],
+            "illustrations": illustrations,
             "pinyin": pinyin,
             "search": search_blob(term, pinyin),
             "units": build_units(term),

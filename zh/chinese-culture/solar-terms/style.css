@@ -290,10 +290,55 @@ a { color: inherit; }
 .term-nav.prev { left: 8px; }
 .term-nav.next { right: 8px; }
 
-.hero-image { width: 72px; height: 72px; object-fit: cover; border-radius: 10px; flex-shrink: 0; }
 .hero h1 { font-size: clamp(24px, 5vw, 32px); margin: 0; line-height: 1.2; }
 .hero h1 small { display: block; font-size: 15px; font-weight: 600; color: var(--season-ink); margin-top: var(--v1); }
 .hero-meta { margin: var(--v1) 0 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+/* ---------- Illustrations ---------- */
+
+.illustrations { margin: var(--v3) 0 0; }
+
+.illustrations-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  margin: 0 0 var(--v2);
+  letter-spacing: .04em;
+}
+
+.illustration-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--v2);
+}
+
+.illustration {
+  margin: 0;
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px 8px 10px;
+  box-shadow: 0 6px 20px rgba(120, 108, 90, .06);
+}
+
+.illustration img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.illustration figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin-top: var(--v1);
+}
+
+.illustration-zh { font-size: 14px; font-weight: 700; }
+.illustration-en { font-size: 12px; color: var(--muted); line-height: 1.3; text-align: center; }
 
 .tabs {
   display: flex;
@@ -587,7 +632,6 @@ a { color: inherit; }
   .card-en { font-size: 13px; }
   .season-tag { top: 6px; right: 6px; font-size: 9px; padding: 2px 5px; }
   .hero { padding: 12px 44px; gap: var(--v2); }
-  .hero-image { width: 56px; height: 56px; }
   .tabs { margin: var(--v2) 0 var(--v1); }
   .tabs button { padding: 8px 12px; min-height: 34px; }
   .learn-toolbar { padding: var(--v2); margin-bottom: var(--v1); }

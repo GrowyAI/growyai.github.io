@@ -37,6 +37,7 @@
     prevTerm: { zh: '上一个节气', en: 'Previous term' },
     nextTerm: { zh: '下一个节气', en: 'Next term' },
     readRow: { zh: '朗读这个词', en: 'Read this word' },
+    illustrations: { zh: '插画', en: 'Illustrations' },
     learn: { zh: '学一学', en: 'Learn' },
     challenge: { zh: '小挑战', en: 'Challenge' },
     modeAligned: { zh: '中英对照', en: 'Aligned' },
@@ -459,6 +460,20 @@
       '</div></header>';
   }
 
+  function illustrationsHtml(term) {
+    var list = term.illustrations || [];
+    if (!list.length) return '';
+    return '<section class="illustrations">' +
+      '<h2 class="illustrations-title">' + esc(t('illustrations')) + '</h2>' +
+      '<div class="illustration-grid">' + list.map(function (item) {
+        return '<figure class="illustration">' +
+          '<img src="' + esc(item.src) + '" alt="' + esc(item.zh) + '" loading="lazy">' +
+          '<figcaption><span class="illustration-zh">' + esc(item.zh) + '</span>' +
+          '<span class="illustration-en">' + esc(item.en) + '</span></figcaption>' +
+          '</figure>';
+      }).join('') + '</div></section>';
+  }
+
   function cardHtml(term) {
     return '<a class="term-card season-' + term.season + '" href="#/term/' + term.id + '">' +
       '<span class="season-tag">' + esc(term.seasonLabel.zh) + ' · ' + esc(term.seasonLabel.en) + '</span>' +
@@ -855,11 +870,11 @@
       '<section class="hero season-' + term.season + '">' +
       '<a class="term-nav prev" href="' + termHash(prev) + '" aria-label="' + esc(t('prevTerm') + '：' + termName(prev)) + '">‹</a>' +
       '<a class="term-nav next" href="' + termHash(next) + '" aria-label="' + esc(t('nextTerm') + '：' + termName(next)) + '">›</a>' +
-      '<img class="hero-image" src="' + esc(term.image) + '" alt="" loading="lazy">' +
       '<div><h1>' + esc(term.name_zh) + '<small>' + esc(term.name_en) + '</small></h1>' +
       '<p class="hero-meta">' + esc(seasonName(term) + ' · ' + termNo(term.order) + ' · ' + term.published) +
       (term.source_url ? ' · <a href="' + esc(term.source_url) + '" target="_blank" rel="noopener">' + esc(t('source')) + '</a>' : '') +
       '</p></div></section>' +
+      illustrationsHtml(term) +
       '<nav class="tabs" role="tablist">' +
       '<button type="button" data-tab="learn" class="' + (state.tab === 'learn' ? 'active' : '') + '" role="tab">' + esc(t('learn')) + '</button>' +
       '<button type="button" data-tab="challenge" class="' + (state.tab === 'challenge' ? 'active' : '') + '" role="tab">' + esc(t('challenge')) + '</button>' +

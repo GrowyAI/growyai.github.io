@@ -1,0 +1,242 @@
+{
+ "1": {
+  "term_zh": "立春",
+  "subject_zh": "东风解冻",
+  "subject_en_short": "East wind melts the ice"
+ },
+ "2": {
+  "term_zh": "雨水",
+  "subject_zh": "候雁北",
+  "subject_en_short": "Wild geese fly north"
+ },
+ "3": {
+  "term_zh": "惊蛰",
+  "subject_zh": "桃始华",
+  "subject_en_short": "Peach blossoms bloom"
+ },
+ "4": {
+  "term_zh": "春分",
+  "subject_zh": "竖蛋",
+  "subject_en_short": "Balancing an egg"
+ },
+ "5": {
+  "term_zh": "清明",
+  "subject_zh": "青团",
+  "subject_en_short": "Green rice balls (qing tuan)"
+ },
+ "6": {
+  "term_zh": "谷雨",
+  "subject_zh": "谷雨茶",
+  "subject_en_short": "Grain Rain tea"
+ },
+ "7": {
+  "term_zh": "立夏",
+  "subject_zh": "蚯蚓出",
+  "subject_en_short": "Earthworms emerge"
+ },
+ "8": {
+  "term_zh": "小满",
+  "subject_zh": "饱满麦穗",
+  "subject_en_short": "Plump green wheat ears"
+ },
+ "9": {
+  "term_zh": "芒种",
+  "subject_zh": "青梅与梅子酒",
+  "subject_en_short": "Green plums and plum wine"
+ },
+ "10": {
+  "term_zh": "夏至",
+  "subject_zh": "蝉始鸣",
+  "subject_en_short": "Cicada on a tree trunk"
+ },
+ "11": {
+  "term_zh": "小暑",
+  "subject_zh": "一碗新米",
+  "subject_en_short": "A bowl of new rice"
+ },
+ "12": {
+  "term_zh": "大暑",
+  "subject_zh": "大雨时行",
+  "subject_en_short": "Summer thunderstorm"
+ },
+ "13": {
+  "term_zh": "立秋",
+  "subject_zh": "啃秋西瓜",
+  "subject_en_short": "Watermelon slices"
+ },
+ "14": {
+  "term_zh": "处暑",
+  "subject_zh": "荷花灯",
+  "subject_en_short": "Lotus lanterns"
+ },
+ "15": {
+  "term_zh": "白露",
+  "subject_zh": "清晨露珠",
+  "subject_en_short": "Morning dew on grass"
+ },
+ "16": {
+  "term_zh": "秋分",
+  "subject_zh": "竖鸡蛋",
+  "subject_en_short": "Balancing an egg"
+ },
+ "17": {
+  "term_zh": "寒露",
+  "subject_zh": "金黄菊花",
+  "subject_en_short": "Golden chrysanthemums"
+ },
+ "18": {
+  "term_zh": "霜降",
+  "subject_zh": "熟柿子",
+  "subject_en_short": "Ripe persimmons"
+ },
+ "19": {
+  "term_zh": "立冬",
+  "subject_zh": "一盘饺子",
+  "subject_en_short": "A plate of dumplings"
+ },
+ "20": {
+  "term_zh": "小雪",
+  "subject_zh": "枝头薄雪",
+  "subject_en_short": "Light snow on branches"
+ },
+ "21": {
+  "term_zh": "大雪",
+  "subject_zh": "红薯粥",
+  "subject_en_short": "Sweet potato porridge"
+ },
+ "22": {
+  "term_zh": "冬至",
+  "subject_zh": "一盘饺子",
+  "subject_en_short": "A plate of dumplings"
+ },
+ "23": {
+  "term_zh": "小寒",
+  "subject_zh": "菜饭",
+  "subject_en_short": "Vegetable rice"
+ },
+ "24": {
+  "term_zh": "大寒",
+  "subject_zh": "年糕",
+  "subject_en_short": "Nian gao rice cakes"
+ },
+ "25": {
+  "term_zh": "立春",
+  "subject_zh": "春饼春卷",
+  "subject_en_short": "Fried spring rolls"
+ },
+ "26": {
+  "term_zh": "雨水",
+  "subject_zh": "草木萌动",
+  "subject_en_short": "New shoots from the soil"
+ },
+ "27": {
+  "term_zh": "惊蛰",
+  "subject_zh": "吃梨",
+  "subject_en_short": "Eating pears"
+ },
+ "28": {
+  "term_zh": "春分",
+  "subject_zh": "玄鸟至",
+  "subject_en_short": "Swallows return"
+ },
+ "29": {
+  "term_zh": "清明",
+  "subject_zh": "风筝",
+  "subject_en_short": "A kite"
+ },
+ "30": {
+  "term_zh": "谷雨",
+  "subject_zh": "香椿炒鸡蛋",
+  "subject_en_short": "Scrambled eggs with Chinese toon"
+ },
+ "31": {
+  "term_zh": "立夏",
+  "subject_zh": "王瓜藤蔓",
+  "subject_en_short": "Wanggua vine with small melons"
+ },
+ "32": {
+  "term_zh": "小满",
+  "subject_zh": "一盘苦菜",
+  "subject_en_short": "Bitter greens on a plate"
+ },
+ "33": {
+  "term_zh": "芒种",
+  "subject_zh": "金黄麦穗",
+  "subject_en_short": "Golden wheat ears"
+ },
+ "34": {
+  "term_zh": "夏至",
+  "subject_zh": "夏至面",
+  "subject_en_short": "Summer solstice noodles"
+ },
+ "35": {
+  "term_zh": "小暑",
+  "subject_zh": "莲藕",
+  "subject_en_short": "Lotus root slices"
+ },
+ "36": {
+  "term_zh": "大暑",
+  "subject_zh": "枯草中的萤火虫",
+  "subject_en_short": "Fireflies over dry grass"
+ },
+ "37": {
+  "term_zh": "立秋",
+  "subject_zh": "晒秋",
+  "subject_en_short": "Sun-drying crops"
+ },
+ "38": {
+  "term_zh": "处暑",
+  "subject_zh": "烤鸭",
+  "subject_en_short": "Roast duck"
+ },
+ "39": {
+  "term_zh": "白露",
+  "subject_zh": "白露茶",
+  "subject_en_short": "White Dew tea"
+ },
+ "40": {
+  "term_zh": "秋分",
+  "subject_zh": "风筝",
+  "subject_en_short": "A kite"
+ },
+ "41": {
+  "term_zh": "寒露",
+  "subject_zh": "菊花茶",
+  "subject_en_short": "Chrysanthemum tea"
+ },
+ "42": {
+  "term_zh": "霜降",
+  "subject_zh": "白萝卜",
+  "subject_en_short": "White radish"
+ },
+ "43": {
+  "term_zh": "立冬",
+  "subject_zh": "池塘薄冰",
+  "subject_en_short": "Thin ice on a pond"
+ },
+ "44": {
+  "term_zh": "小雪",
+  "subject_zh": "糍粑",
+  "subject_en_short": "Glutinous rice cakes (ci ba)"
+ },
+ "45": {
+  "term_zh": "大雪",
+  "subject_zh": "冰封河面",
+  "subject_en_short": "Frozen river"
+ },
+ "46": {
+  "term_zh": "冬至",
+  "subject_zh": "一碗汤圆",
+  "subject_en_short": "Sweet rice balls (tang yuan)"
+ },
+ "47": {
+  "term_zh": "小寒",
+  "subject_zh": "红色窗花",
+  "subject_en_short": "Red paper window flower"
+ },
+ "48": {
+  "term_zh": "大寒",
+  "subject_zh": "厚实冰层",
+  "subject_en_short": "Thick ice layer"
+ }
+}

@@ -9,7 +9,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of broken ice sheets floating on a river surface, thin cracks spreading through melting ice, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of broken ice sheets floating on a river surface, thin cracks spreading through melting ice, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "河面上漂浮着破裂的冰片，冰面蔓延细密裂纹，正在融化。"
+  "subject_cn": "河面上漂浮着破裂的冰片，冰面蔓延细密裂纹，正在融化。",
+  "subject_en_short": "East wind melts the ice"
  },
  {
   "id": "lichun",
@@ -21,7 +22,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of several uniform golden crispy deep-fried spring rolls of equal size, cylindrical rolled pastry, neatly arranged on a round plate on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several uniform golden crispy deep-fried spring rolls of equal size, cylindrical rolled pastry, neatly arranged on a round plate on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "几个大小一致的金黄色炸春卷，圆柱形卷皮，整齐摆放在圆盘中，置于简单桌面。"
+  "subject_cn": "几个大小一致的金黄色炸春卷，圆柱形卷皮，整齐摆放在圆盘中，置于简单桌面。",
+  "subject_en_short": "Fried spring rolls"
  },
  {
   "id": "yushui",
@@ -33,7 +35,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a flock of wild geese flying in formation, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a flock of wild geese flying in formation, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "大雁成群结队飞行，排成整齐队形。"
+  "subject_cn": "大雁成群结队飞行，排成整齐队形。",
+  "subject_en_short": "Wild geese fly north"
  },
  {
   "id": "yushui",
@@ -45,7 +48,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of tender green shoots emerging from damp soil, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of tender green shoots emerging from damp soil, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "湿润泥土中冒出嫩绿的新芽。"
+  "subject_cn": "湿润泥土中冒出嫩绿的新芽。",
+  "subject_en_short": "New shoots from the soil"
  },
  {
   "id": "yushui",
@@ -69,7 +73,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of pink peach blossoms blooming on a single branch, simple stylized flat shapes, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of pink peach blossoms blooming on a single branch, simple stylized flat shapes, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一根枝条上盛开着粉红色桃花，简洁的扁平造型。"
+  "subject_cn": "一根枝条上盛开着粉红色桃花，简洁的扁平造型。",
+  "subject_en_short": "Peach blossoms bloom"
  },
  {
   "id": "jingzhe",
@@ -81,7 +86,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of several fresh yellow pears in a small bowl on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several fresh yellow pears in a small bowl on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "几个新鲜的黄梨放在小碗里，置于简单桌面。"
+  "subject_cn": "几个新鲜的黄梨放在小碗里，置于简单桌面。",
+  "subject_en_short": "Eating pears"
  },
  {
   "id": "jingzhe",
@@ -105,7 +111,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a single white egg standing upright on a table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a single white egg standing upright on a table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一枚白蛋直立在桌面上。"
+  "subject_cn": "一枚白蛋直立在桌面上。",
+  "subject_en_short": "Balancing an egg"
  },
  {
   "id": "chunfen",
@@ -117,7 +124,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a swallow building a nest under the roof eaves, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a swallow building a nest under the roof eaves, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一只燕子在屋檐下筑巢。"
+  "subject_cn": "一只燕子在屋檐下筑巢。",
+  "subject_en_short": "Swallows return"
  },
  {
   "id": "chunfen",
@@ -141,7 +149,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of round green glutinous rice cakes, smooth and glossy, on a small plate on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of round green glutinous rice cakes, smooth and glossy, on a small plate on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "圆形的绿色糯米团，表面光滑有光泽，放在小盘里，置于简单桌面。"
+  "subject_cn": "圆形的绿色糯米团，表面光滑有光泽，放在小盘里，置于简单桌面。",
+  "subject_en_short": "Green rice balls (qing tuan)"
  },
  {
   "id": "qingming",
@@ -153,7 +162,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a diamond-shaped kite with a long tail and a thin flying string, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a diamond-shaped kite with a long tail and a thin flying string, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "菱形风筝，带一条长尾巴和一根细细的风筝线。"
+  "subject_cn": "菱形风筝，带一条长尾巴和一根细细的风筝线。",
+  "subject_en_short": "A kite"
  },
  {
   "id": "qingming",
@@ -177,7 +187,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a cup of fresh green tea on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a cup of fresh green tea on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一杯新泡的绿茶，置于简单桌面。"
+  "subject_cn": "一杯新泡的绿茶，置于简单桌面。",
+  "subject_en_short": "Grain Rain tea"
  },
  {
   "id": "guyu",
@@ -189,7 +200,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of scrambled eggs mixed with chopped green leaves on a plate on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of scrambled eggs mixed with chopped green leaves on a plate on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "盘中的炒鸡蛋混有切碎的绿色香椿叶，置于简单桌面。"
+  "subject_cn": "盘中的炒鸡蛋混有切碎的绿色香椿叶，置于简单桌面。",
+  "subject_en_short": "Scrambled eggs with Chinese toon"
  },
  {
   "id": "guyu",
@@ -213,7 +225,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of several earthworms crawling out of moist soil, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several earthworms crawling out of moist soil, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "几条蚯蚓从湿润的泥土里钻出来。"
+  "subject_cn": "几条蚯蚓从湿润的泥土里钻出来。",
+  "subject_en_short": "Earthworms emerge"
  },
  {
   "id": "lixia",
@@ -225,7 +238,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a climbing green vine bearing small green oval melons with tendrils, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a climbing green vine bearing small green oval melons with tendrils, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一条攀爬的绿色藤蔓，挂着几个绿色卵圆形小瓜（王瓜），带卷须。"
+  "subject_cn": "一条攀爬的绿色藤蔓，挂着几个绿色卵圆形小瓜（王瓜），带卷须。",
+  "subject_en_short": "Wanggua vine with small melons"
  },
  {
   "id": "xiaoman",
@@ -237,7 +251,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of several plump green unripe wheat ears, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several plump green unripe wheat ears, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "几支饱满的绿色未成熟麦穗。"
+  "subject_cn": "几支饱满的绿色未成熟麦穗。",
+  "subject_en_short": "Plump green wheat ears"
  },
  {
   "id": "xiaoman",
@@ -249,7 +264,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a plate of fresh leafy green vegetables on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a plate of fresh leafy green vegetables on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一盘新鲜的绿叶野菜，置于简单桌面。"
+  "subject_cn": "一盘新鲜的绿叶野菜，置于简单桌面。",
+  "subject_en_short": "Bitter greens on a plate"
  },
  {
   "id": "xiaoman",
@@ -273,7 +289,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a bowl of green plums beside a jar of plum wine on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a bowl of green plums beside a jar of plum wine on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一碗青梅旁放着一坛梅子酒，置于简单桌面。"
+  "subject_cn": "一碗青梅旁放着一坛梅子酒，置于简单桌面。",
+  "subject_en_short": "Green plums and plum wine"
  },
  {
   "id": "mangzhong",
@@ -285,7 +302,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of several ripe golden wheat ears, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several ripe golden wheat ears, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "几支成熟的金黄色麦穗。"
+  "subject_cn": "几支成熟的金黄色麦穗。",
+  "subject_en_short": "Golden wheat ears"
  },
  {
   "id": "mangzhong",
@@ -309,7 +327,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a dark brown cicada resting on a thick tree trunk, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a dark brown cicada resting on a thick tree trunk, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一只深褐色蝉停在粗壮的树干上。"
+  "subject_cn": "一只深褐色蝉停在粗壮的树干上。",
+  "subject_en_short": "Cicada on a tree trunk"
  },
  {
   "id": "xiazhi",
@@ -321,7 +340,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a bowl of fresh wheat noodles on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a bowl of fresh wheat noodles on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一碗新鲜的小麦面条，置于简单桌面。"
+  "subject_cn": "一碗新鲜的小麦面条，置于简单桌面。",
+  "subject_en_short": "Summer solstice noodles"
  },
  {
   "id": "xiazhi",
@@ -345,7 +365,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a bowl of freshly cooked white rice on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a bowl of freshly cooked white rice on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一碗刚煮好的白米饭，置于简单桌面。"
+  "subject_cn": "一碗刚煮好的白米饭，置于简单桌面。",
+  "subject_en_short": "A bowl of new rice"
  },
  {
   "id": "xiaoshu",
@@ -357,7 +378,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of several round slices of fresh lotus root on a plate on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several round slices of fresh lotus root on a plate on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "几片圆形的新鲜莲藕片放在盘子里，置于简单桌面。"
+  "subject_cn": "几片圆形的新鲜莲藕片放在盘子里，置于简单桌面。",
+  "subject_en_short": "Lotus root slices"
  },
  {
   "id": "dashu",
@@ -369,7 +391,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a sudden summer thunderstorm with dark clouds and heavy rain, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a sudden summer thunderstorm with dark clouds and heavy rain, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "夏日突然降下雷阵雨，乌云密布，雨线倾泻。"
+  "subject_cn": "夏日突然降下雷阵雨，乌云密布，雨线倾泻。",
+  "subject_en_short": "Summer thunderstorm"
  },
  {
   "id": "dashu",
@@ -381,7 +404,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of fireflies glowing above a wide flat field of dry withered grass covering the ground, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of fireflies glowing above a wide flat field of dry withered grass covering the ground, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "大片干枯的草铺满地面，萤火虫在枯草上方发光。"
+  "subject_cn": "大片干枯的草铺满地面，萤火虫在枯草上方发光。",
+  "subject_en_short": "Fireflies over dry grass"
  },
  {
   "id": "liqiu",
@@ -393,7 +417,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a freshly cut watermelon with red flesh on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a freshly cut watermelon with red flesh on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一个切开的西瓜，露出红色瓜瓤，置于简单桌面。"
+  "subject_cn": "一个切开的西瓜，露出红色瓜瓤，置于简单桌面。",
+  "subject_en_short": "Watermelon slices"
  },
  {
   "id": "liqiu",
@@ -405,7 +430,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of red chili peppers and yellow corn cobs laid out to dry, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of red chili peppers and yellow corn cobs laid out to dry, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "红辣椒和黄玉米棒铺开晾晒。"
+  "subject_cn": "红辣椒和黄玉米棒铺开晾晒。",
+  "subject_en_short": "Sun-drying crops"
  },
  {
   "id": "liqiu",
@@ -429,7 +455,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a pink lotus flower lantern floating on a river, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a pink lotus flower lantern floating on a river, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一盏粉色荷花灯漂浮在河面上。"
+  "subject_cn": "一盏粉色荷花灯漂浮在河面上。",
+  "subject_en_short": "Lotus lanterns"
  },
  {
   "id": "chushu",
@@ -441,7 +468,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a whole roasted duck on a plate on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a whole roasted duck on a plate on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一盘完整的烤鸭，置于简单桌面。"
+  "subject_cn": "一盘完整的烤鸭，置于简单桌面。",
+  "subject_en_short": "Roast duck"
  },
  {
   "id": "chushu",
@@ -465,7 +493,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of crystal dewdrops on grass leaves in early morning light, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of crystal dewdrops on grass leaves in early morning light, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "清晨光线中草叶上的晶莹露珠。"
+  "subject_cn": "清晨光线中草叶上的晶莹露珠。",
+  "subject_en_short": "Morning dew on grass"
  },
  {
   "id": "bailu",
@@ -477,7 +506,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a cup of pale yellow tea on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a cup of pale yellow tea on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一杯浅黄色茶汤，置于简单桌面。"
+  "subject_cn": "一杯浅黄色茶汤，置于简单桌面。",
+  "subject_en_short": "White Dew tea"
  },
  {
   "id": "bailu",
@@ -501,7 +531,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a single egg standing upright on a table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a single egg standing upright on a table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一枚鸡蛋直立在桌面上。"
+  "subject_cn": "一枚鸡蛋直立在桌面上。",
+  "subject_en_short": "Balancing an egg"
  },
  {
   "id": "qiufen",
@@ -513,7 +544,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a diamond-shaped kite with a long tail and a thin flying string, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a diamond-shaped kite with a long tail and a thin flying string, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "菱形风筝，带一条长尾巴和一根细细的风筝线。"
+  "subject_cn": "菱形风筝，带一条长尾巴和一根细细的风筝线。",
+  "subject_en_short": "A kite"
  },
  {
   "id": "qiufen",
@@ -537,7 +569,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of several golden chrysanthemum flowers in bloom, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several golden chrysanthemum flowers in bloom, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "几朵金黄色菊花盛开。"
+  "subject_cn": "几朵金黄色菊花盛开。",
+  "subject_en_short": "Golden chrysanthemums"
  },
  {
   "id": "hanlu",
@@ -549,7 +582,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a cup of pale yellow chrysanthemum tea on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a cup of pale yellow chrysanthemum tea on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一杯浅黄色菊花茶，置于简单桌面。"
+  "subject_cn": "一杯浅黄色菊花茶，置于简单桌面。",
+  "subject_en_short": "Chrysanthemum tea"
  },
  {
   "id": "hanlu",
@@ -573,7 +607,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of several ripe orange persimmons on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of several ripe orange persimmons on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "几个成熟的橙色柿子，置于简单桌面。"
+  "subject_cn": "几个成熟的橙色柿子，置于简单桌面。",
+  "subject_en_short": "Ripe persimmons"
  },
  {
   "id": "shuangjiang",
@@ -585,7 +620,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a fresh white radish with green leaves, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a fresh white radish with green leaves, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一根带着绿叶的新鲜白萝卜。"
+  "subject_cn": "一根带着绿叶的新鲜白萝卜。",
+  "subject_en_short": "White radish"
  },
  {
   "id": "shuangjiang",
@@ -609,7 +645,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a plate of half-moon shaped dumplings with crimped pleated edges on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a plate of half-moon shaped dumplings with crimped pleated edges on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一盘半月形、边缘带褶皱的饺子，置于简单桌面。"
+  "subject_cn": "一盘半月形、边缘带褶皱的饺子，置于简单桌面。",
+  "subject_en_short": "A plate of dumplings"
  },
  {
   "id": "lidong",
@@ -621,7 +658,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a thin layer of ice forming on a pond surface, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a thin layer of ice forming on a pond surface, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "池塘水面开始结出一层薄冰。"
+  "subject_cn": "池塘水面开始结出一层薄冰。",
+  "subject_en_short": "Thin ice on a pond"
  },
  {
   "id": "xiaoxue",
@@ -633,7 +671,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a light dusting of snow on bare tree branches, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a light dusting of snow on bare tree branches, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "光秃的树枝上覆盖一层薄雪。"
+  "subject_cn": "光秃的树枝上覆盖一层薄雪。",
+  "subject_en_short": "Light snow on branches"
  },
  {
   "id": "xiaoxue",
@@ -645,7 +684,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of soft white glutinous rice cakes on a plate on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of soft white glutinous rice cakes on a plate on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "柔软的白色糯米糍粑放在盘里，置于简单桌面。"
+  "subject_cn": "柔软的白色糯米糍粑放在盘里，置于简单桌面。",
+  "subject_en_short": "Glutinous rice cakes (ci ba)"
  },
  {
   "id": "daxue",
@@ -657,7 +697,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a bowl of warm sweet potato porridge on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a bowl of warm sweet potato porridge on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一碗温热的红薯粥，置于简单桌面。"
+  "subject_cn": "一碗温热的红薯粥，置于简单桌面。",
+  "subject_en_short": "Sweet potato porridge"
  },
  {
   "id": "daxue",
@@ -669,7 +710,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a frozen river covered with snow, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a frozen river covered with snow, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "被雪覆盖的封冻河面。"
+  "subject_cn": "被雪覆盖的封冻河面。",
+  "subject_en_short": "Frozen river"
  },
  {
   "id": "dongzhi",
@@ -681,7 +723,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a plate of half-moon shaped dumplings with crimped pleated edges on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a plate of half-moon shaped dumplings with crimped pleated edges on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一盘半月形、边缘带褶皱的饺子，置于简单桌面。"
+  "subject_cn": "一盘半月形、边缘带褶皱的饺子，置于简单桌面。",
+  "subject_en_short": "A plate of dumplings"
  },
  {
   "id": "dongzhi",
@@ -693,7 +736,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a bowl of round white rice balls on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a bowl of round white rice balls on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一碗圆形白色汤圆，置于简单桌面。"
+  "subject_cn": "一碗圆形白色汤圆，置于简单桌面。",
+  "subject_en_short": "Sweet rice balls (tang yuan)"
  },
  {
   "id": "xiaohan",
@@ -705,7 +749,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of a bowl of rice cooked with green vegetables and cured meat on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of a bowl of rice cooked with green vegetables and cured meat on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "一碗绿叶蔬菜和腊肉一起煮成的米饭，置于简单桌面。"
+  "subject_cn": "一碗绿叶蔬菜和腊肉一起煮成的米饭，置于简单桌面。",
+  "subject_en_short": "Vegetable rice"
  },
  {
   "id": "xiaohan",
@@ -717,7 +762,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of red paper-cut decorations on a window pane, no letters, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of red paper-cut decorations on a window pane, no letters, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "窗玻璃上的红色剪纸窗花，不含文字。"
+  "subject_cn": "窗玻璃上的红色剪纸窗花，不含文字。",
+  "subject_en_short": "Red paper window flower"
  },
  {
   "id": "xiaohan",
@@ -741,7 +787,8 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of soft white rice cakes on a plate on a simple table, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of soft white rice cakes on a plate on a simple table, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "柔软的白色年糕放在盘里，置于简单桌面。"
+  "subject_cn": "柔软的白色年糕放在盘里，置于简单桌面。",
+  "subject_en_short": "Nian gao rice cakes"
  },
  {
   "id": "dahan",
@@ -753,6 +800,7 @@
   "text_required": false,
   "prompt_flat": "Minimalist flat vector illustration of thick solid ice on a frozen lake surface, clean solid colors, warm off-white background, no text.",
   "prompt_pastel": "Flat pastel illustration of thick solid ice on a frozen lake surface, soft muted colors, simple stylized flat shapes, minimal realistic detail, warm off-white background, no text.",
-  "subject_cn": "封冻湖面上厚而坚实的冰层。"
+  "subject_cn": "封冻湖面上厚而坚实的冰层。",
+  "subject_en_short": "Thick ice layer"
  }
 ]
