@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 186 224 224" width="512" height="512" role="img" aria-label="桌上一杯带把手的淡黄色茶，带蓝色圆柱形底座">
+  <defs>
+    <linearGradient id="cupBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DCE6E8"/>
+      <stop offset="0.55" stop-color="#C3D2D6"/>
+      <stop offset="1" stop-color="#A9BBC2"/>
+    </linearGradient>
+    <linearGradient id="handleFill" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#D2DEE1"/>
+      <stop offset="1" stop-color="#A9BBC2"/>
+    </linearGradient>
+    <linearGradient id="baseFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#AEC4CB"/>
+      <stop offset="1" stop-color="#8FA8B2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 桌面投影：上移 30px -->
+  <ellipse cx="252" cy="358" rx="100" ry="16" fill="#E7DED0" opacity="0.5"/>
+
+  <!-- 把手：整体左移 20px，两端仍接杯身 -->
+  <path d="M 306 248
+           C 352 240, 356 316, 298 326
+           L 295 312
+           C 336 306, 332 256, 306 260 Z"
+        fill="url(#handleFill)"/>
+
+  <!-- 杯身 -->
+  <path d="M 178 214 Q 178 348, 252 356 Q 326 348, 326 214 Z" fill="url(#cupBody)"/>
+
+  <!-- 蓝色圆柱形底座：上移 10px；绘制在杯身之后以挡住弧形底部 -->
+  <path d="M 218 344 L 218 358 Q 252 370 286 358 L 286 344 Z" fill="url(#baseFill)"/>
+  <ellipse cx="252" cy="358" rx="34" ry="9" fill="#8FA8B2"/>
+  <ellipse cx="252" cy="344" rx="34" ry="9" fill="#AEC4CB"/>
+
+  <!-- 茶汤：只在杯口内壁可见 -->
+  <ellipse cx="252" cy="216" rx="67" ry="12" fill="#E3CE87"/>
+  <ellipse cx="230" cy="213" rx="16" ry="5" fill="#F2E6B8" opacity="0.85"/>
+
+  <!-- 杯口：白沿 + 内壁茶汤 -->
+  <ellipse cx="252" cy="214" rx="74" ry="17" fill="none" stroke="#F0F4F4" stroke-width="7"/>
+  <path d="M 182 220 Q 252 236, 322 220" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.65"/>
+
+  <!-- 杯身高光 -->
+  <path d="M 190 240 Q 186 300, 206 330" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.35"/>
+</svg>

@@ -34,6 +34,20 @@
         "en": "welcome spring"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "东风解冻",
+        "subject_en": "a warm east wind melting river ice",
+        "scene_en": "a warm east wind blows across a river, cracking and melting the surface ice",
+        "basis": "一候·东风解冻"
+      },
+      {
+        "subject_zh": "春饼春卷",
+        "subject_en": "spring pancakes and fried spring rolls",
+        "scene_en": "thin spring pancakes rolled with fresh vegetables and golden fried spring rolls on a simple table",
+        "basis": "习俗·吃春饼和春卷（咬春）"
+      }
+    ],
     "intro": {
       "zh": "春季的第一个节气——立春。",
       "en": "Beginning of Spring, the first solar term of the year."
@@ -121,6 +135,26 @@
       {
         "zh": "红枣粥",
         "en": "red date porridge"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "候雁北",
+        "subject_en": "wild geese flying north",
+        "scene_en": "a flock of wild geese flying north",
+        "basis": "二候·候雁北"
+      },
+      {
+        "subject_zh": "草木萌动",
+        "subject_en": "new shoots breaking through soil",
+        "scene_en": "tender green shoots breaking through wet soil in fine spring rain",
+        "basis": "三候·草木萌动"
+      },
+      {
+        "subject_zh": "红枣粥",
+        "subject_en": "red date porridge",
+        "scene_en": "a bowl of red date porridge on a simple table",
+        "basis": "习俗·喝粥养生（红枣粥或山药粥）"
       }
     ],
     "intro": {
@@ -218,6 +252,26 @@
         "en": "mugwort"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "桃始华",
+        "subject_en": "peach blossoms in bloom",
+        "scene_en": "pink peach blossoms blooming on a single branch",
+        "basis": "一候·桃始华"
+      },
+      {
+        "subject_zh": "吃梨",
+        "subject_en": "a bowl of pears",
+        "scene_en": "a few fresh pears in a small bowl on a simple table",
+        "basis": "习俗·吃梨，求平安"
+      },
+      {
+        "subject_zh": "艾草",
+        "subject_en": "mugwort sprigs",
+        "scene_en": "a small bundle of fresh mugwort sprigs on a simple table",
+        "basis": "习俗·驱赶小虫（手持清香、艾草熏角落）"
+      }
+    ],
     "intro": {
       "zh": "春季的第三个节气——惊蛰。",
       "en": "Awakening of Insects, the third solar term of spring."
@@ -307,6 +361,26 @@
         "en": "nighttime"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "竖蛋",
+        "subject_en": "an egg standing upright",
+        "scene_en": "a single egg standing upright on a simple table",
+        "basis": "习俗·竖蛋"
+      },
+      {
+        "subject_zh": "玄鸟至",
+        "subject_en": "a swallow at its nest",
+        "scene_en": "a swallow building a nest under the eaves",
+        "basis": "一候·玄鸟至"
+      },
+      {
+        "subject_zh": "野苋菜春汤",
+        "subject_en": "a bowl of amaranth spring soup",
+        "scene_en": "a bowl of green amaranth spring soup on a simple table",
+        "basis": "习俗·吃春菜（田野采摘野苋菜煮春汤）"
+      }
+    ],
     "intro": {
       "zh": "春季的第四个节气——春分。",
       "en": "Spring Equinox, the fourth solar term of spring."
@@ -394,6 +468,26 @@
       {
         "zh": "青团",
         "en": "green rice ball"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "青团",
+        "subject_en": "green rice balls",
+        "scene_en": "a few green rice balls on a small plate on a simple table",
+        "basis": "习俗·吃青团"
+      },
+      {
+        "subject_zh": "风筝",
+        "subject_en": "a kite",
+        "scene_en": "a single kite resting on a simple table",
+        "basis": "习俗·踏青郊游（放风筝）"
+      },
+      {
+        "subject_zh": "虹始见",
+        "subject_en": "a rainbow after rain",
+        "scene_en": "a faint rainbow in a clear sky after spring rain",
+        "basis": "三候·虹始见"
       }
     ],
     "intro": {
@@ -491,6 +585,26 @@
         "en": "cuckoo"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "谷雨茶",
+        "subject_en": "a cup of spring tea",
+        "scene_en": "a single cup of fresh green tea on a simple table",
+        "basis": "习俗·喝谷雨茶"
+      },
+      {
+        "subject_zh": "香椿炒鸡蛋",
+        "subject_en": "scrambled eggs with Chinese toon",
+        "scene_en": "a small plate of scrambled eggs with green toon leaves on a simple table",
+        "basis": "习俗·吃香椿"
+      },
+      {
+        "subject_zh": "牡丹花",
+        "subject_en": "a peony bloom",
+        "scene_en": "a single pink peony in full bloom",
+        "basis": "习俗·赏牡丹（谷雨花）"
+      }
+    ],
     "intro": {
       "zh": "春季的最后一个节气——谷雨",
       "en": "Grain Rain, the last solar term of spring"
@@ -584,6 +698,26 @@
       {
         "zh": "生长",
         "en": "growth"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "五色饭",
+        "subject_en": "five-color rice",
+        "scene_en": "a bowl of five-color rice on a simple table",
+        "basis": "习俗·吃立夏饭（五色饭）"
+      },
+      {
+        "subject_zh": "彩绘斗蛋",
+        "subject_en": "painted eggs for egg-tapping",
+        "scene_en": "a few painted eggs in a small basket on a simple table",
+        "basis": "习俗·斗蛋"
+      },
+      {
+        "subject_zh": "王瓜藤蔓",
+        "subject_en": "a climbing vine with small green gourds",
+        "scene_en": "a climbing vine bearing small green gourds",
+        "basis": "三候·王瓜生"
       }
     ],
     "intro": {
@@ -681,6 +815,26 @@
         "en": "harvest"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "饱满麦穗",
+        "subject_en": "full but unripe wheat ears",
+        "scene_en": "several full green wheat ears",
+        "basis": "why_name（籽粒渐渐饱满）；三候·麦秋至"
+      },
+      {
+        "subject_zh": "一盘苦菜",
+        "subject_en": "a plate of bitter greens",
+        "scene_en": "a small plate of fresh bitter greens on a simple table",
+        "basis": "一候·苦菜秀；习俗·食苦菜"
+      },
+      {
+        "subject_zh": "水车",
+        "subject_en": "a wooden waterwheel",
+        "scene_en": "a wooden waterwheel beside a field",
+        "basis": "习俗·抢水（踩动水车把河水引到田里）"
+      }
+    ],
     "intro": {
       "zh": "夏季的第二个节气——小满。",
       "en": "Grain Buds, the second solar term of summer."
@@ -774,6 +928,26 @@
       {
         "zh": "梅子酒",
         "en": "plum wine"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "青梅与梅子酒",
+        "subject_en": "green plums and plum wine",
+        "scene_en": "a small bowl of green plums beside a jar of plum wine on a simple table",
+        "basis": "习俗·煮梅子酒"
+      },
+      {
+        "subject_zh": "金黄麦穗",
+        "subject_en": "golden wheat ears",
+        "scene_en": "several ripe golden wheat ears",
+        "basis": "why_name；习俗·抢收"
+      },
+      {
+        "subject_zh": "青绿秧苗",
+        "subject_en": "green rice seedlings",
+        "scene_en": "a bundle of young green rice seedlings",
+        "basis": "why_name；习俗·抢种"
       }
     ],
     "intro": {
@@ -871,6 +1045,26 @@
         "en": "shadow"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "蝉始鸣",
+        "subject_en": "a cicada on a branch",
+        "scene_en": "a single cicada resting on a tree branch",
+        "basis": "二候·蝉始鸣"
+      },
+      {
+        "subject_zh": "夏至面",
+        "subject_en": "summer solstice noodles",
+        "scene_en": "a bowl of fresh wheat noodles on a simple table",
+        "basis": "习俗·吃夏至面"
+      },
+      {
+        "subject_zh": "折扇",
+        "subject_en": "a folding fan",
+        "scene_en": "a single folding fan resting on a simple table",
+        "basis": "习俗·互赠折扇"
+      }
+    ],
     "intro": {
       "zh": "夏季的第四个节气——夏至。",
       "en": "The fourth solar term of summer — Summer Solstice."
@@ -958,6 +1152,26 @@
       {
         "zh": "乘凉",
         "en": "enjoy the cool"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "一碗新米",
+        "subject_en": "a bowl of new rice",
+        "scene_en": "a bowl of freshly harvested white rice on a simple table",
+        "basis": "习俗·尝新米"
+      },
+      {
+        "subject_zh": "莲藕",
+        "subject_en": "lotus root",
+        "scene_en": "a few slices of fresh lotus root on a small plate",
+        "basis": "习俗·吃藕"
+      },
+      {
+        "subject_zh": "晒伏",
+        "subject_en": "clothes and books drying in the sun",
+        "scene_en": "clothes and books spread out to dry in the sun",
+        "basis": "习俗·晒伏防潮"
       }
     ],
     "intro": {
@@ -1055,6 +1269,26 @@
         "en": "Fu ginger"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "烧仙草",
+        "subject_en": "grass jelly dessert",
+        "scene_en": "a small bowl of dark grass jelly dessert on a simple table",
+        "basis": "习俗·吃仙草"
+      },
+      {
+        "subject_zh": "伏姜",
+        "subject_en": "sun-dried ginger with brown sugar",
+        "scene_en": "a small jar of sun-dried ginger with brown sugar on a simple table",
+        "basis": "习俗·晒伏姜"
+      },
+      {
+        "subject_zh": "枯草中的萤火虫",
+        "subject_en": "fireflies among withered grass",
+        "scene_en": "fireflies glowing among a pile of dry withered grass at night",
+        "basis": "一候·腐草为萤（枯草堆里飞出萤火虫）"
+      }
+    ],
     "intro": {
       "zh": "夏季的最后一个节气——大暑",
       "en": "Great Heat, the last solar term of summer."
@@ -1148,6 +1382,26 @@
       {
         "zh": "晒秋",
         "en": "drying crops in the sun"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "啃秋西瓜",
+        "subject_en": "a sliced watermelon",
+        "scene_en": "a freshly sliced watermelon on a simple table",
+        "basis": "习俗·啃秋"
+      },
+      {
+        "subject_zh": "晒秋",
+        "subject_en": "sun-drying chili peppers and corn",
+        "scene_en": "red chili peppers and yellow corn cobs laid out to dry",
+        "basis": "习俗·晒秋"
+      },
+      {
+        "subject_zh": "草叶露珠",
+        "subject_en": "dewdrops on grass leaves",
+        "scene_en": "crystal dewdrops on grass leaves in early morning",
+        "basis": "二候·白露降"
       }
     ],
     "intro": {
@@ -1245,6 +1499,26 @@
         "en": "harvest"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "荷花灯",
+        "subject_en": "a lotus lantern",
+        "scene_en": "a single lotus flower lantern floating on a quiet river",
+        "basis": "习俗·放河灯"
+      },
+      {
+        "subject_zh": "烤鸭",
+        "subject_en": "a roasted duck",
+        "scene_en": "a whole roasted duck on a simple plate on a table",
+        "basis": "习俗·吃鸭子"
+      },
+      {
+        "subject_zh": "金黄稻穗",
+        "subject_en": "golden rice ears",
+        "scene_en": "several ripe golden rice ears",
+        "basis": "三候·禾乃登"
+      }
+    ],
     "intro": {
       "zh": "秋季的第二个节气——处暑。",
       "en": "End of Heat, the second solar term of autumn."
@@ -1338,6 +1612,26 @@
       {
         "zh": "保暖",
         "en": "keep warm"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "清晨露珠",
+        "subject_en": "dewdrops on grass leaves",
+        "scene_en": "crystal dewdrops on grass leaves at dawn",
+        "basis": "why_name（清晨草地上、树叶上的露珠）"
+      },
+      {
+        "subject_zh": "白露茶",
+        "subject_en": "white dew tea",
+        "scene_en": "a single cup of pale tea on a simple table",
+        "basis": "习俗·喝白露茶"
+      },
+      {
+        "subject_zh": "龙眼",
+        "subject_en": "longans",
+        "scene_en": "a small bowl of fresh longans on a simple table",
+        "basis": "习俗·吃龙眼"
       }
     ],
     "intro": {
@@ -1461,6 +1755,26 @@
         "en": "daytime"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "竖鸡蛋",
+        "subject_en": "an egg standing upright",
+        "scene_en": "a single egg standing upright on a simple table",
+        "basis": "习俗·竖鸡蛋"
+      },
+      {
+        "subject_zh": "风筝",
+        "subject_en": "a kite",
+        "scene_en": "a single kite resting on a simple table",
+        "basis": "习俗·放风筝"
+      },
+      {
+        "subject_zh": "竹签串汤圆",
+        "subject_en": "rice balls on bamboo skewers",
+        "scene_en": "plain rice balls threaded on bamboo skewers on a simple table",
+        "basis": "习俗·粘雀子嘴（无馅小汤圆用竹签串起插在田边）"
+      }
+    ],
     "intro": {
       "zh": "秋季的第四个节气——秋分。",
       "en": "Autumn Equinox, the fourth solar term of autumn."
@@ -1554,6 +1868,26 @@
       {
         "zh": "露水",
         "en": "dew"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "金黄菊花",
+        "subject_en": "golden chrysanthemums",
+        "scene_en": "a few golden chrysanthemums in full bloom",
+        "basis": "三候·菊有黄华"
+      },
+      {
+        "subject_zh": "菊花茶",
+        "subject_en": "chrysanthemum tea",
+        "scene_en": "a cup of pale chrysanthemum tea on a simple table",
+        "basis": "习俗·赏菊、饮菊花酒"
+      },
+      {
+        "subject_zh": "螃蟹",
+        "subject_en": "a crab",
+        "scene_en": "a single cooked crab on a simple plate",
+        "basis": "习俗·吃螃蟹"
       }
     ],
     "intro": {
@@ -1651,6 +1985,26 @@
         "en": "hibernate"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "熟柿子",
+        "subject_en": "ripe persimmons",
+        "scene_en": "a few ripe orange persimmons on a simple table",
+        "basis": "习俗·吃柿子"
+      },
+      {
+        "subject_zh": "白萝卜",
+        "subject_en": "a white radish",
+        "scene_en": "a fresh white radish with green leaves on a simple table",
+        "basis": "习俗·拔萝卜"
+      },
+      {
+        "subject_zh": "结霜黄叶",
+        "subject_en": "yellow leaves touched with frost",
+        "scene_en": "a few yellow leaves with a thin layer of white frost",
+        "basis": "why_name（草叶上结白霜）；二候·草木黄落"
+      }
+    ],
     "intro": {
       "zh": "秋季的最后一个节气——霜降。",
       "en": "Frost's Descent, the last solar term of autumn."
@@ -1744,6 +2098,26 @@
       {
         "zh": "白菜",
         "en": "Chinese cabbage"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "一盘饺子",
+        "subject_en": "a plate of dumplings",
+        "scene_en": "a plate of warm dumplings on a simple table",
+        "basis": "习俗·吃饺子"
+      },
+      {
+        "subject_zh": "池塘薄冰",
+        "subject_en": "thin ice on a pond",
+        "scene_en": "a thin layer of ice forming on a quiet pond",
+        "basis": "一候·水始冰"
+      },
+      {
+        "subject_zh": "储藏冬菜",
+        "subject_en": "stored winter vegetables",
+        "scene_en": "Chinese cabbages and radishes stored indoors",
+        "basis": "习俗·储藏冬菜"
       }
     ],
     "intro": {
@@ -1841,6 +2215,26 @@
         "en": "hibernate"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "枝头薄雪",
+        "subject_en": "light snow on bare branches",
+        "scene_en": "a light dusting of snow on bare branches",
+        "basis": "why_name（雪量小）"
+      },
+      {
+        "subject_zh": "腊肉香肠",
+        "subject_en": "cured meat and sausages",
+        "scene_en": "cured meat and sausages hanging under the eaves",
+        "basis": "习俗·准备冬藏食物"
+      },
+      {
+        "subject_zh": "糍粑",
+        "subject_en": "glutinous rice cakes",
+        "scene_en": "a few soft white glutinous rice cakes on a simple plate",
+        "basis": "习俗·吃糍粑，暖身心"
+      }
+    ],
     "intro": {
       "zh": "冬天的第二个节气——小雪。",
       "en": "Minor Snow, the second solar term in winter."
@@ -1928,6 +2322,26 @@
       {
         "zh": "年货",
         "en": "New Year goods"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "红薯粥",
+        "subject_en": "sweet potato porridge",
+        "scene_en": "a bowl of warm sweet potato porridge on a simple table",
+        "basis": "习俗·吃红薯粥暖胃"
+      },
+      {
+        "subject_zh": "腌肉年货",
+        "subject_en": "cured meat for the new year",
+        "scene_en": "pieces of cured meat hanging to dry",
+        "basis": "习俗·忙着腌肉备年货"
+      },
+      {
+        "subject_zh": "冰封河面",
+        "subject_en": "a snow-covered frozen river",
+        "scene_en": "a frozen river covered with snow",
+        "basis": "习俗·欣赏封河美景；why_name（积雪）"
       }
     ],
     "intro": {
@@ -2025,6 +2439,20 @@
         "en": "daylight"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "一盘饺子",
+        "subject_en": "a plate of dumplings",
+        "scene_en": "a plate of warm dumplings on a simple table",
+        "basis": "习俗·吃饺子或汤圆"
+      },
+      {
+        "subject_zh": "一碗汤圆",
+        "subject_en": "a bowl of rice balls",
+        "scene_en": "a bowl of round rice balls on a simple table",
+        "basis": "习俗·吃饺子或汤圆"
+      }
+    ],
     "intro": {
       "zh": "冬季的第四个节气——冬至",
       "en": "Winter Solstice, the fourth solar term in winter"
@@ -2120,6 +2548,26 @@
         "en": "daytime"
       }
     ],
+    "key_imagery": [
+      {
+        "subject_zh": "菜饭",
+        "subject_en": "vegetable rice",
+        "scene_en": "a bowl of glutinous rice cooked with greens and cured meat on a simple table",
+        "basis": "习俗·吃菜饭，补身体"
+      },
+      {
+        "subject_zh": "红色窗花",
+        "subject_en": "red paper-cut window flowers",
+        "scene_en": "red paper-cut flowers on a window pane",
+        "basis": "习俗·准备年货迎新春（剪窗花）"
+      },
+      {
+        "subject_zh": "春联",
+        "subject_en": "spring couplets",
+        "scene_en": "a pair of red spring couplet scrolls on a simple table",
+        "basis": "习俗·准备年货迎新春（写春联）"
+      }
+    ],
     "intro": {
       "zh": "冬季的第五个节气——小寒",
       "en": "Minor Cold, the fifth solar term in winter"
@@ -2207,6 +2655,20 @@
       {
         "zh": "冰层",
         "en": "ice layer"
+      }
+    ],
+    "key_imagery": [
+      {
+        "subject_zh": "年糕",
+        "subject_en": "rice cakes",
+        "scene_en": "a few soft white rice cakes on a simple plate",
+        "basis": "习俗·吃消寒糕或年糕"
+      },
+      {
+        "subject_zh": "厚实冰层",
+        "subject_en": "thick solid ice",
+        "scene_en": "thick solid ice on a frozen lake",
+        "basis": "三候·水泽腹坚"
       }
     ],
     "intro": {

@@ -462,7 +462,7 @@
   function cardHtml(term) {
     return '<a class="term-card season-' + term.season + '" href="#/term/' + term.id + '">' +
       '<span class="season-tag">' + esc(term.seasonLabel.zh) + ' · ' + esc(term.seasonLabel.en) + '</span>' +
-      '<div class="card-emoji">' + esc(term.emoji) + '</div>' +
+      '<img class="card-image" src="' + esc(term.image) + '" alt="" loading="lazy">' +
       '<div class="card-name">' + esc(term.name_zh) + '</div>' +
       '<div class="card-en"><span class="card-en-name">' + esc(term.name_en) + '</span>' +
       '<span class="card-num">' + esc(termNo(term.order)) + '</span></div></a>';
@@ -492,7 +492,7 @@
       '<h1 class="page-title">' + esc(t('title')) + '</h1>' +
       '<p class="page-sub">' + esc(t('subtitle')) + '</p>' +
       (lastTerm ? '<p class="continue-row">' + esc(t('continueLabel')) +
-        '<a href="#/term/' + lastTerm.id + '">' + esc(lastTerm.emoji + ' ' + termName(lastTerm)) + '</a></p>' : '') +
+        '<a href="#/term/' + lastTerm.id + '"><img class="continue-image" src="' + esc(lastTerm.image) + '" alt=""> ' + esc(termName(lastTerm)) + '</a></p>' : '') +
       '<div class="search-row"><input id="searchInput" type="search" autocomplete="off" value="' + esc(state.query) +
         '" placeholder="' + esc(t('search')) + '" aria-label="' + esc(t('search')) + '"><span class="search-icon">⌕</span></div>' +
       '<div class="chips">' + seasons.map(function (s) {
@@ -854,7 +854,7 @@
       '<section class="hero season-' + term.season + '">' +
       '<a class="term-nav prev" href="' + termHash(prev) + '" aria-label="' + esc(t('prevTerm') + '：' + termName(prev)) + '">‹</a>' +
       '<a class="term-nav next" href="' + termHash(next) + '" aria-label="' + esc(t('nextTerm') + '：' + termName(next)) + '">›</a>' +
-      '<div class="hero-emoji">' + esc(term.emoji) + '</div>' +
+      '<img class="hero-image" src="' + esc(term.image) + '" alt="" loading="lazy">' +
       '<div><h1>' + esc(term.name_zh) + '<small>' + esc(term.name_en) + '</small></h1>' +
       '<p class="hero-meta">' + esc(seasonName(term) + ' · ' + termNo(term.order) + ' · ' + term.published) +
       (term.source_url ? ' · <a href="' + esc(term.source_url) + '" target="_blank" rel="noopener">' + esc(t('source')) + '</a>' : '') +

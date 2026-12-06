@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>简单 prompt 效果 · 三只冒热气饺子</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:1100px;margin:0 auto;padding:24px;background:#faf9f6;color:#333}
+h1{font-size:22px;margin:0 0 6px}.sub{color:#777;font-size:14px;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:#fff;border:1px solid #e8e6e0;border-radius:10px;padding:12px}
+.card h2{font-size:15px;margin:0 0 8px}
+img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:6px;background:#f0eee9}
+.note{margin-top:18px;padding:14px;background:#fff;border:1px solid #e8e6e0;border-radius:10px;font-size:13px;line-height:1.7}
+.note b{color:#C9362F}
+pre{font-size:11px;color:#555;background:#f8f6f2;padding:10px;border-radius:6px;white-space:pre-wrap;word-break:break-word}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<h1>简单 prompt 效果 · 三只冒热气饺子</h1>
+<p class="sub">用户提供的 prompt：先写结构特征，再按纯色块/不描边/低饱和/512 透明背景出 SVG</p>
+<div class="grid">
+<div class="card"><h2>简单 prompt 产出 · 白底</h2><a href="final-white.png"><img src="final-white.png" alt="简单 prompt 白底"></a></div>
+<div class="card"><h2>简单 prompt 产出 · 深底</h2><a href="dark.png"><img src="dark.png" alt="简单 prompt 深底"></a></div>
+<div class="card"><h2>对照 · skill 流程的饺子（5 只）</h2><a href="../svg-skill/dumplings/final-white.png"><img src="../svg-skill/dumplings/final-white.png" alt="skill 流程饺子"></a></div>
+<div class="card"><h2>对照 · 模型极简平涂 v2 饺子</h2><a href="../flat-v2/dumplings.jpg"><img src="../flat-v2/dumplings.jpg" alt="模型极简平涂饺子"></a></div>
+</div>
+<div class="note">
+<b>结构特征（动笔前写的）</b>：三只弯月形饺子（凸面朝上、凹面朝下）以扇形摆在白色浅盘里，中间一只略大靠后，两侧略小靠前；三缕半透明热气升起。<br><br>
+<b>自查结论</b>：这段 prompt 本身清晰，但执行结果反复翻车——迭代 4 次：① 饺子皮与盘内色太近，主体被吞，只剩褶片；② 路径方向画反（月牙开口朝上）；③ 褶子坐标与弧错位成散落菱形；④ 明度差拉开后饺子变成"立在盘后缘的山丘"，不是躺在盘里的弯月。<br><br>
+<b>关键判断</b>：prompt 没问题，差距在 SVG 造型执行。同样的物体描述，用 skill 的三步流程（先展开结构特征到几何语言、绘制后渲染自查、再美观微调）产出的 `svg-skill/dumplings/03_final.svg` 结构准确。说明 skill 的价值在于把"描述"强制细化成可检查的结构事实，并在渲染后逐条核对。<br><br>
+<b>已验证</b>：XML 合法；白底与深底各渲染一次，透明背景下形状可见。
+</div>
+<pre>输出文件：01_description.md（结构特征）· draft.svg（草稿）· final-white.png / dark.png（渲染自查）</pre>
+</body></html>

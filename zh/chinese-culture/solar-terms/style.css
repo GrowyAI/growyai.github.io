@@ -152,6 +152,7 @@ a { color: inherit; }
 
 .continue-row { margin: 0 0 var(--v2); font-size: 13px; color: var(--muted); }
 .continue-row a { color: var(--text); font-weight: 700; text-decoration: none; border-bottom: 1px dashed var(--accent); }
+.continue-image { width: 20px; height: 20px; object-fit: cover; border-radius: 4px; vertical-align: -5px; }
 
 .result-line { font-size: 12px; color: var(--faint); margin: 0 0 var(--v1); min-height: 18px; }
 
@@ -180,10 +181,12 @@ a { color: inherit; }
 .term-card:active { transform: scale(.97); }
 .term-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
-.card-emoji {
-  font-size: 28px;
-  line-height: 1.1;
-  filter: saturate(.85);
+.card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
   margin-bottom: var(--v1);
 }
 
@@ -287,7 +290,7 @@ a { color: inherit; }
 .term-nav.prev { left: 8px; }
 .term-nav.next { right: 8px; }
 
-.hero-emoji { font-size: 38px; line-height: 1; filter: saturate(.85); flex-shrink: 0; }
+.hero-image { width: 72px; height: 72px; object-fit: cover; border-radius: 10px; flex-shrink: 0; }
 .hero h1 { font-size: clamp(24px, 5vw, 32px); margin: 0; line-height: 1.2; }
 .hero h1 small { display: block; font-size: 15px; font-weight: 600; color: var(--season-ink); margin-top: var(--v1); }
 .hero-meta { margin: var(--v1) 0 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
@@ -579,12 +582,12 @@ a { color: inherit; }
   .page-sub { margin-bottom: var(--v2); font-size: 13px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--v2); }
   .term-card { min-height: 98px; padding: 8px 9px 6px; }
-  .card-emoji { font-size: 24px; margin-bottom: 2px; }
+  .card-image { margin-bottom: 4px; border-radius: 6px; }
   .card-name { font-size: 17px; }
   .card-en { font-size: 13px; }
   .season-tag { top: 6px; right: 6px; font-size: 9px; padding: 2px 5px; }
   .hero { padding: 12px 44px; gap: var(--v2); }
-  .hero-emoji { font-size: 32px; }
+  .hero-image { width: 56px; height: 56px; }
   .tabs { margin: var(--v2) 0 var(--v1); }
   .tabs button { padding: 8px 12px; min-height: 34px; }
   .learn-toolbar { padding: var(--v2); margin-bottom: var(--v1); }

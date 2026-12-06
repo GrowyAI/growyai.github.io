@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>饺子 · 模型 vs SVG skill 对比</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:1200px;margin:0 auto;padding:24px;background:#faf9f6;color:#333}
+h1{font-size:22px;margin:0 0 6px}.sub{color:#777;font-size:14px;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:#fff;border:1px solid #e8e6e0;border-radius:10px;padding:10px}
+.card h2{font-size:14px;margin:0 0 2px}.tag{font-size:11px;color:#888;margin:0 0 6px}
+img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;background:#f0eee9}
+.note{margin-top:20px;padding:14px;background:#fff;border:1px solid #e8e6e0;border-radius:10px;font-size:13px;line-height:1.7}
+.note b{color:#C9362F}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<h1>饺子 · 模型 vs SVG skill 对比</h1>
+<p class="sub">同一物体「弯月形带捏褶的饺子」· 模型三轮全翻车 vs SVG skill 结构准确</p>
+<div class="grid">
+<div class="card"><h2>模型 · 淡彩 v1</h2><p class="tag">a plate of dumplings → 小笼包</p><a href="../pastel/dumplings.jpg"><img src="../pastel/dumplings.jpg" alt="淡彩 v1"></a></div>
+<div class="card"><h2>模型 · 淡彩 v2</h2><p class="tag">half-moon + crimped → 包子式放射褶</p><a href="../pastel-v2/dumplings.jpg"><img src="../pastel-v2/dumplings.jpg" alt="淡彩 v2"></a></div>
+<div class="card"><h2>模型 · 极简平涂 v2</h2><p class="tag">修正后 → 圆饼/馅饼</p><a href="../flat-v2/dumplings.jpg"><img src="../flat-v2/dumplings.jpg" alt="极简平涂 v2"></a></div>
+<div class="card"><h2>SVG skill · 03_final</h2><p class="tag">弯月形 + 侧边捏褶 + 5 个在盘中</p><a href="dumplings/03_final.svg"><img src="dumplings/final-white.png" alt="SVG skill 最终版"></a></div>
+</div>
+<div class="note">
+<b>结论</b>：模型三轮（淡彩 v1、淡彩 v2、极简平涂 v2）都没画出标准饺子——分别是小笼包、包子式放射褶、圆饼馅饼。SVG skill 按「先写准确结构描述 → 再画 → 渲染自查 → 美观微调」流程，结构准确：弯月轮廓、凸面捏褶、凹面光滑、5 个在盘中。代价是形态偏图案化（像贝壳/拱门），不是照片级立体。<br>
+<b>说明</b>：SVG skill 画布 512×512、透明背景，已在白底和深色底各渲染检查一次（<code>dumplings/final-white.png</code> / <code>final-dark.png</code>），形状均清晰。
+</div>
+</body></html>
