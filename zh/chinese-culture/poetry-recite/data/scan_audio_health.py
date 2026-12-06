@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import json
+import datetime
 import subprocess
 import shutil
 from concurrent.futures import ThreadPoolExecutor
@@ -132,7 +133,7 @@ def main() -> None:
     lines = [
         "# 音频体检报告（A5 + B2）",
         "",
-        f"生成时间：{json.loads((DATA / 'audio_manifest.json').read_text(encoding='utf-8')).get('generated', '2026-12-02')}",
+        f"生成时间：{datetime.date.today().isoformat()}（清单 generated 字段：{json.loads((DATA / 'audio_manifest.json').read_text(encoding='utf-8')).get('generated', '无')}）",
         "",
         "脚本：`data/scan_audio_health.py`。本报告只读，不修改音频或数据。",
         "",

@@ -590,10 +590,10 @@
   // ---------- 预生成音频（<audio> + 逐字时间戳） ----------
   function hasAudio(id) { return !!(AUDIO && AUDIO.pieces[id]); }
   function audioPiece() { return hasAudio(state.poem.id) ? AUDIO.pieces[state.poem.id] : null; }
-  function audioRate() {
-    // 逐条归一化：旧条目智宇 0.8x 生成，新条目亲和女声 1.0x 生成。
+  function audioRate(seg) {
+    // 逐段归一化：旧智宇 0.8x / 新亲和女声 1.0x；落花生正文旧、总结新的混用按段取。
     var piece = audioPiece();
-    var base = (piece && piece.baseRate) || AUDIO.baseRate || 0.8;
+    var base = (seg && seg.baseRate) || (piece && piece.baseRate) || AUDIO.baseRate || 0.8;
     return Math.max(0.25, Math.min(2, state.rate / base));
   }
   function logAudio(ev, detail) {
@@ -674,11 +674,11 @@
     var part = seg.parts[partIdx];
     var token = state.seq;
     audioSegment = {
-      kind: kind, li: li || 0, partIdx: partIdx, token: token, done: done, part: part
+      kind: kind, li: li || 0, partIdx: partIdx, token: token, done: done, part: part, seg: seg
     };
     var a = getAudioEl();
     a.src = part.file;
-    a.playbackRate = audioRate();
+    a.playbackRate = audioRate(seg);
     var startSec = audioStartMs(part) / 1000;
     try { a.currentTime = startSec; } catch (e) {}
     logAudio('play', kind + ':' + (li || 0) + ':' + partIdx + ' ' + part.file);
@@ -815,7 +815,7 @@
     $('rate').onchange = function () {
       state.rate = parseFloat(this.value);
       if (audioEl && audioSegment) {
-        audioEl.playbackRate = audioRate();
+        audioEl.playbackRate = audioRate(audioSegment.seg);
         logAudio('rate', String(audioEl.playbackRate));
         if (state.anim.phase === 'audio') state.anim.raf = requestAnimationFrame(audioMotionStep);
       }
