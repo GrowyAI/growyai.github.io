@@ -463,9 +463,10 @@
     return '<a class="term-card season-' + term.season + '" href="#/term/' + term.id + '">' +
       '<span class="season-tag">' + esc(term.seasonLabel.zh) + ' · ' + esc(term.seasonLabel.en) + '</span>' +
       '<img class="card-image" src="' + esc(term.image) + '" alt="" loading="lazy">' +
+      '<div class="card-text">' +
       '<div class="card-name">' + esc(term.name_zh) + '</div>' +
       '<div class="card-en"><span class="card-en-name">' + esc(term.name_en) + '</span>' +
-      '<span class="card-num">' + esc(termNo(term.order)) + '</span></div></a>';
+      '<span class="card-num">' + esc(termNo(term.order)) + '</span></div></div></a>';
   }
 
   function renderGrid() {

@@ -25,22 +25,22 @@
 .season-spring {
   --season: var(--spring);
   --season-ink: #3d5145;
-  --season-bg: rgba(127, 168, 126, .16);
+  --season-bg: #e8f2e7;
 }
 .season-summer {
   --season: var(--summer);
   --season-ink: #6e3d39;
-  --season-bg: rgba(217, 96, 79, .15);
+  --season-bg: #fbeae6;
 }
 .season-autumn {
   --season: var(--autumn);
   --season-ink: #554438;
-  --season-bg: rgba(169, 118, 79, .16);
+  --season-bg: #f5ebe1;
 }
 .season-winter {
   --season: var(--winter);
   --season-ink: #3e505e;
-  --season-bg: rgba(127, 164, 196, .16);
+  --season-bg: #e7eff6;
 }
 
 * { box-sizing: border-box; }
@@ -168,13 +168,13 @@ a { color: inherit; }
   background: var(--card-bg);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 10px 12px 8px;
+  padding: 0 0 8px;
+  overflow: hidden;
   box-shadow: 0 6px 20px rgba(120, 108, 90, .06);
   transition: transform .2s ease, box-shadow .2s ease;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  min-height: 108px;
+  justify-content: flex-start;
 }
 
 .term-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(120, 108, 90, .12); }
@@ -184,12 +184,12 @@ a { color: inherit; }
 .card-image {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: 8px;
-  margin-bottom: var(--v1);
+  margin-bottom: 0;
 }
 
+.card-text { padding: var(--v2) 12px 0; }
 .card-name { font-size: 19px; font-weight: 750; letter-spacing: .02em; }
 .card-en {
   display: flex;
