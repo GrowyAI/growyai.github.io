@@ -6,17 +6,13 @@
 
 ## 总览
 
-- 清单篇目：127；音频文件（清单引用）：541；磁盘文件：541。
-- 缺失文件：0；时长偏差 >150ms：0；清单外文件：0。
-- 异常静音候选：331（句中 ≥400ms，句首 ≥700ms，句尾 ≥700ms）。
+- 清单篇目：320；音频文件（清单引用）：2040；磁盘文件：2040。
+- 缺失文件：0；时长偏差 >150ms：380；清单外文件：0。
+- 异常静音候选：2843（句中 ≥400ms，句首 ≥700ms，句尾 ≥700ms）。
 
-其中句中 94 条，非标点后的字间停顿 0 条（阈值 400ms）。
+其中句中 2612 条，非标点后的字间停顿 1799 条（阈值 400ms）。
 
 **关键结论**：全库未发现词中异常停顿；此前《赠汪伦》「潭—水」与《晓出净慈寺》「竟—后」经后处理后已无同类残留。
-
-2026-12-02 人工试听后追加一处剪辑：《暮江吟》（`g4上_51`）第二句「可怜」后的 215ms 停顿已剪掉（`audio/g4上_51/line1.mp3` 的 640–855ms），清单时长、逐字 marks 与停顿候选记录同步前移；脚本 `data/trim_audio_pause.py`。
-
-2026-12-03 用户试听确认：《清平乐·村居》（`g4下_64`）的题注与上下阕改用**全拼音 SSML**重生成版（脚本 `data/regenerate_audio_full_pinyin.py`），读音与节奏均明显改善；白话解说保留原常规生成版，未替换。旧诗词音频备份在工作区 `audio-candidates/g4下_64-fullpinyin/old/`。
 
 ## A/B 试听样本
 
@@ -32,7 +28,60 @@
 
 ## 文件与时长
 
-全部一致，无缺失、无时长偏差、无清单外文件。
+### 时长偏差
+
+| 文件 | 清单 ms | 实际 ms |
+| --- | ---: | ---: |
+| `audio/j7下_24/vern.mp3` | 24880 | 24696 |
+| `audio/j7下_24/line0.mp3` | 23360 | 23112 |
+| `audio/j7下_25/vern.mp3` | 25070 | 24912 |
+| `audio/j7下_25/vern_p1.mp3` | 21110 | 20952 |
+| `audio/j7下_25/line1.mp3` | 14660 | 14472 |
+| `audio/j9上_89/vern.mp3` | 24710 | 24552 |
+| `audio/j9上_89/vern_p1.mp3` | 25220 | 25020 |
+| `audio/j9上_89/vern_p3.mp3` | 25040 | 24840 |
+| `audio/j9上_89/line4.mp3` | 24000 | 23796 |
+| `audio/j7上_0/vern.mp3` | 25800 | 25632 |
+| `audio/j7上_1/vern.mp3` | 24030 | 23868 |
+| `audio/j8上_40/vern.mp3` | 25220 | 25056 |
+| `audio/j8上_40/vern_p1.mp3` | 25380 | 25164 |
+| `audio/j7上_4/vern.mp3` | 23460 | 23292 |
+| `audio/j7上_4/line0.mp3` | 20100 | 19872 |
+| `audio/j7上_5/vern.mp3` | 24110 | 23940 |
+| `audio/j7上_5/line0.mp3` | 27860 | 27540 |
+| `audio/j7上_8/vern.mp3` | 25470 | 25308 |
+| `audio/j7上_9/vern.mp3` | 24900 | 24732 |
+| `audio/j7上_9/vern_p1.mp3` | 24280 | 24120 |
+| `audio/j7上_9/vern_p2.mp3` | 25280 | 25092 |
+| `audio/j7上_9/line3.mp3` | 21490 | 21312 |
+| `audio/j7上_11/line0.mp3` | 24010 | 23796 |
+| `audio/j7上_12/vern.mp3` | 23310 | 23148 |
+| `audio/j7上_12/vern_p1.mp3` | 22860 | 22680 |
+| `audio/j7下_21/vern.mp3` | 25020 | 24840 |
+| `audio/j7下_21/line0.mp3` | 27740 | 27432 |
+| `audio/j7下_23/vern.mp3` | 24670 | 24516 |
+| `audio/j7下_23/vern_p1.mp3` | 23520 | 23364 |
+| `audio/j7下_23/line1.mp3` | 26160 | 25848 |
+| `audio/j7下_27/vern.mp3` | 24670 | 24516 |
+| `audio/j7下_31/vern_p1.mp3` | 26060 | 25848 |
+| `audio/j7下_31/vern_p3.mp3` | 23530 | 23364 |
+| `audio/j7下_31/line1.mp3` | 25300 | 25092 |
+| `audio/j7下_31/line1_p1.mp3` | 23830 | 23652 |
+| `audio/j8上_41/vern.mp3` | 25430 | 25272 |
+| `audio/j8上_41/line0.mp3` | 19600 | 19404 |
+| `audio/j8上_42/vern.mp3` | 25310 | 25128 |
+| `audio/j8上_42/line0.mp3` | 22320 | 22140 |
+| `audio/j8上_43/vern_p1.mp3` | 26160 | 25956 |
+| `audio/j8上_43/line2.mp3` | 24950 | 24732 |
+| `audio/j8上_45/vern.mp3` | 21680 | 21528 |
+| `audio/j8上_49/vern.mp3` | 24720 | 24552 |
+| `audio/j8上_49/line0.mp3` | 24310 | 24156 |
+| `audio/j8上_52/vern.mp3` | 23450 | 23292 |
+| `audio/j8上_52/vern_p1.mp3` | 23470 | 23292 |
+| `audio/j8上_52/vern_p2.mp3` | 24350 | 24192 |
+| `audio/j8上_52/vern_p3.mp3` | 24900 | 24696 |
+| `audio/j8上_52/line1.mp3` | 25970 | 25740 |
+| `audio/j8上_52/line2.mp3` | 25290 | 25092 |
 
 ## 停顿候选（按长度排序，前 80 条）
 
@@ -60,7 +109,6 @@
 | g3上_40 | 2 | trailing | 1041 | `audio/g3上_40/line1.mp3` | ，闻歌始觉有人来。 |
 | g5上_76 | 1 | trailing | 1040 | `audio/g5上_76/line0.mp3` | ，万马齐喑究可哀。 |
 | g6下_124 | 1 | trailing | 1040 | `audio/g6下_124/line0.mp3` | 处，唤取归来同住。 |
-| j9上_89 | 1 | 。越 | 1034 | `audio/j9上_89/line0.mp3` | 滕子京谪守巴陵郡。越明年，政通人和， |
 | g6下_111 | 4 | trailing | 1032 | `audio/g6下_111/line3.mp3` | 且浅，相去复几许。 |
 | g5上_78 | 4 | trailing | 1031 | `audio/g5上_78/line3.mp3` | 芳歇，王孙自可留。 |
 | g6下_118 | 2 | trailing | 1023 | `audio/g6下_118/line1.mp3` | 我来思，雨雪霏霏。 |
@@ -73,7 +121,6 @@
 | g4上_60 | 2 | trailing | 1000 | `audio/g4上_60/line1.mp3` | ，碧海青天夜夜心。 |
 | g1下_7 | 2 | trailing | 997 | `audio/g1下_7/line1.mp3` | 明月，低头思故乡。 |
 | g1下_9 | 6 | trailing | 994 | `audio/g1下_9/line5.mp3` | 幼不学，老何为。 |
-| j7下_25 | 2 | trailing | 990 | `audio/j7下_25/line1.mp3` | 丹之爱，宜乎众矣。 |
 | g6上_108 | 2 | trailing | 988 | `audio/g6上_108/line1.mp3` | ，西出阳关无故人。 |
 | g4下_65 | 2 | trailing | 982 | `audio/g4下_65/line1.mp3` | ，一片冰心在玉壶。 |
 | g2下_29 | 2 | trailing | 979 | `audio/g2下_29/line1.mp3` | 叶舟，出没风波里。 |
@@ -109,16 +156,18 @@
 | g6下_117 | 5 | trailing | 925 | `audio/g6下_117/line4.mp3` | 努力，老大徒伤悲！ |
 | g5上_84 | 2 | trailing | 924 | `audio/g5上_84/line1.mp3` | ，斜风细雨不须归。 |
 | g2下_28 | 1 | trailing | 923 | `audio/g2下_28/line0.mp3` | 粒粟，秋收万颗子。 |
-| j7下_24 | 1 | 。南 | 923 | `audio/j7下_24/line0.mp3` | 耳，无案牍之劳形。南阳诸葛庐，西蜀子 |
 | g4上_52 | 2 | trailing | 922 | `audio/g4上_52/line1.mp3` | ，只缘身在此山中。 |
 | g4上_59 | 1 | trailing | 921 | `audio/g4上_59/line0.mp3` | ，菊残犹有傲霜枝。 |
 | g4下_73 | 1 | trailing | 918 | `audio/g4下_73/line0.mp3` | 飞尽，孤云独去闲。 |
-| j7下_25 | 1 | trailing | 918 | `audio/j7下_25/line0.mp3` | 远观而不可亵玩焉。 |
 | g5上_83 | 2 | trailing | 917 | `audio/g5上_83/line1.mp3` | 密缝，意恐迟迟归。 |
 | g6上_108 | 1 | trailing | 914 | `audio/g6上_108/line0.mp3` | ，客舍青青柳色新。 |
 | g1下_10 | 2 | trailing | 912 | `audio/g1下_10/line1.mp3` | 踪迹，浮萍一道开。 |
 | g3上_32 | 1 | trailing | 912 | `audio/g3上_32/line0.mp3` | ，江上秋风动客情。 |
 | g5下_91 | 1 | trailing | 912 | `audio/g5下_91/line0.mp3` | ，初闻涕泪满衣裳。 |
 | p5上_0 | 15 | 。花 | 911 | `audio/p5上_0/line14.mp3` | 我们谈到深夜才散。花生做的食品都吃完 |
+| g2上_22 | 1 | trailing | 907 | `audio/g2上_22/line0.mp3` | 百尺，手可摘星辰。 |
+| g1上_2 | 1 | trailing | 902 | `audio/g1上_2/line0.mp3` | ，鹅，曲项向天歌。 |
+| g1上_5 | 1 | trailing | 901 | `audio/g1上_5/line0.mp3` | 识月，呼作白玉盘。 |
+| g3下_42 | 1 | trailing | 901 | `audio/g3下_42/line0.mp3` | ，春江水暖鸭先知。 |
 
-完整候选 JSON：`data/audio_pause_candidates.json`（331 条）。
+完整候选 JSON：`data/audio_pause_candidates.json`（2843 条）。

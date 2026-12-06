@@ -37,7 +37,7 @@ CJK = re.compile(r"[\u3400-\u9fff\U00020000-\U0002ffff]")
 PUNCT = "，。！？；：、,.!?;:"
 QUOTES = "“”‘’"
 # 腾讯云字幕/合成会丢弃扩展区生僻字；用同义常见字形占位（1:1，时长对齐不变）
-DISPLAY_CHAR = {"𪩘": "巘"}
+DISPLAY_CHAR = {"𪩘": "巘", "𫐓": "揉", "郤": "郄"}
 
 
 def load(name):
@@ -102,6 +102,9 @@ def ssml_from_pinyins(text, pinyins, all_hanzi):
     for ch, py in zip(text, pinyins):
         display = DISPLAY_CHAR.get(ch, ch)
         if CJK.match(ch) and (all_hanzi or py):
+            # 展示字替代生僻字时语料可能没拼音；用展示字自动补，避免 ph="5" 非法
+            if not py and display != ch:
+                py = auto_pinyin(display)[0]
             out.append('<phoneme alphabet="py" ph="%s">%s</phoneme>'
                        % (G.pinyin_to_ssml(py or ""), G.xml_escape(display)))
         else:
@@ -182,6 +185,9 @@ def build_segment(client, text, folder, stem, pinyins=None, all_hanzi=False,
     parts, offset, total = [], 0, 0
     for pi, (a, b) in enumerate(chunk_spans(text)):
         chunk = text[a:b]
+        # 纯标点/省略号分段没有可读内容，TTS 会报 InvalidText；直接跳过
+        if not CJK.search(chunk):
+            continue
         if pinyins is not None:
             source = apply_rules_to_pinyins(chunk, pinyins[a:b], rules)
             ssml = ssml_from_pinyins(chunk, source, all_hanzi)

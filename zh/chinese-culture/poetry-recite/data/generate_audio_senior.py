@@ -1,0 +1,148 @@
+# -*- coding: utf-8 -*-
+"""高中必背 70 篇：只生成正文音频（亲和女声 0 / 1.0x / 16kHz）。
+
+口径（用户 2026-12-05 确认）：剩余音频只做必背古诗文原文；
+不做题注、解说、总结；经典课文不做。
+
+复用 generate_audio_junior 的 SSML / 字幕核对 / 分段逻辑。
+"""
+import argparse
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import generate_audio as G                                    # noqa: E402
+import generate_audio_junior as J                             # noqa: E402
+
+ROOT = HERE.parent
+MANIFEST = HERE / "audio_manifest.json"
+
+
+def load(name):
+    return json.load(open(HERE / name, encoding="utf-8"))
+
+
+def build_primary_line(client, text, pinyins, folder, stem):
+    """旧智宇音色重建单行（小学《黄鹤楼送孟浩然之广陵》错音修复用）。"""
+    parts, offset, total = [], 0, 0
+    for pi, (a, b) in enumerate(J.chunk_spans(text)):
+        chunk = text[a:b]
+        ssml = J.ssml_from_pinyins(chunk, J.apply_rules_to_pinyins(chunk, pinyins[a:b], []), True)
+        subs, duration = G.synthesize(client, ssml, folder / (stem + ("_p%d" % pi if pi else "") + ".mp3"))
+        J.verify(chunk, subs, [])
+        parts.append({
+            "file": "audio/%s/%s.mp3" % (folder.name, stem + ("_p%d" % pi if pi else "")),
+            "duration": duration, "offset": offset,
+            "marks": G.align_marks(list(chunk), subs),
+        })
+        total += duration
+        offset += len(chunk)
+    return {"parts": parts, "duration": total}
+
+
+def repair_lines():
+    """只重做拼音错标涉及的正文行，不碰题注与解说。"""
+    manifest = json.load(open(MANIFEST, encoding="utf-8"))
+    client = G.make_client()
+    by_id = {}
+    for r in load("polyphones.json"):
+        by_id.setdefault(r["id"], []).append(r)
+
+    fixes = [
+        ("poems_junior.json", "j7上_17", [0]),
+        ("poems_junior.json", "j8上_40", [1]),
+        ("poems_junior.json", "j8上_49", [0]),
+        ("poems_junior.json", "j9上_90", [1]),
+        ("poems_junior.json", "j9上_96", [0]),
+        ("poems_junior.json", "j9上_106", [0]),
+    ]
+    for fname, pid, line_ids in fixes:
+        poem = next(p for p in load(fname) if p["id"] == pid)
+        piece = manifest["pieces"][pid]
+        rules = by_id.get(pid, [])
+        for li in line_ids:
+            line = poem["lines"][li]
+            src = J.apply_rules_to_pinyins(line["text"], line["pinyin"], rules)
+            piece["lines"][li] = J.build_segment(
+                client, line["text"], ROOT / "audio" / pid, "line%d" % li,
+                src, poem.get("pinyinMode") != "key", rules)
+            print("REPAIR", pid, "line", li, poem["title"], flush=True)
+
+    # 小学旧音频（智宇音色）大模型包已耗尽，不动音频；页面拼音数据已修正。
+    json.dump(manifest, open(MANIFEST, "w", encoding="utf-8"),
+              ensure_ascii=False, separators=(",", ":"))
+
+
+def senior_files_ok(piece):
+    if not piece or piece.get("voice") != J.VOICE_TYPE:
+        return False
+    lines = piece.get("lines") or []
+    if not lines:
+        return False
+    for seg in lines:
+        for part in seg.get("parts") or []:
+            if not (ROOT / part["file"]).exists():
+                return False
+    return True
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--repair", action="store_true", help="只重做错音行")
+    ap.add_argument("--limit", type=int)
+    ap.add_argument("--ids", help="逗号分隔 id")
+    ap.add_argument("--force", action="store_true")
+    args = ap.parse_args()
+    if args.repair:
+        repair_lines()
+        return
+
+    manifest = json.load(open(MANIFEST, encoding="utf-8"))
+    manifest.setdefault("pieces", {})
+    hidden = set(load("hidden_ids.json"))
+    poems = [p for p in load("poems_senior.json") if p["id"] not in hidden]
+    if args.ids:
+        wanted = set(args.ids.split(","))
+        poems = [p for p in poems if p["id"] in wanted]
+    if args.limit:
+        poems = poems[:args.limit]
+    todo = [p for p in poems if args.force or not senior_files_ok(manifest["pieces"].get(p["id"]))]
+    print("待生成 %d / 选定 %d（已完成 %d）" %
+          (len(todo), len(poems), len(poems) - len(todo)), flush=True)
+
+    client = G.make_client()
+    by_id = {}
+    for r in load("polyphones.json"):
+        by_id.setdefault(r["id"], []).append(r)
+    failed = []
+    for n, p in enumerate(todo, 1):
+        pid = p["id"]
+        rules = by_id.get(pid, [])
+        try:
+            lines = []
+            for li, line in enumerate(p["lines"]):
+                src = J.apply_rules_to_pinyins(line["text"], line["pinyin"], rules)
+                lines.append(J.build_segment(
+                    client, line["text"], ROOT / "audio" / pid, "line%d" % li,
+                    src, p.get("pinyinMode") != "key", rules))
+            manifest["pieces"][pid] = {
+                "voice": J.VOICE_TYPE, "voiceName": J.VOICE_NAME,
+                "baseRate": J.BASE_RATE, "sampleRate": J.SAMPLE_RATE,
+                "lines": lines,
+            }
+            json.dump(manifest, open(MANIFEST, "w", encoding="utf-8"),
+                      ensure_ascii=False, separators=(",", ":"))
+            print("OK %3d/%d %s %s lines=%d" %
+                  (n, len(todo), pid, p["title"], len(lines)), flush=True)
+        except Exception as exc:
+            failed.append((pid, str(exc)))
+            print("FAIL", pid, p["title"], type(exc).__name__, str(exc)[:160], flush=True)
+    print("完成，失败 %d 篇" % len(failed), flush=True)
+    for pid, err in failed:
+        print("  ", pid, err, flush=True)
+
+
+if __name__ == "__main__":
+    main()

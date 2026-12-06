@@ -64,8 +64,14 @@
   var READ_VERN_KEY = 'growy-poetry-recite-read-vern';
   var LOOP_KEY = 'growy-poetry-recite-loop-mode';
   // TTS 音频末尾常带 ~0.8s 静音；截断到末字后这点尾音，再加很短的句间间隔
-  var LINE_TAIL_MS = 120;
-  var LINE_GAP_MS = 120;
+  var LINE_TAIL_MS = 80;
+  var LINE_GAP_MS = 80;
+  // TTS 每段固定带约 350ms 首静音；从首个字幕起点前 40ms 开始播放。
+  function audioStartMs(part) {
+    var marks = part && part.marks;
+    if (!marks || !marks.length) return 0;
+    return Math.max(0, marks[0][0] - 40);
+  }
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -673,7 +679,8 @@
     var a = getAudioEl();
     a.src = part.file;
     a.playbackRate = audioRate();
-    try { a.currentTime = 0; } catch (e) {}
+    var startSec = audioStartMs(part) / 1000;
+    try { a.currentTime = startSec; } catch (e) {}
     logAudio('play', kind + ':' + (li || 0) + ':' + partIdx + ' ' + part.file);
     var pr = a.play();
     if (pr && typeof pr.catch === 'function') {

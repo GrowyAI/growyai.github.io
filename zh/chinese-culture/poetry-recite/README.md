@@ -23,10 +23,13 @@
 | `index.html` | **成品**，主文件，可直接双击打开；完整音频放 `audio/` |
 | `copyright.html` | 极简版权与说明页（正文页脚有链接） |
 | `src/` | 前端源码（模板、样式、逻辑、构建脚本、测试） |
-| `audio/` | 预生成 MP3 与逐字时间戳对应的音频文件（小学 123 篇正文 + 解说，初中 3 篇试点） |
+| `audio/` | 预生成 MP3 与逐字时间戳（必背原文 319 篇 + 《落花生》，共 320 篇 / 2040 MP3 / 约 82 MB；经典与解说/总结不再新增音频） |
 | `data/poems.json` | 小学 123 篇成品数据（原文、逐字拼音、多音字、字词解析、解说） |
-| `data/poems_junior.json` | 初中 7-9 年级 126 篇（原文 + 拼音；注释 90 篇已入库、解说待补） |
-| `data/poems_primary_prose.json` | 小学课文白话文（当前《落花生》） |
+| `data/poems_junior.json` | 初中 7-9 年级 126 篇（原文 + 拼音、注释 126、讲解 126、正文音频 126 均已入库） |
+| `data/poems_senior.json` | 高中必背 98 篇（页面 70 篇统编，28 篇旧选修隐藏；注释、讲解、正文音频各 70 篇已入库） |
+| `data/poems_primary_prose.json` | 小学经典课文 11 篇（注释、总结已入库；仅《落花生》有正文音频） |
+| `data/poems_junior_prose.json` | 初中经典课文 20 篇（注释、总结已入库，不做音频） |
+| `data/poems_senior_prose.json` | 高中经典课文 13 篇（注释、总结已入库，不做音频） |
 | `data/README.md` | 数据来源、结构与生成方式 |
 | `data/VERNACULAR_PROMPT.md` | 解说生成 / 修订用的 LLM 提示词与规范 |
 | `SCOPE.md` | **范围文档**：收录范围、数据需求、UI 展示规范、音频优先级 |
@@ -41,27 +44,35 @@ python src/build.py
 重新生成音频（需先在本机设置 `TENCENTCLOUD_SECRET_ID` / `TENCENTCLOUD_SECRET_KEY`）：
 
 ```bash
-python data/generate_audio.py                     # 8 篇试点
+python data/generate_audio.py                     # 8 篇试点（小学）
 python data/generate_audio.py --primary           # 全量小学 123 篇（正文 + 解说）
 python data/generate_audio.py --ids g1上_2,g3上_39 # 只重生成指定篇目，合并进清单
-python data/generate_audio.py --all               # 全量小学 + 初中
+python data/generate_audio_junior.py              # 初中必背 126 篇（正文 + 讲解，亲和女声 0）
+python data/generate_audio_senior.py              # 高中必背 70 篇（仅正文，亲和女声 0）
 ```
+
+> 初高中生成脚本使用逐条 `voice/baseRate/sampleRate` 写入清单；旧小学音频不重生成。
 
 ## 测试
 
 ```bash
-python src/test_mvp.py        # 渲染、切换、拼音开关、释义、筛选、循环模式
-python src/test_highlight.py  # 模拟朗读事件，验证高亮与滑动矩形
-python src/test_loop.py       # 四种循环模式
-python src/test_audio.py      # 预生成音频、逐字高亮、暂停/继续、解说音频
+python src/test_mvp.py            # 渲染、切换、拼音开关、释义、筛选、循环模式
+python src/test_highlight.py      # 模拟朗读事件，验证高亮与滑动矩形
+python src/test_loop.py           # 循环模式
+python src/test_audio.py          # 预生成音频、逐字高亮、暂停/继续、解说音频
+python src/test_corpus_tabs.py    # 六板块 tab 与二级分组
+python src/test_junior_pinyin.py  # 初中拼音标注
+python src/test_long_text.py      # 长文/总结模式
+python src/test_pinyin_data.py    # 拼音数据完整性
 ```
 
 ## 注意
 
 - 主页 `zh/index.html` 已有「一起学中国文化」入口卡片；本页为「中小学必背古诗文/经典课文」。
 - 侧栏顶部可切换六个板块：小学 / 初中 / 高中各有「必背古诗文」和「经典课文」；默认小学必背古诗文。
-- 小学 123 篇（正文 + 解说）与初中试点 3 篇使用腾讯云 TTS（智宇 501003，SSML 强制多音字读音）+ 逐字时间戳；其余篇目仍用浏览器内置语音，读音取决于系统语音引擎。SSML 必须包在 `<speak>` 内，否则 `<phoneme>` 会被当文字读出来（表现为音频"乱码"）。
+- 必背原文 319 篇（小学 123 + 初中 126 + 高中 70）有腾讯云 TTS 预生成音频：小学为智宇 `501003`（正文 + 解说），初高中为亲和女声 `VoiceType=0`（初中含讲解、高中仅正文），均带逐字时间戳。经典课文与解说/总结不再新增音频；浏览器内置语音仅作无音频篇目的回退。SSML 必须包在 `<speak>` 内，否则 `<phoneme>` 会被当文字读出来（表现为音频"乱码"）。
+- 新旧音色混用：`audio_manifest.json` 逐条记录 `voice/baseRate/sampleRate`，`app.js` 按条目归一化语速（旧智宇 0.8× / 新亲和女声 1.0×）。
 - 所有生成模式都会合并进现有音频清单，不会删除其他语料的音频条目；腾讯云字幕省略书名号 / 引号属已知现象，不影响朗读和高亮。
 - 浏览器朗读的 `onboundary` 中文对齐不稳，可能跳字；这部分用滑动矩形背景弱化错位感，不保证逐字精确。
-- 原文来源冲突、暂不能确认的篇目会列入 `data/hidden_ids.json`：数据保留，但页面不显示、不参与分组和循环；确认后再从清单移除。当前隐藏《狱中杂记》。
+- 原文来源冲突、暂不能确认的篇目会列入 `data/hidden_ids.json`：数据保留，但页面不显示、不参与分组和循环；确认后再从清单移除。当前隐藏 28 篇旧选修（`h选修_71`~`h选修_98`，非现行统编必背）及《狱中杂记》（待核）。
 - 毛泽东、朱德作品（逝世 1976 年）按用户确认作为特例收录；其余仍按作者逝世 50 年以上的版权规则过滤。
