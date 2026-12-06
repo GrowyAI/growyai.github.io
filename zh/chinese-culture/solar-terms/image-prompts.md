@@ -1,4 +1,6 @@
-# 节气配图 Prompt 设计
+> **已废弃**：最终采用 Gemini 四宫格流程，见 `image-samples/GEMINI-WORKFLOW.md`。本文件的英文复杂 prompt 仅供历史记录，不再使用。
+
+# 节气配图 Prompt 设计（历史）
 
 ## 正确流程
 
