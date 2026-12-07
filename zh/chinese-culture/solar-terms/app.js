@@ -22,10 +22,9 @@
       zh: '一起来用中英文认识四季的变化。搜一搜、读一读，再挑战一下。',
       en: 'Let’s explore how the four seasons change, in Chinese and English. Search, read, challenge.'
     },
-    introTitle: { zh: '二十四节气是什么？', en: 'What are the 24 Solar Terms?' },
     introText: {
-      zh: '二十四节气是中国五千年传统文化中，非常贴近每个人生活的一部分。它讲述一年里大自然的细微变化，而且古今中外都是相通的。在这里，有通俗易懂的中英文，讲清每个节气的由来、三候、和常见习俗。',
-      en: 'The 24 Solar Terms are part of China’s 5,000-year cultural tradition and close to everyday life. They describe the subtle changes in nature over a year — changes that people everywhere, past and present, can recognize. Here, plain and easy-to-read Chinese and English clearly explain each term’s origin, its three pentads, and common customs.'
+      zh: '中国古人把一年分成24个节气，每个节气约15天。它是中国五千年传统文化中非常贴近每个人生活的一部分，讲述一年里大自然的细微变化；这种对自然的觉察，古今中外都是相通的。在这里，有通俗易懂的中英文，讲清每个节气的由来、三候和常见习俗。',
+      en: 'Ancient Chinese people divided the year into 24 solar terms, about 15 days each. They are part of China’s 5,000-year cultural tradition and close to everyday life, describing the subtle changes in nature over a year — a way of noticing the natural world that people everywhere, past and present, can share. Here, plain and easy-to-read Chinese and English explain why each term has its name, its three periods, and common customs.'
     },
     songTitle: { zh: '二十四节气歌', en: 'The Solar Terms Rhyme' },
     songNote: {
@@ -151,11 +150,11 @@
   function groupTitle(term, kind) {
     if (state.uiLang === 'zh') {
       if (kind === 'why') return '为什么叫「' + term.name_zh + '」';
-      if (kind === 'pentad') return term.name_zh + '的三候';
+      if (kind === 'pentad') return term.name_zh + '的三候（每候5天）';
       return term.name_zh + '的习俗';
     }
-    if (kind === 'why') return 'why is it called ' + term.name_en;
-    if (kind === 'pentad') return 'the three periods of ' + term.name_en;
+    if (kind === 'why') return 'Why is it called ' + term.name_en;
+    if (kind === 'pentad') return 'The three periods of ' + term.name_en + ' (five days each)';
     return 'Customs of ' + term.name_en;
   }
   function seasonName(term) { return term.seasonLabel[state.uiLang]; }
@@ -508,7 +507,6 @@
 
   function introHtml() {
     return '<section class="intro-card">' +
-      '<h2>' + esc(t('introTitle')) + '</h2>' +
       '<p class="intro-text zh">' + esc(I18N.introText.zh) + '</p>' +
       '<p class="intro-text en">' + esc(I18N.introText.en) + '</p>' +
       '</section>';

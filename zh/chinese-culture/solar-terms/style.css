@@ -125,9 +125,8 @@ a { color: inherit; }
   margin-bottom: var(--v2);
   box-shadow: 0 6px 20px rgba(120, 108, 90, .05);
 }
-.intro-card h2 { margin: 0 0 var(--v1); font-size: 15px; font-weight: 750; }
-.intro-text { margin: 0 0 var(--v1); font-size: 13px; line-height: 1.6; }
-.intro-text.en { color: var(--muted); font-size: 12px; margin-bottom: var(--v1); }
+.intro-text { margin: 0 0 var(--v1); font-size: 16px; line-height: 1.6; }
+.intro-text.en { color: var(--muted); margin-bottom: 0; }
 
 .fold-card {
   background: var(--card-bg);
@@ -150,13 +149,13 @@ a { color: inherit; }
 }
 .fold-card > summary::-webkit-details-marker { display: none; }
 .fold-card > summary::after {
-  content: '⌄';
+  content: '+';
   margin-left: auto;
-  color: var(--faint);
-  font-size: 14px;
-  transition: transform .15s ease;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1;
 }
-.fold-card[open] > summary::after { transform: rotate(180deg); }
+.fold-card[open] > summary::after { content: '−'; }
 .fold-card > summary small { font-size: 11px; font-weight: 500; color: var(--faint); }
 .fold-card > summary:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 
