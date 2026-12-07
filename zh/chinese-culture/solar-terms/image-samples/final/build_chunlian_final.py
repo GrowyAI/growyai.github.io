@@ -1,6 +1,6 @@
 """按 v6 原始长宽比生成撑满画布的春联 SVG。
 
-原始几何取自 batch-01/chunlian-white.html（v6 定版）：
+原始几何取自 v6 定版（历史目录已清理）：
   横批 212x62、竖联 62x304、字 scale 0.034、strokes 加粗 60。
 本次只把横批宽度、竖联长度拉到最大，各自保持 v6 的长宽比不改变。
 笔画数据来自 hanzi-writer-data，APL 授权，见 ARPHICPL.TXT。
@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-STROKES = HERE.parent / "batch-01" / "chunlian-strokes.json"
+STROKES = HERE / "chunlian-strokes.json"
 
 data = json.loads(STROKES.read_text(encoding="utf-8"))["chars"]
 

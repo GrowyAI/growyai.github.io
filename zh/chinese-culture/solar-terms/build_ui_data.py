@@ -18,6 +18,10 @@ WORDS_DATA = REPO / "zh" / "games" / "words" / "data.js"
 OUTPUT = HERE / "ui-data.js"
 CAPTIONS = HERE / "image-captions.json"
 
+# Home cards and rhyme cards use this image instead of the default P1 (order).
+# 秋分 P1 is 竖鸡蛋, identical to 春分; use its 放风筝 illustration instead.
+REPRESENTATIVE_IMAGE = {"qiufen": 40}
+
 PINYIN = {
     "lichun": "lì chūn", "yushui": "yǔ shuǐ", "jingzhe": "jīng zhé",
     "chunfen": "chūn fēn", "qingming": "qīng míng", "guyu": "gǔ yǔ",
@@ -260,7 +264,7 @@ def main():
                 "en": SEASON_LABELS[term["season"]][1],
             },
             "emoji": emoji.get(term["name_zh"], ""),
-            "image": "../../../images/solar-terms/%02d.png" % term["order"],
+            "image": "../../../images/solar-terms/%02d.png" % REPRESENTATIVE_IMAGE.get(term["id"], term["order"]),
             "illustrations": illustrations,
             "pinyin": pinyin,
             "search": search_blob(term, pinyin),

@@ -16,21 +16,35 @@
   var BY_ID = {};
   TERMS.forEach(function (t) { BY_ID[t.id] = t; });
 
+  // One representative illustration per season for the home intro card.
+  var INTRO_TERM_IDS = ['jingzhe', 'xiazhi', 'hanlu', 'xiaoxue'];
+
   var I18N = {
     title: { zh: '二十四节气', en: 'The 24 Solar Terms' },
     subtitle: {
       zh: '一起来用中英文认识四季的变化。搜一搜、读一读，再挑战一下。',
       en: 'Let’s explore how the four seasons change, in Chinese and English. Search, read, challenge.'
     },
-    introText: {
-      zh: '中国古人把一年分成24个节气，每个节气约15天。它是中国五千年传统文化中非常贴近每个人生活的一部分，讲述一年里大自然的细微变化；这种对自然的觉察，古今中外都是相通的。在这里，有通俗易懂的中英文，讲清每个节气的由来、三候和常见习俗。',
-      en: 'Ancient Chinese people divided the year into 24 solar terms, about 15 days each. They are part of China’s 5,000-year cultural tradition and close to everyday life, describing the subtle changes in nature over a year — a way of noticing the natural world that people everywhere, past and present, can share. Here, plain and easy-to-read Chinese and English explain why each term has its name, its three periods, and common customs.'
-    },
+    introTitle: { zh: '二十四节气是什么？', en: 'What Are the 24 Solar Terms?' },
+    aboutTitle: { zh: '二十四节气是什么？', en: 'What Are the 24 Solar Terms?' },
+    aboutSections: [
+      {
+        zhTitle: '概述', enTitle: 'Overview',
+        zh: '二十四节气是中国人理解自然、安排生活的传统智慧，已被列入联合国教科文组织人类非物质文化遗产代表作名录。它很贴近每个人的生活，讲述一年里大自然的细微变化；这种对自然的觉察，古今中外都是相通的。',
+        en: 'The 24 solar terms are a traditional Chinese wisdom for understanding nature and planning life. UNESCO has listed them as Intangible Cultural Heritage of Humanity. They are close to everyone’s life. They tell the small changes in nature during a year. People in the past and today, in China and other countries, can all notice these changes.'
+      },
+      {
+        zhTitle: '由来', enTitle: 'Where They Come From',
+        zh: '很久以前，中国人通过观察太阳、天气、草木和农事，慢慢总结出二十四节气。它最早主要帮农民安排播种、管理和收割，后来也成了大家顺应季节变化安排生活、饮食和节日的参考。',
+        en: 'Long ago, Chinese people watched the sun, the weather, plants, and farm work. Little by little, they summed up the 24 solar terms. At first, they mainly helped farmers plan sowing, caring for crops, and harvesting. Later, they also helped people plan life, food, and festivals as the seasons change.'
+      },
+      {
+        zhTitle: '划分', enTitle: 'How They Are Divided',
+        zh: '一年分为24个节气，每个节气约15天。每个季节有6个节气，每个月约有两个节气。每个节气还进一步分成“三候”，每候五天。',
+        en: 'A year has 24 solar terms. Each one lasts about 15 days. Each season has 6 solar terms. Each month has about 2 solar terms. Each solar term is also divided into three “periods.” Each period lasts five days.'
+      }
+    ],
     songTitle: { zh: '二十四节气歌', en: 'The Solar Terms Rhyme' },
-    songNote: {
-      zh: '传统歌谣 · 仅中文与拼音，不附英文译词',
-      en: 'Traditional rhyme · Chinese and pinyin only, with no English wording'
-    },
     search: { zh: '搜节气，也可以搜正文里的词，比如 饺子 / dumpling', en: 'Search a term or a word inside, e.g. 饺子 / dumpling' },
     all: { zh: '全部', en: 'All' },
     spring: { zh: '春', en: 'Spring' },
@@ -116,7 +130,6 @@
     })(),
     season: 'all',
     query: '',
-    songOpen: false,
     tab: 'learn',
     focusUnit: null,
     currentTerm: null,
@@ -432,6 +445,9 @@
   function parseRoute() {
     var raw = location.hash.replace(/^#\/?/, '');
     var parts = raw.split('/').filter(Boolean);
+    if (parts[0] === 'about') {
+      return { about: true, term: null, tab: 'learn', unit: null };
+    }
     if (parts[0] === 'term' && parts[1]) {
       return {
         term: parts[1],
@@ -451,7 +467,9 @@
     if (changed) state.challenge = null;
 
     var route = parseRoute();
-    if (route.term && BY_ID[route.term]) {
+    if (route.about) {
+      renderAbout();
+    } else if (route.term && BY_ID[route.term]) {
       state.currentTerm = BY_ID[route.term];
       state.tab = route.tab;
       state.focusUnit = route.unit;
@@ -505,26 +523,40 @@
       }).join('') + '</div></section>';
   }
 
-  function introHtml() {
-    return '<section class="intro-card">' +
-      '<p class="intro-text zh">' + esc(I18N.introText.zh) + '</p>' +
-      '<p class="intro-text en">' + esc(I18N.introText.en) + '</p>' +
-      '</section>';
+  function introCardHtml() {
+    var shots = INTRO_TERM_IDS.map(function (id) {
+      var term = BY_ID[id];
+      var cap = (term.illustrations || [])[0] || {};
+      return '<figure class="intro-shot season-' + term.season + '">' +
+        '<img src="' + esc(term.image) + '" alt="' + esc(cap.zh || term.name_zh) + '" loading="lazy">' +
+        '</figure>';
+    }).join('');
+    return '<a class="intro-card" href="#/about">' +
+      '<div class="intro-images">' + shots + '</div>' +
+      '<div class="card-text">' +
+      '<div class="card-name">' + esc(t('introTitle')) + '</div>' +
+      '<div class="card-en"><span class="card-en-name">' + esc(I18N.introTitle.en) + '</span></div>' +
+      '</div></a>';
   }
 
-  function songHtml() {
-    return '<details class="fold-card song-card"' + (state.songOpen ? ' open' : '') + ' id="songDetails">' +
-      '<summary>' + esc(t('songTitle')) + '<small>' + esc(t('songNote')) + '</small></summary>' +
+  function songBlockHtml() {
+    return '<section class="song-block">' +
+      '<h2>' + esc(t('songTitle')) + '</h2>' +
       '<div class="song-lines">' + SONG_LINES.map(function (line) {
+        var han = line.zh.split('').map(function (ch) {
+          return '<span>' + esc(ch) + '</span>';
+        }).join(' ');
         var links = line.ids.map(function (id) {
           var term = BY_ID[id];
-          return term ? '<a href="#/term/' + id + '">' + esc(term.name_zh) + '</a>' : '';
+          return term ? '<a class="song-term" href="#/term/' + id + '">' +
+            '<img src="' + esc(term.image) + '" alt="" loading="lazy">' +
+            '<span>' + esc(term.name_zh) + '</span></a>' : '';
         }).join('');
         return '<div class="song-line">' +
-          '<div class="song-lyric"><span class="song-han">' + esc(line.zh) + '</span>' +
-          '<span class="song-pinyin">' + esc(line.pinyin) + '</span></div>' +
+          '<div class="song-han">' + han + '</div>' +
+          '<div class="song-pinyin">' + esc(line.pinyin) + '</div>' +
           '<div class="song-terms">' + links + '</div></div>';
-      }).join('') + '</div></details>';
+      }).join('') + '</div></section>';
   }
 
   function cardHtml(term) {
@@ -560,7 +592,7 @@
     app.innerHTML = headerHtml('/zh/', 'backHomeAria') + '<main class="wrap">' +
       '<h1 class="page-title">' + esc(t('title')) + '</h1>' +
       '<p class="page-sub">' + esc(t('subtitle')) + '</p>' +
-      introHtml() + songHtml() +
+      introCardHtml() +
       (lastTerm ? '<p class="continue-row">' + esc(t('continueLabel')) +
         '<a href="#/term/' + lastTerm.id + '"><img class="continue-image" src="' + esc(lastTerm.image) + '" alt=""> ' + esc(termName(lastTerm)) + '</a></p>' : '') +
       '<div class="search-row"><input id="searchInput" type="search" autocomplete="off" value="' + esc(state.query) +
@@ -574,9 +606,6 @@
 
     renderGrid();
     bindLangSwitch();
-
-    var song = document.getElementById('songDetails');
-    if (song) song.addEventListener('toggle', function () { state.songOpen = this.open; });
 
     var input = document.getElementById('searchInput');
     var timer = null;
@@ -600,13 +629,27 @@
     var buttons = document.querySelectorAll('.lang-switch button');
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].addEventListener('click', function () {
-        var song = document.getElementById('songDetails');
-        if (song) state.songOpen = song.open;
         state.uiLang = this.getAttribute('data-lang') === 'en' ? 'en' : 'zh';
         save('solar-terms.ui-lang', state.uiLang);
         render();
       });
     }
+  }
+
+  // ---------- About ----------
+
+  function renderAbout() {
+    var sections = I18N.aboutSections.map(function (s) {
+      return '<section class="about-section">' +
+        '<h2><span class="about-h-zh">' + esc(s.zhTitle) + '</span>' +
+        '<span class="about-h-en">' + esc(s.enTitle) + '</span></h2>' +
+        '<p class="about-zh">' + esc(s.zh) + '</p>' +
+        '<p class="about-en">' + esc(s.en) + '</p></section>';
+    }).join('');
+    app.innerHTML = headerHtml('#/', 'backTermsAria') + '<main class="wrap about-wrap">' +
+      '<h1 class="page-title">' + esc(t('aboutTitle')) + '</h1>' +
+      sections + songBlockHtml() + '</main>';
+    bindLangSwitch();
   }
 
   // ---------- Learn ----------

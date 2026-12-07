@@ -2952,7 +2952,7 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Autumn"
       },
       "emoji": "🍁⚖️",
-      "image": "../../../images/solar-terms/16.png",
+      "image": "../../../images/solar-terms/40.png",
       "illustrations": [
         {
           "src": "../../../images/solar-terms/16.png",
@@ -2961,8 +2961,8 @@ window.SOLAR_TERM_UI_DATA = {
         },
         {
           "src": "../../../images/solar-terms/40.png",
-          "zh": "风筝",
-          "en": "A kite"
+          "zh": "放风筝",
+          "en": "Fly kites"
         }
       ],
       "pinyin": "qiū fēn",
