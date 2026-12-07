@@ -1,0 +1,9442 @@
+[
+ {
+  "corpus": "小学经典",
+  "id": "pP_猫",
+  "title": "猫",
+  "li": 1,
+  "n": 152,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "又",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_猫",
+  "title": "猫",
+  "li": 2,
+  "n": 158,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "它",
+    "若",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "它",
+    "next": "若",
+    "suggest": 127,
+    "suggest_ctx": "它若是不高兴啊，无论谁说多少好话",
+    "alt_back": 119,
+    "alt_ctx": "可都凭它的高兴。它若是不高兴啊，"
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_猫",
+  "title": "猫",
+  "li": 5,
+  "n": 206,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "越",
+    "大",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "越",
+    "next": "大",
+    "suggest": 122,
+    "suggest_ctx": "的胆子越来越大，逐渐开辟新的游戏",
+    "alt_back": 112,
+    "alt_ctx": "，撞疼了也不哭。它们的胆子越来越"
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_白鹅",
+  "title": "白鹅",
+  "li": 4,
+  "n": 183,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "不",
+    "苟",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "不",
+    "next": "苟",
+    "suggest": 122,
+    "suggest_ctx": "一板，一丝不苟。譬如吃了一口饭，",
+    "alt_back": 117,
+    "alt_ctx": "吃法，三眼一板，一丝不苟。譬如吃"
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_白鹅",
+  "title": "白鹅",
+  "li": 5,
+  "n": 270,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "伸",
+    true
+   ],
+   [
+    240,
+    "，",
+    "并",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_燕子",
+  "title": "燕子",
+  "li": 1,
+  "n": 125,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "了",
+    "许",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "了",
+    "next": "许",
+    "suggest": 125,
+    "suggest_ctx": "平添了许多生趣。",
+    "alt_back": 114,
+    "alt_ctx": "彩夺目的图画中，为春光平添了许多"
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_少年闰土",
+  "title": "少年闰土",
+  "li": 1,
+  "n": 234,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "器",
+    "也",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "器",
+    "next": "也",
+    "suggest": 127,
+    "suggest_ctx": "器也很要防偷去。我家只有一个忙月",
+    "alt_back": 118,
+    "alt_ctx": "，拜的人也很多，祭器也很要防偷去"
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_少年闰土",
+  "title": "少年闰土",
+  "li": 3,
+  "n": 165,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "他",
+    "套",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "他",
+    "next": "套",
+    "suggest": 124,
+    "suggest_ctx": "圈子将他套住了。他见人很怕羞，只",
+    "alt_back": 115,
+    "alt_ctx": "佛面前许下愿心，用圈子将他套住了"
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_匆匆",
+  "title": "匆匆",
+  "li": 2,
+  "n": 235,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "的",
+    "双",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "的",
+    "next": "双",
+    "suggest": 126,
+    "suggest_ctx": "然的双眼前过去。我觉察他去的匆匆",
+    "alt_back": 115,
+    "alt_ctx": "里过去；默默时，便从凝然的双眼前"
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_匆匆",
+  "title": "匆匆",
+  "li": 3,
+  "n": 157,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "来",
+    "到",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "来",
+    "next": "到",
+    "suggest": 125,
+    "suggest_ctx": "裸裸来到这世界，转眼间也将赤裸裸",
+    "alt_back": 115,
+    "alt_ctx": "游丝样的痕迹呢？我赤裸裸来到这世"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_5",
+  "title": "陈太丘与友期行",
+  "li": 0,
+  "n": 136,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "”",
+    "友",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "”",
+    "next": "友",
+    "suggest": 124,
+    "suggest_ctx": "无礼。”友人惭，下车引之。元方入",
+    "alt_back": 119,
+    "alt_ctx": "骂父，则是无礼。”友人惭，下车引"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 0,
+  "n": 217,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "齐",
+    "帅",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "齐",
+    "next": "帅",
+    "suggest": 126,
+    "suggest_ctx": "一齐帅众挡住道：“泼猴！那里走！",
+    "alt_back": 118,
+    "alt_ctx": "申、直健二将军，一齐帅众挡住道："
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 1,
+  "n": 553,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "只",
+    "大",
+    false
+   ],
+   [
+    240,
+    "在",
+    "下",
+    false
+   ],
+   [
+    360,
+    "上",
+    "无",
+    false
+   ],
+   [
+    480,
+    "，",
+    "与",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "只",
+    "next": "大",
+    "suggest": 124,
+    "suggest_ctx": "变做一只大鹚老，冲天而去。二郎见",
+    "alt_back": 116,
+    "alt_ctx": "搜的一翅飞起去，变做一只大鹚老，"
+   },
+   {
+    "old": 240,
+    "prev": "在",
+    "next": "下",
+    "suggest": 247,
+    "suggest_ctx": "在下溜头波面上，等待片时，那大圣",
+    "alt_back": 237,
+    "alt_ctx": "变变做个鱼鹰儿，飘荡在下溜头波面"
+   },
+   {
+    "old": 360,
+    "prev": "上",
+    "next": "无",
+    "suggest": 363,
+    "suggest_ctx": "黑鱼，头上无星；似鲂鱼，鳃上无针",
+    "alt_back": 358,
+    "alt_ctx": "鳞不见；似黑鱼，头上无星；似鲂鱼"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 2,
+  "n": 263,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "笑",
+    true
+   ],
+   [
+    240,
+    "眼",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 240,
+    "prev": "眼",
+    "next": "，",
+    "suggest": 241,
+    "suggest_ctx": "打了牙，捣了眼，却怎么是好？”扑",
+    "alt_back": 237,
+    "alt_ctx": "眼睛；若打了牙，捣了眼，却怎么是"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 3,
+  "n": 298,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "他",
+    "。",
+    false
+   ],
+   [
+    240,
+    "照",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "他",
+    "next": "。",
+    "suggest": 121,
+    "suggest_ctx": "，等我上去寻他。”急纵身驾云，起",
+    "alt_back": 114,
+    "alt_ctx": "们在此看守巡逻，等我上去寻他。”"
+   },
+   {
+    "old": 240,
+    "prev": "照",
+    "next": "，",
+    "suggest": 241,
+    "suggest_ctx": "照妖镜四方一照，呵呵地笑道：“真",
+    "alt_back": 231,
+    "alt_ctx": "。”李天王闻言，又把照妖镜四方一"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 4,
+  "n": 334,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "无",
+    true
+   ],
+   [
+    240,
+    "那",
+    "绣",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 240,
+    "prev": "那",
+    "next": "绣",
+    "suggest": 245,
+    "suggest_ctx": "掣出那绣花针儿，幌一幌，碗来粗细",
+    "alt_back": 237,
+    "alt_ctx": "身法，让过神锋，掣出那绣花针儿，"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7下_21",
+  "title": "孙权劝学",
+  "li": 0,
+  "n": 152,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "士",
+    "别",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "士",
+    "next": "别",
+    "suggest": 124,
+    "suggest_ctx": "曰：“士别三日，即更刮目相待，大",
+    "alt_back": 118,
+    "alt_ctx": "下阿蒙！”蒙曰：“士别三日，即更"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7下_31",
+  "title": "活板",
+  "li": 1,
+  "n": 316,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "未",
+    "为",
+    false
+   ],
+   [
+    240,
+    "无",
+    "备",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "未",
+    "next": "为",
+    "suggest": 124,
+    "suggest_ctx": "二本，未为简易；若印数十百千本，",
+    "alt_back": 119,
+    "alt_ctx": "。若止印三二本，未为简易；若印数"
+   },
+   {
+    "old": 240,
+    "prev": "无",
+    "next": "备",
+    "suggest": 243,
+    "suggest_ctx": "有奇字素无备者，旋刻之，以草火烧",
+    "alt_back": 235,
+    "alt_ctx": "一帖，木格贮之。有奇字素无备者，"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_49",
+  "title": "得道多助，失道寡助",
+  "li": 0,
+  "n": 191,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "溪",
+    "之",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "溪",
+    "next": "之",
+    "suggest": 123,
+    "suggest_ctx": "国不以山溪之险，威天下不以兵革之",
+    "alt_back": 114,
+    "alt_ctx": "民不以封疆之界，固国不以山溪之险"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_50",
+  "title": "富贵不能淫",
+  "li": 1,
+  "n": 142,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "能",
+    "淫",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "能",
+    "next": "淫",
+    "suggest": 122,
+    "suggest_ctx": "道。富贵不能淫，贫贱不能移，威武",
+    "alt_back": 116,
+    "alt_ctx": "得志，独行其道。富贵不能淫，贫贱"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_52",
+  "title": "愚公移山",
+  "li": 1,
+  "n": 169,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "荷",
+    "担",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "荷",
+    "next": "担",
+    "suggest": 125,
+    "suggest_ctx": "子孙荷担者三夫，叩石垦壤，箕畚运",
+    "alt_back": 114,
+    "alt_ctx": "之尾，隐土之北。”遂率子孙荷担者"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_52",
+  "title": "愚公移山",
+  "li": 2,
+  "n": 128,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "”",
+    "河",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "”",
+    "next": "河",
+    "suggest": 128,
+    "suggest_ctx": "河曲智叟亡以应。",
+    "alt_back": 119,
+    "alt_ctx": "增，何苦而不平？”河曲智叟亡以应"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_53",
+  "title": "周亚夫军细柳",
+  "li": 1,
+  "n": 228,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "军",
+    "：",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "军",
+    "next": "：",
+    "suggest": 121,
+    "suggest_ctx": "使使持节诏将军：“吾欲入劳军。”",
+    "alt_back": 109,
+    "alt_ctx": "上至，又不得入。于是上乃使使持节"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8下_67",
+  "title": "桃花源记",
+  "li": 2,
+  "n": 140,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "日",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "日",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "出酒食。停数日，辞去。此中人语云",
+    "alt_back": 117,
+    "alt_ctx": "其家，皆出酒食。停数日，辞去。此"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8下_69",
+  "title": "核舟记",
+  "li": 2,
+  "n": 158,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "与",
+    "苏",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "与",
+    "next": "苏",
+    "suggest": 122,
+    "suggest_ctx": "昂视，神情与苏、黄不属。卧右膝，",
+    "alt_back": 117,
+    "alt_ctx": "露乳，矫首昂视，神情与苏、黄不属"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8下_72",
+  "title": "北冥有鱼",
+  "li": 0,
+  "n": 177,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "去",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8下_73",
+  "title": "庄子与惠子游于濠梁之上",
+  "li": 0,
+  "n": 139,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "者",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "者",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "安知鱼乐’云者，既已知吾知之而问",
+    "alt_back": 109,
+    "alt_ctx": "曰：“请循其本。子曰‘汝安知鱼乐"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8下_75",
+  "title": "大道之行也",
+  "li": 0,
+  "n": 133,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "作",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "作",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "盗窃乱贼而不作，故外户而不闭。是",
+    "alt_back": 113,
+    "alt_ctx": "是故谋闭而不兴，盗窃乱贼而不作，"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_90",
+  "title": "醉翁亭记",
+  "li": 0,
+  "n": 158,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "故",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_90",
+  "title": "醉翁亭记",
+  "li": 2,
+  "n": 130,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "然",
+    "乎",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "然",
+    "next": "乎",
+    "suggest": 125,
+    "suggest_ctx": "，颓然乎其间者，太守醉也。",
+    "alt_back": 118,
+    "alt_ctx": "欢也。苍颜白发，颓然乎其间者，太"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_95",
+  "title": "曹刿论战",
+  "li": 0,
+  "n": 171,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "：",
+    "“",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_96",
+  "title": "邹忌讽齐王纳谏",
+  "li": 0,
+  "n": 215,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "：",
+    "“",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_96",
+  "title": "邹忌讽齐王纳谏",
+  "li": 2,
+  "n": 122,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "朝",
+    "廷",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "朝",
+    "next": "廷",
+    "suggest": 122,
+    "suggest_ctx": "所谓战胜于朝廷。",
+    "alt_back": 113,
+    "alt_ctx": "闻之，皆朝于齐。此所谓战胜于朝廷"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_97",
+  "title": "陈涉世家",
+  "li": 1,
+  "n": 364,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "苏",
+    "。",
+    false
+   ],
+   [
+    240,
+    "，",
+    "有",
+    true
+   ],
+   [
+    360,
+    "指",
+    "目",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "苏",
+    "next": "。",
+    "suggest": 121,
+    "suggest_ctx": "立者乃公子扶苏。扶苏以数谏故，上",
+    "alt_back": 112,
+    "alt_ctx": "少子也，不当立，当立者乃公子扶苏"
+   },
+   {
+    "old": 360,
+    "prev": "指",
+    "next": "目",
+    "suggest": 364,
+    "suggest_ctx": "语，皆指目陈胜。",
+    "alt_back": 358,
+    "alt_ctx": "日，卒中往往语，皆指目陈胜。"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_97",
+  "title": "陈涉世家",
+  "li": 2,
+  "n": 374,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "将",
+    "相",
+    false
+   ],
+   [
+    240,
+    "，",
+    "骑",
+    true
+   ],
+   [
+    360,
+    "者",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "将",
+    "next": "相",
+    "suggest": 126,
+    "suggest_ctx": "侯将相宁有种乎！”徒属皆曰：“敬",
+    "alt_back": 117,
+    "alt_ctx": "，死即举大名耳，王侯将相宁有种乎"
+   },
+   {
+    "old": 360,
+    "prev": "者",
+    "next": "，",
+    "suggest": 361,
+    "suggest_ctx": "诸郡县苦秦吏者，皆刑其长吏，杀之",
+    "alt_back": 353,
+    "alt_ctx": "为张楚。当此时，诸郡县苦秦吏者，"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_98",
+  "title": "出师表",
+  "li": 6,
+  "n": 132,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "言",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "言",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "损益，进尽忠言，则攸之、祎、允之",
+    "alt_back": 116,
+    "alt_ctx": "。至于斟酌损益，进尽忠言，则攸之"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_112",
+  "title": "鱼我所欲也",
+  "li": 0,
+  "n": 214,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "可",
+    "以",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "可",
+    "next": "以",
+    "suggest": 129,
+    "suggest_ctx": "得生者何不用也？使人之所恶莫甚于",
+    "alt_back": 117,
+    "alt_ctx": "之所欲莫甚于生，则凡可以得生者何"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_112",
+  "title": "鱼我所欲也",
+  "li": 1,
+  "n": 153,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "死",
+    "而",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "死",
+    "next": "而",
+    "suggest": 124,
+    "suggest_ctx": "乡为身死而不受，今为所识穷乏者得",
+    "alt_back": 116,
+    "alt_ctx": "为妻妾之奉为之；乡为身死而不受，"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_113",
+  "title": "唐雎不辱使命",
+  "li": 1,
+  "n": 128,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "岂",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_113",
+  "title": "唐雎不辱使命",
+  "li": 2,
+  "n": 217,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "王",
+    "僚",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "王",
+    "next": "僚",
+    "suggest": 123,
+    "suggest_ctx": "专诸之刺王僚也，彗星袭月；聂政之",
+    "alt_back": 114,
+    "alt_ctx": "也，非士之怒也。夫专诸之刺王僚也"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_114",
+  "title": "送东阳马生序",
+  "li": 0,
+  "n": 205,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "叩",
+    "问",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "叩",
+    "next": "问",
+    "suggest": 122,
+    "suggest_ctx": "之先达执经叩问。先达德隆望尊，门",
+    "alt_back": 112,
+    "alt_ctx": "游，尝趋百里外，从乡之先达执经叩"
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_114",
+  "title": "送东阳马生序",
+  "li": 1,
+  "n": 220,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "；",
+    "余",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_114",
+  "title": "送东阳马生序",
+  "li": 2,
+  "n": 136,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "则",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_114",
+  "title": "送东阳马生序",
+  "li": 3,
+  "n": 128,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "人",
+    "者",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "人",
+    "next": "者",
+    "suggest": 122,
+    "suggest_ctx": "之盛而骄乡人者，岂知予者哉？",
+    "alt_back": 109,
+    "alt_ctx": "学者，余之志也；诋我夸际遇之盛而"
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_春",
+  "title": "春",
+  "li": 3,
+  "n": 137,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "草",
+    "丛",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_春",
+  "title": "春",
+  "li": 4,
+  "n": 137,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "牧",
+    "童",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_春",
+  "title": "春",
+  "li": 5,
+  "n": 163,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "慢",
+    "走",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_济南的冬天",
+  "title": "济南的冬天",
+  "li": 0,
+  "n": 148,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "可",
+    "是",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_济南的冬天",
+  "title": "济南的冬天",
+  "li": 2,
+  "n": 214,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "靠",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_济南的冬天",
+  "title": "济南的冬天",
+  "li": 3,
+  "n": 213,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "衣",
+    "好",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_济南的冬天",
+  "title": "济南的冬天",
+  "li": 5,
+  "n": 175,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "是",
+    "那",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 1,
+  "n": 304,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "来",
+    "，",
+    false
+   ],
+   [
+    240,
+    "因",
+    "此",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 3,
+  "n": 335,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "定",
+    "遇",
+    false
+   ],
+   [
+    240,
+    "外",
+    "像",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 5,
+  "n": 123,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "美",
+    "女",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 6,
+  "n": 217,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "用",
+    "一",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 7,
+  "n": 126,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "走",
+    "到",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 8,
+  "n": 140,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "蟋",
+    "蟀",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 9,
+  "n": 121,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "生",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 22,
+  "n": 205,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "寇",
+    "志",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_猫",
+  "title": "猫",
+  "li": 0,
+  "n": 350,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "地",
+    "拖",
+    false
+   ],
+   [
+    240,
+    "种",
+    "方",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_猫",
+  "title": "猫",
+  "li": 2,
+  "n": 407,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "。",
+    "它",
+    true
+   ],
+   [
+    240,
+    "妹",
+    "常",
+    false
+   ],
+   [
+    360,
+    "。",
+    "过",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_猫",
+  "title": "猫",
+  "li": 14,
+  "n": 210,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "似",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_女娲造人",
+  "title": "女娲造人",
+  "li": 3,
+  "n": 134,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "种",
+    "像",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_蚊子和狮子",
+  "title": "蚊子和狮子",
+  "li": 0,
+  "n": 203,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "得",
+    "用",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_赫耳墨斯和雕像者",
+  "title": "赫耳墨斯和雕像者",
+  "li": 0,
+  "n": 186,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "想",
+    "他",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 0,
+  "n": 129,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "“",
+    "皇",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 1,
+  "n": 131,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "药",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 4,
+  "n": 171,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "说",
+    "这",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 16,
+  "n": 124,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "对",
+    "皇",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 22,
+  "n": 224,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "料",
+    "做",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 23,
+  "n": 136,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "们",
+    "齐",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 27,
+  "n": 151,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "大",
+    "家",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 31,
+  "n": 132,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "从",
+    "来",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 0,
+  "n": 128,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "时",
+    "候",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 1,
+  "n": 186,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "工",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 2,
+  "n": 236,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "切",
+    "察",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 5,
+  "n": 132,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "又",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 6,
+  "n": 132,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "一",
+    "年",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 11,
+  "n": 147,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "。",
+    "总",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 12,
+  "n": 290,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "留",
+    "一",
+    false
+   ],
+   [
+    240,
+    "从",
+    "此",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 18,
+  "n": 365,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "将",
+    "晒",
+    false
+   ],
+   [
+    240,
+    "，",
+    "看",
+    true
+   ],
+   [
+    360,
+    "放",
+    "在",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 27,
+  "n": 147,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "有",
+    "头",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 28,
+  "n": 133,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "已",
+    "经",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 2,
+  "n": 128,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "分",
+    "了",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 8,
+  "n": 155,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "先",
+    "生",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 9,
+  "n": 235,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "庭",
+    "教",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 42,
+  "n": 141,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "间",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 43,
+  "n": 142,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "管",
+    "理",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 63,
+  "n": 125,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "迅",
+    "全",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 0,
+  "n": 135,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "还",
+    "要",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 4,
+  "n": 308,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "边",
+    "一",
+    false
+   ],
+   [
+    240,
+    "虽",
+    "然",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 8,
+  "n": 126,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "人",
+    "大",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 14,
+  "n": 147,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "样",
+    "一",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 27,
+  "n": 156,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "是",
+    "藤",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 30,
+  "n": 181,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "战",
+    "胜",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 38,
+  "n": 121,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "了",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 39,
+  "n": 147,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "我",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 40,
+  "n": 201,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "偷",
+    "懒",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_背影",
+  "title": "背影",
+  "li": 3,
+  "n": 179,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "往",
+    "过",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_背影",
+  "title": "背影",
+  "li": 4,
+  "n": 223,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "的",
+    "紫",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_背影",
+  "title": "背影",
+  "li": 5,
+  "n": 458,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "他",
+    "去",
+    false
+   ],
+   [
+    240,
+    "快",
+    "地",
+    false
+   ],
+   [
+    360,
+    "的",
+    "泥",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_背影",
+  "title": "背影",
+  "li": 6,
+  "n": 243,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "忘",
+    "却",
+    false
+   ],
+   [
+    240,
+    "他",
+    "相",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 0,
+  "n": 208,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "叫",
+    "平",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 1,
+  "n": 171,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "而",
+    "吵",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 2,
+  "n": 184,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "牛",
+    "都",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 4,
+  "n": 214,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "叨",
+    "起",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 6,
+  "n": 302,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "然",
+    "间",
+    false
+   ],
+   [
+    240,
+    "是",
+    "不",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 9,
+  "n": 198,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "几",
+    "尺",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 10,
+  "n": 134,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "想",
+    "便",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 17,
+  "n": 219,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "了",
+    "明",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 18,
+  "n": 162,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "“",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 19,
+  "n": 151,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "才",
+    "又",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 20,
+  "n": 275,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "多",
+    "工",
+    false
+   ],
+   [
+    240,
+    "船",
+    "尾",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 22,
+  "n": 123,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "采",
+    "起",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 25,
+  "n": 141,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "于",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 26,
+  "n": 186,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "很",
+    "细",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 0,
+  "n": 184,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "在",
+    "田",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 1,
+  "n": 134,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "草",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 2,
+  "n": 154,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "来",
+    "等",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 4,
+  "n": 162,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "的",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 6,
+  "n": 168,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "但",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 7,
+  "n": 153,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "谷",
+    "雨",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 8,
+  "n": 214,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "重",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 10,
+  "n": 209,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "也",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_中国人失掉自信力了吗",
+  "title": "中国人失掉自信力了吗",
+  "li": 3,
+  "n": 143,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "不",
+    "出",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 3,
+  "n": 127,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "没",
+    "有",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 12,
+  "n": 234,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "器",
+    "也",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 14,
+  "n": 165,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "他",
+    "套",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 44,
+  "n": 189,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "的",
+    "关",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 54,
+  "n": 191,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "一",
+    "顶",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 89,
+  "n": 124,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "扫",
+    "而",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 95,
+  "n": 203,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "便",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 98,
+  "n": 164,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "苦",
+    "麻",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 5,
+  "n": 145,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "吃",
+    "得",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 9,
+  "n": 135,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "我",
+    "们",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 18,
+  "n": 144,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "并",
+    "且",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 20,
+  "n": 127,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "牡",
+    "蛎",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 31,
+  "n": 163,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "员",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 32,
+  "n": 156,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "那",
+    "么",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 37,
+  "n": 133,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "一",
+    "个",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_纪念白求恩",
+  "title": "纪念白求恩",
+  "li": 0,
+  "n": 410,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "么",
+    "精",
+    false
+   ],
+   [
+    240,
+    "求",
+    "恩",
+    false
+   ],
+   [
+    360,
+    "，",
+    "解",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_纪念白求恩",
+  "title": "纪念白求恩",
+  "li": 1,
+  "n": 303,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "不",
+    "起",
+    false
+   ],
+   [
+    240,
+    "受",
+    "过",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_纪念白求恩",
+  "title": "纪念白求恩",
+  "li": 3,
+  "n": 183,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "一",
+    "个",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 4,
+  "n": 143,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "里",
+    "跟",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 5,
+  "n": 195,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "一",
+    "些",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 6,
+  "n": 346,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "听",
+    "见",
+    false
+   ],
+   [
+    240,
+    "阶",
+    "级",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 7,
+  "n": 371,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "在",
+    "这",
+    false
+   ],
+   [
+    240,
+    "。",
+    "从",
+    true
+   ],
+   [
+    360,
+    "，",
+    "使",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 8,
+  "n": 168,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "和",
+    "成",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 9,
+  "n": 151,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "后",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 11,
+  "n": 283,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "族",
+    "解",
+    false
+   ],
+   [
+    240,
+    "居",
+    "亦",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 15,
+  "n": 172,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "们",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_7",
+  "title": "琵琶行",
+  "li": 0,
+  "n": 167,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "二",
+    "年",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "二",
+    "next": "年",
+    "suggest": 122,
+    "suggest_ctx": "间。予出官二年，恬然自安，感斯人",
+    "alt_back": 116,
+    "alt_ctx": "，转徙于江湖间。予出官二年，恬然"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_11",
+  "title": "劝学(节选)",
+  "li": 3,
+  "n": 149,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "泉",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "泉",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "埃土，下饮黄泉，用心一也。蟹六跪",
+    "alt_back": 116,
+    "alt_ctx": "之强，上食埃土，下饮黄泉，用心一"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_12",
+  "title": "师说",
+  "li": 0,
+  "n": 131,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "道",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_12",
+  "title": "师说",
+  "li": 1,
+  "n": 288,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "子",
+    "之",
+    false
+   ],
+   [
+    240,
+    "官",
+    "盛",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "子",
+    "next": "之",
+    "suggest": 123,
+    "suggest_ctx": "矣。彼童子之师，授之书而习其句读",
+    "alt_back": 117,
+    "alt_ctx": "则耻师焉，惑矣。彼童子之师，授之"
+   },
+   {
+    "old": 240,
+    "prev": "官",
+    "next": "盛",
+    "suggest": 245,
+    "suggest_ctx": "羞，官盛则近谀。”呜呼！师道之不",
+    "alt_back": 239,
+    "alt_ctx": "也，位卑则足羞，官盛则近谀。”呜"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_13",
+  "title": "赤壁赋",
+  "li": 0,
+  "n": 124,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "化",
+    "而",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "化",
+    "next": "而",
+    "suggest": 124,
+    "suggest_ctx": "立，羽化而登仙。",
+    "alt_back": 118,
+    "alt_ctx": "飘乎如遗世独立，羽化而登仙。"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_13",
+  "title": "赤壁赋",
+  "li": 2,
+  "n": 219,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "雄",
+    "也",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "雄",
+    "next": "也",
+    "suggest": 122,
+    "suggest_ctx": "，固一世之雄也，而今安在哉？况吾",
+    "alt_back": 115,
+    "alt_ctx": "临江，横槊赋诗，固一世之雄也，而"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_13",
+  "title": "赤壁赋",
+  "li": 3,
+  "n": 166,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "明",
+    "月",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "明",
+    "next": "月",
+    "suggest": 122,
+    "suggest_ctx": "，与山间之明月，耳得之而为声，目",
+    "alt_back": 115,
+    "alt_ctx": "。惟江上之清风，与山间之明月，耳"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_14",
+  "title": "登泰山记",
+  "li": 1,
+  "n": 238,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "岭",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "岭",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "道少半，越中岭，复循西谷，遂至其",
+    "alt_back": 117,
+    "alt_ctx": "循以入，道少半，越中岭，复循西谷"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "li": 19,
+  "n": 235,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "妻",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "妻",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "云：‘刑于寡妻，至于兄弟，以御于",
+    "alt_back": 115,
+    "alt_ctx": "于掌。《诗》云：‘刑于寡妻，至于"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "li": 32,
+  "n": 143,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "之",
+    "欲",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "之",
+    "next": "欲",
+    "suggest": 126,
+    "suggest_ctx": "下之欲疾其君者，皆欲赴诉于王。其",
+    "alt_back": 117,
+    "alt_ctx": "皆欲出于王之涂，天下之欲疾其君者"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "li": 34,
+  "n": 308,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "善",
+    "，",
+    false
+   ],
+   [
+    240,
+    "之",
+    "田",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "善",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "；然后驱而之善，故民之从之也轻。",
+    "alt_back": 114,
+    "alt_ctx": "，凶年免于死亡；然后驱而之善，故"
+   },
+   {
+    "old": 240,
+    "prev": "之",
+    "next": "田",
+    "suggest": 242,
+    "suggest_ctx": "肉矣；百亩之田，勿夺其时，八口之",
+    "alt_back": 237,
+    "alt_ctx": "十者可以食肉矣；百亩之田，勿夺其"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_21",
+  "title": "庖丁解牛",
+  "li": 2,
+  "n": 259,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "也",
+    "。",
+    false
+   ],
+   [
+    240,
+    "，",
+    "为",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "也",
+    "next": "。",
+    "suggest": 121,
+    "suggest_ctx": "庖月更刀，折也。今臣之刀十九年矣",
+    "alt_back": 118,
+    "alt_ctx": "也；族庖月更刀，折也。今臣之刀十"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_22",
+  "title": "烛之武退秦师",
+  "li": 2,
+  "n": 189,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "所",
+    "知",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "所",
+    "next": "知",
+    "suggest": 123,
+    "suggest_ctx": "焉，君之所知也。夫晋，何厌之有？",
+    "alt_back": 117,
+    "alt_ctx": "朝济而夕设版焉，君之所知也。夫晋"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 0,
+  "n": 225,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "公",
+    "军",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "公",
+    "next": "军",
+    "suggest": 122,
+    "suggest_ctx": "，为击破沛公军！”当是时，项羽兵",
+    "alt_back": 115,
+    "alt_ctx": "：“旦日飨士卒，为击破沛公军！”"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 1,
+  "n": 509,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "”",
+    "张",
+    false
+   ],
+   [
+    240,
+    "张",
+    "良",
+    false
+   ],
+   [
+    360,
+    "府",
+    "库",
+    false
+   ],
+   [
+    480,
+    "敢",
+    "入",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "”",
+    "next": "张",
+    "suggest": 124,
+    "suggest_ctx": "奈何？”张良曰：“谁为大王为此计",
+    "alt_back": 119,
+    "alt_ctx": "曰：“为之奈何？”张良曰：“谁为"
+   },
+   {
+    "old": 240,
+    "prev": "张",
+    "next": "良",
+    "suggest": 243,
+    "suggest_ctx": "有故？”张良曰：“秦时与臣游，项",
+    "alt_back": 238,
+    "alt_ctx": "君安与项伯有故？”张良曰：“秦时"
+   },
+   {
+    "old": 360,
+    "prev": "府",
+    "next": "库",
+    "suggest": 362,
+    "suggest_ctx": "籍吏民，封府库，而待将军。所以遣",
+    "alt_back": 358,
+    "alt_ctx": "有所近，籍吏民，封府库，而待将军"
+   },
+   {
+    "old": 480,
+    "prev": "敢",
+    "next": "入",
+    "suggest": 483,
+    "suggest_ctx": "中，公岂敢入乎？今人有大功而击之",
+    "alt_back": 477,
+    "alt_ctx": "沛公不先破关中，公岂敢入乎？今人"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 2,
+  "n": 303,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "项",
+    "伯",
+    false
+   ],
+   [
+    240,
+    "寿",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "项",
+    "next": "伯",
+    "suggest": 125,
+    "suggest_ctx": "王、项伯东向坐，亚父南向坐，——",
+    "alt_back": 119,
+    "alt_ctx": "沛公与饮。项王、项伯东向坐，亚父"
+   },
+   {
+    "old": 240,
+    "prev": "寿",
+    "next": "。",
+    "suggest": 241,
+    "suggest_ctx": "。”庄则入为寿。寿毕，曰：“君王",
+    "alt_back": 234,
+    "alt_ctx": "若属皆且为所虏。”庄则入为寿。寿"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 3,
+  "n": 434,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "，",
+    "目",
+    true
+   ],
+   [
+    240,
+    "樊",
+    "哙",
+    false
+   ],
+   [
+    360,
+    "功",
+    "高",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 240,
+    "prev": "樊",
+    "next": "哙",
+    "suggest": 243,
+    "suggest_ctx": "饮乎？”樊哙曰：“臣死且不避，卮",
+    "alt_back": 238,
+    "alt_ctx": "壮士！能复饮乎？”樊哙曰：“臣死"
+   },
+   {
+    "old": 360,
+    "prev": "功",
+    "next": "高",
+    "suggest": 364,
+    "suggest_ctx": "劳苦而功高如此，未有封侯之赏，而",
+    "alt_back": 356,
+    "alt_ctx": "盗出入与非常也。劳苦而功高如此，"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 4,
+  "n": 248,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "父",
+    "。",
+    false
+   ],
+   [
+    240,
+    "至",
+    "军",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "父",
+    "next": "。",
+    "suggest": 121,
+    "suggest_ctx": "一双，欲与亚父。会其怒，不敢献。",
+    "alt_back": 116,
+    "alt_ctx": "项王，玉斗一双，欲与亚父。会其怒"
+   },
+   {
+    "old": 240,
+    "prev": "至",
+    "next": "军",
+    "suggest": 243,
+    "suggest_ctx": "耳。度我至军中，公乃入。”",
+    "alt_back": 237,
+    "alt_ctx": "，不过二十里耳。度我至军中，公乃"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 5,
+  "n": 157,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "剑",
+    "撞",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "剑",
+    "next": "撞",
+    "suggest": 125,
+    "suggest_ctx": "，拔剑撞而破之，曰：“唉！竖子不",
+    "alt_back": 118,
+    "alt_ctx": "受玉斗，置之地，拔剑撞而破之，曰"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_24",
+  "title": "窦娥冤(节选)",
+  "li": 2,
+  "n": 122,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "涟",
+    "涟",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "涟",
+    "next": "涟",
+    "suggest": 122,
+    "suggest_ctx": "只落得两泪涟涟。",
+    "alt_back": 114,
+    "alt_ctx": "贤愚枉做天！哎，只落得两泪涟涟。"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_24",
+  "title": "窦娥冤(节选)",
+  "li": 6,
+  "n": 440,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "被",
+    "我",
+    false
+   ],
+   [
+    240,
+    "是",
+    "俺",
+    false
+   ],
+   [
+    360,
+    "婆",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "被",
+    "next": "我",
+    "suggest": 125,
+    "suggest_ctx": "街里被我婆婆见。（刽子云）你的性",
+    "alt_back": 108,
+    "alt_ctx": "去，是甚么主意？（正旦唱）怕则怕"
+   },
+   {
+    "old": 240,
+    "prev": "是",
+    "next": "俺",
+    "suggest": 246,
+    "suggest_ctx": "既是俺婆婆来了，叫他来，待我嘱咐",
+    "alt_back": 233,
+    "alt_ctx": "子云）婆子靠后！（正旦云）既是俺"
+   },
+   {
+    "old": 360,
+    "prev": "婆",
+    "next": "，",
+    "suggest": 361,
+    "suggest_ctx": "。我怕连累婆婆，屈招了药死公公，",
+    "alt_back": 354,
+    "alt_ctx": "把他老子药死了。我怕连累婆婆，屈"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_24",
+  "title": "窦娥冤(节选)",
+  "li": 8,
+  "n": 319,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "时",
+    "没",
+    false
+   ],
+   [
+    240,
+    "上",
+    "：",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "时",
+    "next": "没",
+    "suggest": 123,
+    "suggest_ctx": "窦娥的没时没运，不明不暗，负屈衔",
+    "alt_back": 110,
+    "alt_ctx": "恼恼，怨气冲天。这都是我做窦娥的"
+   },
+   {
+    "old": 240,
+    "prev": "上",
+    "next": "：",
+    "suggest": 241,
+    "suggest_ctx": "练，挂在旗枪上：若是我窦娥委实冤",
+    "alt_back": 235,
+    "alt_ctx": "；又要丈二白练，挂在旗枪上：若是"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_24",
+  "title": "窦娥冤(节选)",
+  "li": 16,
+  "n": 162,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "看",
+    "后",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "看",
+    "next": "后",
+    "suggest": 125,
+    "suggest_ctx": "？且看后来如何。左右，也不必等待",
+    "alt_back": 118,
+    "alt_ctx": "说话，准也不准？且看后来如何。左"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_25",
+  "title": "谏逐客书",
+  "li": 0,
+  "n": 287,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "里",
+    "，",
+    false
+   ],
+   [
+    240,
+    "功",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "里",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "之师，举地千里，至今治强。惠王用",
+    "alt_back": 116,
+    "alt_ctx": "，获楚、魏之师，举地千里，至今治"
+   },
+   {
+    "old": 240,
+    "prev": "功",
+    "next": "。",
+    "suggest": 241,
+    "suggest_ctx": "者，皆以客之功。由此观之，客何负",
+    "alt_back": 235,
+    "alt_ctx": "帝业。此四君者，皆以客之功。由此"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_25",
+  "title": "谏逐客书",
+  "li": 1,
+  "n": 371,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "锡",
+    "不",
+    false
+   ],
+   [
+    240,
+    "昭",
+    "》",
+    false
+   ],
+   [
+    360,
+    "以",
+    "跨",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "锡",
+    "next": "不",
+    "suggest": 124,
+    "suggest_ctx": "江南金锡不为用，西蜀丹青不为采。",
+    "alt_back": 116,
+    "alt_ctx": "良駃騠不实外厩，江南金锡不为用，"
+   },
+   {
+    "old": 240,
+    "prev": "昭",
+    "next": "》",
+    "suggest": 252,
+    "suggest_ctx": "《武》《象》者，异国之乐也。今弃",
+    "alt_back": 228,
+    "alt_ctx": "者，真秦之声也；《郑》《卫》《桑"
+   },
+   {
+    "old": 360,
+    "prev": "以",
+    "next": "跨",
+    "suggest": 364,
+    "suggest_ctx": "此非所以跨海内、制诸侯之术也。",
+    "alt_back": 356,
+    "alt_ctx": "者，在乎人民也。此非所以跨海内、"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_25",
+  "title": "谏逐客书",
+  "li": 2,
+  "n": 146,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "而",
+    "不",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "而",
+    "next": "不",
+    "suggest": 125,
+    "suggest_ctx": "士退而不敢西向，裹足不入秦，此所",
+    "alt_back": 113,
+    "alt_ctx": "却宾客以业诸侯，使天下之士退而不"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_26",
+  "title": "与妻书",
+  "li": 1,
+  "n": 181,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "所",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_26",
+  "title": "与妻书",
+  "li": 3,
+  "n": 232,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "之",
+    "逃",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "之",
+    "next": "逃",
+    "suggest": 126,
+    "suggest_ctx": "吾之逃家复归也，汝泣告我：“望今",
+    "alt_back": 118,
+    "alt_ctx": "又回忆六七年前，吾之逃家复归也，"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_26",
+  "title": "与妻书",
+  "li": 4,
+  "n": 324,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "成",
+    "穿",
+    false
+   ],
+   [
+    240,
+    "其",
+    "善",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "成",
+    "next": "穿",
+    "suggest": 126,
+    "suggest_ctx": "眼成穿而骨化石，试问古来几曾见破",
+    "alt_back": 114,
+    "alt_ctx": "，而离散不相见，徒使两地眼成穿而"
+   },
+   {
+    "old": 240,
+    "prev": "其",
+    "next": "善",
+    "suggest": 244,
+    "suggest_ctx": "人，汝其善抚之，使之肖我。汝腹中",
+    "alt_back": 238,
+    "alt_ctx": "五岁，转眼成人，汝其善抚之，使之"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_26",
+  "title": "与妻书",
+  "li": 6,
+  "n": 182,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "情",
+    "长",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "情",
+    "next": "长",
+    "suggest": 122,
+    "suggest_ctx": "嗟夫！巾短情长，所未尽者，尚有万",
+    "alt_back": 117,
+    "alt_ctx": "独善其身。嗟夫！巾短情长，所未尽"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 1,
+  "n": 187,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "石",
+    "发",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "石",
+    "next": "发",
+    "suggest": 123,
+    "suggest_ctx": "草处，探石发穴，靡计不施，迄无济",
+    "alt_back": 118,
+    "alt_ctx": "，于败堵丛草处，探石发穴，靡计不"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 2,
+  "n": 202,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "顷",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "顷",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "拜如前人。食顷，帘动，片纸抛落。",
+    "alt_back": 118,
+    "alt_ctx": "上，焚拜如前人。食顷，帘动，片纸"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 3,
+  "n": 228,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "。",
+    "蹑",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 5,
+  "n": 313,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "儿",
+    "。",
+    false
+   ],
+   [
+    240,
+    "小",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "儿",
+    "next": "。",
+    "suggest": 121,
+    "suggest_ctx": "，亦不敢复究儿。自昏达曙，目不交",
+    "alt_back": 114,
+    "alt_ctx": "顾之则气断声吞，亦不敢复究儿。自"
+   },
+   {
+    "old": 240,
+    "prev": "小",
+    "next": "，",
+    "suggest": 241,
+    "suggest_ctx": "前物。成以其小，劣之。惟彷徨瞻顾",
+    "alt_back": 236,
+    "alt_ctx": "赤色，顿非前物。成以其小，劣之。"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 6,
+  "n": 315,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "纳",
+    "斗",
+    false
+   ],
+   [
+    240,
+    "立",
+    "愕",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "纳",
+    "next": "斗",
+    "suggest": 123,
+    "suggest_ctx": "笑，因合纳斗盆。小虫伏不动，蠢若",
+    "alt_back": 117,
+    "alt_ctx": "，不如拼博一笑，因合纳斗盆。小虫"
+   },
+   {
+    "old": 240,
+    "prev": "立",
+    "next": "愕",
+    "suggest": 243,
+    "suggest_ctx": "啄。成骇立愕呼，幸啄不中，虫跃去",
+    "alt_back": 237,
+    "alt_ctx": "瞥来，径进以啄。成骇立愕呼，幸啄"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 7,
+  "n": 235,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "奇",
+    "之",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "奇",
+    "next": "之",
+    "suggest": 122,
+    "suggest_ctx": "节而舞。益奇之。上大嘉悦，诏赐抚",
+    "alt_back": 118,
+    "alt_ctx": "声，则应节而舞。益奇之。上大嘉悦"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 8,
+  "n": 143,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "并",
+    "受",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "并",
+    "next": "受",
+    "suggest": 126,
+    "suggest_ctx": "，并受促织恩荫。闻之：一人飞升，",
+    "alt_back": 119,
+    "alt_ctx": "遂使抚臣、令尹，并受促织恩荫。闻"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_28",
+  "title": "谏太宗十思疏",
+  "li": 0,
+  "n": 152,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "以",
+    "俭",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "以",
+    "next": "俭",
+    "suggest": 122,
+    "suggest_ctx": "思危，戒奢以俭，德不处其厚，情不",
+    "alt_back": 117,
+    "alt_ctx": "。不念居安思危，戒奢以俭，德不处"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_28",
+  "title": "谏太宗十思疏",
+  "li": 1,
+  "n": 164,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "终",
+    "苟",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "终",
+    "next": "苟",
+    "suggest": 127,
+    "suggest_ctx": "终苟免而不怀仁，貌恭而不心服。怨",
+    "alt_back": 119,
+    "alt_ctx": "刑，振之以威怒，终苟免而不怀仁，"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_28",
+  "title": "谏太宗十思疏",
+  "li": 2,
+  "n": 229,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "此",
+    "十",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "此",
+    "next": "十",
+    "suggest": 123,
+    "suggest_ctx": "滥刑。总此十思，弘兹九德，简能而",
+    "alt_back": 118,
+    "alt_ctx": "思无因怒而滥刑。总此十思，弘兹九"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_29",
+  "title": "答司马谏议书",
+  "li": 1,
+  "n": 145,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "难",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_29",
+  "title": "答司马谏议书",
+  "li": 2,
+  "n": 165,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "未",
+    "能",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "未",
+    "next": "能",
+    "suggest": 127,
+    "suggest_ctx": "未能助上大有为，以膏泽斯民，则某",
+    "alt_back": 119,
+    "alt_ctx": "实责我以在位久，未能助上大有为，"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_30",
+  "title": "阿房宫赋",
+  "li": 0,
+  "n": 169,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "霁",
+    "何",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "霁",
+    "next": "何",
+    "suggest": 123,
+    "suggest_ctx": "行空，不霁何虹？高低冥迷，不知西",
+    "alt_back": 118,
+    "alt_ctx": "何龙？复道行空，不霁何虹？高低冥"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_30",
+  "title": "阿房宫赋",
+  "li": 1,
+  "n": 192,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "十",
+    "六",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "十",
+    "next": "六",
+    "suggest": 123,
+    "suggest_ctx": "见者，三十六年。燕赵之收藏，韩魏",
+    "alt_back": 118,
+    "alt_ctx": "幸焉。有不见者，三十六年。燕赵之"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_30",
+  "title": "阿房宫赋",
+  "li": 2,
+  "n": 160,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "使",
+    "天",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "使",
+    "next": "天",
+    "suggest": 125,
+    "suggest_ctx": "语。使天下之人，不敢言而敢怒。独",
+    "alt_back": 119,
+    "alt_ctx": "多于市人之言语。使天下之人，不敢"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_31",
+  "title": "六国论",
+  "li": 1,
+  "n": 223,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "明",
+    "日",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "明",
+    "next": "日",
+    "suggest": 125,
+    "suggest_ctx": "城，明日割十城，然后得一夕安寝。",
+    "alt_back": 119,
+    "alt_ctx": "芥。今日割五城，明日割十城，然后"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_31",
+  "title": "六国论",
+  "li": 2,
+  "n": 210,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "邯",
+    "郸",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "邯",
+    "next": "郸",
+    "suggest": 124,
+    "suggest_ctx": "谗诛，邯郸为郡，惜其用武而不终也",
+    "alt_back": 119,
+    "alt_ctx": "之。洎牧以谗诛，邯郸为郡，惜其用"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_37",
+  "title": "大学之道",
+  "li": 1,
+  "n": 145,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "国",
+    "治",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "国",
+    "next": "治",
+    "suggest": 127,
+    "suggest_ctx": "国治而后天下平。自天子以至于庶人",
+    "alt_back": 119,
+    "alt_ctx": "，家齐而后国治，国治而后天下平。"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_38",
+  "title": "人皆有不忍人之心",
+  "li": 0,
+  "n": 301,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "也",
+    "。",
+    false
+   ],
+   [
+    240,
+    "君",
+    "不",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "也",
+    "next": "。",
+    "suggest": 121,
+    "suggest_ctx": "非恶其声而然也。由是观之，无恻隐",
+    "alt_back": 113,
+    "alt_ctx": "誉于乡党朋友也，非恶其声而然也。"
+   },
+   {
+    "old": 240,
+    "prev": "君",
+    "next": "不",
+    "suggest": 244,
+    "suggest_ctx": "；谓其君不能者，贼其君者也。凡有",
+    "alt_back": 237,
+    "alt_ctx": "能者，自贼者也；谓其君不能者，贼"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_39",
+  "title": "老子四章",
+  "li": 3,
+  "n": 159,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "不",
+    "欲",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "不",
+    "next": "欲",
+    "suggest": 122,
+    "suggest_ctx": "是以圣人欲不欲，不贵难得之货，学",
+    "alt_back": 114,
+    "alt_ctx": "如始，则无败事。是以圣人欲不欲，"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_40",
+  "title": "五石之瓠",
+  "li": 0,
+  "n": 256,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "之",
+    "曰",
+    false
+   ],
+   [
+    240,
+    "落",
+    "无",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "之",
+    "next": "曰",
+    "suggest": 122,
+    "suggest_ctx": "。聚族而谋之曰：‘我世世为洴澼絖",
+    "alt_back": 115,
+    "alt_ctx": "，请买其方百金。聚族而谋之曰：‘"
+   },
+   {
+    "old": 240,
+    "prev": "落",
+    "next": "无",
+    "suggest": 244,
+    "suggest_ctx": "忧其瓠落无所容？则夫子犹有蓬之心",
+    "alt_back": 235,
+    "alt_ctx": "大樽而浮乎江湖，而忧其瓠落无所容"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_41",
+  "title": "兼爱",
+  "li": 1,
+  "n": 317,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "下",
+    "之",
+    false
+   ],
+   [
+    240,
+    "不",
+    "相",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "下",
+    "next": "之",
+    "suggest": 126,
+    "suggest_ctx": "天下之所谓乱也。父自爱也，不爱子",
+    "alt_back": 116,
+    "alt_ctx": "弟，君之不慈臣，此亦天下之所谓乱"
+   },
+   {
+    "old": 240,
+    "prev": "不",
+    "next": "相",
+    "suggest": 243,
+    "suggest_ctx": "也？皆起不相爱。虽至大夫之相乱家",
+    "alt_back": 237,
+    "alt_ctx": "利其身。此何也？皆起不相爱。虽至"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_41",
+  "title": "兼爱",
+  "li": 2,
+  "n": 208,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "侯",
+    "之",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "侯",
+    "next": "之",
+    "suggest": 127,
+    "suggest_ctx": "侯之相攻国者乎？视人家若其家，谁",
+    "alt_back": 118,
+    "alt_ctx": "有大夫之相乱家、诸侯之相攻国者乎"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 2,
+  "n": 339,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "谗",
+    true
+   ],
+   [
+    240,
+    "，",
+    "其",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 3,
+  "n": 216,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "怀",
+    "王",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "怀",
+    "next": "王",
+    "suggest": 122,
+    "suggest_ctx": "怒去，归告怀王。怀王怒，大兴师伐",
+    "alt_back": 117,
+    "alt_ctx": "里。”楚使怒去，归告怀王。怀王怒"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 4,
+  "n": 140,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "曰",
+    "：",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "曰",
+    "next": "：",
+    "suggest": 121,
+    "suggest_ctx": "顾反，谏怀王曰：“何不杀张仪？”",
+    "alt_back": 116,
+    "alt_ctx": "，使于齐，顾反，谏怀王曰：“何不"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 7,
+  "n": 250,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "君",
+    "无",
+    false
+   ],
+   [
+    240,
+    "下",
+    "笑",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "君",
+    "next": "无",
+    "suggest": 123,
+    "suggest_ctx": "悟也。人君无愚、智、贤、不肖，莫",
+    "alt_back": 118,
+    "alt_ctx": "怀王之终不悟也。人君无愚、智、贤"
+   },
+   {
+    "old": 240,
+    "prev": "下",
+    "next": "笑",
+    "suggest": 242,
+    "suggest_ctx": "于秦，为天下笑，此不知人之祸也。",
+    "alt_back": 237,
+    "alt_ctx": "郡，身客死于秦，为天下笑，此不知"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 9,
+  "n": 242,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "何",
+    true
+   ],
+   [
+    240,
+    "以",
+    "死",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 240,
+    "prev": "以",
+    "next": "死",
+    "suggest": 242,
+    "suggest_ctx": "遂自投汨罗以死。",
+    "alt_back": 234,
+    "alt_ctx": "。……于是怀石，遂自投汨罗以死。"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 0,
+  "n": 192,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "武",
+    "以",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "武",
+    "next": "以",
+    "suggest": 136,
+    "suggest_ctx": "匈奴使留在汉者，因厚赂单于，答其",
+    "alt_back": 117,
+    "alt_ctx": "等。武帝嘉其义，乃遣武以中郎将使"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 1,
+  "n": 143,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "母",
+    "与",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "母",
+    "next": "与",
+    "suggest": 125,
+    "suggest_ctx": "，吾母与弟在汉，幸蒙其赏赐。”张",
+    "alt_back": 118,
+    "alt_ctx": "为汉伏弩射杀之，吾母与弟在汉，幸"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 2,
+  "n": 159,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "。",
+    "单",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 4,
+  "n": 300,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "负",
+    "汉",
+    false
+   ],
+   [
+    240,
+    "夷",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "负",
+    "next": "汉",
+    "suggest": 125,
+    "suggest_ctx": "律前负汉归匈奴，幸蒙大恩，赐号称",
+    "alt_back": 117,
+    "alt_ctx": "。律曰：“苏君，律前负汉归匈奴，"
+   },
+   {
+    "old": 240,
+    "prev": "夷",
+    "next": "，",
+    "suggest": 241,
+    "suggest_ctx": "，为降虏于蛮夷，何以汝为见！且单",
+    "alt_back": 234,
+    "alt_ctx": "恩义，畔主背亲，为降虏于蛮夷，何"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 5,
+  "n": 208,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "卧",
+    "起",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "卧",
+    "next": "起",
+    "suggest": 124,
+    "suggest_ctx": "牧羊，卧起操持，节旄尽落。积五六",
+    "alt_back": 119,
+    "alt_ctx": "之。杖汉节牧羊，卧起操持，节旄尽"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 6,
+  "n": 418,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "，",
+    "劾",
+    true
+   ],
+   [
+    240,
+    "人",
+    "生",
+    false
+   ],
+   [
+    360,
+    "侯",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 240,
+    "prev": "人",
+    "next": "生",
+    "suggest": 245,
+    "suggest_ctx": "知。人生如朝露，何久自苦如此！陵",
+    "alt_back": 239,
+    "alt_ctx": "年，存亡不可知。人生如朝露，何久"
+   },
+   {
+    "old": 360,
+    "prev": "侯",
+    "next": "，",
+    "suggest": 361,
+    "suggest_ctx": "位列将，爵通侯，兄弟亲近，常愿肝",
+    "alt_back": 357,
+    "alt_ctx": "所成就，位列将，爵通侯，兄弟亲近"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 8,
+  "n": 125,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    ".",
+    ".",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "li": 1,
+  "n": 383,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "忠",
+    "信",
+    false
+   ],
+   [
+    240,
+    "伦",
+    "制",
+    false
+   ],
+   [
+    360,
+    "入",
+    "朝",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "忠",
+    "next": "信",
+    "suggest": 122,
+    "suggest_ctx": "，皆明智而忠信，宽厚而爱人，尊贤",
+    "alt_back": 115,
+    "alt_ctx": "信陵。此四君者，皆明智而忠信，宽"
+   },
+   {
+    "old": 240,
+    "prev": "伦",
+    "next": "制",
+    "suggest": 244,
+    "suggest_ctx": "赵奢之伦制其兵。尝以十倍之地，百",
+    "alt_back": 236,
+    "alt_ctx": "廖、田忌、廉颇、赵奢之伦制其兵。"
+   },
+   {
+    "old": 360,
+    "prev": "入",
+    "next": "朝",
+    "suggest": 362,
+    "suggest_ctx": "请服，弱国入朝。延及孝文王、庄襄",
+    "alt_back": 357,
+    "alt_ctx": "山河。强国请服，弱国入朝。延及孝"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "li": 2,
+  "n": 259,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "。",
+    "于",
+    true
+   ],
+   [
+    240,
+    "关",
+    "中",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 240,
+    "prev": "关",
+    "next": "中",
+    "suggest": 244,
+    "suggest_ctx": "自以为关中之固，金城千里，子孙帝",
+    "alt_back": 236,
+    "alt_ctx": "已定，始皇之心，自以为关中之固，"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "li": 3,
+  "n": 127,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "并",
+    "起",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "并",
+    "next": "起",
+    "suggest": 127,
+    "suggest_ctx": "并起而亡秦族矣。",
+    "alt_back": 114,
+    "alt_ctx": "应，赢粮而景从。山东豪俊遂并起而"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "li": 4,
+  "n": 220,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "东",
+    "之",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "东",
+    "next": "之",
+    "suggest": 130,
+    "suggest_ctx": "与陈涉度长絜大，比权量力，则不可",
+    "alt_back": 116,
+    "alt_ctx": "功业相反，何也？试使山东之国与陈"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_49",
+  "title": "五代史伶官传序",
+  "li": 2,
+  "n": 166,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "成",
+    "败",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "成",
+    "next": "败",
+    "suggest": 124,
+    "suggest_ctx": "抑本其成败之迹，而皆自于人欤？《",
+    "alt_back": 116,
+    "alt_ctx": "之难而失之易欤？抑本其成败之迹，"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_56",
+  "title": "孔雀东南飞",
+  "li": 2,
+  "n": 122,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "归",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "归",
+    "next": "。",
+    "suggest": 121,
+    "suggest_ctx": "姥，及时相遣归。”",
+    "alt_back": 115,
+    "alt_ctx": "施。便可白公姥，及时相遣归。”"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_56",
+  "title": "孔雀东南飞",
+  "li": 8,
+  "n": 158,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "中",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "中",
+    "next": "。",
+    "suggest": 121,
+    "suggest_ctx": "异，种种在其中。人贱物亦鄙，不足",
+    "alt_back": 115,
+    "alt_ctx": "绳，物物各自异，种种在其中。人贱"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_56",
+  "title": "孔雀东南飞",
+  "li": 10,
+  "n": 136,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "莫",
+    "相",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "莫",
+    "next": "相",
+    "suggest": 123,
+    "suggest_ctx": "九，嬉戏莫相忘。”出门登车去，涕",
+    "alt_back": 117,
+    "alt_ctx": "将。初七及下九，嬉戏莫相忘。”出"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_56",
+  "title": "孔雀东南飞",
+  "li": 21,
+  "n": 226,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "合",
+    "正",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "合",
+    "next": "正",
+    "suggest": 124,
+    "suggest_ctx": "内，六合正相应。良吉三十日，今已",
+    "alt_back": 118,
+    "alt_ctx": "书，便利此月内，六合正相应。良吉"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_61",
+  "title": "陈情表",
+  "li": 0,
+  "n": 138,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "婴",
+    "疾",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "婴",
+    "next": "疾",
+    "suggest": 123,
+    "suggest_ctx": "。而刘夙婴疾病，常在床蓐，臣侍汤",
+    "alt_back": 116,
+    "alt_ctx": "孑立，形影相吊。而刘夙婴疾病，常"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_61",
+  "title": "陈情表",
+  "li": 1,
+  "n": 157,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "星",
+    "火",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "星",
+    "next": "火",
+    "suggest": 122,
+    "suggest_ctx": "临门，急于星火。臣欲奉诏奔驰，则",
+    "alt_back": 117,
+    "alt_ctx": "上道；州司临门，急于星火。臣欲奉"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_61",
+  "title": "陈情表",
+  "li": 2,
+  "n": 149,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "母",
+    "无",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "母",
+    "next": "无",
+    "suggest": 123,
+    "suggest_ctx": "今日，祖母无臣，无以终余年。母、",
+    "alt_back": 118,
+    "alt_ctx": "母，无以至今日，祖母无臣，无以终"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_61",
+  "title": "陈情表",
+  "li": 3,
+  "n": 127,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "情",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "情",
+    "next": "，",
+    "suggest": 121,
+    "suggest_ctx": "胜犬马怖惧之情，谨拜表以闻。",
+    "alt_back": 111,
+    "alt_ctx": "陨首，死当结草。臣不胜犬马怖惧之"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_62",
+  "title": "项脊轩志",
+  "li": 0,
+  "n": 181,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "书",
+    "满",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "书",
+    "next": "满",
+    "suggest": 123,
+    "suggest_ctx": "增胜。借书满架，偃仰啸歌，冥然兀",
+    "alt_back": 118,
+    "alt_ctx": "栏楯，亦遂增胜。借书满架，偃仰啸"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_62",
+  "title": "项脊轩志",
+  "li": 1,
+  "n": 315,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "谓",
+    "余",
+    false
+   ],
+   [
+    240,
+    "，",
+    "自",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "谓",
+    "next": "余",
+    "suggest": 123,
+    "suggest_ctx": "至。妪每谓余曰：“某所，而母立于",
+    "alt_back": 117,
+    "alt_ctx": "闺，先妣尝一至。妪每谓余曰：“某"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_63",
+  "title": "兰亭集序",
+  "li": 2,
+  "n": 142,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "终",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": true
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_64",
+  "title": "归去来兮辞",
+  "li": 0,
+  "n": 240,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "然",
+    "有",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "然",
+    "next": "有",
+    "suggest": 126,
+    "suggest_ctx": "眷然有归欤之情。何则？质性自然，",
+    "alt_back": 118,
+    "alt_ctx": "便求之。及少日，眷然有归欤之情。"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_64",
+  "title": "归去来兮辞",
+  "li": 2,
+  "n": 124,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "松",
+    "而",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "松",
+    "next": "而",
+    "suggest": 124,
+    "suggest_ctx": "，抚孤松而盘桓。",
+    "alt_back": 117,
+    "alt_ctx": "。景翳翳以将入，抚孤松而盘桓。"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_65",
+  "title": "种树郭橐驼传",
+  "li": 2,
+  "n": 250,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "非",
+    true
+   ],
+   [
+    240,
+    "若",
+    "也",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 240,
+    "prev": "若",
+    "next": "也",
+    "suggest": 242,
+    "suggest_ctx": "之；故不我若也。吾又何能为哉？”",
+    "alt_back": 236,
+    "alt_ctx": "忧之，其实仇之；故不我若也。吾又"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_65",
+  "title": "种树郭橐驼传",
+  "li": 3,
+  "n": 165,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "人",
+    "辍",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "人",
+    "next": "辍",
+    "suggest": 128,
+    "suggest_ctx": "辍飧饔以劳吏者，且不得暇，又何以",
+    "alt_back": 117,
+    "alt_ctx": "之，击木而召之。吾小人辍飧饔以劳"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_66",
+  "title": "石钟山记",
+  "li": 0,
+  "n": 156,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "之",
+    "矣",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 120,
+    "prev": "之",
+    "next": "矣",
+    "suggest": 122,
+    "suggest_ctx": "。自以为得之矣。然是说也，余尤疑",
+    "alt_back": 115,
+    "alt_ctx": "响腾，余韵徐歇。自以为得之矣。然"
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_66",
+  "title": "石钟山记",
+  "li": 1,
+  "n": 321,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "闻",
+    true
+   ],
+   [
+    240,
+    "空",
+    "中",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": true,
+  "fix": [
+   {
+    "old": 240,
+    "prev": "空",
+    "next": "中",
+    "suggest": 245,
+    "suggest_ctx": "人，空中而多窍，与风水相吞吐，有",
+    "alt_back": 239,
+    "alt_ctx": "中流，可坐百人，空中而多窍，与风"
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 1,
+  "n": 159,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "并",
+    "不",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 2,
+  "n": 270,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "高",
+    "的",
+    false
+   ],
+   [
+    240,
+    "还",
+    "要",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 3,
+  "n": 170,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "觉",
+    "得",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 6,
+  "n": 125,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "互",
+    "答",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 10,
+  "n": 190,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "北",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 11,
+  "n": 401,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "的",
+    "A",
+    false
+   ],
+   [
+    240,
+    "，",
+    "就",
+    true
+   ],
+   [
+    360,
+    "与",
+    "秋",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 2,
+  "n": 151,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "话",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 3,
+  "n": 218,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "茫",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 4,
+  "n": 204,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "来",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 5,
+  "n": 181,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "缝",
+    "里",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 6,
+  "n": 121,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "好",
+    "：",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_拿来主义",
+  "title": "拿来主义",
+  "li": 0,
+  "n": 469,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "几",
+    "张",
+    false
+   ],
+   [
+    240,
+    "没",
+    "有",
+    false
+   ],
+   [
+    360,
+    "世",
+    "界",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_拿来主义",
+  "title": "拿来主义",
+  "li": 4,
+  "n": 227,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "西",
+    "染",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_拿来主义",
+  "title": "拿来主义",
+  "li": 5,
+  "n": 237,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "和",
+    "烟",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 3,
+  "n": 231,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "他",
+    "自",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 4,
+  "n": 685,
+  "limit": 120,
+  "parts": 6,
+  "cuts": [
+   [
+    120,
+    "错",
+    "。",
+    false
+   ],
+   [
+    240,
+    "亲",
+    "爱",
+    false
+   ],
+   [
+    360,
+    "究",
+    "竟",
+    false
+   ],
+   [
+    480,
+    "走",
+    "。",
+    false
+   ],
+   [
+    600,
+    "良",
+    "心",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 6,
+  "n": 544,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "所",
+    "不",
+    false
+   ],
+   [
+    240,
+    "为",
+    "了",
+    false
+   ],
+   [
+    360,
+    "流",
+    "汗",
+    false
+   ],
+   [
+    480,
+    "的",
+    "事",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 7,
+  "n": 709,
+  "limit": 120,
+  "parts": 6,
+  "cuts": [
+   [
+    120,
+    " ",
+    "殿",
+    false
+   ],
+   [
+    240,
+    "吗",
+    "？",
+    false
+   ],
+   [
+    360,
+    "美",
+    "丽",
+    false
+   ],
+   [
+    480,
+    "性",
+    "；",
+    false
+   ],
+   [
+    600,
+    "我",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 8,
+  "n": 565,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "出",
+    "家",
+    false
+   ],
+   [
+    240,
+    "，",
+    "你",
+    true
+   ],
+   [
+    360,
+    "再",
+    "结",
+    false
+   ],
+   [
+    480,
+    "音",
+    "乐",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 10,
+  "n": 166,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "他",
+    "到",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 11,
+  "n": 234,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "恳",
+    "求",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在人民报创刊纪念会上的演说",
+  "title": "在《人民报》创刊纪念会上的演说",
+  "li": 1,
+  "n": 159,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "革",
+    "命",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在人民报创刊纪念会上的演说",
+  "title": "在《人民报》创刊纪念会上的演说",
+  "li": 2,
+  "n": 152,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "1",
+    "8",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在人民报创刊纪念会上的演说",
+  "title": "在《人民报》创刊纪念会上的演说",
+  "li": 4,
+  "n": 823,
+  "limit": 120,
+  "parts": 7,
+  "cuts": [
+   [
+    120,
+    "来",
+    "的",
+    false
+   ],
+   [
+    240,
+    "学",
+    "为",
+    false
+   ],
+   [
+    360,
+    "的",
+    "进",
+    false
+   ],
+   [
+    480,
+    "级",
+    "、",
+    false
+   ],
+   [
+    600,
+    "本",
+    "阶",
+    false
+   ],
+   [
+    720,
+    "国",
+    "曾",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在马克思墓前的讲话",
+  "title": "在马克思墓前的讲话",
+  "li": 2,
+  "n": 202,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "时",
+    "代",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在马克思墓前的讲话",
+  "title": "在马克思墓前的讲话",
+  "li": 4,
+  "n": 295,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "身",
+    "上",
+    false
+   ],
+   [
+    240,
+    "的",
+    "喜",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在马克思墓前的讲话",
+  "title": "在马克思墓前的讲话",
+  "li": 5,
+  "n": 333,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "少",
+    "有",
+    false
+   ],
+   [
+    240,
+    "及",
+    "许",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在马克思墓前的讲话",
+  "title": "在马克思墓前的讲话",
+  "li": 6,
+  "n": 195,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "世",
+    "了",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 0,
+  "n": 574,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "缠",
+    "，",
+    false
+   ],
+   [
+    240,
+    "吃",
+    "的",
+    false
+   ],
+   [
+    360,
+    "如",
+    "今",
+    false
+   ],
+   [
+    480,
+    "恁",
+    "地",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 1,
+  "n": 460,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "问",
+    "道",
+    false
+   ],
+   [
+    240,
+    "专",
+    "等",
+    false
+   ],
+   [
+    360,
+    "品",
+    "酒",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 2,
+  "n": 442,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "门",
+    "前",
+    false
+   ],
+   [
+    240,
+    "”",
+    "老",
+    false
+   ],
+   [
+    360,
+    "之",
+    "时",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 3,
+  "n": 389,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "酒",
+    "。",
+    false
+   ],
+   [
+    240,
+    "怕",
+    "在",
+    false
+   ],
+   [
+    360,
+    "道",
+    "：",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 4,
+  "n": 176,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "二",
+    "道",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 5,
+  "n": 319,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "差",
+    "拨",
+    false
+   ],
+   [
+    240,
+    "害",
+    "我",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 6,
+  "n": 376,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "些",
+    "黄",
+    false
+   ],
+   [
+    240,
+    "堆",
+    "草",
+    false
+   ],
+   [
+    360,
+    "便",
+    "有",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 7,
+  "n": 247,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "却",
+    "才",
+    false
+   ],
+   [
+    240,
+    "。",
+    "那",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 8,
+  "n": 279,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "老",
+    "军",
+    false
+   ],
+   [
+    240,
+    "内",
+    "揣",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 9,
+  "n": 435,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "，",
+    "探",
+    true
+   ],
+   [
+    240,
+    "，",
+    "依",
+    true
+   ],
+   [
+    360,
+    "，",
+    "先",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 10,
+  "n": 436,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "。",
+    "三",
+    true
+   ],
+   [
+    240,
+    "托",
+    "人",
+    false
+   ],
+   [
+    360,
+    "逃",
+    "得",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 11,
+  "n": 549,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "察",
+    "的",
+    false
+   ],
+   [
+    240,
+    "身",
+    "边",
+    false
+   ],
+   [
+    360,
+    "”",
+    "把",
+    false
+   ],
+   [
+    480,
+    "，",
+    "提",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 0,
+  "n": 331,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "的",
+    "。",
+    false
+   ],
+   [
+    240,
+    "，",
+    "老",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 1,
+  "n": 198,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "许",
+    "里",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 3,
+  "n": 568,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "慎",
+    "重",
+    false
+   ],
+   [
+    240,
+    "果",
+    "洛",
+    false
+   ],
+   [
+    360,
+    "有",
+    "思",
+    false
+   ],
+   [
+    480,
+    "吃",
+    "荤",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 4,
+  "n": 212,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "进",
+    "来",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 5,
+  "n": 241,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "方",
+    "面",
+    false
+   ],
+   [
+    240,
+    "了",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 7,
+  "n": 172,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "女",
+    "子",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 18,
+  "n": 139,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "的",
+    "举",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 22,
+  "n": 150,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "一",
+    "片",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 24,
+  "n": 154,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "姐",
+    "姐",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 32,
+  "n": 250,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "下",
+    "，",
+    false
+   ],
+   [
+    240,
+    "弄",
+    "得",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 37,
+  "n": 124,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "才",
+    "经",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 0,
+  "n": 148,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "与",
+    "他",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 1,
+  "n": 187,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "个",
+    "漂",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 2,
+  "n": 201,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "卧",
+    "了",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 3,
+  "n": 247,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "见",
+    "鬼",
+    false
+   ],
+   [
+    240,
+    "回",
+    "到",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 4,
+  "n": 330,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "说",
+    true
+   ],
+   [
+    240,
+    "又",
+    "背",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 5,
+  "n": 491,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "的",
+    "时",
+    false
+   ],
+   [
+    240,
+    "，",
+    "也",
+    true
+   ],
+   [
+    360,
+    "险",
+    "的",
+    false
+   ],
+   [
+    480,
+    "有",
+    "一",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 6,
+  "n": 635,
+  "limit": 120,
+  "parts": 6,
+  "cuts": [
+   [
+    120,
+    "吓",
+    "了",
+    false
+   ],
+   [
+    240,
+    "种",
+    "情",
+    false
+   ],
+   [
+    360,
+    "于",
+    "是",
+    false
+   ],
+   [
+    480,
+    "点",
+    "儿",
+    false
+   ],
+   [
+    600,
+    "，",
+    "而",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 7,
+  "n": 190,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "致",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 8,
+  "n": 195,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "腿",
+    "却",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 9,
+  "n": 160,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "感",
+    "到",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 10,
+  "n": 167,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "下",
+    "去",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 11,
+  "n": 323,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "有",
+    "一",
+    false
+   ],
+   [
+    240,
+    "见",
+    "闹",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 12,
+  "n": 208,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "计",
+    "不",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 13,
+  "n": 796,
+  "limit": 120,
+  "parts": 7,
+  "cuts": [
+   [
+    120,
+    "样",
+    "把",
+    false
+   ],
+   [
+    240,
+    "摇",
+    "晃",
+    false
+   ],
+   [
+    360,
+    "想",
+    "入",
+    false
+   ],
+   [
+    480,
+    "工",
+    "全",
+    false
+   ],
+   [
+    600,
+    "的",
+    "全",
+    false
+   ],
+   [
+    720,
+    "音",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 14,
+  "n": 188,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "靴",
+    "咯",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 15,
+  "n": 648,
+  "limit": 120,
+  "parts": 6,
+  "cuts": [
+   [
+    120,
+    "服",
+    "，",
+    false
+   ],
+   [
+    240,
+    "。",
+    "他",
+    true
+   ],
+   [
+    360,
+    "来",
+    "我",
+    false
+   ],
+   [
+    480,
+    "可",
+    "以",
+    false
+   ],
+   [
+    600,
+    "并",
+    "又",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 16,
+  "n": 273,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "刻",
+    "他",
+    false
+   ],
+   [
+    240,
+    "智",
+    "得",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 17,
+  "n": 452,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "非",
+    "常",
+    false
+   ],
+   [
+    240,
+    "誉",
+    "担",
+    false
+   ],
+   [
+    360,
+    "不",
+    "明",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 18,
+  "n": 394,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "过",
+    "已",
+    false
+   ],
+   [
+    240,
+    "，",
+    "就",
+    true
+   ],
+   [
+    360,
+    "就",
+    "自",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 19,
+  "n": 335,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "说",
+    "些",
+    false
+   ],
+   [
+    240,
+    "于",
+    "站",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 20,
+  "n": 341,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "你",
+    "赶",
+    false
+   ],
+   [
+    240,
+    "似",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 21,
+  "n": 298,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "又",
+    "被",
+    false
+   ],
+   [
+    240,
+    "这",
+    "一",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 22,
+  "n": 428,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "匙",
+    "呢",
+    false
+   ],
+   [
+    240,
+    "该",
+    "对",
+    false
+   ],
+   [
+    360,
+    "身",
+    "重",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 23,
+  "n": 380,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "一",
+    "声",
+    false
+   ],
+   [
+    240,
+    "耸",
+    "起",
+    false
+   ],
+   [
+    360,
+    "住",
+    "眼",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 24,
+  "n": 323,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "面",
+    "、",
+    false
+   ],
+   [
+    240,
+    "束",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 25,
+  "n": 551,
+  "limit": 120,
+  "parts": 5,
+  "cuts": [
+   [
+    120,
+    "会",
+    "如",
+    false
+   ],
+   [
+    240,
+    "但",
+    "我",
+    false
+   ],
+   [
+    360,
+    "得",
+    "更",
+    false
+   ],
+   [
+    480,
+    "到",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 26,
+  "n": 179,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "厅",
+    "最",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 27,
+  "n": 714,
+  "limit": 120,
+  "parts": 6,
+  "cuts": [
+   [
+    120,
+    "来",
+    "的",
+    false
+   ],
+   [
+    240,
+    "话",
+    "。",
+    false
+   ],
+   [
+    360,
+    "理",
+    "，",
+    false
+   ],
+   [
+    480,
+    "，",
+    "他",
+    true
+   ],
+   [
+    600,
+    "老",
+    "天",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 28,
+  "n": 1246,
+  "limit": 120,
+  "parts": 11,
+  "cuts": [
+   [
+    120,
+    "楼",
+    "梯",
+    false
+   ],
+   [
+    240,
+    "把",
+    "事",
+    false
+   ],
+   [
+    360,
+    "去",
+    "。",
+    false
+   ],
+   [
+    480,
+    "，",
+    "桌",
+    true
+   ],
+   [
+    600,
+    "父",
+    "亲",
+    false
+   ],
+   [
+    720,
+    "转",
+    "得",
+    false
+   ],
+   [
+    840,
+    "糊",
+    "涂",
+    false
+   ],
+   [
+    960,
+    "一",
+    "系",
+    false
+   ],
+   [
+    1080,
+    "身",
+    "体",
+    false
+   ],
+   [
+    1200,
+    "远",
+    "弹",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 0,
+  "n": 300,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "镇",
+    "的",
+    false
+   ],
+   [
+    240,
+    "骂",
+    "其",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 1,
+  "n": 466,
+  "limit": 120,
+  "parts": 4,
+  "cuts": [
+   [
+    120,
+    "人",
+    "的",
+    false
+   ],
+   [
+    240,
+    "竹",
+    "之",
+    false
+   ],
+   [
+    360,
+    "；",
+    "一",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 2,
+  "n": 242,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "今",
+    "已",
+    false
+   ],
+   [
+    240,
+    "丐",
+    "了",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 9,
+  "n": 172,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "却",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 15,
+  "n": 225,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "则",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 17,
+  "n": 151,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "翅",
+    "是",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 30,
+  "n": 289,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "过",
+    "“",
+    false
+   ],
+   [
+    240,
+    "一",
+    "个",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 31,
+  "n": 245,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "前",
+    "还",
+    false
+   ],
+   [
+    240,
+    "的",
+    "舒",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 33,
+  "n": 248,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "眉",
+    "，",
+    false
+   ],
+   [
+    240,
+    "，",
+    "每",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 34,
+  "n": 140,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "生",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 35,
+  "n": 121,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "了",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 39,
+  "n": 125,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "人",
+    "手",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 44,
+  "n": 184,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "再",
+    "没",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 54,
+  "n": 139,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "回",
+    "家",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 56,
+  "n": 191,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "墺",
+    "里",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 58,
+  "n": 341,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "嫁",
+    "，",
+    false
+   ],
+   [
+    240,
+    "呀",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 64,
+  "n": 159,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "眼",
+    "光",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 65,
+  "n": 220,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "狼",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 66,
+  "n": 306,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "我",
+    "就",
+    false
+   ],
+   [
+    240,
+    "怕",
+    "是",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 69,
+  "n": 196,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "只",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 76,
+  "n": 286,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "，",
+    "打",
+    true
+   ],
+   [
+    240,
+    "的",
+    "五",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 77,
+  "n": 147,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "眼",
+    "角",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 97,
+  "n": 124,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "是",
+    "…",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 104,
+  "n": 181,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "洋",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 107,
+  "n": 185,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "也",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 109,
+  "n": 121,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "道",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 110,
+  "n": 204,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "。",
+    "我",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 2,
+  "n": 206,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "阿",
+    "Q",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 3,
+  "n": 278,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "得",
+    "多",
+    false
+   ],
+   [
+    240,
+    "是",
+    "错",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 4,
+  "n": 245,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "音",
+    "，",
+    false
+   ],
+   [
+    240,
+    "怒",
+    "目",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 16,
+  "n": 144,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "。",
+    "状",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 25,
+  "n": 138,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "赌",
+    "摊",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 32,
+  "n": 277,
+  "limit": 120,
+  "parts": 3,
+  "cuts": [
+   [
+    120,
+    "的",
+    "也",
+    false
+   ],
+   [
+    240,
+    "里",
+    "的",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 34,
+  "n": 189,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "奇",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 48,
+  "n": 203,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "说",
+    "，",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 0,
+  "n": 221,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "但",
+    "是",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 1,
+  "n": 162,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "—",
+    "一",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 3,
+  "n": 121,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "条",
+    "。",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 5,
+  "n": 151,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "里",
+    "会",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 11,
+  "n": 225,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "笼",
+    "进",
+    false
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 90,
+  "n": 142,
+  "limit": 120,
+  "parts": 2,
+  "cuts": [
+   [
+    120,
+    "，",
+    "就",
+    true
+   ]
+  ],
+  "onepart": false,
+  "audio": false
+ }
+]

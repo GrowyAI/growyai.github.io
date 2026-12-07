@@ -1,0 +1,6314 @@
+[
+ {
+  "corpus": "小学经典",
+  "id": "pP_猫",
+  "title": "猫",
+  "li": 1,
+  "n": 152,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "？",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_猫",
+  "title": "猫",
+  "li": 2,
+  "n": 158,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_猫",
+  "title": "猫",
+  "li": 5,
+  "n": 206,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_白鹅",
+  "title": "白鹅",
+  "li": 4,
+  "n": 183,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 122,
+    "reason": "句号",
+    "ch": "。",
+    "len": 122
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_白鹅",
+  "title": "白鹅",
+  "li": 5,
+  "n": 270,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   },
+   {
+    "at": 230,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_少年闰土",
+  "title": "少年闰土",
+  "li": 1,
+  "n": 234,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 127,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_少年闰土",
+  "title": "少年闰土",
+  "li": 3,
+  "n": 165,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 124,
+    "reason": "句号",
+    "ch": "。",
+    "len": 124
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_匆匆",
+  "title": "匆匆",
+  "li": 2,
+  "n": 235,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 126,
+    "reason": "句号",
+    "ch": "。",
+    "len": 126
+   }
+  ]
+ },
+ {
+  "corpus": "小学经典",
+  "id": "pP_匆匆",
+  "title": "匆匆",
+  "li": 3,
+  "n": 157,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "？",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 0,
+  "n": 217,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 130,
+    "reason": "句号",
+    "ch": "！",
+    "len": 130
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 1,
+  "n": 553,
+  "new_parts": 5,
+  "old_parts": 5,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   },
+   {
+    "at": 219,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   },
+   {
+    "at": 323,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   },
+   {
+    "at": 424,
+    "reason": "标点",
+    "ch": "，",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 2,
+  "n": 263,
+  "new_parts": 2,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 129,
+    "reason": "句号",
+    "ch": "！",
+    "len": 129
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 3,
+  "n": 298,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   },
+   {
+    "at": 224,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7上_10",
+  "title": "小圣施威降大圣",
+  "li": 4,
+  "n": 334,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   },
+   {
+    "at": 224,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7下_21",
+  "title": "孙权劝学",
+  "li": 0,
+  "n": 152,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 114,
+    "reason": "句号",
+    "ch": "！",
+    "len": 114
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j7下_31",
+  "title": "活板",
+  "li": 1,
+  "n": 316,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   },
+   {
+    "at": 215,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_49",
+  "title": "得道多助，失道寡助",
+  "li": 0,
+  "n": 191,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_50",
+  "title": "富贵不能淫",
+  "li": 1,
+  "n": 142,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 116,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_52",
+  "title": "愚公移山",
+  "li": 1,
+  "n": 169,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 114,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8上_53",
+  "title": "周亚夫军细柳",
+  "li": 1,
+  "n": 228,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 109,
+    "reason": "句号",
+    "ch": "。",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8下_69",
+  "title": "核舟记",
+  "li": 2,
+  "n": 158,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 126,
+    "reason": "句号",
+    "ch": "。",
+    "len": 126
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j8下_72",
+  "title": "北冥有鱼",
+  "li": 0,
+  "n": 177,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 128,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_90",
+  "title": "醉翁亭记",
+  "li": 0,
+  "n": 158,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 128,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_95",
+  "title": "曹刿论战",
+  "li": 0,
+  "n": 171,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 116,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_96",
+  "title": "邹忌讽齐王纳谏",
+  "li": 0,
+  "n": 215,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "句号",
+    "ch": "？",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_97",
+  "title": "陈涉世家",
+  "li": 1,
+  "n": 364,
+  "new_parts": 3,
+  "old_parts": 4,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   },
+   {
+    "at": 224,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9上_97",
+  "title": "陈涉世家",
+  "li": 2,
+  "n": 374,
+  "new_parts": 4,
+  "old_parts": 4,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   },
+   {
+    "at": 212,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   },
+   {
+    "at": 336,
+    "reason": "句号",
+    "ch": "。",
+    "len": 124
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_112",
+  "title": "鱼我所欲也",
+  "li": 0,
+  "n": 214,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_112",
+  "title": "鱼我所欲也",
+  "li": 1,
+  "n": 153,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 107,
+    "reason": "标点",
+    "ch": "，",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_113",
+  "title": "唐雎不辱使命",
+  "li": 2,
+  "n": 217,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 114,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_114",
+  "title": "送东阳马生序",
+  "li": 0,
+  "n": 205,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 122,
+    "reason": "句号",
+    "ch": "。",
+    "len": 122
+   }
+  ]
+ },
+ {
+  "corpus": "初中必背",
+  "id": "j9下_114",
+  "title": "送东阳马生序",
+  "li": 1,
+  "n": 220,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "标点",
+    "ch": "，",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_春",
+  "title": "春",
+  "li": 5,
+  "n": 163,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_济南的冬天",
+  "title": "济南的冬天",
+  "li": 0,
+  "n": 148,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 119,
+    "reason": "句号",
+    "ch": "。",
+    "len": 119
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_济南的冬天",
+  "title": "济南的冬天",
+  "li": 2,
+  "n": 214,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_济南的冬天",
+  "title": "济南的冬天",
+  "li": 3,
+  "n": 213,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "标点",
+    "ch": "；",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_济南的冬天",
+  "title": "济南的冬天",
+  "li": 5,
+  "n": 175,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "标点",
+    "ch": "，",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 1,
+  "n": 304,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   },
+   {
+    "at": 218,
+    "reason": "标点",
+    "ch": "，",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 3,
+  "n": 335,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 109,
+    "reason": "句号",
+    "ch": "。",
+    "len": 109
+   },
+   {
+    "at": 225,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 6,
+  "n": 217,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_从百草园到三味书屋",
+  "title": "从百草园到三味书屋",
+  "li": 22,
+  "n": 205,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 138,
+    "reason": "句号",
+    "ch": "。",
+    "len": 138
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_猫",
+  "title": "猫",
+  "li": 0,
+  "n": 350,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 137,
+    "reason": "句号",
+    "ch": "。",
+    "len": 137
+   },
+   {
+    "at": 252,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_猫",
+  "title": "猫",
+  "li": 2,
+  "n": 407,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   },
+   {
+    "at": 211,
+    "reason": "句号",
+    "ch": "？",
+    "len": 107
+   },
+   {
+    "at": 344,
+    "reason": "句号",
+    "ch": "。",
+    "len": 133
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_猫",
+  "title": "猫",
+  "li": 14,
+  "n": 210,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "标点",
+    "ch": "，",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_蚊子和狮子",
+  "title": "蚊子和狮子",
+  "li": 0,
+  "n": 203,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 116,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_赫耳墨斯和雕像者",
+  "title": "赫耳墨斯和雕像者",
+  "li": 0,
+  "n": 186,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 4,
+  "n": 171,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 22,
+  "n": 224,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "！",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_皇帝的新装",
+  "title": "皇帝的新装",
+  "li": 27,
+  "n": 151,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "！",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 1,
+  "n": 186,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 136,
+    "reason": "句号",
+    "ch": "。",
+    "len": 136
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 2,
+  "n": 236,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 128,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 11,
+  "n": 147,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 120,
+    "reason": "句号",
+    "ch": "。",
+    "len": 120
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 12,
+  "n": 290,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 136,
+    "reason": "句号",
+    "ch": "。",
+    "len": 136
+   },
+   {
+    "at": 247,
+    "reason": "标点",
+    "ch": "，",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 18,
+  "n": 365,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 215,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   },
+   {
+    "at": 318,
+    "reason": "标点",
+    "ch": "，",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_阿长与山海经",
+  "title": "阿长与《山海经》",
+  "li": 27,
+  "n": 147,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "标点",
+    "ch": "；",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 8,
+  "n": 155,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 9,
+  "n": 235,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "标点",
+    "ch": "，",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 42,
+  "n": 141,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆鲁迅先生节选",
+  "title": "回忆鲁迅先生（节选）",
+  "li": 43,
+  "n": 142,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "？",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 4,
+  "n": 308,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   },
+   {
+    "at": 238,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 14,
+  "n": 147,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 27,
+  "n": 156,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "标点",
+    "ch": "，",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 30,
+  "n": 181,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 127,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 39,
+  "n": 147,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_藤野先生",
+  "title": "藤野先生",
+  "li": 40,
+  "n": 201,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_背影",
+  "title": "背影",
+  "li": 3,
+  "n": 179,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_背影",
+  "title": "背影",
+  "li": 4,
+  "n": 223,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 129,
+    "reason": "句号",
+    "ch": "。",
+    "len": 129
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_背影",
+  "title": "背影",
+  "li": 5,
+  "n": 458,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   },
+   {
+    "at": 206,
+    "reason": "标点",
+    "ch": "；",
+    "len": 101
+   },
+   {
+    "at": 317,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   },
+   {
+    "at": 421,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_背影",
+  "title": "背影",
+  "li": 6,
+  "n": 243,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 107,
+    "reason": "句号",
+    "ch": "。",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 0,
+  "n": 208,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 116,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 1,
+  "n": 171,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 2,
+  "n": 184,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "标点",
+    "ch": "，",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 4,
+  "n": 214,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 6,
+  "n": 302,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   },
+   {
+    "at": 246,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 9,
+  "n": 198,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 130,
+    "reason": "句号",
+    "ch": "。",
+    "len": 130
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 17,
+  "n": 219,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "标点",
+    "ch": "，",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 18,
+  "n": 162,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 19,
+  "n": 151,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 130,
+    "reason": "句号",
+    "ch": "。",
+    "len": 130
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 20,
+  "n": 275,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   },
+   {
+    "at": 216,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 25,
+  "n": 141,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_社戏",
+  "title": "社戏",
+  "li": 26,
+  "n": 186,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 133,
+    "reason": "句号",
+    "ch": "。",
+    "len": 133
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 0,
+  "n": 184,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 2,
+  "n": 154,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "标点",
+    "ch": "，",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 4,
+  "n": 162,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 131,
+    "reason": "句号",
+    "ch": "。",
+    "len": 131
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 6,
+  "n": 168,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 7,
+  "n": 153,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 8,
+  "n": 214,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_大自然的语言",
+  "title": "大自然的语言",
+  "li": 10,
+  "n": 209,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 137,
+    "reason": "句号",
+    "ch": "。",
+    "len": 137
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_中国人失掉自信力了吗",
+  "title": "中国人失掉自信力了吗",
+  "li": 3,
+  "n": 143,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "标点",
+    "ch": "，",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 12,
+  "n": 234,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 127,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 14,
+  "n": 165,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 124,
+    "reason": "句号",
+    "ch": "。",
+    "len": 124
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 44,
+  "n": 189,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 54,
+  "n": 191,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 95,
+  "n": 203,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "标点",
+    "ch": "；",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_故乡",
+  "title": "故乡",
+  "li": 98,
+  "n": 164,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 107,
+    "reason": "标点",
+    "ch": "，",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 5,
+  "n": 145,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 18,
+  "n": 144,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 109,
+    "reason": "标点",
+    "ch": "，",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 31,
+  "n": 163,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_我的叔叔于勒",
+  "title": "我的叔叔于勒",
+  "li": 32,
+  "n": 156,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 125,
+    "reason": "句号",
+    "ch": "。",
+    "len": 125
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_纪念白求恩",
+  "title": "纪念白求恩",
+  "li": 0,
+  "n": 410,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 123,
+    "reason": "句号",
+    "ch": "？",
+    "len": 123
+   },
+   {
+    "at": 238,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   },
+   {
+    "at": 371,
+    "reason": "句号",
+    "ch": "。",
+    "len": 133
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_纪念白求恩",
+  "title": "纪念白求恩",
+  "li": 1,
+  "n": 303,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   },
+   {
+    "at": 227,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_纪念白求恩",
+  "title": "纪念白求恩",
+  "li": 3,
+  "n": 183,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 119,
+    "reason": "句号",
+    "ch": "。",
+    "len": 119
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 4,
+  "n": 143,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 127,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 5,
+  "n": 195,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 6,
+  "n": 346,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 224,
+    "reason": "句号",
+    "ch": "。",
+    "len": 123
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 7,
+  "n": 371,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 119,
+    "reason": "句号",
+    "ch": "。",
+    "len": 119
+   },
+   {
+    "at": 240,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 8,
+  "n": 168,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 126,
+    "reason": "句号",
+    "ch": "。",
+    "len": 126
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 9,
+  "n": 151,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 11,
+  "n": 283,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 203,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "初中经典",
+  "id": "jP_回忆我的母亲",
+  "title": "回忆我的母亲",
+  "li": 15,
+  "n": 172,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "标点",
+    "ch": "，",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_7",
+  "title": "琵琶行",
+  "li": 0,
+  "n": 167,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 116,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_11",
+  "title": "劝学(节选)",
+  "li": 3,
+  "n": 149,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 126,
+    "reason": "句号",
+    "ch": "。",
+    "len": 126
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_12",
+  "title": "师说",
+  "li": 1,
+  "n": 288,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 117,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   },
+   {
+    "at": 245,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_13",
+  "title": "赤壁赋",
+  "li": 2,
+  "n": 219,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 128,
+    "reason": "句号",
+    "ch": "？",
+    "len": 128
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_13",
+  "title": "赤壁赋",
+  "li": 3,
+  "n": 166,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必上_14",
+  "title": "登泰山记",
+  "li": 1,
+  "n": 238,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 107,
+    "reason": "句号",
+    "ch": "。",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "li": 19,
+  "n": 235,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "li": 32,
+  "n": 143,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 133,
+    "reason": "句号",
+    "ch": "。",
+    "len": 133
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "li": 34,
+  "n": 308,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 129,
+    "reason": "句号",
+    "ch": "。",
+    "len": 129
+   },
+   {
+    "at": 237,
+    "reason": "标点",
+    "ch": "；",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_21",
+  "title": "庖丁解牛",
+  "li": 2,
+  "n": 259,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "句号",
+    "ch": "！",
+    "len": 103
+   },
+   {
+    "at": 220,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_22",
+  "title": "烛之武退秦师",
+  "li": 2,
+  "n": 189,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 123,
+    "reason": "句号",
+    "ch": "。",
+    "len": 123
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 0,
+  "n": 225,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 1,
+  "n": 509,
+  "new_parts": 5,
+  "old_parts": 5,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   },
+   {
+    "at": 224,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   },
+   {
+    "at": 326,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   },
+   {
+    "at": 434,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 2,
+  "n": 303,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "？",
+    "len": 104
+   },
+   {
+    "at": 223,
+    "reason": "句号",
+    "ch": "。",
+    "len": 119
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 3,
+  "n": 434,
+  "new_parts": 4,
+  "old_parts": 4,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 125,
+    "reason": "句号",
+    "ch": "。",
+    "len": 125
+   },
+   {
+    "at": 233,
+    "reason": "句号",
+    "ch": "！",
+    "len": 108
+   },
+   {
+    "at": 339,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 4,
+  "n": 248,
+  "new_parts": 2,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_23",
+  "title": "鸿门宴",
+  "li": 5,
+  "n": 157,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_24",
+  "title": "窦娥冤(节选)",
+  "li": 6,
+  "n": 440,
+  "new_parts": 4,
+  "old_parts": 4,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "？",
+    "len": 108
+   },
+   {
+    "at": 223,
+    "reason": "句号",
+    "ch": "！",
+    "len": 115
+   },
+   {
+    "at": 334,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_24",
+  "title": "窦娥冤(节选)",
+  "li": 8,
+  "n": 319,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   },
+   {
+    "at": 221,
+    "reason": "标点",
+    "ch": "，",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_24",
+  "title": "窦娥冤(节选)",
+  "li": 16,
+  "n": 162,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "？",
+    "len": 118
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_25",
+  "title": "谏逐客书",
+  "li": 0,
+  "n": 287,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 126,
+    "reason": "句号",
+    "ch": "。",
+    "len": 126
+   },
+   {
+    "at": 230,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_25",
+  "title": "谏逐客书",
+  "li": 1,
+  "n": 371,
+  "new_parts": 3,
+  "old_parts": 4,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 132,
+    "reason": "句号",
+    "ch": "。",
+    "len": 132
+   },
+   {
+    "at": 258,
+    "reason": "句号",
+    "ch": "。",
+    "len": 126
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_25",
+  "title": "谏逐客书",
+  "li": 2,
+  "n": 146,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "标点",
+    "ch": "，",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_26",
+  "title": "与妻书",
+  "li": 1,
+  "n": 181,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_26",
+  "title": "与妻书",
+  "li": 3,
+  "n": 232,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_26",
+  "title": "与妻书",
+  "li": 4,
+  "n": 324,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "句号",
+    "ch": "？",
+    "len": 102
+   },
+   {
+    "at": 208,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_26",
+  "title": "与妻书",
+  "li": 6,
+  "n": 182,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "！",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 1,
+  "n": 187,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 132,
+    "reason": "句号",
+    "ch": "。",
+    "len": 132
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 2,
+  "n": 202,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 3,
+  "n": 228,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 5,
+  "n": 313,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   },
+   {
+    "at": 236,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 6,
+  "n": 315,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 123,
+    "reason": "句号",
+    "ch": "。",
+    "len": 123
+   },
+   {
+    "at": 237,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 7,
+  "n": 235,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_27",
+  "title": "促织",
+  "li": 8,
+  "n": 143,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "句号",
+    "ch": "？",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_28",
+  "title": "谏太宗十思疏",
+  "li": 0,
+  "n": 152,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_28",
+  "title": "谏太宗十思疏",
+  "li": 1,
+  "n": 164,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_28",
+  "title": "谏太宗十思疏",
+  "li": 2,
+  "n": 229,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_29",
+  "title": "答司马谏议书",
+  "li": 1,
+  "n": 145,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 129,
+    "reason": "句号",
+    "ch": "。",
+    "len": 129
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_29",
+  "title": "答司马谏议书",
+  "li": 2,
+  "n": 165,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 109,
+    "reason": "句号",
+    "ch": "。",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_30",
+  "title": "阿房宫赋",
+  "li": 0,
+  "n": 169,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_30",
+  "title": "阿房宫赋",
+  "li": 1,
+  "n": 192,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_30",
+  "title": "阿房宫赋",
+  "li": 2,
+  "n": 160,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 119,
+    "reason": "句号",
+    "ch": "。",
+    "len": 119
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_31",
+  "title": "六国论",
+  "li": 1,
+  "n": 223,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h必下_31",
+  "title": "六国论",
+  "li": 2,
+  "n": 210,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_37",
+  "title": "大学之道",
+  "li": 1,
+  "n": 145,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 127,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_38",
+  "title": "人皆有不忍人之心",
+  "li": 0,
+  "n": 301,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   },
+   {
+    "at": 250,
+    "reason": "句号",
+    "ch": "。",
+    "len": 129
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_39",
+  "title": "老子四章",
+  "li": 3,
+  "n": 159,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_40",
+  "title": "五石之瓠",
+  "li": 0,
+  "n": 256,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   },
+   {
+    "at": 214,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_41",
+  "title": "兼爱",
+  "li": 1,
+  "n": 317,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 126,
+    "reason": "句号",
+    "ch": "。",
+    "len": 126
+   },
+   {
+    "at": 233,
+    "reason": "句号",
+    "ch": "。",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选上_41",
+  "title": "兼爱",
+  "li": 2,
+  "n": 208,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "句号",
+    "ch": "？",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 2,
+  "n": 339,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   },
+   {
+    "at": 214,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 3,
+  "n": 216,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 7,
+  "n": 250,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   },
+   {
+    "at": 216,
+    "reason": "标点",
+    "ch": "、",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_46",
+  "title": "屈原列传",
+  "li": 9,
+  "n": 242,
+  "new_parts": 2,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "？",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 0,
+  "n": 192,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 1,
+  "n": 143,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 131,
+    "reason": "句号",
+    "ch": "。",
+    "len": 131
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 2,
+  "n": 159,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 4,
+  "n": 300,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   },
+   {
+    "at": 211,
+    "reason": "句号",
+    "ch": "？",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 5,
+  "n": 208,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "li": 6,
+  "n": 418,
+  "new_parts": 4,
+  "old_parts": 4,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 138,
+    "reason": "句号",
+    "ch": "。",
+    "len": 138
+   },
+   {
+    "at": 239,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 373,
+    "reason": "句号",
+    "ch": "。",
+    "len": 134
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "li": 1,
+  "n": 383,
+  "new_parts": 3,
+  "old_parts": 4,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   },
+   {
+    "at": 244,
+    "reason": "句号",
+    "ch": "。",
+    "len": 134
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "li": 2,
+  "n": 259,
+  "new_parts": 2,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 120,
+    "reason": "句号",
+    "ch": "。",
+    "len": 120
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "li": 4,
+  "n": 220,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选中_49",
+  "title": "五代史伶官传序",
+  "li": 2,
+  "n": 166,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "！",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_56",
+  "title": "孔雀东南飞",
+  "li": 8,
+  "n": 158,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_56",
+  "title": "孔雀东南飞",
+  "li": 21,
+  "n": 226,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_61",
+  "title": "陈情表",
+  "li": 1,
+  "n": 157,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 122,
+    "reason": "句号",
+    "ch": "。",
+    "len": 122
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_61",
+  "title": "陈情表",
+  "li": 2,
+  "n": 149,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 107,
+    "reason": "句号",
+    "ch": "。",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_62",
+  "title": "项脊轩志",
+  "li": 0,
+  "n": 181,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_62",
+  "title": "项脊轩志",
+  "li": 1,
+  "n": 315,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   },
+   {
+    "at": 231,
+    "reason": "句号",
+    "ch": "？",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_63",
+  "title": "兰亭集序",
+  "li": 2,
+  "n": 142,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 114,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_64",
+  "title": "归去来兮辞",
+  "li": 0,
+  "n": 240,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 109,
+    "reason": "句号",
+    "ch": "。",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_65",
+  "title": "种树郭橐驼传",
+  "li": 2,
+  "n": 250,
+  "new_parts": 2,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 129,
+    "reason": "句号",
+    "ch": "。",
+    "len": 129
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_65",
+  "title": "种树郭橐驼传",
+  "li": 3,
+  "n": 165,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_66",
+  "title": "石钟山记",
+  "li": 0,
+  "n": 156,
+  "new_parts": 2,
+  "old_parts": 2,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中必背",
+  "id": "h选下_66",
+  "title": "石钟山记",
+  "li": 1,
+  "n": 321,
+  "new_parts": 3,
+  "old_parts": 3,
+  "audio": true,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "标点",
+    "ch": "，",
+    "len": 102
+   },
+   {
+    "at": 215,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 1,
+  "n": 159,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 2,
+  "n": 270,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 139,
+    "reason": "句号",
+    "ch": "。",
+    "len": 139
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 3,
+  "n": 170,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 109,
+    "reason": "标点",
+    "ch": "，",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 10,
+  "n": 190,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_故都的秋",
+  "title": "故都的秋",
+  "li": 11,
+  "n": 401,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "标点",
+    "ch": "，",
+    "len": 113
+   },
+   {
+    "at": 234,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   },
+   {
+    "at": 369,
+    "reason": "句号",
+    "ch": "。",
+    "len": 135
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 2,
+  "n": 151,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 3,
+  "n": 218,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 126,
+    "reason": "句号",
+    "ch": "。",
+    "len": 126
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 4,
+  "n": 204,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_荷塘月色",
+  "title": "荷塘月色",
+  "li": 5,
+  "n": 181,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_拿来主义",
+  "title": "拿来主义",
+  "li": 0,
+  "n": 469,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "标点",
+    "ch": "；",
+    "len": 108
+   },
+   {
+    "at": 236,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   },
+   {
+    "at": 367,
+    "reason": "句号",
+    "ch": "。",
+    "len": 131
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_拿来主义",
+  "title": "拿来主义",
+  "li": 4,
+  "n": 227,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "标点",
+    "ch": "，",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_拿来主义",
+  "title": "拿来主义",
+  "li": 5,
+  "n": 237,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 3,
+  "n": 231,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 109,
+    "reason": "标点",
+    "ch": "；",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 4,
+  "n": 685,
+  "new_parts": 6,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   },
+   {
+    "at": 217,
+    "reason": "句号",
+    "ch": "。",
+    "len": 109
+   },
+   {
+    "at": 325,
+    "reason": "标点",
+    "ch": "，",
+    "len": 108
+   },
+   {
+    "at": 441,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   },
+   {
+    "at": 573,
+    "reason": "句号",
+    "ch": "。",
+    "len": 132
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 6,
+  "n": 544,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "标点",
+    "ch": "，",
+    "len": 101
+   },
+   {
+    "at": 224,
+    "reason": "句号",
+    "ch": "。",
+    "len": 123
+   },
+   {
+    "at": 336,
+    "reason": "句号",
+    "ch": "？",
+    "len": 112
+   },
+   {
+    "at": 439,
+    "reason": "标点",
+    "ch": "，",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 7,
+  "n": 709,
+  "new_parts": 6,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   },
+   {
+    "at": 219,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   },
+   {
+    "at": 345,
+    "reason": "句号",
+    "ch": "？",
+    "len": 126
+   },
+   {
+    "at": 447,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   },
+   {
+    "at": 584,
+    "reason": "句号",
+    "ch": "。",
+    "len": 137
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 8,
+  "n": 565,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 119,
+    "reason": "句号",
+    "ch": "。",
+    "len": 119
+   },
+   {
+    "at": 253,
+    "reason": "句号",
+    "ch": "。",
+    "len": 134
+   },
+   {
+    "at": 370,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   },
+   {
+    "at": 474,
+    "reason": "标点",
+    "ch": "，",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 10,
+  "n": 166,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "标点",
+    "ch": "，",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_哈姆莱特节选",
+  "title": "哈姆莱特（节选）",
+  "li": 11,
+  "n": 234,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 131,
+    "reason": "句号",
+    "ch": "。",
+    "len": 131
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在人民报创刊纪念会上的演说",
+  "title": "在《人民报》创刊纪念会上的演说",
+  "li": 1,
+  "n": 159,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 117,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在人民报创刊纪念会上的演说",
+  "title": "在《人民报》创刊纪念会上的演说",
+  "li": 2,
+  "n": 152,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "？",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在人民报创刊纪念会上的演说",
+  "title": "在《人民报》创刊纪念会上的演说",
+  "li": 4,
+  "n": 823,
+  "new_parts": 8,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 122,
+    "reason": "句号",
+    "ch": "。",
+    "len": 122
+   },
+   {
+    "at": 233,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   },
+   {
+    "at": 342,
+    "reason": "标点",
+    "ch": "；",
+    "len": 109
+   },
+   {
+    "at": 454,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   },
+   {
+    "at": 559,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   },
+   {
+    "at": 664,
+    "reason": "标点",
+    "ch": "，",
+    "len": 105
+   },
+   {
+    "at": 781,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在马克思墓前的讲话",
+  "title": "在马克思墓前的讲话",
+  "li": 2,
+  "n": 202,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "标点",
+    "ch": "，",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在马克思墓前的讲话",
+  "title": "在马克思墓前的讲话",
+  "li": 4,
+  "n": 295,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   },
+   {
+    "at": 204,
+    "reason": "标点",
+    "ch": "，",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在马克思墓前的讲话",
+  "title": "在马克思墓前的讲话",
+  "li": 5,
+  "n": 333,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   },
+   {
+    "at": 216,
+    "reason": "标点",
+    "ch": "，",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_在马克思墓前的讲话",
+  "title": "在马克思墓前的讲话",
+  "li": 6,
+  "n": 195,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 0,
+  "n": 574,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 127,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   },
+   {
+    "at": 231,
+    "reason": "标点",
+    "ch": "，",
+    "len": 104
+   },
+   {
+    "at": 359,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   },
+   {
+    "at": 463,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 1,
+  "n": 460,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 114,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   },
+   {
+    "at": 217,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   },
+   {
+    "at": 321,
+    "reason": "句号",
+    "ch": "？",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 2,
+  "n": 442,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 215,
+    "reason": "句号",
+    "ch": "？",
+    "len": 114
+   },
+   {
+    "at": 317,
+    "reason": "句号",
+    "ch": "。",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 3,
+  "n": 389,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   },
+   {
+    "at": 226,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   },
+   {
+    "at": 330,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 4,
+  "n": 176,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 117,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 5,
+  "n": 319,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 116,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   },
+   {
+    "at": 231,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 6,
+  "n": 376,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   },
+   {
+    "at": 237,
+    "reason": "句号",
+    "ch": "。",
+    "len": 125
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 7,
+  "n": 247,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 240,
+    "reason": "句号",
+    "ch": "。",
+    "len": 139
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 8,
+  "n": 279,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "？",
+    "len": 104
+   },
+   {
+    "at": 205,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 9,
+  "n": 435,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "标点",
+    "ch": "；",
+    "len": 101
+   },
+   {
+    "at": 226,
+    "reason": "句号",
+    "ch": "。",
+    "len": 125
+   },
+   {
+    "at": 338,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 10,
+  "n": 436,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 120,
+    "reason": "句号",
+    "ch": "。",
+    "len": 120
+   },
+   {
+    "at": 222,
+    "reason": "句号",
+    "ch": "！",
+    "len": 102
+   },
+   {
+    "at": 332,
+    "reason": "句号",
+    "ch": "！",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_林教头风雪山神庙",
+  "title": "林教头风雪山神庙",
+  "li": 11,
+  "n": 549,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   },
+   {
+    "at": 218,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   },
+   {
+    "at": 322,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   },
+   {
+    "at": 435,
+    "reason": "句号",
+    "ch": "！",
+    "len": 113
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 0,
+  "n": 331,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 121,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   },
+   {
+    "at": 228,
+    "reason": "句号",
+    "ch": "。",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 1,
+  "n": 198,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 3,
+  "n": 568,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   },
+   {
+    "at": 219,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   },
+   {
+    "at": 336,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   },
+   {
+    "at": 441,
+    "reason": "句号",
+    "ch": "！",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 4,
+  "n": 212,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 122,
+    "reason": "句号",
+    "ch": "。",
+    "len": 122
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 5,
+  "n": 241,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 116,
+    "reason": "句号",
+    "ch": "。",
+    "len": 116
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 7,
+  "n": 172,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "标点",
+    "ch": "，",
+    "len": 112
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 22,
+  "n": 150,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "！",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 24,
+  "n": 154,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_装在套子里的人",
+  "title": "装在套子里的人",
+  "li": 32,
+  "n": 250,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 114,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 0,
+  "n": 148,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 1,
+  "n": 187,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 132,
+    "reason": "句号",
+    "ch": "。",
+    "len": 132
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 2,
+  "n": 201,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 122,
+    "reason": "句号",
+    "ch": "。",
+    "len": 122
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 3,
+  "n": 247,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 115,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 4,
+  "n": 330,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 117,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   },
+   {
+    "at": 252,
+    "reason": "句号",
+    "ch": "。",
+    "len": 135
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 5,
+  "n": 491,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 138,
+    "reason": "句号",
+    "ch": "？",
+    "len": 138
+   },
+   {
+    "at": 240,
+    "reason": "标点",
+    "ch": "，",
+    "len": 102
+   },
+   {
+    "at": 346,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   },
+   {
+    "at": 447,
+    "reason": "句号",
+    "ch": "？",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 6,
+  "n": 635,
+  "new_parts": 6,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "！",
+    "len": 101
+   },
+   {
+    "at": 216,
+    "reason": "句号",
+    "ch": "。",
+    "len": 115
+   },
+   {
+    "at": 324,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   },
+   {
+    "at": 436,
+    "reason": "句号",
+    "ch": "！",
+    "len": 112
+   },
+   {
+    "at": 545,
+    "reason": "句号",
+    "ch": "。",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 7,
+  "n": 190,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 109,
+    "reason": "标点",
+    "ch": "，",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 8,
+  "n": 195,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "。",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 9,
+  "n": 160,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "标点",
+    "ch": "，",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 10,
+  "n": 167,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "标点",
+    "ch": "，",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 11,
+  "n": 323,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 125,
+    "reason": "句号",
+    "ch": "。",
+    "len": 125
+   },
+   {
+    "at": 230,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 12,
+  "n": 208,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 127,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 13,
+  "n": 796,
+  "new_parts": 7,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "标点",
+    "ch": "，",
+    "len": 118
+   },
+   {
+    "at": 238,
+    "reason": "句号",
+    "ch": "。",
+    "len": 120
+   },
+   {
+    "at": 343,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   },
+   {
+    "at": 473,
+    "reason": "句号",
+    "ch": "？",
+    "len": 130
+   },
+   {
+    "at": 578,
+    "reason": "标点",
+    "ch": "，",
+    "len": 105
+   },
+   {
+    "at": 707,
+    "reason": "句号",
+    "ch": "。",
+    "len": 129
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 14,
+  "n": 188,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 125,
+    "reason": "句号",
+    "ch": "。",
+    "len": 125
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 15,
+  "n": 648,
+  "new_parts": 6,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   },
+   {
+    "at": 213,
+    "reason": "句号",
+    "ch": "。",
+    "len": 109
+   },
+   {
+    "at": 319,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   },
+   {
+    "at": 425,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   },
+   {
+    "at": 534,
+    "reason": "标点",
+    "ch": "，",
+    "len": 109
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 16,
+  "n": 273,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   },
+   {
+    "at": 243,
+    "reason": "句号",
+    "ch": "。",
+    "len": 125
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 17,
+  "n": 452,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 136,
+    "reason": "句号",
+    "ch": "。",
+    "len": 136
+   },
+   {
+    "at": 253,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   },
+   {
+    "at": 378,
+    "reason": "句号",
+    "ch": "。",
+    "len": 125
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 18,
+  "n": 394,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "！",
+    "len": 106
+   },
+   {
+    "at": 212,
+    "reason": "句号",
+    "ch": "！",
+    "len": 106
+   },
+   {
+    "at": 341,
+    "reason": "句号",
+    "ch": "。",
+    "len": 129
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 19,
+  "n": 335,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 124,
+    "reason": "句号",
+    "ch": "。",
+    "len": 124
+   },
+   {
+    "at": 245,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 20,
+  "n": 341,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 118,
+    "reason": "句号",
+    "ch": "。",
+    "len": 118
+   },
+   {
+    "at": 225,
+    "reason": "句号",
+    "ch": "！",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 21,
+  "n": 298,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 113,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   },
+   {
+    "at": 252,
+    "reason": "句号",
+    "ch": "。",
+    "len": 139
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 22,
+  "n": 428,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 122,
+    "reason": "句号",
+    "ch": "？",
+    "len": 122
+   },
+   {
+    "at": 233,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   },
+   {
+    "at": 370,
+    "reason": "句号",
+    "ch": "。",
+    "len": 137
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 23,
+  "n": 380,
+  "new_parts": 4,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 117,
+    "reason": "句号",
+    "ch": "！",
+    "len": 117
+   },
+   {
+    "at": 224,
+    "reason": "标点",
+    "ch": "，",
+    "len": 107
+   },
+   {
+    "at": 340,
+    "reason": "标点",
+    "ch": "，",
+    "len": 116
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 24,
+  "n": 323,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 129,
+    "reason": "句号",
+    "ch": "。",
+    "len": 129
+   },
+   {
+    "at": 235,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 25,
+  "n": 551,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 111,
+    "reason": "句号",
+    "ch": "？",
+    "len": 111
+   },
+   {
+    "at": 212,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 318,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   },
+   {
+    "at": 420,
+    "reason": "标点",
+    "ch": "，",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 26,
+  "n": 179,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 107,
+    "reason": "句号",
+    "ch": "。",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 27,
+  "n": 714,
+  "new_parts": 7,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 222,
+    "reason": "句号",
+    "ch": "。",
+    "len": 121
+   },
+   {
+    "at": 335,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   },
+   {
+    "at": 449,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   },
+   {
+    "at": 562,
+    "reason": "标点",
+    "ch": "，",
+    "len": 113
+   },
+   {
+    "at": 673,
+    "reason": "句号",
+    "ch": "。",
+    "len": 111
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_变形记节选",
+  "title": "变形记（节选）",
+  "li": 28,
+  "n": 1246,
+  "new_parts": 11,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 114,
+    "reason": "标点",
+    "ch": "，",
+    "len": 114
+   },
+   {
+    "at": 227,
+    "reason": "句号",
+    "ch": "。",
+    "len": 113
+   },
+   {
+    "at": 361,
+    "reason": "句号",
+    "ch": "。",
+    "len": 134
+   },
+   {
+    "at": 473,
+    "reason": "标点",
+    "ch": "，",
+    "len": 112
+   },
+   {
+    "at": 580,
+    "reason": "标点",
+    "ch": "，",
+    "len": 107
+   },
+   {
+    "at": 688,
+    "reason": "标点",
+    "ch": "、",
+    "len": 108
+   },
+   {
+    "at": 799,
+    "reason": "句号",
+    "ch": "！",
+    "len": 111
+   },
+   {
+    "at": 919,
+    "reason": "句号",
+    "ch": "。",
+    "len": 120
+   },
+   {
+    "at": 1022,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   },
+   {
+    "at": 1128,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 0,
+  "n": 300,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   },
+   {
+    "at": 244,
+    "reason": "句号",
+    "ch": "。",
+    "len": 139
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 1,
+  "n": 466,
+  "new_parts": 5,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "。",
+    "len": 101
+   },
+   {
+    "at": 218,
+    "reason": "句号",
+    "ch": "。",
+    "len": 117
+   },
+   {
+    "at": 324,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   },
+   {
+    "at": 452,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 2,
+  "n": 242,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "标点",
+    "ch": "：",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 9,
+  "n": 172,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "标点",
+    "ch": "，",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 15,
+  "n": 225,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "？",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 17,
+  "n": 151,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "句号",
+    "ch": "？",
+    "len": 101
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 30,
+  "n": 289,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "标点",
+    "ch": "，",
+    "len": 112
+   },
+   {
+    "at": 226,
+    "reason": "标点",
+    "ch": "，",
+    "len": 114
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 31,
+  "n": 245,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "标点",
+    "ch": "，",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 33,
+  "n": 248,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 114,
+    "reason": "句号",
+    "ch": "。",
+    "len": 114
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 44,
+  "n": 184,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 106,
+    "reason": "句号",
+    "ch": "。",
+    "len": 106
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 56,
+  "n": 191,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 138,
+    "reason": "句号",
+    "ch": "。",
+    "len": 138
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 58,
+  "n": 341,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   },
+   {
+    "at": 227,
+    "reason": "句号",
+    "ch": "。",
+    "len": 122
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 64,
+  "n": 159,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 132,
+    "reason": "句号",
+    "ch": "。",
+    "len": 132
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 65,
+  "n": 220,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 107,
+    "reason": "句号",
+    "ch": "？",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 66,
+  "n": 306,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 119,
+    "reason": "句号",
+    "ch": "。",
+    "len": 119
+   },
+   {
+    "at": 231,
+    "reason": "句号",
+    "ch": "。",
+    "len": 112
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 69,
+  "n": 196,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 112,
+    "reason": "标点",
+    "ch": "，",
+    "len": 112
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 76,
+  "n": 286,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 104,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   },
+   {
+    "at": 208,
+    "reason": "句号",
+    "ch": "。",
+    "len": 104
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 77,
+  "n": 147,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "标点",
+    "ch": "，",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 104,
+  "n": 181,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 130,
+    "reason": "句号",
+    "ch": "。",
+    "len": 130
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 107,
+  "n": 185,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 102,
+    "reason": "标点",
+    "ch": "，",
+    "len": 102
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_祝福",
+  "title": "祝福",
+  "li": 110,
+  "n": 204,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 120,
+    "reason": "句号",
+    "ch": "。",
+    "len": 120
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 2,
+  "n": 206,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 136,
+    "reason": "句号",
+    "ch": "。",
+    "len": 136
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 3,
+  "n": 278,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 123,
+    "reason": "句号",
+    "ch": "！",
+    "len": 123
+   },
+   {
+    "at": 246,
+    "reason": "句号",
+    "ch": "！",
+    "len": 123
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 4,
+  "n": 245,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 101,
+    "reason": "标点",
+    "ch": "，",
+    "len": 101
+   },
+   {
+    "at": 223,
+    "reason": "句号",
+    "ch": "。",
+    "len": 122
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 16,
+  "n": 144,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 120,
+    "reason": "句号",
+    "ch": "。",
+    "len": 120
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 32,
+  "n": 277,
+  "new_parts": 3,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 105,
+    "reason": "句号",
+    "ch": "。",
+    "len": 105
+   },
+   {
+    "at": 232,
+    "reason": "句号",
+    "ch": "。",
+    "len": 127
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 34,
+  "n": 189,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 128,
+    "reason": "句号",
+    "ch": "。",
+    "len": 128
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "li": 48,
+  "n": 203,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 110,
+    "reason": "句号",
+    "ch": "。",
+    "len": 110
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 0,
+  "n": 221,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 107,
+    "reason": "句号",
+    "ch": "。",
+    "len": 107
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 1,
+  "n": 162,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 103,
+    "reason": "句号",
+    "ch": "。",
+    "len": 103
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 5,
+  "n": 151,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 123,
+    "reason": "句号",
+    "ch": "。",
+    "len": 123
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 11,
+  "n": 225,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 108,
+    "reason": "句号",
+    "ch": "！",
+    "len": 108
+   }
+  ]
+ },
+ {
+  "corpus": "高中经典",
+  "id": "hP_茶馆节选",
+  "title": "茶馆（节选）",
+  "li": 90,
+  "n": 142,
+  "new_parts": 2,
+  "old_parts": 0,
+  "audio": false,
+  "cuts": [
+   {
+    "at": 128,
+    "reason": "句号",
+    "ch": "！",
+    "len": 128
+   }
+  ]
+ }
+]

@@ -66,6 +66,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int)
     ap.add_argument("--ids")
+    ap.add_argument("--parts", help="只重生成指定段：intro / line<N> / vern / all（须配合 --ids）")
+    ap.add_argument("--dry-run", action="store_true", help="只预览切分，不调用 TTS")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
@@ -82,6 +84,78 @@ def main():
     for r in load("polyphones.json"):
         by_id.setdefault(r["id"], []).append(r)
     vern_rules = load("polyphones_vernacular.json")
+
+    wanted = J.parse_parts(args.parts)
+    if wanted and "all" in wanted:
+        all_lines = {"line%d" % i for i in range(len(poems[0]["lines"]))} if poems else set()
+        if args.dry_run:
+            for p in poems:
+                J.dry_run_parts(p, manifest["pieces"].get(p["id"]),
+                                all_lines | {"intro", "vern"})
+            return
+        args.force = True
+        wanted = None
+    if wanted:
+        if not args.ids:
+            raise SystemExit("--parts 须配合 --ids 指定篇目")
+        for p in poems:
+            J.dry_run_parts(p, manifest["pieces"].get(p["id"]), wanted)
+        if args.dry_run:
+            return
+        client = G.make_client()
+        failed = []
+        for p in poems:
+            pid = p["id"]
+            piece = manifest["pieces"].get(pid)
+            if not piece:
+                print("SKIP 无 manifest 条目", pid, flush=True)
+                continue
+            old_files = J.part_files(piece)
+            rules = by_id.get(pid, [])
+            legacy = pid == "p5上_0"
+            try:
+                new_piece = dict(piece)
+                for key in sorted(wanted):
+                    if key == "intro":
+                        if legacy:
+                            continue
+                        new_piece["intro"] = build_intro(client, p, AUDIO / pid, rules)
+                    elif key == "vern":
+                        vern = p.get("vernacular") or ""
+                        if not vern:
+                            continue
+                        new_piece["vern"] = J.build_segment(
+                            client, vern, AUDIO / pid, "vern", None, False,
+                            rules=vern_rules, with_marks=False)
+                        if legacy:
+                            new_piece["vern"]["voice"] = VOICE_TYPE
+                            new_piece["vern"]["voiceName"] = VOICE_NAME
+                            new_piece["vern"]["baseRate"] = BASE_RATE
+                    else:
+                        i = int(key[4:])
+                        if legacy or i >= len(p["lines"]):
+                            raise ValueError("line%d 不在可重生成范围" % i)
+                        line = p["lines"][i]
+                        src = J.apply_rules_to_pinyins(line["text"], line["pinyin"], rules)
+                        lines = list(new_piece.get("lines") or [])
+                        while len(lines) <= i:
+                            lines.append(None)
+                        lines[i] = J.build_segment(
+                            client, line["text"], AUDIO / pid, "line%d" % i,
+                            src, p.get("pinyinMode") != "key", rules)
+                        new_piece["lines"] = lines
+                manifest["pieces"][pid] = new_piece
+                json.dump(manifest, open(MANIFEST, "w", encoding="utf-8"),
+                          ensure_ascii=False, separators=(",", ":"))
+                J.prune_part_files(new_piece, old_files)
+                print("PART-OK", pid, p["title"], sorted(wanted), flush=True)
+            except Exception as exc:
+                failed.append((pid, str(exc)))
+                print("PART-FAIL", pid, type(exc).__name__, str(exc)[:160], flush=True)
+        print("段级完成，失败 %d 篇" % len(failed), flush=True)
+        for pid, err in failed:
+            print("  ", pid, err, flush=True)
+        return
 
     client = G.make_client()
     todo = [p for p in poems if args.force or not piece_files_ok(

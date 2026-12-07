@@ -1,0 +1,1002 @@
+[
+ {
+  "file": "poems.json",
+  "id": "g3上_33",
+  "title": "鹿柴",
+  "name": "鹿柴",
+  "got": "lùchái",
+  "right": "lù zhài",
+  "covered": true,
+  "ctx": "鹿柴是一座空旷的山。走进"
+ },
+ {
+  "file": "poems.json",
+  "id": "g3下_47",
+  "title": "九月九日忆山东兄弟",
+  "name": "重阳",
+  "got": "chóngyáng",
+  "right": "chóng yáng",
+  "covered": true,
+  "ctx": "重阳节这天，我一个人住在"
+ },
+ {
+  "file": "poems.json",
+  "id": "g5下_90",
+  "title": "秋夜将晓出篱门迎凉有感二首·其二",
+  "name": "华山",
+  "got": "huàshān",
+  "right": "huà shān",
+  "covered": true,
+  "ctx": "，一路向东流进大海；华山高得像有五千仞，简直"
+ },
+ {
+  "file": "poems.json",
+  "id": "g6上_105",
+  "title": "两小儿辩日",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "孔子往东边游历，路上看见"
+ },
+ {
+  "file": "poems.json",
+  "id": "g6上_105",
+  "title": "两小儿辩日",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "热得像把手伸进热水。孔子听了也没法判断，两个"
+ },
+ {
+  "file": "poems.json",
+  "id": "g6上_109",
+  "title": "过故人庄",
+  "name": "重阳",
+  "got": "chóngyáng",
+  "right": "chóng yáng",
+  "covered": true,
+  "ctx": "临走时他们约好，等到重阳节那天，还要再来一起"
+ },
+ {
+  "file": "poems.json",
+  "id": "g6下_113",
+  "title": "马诗二十三首·其五",
+  "name": "燕山",
+  "got": "yānshān",
+  "right": "yān shān",
+  "covered": false,
+  "ctx": "，沙子白得像一层雪，燕山上空的月亮弯得像个钩"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7上_6",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "这是孔子和弟子们关于学习、做"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7上_6",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "学习、做人的几段话。孔子说，学了以后按时温习"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7上_6",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "教的知识有没有温习？孔子说，温习旧知识能有新"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7上_6",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "回却不改其中的快乐。孔子又说，懂得学问的人不"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7上_6",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "到不好的就对照改正。孔子在河边说，时光像这流"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7上_6",
+  "title": "论语十二章",
+  "name": "曾子",
+  "got": "céngzi",
+  "right": "zēng zǐ",
+  "covered": true,
+  "ctx": "不也是有修养的人吗？曾子说，我每天多次检查自"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7上_15",
+  "title": "行军九日思长安故园",
+  "name": "重阳",
+  "got": "chóngyáng",
+  "right": "chóng yáng",
+  "covered": true,
+  "ctx": "重阳节勉强想去登高，却没"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7下_22",
+  "title": "木兰诗",
+  "name": "可汗",
+  "got": "kèhán",
+  "right": "kè hán",
+  "covered": true,
+  "ctx": "来昨夜看见征兵文书，可汗大规模点兵，军书一卷"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7下_22",
+  "title": "木兰诗",
+  "name": "可汗",
+  "got": "kèhán",
+  "right": "kè hán",
+  "covered": true,
+  "ctx": "的功，赏赐无数财物。可汗问她想要什么，木兰不"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7下_22",
+  "title": "木兰诗",
+  "name": "燕山",
+  "got": "yānshān",
+  "right": "yān shān",
+  "covered": false,
+  "ctx": "见爹娘的声音，只听见燕山胡马的啾啾鸣叫。木兰"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j7下_24",
+  "title": "陋室铭",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "西蜀有扬子云的亭子。孔子说：有什么简陋的呢？"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j8上_50",
+  "title": "富贵不能淫",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "待着，天下就太平。”孟子说：“这怎么能算大丈"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j8上_51",
+  "title": "生于忧患，死于安乐",
+  "name": "傅说",
+  "got": "fùshuō",
+  "right": "fù yuè",
+  "covered": true,
+  "ctx": "从田野耕作中被起用，傅说从筑墙的劳作中被起用"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j8下_73",
+  "title": "庄子与惠子游于濠梁之上",
+  "name": "庄子",
+  "got": "zhuāngzi",
+  "right": "zhuāng zǐ",
+  "covered": true,
+  "ctx": "庄子和惠子在濠水的桥上散"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j8下_73",
+  "title": "庄子与惠子游于濠梁之上",
+  "name": "庄子",
+  "got": "zhuāngzi",
+  "right": "zhuāng zǐ",
+  "covered": true,
+  "ctx": "子在濠水的桥上散步。庄子说：“鲦鱼在水里游得"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j8下_73",
+  "title": "庄子与惠子游于濠梁之上",
+  "name": "庄子",
+  "got": "zhuāngzi",
+  "right": "zhuāng zǐ",
+  "covered": true,
+  "ctx": "，怎么知道鱼快乐？”庄子说：“你不是我，怎么"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j8下_73",
+  "title": "庄子与惠子游于濠梁之上",
+  "name": "庄子",
+  "got": "zhuāngzi",
+  "right": "zhuāng zǐ",
+  "covered": true,
+  "ctx": "一点是完全确定的。”庄子说：“请从最初的话题"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j9上_95",
+  "title": "曹刿论战",
+  "name": "长勺",
+  "got": "zhǎngsháo",
+  "right": "cháng sháo",
+  "covered": false,
+  "ctx": "请让我跟去。”两军在长勺交战，庄公要击鼓进军"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j9上_103",
+  "title": "山坡羊·潼关怀古",
+  "name": "华山",
+  "got": "huàshān",
+  "right": "huà shān",
+  "covered": true,
+  "ctx": "；潼关外有黄河、内有华山，地势十分险要。遥望"
+ },
+ {
+  "file": "poems_junior.json",
+  "id": "j9下_125",
+  "title": "山坡羊·骊山怀古",
+  "name": "阿房",
+  "got": "āfáng",
+  "right": "ē páng",
+  "covered": true,
+  "ctx": "在骊山上向四处张望，阿房宫早已被一把大火烧掉"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必上_12",
+  "title": "师说",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "圣人没有固定的老师，孔子曾向郯子、苌弘、师襄"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必上_12",
+  "title": "师说",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "郯子这些人贤能比不上孔子，但孔子说三人行必有"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必上_12",
+  "title": "师说",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "人贤能比不上孔子，但孔子说三人行必有我师。所"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "孔子说，因为我比你们年纪"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "而且懂得做人的道义。孔子对他微微一笑。孔子又"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "。孔子对他微微一笑。孔子又问冉有，冉有说方六"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "己的志向和三人不同。孔子说没关系，也只是各言"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "吹吹风，唱着歌回家。孔子长叹一声说，我赞成曾"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "他们三人的话怎么样？孔子说也只是各言其志罢了"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "曾皙问为什么笑子路，孔子说治理国家靠礼，他说"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "冉有说的不是国家吗，孔子说六七十里、五六十里"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "西华说的不是国家吗，孔子说宗庙会盟不是诸侯是"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "子路",
+  "got": "zilù",
+  "right": "zǐ lù",
+  "covered": true,
+  "ctx": "们，你们打算怎样做？子路轻率地回答：拥有一千"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_19",
+  "title": "子路、曾皙、冉有、公西华侍坐",
+  "name": "子路",
+  "got": "zilù",
+  "right": "zǐ lù",
+  "covered": true,
+  "ctx": "罢了。曾皙问为什么笑子路，孔子说治理国家靠礼"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "文公称霸的事，孟子说孔子的门徒不谈这些，所以"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "公、晋文公称霸的事，孟子说孔子的门徒不谈这些"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "怎样的德行才能称王，孟子说安抚百姓而称王，没"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "王问自己能不能做到，孟子说能，并举出他用羊换"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "换；百姓认为他吝啬，孟子却说他有不忍之心，这"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "着说自己确实说不清。孟子说这正是仁爱之道，因"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "份心为什么合于王道？孟子用\"能举起百钧的重量"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "、统治中原安抚四夷；孟子说用现在的做法去求这"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "？宣王说自己糊涂，请孟子辅佐他、明白地教他。"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_20",
+  "title": "齐桓晋文之事",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "辅佐他、明白地教他。孟子说没有固定产业却有固"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_30",
+  "title": "阿房宫赋",
+  "name": "阿房",
+  "got": "āfáng",
+  "right": "ē páng",
+  "covered": true,
+  "ctx": "，蜀山树木砍伐净尽，阿房宫建成了。它覆盖三百"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_30",
+  "title": "阿房宫赋",
+  "name": "燕赵",
+  "got": "yānzhào",
+  "right": "yān zhào",
+  "covered": false,
+  "ctx": "三十六年都没能见到。燕赵韩魏齐楚的珍宝，是几"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_31",
+  "title": "六国论",
+  "name": "燕赵",
+  "got": "yānzhào",
+  "right": "yān zhào",
+  "covered": false,
+  "ctx": "灭亡，齐国也免不了。燕赵两国的君主起初有长远"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h必下_31",
+  "title": "六国论",
+  "name": "燕赵",
+  "got": "yānzhào",
+  "right": "yān zhào",
+  "covered": false,
+  "ctx": "却不能坚持到底。况且燕赵正处在秦国几乎把别国"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_36",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "孔子说，君子吃饭不追求吃"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_36",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "才停下，难道不远吗？孔子说，堆山只差一筐土就"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_36",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "惧。颜渊问什么是仁，孔子说约束自己、言行合于"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_36",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "？颜渊请问具体条目，孔子说不合礼的不要看、不"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_36",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "一个字可以终身奉行，孔子说大概是\"恕\"吧：自"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_36",
+  "title": "论语十二章",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "的，不要强加给别人。孔子又说，学生们为什么不"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_36",
+  "title": "论语十二章",
+  "name": "曾子",
+  "got": "céngzi",
+  "right": "zēng zǐ",
+  "covered": true,
+  "ctx": "朴配合得当才是君子。曾子说，读书人不能没有远"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_38",
+  "title": "人皆有不忍人之心",
+  "name": "孟子",
+  "got": "mèngzi",
+  "right": "mèng zǐ",
+  "covered": true,
+  "ctx": "孟子说，人都有怜悯体恤别"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_40",
+  "title": "五石之瓠",
+  "name": "庄子",
+  "got": "zhuāngzi",
+  "right": "zhuāng zǐ",
+  "covered": true,
+  "ctx": "惠子对庄子说，魏王送给我大葫芦"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_40",
+  "title": "五石之瓠",
+  "name": "庄子",
+  "got": "zhuāngzi",
+  "right": "zhuāng zǐ",
+  "covered": true,
+  "ctx": "它没有用处把它砸了。庄子说，您实在是不善于使"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选上_41",
+  "title": "兼爱",
+  "name": "墨子",
+  "got": "mòzi",
+  "right": "mò zǐ",
+  "covered": false,
+  "ctx": "互相憎恶就混乱；所以墨子说不可以不鼓励爱人，"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "抵。天汉元年，且鞮侯单于刚即位，怕汉朝袭击，"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "匈奴使者回去，并厚赠单于，答谢他的好意。苏武"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "了匈奴，备办财物送给单于；单于却更加骄横，不"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "，备办财物送给单于；单于却更加骄横，不像汉朝"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "划反叛，打算暗中劫持单于的母亲阏氏归汉；虞常"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "他财物。一个多月后，单于出猎，只有阏氏子弟在"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "中一人夜里逃走告发，单于子弟发兵交战，缑王等"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "人战死，虞常被活捉。单于派卫律审理此案，张胜"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "。虞常果然供出张胜。单于大怒，召集贵族商议，"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "；左伊秩訾说如果谋害单于，又该怎样加重处罚呢"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "，不如让他们都投降。单于派卫律召苏武受审，苏"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "着用车把他运回营帐；单于敬佩他的气节，早晚派"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "。苏武的伤渐渐好转，单于派使者劝他，正遇上会"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "先斩虞常，说张胜谋杀单于近臣，按罪当死，单于"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "单于近臣，按罪当死，单于招募投降的人可以赦罪"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "，我凭什么见你？况且单于信任你，让你决定人的"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "知道胁迫不了他，禀告单于；单于更加想使他投降"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "迫不了他，禀告单于；单于更加想使他投降，把他"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "落光了。过了五六年，单于的弟弟於靬王到北海一"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "去见苏武。很久以后，单于派李陵到北海，替苏武"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "苏武备酒设乐，劝他说单于听说他和苏武一向交情"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "述了经过，并教使者对单于说，天子在上林苑射猎"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "大喜，照常惠的话责备单于，单于看着左右很惊讶"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "照常惠的话责备单于，单于看着左右很惊讶，向汉"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "单于",
+  "got": "chányú",
+  "right": "chán yú",
+  "covered": true,
+  "ctx": "罪说苏武等人确实在。单于召集苏武旧日的部下，"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "阏氏",
+  "got": "èshì",
+  "right": "yān zhī",
+  "covered": true,
+  "ctx": "算暗中劫持单于的母亲阏氏归汉；虞常在汉朝时一"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_47",
+  "title": "苏武传(节选)",
+  "name": "阏氏",
+  "got": "èshì",
+  "right": "yān zhī",
+  "covered": true,
+  "ctx": "月后，单于出猎，只有阏氏子弟在；虞常等七十多"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "name": "华山",
+  "got": "huàshān",
+  "right": "huà shān",
+  "covered": true,
+  "ctx": "弱天下百姓；然后凭借华山作城墙、黄河作护城河"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "name": "孔子",
+  "got": "kǒngzi",
+  "right": "kǒng zǐ",
+  "covered": true,
+  "ctx": "能赶不上普通人，没有孔子墨子的贤能，也没有陶"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "name": "墨子",
+  "got": "mòzi",
+  "right": "mò zǐ",
+  "covered": false,
+  "ctx": "不上普通人，没有孔子墨子的贤能，也没有陶朱猗"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选中_48",
+  "title": "过秦论·上篇",
+  "name": "燕赵",
+  "got": "yānzhào",
+  "right": "yān zhào",
+  "covered": false,
+  "ctx": "陈涉的地位并不比齐楚燕赵韩魏宋卫中山的君主尊"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选下_56",
+  "title": "孔雀东南飞",
+  "name": "华山",
+  "got": "huàshān",
+  "right": "huà shān",
+  "covered": true,
+  "ctx": "两人合葬在一起，埋在华山旁边，东西两边种上松"
+ },
+ {
+  "file": "poems_senior.json",
+  "id": "h选下_66",
+  "title": "石钟山记",
+  "name": "庄子",
+  "got": "zhuāngzi",
+  "right": "zhuāng zǐ",
+  "covered": true,
+  "ctx": "；那窾坎镗鞳声，是魏庄子的歌钟；古人没有欺骗"
+ },
+ {
+  "file": "poems_senior_prose.json",
+  "id": "hP_阿Q正传节选",
+  "title": "阿Q正传（节选）",
+  "name": "老子",
+  "got": "lǎozi",
+  "right": "lǎo zǐ",
+  "covered": false,
+  "ctx": "输了就心里想“儿子打老子”，用“忘却”这一祖"
+ }
+]

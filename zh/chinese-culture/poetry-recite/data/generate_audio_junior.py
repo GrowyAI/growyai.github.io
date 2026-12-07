@@ -22,6 +22,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import generate_audio as G                                    # noqa: E402
+import chunk_rule                                             # noqa: E402
 from tencentcloud.tts.v20190823 import models                 # noqa: E402
 from pypinyin import pinyin as pypinyin, Style                # noqa: E402
 
@@ -32,7 +33,7 @@ VOICE_TYPE = 0
 VOICE_NAME = "亲和女声"
 BASE_RATE = 1.0
 SAMPLE_RATE = 16000
-CHUNK_LIMIT = 120
+CHUNK_LIMIT = 140                # 新规则：<=140 整段，>140 在第100-140字窗口标点后切
 CJK = re.compile(r"[\u3400-\u9fff\U00020000-\U0002ffff]")
 PUNCT = "，。！？；：、,.!?;:"
 QUOTES = "“”‘’"
@@ -113,16 +114,8 @@ def ssml_from_pinyins(text, pinyins, all_hanzi):
 
 
 def chunk_spans(text, limit=CHUNK_LIMIT):
-    spans, start, buf = [], 0, ""
-    for i, ch in enumerate(text):
-        buf += ch
-        if len(buf) >= limit and ch in PUNCT:
-            spans.append((start, i + 1)); start, buf = i + 1, ""
-        elif len(buf) >= limit:
-            spans.append((start, i + 1)); start, buf = i + 1, ""
-    if start < len(text):
-        spans.append((start, len(text)))
-    return spans or [(0, len(text))]
+    """新规则统一入口（data/chunk_rule.py）。limit 保留兼容参数。"""
+    return chunk_rule.spans(text, hi=limit)
 
 
 def synthesize(client, ssml, path):
@@ -208,6 +201,67 @@ def build_segment(client, text, folder, stem, pinyins=None, all_hanzi=False,
     return {"parts": parts, "duration": total}
 
 
+def parse_parts(spec):
+    """--parts 规格：逗号分隔 intro / line<N> / vern / all。"""
+    if not spec:
+        return None
+    wanted = set()
+    for tok in spec.split(","):
+        tok = tok.strip()
+        if tok in ("intro", "vern"):
+            wanted.add(tok)
+        elif re.fullmatch(r"line\d+", tok):
+            wanted.add(tok)
+        elif tok == "all":
+            wanted.add("all")
+        else:
+            raise ValueError("非法 --parts 项：%r（可用 intro / line<N> / vern / all）" % tok)
+    return wanted
+
+
+def part_files(piece):
+    segs = [piece.get("intro")] + list(piece.get("lines") or []) + [piece.get("vern")]
+    out = set()
+    for seg in segs:
+        for part in (seg or {}).get("parts") or []:
+            out.add(part["file"])
+    return out
+
+
+def prune_part_files(piece, old_files, root=ROOT):
+    """删除被新切分替换掉的旧 part mp3（只删本段不再引用的）。"""
+    used = part_files(piece)
+    for rel in sorted(old_files - used):
+        path = root / rel
+        if path.exists():
+            path.unlink()
+            print("  prune", rel)
+
+
+def dry_run_parts(p, piece, wanted):
+    """只打印将重做哪些段、切点如何变，不发 TTS、不写文件。"""
+    pid = p["id"]
+    print("DRY %s %s" % (pid, p.get("title") or ""))
+    for key in sorted(wanted):
+        if key in ("all", "intro"):
+            continue
+        if key == "vern":
+            text = p.get("vernacular") or ""
+            seg = (piece or {}).get("vern")
+        else:
+            i = int(key[4:])
+            if i >= len(p["lines"]):
+                print("  %s 不存在" % key)
+                continue
+            text = p["lines"][i]["text"]
+            seg = ((piece or {}).get("lines") or [])[i] if piece and i < len(piece["lines"]) else None
+        old = len(seg.get("parts") or []) if seg else 0
+        spans = chunk_rule.spans(text)
+        print("  %-8s %4d字  part %d→%d  切点=%s" %
+              (key, len(text), old, len(spans),
+               ",".join("%d(%s)" % (e, text[e - 1]) for a, e in spans[:-1]) or "无"))
+
+
 def piece_files_ok(piece):
     if not piece or piece.get("voice") != VOICE_TYPE:
         return False
@@ -227,6 +281,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, help="只处理前 N 篇（试点）")
     ap.add_argument("--ids", help="逗号分隔 id")
+    ap.add_argument("--parts", help="只重生成指定段：intro / line<N> / vern / all（须配合 --ids）")
+    ap.add_argument("--dry-run", action="store_true", help="只预览切分，不调用 TTS")
     ap.add_argument("--force", action="store_true", help="忽略已完成条目重新生成")
     args = ap.parse_args()
 
@@ -242,6 +298,78 @@ def main():
         poems = [p for p in poems if p["id"] in wanted]
     if args.limit:
         poems = poems[:args.limit]
+
+    wanted = parse_parts(args.parts)
+    if wanted and "all" in wanted:
+        all_lines = {"line%d" % i for i in range(len(poems[0]["lines"]))} if poems else set()
+        if args.dry_run:
+            for p in poems:
+                dry_run_parts(p, manifest["pieces"].get(p["id"]),
+                              all_lines | {"intro", "vern"})
+            return
+        args.force = True
+        wanted = None
+    if wanted:
+        if not args.ids:
+            raise SystemExit("--parts 须配合 --ids 指定篇目")
+        for p in poems:
+            dry_run_parts(p, manifest["pieces"].get(p["id"]), wanted)
+        if args.dry_run:
+            return
+        client = G.make_client()
+        if wanted:
+            failed = []
+            for p in poems:
+                pid = p["id"]
+                piece = manifest["pieces"].get(pid)
+                if not piece:
+                    print("SKIP 无 manifest 条目", pid, flush=True)
+                    continue
+                old_files = part_files(piece)
+                rules = by_id.get(pid, [])
+                try:
+                    new_piece = dict(piece)
+                    intro = p["title"] + "，" + p["dynasty"] + "，" + (p["author"] or "佚名") + "。"
+                    intro_py = (p["titlePinyin"] + [None] + p["dynastyPinyin"] + [None] +
+                                p["authorPinyin"] + [None])
+                    for key in wanted:
+                        if key == "intro":
+                            src = apply_rules_to_pinyins(intro, intro_py, rules)
+                            new_piece["intro"] = build_segment(
+                                client, intro, AUDIO / pid, "intro", src, False, rules, False)
+                        elif key == "vern":
+                            vern = p.get("vernacular") or ""
+                            if not vern:
+                                continue
+                            new_piece["vern"] = build_segment(
+                                client, vern, AUDIO / pid, "vern",
+                                vern_pinyins(vern, vern_rules), False,
+                                rules=vern_rules, with_marks=False)
+                        else:
+                            i = int(key[4:])
+                            if i >= len(p["lines"]):
+                                raise ValueError("line%d 不存在（共 %d 段）" % (i, len(p["lines"])))
+                            line = p["lines"][i]
+                            src = apply_rules_to_pinyins(line["text"], line["pinyin"], rules)
+                            lines = list(new_piece.get("lines") or [])
+                            while len(lines) <= i:
+                                lines.append(None)
+                            lines[i] = build_segment(
+                                client, line["text"], AUDIO / pid, "line%d" % i,
+                                src, p.get("pinyinMode") != "key", rules)
+                            new_piece["lines"] = lines
+                    manifest["pieces"][pid] = new_piece
+                    json.dump(manifest, open(MANIFEST, "w", encoding="utf-8"),
+                              ensure_ascii=False, separators=(",", ":"))
+                    prune_part_files(new_piece, old_files)
+                    print("PART-OK", pid, p["title"], sorted(wanted), flush=True)
+                except Exception as exc:
+                    failed.append((pid, str(exc)))
+                    print("PART-FAIL", pid, type(exc).__name__, str(exc)[:160], flush=True)
+            print("段级完成，失败 %d 篇" % len(failed), flush=True)
+            for pid, err in failed:
+                print("  ", pid, err, flush=True)
+            return
 
     client = G.make_client()
     todo = [p for p in poems if args.force or not piece_files_ok(manifest["pieces"].get(p["id"]))]

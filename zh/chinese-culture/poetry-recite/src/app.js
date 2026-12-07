@@ -700,9 +700,13 @@
     if (seg.kind === 'intro') playAudioSegment('line', 0, 0);
     else if (seg.kind === 'line') playAudioSegment('line', seg.li, seg.partIdx + 1);
     else if (seg.kind === 'vern') {
-      var d = seg.done;
-      audioSegment = null;
-      if (d) d();
+      // 解说/总结按标点切成多个 part，必须逐段播完再回调，否则只播第一段
+      if (seg.partIdx + 1 < seg.seg.parts.length) {
+        playAudioSegment('vern', seg.li, seg.partIdx + 1, seg.done);
+      } else {
+        var d = seg.done;
+        if (d) d();
+      }
     }
   }
 

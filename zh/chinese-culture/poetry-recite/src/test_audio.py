@@ -115,6 +115,34 @@ def main():
         ok &= check("无音频篇目回退浏览器朗读", page.evaluate("window.__spoken.length") > 0,
                     str(page.evaluate("window.__spoken.map(function(u){return u.text;})")[:2]))
 
+        # 多 part 解说：每一段都必须播放，不能第一段结束就回调
+        page.goto(URL)
+        page.wait_for_timeout(300)
+        page.locator('.corpus-btn[data-corpus="junior"]').click()
+        page.wait_for_timeout(120)
+        page.locator('.poem-item[data-id="j7上_4"]').click()
+        page.wait_for_timeout(120)
+        if not page.locator("#readVern").evaluate("e => e.classList.contains('on')"):
+            page.locator("#readVern").click()
+        page.locator("#loopMode").select_option("off")
+        page.evaluate("window.__audioLog = []")
+        page.locator("#play").click()
+        page.wait_for_timeout(120)
+        end_audio(page)  # intro -> line 0
+        page.wait_for_function("window.__audioLog.some(function(e){return e.ev==='play' && e.detail.indexOf('line:0:0')===0;})", timeout=3000)
+        page.wait_for_timeout(120)
+        end_audio(page)  # line 0 -> vern part 0
+        page.wait_for_function("window.__audioLog.some(function(e){return e.ev==='play' && e.detail.indexOf('vern:0:0')===0;})", timeout=3000)
+        page.wait_for_timeout(120)
+        end_audio(page)  # vern part 0 -> vern part 1
+        page.wait_for_timeout(200)
+        ev = audio_events(page)
+        ok &= check("多段解说播完第一段后继续下一段",
+                    any(x.startswith("play:vern:0:1") for x in ev), str([x for x in ev if x.startswith("play:vern")]))
+        end_audio(page)  # vern part 1 (last) -> loop done
+        page.wait_for_timeout(200)
+        ok &= check("多段解说最终停止", page.evaluate("window.__audioEl.paused") is True)
+
         ok &= check("无 JS 异常", len(errors) == 0, "; ".join(errors[:3]))
         browser.close()
         print("RESULT:", "ALL PASS" if ok else "SOME FAILED")

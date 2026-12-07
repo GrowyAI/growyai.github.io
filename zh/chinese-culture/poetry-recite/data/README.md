@@ -41,7 +41,7 @@
 | `generate_v800_samples.py` | 800 万免费档音色对比：智云 `101004` / 亲和女声 `0` / 智萌 `101015` × 古诗/古文/现代文，默认 `Speed=0`（1.0×）；试听页 `samples/v800_normal/index.html`，旧 0.7× 版在 `samples/v800/` |
 | `generate_audio.py` | 小学必背音频生成；默认 8 篇试点，`--primary` 全量 123 篇，`--ids` 指定篇目重生成，`--all` 全量；所有模式均合并进现有清单；SSML 统一包 `<speak>`，规则按 `id` 读取并同时作用于题注/正文 |
 | `generate_audio_junior.py` / `generate_audio_senior.py` / `generate_audio_primary_prose.py` | 初中必背 126 篇 / 高中必背 70 篇 / 小学经典 11 篇音频生成；亲和女声 `0`（1.0×），逐条/逐段写 `voice/baseRate/sampleRate`，逐字字幕校验 |
-| `polyphones_vernacular.json` / `VERN_MULTIPHONE_REVIEW.md` | 解说/总结 TTS 多音字规则（20 条，如「买种」zhǒng、「孔子」zǐ）与审校稿；`scope: "vernacular"` 与正文规则分开 |
+| `polyphones_vernacular.json` / `VERN_MULTIPHONE_REVIEW.md` | 解说/总结 TTS 多音字规则（21 条，如「买种」zhǒng、「孔子」zǐ、「够不着」zháo）与审校稿；`scope: "vernacular"` 与正文规则分开 |
 | `SUMMARY_PROMPT.md` | 现代白话文总结的「剧透式归纳」口径（100–200 字写作要求，审核按 50–300 字；最后一句点明意图；不引外部赏析） |
 | `SUMMARY_SAMPLES.md` / `SUMMARY_INTENT_SAMPLES.md` | 总结写法试点记录（压缩版 vs 剧透式归纳、意图句位置），历史底稿 |
 | `SUMMARY_小学_REVIEW.md` / `SUMMARY_初中_REVIEW.md` / `SUMMARY_高中_REVIEW.md` | 现代白话文总结审校稿，11 / 20 / 13 篇共 44 篇，2026-12-05 用户确认后由 `apply_vernacular.py` 入库 |
@@ -50,6 +50,7 @@
 | `audio_manifest.json` | 音频清单：题注 / 正文 / 解说的文件路径、时长、逐字 timestamps |
 | `scan_audio_health.py` | 只读音频体检：文件、时长、异常静音；输出 `AUDIO_HEALTH.md` 与 `audio_pause_candidates.json` |
 | `AUDIO_HEALTH.md` / `audio_pause_candidates.json` | 音频体检报告与停顿候选（A5+B2），含 5 组 A/B 试听样本说明 |
+| `PENDING_REWORK.md` / `long_paragraph_queue.json` / `resplit_plan.py` / `resplit_plan.json` | 待返工清单与重切方案：剪静音试听否决、改为重新生成；新方案 ≤140 单条、>140 在第 100–140 字窗口句号后切，295 段 / 83 篇（其中 108 段 / 53 篇 / 24,903 字需重生成）。拼音已全量校对（135 处，`PINYIN_AUDIT.md`）；切分规则唯一源 `chunk_rule.py`，三个生成脚本支持 `--parts` 段级重做 + `--dry-run`；`src/test_audio_preflight.py` 为前置测试。用户允许前不生成音频 |
 | `DUPLICATES.md` | 重复篇目统计与合并建议（A6），只读报告 |
 | `JUNIOR_NOTES_DRAFT.md` | 初中注释 5 篇样本草案（B3），2026-12-03 已审校入库，保留作历史底稿 |
 | `NOTES_PILOT_REVIEW.md` | 注释试点 11 篇审校稿（5 篇草案审校 + 6 篇跨语料样本），每条含正文精确 key、白话释义与依据来源 URL |
@@ -90,7 +91,7 @@
 - **作者归属**：《画》按 2024 统编版一上「日积月累」只列诗题、不署作者；王维说缺乏文献依据，故存 `dynasty: ""`、`author: "佚名"`。其他未署作者篇目同样按佚名处理。
 - **总字数**：正文 4,813 字，每字一个独立可高亮单元。
 - **拼音**：`lines[].pinyin` 与 `lines[].text` 等长，汉字位置为带调拼音（如 `chuáng`），标点位置为 `null`。
-- **多音字**：90 条按篇目 id 限定的覆盖规则，按现行教材规范读音；另有解说/总结专用规则 20 条（见 `polyphones_vernacular.json`）。
+- **多音字**：90 条按篇目 id 限定的覆盖规则，按现行教材规范读音；另有解说/总结专用规则 21 条（见 `polyphones_vernacular.json`）。
 - **字词解析**：123 篇全覆盖，每篇 2-30 条白话释义，自撰不抄教辅。同名篇目（如两篇《绝句》）用 `标题|年级册次` 作为键分别撰写，构建时优先取专属注释。
 - **解说**：123 篇全覆盖，每篇一段大白话。按 `VERNACULAR_PROMPT.md` 由 LLM 生成后经反幻觉修订，只保留原文、标题、作者、注释支撑得住的内容。
 
@@ -135,7 +136,7 @@
 
 ## 已知限制与后续设想
 
-1. **多音字覆盖仍可能不全**：pypinyin 对文言虚词把握一般；已发现的错读按权威来源逐条修正（2026-12-05 修正 28 处），仍建议抽听校对。
+1. **多音字覆盖仍可能不全**：pypinyin 对文言虚词把握一般；已发现的错读按权威来源逐条修正（2026-12-05 修正 28 处；2026-12-06 小学经典课文修正 6 处：乌鸦喝水「着 zháo/地 de」、母鸡「长 cháng」、白鹅「相 xiàng」、少年闰土「种 zhòng」、燕子「为 wéi」），仍建议抽听校对。
 2. **重复篇目**：391 条数据中仅两首不同《绝句》同标题，无正文重复、无跨语料重复；报告见 `DUPLICATES.md`，不建议合并。
 3. **文言断句**：文言文按原文换行，长文按自然段/句切分；朗读节奏由音频字幕驱动。
 4. **英文翻译**：用户 2026-12-04 提出的差异化设想（讲解/总结译英），尚未实现。

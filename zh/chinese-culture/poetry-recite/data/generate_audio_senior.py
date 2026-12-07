@@ -93,6 +93,8 @@ def main():
     ap.add_argument("--repair", action="store_true", help="只重做错音行")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--ids", help="逗号分隔 id")
+    ap.add_argument("--parts", help="只重生成指定正文段：line<N> / all（须配合 --ids）")
+    ap.add_argument("--dry-run", action="store_true", help="只预览切分，不调用 TTS")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
     if args.repair:
@@ -108,6 +110,68 @@ def main():
         poems = [p for p in poems if p["id"] in wanted]
     if args.limit:
         poems = poems[:args.limit]
+
+    wanted = J.parse_parts(args.parts)
+    if wanted and "all" in wanted:
+        all_lines = {"line%d" % i for i in range(len(poems[0]["lines"]))} if poems else set()
+        if args.dry_run:
+            for p in poems:
+                J.dry_run_parts(p, manifest["pieces"].get(p["id"]), all_lines)
+            return
+        args.force = True
+        wanted = None
+    if wanted:
+        if not args.ids:
+            raise SystemExit("--parts 须配合 --ids 指定篇目")
+        bad = sorted(k for k in wanted if k not in ("intro", "vern") and not k.startswith("line"))
+        if bad:
+            raise SystemExit("高中必背只有正文段：%s" % bad)
+        for p in poems:
+            J.dry_run_parts(p, manifest["pieces"].get(p["id"]),
+                            {k for k in wanted if k.startswith("line")})
+        if args.dry_run:
+            return
+        client = G.make_client()
+        by_id = {}
+        for r in load("polyphones.json"):
+            by_id.setdefault(r["id"], []).append(r)
+        failed = []
+        for p in poems:
+            pid = p["id"]
+            piece = manifest["pieces"].get(pid)
+            if not piece:
+                print("SKIP 无 manifest 条目", pid, flush=True)
+                continue
+            old_files = J.part_files(piece)
+            rules = by_id.get(pid, [])
+            try:
+                new_piece = dict(piece)
+                lines = list(new_piece.get("lines") or [])
+                for key in sorted(wanted):
+                    i = int(key[4:])
+                    if i >= len(p["lines"]):
+                        raise ValueError("line%d 不存在（共 %d 段）" % (i, len(p["lines"])))
+                    line = p["lines"][i]
+                    src = J.apply_rules_to_pinyins(line["text"], line["pinyin"], rules)
+                    while len(lines) <= i:
+                        lines.append(None)
+                    lines[i] = J.build_segment(
+                        client, line["text"], ROOT / "audio" / pid, "line%d" % i,
+                        src, p.get("pinyinMode") != "key", rules)
+                new_piece["lines"] = lines
+                manifest["pieces"][pid] = new_piece
+                json.dump(manifest, open(MANIFEST, "w", encoding="utf-8"),
+                          ensure_ascii=False, separators=(",", ":"))
+                J.prune_part_files(new_piece, old_files)
+                print("PART-OK", pid, p["title"], sorted(wanted), flush=True)
+            except Exception as exc:
+                failed.append((pid, str(exc)))
+                print("PART-FAIL", pid, type(exc).__name__, str(exc)[:160], flush=True)
+        print("段级完成，失败 %d 篇" % len(failed), flush=True)
+        for pid, err in failed:
+            print("  ", pid, err, flush=True)
+        return
+
     todo = [p for p in poems if args.force or not senior_files_ok(manifest["pieces"].get(p["id"]))]
     print("待生成 %d / 选定 %d（已完成 %d）" %
           (len(todo), len(poems), len(poems) - len(todo)), flush=True)
