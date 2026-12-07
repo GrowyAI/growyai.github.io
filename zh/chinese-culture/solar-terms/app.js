@@ -22,6 +22,16 @@
       zh: '一起来用中英文认识四季的变化。搜一搜、读一读，再挑战一下。',
       en: 'Let’s explore how the four seasons change, in Chinese and English. Search, read, challenge.'
     },
+    introTitle: { zh: '二十四节气是什么？', en: 'What are the 24 Solar Terms?' },
+    introText: {
+      zh: '二十四节气是中国五千年传统文化中，非常贴近每个人生活的一部分。它讲述一年里大自然的细微变化，而且古今中外都是相通的。在这里，有通俗易懂的中英文，讲清每个节气的由来、三候、和常见习俗。',
+      en: 'The 24 Solar Terms are part of China’s 5,000-year cultural tradition and close to everyday life. They describe the subtle changes in nature over a year — changes that people everywhere, past and present, can recognize. Here, plain and easy-to-read Chinese and English clearly explain each term’s origin, its three pentads, and common customs.'
+    },
+    songTitle: { zh: '二十四节气歌', en: 'The Solar Terms Rhyme' },
+    songNote: {
+      zh: '传统歌谣 · 仅中文与拼音，不附英文译词',
+      en: 'Traditional rhyme · Chinese and pinyin only, with no English wording'
+    },
     search: { zh: '搜节气，也可以搜正文里的词，比如 饺子 / dumpling', en: 'Search a term or a word inside, e.g. 饺子 / dumpling' },
     all: { zh: '全部', en: 'All' },
     spring: { zh: '春', en: 'Spring' },
@@ -77,6 +87,19 @@
   var RATE_OPTIONS = [0.9, 1.1, 1.4];
   var RATE_KEYS = ['rateSlow', 'rateNormal', 'rateFast'];
 
+  // Traditional name rhyme. No English wording is supplied: there is no
+  // authoritative translation, and invented lines would be misleading.
+  var SONG_LINES = [
+    { zh: '春雨惊春清谷天', pinyin: 'chūn yǔ jīng chūn qīng gǔ tiān',
+      ids: ['lichun', 'yushui', 'jingzhe', 'chunfen', 'qingming', 'guyu'] },
+    { zh: '夏满芒夏暑相连', pinyin: 'xià mǎn máng xià shǔ xiāng lián',
+      ids: ['lixia', 'xiaoman', 'mangzhong', 'xiazhi', 'xiaoshu', 'dashu'] },
+    { zh: '秋处露秋寒霜降', pinyin: 'qiū chǔ lù qiū hán shuāng jiàng',
+      ids: ['liqiu', 'chushu', 'bailu', 'qiufen', 'hanlu', 'shuangjiang'] },
+    { zh: '冬雪雪冬小大寒', pinyin: 'dōng xuě xuě dōng xiǎo dà hán',
+      ids: ['lidong', 'xiaoxue', 'daxue', 'dongzhi', 'xiaohan', 'dahan'] }
+  ];
+
   function stored(key, fallback) {
     try { return localStorage.getItem(key) || fallback; } catch (e) { return fallback; }
   }
@@ -94,6 +117,7 @@
     })(),
     season: 'all',
     query: '',
+    songOpen: false,
     tab: 'learn',
     focusUnit: null,
     currentTerm: null,
@@ -124,6 +148,16 @@
     });
   }
   function termName(term) { return state.uiLang === 'zh' ? term.name_zh : term.name_en; }
+  function groupTitle(term, kind) {
+    if (state.uiLang === 'zh') {
+      if (kind === 'why') return '为什么叫「' + term.name_zh + '」';
+      if (kind === 'pentad') return term.name_zh + '的三候';
+      return term.name_zh + '的习俗';
+    }
+    if (kind === 'why') return 'why is it called ' + term.name_en;
+    if (kind === 'pentad') return 'the three periods of ' + term.name_en;
+    return 'Customs of ' + term.name_en;
+  }
   function seasonName(term) { return term.seasonLabel[state.uiLang]; }
   function unitLabel(unit) { return unit.label[state.uiLang]; }
   function termNo(n) { return String(n); }
@@ -472,6 +506,29 @@
       }).join('') + '</div></section>';
   }
 
+  function introHtml() {
+    return '<section class="intro-card">' +
+      '<h2>' + esc(t('introTitle')) + '</h2>' +
+      '<p class="intro-text zh">' + esc(I18N.introText.zh) + '</p>' +
+      '<p class="intro-text en">' + esc(I18N.introText.en) + '</p>' +
+      '</section>';
+  }
+
+  function songHtml() {
+    return '<details class="fold-card song-card"' + (state.songOpen ? ' open' : '') + ' id="songDetails">' +
+      '<summary>' + esc(t('songTitle')) + '<small>' + esc(t('songNote')) + '</small></summary>' +
+      '<div class="song-lines">' + SONG_LINES.map(function (line) {
+        var links = line.ids.map(function (id) {
+          var term = BY_ID[id];
+          return term ? '<a href="#/term/' + id + '">' + esc(term.name_zh) + '</a>' : '';
+        }).join('');
+        return '<div class="song-line">' +
+          '<div class="song-lyric"><span class="song-han">' + esc(line.zh) + '</span>' +
+          '<span class="song-pinyin">' + esc(line.pinyin) + '</span></div>' +
+          '<div class="song-terms">' + links + '</div></div>';
+      }).join('') + '</div></details>';
+  }
+
   function cardHtml(term) {
     return '<a class="term-card season-' + term.season + '" href="#/term/' + term.id + '">' +
       '<span class="season-tag">' + esc(term.seasonLabel.zh) + ' · ' + esc(term.seasonLabel.en) + '</span>' +
@@ -505,6 +562,7 @@
     app.innerHTML = headerHtml('/zh/', 'backHomeAria') + '<main class="wrap">' +
       '<h1 class="page-title">' + esc(t('title')) + '</h1>' +
       '<p class="page-sub">' + esc(t('subtitle')) + '</p>' +
+      introHtml() + songHtml() +
       (lastTerm ? '<p class="continue-row">' + esc(t('continueLabel')) +
         '<a href="#/term/' + lastTerm.id + '"><img class="continue-image" src="' + esc(lastTerm.image) + '" alt=""> ' + esc(termName(lastTerm)) + '</a></p>' : '') +
       '<div class="search-row"><input id="searchInput" type="search" autocomplete="off" value="' + esc(state.query) +
@@ -518,6 +576,9 @@
 
     renderGrid();
     bindLangSwitch();
+
+    var song = document.getElementById('songDetails');
+    if (song) song.addEventListener('toggle', function () { state.songOpen = this.open; });
 
     var input = document.getElementById('searchInput');
     var timer = null;
@@ -541,6 +602,8 @@
     var buttons = document.querySelectorAll('.lang-switch button');
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].addEventListener('click', function () {
+        var song = document.getElementById('songDetails');
+        if (song) state.songOpen = song.open;
         state.uiLang = this.getAttribute('data-lang') === 'en' ? 'en' : 'zh';
         save('solar-terms.ui-lang', state.uiLang);
         render();
@@ -550,23 +613,47 @@
 
   // ---------- Learn ----------
 
+  function unitCardHtml(term, u, i, showLabel) {
+    var cols;
+    if (state.mode === 'aligned') {
+      cols = '<div class="unit-cols">' +
+        '<button type="button" class="unit-text zh" data-unit="' + i + '" data-lang="zh">' + esc(u.zh) + '<span class="speaker">🔊</span></button>' +
+        '<button type="button" class="unit-text en" data-unit="' + i + '" data-lang="en">' + esc(u.en) + '<span class="speaker">🔊</span></button>' +
+        '</div>';
+    } else {
+      cols = '<button type="button" class="unit-text" data-unit="' + i + '" data-lang="' + state.mode + '">' +
+        esc(u[state.mode]) + '<span class="speaker">🔊</span></button>';
+    }
+    return '<article class="unit-card season-' + term.season + '" data-unit="' + i + '">' +
+      (showLabel ? '<div class="unit-label">' + esc(unitLabel(u)) + '</div>' : '') + cols + '</article>';
+  }
+
   function unitsHtml(term) {
-    var mode = state.mode;
-    var units = term.units;
-    return '<div class="single-list">' + units.map(function (u, i) {
-      var cols;
-      if (mode === 'aligned') {
-        cols = '<div class="unit-cols">' +
-          '<button type="button" class="unit-text zh" data-unit="' + i + '" data-lang="zh">' + esc(u.zh) + '<span class="speaker">🔊</span></button>' +
-          '<button type="button" class="unit-text en" data-unit="' + i + '" data-lang="en">' + esc(u.en) + '<span class="speaker">🔊</span></button>' +
-          '</div>';
-      } else {
-        var lang = mode;
-        cols = '<button type="button" class="unit-text" data-unit="' + i + '" data-lang="' + lang + '">' +
-          esc(u[lang]) + '<span class="speaker">🔊</span></button>';
+    var html = '';
+    term.units.forEach(function (u, i) {
+      if (u.type === 'intro') html += unitCardHtml(term, u, i, false);
+    });
+
+    var groups = [
+      { kind: 'why', match: function (u) { return u.type === 'why'; }, badge: false },
+      { kind: 'pentad', match: function (u) { return /^pentad/.test(u.type); }, badge: true },
+      { kind: 'custom', match: function (u) { return u.type === 'custom'; }, badge: false }
+    ];
+    groups.forEach(function (group) {
+      var items = [];
+      term.units.forEach(function (u, i) {
+        if (group.match(u)) items.push(unitCardHtml(term, u, i, group.badge));
+      });
+      if (items.length) {
+        html += '<section class="unit-group"><h2>' + esc(groupTitle(term, group.kind)) + '</h2>' +
+          '<div class="single-list">' + items.join('') + '</div></section>';
       }
-      return '<article class="unit-card season-' + term.season + '" data-unit="' + i + '"><div class="unit-label">' + esc(unitLabel(u)) + '</div>' + cols + '</article>';
-    }).join('') + '</div>';
+    });
+
+    term.units.forEach(function (u, i) {
+      if (u.type === 'closing') html += '<div class="unit-tail">' + unitCardHtml(term, u, i, false) + '</div>';
+    });
+    return html;
   }
 
   function glossaryHtml(term) {
