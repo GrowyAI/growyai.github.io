@@ -375,6 +375,16 @@
     <script src="data.js"></script>
     <script>
         (function() {
+            // 家长设置：隐藏未勾选的分类；全部取消时回退全部，避免空白页
+            function parentLevelOn(game, id) {
+                try {
+                    const c = JSON.parse(localStorage.getItem('growyParent') || '{}') || {};
+                    if (c.games && c.games[game] === false) return false;
+                    if (c.levels && c.levels[game] && c.levels[game][id] === false) return false;
+                    return true;
+                } catch (e) { return true; }
+            }
+
             // 如果 data.js 未提供 DEFAULT_WORDS，则使用内置最小词库
             if (typeof window.DEFAULT_WORDS === 'undefined') {
                 window.DEFAULT_WORDS = {
@@ -554,7 +564,13 @@
                 }
                 renderGrid();
             }
-            function renderHome() { dom.categoryList.innerHTML = ''; for(const [cat,words] of Object.entries(state.vocabData)){ if(words.length) buildCategorySection(cat, words); } }
+            function renderHome() {
+                dom.categoryList.innerHTML = '';
+                const entries = Object.entries(state.vocabData).filter(([cat, words]) => words.length && parentLevelOn('words', cat));
+                // 全部分类被家长隐藏时仍显示全部，避免空白页（大厅卡片已隐藏，正常到不了这里）
+                const list = entries.length ? entries : Object.entries(state.vocabData).filter(([cat, words]) => words.length);
+                list.forEach(([cat, words]) => buildCategorySection(cat, words));
+            }
 
             function getDecoyChars(wordObj) {
                 if (!state.currentCategory) return [];

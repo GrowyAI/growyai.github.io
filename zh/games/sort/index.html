@@ -938,7 +938,22 @@
         dom.menuGrid.innerHTML = '';
         dom.nestedGrid.innerHTML = '';
         dom.orderGrid.innerHTML = '';
+        // 家长设置：按三段过滤；全部取消时回退全部，避免空白页
+        let allowed = { binary: true, nested: true, order: true };
+        try {
+            const c = JSON.parse(localStorage.getItem('growyParent') || '{}') || {};
+            if (!(c.games && c.games.sort === false) && c.levels && c.levels.sort) {
+                const lv = c.levels.sort;
+                const next = { binary: lv.binary !== false, nested: lv.nested !== false, order: lv.order !== false };
+                if (next.binary || next.nested || next.order) allowed = next;
+            }
+        } catch (e) {}
+        dom.sectionBinary.hidden = dom.menuGrid.hidden = !allowed.binary;
+        dom.sectionNested.hidden = dom.nestedGrid.hidden = !allowed.nested;
+        dom.sectionOrder.hidden = dom.orderGrid.hidden = !allowed.order;
         sets.forEach((set, index) => {
+            const modeKey = set.mode === 'nested' ? 'nested' : set.mode === 'order' ? 'order' : 'binary';
+            if (!allowed[modeKey]) return;
             const btn = document.createElement('button');
             btn.className = 'menu-btn';
             const icons = document.createElement('span');

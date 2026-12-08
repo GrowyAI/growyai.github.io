@@ -225,7 +225,13 @@
             selectMode: { zh: '选择模式', en: 'Select Mode' },
             menu: { zh: '菜单', en: 'Menu' },
             againBtn: { zh: '再来一次', en: 'Play again' },
-            nextBtn: { zh: '下一个', en: 'Next' }
+            nextBtn: { zh: '下一个', en: 'Next' },
+            challenge: { zh: '选一选', en: 'Pick one' },
+            chAdd: { zh: '加法', en: 'Add' },
+            chSub: { zh: '减法', en: 'Subtract' },
+            chNum10: { zh: '认数字 1-10', en: 'Numbers 1-10' },
+            chNum100: { zh: '认数字 10-100', en: 'Numbers 10-100' },
+            chChoose: { zh: '换个玩法', en: 'Pick another' }
         };
 
         function t(key) {
@@ -244,6 +250,7 @@
             isEnglish = en;
             // 菜单按钮 / 选关下拉菜单的文字是布局时就存好的，切换语言后需要重新布局才能刷新
             if (Game.mode === 'menu') UI.layoutMenu(Game.cw, Game.ch);
+            if (Game.mode === 'challengeMenu') Challenge.layoutMenu(Game.cw, Game.ch);
             if (UI.levelMenuOpen) UI.layoutLevelMenu(Game.cw);
             document.getElementById('optLangZh').classList.toggle('active', !isEnglish);
             document.getElementById('optLangEn').classList.toggle('active', isEnglish);
@@ -266,7 +273,10 @@
         function numToEn(n) {
             const map = ['zero','one','two','three','four','five','six','seven','eight','nine','ten',
                 'eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
-            return n <= 20 ? map[n] : String(n);
+            if (n <= 20) return map[n];
+            const tensMap = ['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+            const tens = Math.floor(n / 10), ones = n % 10;
+            return tensMap[tens] + (ones ? '-' + map[ones] : '');
         }
 
         const Sound = {
@@ -562,9 +572,9 @@
             ok: '#7FBE80',
             radius: 20,
             // 开局菜单：6 个模式各一种低饱和淡彩，只比画布底色略深
-            menuButtons: ['#e3eff4', '#e8f0e5', '#f5ede3', '#f4e9ec', '#ebe8f2', '#e4f0ed'],
-            menuButtonLines: ['#b8d2df', '#c2d1bd', '#dcc8b5', '#dbc2c9', '#cbc5dc', '#bfd9d2'],
-            menuButtonInk: ['#3f6b85', '#4f7351', '#8a6a4f', '#8a5a68', '#66537f', '#3f7368']
+            menuButtons: ['#e3eff4', '#e8f0e5', '#f5ede3', '#f4e9ec', '#ebe8f2', '#e4f0ed', '#f7f0df'],
+            menuButtonLines: ['#b8d2df', '#c2d1bd', '#dcc8b5', '#dbc2c9', '#cbc5dc', '#bfd9d2', '#e0d2ad'],
+            menuButtonInk: ['#3f6b85', '#4f7351', '#8a6a4f', '#8a5a68', '#66537f', '#3f7368', '#7a663f']
         };
         const UI_FONT = '-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
         // 顶部栏「菜单 / 关卡标题+下拉箭头 / 设置」共用同一条垂直中心线；
@@ -1207,7 +1217,8 @@
                 { id: 'hundred', title: '认识 100 以内', titleEn: 'Up to 100' },
                 { id: 'addition', title: '10以内加法', titleEn: 'Addition to 10' },
                 { id: 'subtraction', title: '10以内减法', titleEn: 'Subtraction to 10' },
-                { id: 'pattern', title: '找规律', titleEn: 'Patterns' }
+                { id: 'pattern', title: '找规律', titleEn: 'Patterns' },
+                { id: 'challenge', title: '选一选', titleEn: 'Pick one' }
             ],
 
             levels: [
@@ -2274,7 +2285,7 @@
             layoutMenu(cw, ch) {
                 const btnW = Math.min(240, cw - 70);
                 const groups = Config.groups;
-                // 6 个模式在矮屏上收紧按钮高度和间距，标题始终留在顶栏下方
+                // 7 个模式在矮屏上收紧按钮高度和间距，标题始终留在顶栏下方
                 const btnH = Math.max(42, Math.min(58, Math.floor((ch - 150) / groups.length) - 16));
                 const gap = btnH < 54 ? 9 : 16;
                 const totalH = groups.length * btnH + (groups.length - 1) * gap;
@@ -2595,6 +2606,513 @@
         };
 
         /* =========================================================
+           Challenge 模块：挑战关（每题先水果遍，再三选一数字遍）
+        ========================================================= */
+        const Challenge = {
+            active: false,
+            op: 'addition',
+            questions: [],
+            qIndex: 0,
+            round: 'fruit',
+            a: 0,
+            b: 0,
+            correct: 0,
+            fruitType: 'apple',
+            options: [],
+            optionRects: [],
+            readyAt: 0,
+            pending: null,
+            complete: false,
+            completeAt: 0,
+            completeBtns: [],
+            menuButtons: [],
+
+            QUESTION_SETS: {
+                addition: [[1, 4], [3, 3], [4, 5], [6, 2], [7, 3]],
+                subtraction: [[5, 2], [6, 4], [8, 3], [9, 6], [10, 4]]
+            },
+
+            shuffle(arr) {
+                for (let i = arr.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [arr[i], arr[j]] = [arr[j], arr[i]];
+                }
+                return arr;
+            },
+
+            makeOptionObjects(values) {
+                return values.map(value => ({ value, wrongStart: 0, flashStart: 0 }));
+            },
+
+            // 水果遍只给两张卡，干扰项在答案 ±2 内随机
+            adjacentOptions(correct) {
+                const pool = [];
+                for (let d = -2; d <= 2; d++) {
+                    if (!d) continue;
+                    const v = correct + d;
+                    if (v >= 1 && v <= 10) pool.push(v);
+                }
+                this.shuffle(pool);
+                return this.shuffle([correct, pool[0]]);
+            },
+
+            pickOptions(correct) {
+                const pool = [];
+                for (let i = 1; i <= 10; i++) if (i !== correct) pool.push(i);
+                this.shuffle(pool);
+                return this.shuffle([correct, pool[0], pool[1]]);
+            },
+
+            // 数字认知干扰项：
+            // 1-10 就近 ±2；10-100 一个同个位、十位 ±2（考十位），一个整体 ±15（考大小）
+            pickNumOptions(correct, min, max) {
+                if (max === 100) {
+                    const tensPool = this.shuffle([-2, -1, 1, 2])
+                        .map(d => correct + d * 10)
+                        .filter(v => v >= min && v <= max);
+                    const sameOnes = tensPool[0];
+
+                    const collect = skipSameOnes => {
+                        const list = [];
+                        const lo = Math.max(min, correct - 15);
+                        const hi = Math.min(max, correct + 15);
+                        for (let v = lo; v <= hi; v++) {
+                            if (v === correct || v === sameOnes) continue;
+                            if (skipSameOnes && v % 10 === correct % 10) continue;
+                            list.push(v);
+                        }
+                        return list;
+                    };
+                    let nearby = collect(true);
+                    if (!nearby.length) nearby = collect(false);
+                    this.shuffle(nearby);
+                    return this.shuffle([correct, sameOnes, nearby[0]]);
+                }
+
+                const span = 2;
+                const pool = [];
+                for (let v = Math.max(min, correct - span); v <= Math.min(max, correct + span); v++) {
+                    if (v !== correct) pool.push(v);
+                }
+                if (pool.length < 2) {
+                    pool.length = 0;
+                    for (let v = min; v <= max; v++) if (v !== correct) pool.push(v);
+                }
+                this.shuffle(pool);
+                return this.shuffle([correct, pool[0], pool[1]]);
+            },
+
+            start(op) {
+                this.active = true;
+                this.op = op;
+                if (op === 'num10' || op === 'num100') {
+                    const min = op === 'num10' ? 1 : 10;
+                    const max = op === 'num10' ? 10 : 100;
+                    const pool = [];
+                    for (let i = min; i <= max; i++) pool.push(i);
+                    this.questions = this.shuffle(pool).slice(0, 5);
+                } else {
+                    this.questions = this.shuffle(this.QUESTION_SETS[op].slice());
+                }
+                this.qIndex = 0;
+                this.complete = false;
+                this.completeAt = 0;
+                this.completeBtns = [];
+                this.readyAt = 0;
+                this.pending = null;
+                this.loadQuestion();
+            },
+
+            exit() {
+                this.active = false;
+                this.pending = null;
+                this.complete = false;
+                this.completeBtns = [];
+                Game.mode = 'menu';
+                document.body.classList.remove('in-game');
+                UI.reset();
+            },
+
+            toSubmenu() {
+                this.active = false;
+                this.pending = null;
+                this.complete = false;
+                this.completeBtns = [];
+                Game.mode = 'challengeMenu';
+                document.body.classList.add('in-game');
+                UI.reset();
+                this.layoutMenu(Game.cw, Game.ch);
+            },
+
+            layoutMenu(cw, ch) {
+                const btnW = Math.min(240, cw - 70);
+                const btnH = 54, gap = 14;
+                const totalH = btnH * 4 + gap * 3;
+                const y0 = Math.max(96, (ch - totalH) / 2);
+                const ids = ['num10', 'num100', 'addition', 'subtraction'];
+                const fills = [0, 1, 3, 4];
+                this.menuButtons = ids.map((id, i) => ({
+                    id,
+                    title: t(id === 'num10' ? 'chNum10' : id === 'num100' ? 'chNum100' : id === 'addition' ? 'chAdd' : 'chSub'),
+                    x: cw / 2 - btnW / 2,
+                    y: y0 + i * (btnH + gap),
+                    w: btnW,
+                    h: btnH,
+                    fill: fills[i]
+                }));
+            },
+
+            hitMenu(x, y) {
+                const b = this.menuButtons.find(btn => x > btn.x && x < btn.x + btn.w && y > btn.y && y < btn.y + btn.h);
+                return b ? b.id : null;
+            },
+
+            drawMenu(ctx, cw, ch) {
+                ctx.fillStyle = PALETTE.bg;
+                ctx.fillRect(0, 0, cw, ch);
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.font = '600 20px ' + UI_FONT;
+                ctx.fillStyle = PALETTE.text;
+                ctx.fillText(t('challenge'), cw / 2, TOP_ROW_CENTER + 3);
+                UI.drawBackButton(ctx);
+                this.menuButtons.forEach(b => {
+                    ctx.fillStyle = PALETTE.menuButtons[b.fill];
+                    roundRect(ctx, b.x, b.y, b.w, b.h, PALETTE.radius);
+                    ctx.fill();
+                    ctx.lineWidth = 2;
+                    ctx.strokeStyle = PALETTE.menuButtonLines[b.fill];
+                    ctx.stroke();
+                    ctx.font = '600 17px ' + UI_FONT;
+                    ctx.fillStyle = PALETTE.menuButtonInk[b.fill];
+                    ctx.fillText(b.title, b.x + b.w / 2, b.y + b.h / 2 + 0.5);
+                });
+            },
+
+            loadQuestion() {
+                this.fruitType = Config.foodTypeKeys[Math.floor(Math.random() * Config.foodTypeKeys.length)];
+                if (this.op === 'num10' || this.op === 'num100') {
+                    const min = this.op === 'num10' ? 1 : 10;
+                    const max = this.op === 'num10' ? 10 : 100;
+                    this.correct = this.questions[this.qIndex];
+                    this.options = this.makeOptionObjects(this.pickNumOptions(this.correct, min, max));
+                    this.round = 'count';
+                } else {
+                    const pair = this.questions[this.qIndex];
+                    this.a = pair[0];
+                    this.b = pair[1];
+                    this.correct = this.op === 'addition' ? this.a + this.b : this.a - this.b;
+                    this.fruitOptions = this.makeOptionObjects(this.adjacentOptions(this.correct));
+                    this.numberOptions = this.makeOptionObjects(this.pickOptions(this.correct));
+                    this.options = this.fruitOptions;
+                    this.round = 'fruit';
+                }
+                this.speakPrompt();
+            },
+
+            promptText() {
+                if (this.round === 'count') {
+                    return isEnglish ? `How many ${this.fruitName()}?` : `有几个${this.fruitName()}？`;
+                }
+                const minus = this.op === 'subtraction';
+                if (this.round === 'fruit') {
+                    if (isEnglish) return minus ? `Take away ${numToEn(this.b)}. How many are left?` : `How many ${this.fruitName()}?`;
+                    return minus ? `拿走${this.countWord(this.b)}个，还剩几个？` : `有几个${this.fruitName()}？`;
+                }
+                if (isEnglish) return `${numToEn(this.a)} ${minus ? 'minus' : 'plus'} ${numToEn(this.b)} equals?`;
+                return `${numToZh(this.a)}${minus ? '减' : '加'}${numToZh(this.b)}等于？`;
+            },
+
+            countWord(n) {
+                if (isEnglish) return numToEn(n);
+                return n === 2 ? '两' : numToZh(n);
+            },
+
+            fruitName() {
+                const def = Config.itemTypes[this.fruitType];
+                if (!def) return '';
+                if (!isEnglish) return def.name;
+                const name = def.nameEn.toLowerCase();
+                if (name === 'grapes' || name === 'cherries') return name;
+                if (name.endsWith('y')) return name.slice(0, -1) + 'ies';
+                if (/[hxs]$/.test(name)) return name + 'es';
+                return name + 's';
+            },
+
+            speakPrompt() {
+                Sound.speak(this.promptText(), isEnglish ? 'en' : 'zh');
+            },
+
+            speakAnswer(value) {
+                Sound.speak(isEnglish ? numToEn(value) : numToZh(value), isEnglish ? 'en' : 'zh');
+            },
+
+            tick() {
+                if (!this.active || !this.pending || Date.now() < this.readyAt) return;
+                const fn = this.pending;
+                this.pending = null;
+                this.readyAt = 0;
+                fn();
+            },
+
+            choose(opt) {
+                if (!this.active || this.complete || Date.now() < this.readyAt) return;
+                const now = Date.now();
+                if (opt.value !== this.correct) {
+                    opt.wrongStart = now;
+                    return;
+                }
+                opt.flashStart = now;
+                this.speakAnswer(opt.value);
+                this.readyAt = now + 750;
+                if (this.round === 'fruit') {
+                    this.pending = () => { this.round = 'number'; this.options = this.numberOptions; this.speakPrompt(); };
+                } else {
+                    this.pending = () => {
+                        this.qIndex++;
+                        if (this.qIndex >= this.questions.length) {
+                            this.complete = true;
+                            this.completeAt = Date.now();
+                        } else {
+                            this.loadQuestion();
+                        }
+                    };
+                }
+            },
+
+            onDown(x, y) {
+                if (this.complete) {
+                    const b = this.completeBtns.find(btn => x > btn.x && x < btn.x + btn.w && y > btn.y && y < btn.y + btn.h);
+                    if (!b) return;
+                    if (b.key === 'again') this.start(this.op);
+                    else this.toSubmenu();
+                    return;
+                }
+                const hit = this.optionRects.find(r => x > r.x && x < r.x + r.w && y > r.y && y < r.y + r.h);
+                if (hit) this.choose(hit.option);
+            },
+
+            drawBox(ctx, x, y, w, h, fill, line) {
+                ctx.fillStyle = fill;
+                roundRect(ctx, x, y, w, h, 16);
+                ctx.fill();
+                ctx.lineWidth = 1.5;
+                ctx.strokeStyle = line;
+                ctx.stroke();
+            },
+
+            // 1-10 满 5 换行，10 以上满 10 换行；100 个也能平铺画完
+            // taken=true 时画成"拿走的"：半透明、降饱和，并叠一个 ×
+            drawFruitGrid(ctx, type, count, x, y, w, h, taken) {
+                const cols = count <= 10 ? 5 : 10;
+                const rows = Math.ceil(count / cols);
+                const r = Math.max(3, Math.min(16, (w - 16) / (cols * 2), (h - 16) / (rows * 2)) - 1);
+                const cellW = (w - 16) / cols;
+                const cellH = (h - 16) / rows;
+                for (let i = 0; i < count; i++) {
+                    const col = i % cols;
+                    const row = Math.floor(i / cols);
+                    ctx.save();
+                    ctx.translate(x + 8 + cellW * (col + 0.5), y + 8 + cellH * (row + 0.5));
+                    if (taken) {
+                        ctx.save();
+                        ctx.globalAlpha = 0.5;
+                        ctx.filter = 'saturate(0.5)';
+                        drawItem(ctx, { type, r, scale: 1 });
+                        ctx.restore();
+                        ctx.strokeStyle = 'rgba(90, 90, 90, 0.8)';
+                        ctx.lineWidth = Math.max(3, r * 0.24);
+                        ctx.lineCap = 'round';
+                        const q = r * 0.63;
+                        ctx.beginPath();
+                        ctx.moveTo(-q, -q);
+                        ctx.lineTo(q, q);
+                        ctx.moveTo(q, -q);
+                        ctx.lineTo(-q, q);
+                        ctx.stroke();
+                    } else {
+                        drawItem(ctx, { type, r, scale: 1 });
+                    }
+                    ctx.restore();
+                }
+            },
+
+            drawFruitQuestion(ctx, cw, boxY, boxH) {
+                const boxW = Math.min(140, (cw - 72) / 2);
+                const gap = 24;
+                const leftX = cw / 2 - gap / 2 - boxW;
+                const rightX = cw / 2 + gap / 2;
+                const minus = this.op === 'subtraction';
+                this.drawBox(ctx, leftX, boxY, boxW, boxH, '#e3eff4', '#b8d2df');
+                this.drawFruitGrid(ctx, this.fruitType, this.a, leftX, boxY, boxW, boxH);
+                this.drawBox(ctx, rightX, boxY, boxW, boxH, minus ? '#f4e9ec' : '#e8f0e5', minus ? '#dbc2c9' : '#c2d1bd');
+                this.drawFruitGrid(ctx, this.fruitType, this.b, rightX, boxY, boxW, boxH, minus);
+                ctx.font = '600 22px ' + UI_FONT;
+                ctx.fillStyle = PALETTE.muted;
+                ctx.textAlign = 'center';
+                ctx.fillText(minus ? '−' : '+', cw / 2, boxY + boxH / 2);
+            },
+
+            drawNumberQuestion(ctx, cw, boxY, boxH) {
+                const w = cw - 56;
+                const x = cw / 2 - w / 2;
+                this.drawBox(ctx, x, boxY, w, boxH, '#ffffff', '#b8d2df');
+                const minus = this.op === 'subtraction';
+                ctx.font = '600 30px ' + UI_FONT;
+                ctx.fillStyle = PALETTE.text;
+                ctx.textAlign = 'center';
+                ctx.fillText(`${this.a} ${minus ? '−' : '+'} ${this.b} = ?`, cw / 2, boxY + boxH / 2);
+            },
+
+            drawCountQuestion(ctx, cw, boxY, maxH) {
+                const cols = this.correct <= 10 ? 5 : 10;
+                const rows = Math.ceil(this.correct / cols);
+                const h = Math.max(120, Math.min(rows * 30 + 24, maxH));
+                const w = cw - 24;
+                this.drawBox(ctx, 12, boxY, w, h, '#e3eff4', '#b8d2df');
+                this.drawFruitGrid(ctx, this.fruitType, this.correct, 12, boxY, w, h);
+                return h;
+            },
+
+            drawOptionCard(ctx, opt, x, y, w, h) {
+                const now = Date.now();
+                const wrong = opt.wrongStart && now - opt.wrongStart < 200;
+                if (opt.wrongStart && !wrong) opt.wrongStart = 0;
+                const flashed = opt.flashStart && now - opt.flashStart < 500;
+                ctx.save();
+                ctx.fillStyle = flashed ? '#e8f0e5' : wrong ? '#f7f8fa' : '#ffffff';
+                roundRect(ctx, x, y, w, h, 16);
+                ctx.fill();
+                ctx.lineWidth = 1.5;
+                ctx.strokeStyle = flashed ? PALETTE.ok : wrong ? '#d8dce1' : '#b8d2df';
+                ctx.stroke();
+                if (this.round === 'fruit') {
+                    this.drawFruitGrid(ctx, this.fruitType, opt.value, x, y, w, h);
+                } else {
+                    ctx.font = '600 26px ' + UI_FONT;
+                    ctx.fillStyle = PALETTE.text;
+                    ctx.textAlign = 'center';
+                    ctx.fillText(String(opt.value), x + w / 2, y + h / 2);
+                }
+                ctx.restore();
+            },
+
+            drawComplete(ctx, cw, ch) {
+                if (!this.completeBtns.length) {
+                    const btnH = 52, gap = 10;
+                    const btnW = Math.min(140, (cw - 48 - gap) / 2);
+                    const y = ch - btnH - 28;
+                    this.completeBtns = [
+                        { key: 'again', x: cw / 2 - btnW - gap / 2, y, w: btnW, h: btnH, label: t('againBtn') },
+                        { key: 'choose', x: cw / 2 + gap / 2, y, w: btnW, h: btnH, label: t('chChoose') }
+                    ];
+                }
+                const p = (Date.now() - this.completeAt) / 2000;
+                if (p < 1) {
+                    let scale = 1;
+                    if (p < 0.1) scale = 0.5 + 0.62 * (p / 0.1);
+                    else if (p < 0.2) scale = 1.12 - 0.12 * ((p - 0.1) / 0.1);
+                    ctx.save();
+                    ctx.globalAlpha = p < 0.75 ? 1 : 1 - (p - 0.75) / 0.25;
+                    ctx.translate(cw / 2, Math.min(ch - 160, ch * 0.52));
+                    ctx.scale(scale, scale);
+                    ctx.font = '80px "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'middle';
+                    ctx.fillText('👍', 0, 0);
+                    ctx.restore();
+                }
+                if (Date.now() - this.completeAt < 900) return;
+                this.completeBtns.forEach(b => {
+                    const isChoose = b.key === 'choose';
+                    ctx.fillStyle = isChoose ? PALETTE.ok : '#ffffff';
+                    roundRect(ctx, b.x, b.y, b.w, b.h, 18);
+                    ctx.fill();
+                    if (!isChoose) {
+                        ctx.lineWidth = 2;
+                        ctx.strokeStyle = '#b8d2df';
+                        ctx.stroke();
+                    }
+                    const ink = isChoose ? '#ffffff' : PALETTE.accentInk;
+                    ctx.font = '600 15px ' + UI_FONT;
+                    ctx.textAlign = 'left';
+                    ctx.textBaseline = 'middle';
+                    const textW = ctx.measureText(b.label).width;
+                    const iconW = 20, iconGap = 8;
+                    const startX = b.x + (b.w - iconW - iconGap - textW) / 2;
+                    const iconCx = startX + iconW / 2;
+                    const cy = b.y + b.h / 2;
+                    if (isChoose) UI.drawNextIcon(ctx, iconCx, cy, ink);
+                    else UI.drawReplayIcon(ctx, iconCx, cy, ink);
+                    ctx.fillStyle = ink;
+                    ctx.fillText(b.label, startX + iconW + iconGap, cy + 1);
+                });
+            },
+
+            // 标题下方 5 个灰点，做完一题变绿一个，不给孩子看数字
+            drawProgressDots(ctx, cw) {
+                const n = this.questions.length;
+                const r = 4, gap = 9;
+                const total = n * r * 2 + (n - 1) * gap;
+                const x0 = cw / 2 - total / 2 + r;
+                const y = TOP_ROW_CENTER + 28;
+                for (let i = 0; i < n; i++) {
+                    ctx.beginPath();
+                    ctx.arc(x0 + i * (r * 2 + gap), y, r, 0, Math.PI * 2);
+                    ctx.fillStyle = i < this.qIndex || this.complete ? PALETTE.ok : '#cbd8df';
+                    ctx.fill();
+                }
+            },
+
+            draw(ctx, cw, ch) {
+                ctx.fillStyle = PALETTE.bg;
+                ctx.fillRect(0, 0, cw, ch);
+                ctx.textBaseline = 'middle';
+                ctx.textAlign = 'center';
+                ctx.font = '600 20px ' + UI_FONT;
+                ctx.fillStyle = PALETTE.text;
+                const titleKey = this.op === 'num10' ? 'chNum10' : this.op === 'num100' ? 'chNum100'
+                    : this.op === 'addition' ? 'chAdd' : 'chSub';
+                ctx.fillText(t(titleKey), cw / 2, TOP_ROW_CENTER + 3);
+                UI.drawBackButton(ctx);
+                this.drawProgressDots(ctx, cw);
+
+                if (this.complete) {
+                    this.drawComplete(ctx, cw, ch);
+                    return;
+                }
+
+                ctx.textAlign = 'center';
+                ctx.font = '13px ' + UI_FONT;
+                ctx.fillStyle = PALETTE.muted;
+                ctx.fillText(this.promptText(), cw / 2, 72);
+
+                const boxY = 94, boxH = 92;
+                let topH = boxH, afterGap = 42;
+                if (this.round === 'count') {
+                    topH = this.drawCountQuestion(ctx, cw, boxY, ch - 94 - 30 - 88 - 36);
+                    afterGap = 30;
+                } else if (this.round === 'fruit') {
+                    this.drawFruitQuestion(ctx, cw, boxY, boxH);
+                } else {
+                    this.drawNumberQuestion(ctx, cw, boxY, boxH);
+                }
+
+                const cardY = boxY + topH + afterGap;
+                const cardH = this.round === 'count' ? 88 : this.round === 'fruit' ? 112 : 104;
+                const n = this.options.length;
+                const gap = 10, side = 12;
+                const cardW = (cw - side * 2 - gap * (n - 1)) / n;
+                this.optionRects = [];
+                this.options.forEach((opt, i) => {
+                    const x = side + i * (cardW + gap);
+                    this.drawOptionCard(ctx, opt, x, cardY, cardW, cardH);
+                    this.optionRects.push({ x, y: cardY, w: cardW, h: cardH, option: opt });
+                });
+            }
+        };
+
+        /* =========================================================
            Renderer 模块
         ========================================================= */
         const Renderer = {
@@ -2612,6 +3130,14 @@
 
                 if (Game.mode === 'menu') {
                     UI.drawMenu(ctx, cw, ch);
+                    return;
+                }
+                if (Game.mode === 'challengeMenu') {
+                    Challenge.drawMenu(ctx, cw, ch);
+                    return;
+                }
+                if (Challenge.active) {
+                    Challenge.draw(ctx, cw, ch);
                     return;
                 }
 
@@ -2683,11 +3209,41 @@
 
                     if (Game.mode === 'menu') {
                         const groupId = UI.hitMenu(x, y);
-                        if (groupId) {
+                        if (groupId === 'challenge') {
+                            Game.mode = 'challengeMenu';
+                            document.body.classList.add('in-game');
+                            Challenge.layoutMenu(cw, ch);
+                            UI.reset();
+                        } else if (groupId) {
                             Game.mode = 'playing';
                             document.body.classList.add('in-game');
                             LevelManager.startGroup(cw, ch, groupId);
                         }
+                        return;
+                    }
+
+                    if (Game.mode === 'challengeMenu') {
+                        if (UI.hitBack(x, y)) {
+                            Game.mode = 'menu';
+                            document.body.classList.remove('in-game');
+                            UI.reset();
+                            return;
+                        }
+                        const op = Challenge.hitMenu(x, y);
+                        if (op) {
+                            Game.mode = 'playing';
+                            Challenge.start(op);
+                        }
+                        return;
+                    }
+
+                    // 挑战关自成一套点击流程，不走普通关卡的选关箭头/拖拽
+                    if (Challenge.active) {
+                        if (UI.hitBack(x, y)) {
+                            Challenge.toSubmenu();
+                            return;
+                        }
+                        Challenge.onDown(x, y);
                         return;
                     }
 
@@ -2899,6 +3455,7 @@
                 Input.bind(this.canvas, () => ({ cw: this.cw, ch: this.ch }));
                 UI.layoutBackButton();
                 UI.layoutMenu(this.cw, this.ch);
+                Challenge.layoutMenu(this.cw, this.ch);
                 requestAnimationFrame((t) => this.loop(t));
             },
 
@@ -2913,12 +3470,14 @@
                 this.canvas.height = this.ch * this.dpr;
                 Renderer.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
                 UI.layoutMenu(this.cw, this.ch);
-                if (this.mode === 'playing') LevelManager.reloadCurrent(this.cw, this.ch);
+                if (this.mode === 'challengeMenu') Challenge.layoutMenu(this.cw, this.ch);
+                if (this.mode === 'playing' && !Challenge.active) LevelManager.reloadCurrent(this.cw, this.ch);
             },
 
             loop(time) {
                 const dt = this.lastTime ? Math.min(time - this.lastTime, 50) : 16;
                 this.lastTime = time;
+                Challenge.tick();
                 LevelManager.tickPendingStep(this.cw, this.ch);
                 Animation.update(dt);
                 Renderer.render(this.cw, this.ch);

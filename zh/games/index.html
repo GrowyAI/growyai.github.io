@@ -122,6 +122,90 @@
             z-index: 20;
         }
 
+        .nav-actions { display: flex; align-items: center; gap: 8px; }
+
+        .parent-btn {
+            font: inherit;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-muted);
+            background-color: rgba(133, 121, 110, 0.07);
+            border: 0;
+            padding: 6px 12px;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+        .parent-btn:active { background-color: rgba(133, 121, 110, 0.13); }
+
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(43, 38, 34, 0.32);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            z-index: 30;
+        }
+        .overlay[hidden] { display: none; }
+        .panel {
+            width: 100%;
+            max-width: 420px;
+            max-height: 86vh;
+            overflow-y: auto;
+            background: #fff;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 16px 40px rgba(70, 60, 50, 0.18);
+        }
+        .panel h2 { font-size: 19px; margin-bottom: 6px; }
+        .panel p { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+        .gate-row { display: flex; gap: 8px; margin-top: 16px; }
+        .gate-row input {
+            flex: 1;
+            min-width: 0;
+            font: inherit;
+            font-size: 20px;
+            text-align: center;
+            padding: 10px;
+            border: 1px solid rgba(120, 108, 90, 0.2);
+            border-radius: 12px;
+        }
+        .gate-question { font-size: 30px; font-weight: 700; text-align: center; margin: 18px 0 4px; }
+        .gate-msg { min-height: 20px; text-align: center; font-size: 13px; color: #b4695f; margin-top: 8px; }
+        .panel-btn {
+            font: inherit;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 10px 16px;
+            border: 0;
+            border-radius: 12px;
+            background: var(--accent-soft);
+            color: var(--accent-ink);
+            cursor: pointer;
+        }
+        .panel-btn.primary { background: var(--accent); color: #fff; }
+        .panel-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 8px;
+            margin-top: 18px;
+            position: sticky;
+            bottom: -20px;
+            background: #fff;
+            padding: 10px 0 4px;
+        }
+        .setting-group { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+        .setting-group:first-of-type { border-top: 0; padding-top: 0; }
+        .setting-line { display: flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 600; }
+        .setting-line input { width: 18px; height: 18px; accent-color: var(--accent); }
+        #parentGroups { margin-bottom: 56px; }
+        .level-list { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 10px 0 0 26px; }
+        .level-line { display: flex; align-items: center; gap: 3px; font-size: 13.5px; color: var(--text-muted); }
+        .level-line input { width: 16px; height: 16px; accent-color: #d9bda9; }
+        .setting-group.disabled .level-list { opacity: .45; pointer-events: none; }
+        .empty-hint { text-align: center; color: var(--text-muted); font-size: 15px; padding: 40px 0; }
+
         header {
             width: 100%;
             max-width: 480px;
@@ -170,6 +254,8 @@
             border: 1px solid rgba(120, 108, 90, 0.06);
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
+
+        .game-card[hidden] { display: none; }
 
         .game-card:active {
             transform: scale(0.97);
@@ -353,8 +439,37 @@
 
     <div class="back-nav">
         <a href="/zh/" class="back-link">🏠 返回</a>
-        <button id="installBtn" class="install-btn" type="button">安装到手机</button>
+        <div class="nav-actions">
+            <button id="installBtn" class="install-btn" type="button">安装到手机</button>
+            <button id="parentBtn" class="parent-btn" type="button" aria-label="设置">设置</button>
+        </div>
         <div id="installTip" class="install-tip" hidden></div>
+    </div>
+
+    <div id="gateOverlay" class="overlay" hidden>
+        <div class="panel">
+            <h2>设置</h2>
+            <p>请回答下面的乘法题后进入设置。</p>
+            <div id="gateQuestion" class="gate-question"></div>
+            <form id="gateForm" class="gate-row">
+                <input id="gateInput" type="number" inputmode="numeric" autocomplete="off" aria-label="答案" required>
+                <button class="panel-btn primary" type="submit">确定</button>
+            </form>
+            <div id="gateMsg" class="gate-msg"></div>
+            <div class="panel-actions"><button id="gateCancel" class="panel-btn" type="button">取消</button></div>
+        </div>
+    </div>
+
+    <div id="parentOverlay" class="overlay" hidden>
+        <div class="panel">
+            <h2>展示内容</h2>
+            <p>取消勾选的游戏或分类将不再显示。</p>
+            <div id="parentGroups"></div>
+            <div class="panel-actions">
+                <button id="parentReset" class="panel-btn" type="button">全部恢复</button>
+                <button id="parentDone" class="panel-btn primary" type="button">完成</button>
+            </div>
+        </div>
     </div>
 
     <header>
@@ -364,7 +479,7 @@
 
     <main>
         <!-- 游戏 1: 生活中的词汇 -->
-        <a href="/zh/games/words/index.html" class="game-card">
+        <a href="/zh/games/words/index.html" class="game-card" data-game="words">
             <div class="card-icon icon-words">
                 <div class="icon-grid">
                     <span>🍎</span><span>🚗</span>
@@ -382,7 +497,7 @@
         </a>
 
         <!-- 游戏 2: 写写画画 -->
-        <a href="/zh/games/trace/index.html" class="game-card">
+        <a href="/zh/games/trace/index.html" class="game-card" data-game="trace">
             <div class="card-icon icon-write">
                 <div class="icon-trace">
                     <span class="trace-letters">Aa</span>
@@ -400,7 +515,7 @@
         </a>
 
         <!-- 游戏 3: 数字点点 -->
-        <a href="/zh/games/math-click/index.html" class="game-card">
+        <a href="/zh/games/math-click/index.html" class="game-card" data-game="mathClick">
             <div class="card-icon icon-click">
                 <div class="icon-number">
                     <span class="big-num">3</span>
@@ -418,7 +533,7 @@
         </a>
 
         <!-- 游戏 4: 分一分 -->
-        <a href="/zh/games/sort/index.html" class="game-card">
+        <a href="/zh/games/sort/index.html" class="game-card" data-game="sort">
             <div class="card-icon icon-sort">
                 <div class="icon-grid">
                     <span>🐶</span><span>🌳</span>
@@ -436,7 +551,7 @@
         </a>
 
         <!-- 游戏 5: 数学挑战 (小猫吃鱼) -->
-        <a href="/zh/games/math-challenge/index.html" class="game-card">
+        <a href="/zh/games/math-challenge/index.html" class="game-card" data-game="mathChallenge">
             <div class="card-icon icon-challenge">
                 <div class="icon-cat">
                     <span class="cat-face">🐱</span>
@@ -453,6 +568,7 @@
             </div>
             <span class="arrow">→</span>
         </a>
+        <div id="emptyHint" class="empty-hint" hidden>没有可展示的游戏，请在家长设置里勾选。</div>
     </main>
 
     <footer>
@@ -538,6 +654,152 @@
                     showTip('在浏览器菜单中选「安装应用 / Install app」或「添加到主屏幕 / Add to Home Screen」');
                 }
             });
+        })();
+
+        (function () {
+            const KEY = 'growyParent';
+            const GAMES = [
+                { id: 'words', name: '生活中的词汇', levels: [
+                    ['数字', '数字'], ['水果', '水果'], ['动物', '动物'], ['交通工具', '交通工具'],
+                    ['食物', '食物'], ['玩具', '玩具'], ['颜色', '颜色'], ['天气', '天气'],
+                    ['家庭成员', '家庭成员'], ['形状', '形状'], ['动作', '动作'], ['场景', '场景'],
+                    ['植物', '植物'], ['职业', '职业'], ['学习用品', '学习用品'], ['生活用品', '生活用品'],
+                    ['节气', '节气'], ['生肖', '生肖']
+                ] },
+                { id: 'trace', name: '写写画画', levels: [
+                    ['numbers', '数字 123'], ['uppercase', '大写 ABC'], ['lowercase', '小写 abc'],
+                    ['shapes', '图形'], ['hanzi-numbers', '汉字·数字'], ['hanzi-zodiac', '汉字·生肖'],
+                    ['hanzi-food-clothing', '汉字·衣食'], ['hanzi-housing-transport', '汉字·住行']
+                ] },
+                { id: 'mathClick', name: '数字点点', levels: [
+                    ['digits', '认识 1-10'], ['seq20', '认识 20 以内'], ['hundred', '认识 100 以内'],
+                    ['addition', '10以内加法'], ['subtraction', '10以内减法'], ['pattern', '找规律'], ['challenge', '选一选']
+                ] },
+                { id: 'sort', name: '分一分', levels: [
+                    ['binary', '这个，那个'], ['nested', '是，不是'], ['order', '排一排']
+                ] },
+                { id: 'mathChallenge', name: '数学挑战', levels: [
+                    ['compareNumber', '比大小'], ['addition', '加法'], ['subtraction', '减法'],
+                    ['multiplication', '乘法'], ['division', '除法']
+                ] }
+            ];
+
+            function read() {
+                try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; }
+            }
+            function write(cfg) {
+                try { localStorage.setItem(KEY, JSON.stringify(cfg)); } catch (e) {}
+            }
+            function gameOn(cfg, id) { return cfg.games ? cfg.games[id] !== false : true; }
+            function levelOn(cfg, game, id) {
+                return cfg.levels && cfg.levels[game] ? cfg.levels[game][id] !== false : true;
+            }
+            function visible(cfg, game) {
+                if (!gameOn(cfg, game.id)) return false;
+                return game.levels.some(l => levelOn(cfg, game.id, l[0]));
+            }
+            function apply() {
+                const cfg = read();
+                let count = 0;
+                document.querySelectorAll('.game-card').forEach(card => {
+                    const g = GAMES.find(x => x.id === card.dataset.game);
+                    const show = g ? visible(cfg, g) : true;
+                    card.hidden = !show;
+                    if (show) count++;
+                });
+                document.getElementById('emptyHint').hidden = count > 0;
+            }
+
+            const gateOverlay = document.getElementById('gateOverlay');
+            const parentOverlay = document.getElementById('parentOverlay');
+            const gateQuestion = document.getElementById('gateQuestion');
+            const gateInput = document.getElementById('gateInput');
+            const gateMsg = document.getElementById('gateMsg');
+            let a = 0, b = 0;
+
+            function newQuestion() {
+                a = 2 + Math.floor(Math.random() * 8);
+                b = 2 + Math.floor(Math.random() * 8);
+                gateQuestion.textContent = a + ' × ' + b + ' = ?';
+                gateMsg.textContent = '';
+                gateInput.value = '';
+            }
+            function openGate() { newQuestion(); gateOverlay.hidden = false; gateInput.focus(); }
+            function closeGate() { gateOverlay.hidden = true; }
+
+            function buildPanel() {
+                const cfg = read();
+                const host = document.getElementById('parentGroups');
+                host.innerHTML = '';
+                GAMES.forEach(g => {
+                    const box = document.createElement('div');
+                    box.className = 'setting-group' + (gameOn(cfg, g.id) ? '' : ' disabled');
+                    const line = document.createElement('label');
+                    line.className = 'setting-line';
+                    const cb = document.createElement('input');
+                    cb.type = 'checkbox';
+                    cb.checked = gameOn(cfg, g.id);
+                    cb.addEventListener('change', () => {
+                        const c = read();
+                        c.games = c.games || {};
+                        c.games[g.id] = cb.checked;
+                        write(c);
+                        box.classList.toggle('disabled', !cb.checked);
+                        apply();
+                    });
+                    const span = document.createElement('span');
+                    span.textContent = g.name;
+                    line.appendChild(cb);
+                    line.appendChild(span);
+                    box.appendChild(line);
+
+                    const list = document.createElement('div');
+                    list.className = 'level-list';
+                    g.levels.forEach(l => {
+                        const ll = document.createElement('label');
+                        ll.className = 'level-line';
+                        const lc = document.createElement('input');
+                        lc.type = 'checkbox';
+                        lc.checked = levelOn(cfg, g.id, l[0]);
+                        lc.addEventListener('change', () => {
+                            const c = read();
+                            c.levels = c.levels || {};
+                            c.levels[g.id] = c.levels[g.id] || {};
+                            c.levels[g.id][l[0]] = lc.checked;
+                            write(c);
+                            apply();
+                        });
+                        const ls = document.createElement('span');
+                        ls.textContent = l[1];
+                        ll.appendChild(lc);
+                        ll.appendChild(ls);
+                        list.appendChild(ll);
+                    });
+                    box.appendChild(list);
+                    host.appendChild(box);
+                });
+            }
+
+            document.getElementById('parentBtn').addEventListener('click', openGate);
+            document.getElementById('gateCancel').addEventListener('click', closeGate);
+            document.getElementById('gateForm').addEventListener('submit', e => {
+                e.preventDefault();
+                if (Number(gateInput.value) === a * b) {
+                    closeGate();
+                    buildPanel();
+                    parentOverlay.hidden = false;
+                } else {
+                    newQuestion();
+                    gateMsg.textContent = '不对，请再试一次';
+                }
+            });
+            document.getElementById('parentDone').addEventListener('click', () => { parentOverlay.hidden = true; });
+            document.getElementById('parentReset').addEventListener('click', () => {
+                try { localStorage.removeItem(KEY); } catch (e) {}
+                buildPanel();
+                apply();
+            });
+            apply();
         })();
     </script>
 </body>

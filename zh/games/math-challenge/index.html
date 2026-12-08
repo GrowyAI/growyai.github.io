@@ -646,6 +646,18 @@ const GAME_MODES = [
   // { id:'primeNumber', name:'找质数', icon:'⭐', levels:[ ... ] },
 ];
 
+// 家长设置：按勾选过滤模式；全部取消时回退全部，避免空白页
+(function applyParentFilter() {
+  try {
+    const c = JSON.parse(localStorage.getItem('growyParent') || '{}') || {};
+    if (c.games && c.games.mathChallenge === false) return;
+    const levels = c.levels && c.levels.mathChallenge;
+    if (!levels) return;
+    const shown = GAME_MODES.filter(mode => levels[mode.id] !== false);
+    if (shown.length) GAME_MODES.splice(0, GAME_MODES.length, ...shown);
+  } catch (e) {}
+})();
+
 // 将所有模式的所有难度按顺序展开成一条"关卡序列"，用于"挑战下一关"。
 // 新增模式/难度时无需修改这里，会自动纳入序列。
 const LEVEL_SEQUENCE = [];

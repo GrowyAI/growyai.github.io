@@ -2284,7 +2284,16 @@
             // ---- 开局的"选择模式"菜单 ----
             layoutMenu(cw, ch) {
                 const btnW = Math.min(240, cw - 70);
-                const groups = Config.groups;
+                // 家长设置：只展示勾选的模式组；全部取消时回退全部，避免空白页
+                let groups = Config.groups;
+                try {
+                    const c = JSON.parse(localStorage.getItem('growyParent') || '{}') || {};
+                    if (!(c.games && c.games.mathClick === false) && c.levels && c.levels.mathClick) {
+                        const shown = Config.groups.filter(g => c.levels.mathClick[g.id] !== false);
+                        if (shown.length) groups = shown;
+                    }
+                } catch (e) {}
+                this.visibleGroups = groups;
                 // 7 个模式在矮屏上收紧按钮高度和间距，标题始终留在顶栏下方
                 const btnH = Math.max(42, Math.min(58, Math.floor((ch - 150) / groups.length) - 16));
                 const gap = btnH < 54 ? 9 : 16;
@@ -2980,7 +2989,7 @@
                 if (opt.wrongStart && !wrong) opt.wrongStart = 0;
                 const flashed = opt.flashStart && now - opt.flashStart < 500;
                 ctx.save();
-                ctx.fillStyle = flashed ? '#e8f0e5' : wrong ? '#f2f3f5' : '#ffffff';
+                ctx.fillStyle = flashed ? '#e8f0e5' : wrong ? '#f7f8fa' : '#ffffff';
                 roundRect(ctx, x, y, w, h, 16);
                 ctx.fill();
                 ctx.lineWidth = 1.5;

@@ -1393,6 +1393,18 @@
         }
 
         /* ========================= 分类标签栏 / 条目滑动带 ========================= */
+        // 家长设置：按勾选过滤分类；全部取消时回退全部，避免空白页
+        (function applyParentFilter() {
+            try {
+                const c = JSON.parse(localStorage.getItem('growyParent') || '{}') || {};
+                if (c.games && c.games.trace === false) return;
+                const levels = c.levels && c.levels.trace;
+                if (!levels) return;
+                const shown = window.TRACE_DATA.categories.filter(cat => levels[cat.id] !== false);
+                if (shown.length) window.TRACE_DATA.categories = shown;
+            } catch (e) {}
+        })();
+
         function buildCategoryUI() {
             const tabsEl = document.getElementById('categoryTabs');
             const itemsEl = document.getElementById('itemStrip');
