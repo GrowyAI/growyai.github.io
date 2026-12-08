@@ -433,6 +433,24 @@
             font-weight: 500;
             text-align: center;
         }
+
+        /* 使用时长与休息 */
+        .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
+        .growth-time-line select { font:inherit; font-size:14px; padding:4px 8px; border:1px solid #e3e4e6; border-radius:8px; background:#fff; color:inherit; }
+        .growy-soon { position:fixed; top:8px; left:50%; transform:translateX(-50%); z-index:9998; font-size:12px; color:#8a8f98; background:rgba(255,255,255,.92); padding:3px 10px; border-radius:999px; pointer-events:none; }
+        .growy-rest { position:fixed; inset:0; z-index:9999; display:flex; align-items:center; justify-content:center; padding:24px; background:#f8f9f7; }
+        .growy-rest[hidden], .growy-soon[hidden], .growy-rest-gate[hidden] { display:none; }
+        .growy-rest-card { width:100%; max-width:320px; text-align:center; color:#5c636c; }
+        .growy-rest-mark { font-size:46px; line-height:1; filter:saturate(.85); }
+        .growy-rest-title { font-size:24px; font-weight:700; margin-top:14px; color:#4d5560; }
+        .growy-rest-sub { font-size:14px; margin-top:6px; color:#8a8f98; }
+        .growy-rest-clock { font-size:42px; font-weight:600; margin:24px 0; font-variant-numeric:tabular-nums; color:#6b8f86; }
+        .growy-rest-btn { font:inherit; font-size:14px; padding:8px 16px; border:1px solid #dfe3e1; border-radius:10px; background:#fff; color:#7a828b; cursor:pointer; }
+        .growy-rest-gate { margin-top:18px; }
+        .growy-rest-q { font-size:16px; }
+        .growy-rest-form { display:flex; gap:8px; justify-content:center; margin-top:10px; }
+        .growy-rest-form input { width:80px; padding:7px 8px; font:inherit; font-size:15px; border:1px solid #dfe3e1; border-radius:8px; text-align:center; }
+        .growy-rest-msg { font-size:13px; color:#b07a7a; min-height:18px; margin-top:6px; }
     </style>
 </head>
 <body>
@@ -462,9 +480,30 @@
 
     <div id="parentOverlay" class="overlay" hidden>
         <div class="panel">
-            <h2>展示内容</h2>
+            <h2>游戏设置</h2>
             <p>取消勾选的游戏或分类将不再显示。</p>
+            <div class="setting-group time-group">
+                <label class="growth-time-line" for="playMinutes">
+                    <span>游戏时长</span>
+                    <select id="playMinutes">
+                        <option value="0">不限时</option>
+                        <option value="10">10 分钟</option>
+                        <option value="15">15 分钟</option>
+                        <option value="20">20 分钟</option>
+                        <option value="30">30 分钟</option>
+                    </select>
+                </label>
+                <label class="growth-time-line" for="restMinutes">
+                    <span>休息时长</span>
+                    <select id="restMinutes">
+                        <option value="1">1 分钟</option>
+                        <option value="3">3 分钟</option>
+                        <option value="5">5 分钟</option>
+                    </select>
+                </label>
+            </div>
             <div id="parentGroups"></div>
+
             <div class="panel-actions">
                 <button id="parentReset" class="panel-btn" type="button">全部恢复</button>
                 <button id="parentDone" class="panel-btn primary" type="button">完成</button>
@@ -801,6 +840,171 @@
             });
             apply();
         })();
+    </script>
+
+    <div id="growySoon" class="growy-soon" hidden>还有 30 秒</div>
+    <div id="growyRest" class="growy-rest" hidden>
+        <div class="growy-rest-card">
+            <div class="growy-rest-mark">🌿</div>
+            <div class="growy-rest-title">休息一下</div>
+            <div class="growy-rest-sub">让眼睛歇一歇，一会儿再回来玩</div>
+            <div id="growyRestClock" class="growy-rest-clock">3:00</div>
+            <button id="growyRestUnlock" class="growy-rest-btn" type="button">家长提前结束</button>
+            <div id="growyRestGate" class="growy-rest-gate" hidden>
+                <div id="growyRestQ" class="growy-rest-q"></div>
+                <form id="growyRestForm" class="growy-rest-form">
+                    <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" aria-label="答案" required>
+                    <button class="growy-rest-btn" type="submit">确定</button>
+                </form>
+                <div id="growyRestMsg" class="growy-rest-msg"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    (function () {
+        var CFG_KEY = 'growyParent', PLAY_KEY = 'growyPlay', S_REST = 'growyRestUntil', AWAY_KEY = 'growyAwayAt';
+        function cfg() { try { return JSON.parse(localStorage.getItem(CFG_KEY) || '{}') || {}; } catch (e) { return {}; } }
+        function saveCfg(c) { try { localStorage.setItem(CFG_KEY, JSON.stringify(c)); } catch (e) {} }
+        function limit(name, fallback) { var v = Number(cfg()[name]); return isFinite(v) && v >= 0 ? v : fallback; }
+        function playMs() { return limit('playMinutes', 20) * 60000; }
+        function restMs() { return limit('restMinutes', 3) * 60000; }
+        function ss(k) { try { return Number(sessionStorage.getItem(k)) || 0; } catch (e) { return 0; } }
+        function setS(k, v) { try { sessionStorage.setItem(k, String(v)); } catch (e) {} }
+        function delS(k) { try { sessionStorage.removeItem(k); } catch (e) {} }
+        function today() {
+            var d = new Date();
+            return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        }
+        function readPlay() {
+            try {
+                var p = JSON.parse(localStorage.getItem(PLAY_KEY) || '{}');
+                if (p && p.day === today() && isFinite(p.ms) && p.ms >= 0) return p;
+            } catch (e) {}
+            return { day: today(), ms: 0 };
+        }
+        function savePlay(p) { try { localStorage.setItem(PLAY_KEY, JSON.stringify(p)); } catch (e) {} }
+        function resetPlay() { var p = { day: today(), ms: 0 }; savePlay(p); return p; }
+        function markAway() {
+            if (ledger) savePlay(ledger);
+            try { if (!localStorage.getItem(AWAY_KEY)) localStorage.setItem(AWAY_KEY, String(Date.now())); } catch (e) {}
+        }
+        function checkAway() {
+            var t = 0;
+            try { t = Number(localStorage.getItem(AWAY_KEY)) || 0; localStorage.removeItem(AWAY_KEY); } catch (e) {}
+            if (t && Date.now() - t >= restMs()) resetPlay();
+            ledger = readPlay();
+        }
+
+        var playSel = document.getElementById('playMinutes');
+        var restSel = document.getElementById('restMinutes');
+        if (playSel && restSel) {
+            var c = cfg();
+            playSel.value = String(c.playMinutes != null ? c.playMinutes : 20);
+            restSel.value = String(c.restMinutes != null ? c.restMinutes : 3);
+            playSel.addEventListener('change', function () {
+                var n = cfg(); n.playMinutes = Number(playSel.value); saveCfg(n);
+            });
+            restSel.addEventListener('change', function () {
+                var n = cfg(); n.restMinutes = Number(restSel.value); saveCfg(n);
+            });
+            var resetBtn = document.getElementById('parentReset');
+            if (resetBtn) resetBtn.addEventListener('click', function () {
+                playSel.value = '20'; restSel.value = '3';
+            });
+        }
+
+        var restEl = document.getElementById('growyRest');
+        var soonEl = document.getElementById('growySoon');
+        var clockEl = document.getElementById('growyRestClock');
+        var gateEl = document.getElementById('growyRestGate');
+        var qEl = document.getElementById('growyRestQ');
+        var inputEl = document.getElementById('growyRestInput');
+        var msgEl = document.getElementById('growyRestMsg');
+        var ga = 0, gb = 0, lastTick = 0, lastSave = 0, ledger = null;
+
+        function newQ() {
+            ga = 2 + Math.floor(Math.random() * 8);
+            gb = 2 + Math.floor(Math.random() * 8);
+            qEl.textContent = ga + ' × ' + gb + ' = ?';
+            msgEl.textContent = '';
+            inputEl.value = '';
+        }
+        function setClock(ms) {
+            var left = Math.ceil(ms / 1000);
+            clockEl.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
+        }
+        function endRest() {
+            delS(S_REST);
+            resetPlay();
+            ledger = readPlay();
+            restEl.hidden = true;
+            document.body.style.overflow = '';
+            gateEl.hidden = true;
+            lastTick = Date.now();
+        }
+        document.getElementById('growyRestUnlock').addEventListener('click', function () {
+            newQ(); gateEl.hidden = false; inputEl.focus();
+        });
+        document.getElementById('growyRestForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (Number(inputEl.value) === ga * gb) endRest();
+            else { newQ(); msgEl.textContent = '不对，请再试一次'; }
+        });
+
+        function enterRest(p) {
+            setS(S_REST, Date.now() + restMs());
+            restEl.hidden = false; document.body.style.overflow = 'hidden';
+            gateEl.hidden = true; soonEl.hidden = true;
+            setClock(restMs());
+            if (p) savePlay(p);
+        }
+        function tick() {
+            var now = Date.now();
+            var duration = playMs();
+            if (duration <= 0) {
+                delS(S_REST);
+                restEl.hidden = true; document.body.style.overflow = ''; soonEl.hidden = true;
+                lastTick = now;
+                return;
+            }
+            var until = ss(S_REST);
+            if (until > 0) {
+                if (now < until) {
+                    restEl.hidden = false; document.body.style.overflow = 'hidden'; soonEl.hidden = true;
+                    setClock(until - now);
+                    lastTick = now;
+                    return;
+                }
+                endRest();
+                return;
+            }
+            if (!ledger) ledger = readPlay();
+            if (!lastTick) {
+                lastTick = now;
+                savePlay(ledger);
+                if (ledger.ms >= duration) { enterRest(ledger); return; }
+                soonEl.hidden = !(ledger.ms >= duration - 30000);
+                return;
+            }
+            var delta = now - lastTick;
+            lastTick = now;
+            if (!document.hidden && delta > 0 && delta < 5000) {
+                ledger.ms += delta;
+                if (now - lastSave > 15000) { savePlay(ledger); lastSave = now; }
+            }
+            if (ledger.ms >= duration) { enterRest(ledger); return; }
+            soonEl.hidden = !(ledger.ms >= duration - 30000);
+        }
+        checkAway();
+        tick();
+        setInterval(tick, 1000);
+        document.addEventListener('visibilitychange', function () {
+            if (document.hidden) markAway();
+            else { checkAway(); lastTick = Date.now(); tick(); }
+        });
+        window.addEventListener('pagehide', markAway);
+    })();
     </script>
 </body>
 </html>
