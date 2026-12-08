@@ -1072,6 +1072,8 @@
         const n = slots.length;
         if (!n) return;
         dom.orderRing.querySelectorAll('.order-arrow, .order-num').forEach(a => a.remove());
+        // clear the inline height left by a linear round before measuring
+        if (!dom.orderRing.classList.contains('linear')) dom.orderRing.style.height = '';
         const ring = dom.orderRing.getBoundingClientRect();
         const cardW = slots[0].offsetWidth;
         const cardH = slots[0].offsetHeight;
@@ -1100,7 +1102,6 @@
             });
             return;
         }
-        dom.orderRing.style.height = '';
         const radius = Math.max(84, (Math.min(ring.width, ring.height) - Math.max(cardW, cardH)) / 2 - 4);
         const lineRadius = Math.max(48, radius - 46);
         const numRadius = lineRadius - 10;

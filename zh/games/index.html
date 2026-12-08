@@ -197,12 +197,27 @@
         }
         .setting-group { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
         .setting-group:first-of-type { border-top: 0; padding-top: 0; }
+        .display-title { font-size: 15px; font-weight: 600; }
+        .display-group p { margin: 4px 0 0; }
         .setting-line { display: flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 600; }
-        .setting-line input { width: 18px; height: 18px; accent-color: var(--accent); }
+        .setting-line input, .level-line input {
+            appearance: none; -webkit-appearance: none;
+            width: 18px; height: 18px; flex: 0 0 auto;
+            border: 1.5px solid #d8c7b6; border-radius: 5px;
+            background: #fff; cursor: pointer; position: relative;
+        }
+        .setting-line input:checked { background: #bd5b4b; border-color: #a94d3e; }
         #parentGroups { margin-bottom: 56px; }
         .level-list { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 10px 0 0 26px; }
         .level-line { display: flex; align-items: center; gap: 3px; font-size: 13.5px; color: var(--text-muted); }
-        .level-line input { width: 16px; height: 16px; accent-color: #d9bda9; }
+        .level-line input { width: 16px; height: 16px; border-color: #ded3a8; }
+        .level-line input:checked { background: #f2dda0; border-color: #dfc77d; }
+        .setting-line input:checked::after, .level-line input:checked::after {
+            content: ''; position: absolute; left: 3px; top: 0;
+            width: 6px; height: 11px; border: solid #fffaf2; border-width: 0 2px 2px 0;
+            transform: rotate(42deg);
+        }
+        .level-line input:checked::after { left: 2px; top: -1px; width: 5px; height: 10px; border-color: #8a5a32; }
         .setting-group.disabled .level-list { opacity: .45; pointer-events: none; }
         .empty-hint { text-align: center; color: var(--text-muted); font-size: 15px; padding: 40px 0; }
 
@@ -480,17 +495,17 @@
 
     <div id="parentOverlay" class="overlay" hidden>
         <div class="panel">
-            <h2>游戏设置</h2>
-            <p>取消勾选的游戏或分类将不再显示。</p>
+            <h2>设置</h2>
             <div class="setting-group time-group">
                 <label class="growth-time-line" for="playMinutes">
-                    <span>游戏时长</span>
+                    <span>使用时长</span>
                     <select id="playMinutes">
-                        <option value="0">不限时</option>
+                        <option value="1">1 分钟</option>
                         <option value="10">10 分钟</option>
                         <option value="15">15 分钟</option>
                         <option value="20">20 分钟</option>
                         <option value="30">30 分钟</option>
+                        <option value="0">不限时</option>
                     </select>
                 </label>
                 <label class="growth-time-line" for="restMinutes">
@@ -502,7 +517,11 @@
                     </select>
                 </label>
             </div>
-            <div id="parentGroups"></div>
+            <div class="setting-group display-group">
+                <div class="display-title">显示内容</div>
+                <p>（可以只勾选适合孩子当前程度的内容，减少干扰）</p>
+                <div id="parentGroups"></div>
+            </div>
 
             <div class="panel-actions">
                 <button id="parentReset" class="panel-btn" type="button">全部恢复</button>
