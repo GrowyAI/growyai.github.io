@@ -1,7 +1,35 @@
 [
  {
+  "id": "g1下_10",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g1下_13",
   "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g1下_15",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g1下_15",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g1下_9",
+  "part": "line2",
   "sources": [
    "pinyin-new"
   ]
@@ -14,7 +42,28 @@
   ]
  },
  {
+  "id": "g2上_16",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g2上_21",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g2上_21",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g2下_23",
   "part": "line0",
   "sources": [
    "pinyin-new"
@@ -28,8 +77,57 @@
   ]
  },
  {
+  "id": "g2下_25",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g2下_27",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g2下_27",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g2下_28",
   "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g2下_29",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g3上_30",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g3上_32",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g3上_34",
+  "part": "line1",
   "sources": [
    "pinyin-new"
   ]
@@ -45,7 +143,22 @@
   "id": "g3上_36",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "g3上_39",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g3上_40",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -57,8 +170,50 @@
   ]
  },
  {
+  "id": "g3下_45",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g3下_47",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g3下_48",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g4上_51",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g4上_53",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g4上_55",
   "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g4上_57",
+  "part": "line1",
   "sources": [
    "pinyin-new"
   ]
@@ -71,7 +226,35 @@
   ]
  },
  {
+  "id": "g4上_59",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g4下_62",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g4下_63",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g4下_65",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g4下_68",
   "part": "line0",
   "sources": [
    "pinyin-new"
@@ -85,10 +268,32 @@
   ]
  },
  {
+  "id": "g4下_71",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g4下_72",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "g4下_73",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5上_76",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -96,6 +301,27 @@
   "part": "line1",
   "sources": [
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "g5上_80",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5上_81",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5上_81",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -113,8 +339,22 @@
   ]
  },
  {
+  "id": "g5上_85",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g5下_87",
   "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5下_89",
+  "part": "line1",
   "sources": [
    "pinyin-new"
   ]
@@ -123,6 +363,7 @@
   "id": "g5下_90",
   "part": "line1",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -136,6 +377,20 @@
  {
   "id": "g5下_93",
   "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5下_95",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5下_95",
+  "part": "line1",
   "sources": [
    "pinyin-new"
   ]
@@ -155,6 +410,13 @@
   ]
  },
  {
+  "id": "g6上_100",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g6上_104",
   "part": "line0",
   "sources": [
@@ -162,10 +424,101 @@
   ]
  },
  {
+  "id": "g6上_104",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6上_105",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6上_105",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6上_105",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6上_105",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "g6上_106",
   "part": "line0",
   "sources": [
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "g6上_107",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6上_108",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6下_111",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6下_114",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6下_115",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6下_116",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6下_120",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6下_121",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -292,6 +645,20 @@
   ]
  },
  {
+  "id": "h必上_17",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_18",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "h必上_18",
   "part": "line1",
   "sources": [
@@ -300,7 +667,28 @@
  },
  {
   "id": "h必上_3",
+  "part": "line14",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_3",
   "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_4",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_5",
+  "part": "line11",
   "sources": [
    "pinyin-new"
   ]
@@ -327,6 +715,20 @@
   ]
  },
  {
+  "id": "h必上_5",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_6",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "h必上_7",
   "part": "line0",
   "sources": [
@@ -343,9 +745,24 @@
  },
  {
   "id": "h必上_7",
+  "part": "line40",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_7",
   "part": "line43",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必上_7",
+  "part": "line6",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -364,7 +781,21 @@
  },
  {
   "id": "h必上_8",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_8",
   "part": "line7",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_9",
+  "part": "line1",
   "sources": [
    "pinyin-new"
   ]
@@ -477,6 +908,13 @@
  },
  {
   "id": "h必下_20",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
   "part": "line26",
   "sources": [
    "pinyin-new"
@@ -485,6 +923,13 @@
  {
   "id": "h必下_20",
   "part": "line28",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line3",
   "sources": [
    "pinyin-new"
   ]
@@ -622,6 +1067,13 @@
  },
  {
   "id": "h必下_24",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_24",
   "part": "line6",
   "sources": [
    "pinyin-new",
@@ -632,6 +1084,7 @@
   "id": "h必下_24",
   "part": "line8",
   "sources": [
+   "pinyin-new",
    "resplit"
   ]
  },
@@ -639,6 +1092,7 @@
   "id": "h必下_25",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "resplit"
   ]
  },
@@ -796,6 +1250,13 @@
  },
  {
   "id": "h必下_29",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_29",
   "part": "line1",
   "sources": [
    "pinyin-new",
@@ -865,10 +1326,24 @@
   ]
  },
  {
+  "id": "h必下_32",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "h必下_33",
   "part": "line0",
   "sources": [
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必下_34",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -1028,6 +1503,7 @@
   "id": "h选上_41",
   "part": "line2",
   "sources": [
+   "pinyin-new",
    "resplit"
   ]
  },
@@ -1055,6 +1531,13 @@
  {
   "id": "h选上_42",
   "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_43",
+  "part": "line10",
   "sources": [
    "pinyin-new"
   ]
@@ -1117,6 +1600,13 @@
   ]
  },
  {
+  "id": "h选上_45",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "h选下_54",
   "part": "line0",
   "sources": [
@@ -1160,7 +1650,21 @@
  },
  {
   "id": "h选下_55",
+  "part": "line26",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_55",
   "part": "line36",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_55",
+  "part": "line4",
   "sources": [
    "pinyin-new"
   ]
@@ -1195,7 +1699,21 @@
  },
  {
   "id": "h选下_56",
+  "part": "line13",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
   "part": "line14",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line15",
   "sources": [
    "pinyin-new"
   ]
@@ -1386,6 +1904,20 @@
   ]
  },
  {
+  "id": "h选下_60",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_61",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "h选下_61",
   "part": "line1",
   "sources": [
@@ -1405,6 +1937,7 @@
   "id": "h选下_61",
   "part": "line3",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -1441,6 +1974,7 @@
   "id": "h选下_63",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -1491,6 +2025,13 @@
  },
  {
   "id": "h选下_65",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_65",
   "part": "line2",
   "sources": [
    "pinyin-new",
@@ -1528,10 +2069,31 @@
   ]
  },
  {
+  "id": "h选下_69",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "h选下_70",
   "part": "line0",
   "sources": [
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选下_70",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_70",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -1567,7 +2129,22 @@
   "id": "h选中_46",
   "part": "line3",
   "sources": [
+   "pinyin-new",
    "resplit"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line5",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -1738,7 +2315,35 @@
  },
  {
   "id": "h选中_50",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_50",
+  "part": "line14",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_50",
   "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_52",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_53",
+  "part": "line3",
   "sources": [
    "pinyin-new"
   ]
@@ -1751,9 +2356,17 @@
   ]
  },
  {
+  "id": "j7上_1",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j7上_10",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "resplit"
   ]
  },
@@ -1778,6 +2391,7 @@
   "id": "j7上_10",
   "part": "line3",
   "sources": [
+   "pinyin-new",
    "resplit"
   ]
  },
@@ -1790,10 +2404,38 @@
   ]
  },
  {
+  "id": "j7上_11",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_12",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_12",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j7上_12",
   "part": "line2",
   "sources": [
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_12",
+  "part": "line5",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -1807,7 +2449,22 @@
   "id": "j7上_16",
   "part": "line1",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_17",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_19",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -1918,7 +2575,28 @@
  },
  {
   "id": "j7上_7",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_7",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_7",
   "part": "line5",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_7",
+  "part": "line6",
   "sources": [
    "pinyin-new"
   ]
@@ -1968,6 +2646,13 @@
  },
  {
   "id": "j7下_22",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_22",
   "part": "line4",
   "sources": [
    "pinyin-new"
@@ -1988,8 +2673,43 @@
   ]
  },
  {
+  "id": "j7下_23",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j7下_24",
   "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_25",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_27",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_28",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_29",
+  "part": "line1",
   "sources": [
    "pinyin-new"
   ]
@@ -2031,6 +2751,20 @@
   ]
  },
  {
+  "id": "j7下_37",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_38",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j8上_40",
   "part": "line3",
   "sources": [
@@ -2059,6 +2793,13 @@
   ]
  },
  {
+  "id": "j8上_45",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j8上_47",
   "part": "line1",
   "sources": [
@@ -2076,7 +2817,15 @@
   "id": "j8上_49",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "resplit"
+  ]
+ },
+ {
+  "id": "j8上_50",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -2124,7 +2873,21 @@
   ]
  },
  {
+  "id": "j8上_53",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j8上_54",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_55",
   "part": "line3",
   "sources": [
    "pinyin-new"
@@ -2145,7 +2908,28 @@
   ]
  },
  {
+  "id": "j8上_60",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j8上_61",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_61",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_63",
   "part": "line0",
   "sources": [
    "pinyin-new"
@@ -2162,6 +2946,7 @@
   "id": "j8上_66",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -2176,6 +2961,7 @@
   "id": "j8下_67",
   "part": "line1",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -2241,6 +3027,13 @@
  {
   "id": "j8下_69",
   "part": "line5",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_70",
+  "part": "line4",
   "sources": [
    "pinyin-new"
   ]
@@ -2292,9 +3085,30 @@
  },
  {
   "id": "j8下_77",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_77",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_77",
   "part": "line5",
   "sources": [
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_77",
+  "part": "line9",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -2326,6 +3140,27 @@
   ]
  },
  {
+  "id": "j8下_79",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_79",
+  "part": "line8",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_79",
+  "part": "line9",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j8下_81",
   "part": "line0",
   "sources": [
@@ -2335,6 +3170,13 @@
  {
   "id": "j8下_81",
   "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_81",
+  "part": "line2",
   "sources": [
    "pinyin-new"
   ]
@@ -2361,6 +3203,48 @@
   ]
  },
  {
+  "id": "j8下_87",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_100",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_100",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_101",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_102",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_104",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j9上_104",
   "part": "line3",
   "sources": [
@@ -2368,9 +3252,17 @@
   ]
  },
  {
+  "id": "j9上_106",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j9上_108",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -2442,6 +3334,7 @@
   "id": "j9上_91",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -2460,9 +3353,17 @@
   ]
  },
  {
+  "id": "j9上_93",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j9上_94",
   "part": "line1",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -2527,6 +3428,13 @@
  },
  {
   "id": "j9上_98",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_98",
   "part": "line3",
   "sources": [
    "pinyin-new"
@@ -2534,6 +3442,13 @@
  },
  {
   "id": "j9上_98",
+  "part": "line6",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_99",
   "part": "line6",
   "sources": [
    "pinyin-new"
@@ -2609,6 +3524,13 @@
   ]
  },
  {
+  "id": "j9下_115",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j9下_118",
   "part": "line1",
   "sources": [
@@ -2623,6 +3545,13 @@
   ]
  },
  {
+  "id": "j9下_119",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j9下_120",
   "part": "line0",
   "sources": [
@@ -2630,9 +3559,17 @@
   ]
  },
  {
+  "id": "j9下_120",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j9下_121",
   "part": "line0",
   "sources": [
+   "pinyin-new",
    "pinyin-old"
   ]
  },
@@ -2644,10 +3581,52 @@
   ]
  },
  {
+  "id": "j9下_122",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9下_123",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
   "id": "j9下_123",
   "part": "line3",
   "sources": [
    "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9下_125",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "pP_两件宝",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "pP_乌鸦喝水",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "pP_乌鸦喝水",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
@@ -2677,6 +3656,13 @@
   "part": "line3",
   "sources": [
    "resplit"
+  ]
+ },
+ {
+  "id": "pP_母鸡",
+  "part": "line6",
+  "sources": [
+   "pinyin-new"
   ]
  },
  {
