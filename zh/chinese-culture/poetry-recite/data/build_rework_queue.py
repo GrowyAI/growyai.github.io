@@ -1,0 +1,67 @@
+# -*- coding: utf-8 -*-
+"""合并三套待重生成音频记录，按「篇目 id + 自然段」去重。
+
+来源：
+1. resplit      —— data/resplit_plan.json 中 audio=true 的长段重切分（旧方案切点落在词中间）
+2. pinyin-old   —— data/pinyin_fixes.json 上轮 135 处修正中有音频的正文段（数据改了、音频没跟上）
+3. pinyin-new   —— 本轮逐字穷举校对 AUDIT_CHAR_*_decisions.json / gen_char_audit.py FIX 段中
+                   有音频的正文段
+
+口径（用户 2026-12-09 定）：
+- 无音频篇目不计入需重生成总数，只改语料注音。
+- 错哪段只重生成哪段，同一段多处只重生成一次。
+- 只输出清单，不执行生成。
+"""
+import json
+import re
+from collections import defaultdict
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+m = json.loads((HERE / 'audio_manifest.json').read_text(encoding='utf-8'))
+HAS_AUDIO = set(m['pieces'])
+
+queue = defaultdict(set)  # (id, part) -> {source}
+
+
+def add(pid, li, source):
+    if pid in HAS_AUDIO and li is not None:
+        queue[(pid, 'line%d' % li)].add(source)
+
+
+# 1. 长段重切分
+for r in json.loads((HERE / 'resplit_plan.json').read_text(encoding='utf-8')):
+    if r.get('audio'):
+        add(r['id'], r.get('li'), 'resplit')
+
+# 2. 上轮 135 处修正
+for r in json.loads((HERE / 'pinyin_fixes.json').read_text(encoding='utf-8')):
+    if r.get('scope') == 'vernacular' or r.get('part') == 'vern':
+        continue
+    add(r['id'], r.get('li'), 'pinyin-old')
+
+# 3. 本轮逐字穷举（长/为/说）
+src = (HERE / 'gen_char_audit.py').read_text(encoding='utf-8')
+fixblock = src.split('FIX = {')[1].split('\n}')[0]
+for pid, li, _i in re.findall(r'\("([^"]+)",(\d+),(\d+)\)', fixblock):
+    add(pid, int(li), 'pinyin-new')
+for f in sorted(HERE.glob('AUDIT_CHAR_*_decisions.json')):
+    for e in json.loads(f.read_text(encoding='utf-8')):
+        add(e['id'], e['li'], 'pinyin-new')
+
+out = [{'id': pid, 'part': part, 'sources': sorted(srcs)}
+       for (pid, part), srcs in sorted(queue.items())]
+(HERE / 'rework_queue.json').write_text(
+    json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+# 统计
+src_count = defaultdict(int)
+for e in out:
+    for s in e['sources']:
+        src_count[s] += 1
+from collections import Counter
+comb = Counter('+'.join(e['sources']) for e in out)
+print('去重后总段数', len(out), '/ 篇数', len({e['id'] for e in out}))
+print('各来源段数', dict(src_count))
+print('来源组合', dict(comb))

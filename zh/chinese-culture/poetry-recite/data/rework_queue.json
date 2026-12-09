@@ -1,0 +1,2732 @@
+[
+ {
+  "id": "g1下_13",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g2上_16",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g2上_21",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g2下_23",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g2下_28",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g3上_35",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g3上_36",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g3下_43",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g4上_55",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g4上_59",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g4下_62",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g4下_69",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g4下_72",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g5上_77",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g5上_82",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g5上_83",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5下_87",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5下_90",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g5下_92",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5下_93",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g5下_96",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g5下_97",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "g6上_104",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g6上_106",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "g6下_123",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_11",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_11",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_11",
+  "part": "line3",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必上_12",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_12",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必上_12",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_12",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_13",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必上_13",
+  "part": "line3",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必上_13",
+  "part": "line4",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必上_14",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必上_14",
+  "part": "line3",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必上_15",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_15",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_15",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_16",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_18",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必上_3",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_5",
+  "part": "line15",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_5",
+  "part": "line17",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_5",
+  "part": "line20",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_7",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必上_7",
+  "part": "line11",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_7",
+  "part": "line43",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必上_7",
+  "part": "line9",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必上_8",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必上_8",
+  "part": "line7",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line10",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line11",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line14",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line20",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line5",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_19",
+  "part": "line7",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line11",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line14",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line17",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line18",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line19",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line26",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line28",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line32",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line34",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_20",
+  "part": "line9",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_21",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_21",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_22",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_22",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_22",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_23",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_23",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_23",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_23",
+  "part": "line3",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_23",
+  "part": "line4",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_23",
+  "part": "line5",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_24",
+  "part": "line11",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必下_24",
+  "part": "line16",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_24",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_24",
+  "part": "line6",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_24",
+  "part": "line8",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_25",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_25",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_25",
+  "part": "line2",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_26",
+  "part": "line1",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_26",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_26",
+  "part": "line3",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_26",
+  "part": "line4",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_26",
+  "part": "line6",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_26",
+  "part": "line7",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必下_27",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_27",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_27",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_27",
+  "part": "line3",
+  "sources": [
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_27",
+  "part": "line5",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_27",
+  "part": "line6",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_27",
+  "part": "line7",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_27",
+  "part": "line8",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_28",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_28",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_28",
+  "part": "line2",
+  "sources": [
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_29",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_29",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_30",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_30",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_30",
+  "part": "line2",
+  "sources": [
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_30",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_31",
+  "part": "line1",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_31",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h必下_31",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必下_33",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必下_34",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h必下_35",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line10",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line11",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line5",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line6",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line7",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line8",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_36",
+  "part": "line9",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_37",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选上_38",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选上_39",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_39",
+  "part": "line3",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选上_40",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选上_41",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_41",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选上_41",
+  "part": "line2",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选上_41",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_42",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_42",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_42",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_43",
+  "part": "line11",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_43",
+  "part": "line13",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_43",
+  "part": "line15",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选上_43",
+  "part": "line2",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选上_43",
+  "part": "line9",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_44",
+  "part": "line3",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选上_44",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选上_44",
+  "part": "line7",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_54",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_54",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_54",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_55",
+  "part": "line12",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_55",
+  "part": "line13",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_55",
+  "part": "line21",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_55",
+  "part": "line36",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line10",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line11",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line12",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line14",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line16",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line17",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line18",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line21",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line24",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line26",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line27",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line28",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line29",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line30",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line31",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line32",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line6",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line7",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_56",
+  "part": "line8",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_57",
+  "part": "line10",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_57",
+  "part": "line12",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_57",
+  "part": "line18",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_57",
+  "part": "line19",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_57",
+  "part": "line20",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_57",
+  "part": "line21",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_58",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_59",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_60",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选下_61",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_61",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_61",
+  "part": "line3",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选下_62",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_62",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_62",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_62",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_63",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选下_63",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_63",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_64",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_64",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_64",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选下_64",
+  "part": "line4",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选下_65",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_65",
+  "part": "line3",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_66",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_66",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选下_68",
+  "part": "line3",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选下_70",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line10",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line3",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line6",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line7",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line8",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_46",
+  "part": "line9",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line2",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line4",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line5",
+  "sources": [
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line6",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line7",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line8",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_47",
+  "part": "line9",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "h选中_48",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_48",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_48",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_48",
+  "part": "line4",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_49",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_49",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "h选中_49",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_50",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_50",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_1",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_10",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "j7上_10",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j7上_10",
+  "part": "line2",
+  "sources": [
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j7上_10",
+  "part": "line3",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "j7上_10",
+  "part": "line4",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j7上_12",
+  "part": "line2",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_16",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_16",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_2",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_4",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_5",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line10",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line11",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line5",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line6",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line7",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line8",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_6",
+  "part": "line9",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_7",
+  "part": "line5",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_8",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7上_9",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_9",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7上_9",
+  "part": "line3",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7下_21",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j7下_22",
+  "part": "line2",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7下_22",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_22",
+  "part": "line5",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7下_23",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_24",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_31",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_31",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j7下_31",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j7下_34",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j7下_36",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8上_40",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_42",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_44",
+  "part": "line3",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8上_45",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8上_47",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8上_48",
+  "part": "line2",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8上_49",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "j8上_50",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j8上_51",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_52",
+  "part": "line1",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "j8上_52",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_53",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_53",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j8上_54",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_58",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_60",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_61",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8上_64",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8上_66",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_67",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_67",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_67",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_67",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_68",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_68",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_69",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_69",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_69",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j8下_69",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_69",
+  "part": "line5",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_71",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_72",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j8下_73",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_75",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_76",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_76",
+  "part": "line2",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_77",
+  "part": "line5",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_78",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_78",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_78",
+  "part": "line2",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j8下_78",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_81",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_81",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_85",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_85",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j8下_86",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_104",
+  "part": "line3",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_108",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_109",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_110",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_110",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_111",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_89",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_89",
+  "part": "line3",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_89",
+  "part": "line4",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_90",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9上_90",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_91",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_91",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_93",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_94",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_94",
+  "part": "line2",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_95",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9上_95",
+  "part": "line1",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9上_96",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9上_97",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_97",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9上_97",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9上_98",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_98",
+  "part": "line3",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9上_98",
+  "part": "line6",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9下_112",
+  "part": "line0",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9下_112",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9下_113",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9下_113",
+  "part": "line2",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9下_114",
+  "part": "line0",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9下_114",
+  "part": "line1",
+  "sources": [
+   "pinyin-new",
+   "resplit"
+  ]
+ },
+ {
+  "id": "j9下_114",
+  "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9下_114",
+  "part": "line3",
+  "sources": [
+   "pinyin-new",
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9下_115",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9下_118",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9下_119",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9下_120",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9下_121",
+  "part": "line0",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "j9下_122",
+  "part": "line0",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "j9下_123",
+  "part": "line3",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "pP_匆匆",
+  "part": "line2",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "pP_匆匆",
+  "part": "line3",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "pP_少年闰土",
+  "part": "line1",
+  "sources": [
+   "pinyin-old",
+   "resplit"
+  ]
+ },
+ {
+  "id": "pP_少年闰土",
+  "part": "line3",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "pP_燕子",
+  "part": "line1",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "pP_猫",
+  "part": "line1",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "pP_猫",
+  "part": "line2",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "pP_猫",
+  "part": "line5",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "pP_白鹅",
+  "part": "line2",
+  "sources": [
+   "pinyin-old"
+  ]
+ },
+ {
+  "id": "pP_白鹅",
+  "part": "line4",
+  "sources": [
+   "resplit"
+  ]
+ },
+ {
+  "id": "pP_白鹅",
+  "part": "line5",
+  "sources": [
+   "pinyin-old",
+   "resplit"
+  ]
+ }
+]
