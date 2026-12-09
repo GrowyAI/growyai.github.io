@@ -262,7 +262,16 @@
         /* 使用时长与休息 */
         .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
         .growth-time-line select { font:inherit; font-size:14px; padding:4px 8px; border:1px solid #e3e4e6; border-radius:8px; background:#fff; color:inherit; }
-        .growy-soon { position:fixed; top:8px; left:50%; transform:translateX(-50%); z-index:9998; font-size:12px; color:#8a8f98; background:rgba(255,255,255,.92); padding:3px 10px; border-radius:999px; pointer-events:none; }
+        .growy-soon { position:fixed; top:8px; left:50%; transform:translateX(-50%); z-index:9998; box-sizing:border-box; display:flex; align-items:center; gap:8px; width:min(240px, calc(100% - 32px)); padding:6px 12px; border:1px solid #e8d9ae; border-radius:14px; background:#fffdf5; color:#a98637; pointer-events:none; }
+        .growy-soon-icon { width:18px; height:18px; flex:0 0 auto; }
+        .growy-soon-num { font-size:20px; font-weight:700; line-height:1; min-width:42px; text-align:center; font-variant-numeric:tabular-nums; }
+        .growy-soon-track { flex:1; height:5px; border-radius:3px; background:#ede4cd; overflow:hidden; }
+        .growy-soon-track i { display:block; height:100%; width:100%; border-radius:3px; background:#d8b45a; }
+        .growy-soon.urgent { top:4px; width:min(280px, calc(100% - 24px)); padding:10px 14px; border-color:#d9a95a; border-radius:16px; background:#fff6e6; color:#9a6420; }
+        .growy-soon.urgent .growy-soon-icon { width:22px; height:22px; }
+        .growy-soon.urgent .growy-soon-num { font-size:30px; min-width:58px; }
+        .growy-soon.urgent .growy-soon-track { height:9px; border-radius:5px; background:#f0dfc2; }
+        .growy-soon.urgent .growy-soon-track i { background:#c98a37; }
         .growy-rest { position:fixed; inset:0; z-index:9999; display:flex; align-items:center; justify-content:center; padding:24px; background:#f8f9f7; }
         .growy-rest[hidden], .growy-soon[hidden], .growy-rest-gate[hidden] { display:none; }
         .growy-rest-card { width:100%; max-width:320px; text-align:center; color:#5c636c; }
@@ -2075,7 +2084,11 @@ window.addEventListener('load', () => {
 });
 </script>
 
-    <div id="growySoon" class="growy-soon" hidden>还有 30 秒</div>
+    <div id="growySoon" class="growy-soon" hidden>
+        <svg class="growy-soon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 4 5 5 5 9s-5 5-5 9M17 3c0 4-5 5-5 9s5 5 5 9"/></svg>
+        <span id="growySoonNum" class="growy-soon-num">0:30</span>
+        <span class="growy-soon-track"><i id="growySoonBar"></i></span>
+    </div>
     <div id="growyRest" class="growy-rest" hidden>
         <div class="growy-rest-card">
             <div class="growy-rest-mark">🌿</div>
@@ -2149,6 +2162,8 @@ window.addEventListener('load', () => {
 
         var restEl = document.getElementById('growyRest');
         var soonEl = document.getElementById('growySoon');
+        var soonNum = document.getElementById('growySoonNum');
+        var soonBar = document.getElementById('growySoonBar');
         var clockEl = document.getElementById('growyRestClock');
         var gateEl = document.getElementById('growyRestGate');
         var qEl = document.getElementById('growyRestQ');
@@ -2167,6 +2182,20 @@ window.addEventListener('load', () => {
             var left = Math.ceil(ms / 1000);
             clockEl.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
         }
+        function showSoon(msLeft) {
+            if (!soonEl || !soonNum || !soonBar) return;
+            var left = Math.max(0, Math.min(30000, msLeft));
+            soonEl.hidden = false;
+            soonEl.classList.toggle('urgent', left <= 5000);
+            var sec = Math.ceil(left / 1000);
+            soonNum.textContent = Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
+            soonBar.style.width = (left / 30000 * 100) + '%';
+        }
+        function hideSoon() {
+            if (!soonEl) return;
+            soonEl.hidden = true;
+            soonEl.classList.remove('urgent');
+        }
         function endRest() {
             delS(S_REST);
             resetPlay();
@@ -2174,6 +2203,7 @@ window.addEventListener('load', () => {
             restEl.hidden = true;
             document.body.style.overflow = '';
             gateEl.hidden = true;
+            hideSoon();
             lastTick = Date.now();
         }
         document.getElementById('growyRestUnlock').addEventListener('click', function () {
@@ -2188,7 +2218,7 @@ window.addEventListener('load', () => {
         function enterRest(p) {
             setS(S_REST, Date.now() + restMs());
             restEl.hidden = false; document.body.style.overflow = 'hidden';
-            gateEl.hidden = true; soonEl.hidden = true;
+            gateEl.hidden = true; hideSoon();
             setClock(restMs());
             if (p) savePlay(p);
         }
@@ -2197,14 +2227,14 @@ window.addEventListener('load', () => {
             var duration = playMs();
             if (duration <= 0) {
                 delS(S_REST);
-                restEl.hidden = true; document.body.style.overflow = ''; soonEl.hidden = true;
+                restEl.hidden = true; document.body.style.overflow = ''; hideSoon();
                 lastTick = now;
                 return;
             }
             var until = ss(S_REST);
             if (until > 0) {
                 if (now < until) {
-                    restEl.hidden = false; document.body.style.overflow = 'hidden'; soonEl.hidden = true;
+                    restEl.hidden = false; document.body.style.overflow = 'hidden'; hideSoon();
                     setClock(until - now);
                     lastTick = now;
                     return;
@@ -2217,7 +2247,7 @@ window.addEventListener('load', () => {
                 lastTick = now;
                 savePlay(ledger);
                 if (ledger.ms >= duration) { enterRest(ledger); return; }
-                soonEl.hidden = !(ledger.ms >= duration - 30000);
+                if (ledger.ms >= duration - 30000) showSoon(duration - ledger.ms); else hideSoon();
                 return;
             }
             var delta = now - lastTick;
@@ -2227,7 +2257,7 @@ window.addEventListener('load', () => {
                 if (now - lastSave > 15000) { savePlay(ledger); lastSave = now; }
             }
             if (ledger.ms >= duration) { enterRest(ledger); return; }
-            soonEl.hidden = !(ledger.ms >= duration - 30000);
+            if (ledger.ms >= duration - 30000) showSoon(duration - ledger.ms); else hideSoon();
         }
         checkAway();
         tick();
