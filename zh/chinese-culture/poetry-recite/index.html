@@ -196973,11 +196973,18 @@ window.HIDDEN_IDS = [
   // ---------- 预生成音频（<audio> + 逐字时间戳） ----------
   function hasAudio(id) { return !!(AUDIO && AUDIO.pieces[id]); }
   function audioPiece() { return hasAudio(state.poem.id) ? AUDIO.pieces[state.poem.id] : null; }
+  // 2026-12-10 用户定：免费档亲和女声三档听感整体 +0.2（方案B 0.8/1.0/1.2）；
+  // 旧智宇 501003 音频保持原三档 0.6/0.8/1.0，不做改动。
+  var FREE_TIER_BOOST = 0.2;
+  function targetRate(base) {
+    return state.rate + (base >= 1.0 ? FREE_TIER_BOOST : 0);
+  }
   function audioRate(seg) {
     // 逐段归一化：旧智宇 0.8x / 新亲和女声 1.0x；落花生正文旧、总结新的混用按段取。
+    // 播放倍率 = 目标听感 / 生成基准：智宇 0.8x 生成 × (0.8/0.8) = 0.8x 听感（不变）。
     var piece = audioPiece();
     var base = (seg && seg.baseRate) || (piece && piece.baseRate) || AUDIO.baseRate || 0.8;
-    return Math.max(0.25, Math.min(2, state.rate / base));
+    return Math.max(0.25, Math.min(2, targetRate(base) / base));
   }
   function logAudio(ev, detail) {
     if (window.__audioLog) window.__audioLog.push({ ev: ev, detail: detail });
