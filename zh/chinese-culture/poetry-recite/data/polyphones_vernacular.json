@@ -172,5 +172,23 @@
     "target": "长",
     "pinyin": "cháng",
     "scope": "vernacular"
+  },
+  {
+    "anchor": "一卷",
+    "target": "卷",
+    "pinyin": "juàn",
+    "scope": "vernacular"
+  },
+  {
+    "anchor": "卷都有",
+    "target": "卷",
+    "pinyin": "juàn",
+    "scope": "vernacular"
+  },
+  {
+    "anchor": "哪只",
+    "target": "只",
+    "pinyin": "zhī",
+    "scope": "vernacular"
   }
 ]

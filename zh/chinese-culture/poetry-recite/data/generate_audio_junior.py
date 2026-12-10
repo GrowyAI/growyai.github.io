@@ -53,7 +53,9 @@ def norm(text):
 def base_py(p):
     """规则拼音（zǐ）与字幕拼音（zi3）归一到同一无声调形式。"""
     key = re.sub(r"\d", "", G.pinyin_to_ssml(p or "")).lower()
-    return key.replace("yue", "yve")       # TTS 字幕把 üe 写作 ve
+    # TTS 字幕把 ü 写作 v：üe→ve、üan→van（juan→jvan 等）
+    return key.replace("yue", "yve").replace("juan", "jvan") \
+               .replace("quan", "qvan").replace("xuan", "xvan")
 
 
 def apply_rules_to_pinyins(text, pinyins, rules):

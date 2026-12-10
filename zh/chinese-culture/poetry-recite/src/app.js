@@ -254,7 +254,12 @@
       return (stage || '').replace(/^高中/, '') || '其他';
     }
   };
+  function isSearching() {
+    return !!($('search') && $('search').value.trim());
+  }
   function groupOf(p) {
+    // 搜索态跨板块，分组标题用板块名；平时用当前板块的年级/册次分组
+    if (isSearching()) return CORPUS_LABELS[corpusOf(p.id)] || '其他';
     var fn = CLASSIC_GROUPS[state.corpus];
     return fn ? fn(p.stage) : p.stage;
   }
@@ -300,18 +305,50 @@
     if (first) selectPoem(first.id);
   }
 
+  // 按 id 反查所属板块；搜索结果跨板块时用它定位和分组。
+  function corpusOf(id) {
+    var keys = Object.keys(CORPORA);
+    for (var i = 0; i < keys.length; i++) {
+      var arr = CORPORA[keys[i]] || [];
+      for (var j = 0; j < arr.length; j++) {
+        if (arr[j].id === id) return keys[i];
+      }
+    }
+    return null;
+  }
+
   // 当前可见列表：分组筛选 + 搜索，顺序与左侧列表一致。
-  // 循环也走这份列表：用户选「全部」时就跨分组一气读完。
+  // 有搜索词时跨全部六个板块匹配（不限小学/初中/高中、不限必背/课文）；
+  // 无搜索词时只看当前板块。循环也走这份列表。
   function visiblePoems() {
     var q = ($('search') ? $('search').value : '').trim();
     var group = state.stageFilter;
-    var list = poems.filter(function (p) {
+    var list, order;
+    if (q) {
+      list = [];
+      Object.keys(CORPORA).forEach(function (key) {
+        (CORPORA[key] || []).forEach(function (p) {
+          if (isHidden(p)) return;
+          if (p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return;
+          list.push(p);
+        });
+      });
+      // 搜索结果按 板块顺序 → 册次 → id 排，稳定可预期；分组标题用板块名
+      var corpusKeys = Object.keys(CORPORA);
+      list.sort(function (a, b) {
+        var d = corpusKeys.indexOf(corpusOf(a.id)) - corpusKeys.indexOf(corpusOf(b.id));
+        if (d !== 0) return d;
+        d = stageRank(a.stage) - stageRank(b.stage);
+        return d !== 0 ? d : a.id.localeCompare(b.id);
+      });
+      return list;
+    }
+    list = poems.filter(function (p) {
       if (isHidden(p)) return false;
       if (group && groupOf(p) !== group) return false;
-      if (q && p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return false;
       return true;
     });
-    var order = groupOrder();
+    order = groupOrder();
     list.sort(function (a, b) {
       var d = order.indexOf(groupOf(a)) - order.indexOf(groupOf(b));
       if (d !== 0) return d;
@@ -358,6 +395,8 @@
 
   function renderList() {
     var list = visiblePoems();
+    // 搜索态跨板块：年级/册次筛选不适用，隐藏分组栏
+    if ($('stages')) $('stages').style.display = isSearching() ? 'none' : '';
     var box = $('list');
     box.innerHTML = '';
     if (!list.length) {
@@ -396,6 +435,17 @@
   function selectPoem(id) {
     stopSpeech();
     var p = poems.find(function (x) { return x.id === id; });
+    // 搜索命中其它板块的篇目：把当前板块切过去，保证拼音/音频/分组按正确语料处理
+    if (!p) {
+      var key = corpusOf(id);
+      if (key && CORPORA[key]) {
+        state.corpus = key;
+        poems = CORPORA[key];
+        state.stageFilter = null;
+        p = poems.find(function (x) { return x.id === id; });
+        renderCorpusTabs();
+      }
+    }
     if (!p) return;
     state.poem = p;
     state.line = -1;

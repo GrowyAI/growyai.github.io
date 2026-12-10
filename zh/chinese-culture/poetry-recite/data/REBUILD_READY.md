@@ -76,6 +76,47 @@
 
 - 初中经典 / 高中经典无音频（按用户 2026-12-10 口径暂不生成）；小学必背不重生成音频。
 
+### 已提交（2026-12-10 dfc6a3e）
+
+- 初中必背 63 篇解说按现行 `chunk_rule` 全部重做完成（62 篇批次 + 木兰诗单独），切分一致性复核 0 不符；音频预检 12 项 PASS。
+- 同时入库：将/骑/大将军读音决策、旧时裳复核、重做脚本与返工台账、索引重建。提交范围仅 poetry-recite，未含 solar-terms / timeline-evidence / audio-candidates。
+
+### 待生成清单（2026-12-10 全量切分复核后，8 段）—— 已全部生成完成 ✅
+
+> 用户抽查观沧海/曹刿论战等通过后，于 2026-12-10 16:55 授权生成。8 段已全部生成，切分复核 0 不符、音频预检 PASS，index.html 已重建。
+>
+> 生成方式：小学 5 篇 + 落花生走 `run_primary_vern_rework.py`；出塞 g4上_57 原脚本 `generate_audio.py`（智宇）报 `PkgExhausted` 额度耗尽，改用临时脚本 `regen_chusai_vern.py`（免费档 G.make_client + junior.build_segment）单独重做 vern（正文不碰，段内写 voice=0/baseRate=1.0）；邹忌 line2、木兰诗 vern 走 `generate_audio_junior.py --parts`。
+>
+> 木兰诗生成中触发 `读音不符 卷 应 juan 实 jvan4`：`base_py()` 只归一了 üe→ve，缺 üan→van；已在 `generate_audio_junior.py` 的 `base_py` 补 `juan/jvan、quan/qvan、xuan/xvan` 归一化后重跑成功（规则本身读音 juàn 正确，仅校验器转写差异）。
+
+> 用 `python data/<script> --ids <id> --parts <part> --dry-run` 先验证，再去掉 `--dry-run` 生成。
+
+| 语料 | id / 篇名 | 段 | 现状 → 目标 | 原因 | 生成脚本 |
+| --- | --- | --- | --- | --- | --- |
+| 小学经典 | p5上_0 落花生 | vern | 切点 120 → 102（2→2 段） | 固定 120 字硬切，落在句中 | `generate_audio_primary_prose.py` |
+| 小学经典 | pP_在天晴了的时候 | vern | 切点 120 → 106 | 同上 | `generate_audio_primary_prose.py` |
+| 小学经典 | pP_母鸡 | vern | 切点 120 → 102 | 同上 | `generate_audio_primary_prose.py` |
+| 小学经典 | pP_猫 | vern | 切点 120 → 134 | 同上 | `generate_audio_primary_prose.py` |
+| 小学经典 | pP_白鹅 | vern | 切点 120 → 109 | 同上 | `generate_audio_primary_prose.py` |
+| 小学必背 | g4上_57 出塞 | vern | 1 段读音「将军 jiāng」 | 解说读音规则更新；正文不重生成 | `generate_audio.py` |
+| 初中必背 | j9上_96 邹忌讽齐王纳谏 | line2 | 122 字 2 段 → 1 段 | 新发现遗漏：《邹忌》line2 仍是旧的 120 字硬切（part 0/120），≤140 字应整段 | `generate_audio_junior.py` |
+| 初中必背 | j7下_22 木兰诗 | vern | 2 处读音 | 解说「军书一卷卷」读 juǎn 应为 juàn、「哪只是雄/雌」读 zhǐ 应为 zhī；规则已加，音频未重生成 | `generate_audio_junior.py --ids j7下_22 --parts vern` |
+
+- 一键脚本：`run_primary_vern_rework.py` 已覆盖上表小学 6 篇（ vern，含出塞），dry-run 通过；`j9上_96 line2`、`j7下_22 vern` 需单独执行。
+- 说明：小学必背 123 篇正文音频**永不重生成**（智宇 501003 质量过关），出塞此处仅重做解说 vern 的「将军」读音。
+
+#### 木兰诗读音核查（2026-12-10 用户提出，TTS 字幕复核）
+
+| 位置 | 字 | 现状 | 结论 | 处理 |
+| --- | --- | --- | --- | --- |
+| 正文「著我旧时裳」 | 裳 | 语料标 cháng，字幕 chang2 | 正确，古诗「裳」=下衣读 cháng；「衣裳」白话复合词才读 shang | 不改 |
+| 解说「军书一卷卷」 | 卷 | 字幕 juan2/juan3 | 错，名词「书卷」应 juàn | 加规则 `一卷`→`卷` juàn、`卷都有`→`卷` juàn（两个卷全覆盖）；已 TTS 复核 jvan4 |
+| 解说「哪只是雄/雌」 | 只 | 字幕 zhi3 | 错，量词应 zhī | 加规则 `哪只`→`只` zhī（两处全覆盖）；已 TTS 复核 zhi1 |
+
+- 规则写入 `data/polyphones_vernacular.json`（+3 条）。副作用检查：「烟卷都拿不住」仍读 juǎn（未误伤）、核舟记「一卷手卷」读 juàn（正确）。
+- 规则只影响**后续生成**；木兰诗 vern 旧音频仍是错读，需按上表重生成后才生效。
+- 前端同批改动：标题改「中小学古诗文/精选课文」与返回同行、返回主页→返回；搜索改为跨全部六个板块匹配（有搜索词时忽略年级分组，命中其它板块自动切换）。已重建 index.html，回归测试 5 项 + 音频预检 12 项 PASS（前端由用户自行测）。未 commit。
+
 ### 解说 vern 全量切分校准（2026-12-10 16:10 起）
 
 - 用户改口径：vern 覆盖切分部分，凡有切分问题的解说都要重生成；此前「解说不重生成」不再适用。
