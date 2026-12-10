@@ -6,6 +6,8 @@
 2. pinyin-old   —— data/pinyin_fixes.json 上轮 135 处修正中有音频的正文段（数据改了、音频没跟上）
 3. pinyin-new   —— 本轮逐字穷举校对 AUDIT_CHAR_*_decisions.json / gen_char_audit.py FIX 段中
                    有音频的正文段
+4. pinyin-header—— AUDIT_HEADER_*_decisions.json / header_pinyin_fixes.json 中
+                   标题/朝代/作者注音修正（只在 intro 段朗读）
 
 口径（用户 2026-12-09 定）：
 - 无音频篇目不计入需重生成总数，只改语料注音。
@@ -25,9 +27,11 @@ HAS_AUDIO = set(m['pieces'])
 queue = defaultdict(set)  # (id, part) -> {source}
 
 
-def add(pid, li, source):
-    if pid in HAS_AUDIO and li is not None:
-        queue[(pid, 'line%d' % li)].add(source)
+def add(pid, part, source):
+    if pid in HAS_AUDIO and part is not None:
+        if isinstance(part, int):
+            part = 'line%d' % part
+        queue[(pid, part)].add(source)
 
 
 # 1. 长段重切分
@@ -49,6 +53,16 @@ for pid, li, _i in re.findall(r'\("([^"]+)",(\d+),(\d+)\)', fixblock):
 for f in sorted(HERE.glob('AUDIT_CHAR_*_decisions.json')):
     for e in json.loads(f.read_text(encoding='utf-8')):
         add(e['id'], e['li'], 'pinyin-new')
+
+# 4. 标题/朝代/作者注音修正：这些字只在 intro 段朗读
+INTRO = {pid for pid in HAS_AUDIO if 'intro' in m['pieces'][pid]}
+for r in json.loads((HERE / 'header_pinyin_fixes.json').read_text(encoding='utf-8')):
+    if r['id'] in INTRO:
+        add(r['id'], 'intro', 'pinyin-header')
+for f in sorted(HERE.glob('AUDIT_HEADER_*_decisions.json')):
+    for e in json.loads(f.read_text(encoding='utf-8')):
+        if e['id'] in INTRO:
+            add(e['id'], 'intro', 'pinyin-header')
 
 out = [{'id': pid, 'part': part, 'sources': sorted(srcs)}
        for (pid, part), srcs in sorted(queue.items())]

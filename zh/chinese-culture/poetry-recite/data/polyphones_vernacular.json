@@ -130,5 +130,47 @@
     "target": "长",
     "pinyin": "cháng",
     "scope": "vernacular"
+  },
+  {
+    "anchor": "将军",
+    "target": "将",
+    "pinyin": "jiàng",
+    "scope": "vernacular"
+  },
+  {
+    "anchor": "一曲",
+    "target": "曲",
+    "pinyin": "qǔ",
+    "scope": "vernacular"
+  },
+  {
+    "anchor": "于勒",
+    "target": "勒",
+    "pinyin": "lè",
+    "scope": "vernacular"
+  },
+  {
+    "anchor": "子兰",
+    "target": "子",
+    "pinyin": "zǐ",
+    "scope": "vernacular"
+  },
+  {
+    "anchor": "曾皙",
+    "target": "曾",
+    "pinyin": "zēng",
+    "scope": "vernacular"
+  },
+  {
+    "anchor": "长妈妈",
+    "target": "长",
+    "pinyin": "cháng",
+    "scope": "vernacular"
+  },
+  {
+    "anchor": "阿长",
+    "target": "长",
+    "pinyin": "cháng",
+    "scope": "vernacular"
   }
 ]

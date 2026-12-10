@@ -3,6 +3,8 @@
 
 口径（用户 2026-12-05 确认）：剩余音频只做必背古诗文原文；
 不做题注、解说、总结；经典课文不做。
+2026-12-10：讲解音频通路已接好，但默认不生成；需显式 --with-vern。
+讲解走 polyphones_vernacular.json 的重点注音，不在 UI 显示。
 
 复用 generate_audio_junior 的 SSML / 字幕核对 / 分段逻辑。
 """
@@ -95,6 +97,7 @@ def main():
     ap.add_argument("--ids", help="逗号分隔 id")
     ap.add_argument("--parts", help="只重生成指定正文段：line<N> / all（须配合 --ids）")
     ap.add_argument("--dry-run", action="store_true", help="只预览切分，不调用 TTS")
+    ap.add_argument("--with-vern", action="store_true", help="同时生成讲解音频（默认关闭）")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
     if args.repair:
@@ -123,9 +126,9 @@ def main():
     if wanted:
         if not args.ids:
             raise SystemExit("--parts 须配合 --ids 指定篇目")
-        bad = sorted(k for k in wanted if k not in ("intro", "vern") and not k.startswith("line"))
+        bad = sorted(k for k in wanted if k != "vern" and not k.startswith("line"))
         if bad:
-            raise SystemExit("高中必背只有正文段：%s" % bad)
+            raise SystemExit("高中必背只有正文段与 vern：%s" % bad)
         for p in poems:
             J.dry_run_parts(p, manifest["pieces"].get(p["id"]),
                             {k for k in wanted if k.startswith("line")})
@@ -135,6 +138,7 @@ def main():
         by_id = {}
         for r in load("polyphones.json"):
             by_id.setdefault(r["id"], []).append(r)
+        vern_rules = load("polyphones_vernacular.json")
         failed = []
         for p in poems:
             pid = p["id"]
@@ -148,6 +152,14 @@ def main():
                 new_piece = dict(piece)
                 lines = list(new_piece.get("lines") or [])
                 for key in sorted(wanted):
+                    if key == "vern":
+                        vern = p.get("vernacular") or ""
+                        if not vern:
+                            raise ValueError("该篇无讲解文本")
+                        new_piece["vern"] = J.build_segment(
+                            client, vern, ROOT / "audio" / pid, "vern",
+                            rules=vern_rules, with_marks=False)
+                        continue
                     i = int(key[4:])
                     if i >= len(p["lines"]):
                         raise ValueError("line%d 不存在（共 %d 段）" % (i, len(p["lines"])))
@@ -180,6 +192,7 @@ def main():
     by_id = {}
     for r in load("polyphones.json"):
         by_id.setdefault(r["id"], []).append(r)
+    vern_rules = load("polyphones_vernacular.json") if args.with_vern else []
     failed = []
     for n, p in enumerate(todo, 1):
         pid = p["id"]
@@ -191,15 +204,21 @@ def main():
                 lines.append(J.build_segment(
                     client, line["text"], ROOT / "audio" / pid, "line%d" % li,
                     src, p.get("pinyinMode") != "key", rules))
-            manifest["pieces"][pid] = {
+            piece = {
                 "voice": J.VOICE_TYPE, "voiceName": J.VOICE_NAME,
                 "baseRate": J.BASE_RATE, "sampleRate": J.SAMPLE_RATE,
                 "lines": lines,
             }
+            vern = p.get("vernacular") or ""
+            if args.with_vern and vern:
+                piece["vern"] = J.build_segment(
+                    client, vern, ROOT / "audio" / pid, "vern",
+                    rules=vern_rules, with_marks=False)
+            manifest["pieces"][pid] = piece
             json.dump(manifest, open(MANIFEST, "w", encoding="utf-8"),
                       ensure_ascii=False, separators=(",", ":"))
-            print("OK %3d/%d %s %s lines=%d" %
-                  (n, len(todo), pid, p["title"], len(lines)), flush=True)
+            print("OK %3d/%d %s %s lines=%d vern=%s" %
+                  (n, len(todo), pid, p["title"], len(lines), bool(vern)), flush=True)
         except Exception as exc:
             failed.append((pid, str(exc)))
             print("FAIL", pid, p["title"], type(exc).__name__, str(exc)[:160], flush=True)

@@ -630,7 +630,22 @@
   },
   "vernacular": "这篇文章讲一家人种花生、收花生，在收获节上父亲借花生讲做人的道理。母亲说后园的空地荒着可惜，就开辟出来种花生，姐弟几个买种、翻地、播种、浇水，没过几个月居然收获了。收获节上父亲问花生的好处，姐姐说味道美，哥哥说能榨油，“我”说价钱便宜、谁都买得起；父亲指出花生最可贵的是果子埋在地里，不像桃子、石榴、苹果挂在枝头招人喜欢，得挖起来才知道有没有果实。作者想说的是：做人要做有用的人，不要只讲体面、对别人没好处。",
   "textMode": "long",
-  "pinyinMode": "key"
+  "pinyinMode": "key",
+  "titlePinyin": [
+   "luò",
+   "huā",
+   "shēng"
+  ],
+  "dynastyPinyin": [
+   "jìn",
+   "xiàn",
+   "dài"
+  ],
+  "authorPinyin": [
+   "xǔ",
+   "dì",
+   "shān"
+  ]
  },
  {
   "id": "pP_两件宝",
@@ -869,7 +884,7 @@
      "yā",
      "jiù",
      "hē",
-     "zhe",
+     "zháo",
      "shuǐ",
      "le",
      null
@@ -4180,7 +4195,7 @@
      null,
      null,
      null,
-     "yūn",
+     "yùn",
      null,
      null,
      null,
@@ -5010,7 +5025,7 @@
      null,
      null,
      null,
-     "sā",
+     "sǎ",
      null,
      null,
      null,
@@ -6164,7 +6179,7 @@
      null,
      null,
      null,
-     "zēng",
+     "céng",
      null,
      null,
      null,

@@ -76,21 +76,32 @@ def xml_escape(text):
 
 
 def apply_ssml(text, rules):
-    """在锚点里定位目标字，插入 <phoneme> 标签。重复规则只处理一次。"""
-    out = xml_escape(text)
+    """锚点词里定位目标字，全文所有出现都插 <phoneme>。
+
+    先在原文上收集位置再一次性拼装，避免前一个标签把锚点打断，
+    导致同一锚点的第二个字（如「单于」的「于」）或后续出现漏注。
+    """
+    marks = {}
     for r in rules:
-        anchor = xml_escape(r["anchor"])
-        target = xml_escape(r["target"])
-        pos = out.find(anchor)
-        if pos < 0:
+        anchor, target = r.get("anchor", ""), r.get("target", "")
+        off = anchor.find(target)
+        if off < 0:
             continue
-        tpos = pos + anchor.find(target)
-        if anchor.find(target) < 0 or out[tpos:tpos + len(target)] != target:
-            continue
-        ph = pinyin_to_ssml(r["pinyin"])
-        tag = '<phoneme alphabet="py" ph="' + ph + '">' + target + "</phoneme>"
-        out = out[:tpos] + tag + out[tpos + len(target):]
-    return out
+        pos = text.find(anchor)
+        while pos >= 0:
+            for k in range(len(target)):
+                marks[pos + off + k] = r["pinyin"]
+            pos = text.find(anchor, pos + 1)
+    if not marks:
+        return xml_escape(text)
+    out = []
+    for i, ch in enumerate(text):
+        if i in marks:
+            ph = pinyin_to_ssml(marks[i])
+            out.append('<phoneme alphabet="py" ph="' + ph + '">' + xml_escape(ch) + "</phoneme>")
+        else:
+            out.append(xml_escape(ch))
+    return "".join(out)
 
 
 def chunk_text(text, limit=CHUNK_LIMIT):

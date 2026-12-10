@@ -1,0 +1,12 @@
+[
+ {"id": "h选上_45", "field": "titlePinyin", "index": 2, "old": "zi", "new": "zǐ", "why": "词牌名「江城子」的「子」读 zǐ（古文岛/汉语国学网/查古诗词均标 jiāng chéng zǐ）"},
+ {"id": "h选下_60", "field": "titlePinyin", "index": 7, "old": "dōu", "new": "dū", "why": "「淮左名都」名都=著名都市，读 dū；与正文已修正一致"},
+ {"id": "h选下_64", "field": "titlePinyin", "index": 4, "old": "xī", "new": "cí", "why": "「归去来兮辞」末字是「辞」cí，现误标成了前字「兮」的 xī"},
+ {"id": "h选修_79", "field": "titlePinyin", "index": 6, "old": "jǐn", "new": "jìn", "why": "「人人尽说江南好」尽=都、全，读 jìn（汉典、古诗文网拼音版）"},
+ {"id": "j8上_63", "field": "titlePinyin", "index": 5, "old": "qū", "new": "qǔ", "why": "「一曲新词」曲=歌曲/量词，读 qǔ（统编八上课件、百度百科）"},
+ {"id": "jP_阿长与山海经", "field": "titlePinyin", "index": 1, "old": "zhǎng", "new": "cháng", "why": "「阿长」长读 cháng（统编七下《阿长与〈山海经〉》教材帮/学案）"},
+ {"id": "p5上_0", "field": "titlePinyin", "index": null, "old": null, "new": ["luò", "huā", "shēng"], "why": "标题拼音整段缺失，补齐"},
+ {"id": "p5上_0", "field": "dynastyPinyin", "index": null, "old": null, "new": ["jìn", "xiàn", "dài"], "why": "朝代拼音整段缺失，补齐"},
+ {"id": "p5上_0", "field": "authorPinyin", "index": null, "old": null, "new": ["xǔ", "dì", "shān"], "why": "作者拼音整段缺失，补齐"},
+ {"id": "h选下_61", "field": "authorPinyin", "index": 3, "old": "mì", "new": "lǐ", "why": "「西晋·李密」作者拼音错位：第4字「李」应为 lǐ，现误标 mì"}
+]
