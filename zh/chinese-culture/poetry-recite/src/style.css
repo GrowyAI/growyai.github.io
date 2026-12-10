@@ -233,6 +233,13 @@ body {
 .explain-panel.open .explain-body { display: block; }
 .explain-section { margin-top: 7px; }
 .explain-heading { font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 2px; }
+.vern-speak {
+  margin-left: 8px; padding: 1px 7px; border: 1px solid var(--line); border-radius: 10px;
+  background: #fff; color: var(--accent); font-size: 12px; line-height: 1.2;
+  cursor: pointer; vertical-align: 1px;
+}
+.vern-speak:hover { border-color: var(--accent); background: var(--accent-soft); }
+.vern-speak.on { background: var(--accent); color: #fff; border-color: var(--accent); }
 .explain-notes .ni { display: block; margin-bottom: 2px; }
 .explain-notes b { font-weight: 500; color: var(--ink); }
 .explain-vernacular { color: var(--ink); }

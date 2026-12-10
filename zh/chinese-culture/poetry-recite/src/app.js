@@ -30,6 +30,8 @@
   } catch (e) {}
   var audioEl = null;
   var audioSegment = null;
+  var vernAudioEl = null;      // 「解说」标题旁喇叭：独立试听，不进正文循环
+  var vernAloneToken = 0;
 
   var state = {
     poem: null,
@@ -825,6 +827,10 @@
       }
     };
     $('explainToggle').onclick = function () { setExplainOpen(!state.explainOpen, true); };
+    $('vernSpeak').onclick = function () {
+      if (this.classList.contains('on')) stopVernAlone();
+      else playVernAlone();
+    };
     $('search').oninput = renderList;
     window.addEventListener('resize', function () {
       repositionHighlight();
@@ -901,6 +907,7 @@
   }
 
   function stopSpeech() {
+    stopVernAlone();   // 换篇/重播时停掉喇叭试听
     releaseWakeLock();
     state.seq += 1;
     state.playing = false;
@@ -1018,6 +1025,74 @@
     };
     if ('speechSynthesis' in window) window.speechSynthesis.speak(u);
     else done();
+  }
+
+  // 「解说」标题旁喇叭：单独试听解说，不进正文循环、不驱动正文高亮。
+  function stopVernAlone() {
+    vernAloneToken += 1;
+    if (vernAudioEl) {
+      try {
+        vernAudioEl.pause();
+        vernAudioEl.removeAttribute('src');
+        vernAudioEl.load();
+      } catch (e) {}
+    }
+    var btn = $('vernSpeak');
+    if (btn) btn.classList.remove('on');
+  }
+
+  function playVernAlone() {
+    if (!state.poem || !state.poem.vernacular) return;
+    stopSpeech();                 // 停正文，避免两路音频同时响
+    var token = ++vernAloneToken;
+    var btn = $('vernSpeak');
+    if (btn) btn.classList.add('on');
+    var text = state.poem.vernacular;
+    var piece = audioPiece();
+    var seg = piece && piece.vern;
+    if (seg && seg.parts && seg.parts.length) {
+      var el = vernAudioEl || (vernAudioEl = (function () {
+        var a = document.createElement('audio');
+        a.id = 'vernPlayer'; a.preload = 'auto'; a.style.display = 'none';
+        document.body.appendChild(a);
+        return a;
+      })());
+      var i = 0;
+      function nextPart() {
+        if (token !== vernAloneToken) return;
+        if (i >= seg.parts.length) { stopVernAlone(); return; }
+        var part = seg.parts[i++];
+        el.onended = nextPart;
+        el.onerror = function () {
+          if (token !== vernAloneToken) return;
+          // 预生成音频加载失败 → 浏览器朗读兜底
+          speakVernAloneFallback(token, text);
+        };
+        el.src = part.file;
+        el.playbackRate = audioRate(seg);
+        try { el.currentTime = audioStartMs(part) / 1000; } catch (e) {}
+        var pr = el.play();
+        if (pr && typeof pr.catch === 'function') {
+          pr.catch(function () { if (token === vernAloneToken) speakVernAloneFallback(token, text); });
+        }
+      }
+      nextPart();
+    } else {
+      speakVernAloneFallback(token, text);
+    }
+  }
+
+  function speakVernAloneFallback(token, text) {
+    if (token !== vernAloneToken || !('speechSynthesis' in window)) {
+      stopVernAlone(); return;
+    }
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    u.rate = state.rate;
+    if (state.voice) u.voice = state.voice;
+    u.onend = function () { if (token === vernAloneToken) stopVernAlone(); };
+    u.onerror = function () { if (token === vernAloneToken) stopVernAlone(); };
+    window.speechSynthesis.speak(u);
   }
 
   function speakLine(li) {
