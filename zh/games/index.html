@@ -785,8 +785,8 @@
             let a = 0, b = 0;
 
             function newQuestion() {
-                a = 2 + Math.floor(Math.random() * 8);
-                b = 2 + Math.floor(Math.random() * 8);
+                var q = window.growyParentMathQuestion();
+                a = q[0]; b = q[1];
                 gateQuestion.textContent = a + ' × ' + b + ' = ?';
                 gateMsg.textContent = '';
                 gateInput.value = '';
@@ -957,9 +957,14 @@
         var msgEl = document.getElementById('growyRestMsg');
         var ga = 0, gb = 0, lastTick = 0, lastSave = 0, ledger = null;
 
+        window.growyParentMathQuestion = function () {
+            var b = 2 + Math.floor(Math.random() * 8);
+            var lo = Math.ceil(10 / b), hi = Math.floor(99 / b);
+            return [lo + Math.floor(Math.random() * (hi - lo + 1)), b];
+        };
         function newQ() {
-            ga = 2 + Math.floor(Math.random() * 8);
-            gb = 2 + Math.floor(Math.random() * 8);
+            var q = window.growyParentMathQuestion();
+            ga = q[0]; gb = q[1];
             qEl.textContent = ga + ' × ' + gb + ' = ?';
             msgEl.textContent = '';
             inputEl.value = '';
