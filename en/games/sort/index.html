@@ -606,6 +606,32 @@
         color: var(--theme-ink);
     }
     .lang-en .card-name { font-size: clamp(9px, 2.8vw, 12px); }
+        /* 使用时长与休息 */
+        .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
+        .growth-time-line select { font:inherit; font-size:14px; padding:4px 8px; border:1px solid #e3e4e6; border-radius:8px; background:#fff; color:inherit; }
+        .growy-soon { position:fixed; top:8px; left:50%; transform:translateX(-50%); z-index:9998; box-sizing:border-box; display:flex; align-items:center; gap:8px; width:min(240px, calc(100% - 32px)); padding:6px 12px; border:1px solid #e8d9ae; border-radius:14px; background:#fffdf5; color:#a98637; pointer-events:none; }
+        .growy-soon-icon { width:18px; height:18px; flex:0 0 auto; }
+        .growy-soon-num { font-size:20px; font-weight:700; line-height:1; min-width:42px; text-align:center; font-variant-numeric:tabular-nums; }
+        .growy-soon-track { flex:1; height:5px; border-radius:3px; background:#ede4cd; overflow:hidden; }
+        .growy-soon-track i { display:block; height:100%; width:100%; border-radius:3px; background:#d8b45a; }
+        .growy-soon.urgent { top:4px; width:min(280px, calc(100% - 24px)); padding:10px 14px; border-color:#d9a95a; border-radius:16px; background:#fff6e6; color:#9a6420; }
+        .growy-soon.urgent .growy-soon-icon { width:22px; height:22px; }
+        .growy-soon.urgent .growy-soon-num { font-size:30px; min-width:58px; }
+        .growy-soon.urgent .growy-soon-track { height:9px; border-radius:5px; background:#f0dfc2; }
+        .growy-soon.urgent .growy-soon-track i { background:#c98a37; }
+        .growy-rest { position:fixed; inset:0; z-index:9999; display:flex; align-items:center; justify-content:center; padding:24px; background:#f8f9f7; }
+        .growy-rest[hidden], .growy-soon[hidden], .growy-rest-gate[hidden] { display:none; }
+        .growy-rest-card { width:100%; max-width:320px; text-align:center; color:#5c636c; }
+        .growy-rest-mark { font-size:46px; line-height:1; filter:saturate(.85); }
+        .growy-rest-title { font-size:24px; font-weight:700; margin-top:14px; color:#4d5560; }
+        .growy-rest-sub { font-size:14px; margin-top:6px; color:#8a8f98; }
+        .growy-rest-clock { font-size:42px; font-weight:600; margin:24px 0; font-variant-numeric:tabular-nums; color:#6b8f86; }
+        .growy-rest-btn { font:inherit; font-size:14px; padding:8px 16px; border:1px solid #dfe3e1; border-radius:10px; background:#fff; color:#7a828b; cursor:pointer; }
+        .growy-rest-gate { margin-top:18px; }
+        .growy-rest-q { font-size:16px; }
+        .growy-rest-form { display:flex; gap:8px; justify-content:center; margin-top:10px; }
+        .growy-rest-form input { width:80px; padding:7px 8px; font:inherit; font-size:15px; border:1px solid #dfe3e1; border-radius:8px; text-align:center; }
+        .growy-rest-msg { font-size:13px; color:#b07a7a; min-height:18px; margin-top:6px; }
 </style>
 </head>
 <body>
@@ -927,7 +953,17 @@
         dom.menuGrid.innerHTML = '';
         dom.nestedGrid.innerHTML = '';
         dom.orderGrid.innerHTML = '';
-        sets.forEach((set, index) => {
+        // Parent settings: filter by checked modes; fall back to all if everything is off
+        let allowed = { binary: true, nested: true, order: true };
+        try {
+            const c = JSON.parse(localStorage.getItem('growyParent') || '{}') || {};
+            if (!(c.games && c.games.sort === false) && c.levels && c.levels.sort) {
+                const lv = c.levels.sort;
+                const next = { binary: lv.binary !== false, nested: lv.nested !== false, order: lv.order !== false };
+                if (next.binary || next.nested || next.order) allowed = next;
+            }
+        } catch (e) {}
+        sets.filter(set => allowed[set.mode]).forEach((set, index) => {
             const btn = document.createElement('button');
             btn.className = 'menu-btn';
             const icons = document.createElement('span');
@@ -1357,5 +1393,195 @@
     applyLanguage();
 })();
 </script>
+    <div id="growySoon" class="growy-soon" hidden>
+        <svg class="growy-soon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 4 5 5 5 9s-5 5-5 9M17 3c0 4-5 5-5 9s5 5 5 9"/></svg>
+        <span id="growySoonNum" class="growy-soon-num">0:30</span>
+        <span class="growy-soon-track"><i id="growySoonBar"></i></span>
+    </div>
+    <div id="growyRest" class="growy-rest" hidden>
+        <div class="growy-rest-card">
+            <div class="growy-rest-mark">🌿</div>
+            <div class="growy-rest-title">Time for a break</div>
+            <div class="growy-rest-sub">Rest your eyes. Come back in a little while.</div>
+            <div id="growyRestClock" class="growy-rest-clock">3:00</div>
+            <button id="growyRestUnlock" class="growy-rest-btn" type="button">Parent: end early</button>
+            <div id="growyRestGate" class="growy-rest-gate" hidden>
+                <div id="growyRestQ" class="growy-rest-q"></div>
+                <form id="growyRestForm" class="growy-rest-form">
+                    <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" aria-label="Answer" required>
+                    <button class="growy-rest-btn" type="submit">OK</button>
+                </form>
+                <div id="growyRestMsg" class="growy-rest-msg"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    (function () {
+        var CFG_KEY = 'growyParent', PLAY_KEY = 'growyPlay', S_REST = 'growyRestUntil', AWAY_KEY = 'growyAwayAt';
+        function cfg() { try { return JSON.parse(localStorage.getItem(CFG_KEY) || '{}') || {}; } catch (e) { return {}; } }
+        function saveCfg(c) { try { localStorage.setItem(CFG_KEY, JSON.stringify(c)); } catch (e) {} }
+        function limit(name, fallback) { var v = Number(cfg()[name]); return isFinite(v) && v >= 0 ? v : fallback; }
+        function playMs() { return limit('playMinutes', 20) * 60000; }
+        function restMs() { return limit('restMinutes', 3) * 60000; }
+        function ss(k) { try { return Number(sessionStorage.getItem(k)) || 0; } catch (e) { return 0; } }
+        function setS(k, v) { try { sessionStorage.setItem(k, String(v)); } catch (e) {} }
+        function delS(k) { try { sessionStorage.removeItem(k); } catch (e) {} }
+        function today() {
+            var d = new Date();
+            return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        }
+        function readPlay() {
+            try {
+                var p = JSON.parse(localStorage.getItem(PLAY_KEY) || '{}');
+                if (p && p.day === today() && isFinite(p.ms) && p.ms >= 0) return p;
+            } catch (e) {}
+            return { day: today(), ms: 0 };
+        }
+        function savePlay(p) { try { localStorage.setItem(PLAY_KEY, JSON.stringify(p)); } catch (e) {} }
+        function resetPlay() { var p = { day: today(), ms: 0 }; savePlay(p); return p; }
+        function markAway() {
+            if (ledger) savePlay(ledger);
+            try { if (!localStorage.getItem(AWAY_KEY)) localStorage.setItem(AWAY_KEY, String(Date.now())); } catch (e) {}
+        }
+        function checkAway() {
+            var t = 0;
+            try { t = Number(localStorage.getItem(AWAY_KEY)) || 0; localStorage.removeItem(AWAY_KEY); } catch (e) {}
+            if (t && Date.now() - t >= restMs()) resetPlay();
+            ledger = readPlay();
+        }
+
+        var playSel = document.getElementById('playMinutes');
+        var restSel = document.getElementById('restMinutes');
+        if (playSel && restSel) {
+            var c = cfg();
+            playSel.value = String(c.playMinutes != null ? c.playMinutes : 20);
+            restSel.value = String(c.restMinutes != null ? c.restMinutes : 3);
+            playSel.addEventListener('change', function () {
+                var n = cfg(); n.playMinutes = Number(playSel.value); saveCfg(n);
+            });
+            restSel.addEventListener('change', function () {
+                var n = cfg(); n.restMinutes = Number(restSel.value); saveCfg(n);
+            });
+            var resetBtn = document.getElementById('parentReset');
+            if (resetBtn) resetBtn.addEventListener('click', function () {
+                playSel.value = '20'; restSel.value = '3';
+            });
+        }
+
+        var restEl = document.getElementById('growyRest');
+        var soonEl = document.getElementById('growySoon');
+        var soonNum = document.getElementById('growySoonNum');
+        var soonBar = document.getElementById('growySoonBar');
+        var clockEl = document.getElementById('growyRestClock');
+        var gateEl = document.getElementById('growyRestGate');
+        var qEl = document.getElementById('growyRestQ');
+        var inputEl = document.getElementById('growyRestInput');
+        var msgEl = document.getElementById('growyRestMsg');
+        var ga = 0, gb = 0, lastTick = 0, lastSave = 0, ledger = null;
+
+        window.growyParentMathQuestion = function () {
+            var b = 2 + Math.floor(Math.random() * 8);
+            var lo = Math.ceil(10 / b), hi = Math.floor(99 / b);
+            return [lo + Math.floor(Math.random() * (hi - lo + 1)), b];
+        };
+        function newQ() {
+            var q = window.growyParentMathQuestion();
+            ga = q[0]; gb = q[1];
+            qEl.textContent = ga + ' × ' + gb + ' = ?';
+            msgEl.textContent = '';
+            inputEl.value = '';
+        }
+        function setClock(ms) {
+            var left = Math.ceil(ms / 1000);
+            clockEl.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
+        }
+        function showSoon(msLeft) {
+            if (!soonEl || !soonNum || !soonBar) return;
+            var left = Math.max(0, Math.min(30000, msLeft));
+            soonEl.hidden = false;
+            soonEl.classList.toggle('urgent', left <= 5000);
+            var sec = Math.ceil(left / 1000);
+            soonNum.textContent = Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
+            soonBar.style.width = (left / 30000 * 100) + '%';
+        }
+        function hideSoon() {
+            if (!soonEl) return;
+            soonEl.hidden = true;
+            soonEl.classList.remove('urgent');
+        }
+        function endRest() {
+            delS(S_REST);
+            resetPlay();
+            ledger = readPlay();
+            restEl.hidden = true;
+            document.body.style.overflow = '';
+            gateEl.hidden = true;
+            hideSoon();
+            lastTick = Date.now();
+        }
+        document.getElementById('growyRestUnlock').addEventListener('click', function () {
+            newQ(); gateEl.hidden = false; inputEl.focus();
+        });
+        document.getElementById('growyRestForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (Number(inputEl.value) === ga * gb) endRest();
+            else { newQ(); msgEl.textContent = 'Not quite. Try again.'; }
+        });
+
+        function enterRest(p) {
+            setS(S_REST, Date.now() + restMs());
+            restEl.hidden = false; document.body.style.overflow = 'hidden';
+            gateEl.hidden = true; hideSoon();
+            setClock(restMs());
+            if (p) savePlay(p);
+        }
+        function tick() {
+            var now = Date.now();
+            var duration = playMs();
+            if (duration <= 0) {
+                delS(S_REST);
+                restEl.hidden = true; document.body.style.overflow = ''; hideSoon();
+                lastTick = now;
+                return;
+            }
+            var until = ss(S_REST);
+            if (until > 0) {
+                if (now < until) {
+                    restEl.hidden = false; document.body.style.overflow = 'hidden'; hideSoon();
+                    setClock(until - now);
+                    lastTick = now;
+                    return;
+                }
+                endRest();
+                return;
+            }
+            if (!ledger) ledger = readPlay();
+            if (!lastTick) {
+                lastTick = now;
+                savePlay(ledger);
+                if (ledger.ms >= duration) { enterRest(ledger); return; }
+                if (ledger.ms >= duration - 30000) showSoon(duration - ledger.ms); else hideSoon();
+                return;
+            }
+            var delta = now - lastTick;
+            lastTick = now;
+            if (!document.hidden && delta > 0 && delta < 5000) {
+                ledger.ms += delta;
+                if (now - lastSave > 15000) { savePlay(ledger); lastSave = now; }
+            }
+            if (ledger.ms >= duration) { enterRest(ledger); return; }
+            if (ledger.ms >= duration - 30000) showSoon(duration - ledger.ms); else hideSoon();
+        }
+        checkAway();
+        tick();
+        setInterval(tick, 1000);
+        document.addEventListener('visibilitychange', function () {
+            if (document.hidden) markAway();
+            else { checkAway(); lastTick = Date.now(); tick(); }
+        });
+        window.addEventListener('pagehide', markAway);
+    })();
+    </script>
 </body>
 </html>

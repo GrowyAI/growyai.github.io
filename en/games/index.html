@@ -299,12 +299,225 @@
             color: #a89e92;
             font-weight: 500;
         }
+        .install-btn {
+            font: inherit;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-muted);
+            background-color: rgba(133, 121, 110, 0.07);
+            border: 0;
+            padding: 6px 12px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .install-btn:active {
+            background-color: rgba(133, 121, 110, 0.13);
+            transform: scale(0.97);
+        }
+
+        .install-tip {
+            position: absolute;
+            top: calc(100% + 8px);
+            right: 0;
+            width: min(260px, 80vw);
+            padding: 12px 14px;
+            border: 1px solid rgba(120, 108, 90, 0.14);
+            border-radius: 12px;
+            background: #fff;
+            box-shadow: 0 10px 28px rgba(70, 60, 50, 0.18);
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.55;
+            color: var(--text);
+            text-align: left;
+            z-index: 20;
+        }
+
+        .nav-actions { display: flex; align-items: center; gap: 8px; }
+
+        .parent-btn {
+            font: inherit;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-muted);
+            background-color: rgba(133, 121, 110, 0.07);
+            border: 0;
+            padding: 6px 12px;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+        .parent-btn:active { background-color: rgba(133, 121, 110, 0.13); }
+
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(43, 38, 34, 0.32);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            z-index: 30;
+        }
+        .overlay[hidden] { display: none; }
+        .panel {
+            width: 100%;
+            max-width: 420px;
+            max-height: 86vh;
+            overflow-y: auto;
+            background: #fff;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 16px 40px rgba(70, 60, 50, 0.18);
+        }
+        .panel h2 { font-size: 19px; margin-bottom: 6px; }
+        .panel p { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+        .gate-row { display: flex; gap: 8px; margin-top: 16px; }
+        .gate-row input {
+            flex: 1;
+            min-width: 0;
+            font: inherit;
+            font-size: 20px;
+            text-align: center;
+            padding: 10px;
+            border: 1px solid rgba(120, 108, 90, 0.2);
+            border-radius: 12px;
+        }
+        .gate-question { font-size: 30px; font-weight: 700; text-align: center; margin: 18px 0 4px; }
+        .gate-msg { min-height: 20px; text-align: center; font-size: 13px; color: #b4695f; margin-top: 8px; }
+        .panel-btn {
+            font: inherit;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 10px 16px;
+            border: 0;
+            border-radius: 12px;
+            background: var(--accent-soft);
+            color: var(--accent-ink);
+            cursor: pointer;
+        }
+        .panel-btn.primary { background: var(--accent); color: #fff; }
+        .panel-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 8px;
+            margin-top: 18px;
+            position: sticky;
+            bottom: -20px;
+            background: #fff;
+            padding: 10px 0 4px;
+        }
+        .setting-group { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+        .setting-group:first-of-type { border-top: 0; padding-top: 0; }
+        .display-title { font-size: 15px; font-weight: 600; }
+        .display-group p { margin: 4px 0 0; }
+        .setting-line { display: flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 600; }
+        .setting-line input, .level-line input {
+            appearance: none; -webkit-appearance: none;
+            width: 18px; height: 18px; flex: 0 0 auto;
+            border: 1.5px solid #d8c7b6; border-radius: 5px;
+            background: #fff; cursor: pointer; position: relative;
+        }
+        .setting-line input:checked { background: #bd5b4b; border-color: #a94d3e; }
+        #parentGroups { margin-bottom: 56px; }
+        .level-list { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 10px 0 0 26px; }
+        .level-line { display: flex; align-items: center; gap: 3px; font-size: 13.5px; color: var(--text-muted); }
+        .level-line input { width: 16px; height: 16px; border-color: #ded3a8; }
+        .level-line input:checked { background: #f2dda0; border-color: #dfc77d; }
+        .setting-line input:checked::after, .level-line input:checked::after {
+            content: ''; position: absolute; left: 3px; top: 0;
+            width: 6px; height: 11px; border: solid #fffaf2; border-width: 0 2px 2px 0;
+            transform: rotate(42deg);
+        }
+        .level-line input:checked::after { left: 2px; top: -1px; width: 5px; height: 10px; border-color: #8a5a32; }
+        .setting-group.disabled .level-list { opacity: .45; pointer-events: none; }
+        .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
+        .growth-time-line select { font:inherit; font-size:14px; padding:4px 8px; border:1px solid #e3e4e6; border-radius:8px; background:#fff; color:inherit; }
+        .growy-soon { position:fixed; top:8px; left:50%; transform:translateX(-50%); z-index:9998; box-sizing:border-box; display:flex; align-items:center; gap:8px; width:min(240px, calc(100% - 32px)); padding:6px 12px; border:1px solid #e8d9ae; border-radius:14px; background:#fffdf5; color:#a98637; pointer-events:none; }
+        .growy-soon-icon { width:18px; height:18px; flex:0 0 auto; }
+        .growy-soon-num { font-size:20px; font-weight:700; line-height:1; min-width:42px; text-align:center; font-variant-numeric:tabular-nums; }
+        .growy-soon-track { flex:1; height:5px; border-radius:3px; background:#ede4cd; overflow:hidden; }
+        .growy-soon-track i { display:block; height:100%; width:100%; border-radius:3px; background:#d8b45a; }
+        .growy-soon.urgent { top:4px; width:min(280px, calc(100% - 24px)); padding:10px 14px; border-color:#d9a95a; border-radius:16px; background:#fff6e6; color:#9a6420; }
+        .growy-soon.urgent .growy-soon-icon { width:22px; height:22px; }
+        .growy-soon.urgent .growy-soon-num { font-size:30px; min-width:58px; }
+        .growy-soon.urgent .growy-soon-track { height:9px; border-radius:5px; background:#f0dfc2; }
+        .growy-soon.urgent .growy-soon-track i { background:#c98a37; }
+        .growy-rest { position:fixed; inset:0; z-index:9999; display:flex; align-items:center; justify-content:center; padding:24px; background:#f8f9f7; }
+        .growy-rest[hidden], .growy-soon[hidden], .growy-rest-gate[hidden] { display:none; }
+        .growy-rest-card { width:100%; max-width:320px; text-align:center; color:#5c636c; }
+        .growy-rest-mark { font-size:46px; line-height:1; filter:saturate(.85); }
+        .growy-rest-title { font-size:24px; font-weight:700; margin-top:14px; color:#4d5560; }
+        .growy-rest-sub { font-size:14px; margin-top:6px; color:#8a8f98; }
+        .growy-rest-clock { font-size:42px; font-weight:600; margin:24px 0; font-variant-numeric:tabular-nums; color:#6b8f86; }
+        .growy-rest-btn { font:inherit; font-size:14px; padding:8px 16px; border:1px solid #dfe3e1; border-radius:10px; background:#fff; color:#7a828b; cursor:pointer; }
+        .growy-rest-gate { margin-top:18px; }
+        .growy-rest-q { font-size:16px; }
+        .growy-rest-form { display:flex; gap:8px; justify-content:center; margin-top:10px; }
+        .growy-rest-form input { width:80px; padding:7px 8px; font:inherit; font-size:15px; border:1px solid #dfe3e1; border-radius:8px; text-align:center; }
+        .growy-rest-msg { font-size:13px; color:#b07a7a; min-height:18px; margin-top:6px; }
     </style>
 </head>
 <body>
 
     <div class="back-nav">
         <a href="/en/" class="back-link">🏠 Back</a>
+        <div class="nav-actions">
+            <button id="installBtn" class="install-btn" type="button">Install app</button>
+            <button id="parentBtn" class="parent-btn" type="button" aria-label="Settings">Settings</button>
+        </div>
+        <div id="installTip" class="install-tip" hidden></div>
+    </div>
+
+    <div id="gateOverlay" class="overlay" hidden>
+        <div class="panel">
+            <h2>Settings</h2>
+            <p>Answer this multiplication question to open settings.</p>
+            <div id="gateQuestion" class="gate-question"></div>
+            <form id="gateForm" class="gate-row">
+                <input id="gateInput" type="number" inputmode="numeric" autocomplete="off" aria-label="Answer" required>
+                <button class="panel-btn primary" type="submit">OK</button>
+            </form>
+            <div id="gateMsg" class="gate-msg"></div>
+            <div class="panel-actions"><button id="gateCancel" class="panel-btn" type="button">Cancel</button></div>
+        </div>
+    </div>
+
+    <div id="parentOverlay" class="overlay" hidden>
+        <div class="panel">
+            <h2>Settings</h2>
+            <div class="setting-group time-group">
+                <label class="growth-time-line" for="playMinutes">
+                    <span>Play time</span>
+                    <select id="playMinutes">
+                        <option value="1">1 min</option>
+                        <option value="10">10 min</option>
+                        <option value="15">15 min</option>
+                        <option value="20">20 min</option>
+                        <option value="30">30 min</option>
+                        <option value="0">No limit</option>
+                    </select>
+                </label>
+                <label class="growth-time-line" for="restMinutes">
+                    <span>Break time</span>
+                    <select id="restMinutes">
+                        <option value="1">1 min</option>
+                        <option value="3">3 min</option>
+                        <option value="5">5 min</option>
+                    </select>
+                </label>
+            </div>
+            <div class="setting-group display-group">
+                <div class="display-title">What to show</div>
+                <p>(Pick only what fits your child to keep things simple.)</p>
+                <div id="parentGroups"></div>
+            </div>
+            <div class="panel-actions">
+                <button id="parentReset" class="panel-btn" type="button">Reset all</button>
+                <button id="parentDone" class="panel-btn primary" type="button">Done</button>
+            </div>
+        </div>
     </div>
 
     <header>
@@ -314,7 +527,7 @@
 
     <main>
         <!-- Game 1: Words in My Life -->
-        <a href="/en/games/words/index.html" class="game-card">
+        <a href="/en/games/words/index.html" class="game-card" data-game="words">
             <div class="card-icon icon-words">
                 <div class="icon-grid">
                     <span>🍎</span><span>🚗</span>
@@ -332,7 +545,7 @@
         </a>
 
         <!-- Game 2: Tracing & Drawing -->
-        <a href="/en/games/trace/index.html" class="game-card">
+        <a href="/en/games/trace/index.html" class="game-card" data-game="trace">
             <div class="card-icon icon-write">
                 <div class="icon-trace">
                     <span class="trace-letters">Aa</span>
@@ -350,7 +563,7 @@
         </a>
 
         <!-- Game 3: Number Click -->
-        <a href="/en/games/math-click/index.html" class="game-card">
+        <a href="/en/games/math-click/index.html" class="game-card" data-game="mathClick">
             <div class="card-icon icon-click">
                 <div class="icon-number">
                     <span class="big-num">3</span>
@@ -368,7 +581,7 @@
         </a>
 
         <!-- Game 4: Math Challenge -->
-        <a href="/en/games/math-challenge/index.html" class="game-card">
+        <a href="/en/games/math-challenge/index.html" class="game-card" data-game="mathChallenge">
             <div class="card-icon icon-challenge">
                 <div class="icon-cat">
                     <span class="cat-face">🐱</span>
@@ -387,7 +600,7 @@
         </a>
 
         <!-- Game 5: Sort It Out -->
-        <a href="/en/games/sort/index.html" class="game-card">
+        <a href="/en/games/sort/index.html" class="game-card" data-game="sort">
             <div class="card-icon icon-sort">
                 <div class="icon-grid">
                     <span>🐶</span><span>🌳</span>
@@ -403,11 +616,427 @@
             </div>
             <span class="arrow">→</span>
         </a>
+        <div id="emptyHint" class="empty-hint" hidden>No games to show. Please pick some in Settings.</div>
     </main>
 
     <footer>
         <p>Growy · Grow With You</p>
     </footer>
 
+    <div id="growySoon" class="growy-soon" hidden>
+        <svg class="growy-soon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 4 5 5 5 9s-5 5-5 9M17 3c0 4-5 5-5 9s5 5 5 9"/></svg>
+        <span id="growySoonNum" class="growy-soon-num">0:30</span>
+        <span class="growy-soon-track"><i id="growySoonBar"></i></span>
+    </div>
+    <div id="growyRest" class="growy-rest" hidden>
+        <div class="growy-rest-card">
+            <div class="growy-rest-mark">🌿</div>
+            <div class="growy-rest-title">Time for a break</div>
+            <div class="growy-rest-sub">Rest your eyes. Come back in a little while.</div>
+            <div id="growyRestClock" class="growy-rest-clock">3:00</div>
+            <button id="growyRestUnlock" class="growy-rest-btn" type="button">Parent: end early</button>
+            <div id="growyRestGate" class="growy-rest-gate" hidden>
+                <div id="growyRestQ" class="growy-rest-q"></div>
+                <form id="growyRestForm" class="growy-rest-form">
+                    <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" aria-label="Answer" required>
+                    <button class="growy-rest-btn" type="submit">OK</button>
+                </form>
+                <div id="growyRestMsg" class="growy-rest-msg"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const btn = document.getElementById('installBtn');
+            const tip = document.getElementById('installTip');
+            let deferredPrompt = null;
+            let installed = false;
+            try { installed = localStorage.getItem('pwaInstalled') === '1'; } catch (e) {}
+            if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true) installed = true;
+
+            function setShareMode() {
+                installed = true;
+                btn.textContent = 'Share';
+                try { localStorage.setItem('pwaInstalled', '1'); } catch (e) {}
+            }
+
+            function showTip(text) {
+                tip.textContent = text;
+                tip.hidden = false;
+                clearTimeout(showTip.timer);
+                showTip.timer = setTimeout(() => { tip.hidden = true; }, 6000);
+            }
+
+            function hideTip() {
+                tip.hidden = true;
+                clearTimeout(showTip.timer);
+            }
+
+            if (installed) setShareMode();
+
+            window.addEventListener('beforeinstallprompt', (e) => {
+                e.preventDefault();
+                deferredPrompt = e;
+                if (!installed) btn.textContent = 'Install app';
+            });
+
+            window.addEventListener('appinstalled', () => {
+                setShareMode();
+                hideTip();
+            });
+
+            btn.addEventListener('click', async () => {
+                if (installed) {
+                    const url = location.protocol.startsWith('http') ? location.href : 'https://growyai.github.io/en/games/';
+                    const shareData = { title: 'Play & Learn', text: 'Quiet, relaxing cognitive and math practice', url: url };
+                    if (navigator.share) {
+                        try {
+                            await navigator.share(shareData);
+                        } catch (e) {
+                            if (e && e.name !== 'AbortError') showTip('Sharing failed. Please try again.');
+                        }
+                    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                        try {
+                            await navigator.clipboard.writeText(url);
+                            showTip('Link copied. Share it with your family!');
+                        } catch (e) {
+                            showTip('Copy failed. Please copy the link from the address bar.');
+                        }
+                    } else {
+                        showTip('Please long-press the address bar to copy the link.');
+                    }
+                    return;
+                }
+
+                if (deferredPrompt) {
+                    deferredPrompt.prompt();
+                    const choice = await deferredPrompt.userChoice;
+                    deferredPrompt = null;
+                    if (choice && choice.outcome === 'accepted') setShareMode();
+                    return;
+                }
+
+                const ua = navigator.userAgent;
+                const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+                if (isIOS) {
+                    showTip('In Safari, tap Share at the bottom, then Add to Home Screen.');
+                } else {
+                    showTip('In your browser menu, choose Install app or Add to Home Screen.');
+                }
+            });
+        })();
+
+        (function () {
+            const KEY = 'growyParent';
+            const GAMES = [
+                { id: 'words', name: 'Words in My Life', levels: [
+                    ['数字', 'Numbers'], ['水果', 'Fruit'], ['动物', 'Animals'], ['交通工具', 'Vehicles'],
+                    ['食物', 'Food'], ['玩具', 'Toys'], ['颜色', 'Colors'], ['天气', 'Weather'],
+                    ['家庭成员', 'Family'], ['形状', 'Shapes'], ['动作', 'Actions'], ['场景', 'Places'],
+                    ['植物', 'Plants'], ['职业', 'Jobs'], ['学习用品', 'School Supplies'], ['生活用品', 'Everyday Things'],
+                    ['节气', 'Solar Terms'], ['生肖', 'Chinese Zodiac']
+                ] },
+                { id: 'trace', name: 'Tracing & Drawing', levels: [
+                    ['numbers', 'Numbers 123'], ['uppercase', 'Letters ABC'], ['lowercase', 'Letters abc'],
+                    ['shapes', 'Shapes'], ['hanzi-numbers', 'Chinese: Numbers'], ['hanzi-zodiac', 'Chinese: Zodiac'],
+                    ['hanzi-food-clothing', 'Chinese: Food & Clothes'], ['hanzi-housing-transport', 'Chinese: Home & Travel']
+                ] },
+                { id: 'mathClick', name: 'Number Click', levels: [
+                    ['digits', 'Numbers 1-10'], ['seq20', 'Up to 20'], ['hundred', 'Up to 100'],
+                    ['addition', 'Addition to 10'], ['subtraction', 'Subtraction to 10'], ['pattern', 'Patterns'], ['challenge', 'Pick one']
+                ] },
+                { id: 'sort', name: 'Sort It Out', levels: [
+                    ['binary', 'This or That'], ['nested', 'Yes or No'], ['order', 'Line Up']
+                ] },
+                { id: 'mathChallenge', name: 'Math Challenge', levels: [
+                    ['compareNumber', 'Compare'], ['addition', 'Addition'], ['subtraction', 'Subtraction'],
+                    ['multiplication', 'Multiplication'], ['division', 'Division']
+                ] }
+            ];
+
+            function read() {
+                try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; }
+            }
+            function write(cfg) {
+                try { localStorage.setItem(KEY, JSON.stringify(cfg)); } catch (e) {}
+            }
+            function gameOn(cfg, id) { return cfg.games ? cfg.games[id] !== false : true; }
+            function levelOn(cfg, game, id) {
+                return cfg.levels && cfg.levels[game] ? cfg.levels[game][id] !== false : true;
+            }
+            function visible(cfg, game) {
+                if (!gameOn(cfg, game.id)) return false;
+                return game.levels.some(l => levelOn(cfg, game.id, l[0]));
+            }
+            function apply() {
+                const cfg = read();
+                let count = 0;
+                document.querySelectorAll('.game-card').forEach(card => {
+                    const g = GAMES.find(x => x.id === card.dataset.game);
+                    const show = g ? visible(cfg, g) : true;
+                    card.hidden = !show;
+                    if (show) count++;
+                });
+                document.getElementById('emptyHint').hidden = count > 0;
+            }
+
+            const gateOverlay = document.getElementById('gateOverlay');
+            const parentOverlay = document.getElementById('parentOverlay');
+            const gateQuestion = document.getElementById('gateQuestion');
+            const gateInput = document.getElementById('gateInput');
+            const gateMsg = document.getElementById('gateMsg');
+            let a = 0, b = 0;
+
+            function newQuestion() {
+                var q = window.growyParentMathQuestion();
+                a = q[0]; b = q[1];
+                gateQuestion.textContent = a + ' × ' + b + ' = ?';
+                gateMsg.textContent = '';
+                gateInput.value = '';
+            }
+            function openGate() { newQuestion(); gateOverlay.hidden = false; gateInput.focus(); }
+            function closeGate() { gateOverlay.hidden = true; }
+
+            function buildPanel() {
+                const cfg = read();
+                const host = document.getElementById('parentGroups');
+                host.innerHTML = '';
+                GAMES.forEach(g => {
+                    const box = document.createElement('div');
+                    box.className = 'setting-group' + (gameOn(cfg, g.id) ? '' : ' disabled');
+                    const line = document.createElement('label');
+                    line.className = 'setting-line';
+                    const cb = document.createElement('input');
+                    cb.type = 'checkbox';
+                    cb.checked = gameOn(cfg, g.id);
+                    cb.addEventListener('change', () => {
+                        const c = read();
+                        c.games = c.games || {};
+                        c.games[g.id] = cb.checked;
+                        write(c);
+                        box.classList.toggle('disabled', !cb.checked);
+                        apply();
+                    });
+                    const span = document.createElement('span');
+                    span.textContent = g.name;
+                    line.appendChild(cb);
+                    line.appendChild(span);
+                    box.appendChild(line);
+
+                    const list = document.createElement('div');
+                    list.className = 'level-list';
+                    g.levels.forEach(l => {
+                        const ll = document.createElement('label');
+                        ll.className = 'level-line';
+                        const lc = document.createElement('input');
+                        lc.type = 'checkbox';
+                        lc.checked = levelOn(cfg, g.id, l[0]);
+                        lc.addEventListener('change', () => {
+                            const c = read();
+                            c.levels = c.levels || {};
+                            c.levels[g.id] = c.levels[g.id] || {};
+                            c.levels[g.id][l[0]] = lc.checked;
+                            write(c);
+                            apply();
+                        });
+                        const ls = document.createElement('span');
+                        ls.textContent = l[1];
+                        ll.appendChild(lc);
+                        ll.appendChild(ls);
+                        list.appendChild(ll);
+                    });
+                    box.appendChild(list);
+                    host.appendChild(box);
+                });
+            }
+
+            document.getElementById('parentBtn').addEventListener('click', openGate);
+            document.getElementById('gateCancel').addEventListener('click', closeGate);
+            document.getElementById('gateForm').addEventListener('submit', e => {
+                e.preventDefault();
+                if (Number(gateInput.value) === a * b) {
+                    closeGate();
+                    buildPanel();
+                    parentOverlay.hidden = false;
+                } else {
+                    newQuestion();
+                    gateMsg.textContent = 'Not quite. Try again.';
+                }
+            });
+            document.getElementById('parentDone').addEventListener('click', () => { parentOverlay.hidden = true; });
+            document.getElementById('parentReset').addEventListener('click', () => {
+                try { localStorage.removeItem(KEY); } catch (e) {}
+                buildPanel();
+                apply();
+            });
+            apply();
+        })();
+    (function () {
+        var CFG_KEY = 'growyParent', PLAY_KEY = 'growyPlay', S_REST = 'growyRestUntil', AWAY_KEY = 'growyAwayAt';
+        function cfg() { try { return JSON.parse(localStorage.getItem(CFG_KEY) || '{}') || {}; } catch (e) { return {}; } }
+        function saveCfg(c) { try { localStorage.setItem(CFG_KEY, JSON.stringify(c)); } catch (e) {} }
+        function limit(name, fallback) { var v = Number(cfg()[name]); return isFinite(v) && v >= 0 ? v : fallback; }
+        function playMs() { return limit('playMinutes', 20) * 60000; }
+        function restMs() { return limit('restMinutes', 3) * 60000; }
+        function ss(k) { try { return Number(sessionStorage.getItem(k)) || 0; } catch (e) { return 0; } }
+        function setS(k, v) { try { sessionStorage.setItem(k, String(v)); } catch (e) {} }
+        function delS(k) { try { sessionStorage.removeItem(k); } catch (e) {} }
+        function today() {
+            var d = new Date();
+            return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        }
+        function readPlay() {
+            try {
+                var p = JSON.parse(localStorage.getItem(PLAY_KEY) || '{}');
+                if (p && p.day === today() && isFinite(p.ms) && p.ms >= 0) return p;
+            } catch (e) {}
+            return { day: today(), ms: 0 };
+        }
+        function savePlay(p) { try { localStorage.setItem(PLAY_KEY, JSON.stringify(p)); } catch (e) {} }
+        function resetPlay() { var p = { day: today(), ms: 0 }; savePlay(p); return p; }
+        function markAway() {
+            if (ledger) savePlay(ledger);
+            try { if (!localStorage.getItem(AWAY_KEY)) localStorage.setItem(AWAY_KEY, String(Date.now())); } catch (e) {}
+        }
+        function checkAway() {
+            var t = 0;
+            try { t = Number(localStorage.getItem(AWAY_KEY)) || 0; localStorage.removeItem(AWAY_KEY); } catch (e) {}
+            if (t && Date.now() - t >= restMs()) resetPlay();
+            ledger = readPlay();
+        }
+
+        var playSel = document.getElementById('playMinutes');
+        var restSel = document.getElementById('restMinutes');
+        if (playSel && restSel) {
+            var c = cfg();
+            playSel.value = String(c.playMinutes != null ? c.playMinutes : 20);
+            restSel.value = String(c.restMinutes != null ? c.restMinutes : 3);
+            playSel.addEventListener('change', function () {
+                var n = cfg(); n.playMinutes = Number(playSel.value); saveCfg(n);
+            });
+            restSel.addEventListener('change', function () {
+                var n = cfg(); n.restMinutes = Number(restSel.value); saveCfg(n);
+            });
+            var resetBtn = document.getElementById('parentReset');
+            if (resetBtn) resetBtn.addEventListener('click', function () {
+                playSel.value = '20'; restSel.value = '3';
+            });
+        }
+
+        var restEl = document.getElementById('growyRest');
+        var soonEl = document.getElementById('growySoon');
+        var soonNum = document.getElementById('growySoonNum');
+        var soonBar = document.getElementById('growySoonBar');
+        var clockEl = document.getElementById('growyRestClock');
+        var gateEl = document.getElementById('growyRestGate');
+        var qEl = document.getElementById('growyRestQ');
+        var inputEl = document.getElementById('growyRestInput');
+        var msgEl = document.getElementById('growyRestMsg');
+        var ga = 0, gb = 0, lastTick = 0, lastSave = 0, ledger = null;
+
+        window.growyParentMathQuestion = function () {
+            var b = 2 + Math.floor(Math.random() * 8);
+            var lo = Math.ceil(10 / b), hi = Math.floor(99 / b);
+            return [lo + Math.floor(Math.random() * (hi - lo + 1)), b];
+        };
+        function newQ() {
+            var q = window.growyParentMathQuestion();
+            ga = q[0]; gb = q[1];
+            qEl.textContent = ga + ' × ' + gb + ' = ?';
+            msgEl.textContent = '';
+            inputEl.value = '';
+        }
+        function setClock(ms) {
+            var left = Math.ceil(ms / 1000);
+            clockEl.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
+        }
+        function showSoon(msLeft) {
+            if (!soonEl || !soonNum || !soonBar) return;
+            var left = Math.max(0, Math.min(30000, msLeft));
+            soonEl.hidden = false;
+            soonEl.classList.toggle('urgent', left <= 5000);
+            var sec = Math.ceil(left / 1000);
+            soonNum.textContent = Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
+            soonBar.style.width = (left / 30000 * 100) + '%';
+        }
+        function hideSoon() {
+            if (!soonEl) return;
+            soonEl.hidden = true;
+            soonEl.classList.remove('urgent');
+        }
+        function endRest() {
+            delS(S_REST);
+            resetPlay();
+            ledger = readPlay();
+            restEl.hidden = true;
+            document.body.style.overflow = '';
+            gateEl.hidden = true;
+            hideSoon();
+            lastTick = Date.now();
+        }
+        document.getElementById('growyRestUnlock').addEventListener('click', function () {
+            newQ(); gateEl.hidden = false; inputEl.focus();
+        });
+        document.getElementById('growyRestForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (Number(inputEl.value) === ga * gb) endRest();
+            else { newQ(); msgEl.textContent = 'Not quite. Try again.'; }
+        });
+
+        function enterRest(p) {
+            setS(S_REST, Date.now() + restMs());
+            restEl.hidden = false; document.body.style.overflow = 'hidden';
+            gateEl.hidden = true; hideSoon();
+            setClock(restMs());
+            if (p) savePlay(p);
+        }
+        function tick() {
+            var now = Date.now();
+            var duration = playMs();
+            if (duration <= 0) {
+                delS(S_REST);
+                restEl.hidden = true; document.body.style.overflow = ''; hideSoon();
+                lastTick = now;
+                return;
+            }
+            var until = ss(S_REST);
+            if (until > 0) {
+                if (now < until) {
+                    restEl.hidden = false; document.body.style.overflow = 'hidden'; hideSoon();
+                    setClock(until - now);
+                    lastTick = now;
+                    return;
+                }
+                endRest();
+                return;
+            }
+            if (!ledger) ledger = readPlay();
+            if (!lastTick) {
+                lastTick = now;
+                savePlay(ledger);
+                if (ledger.ms >= duration) { enterRest(ledger); return; }
+                if (ledger.ms >= duration - 30000) showSoon(duration - ledger.ms); else hideSoon();
+                return;
+            }
+            var delta = now - lastTick;
+            lastTick = now;
+            if (!document.hidden && delta > 0 && delta < 5000) {
+                ledger.ms += delta;
+                if (now - lastSave > 15000) { savePlay(ledger); lastSave = now; }
+            }
+            if (ledger.ms >= duration) { enterRest(ledger); return; }
+            if (ledger.ms >= duration - 30000) showSoon(duration - ledger.ms); else hideSoon();
+        }
+        checkAway();
+        tick();
+        setInterval(tick, 1000);
+        document.addEventListener('visibilitychange', function () {
+            if (document.hidden) markAway();
+            else { checkAway(); lastTick = Date.now(); tick(); }
+        });
+        window.addEventListener('pagehide', markAway);
+    })();
+    </script>
 </body>
 </html>

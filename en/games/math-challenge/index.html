@@ -258,6 +258,32 @@
     margin-top: 6px;
     opacity: 0.95;
   }
+        /* 使用时长与休息 */
+        .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
+        .growth-time-line select { font:inherit; font-size:14px; padding:4px 8px; border:1px solid #e3e4e6; border-radius:8px; background:#fff; color:inherit; }
+        .growy-soon { position:fixed; top:8px; left:50%; transform:translateX(-50%); z-index:9998; box-sizing:border-box; display:flex; align-items:center; gap:8px; width:min(240px, calc(100% - 32px)); padding:6px 12px; border:1px solid #e8d9ae; border-radius:14px; background:#fffdf5; color:#a98637; pointer-events:none; }
+        .growy-soon-icon { width:18px; height:18px; flex:0 0 auto; }
+        .growy-soon-num { font-size:20px; font-weight:700; line-height:1; min-width:42px; text-align:center; font-variant-numeric:tabular-nums; }
+        .growy-soon-track { flex:1; height:5px; border-radius:3px; background:#ede4cd; overflow:hidden; }
+        .growy-soon-track i { display:block; height:100%; width:100%; border-radius:3px; background:#d8b45a; }
+        .growy-soon.urgent { top:4px; width:min(280px, calc(100% - 24px)); padding:10px 14px; border-color:#d9a95a; border-radius:16px; background:#fff6e6; color:#9a6420; }
+        .growy-soon.urgent .growy-soon-icon { width:22px; height:22px; }
+        .growy-soon.urgent .growy-soon-num { font-size:30px; min-width:58px; }
+        .growy-soon.urgent .growy-soon-track { height:9px; border-radius:5px; background:#f0dfc2; }
+        .growy-soon.urgent .growy-soon-track i { background:#c98a37; }
+        .growy-rest { position:fixed; inset:0; z-index:9999; display:flex; align-items:center; justify-content:center; padding:24px; background:#f8f9f7; }
+        .growy-rest[hidden], .growy-soon[hidden], .growy-rest-gate[hidden] { display:none; }
+        .growy-rest-card { width:100%; max-width:320px; text-align:center; color:#5c636c; }
+        .growy-rest-mark { font-size:46px; line-height:1; filter:saturate(.85); }
+        .growy-rest-title { font-size:24px; font-weight:700; margin-top:14px; color:#4d5560; }
+        .growy-rest-sub { font-size:14px; margin-top:6px; color:#8a8f98; }
+        .growy-rest-clock { font-size:42px; font-weight:600; margin:24px 0; font-variant-numeric:tabular-nums; color:#6b8f86; }
+        .growy-rest-btn { font:inherit; font-size:14px; padding:8px 16px; border:1px solid #dfe3e1; border-radius:10px; background:#fff; color:#7a828b; cursor:pointer; }
+        .growy-rest-gate { margin-top:18px; }
+        .growy-rest-q { font-size:16px; }
+        .growy-rest-form { display:flex; gap:8px; justify-content:center; margin-top:10px; }
+        .growy-rest-form input { width:80px; padding:7px 8px; font:inherit; font-size:15px; border:1px solid #dfe3e1; border-radius:8px; text-align:center; }
+        .growy-rest-msg { font-size:13px; color:#b07a7a; min-height:18px; margin-top:6px; }
 </style>
 </head>
 <body>
@@ -606,6 +632,18 @@ const GAME_MODES = [
     ]
   }
 ];
+
+// Parent settings: filter modes by checked boxes; fall back to all if everything is off
+(function applyParentFilter() {
+  try {
+    const c = JSON.parse(localStorage.getItem('growyParent') || '{}') || {};
+    if (c.games && c.games.mathChallenge === false) return;
+    const levels = c.levels && c.levels.mathChallenge;
+    if (!levels) return;
+    const shown = GAME_MODES.filter(mode => levels[mode.id] !== false);
+    if (shown.length) GAME_MODES.splice(0, GAME_MODES.length, ...shown);
+  } catch (e) {}
+})();
 
 const LEVEL_SEQUENCE = [];
 for (const mode of GAME_MODES) {
@@ -1202,19 +1240,26 @@ class Renderer {
     const wiggle = Math.sin(fish.wigglePhase) * 0.35;
     const p = fish.palette;
 
+    // 阴影
     this._drawShadow(fish.x, fish.y + fish.radius * 0.9, fish.radius * 0.8, fish.radius * 0.25);
 
     ctx.save();
     ctx.translate(fish.x, fish.y);
     ctx.rotate(fish.angle);
+    // 朝左时上下翻转，避免肚皮朝上；留缓冲区防止来回闪
+    const c = Math.cos(fish.angle);
+    if (c < -0.15) fish.flipped = true;
+    else if (c > 0.15) fish.flipped = false;
+    if (fish.flipped) ctx.scale(1, -1);
     ctx.scale(spawnScale, spawnScale);
 
+    // 尾巴
     ctx.save();
     ctx.translate(-fish.radius * 0.95, 0);
     ctx.rotate(wiggle);
     const tailGrad = ctx.createLinearGradient(0, -fish.radius * 0.7, 0, fish.radius * 0.7);
-    tailGrad.addColorStop(0, p.body);
-    tailGrad.addColorStop(1, p.bodyDark);
+    tailGrad.addColorStop(0, p.bodyDark);
+    tailGrad.addColorStop(1, p.body);
     ctx.beginPath();
     ctx.moveTo(0, 0);
     ctx.quadraticCurveTo(-fish.radius * 0.5, -fish.radius * 0.75, -fish.radius * 0.95, -fish.radius * 0.55);
@@ -1225,6 +1270,7 @@ class Renderer {
     ctx.fill();
     ctx.restore();
 
+    // 背鳍
     ctx.save();
     ctx.rotate(wiggle * 0.4);
     ctx.beginPath();
@@ -1236,13 +1282,11 @@ class Renderer {
     ctx.fill();
     ctx.restore();
 
-    const bodyGrad = ctx.createRadialGradient(
-      -fish.radius * 0.25, -fish.radius * 0.35, fish.radius * 0.1,
-      0, 0, fish.radius * 1.2
-    );
-    bodyGrad.addColorStop(0, p.belly);
-    bodyGrad.addColorStop(0.5, p.body);
-    bodyGrad.addColorStop(1, p.bodyDark);
+    // 身体（背深肚浅）
+    const bodyGrad = ctx.createLinearGradient(0, -fish.radius * 0.68, 0, fish.radius * 0.68);
+    bodyGrad.addColorStop(0, p.bodyDark);
+    bodyGrad.addColorStop(0.45, p.body);
+    bodyGrad.addColorStop(1, p.belly);
     ctx.beginPath();
     ctx.ellipse(0, 0, fish.radius, fish.radius * 0.68, 0, 0, Math.PI * 2);
     ctx.fillStyle = bodyGrad;
@@ -1251,15 +1295,18 @@ class Renderer {
     ctx.lineWidth = 1.5;
     ctx.stroke();
 
+    // 背部高光
     ctx.save();
-    ctx.globalAlpha = 0.5;
+    ctx.globalAlpha = 0.55;
     ctx.strokeStyle = '#ffffff';
-    ctx.lineWidth = fish.radius * 0.14;
+    ctx.lineWidth = fish.radius * 0.12;
+    ctx.lineCap = 'round';
     ctx.beginPath();
-    ctx.ellipse(fish.radius * 0.05, fish.radius * 0.25, fish.radius * 0.55, fish.radius * 0.22, 0, Math.PI * 0.15, Math.PI * 0.85);
+    ctx.ellipse(fish.radius * 0.05, -fish.radius * 0.25, fish.radius * 0.55, fish.radius * 0.24, 0, Math.PI * 1.33, Math.PI * 1.67);
     ctx.stroke();
     ctx.restore();
 
+    // 侧鳍
     ctx.save();
     ctx.rotate(Math.sin(fish.wigglePhase * 1.3) * 0.25 + 0.3);
     ctx.beginPath();
@@ -1271,6 +1318,7 @@ class Renderer {
     ctx.fill();
     ctx.restore();
 
+    // 腮
     ctx.save();
     ctx.globalAlpha = 0.35;
     ctx.strokeStyle = p.bodyDark;
@@ -1280,6 +1328,7 @@ class Renderer {
     ctx.stroke();
     ctx.restore();
 
+    // 眼睛
     ctx.beginPath();
     ctx.arc(fish.radius * 0.55, -fish.radius * 0.1, fish.radius * 0.18, 0, Math.PI * 2);
     ctx.fillStyle = '#ffffff';
@@ -1293,16 +1342,18 @@ class Renderer {
     ctx.fillStyle = '#ffffff';
     ctx.fill();
 
+    // 微笑嘴
     ctx.save();
     ctx.strokeStyle = p.bodyDark;
     ctx.lineWidth = 1.5;
     ctx.beginPath();
-    ctx.arc(fish.radius * 0.85, fish.radius * 0.05, fish.radius * 0.18, Math.PI * 0.1, Math.PI * 0.5);
+    ctx.arc(fish.radius * 0.775, fish.radius * 0.075, fish.radius * 0.17, Math.PI * 0.125, Math.PI * 0.55);
     ctx.stroke();
     ctx.restore();
 
     ctx.restore();
 
+    // 数字气泡（水平显示，不随鱼旋转）
     ctx.save();
     const ty = fish.y - fish.radius * spawnScale - 14;
     ctx.globalAlpha = spawnScale;
@@ -1313,7 +1364,6 @@ class Renderer {
     ctx.beginPath();
     ctx.ellipse(fish.x, ty, bubbleRx, 12, 0, 0, Math.PI * 2);
     ctx.fill();
-
     ctx.fillStyle = p.bodyDark;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
@@ -1323,176 +1373,150 @@ class Renderer {
 
   drawCat(cat) {
     const ctx = this.ctx;
+    const r = cat.radius;
     const bob = Math.sin(cat.bobPhase) * 2;
     const sq = cat.squash;
     const isBlinking = cat.blinkTimer < 0.12;
+    const oval = (x, y, rx, ry, color) => {
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.ellipse(x, y, rx, ry, 0, 0, Math.PI * 2);
+      ctx.fill();
+    };
 
-    this._drawShadow(cat.x, cat.y + cat.radius * 0.95, cat.radius * 0.85, cat.radius * 0.28);
+    this._drawShadow(cat.x, cat.y + r * 0.95, r * 0.85, r * 0.28);
 
     ctx.save();
     ctx.translate(cat.x, cat.y + bob);
-    ctx.scale(1 / Math.sqrt(sq), sq);
+    ctx.scale(1 / Math.sqrt(sq), sq); // 挤压拉伸动画（吃到食物时触发）
 
+    // 尾巴（摆动）
     ctx.save();
-    ctx.translate(cat.radius * 0.55, cat.radius * 0.55);
+    ctx.translate(r * 0.55, r * 0.55);
     ctx.rotate(Math.sin(cat.tailPhase) * 0.35 + 0.4);
     ctx.strokeStyle = '#FF8C42';
-    ctx.lineWidth = cat.radius * 0.22;
+    ctx.lineWidth = r * 0.22;
     ctx.lineCap = 'round';
     ctx.beginPath();
     ctx.moveTo(0, 0);
-    ctx.quadraticCurveTo(cat.radius * 0.7, cat.radius * 0.1, cat.radius * 0.75, -cat.radius * 0.55);
+    ctx.quadraticCurveTo(r * 0.7, r * 0.1, r * 0.75, -r * 0.55);
     ctx.stroke();
     ctx.restore();
 
-    const earGrad = ctx.createLinearGradient(0, -cat.radius * 1.2, 0, -cat.radius * 0.5);
-    earGrad.addColorStop(0, '#FFB066');
-    earGrad.addColorStop(1, '#FF8C42');
+    // 外耳 + 内耳（都在头后面）
+    for (const s of [-1, 1]) {
+      ctx.fillStyle = '#FF9A45';
+      ctx.beginPath();
+      ctx.moveTo(s * r * 0.88, -r * 0.35);
+      ctx.quadraticCurveTo(s * r * 0.85, -r * 1.15, s * r * 0.62, -r * 1.38);
+      ctx.quadraticCurveTo(s * r * 0.4, -r * 1.25, s * r * 0.18, -r * 0.9);
+      ctx.fill();
+      ctx.fillStyle = '#FFC4B8';
+      ctx.beginPath();
+      ctx.moveTo(s * r * 0.68, -r * 0.7);
+      ctx.lineTo(s * r * 0.6, -r * 1.18);
+      ctx.lineTo(s * r * 0.34, -r * 0.88);
+      ctx.fill();
+    }
 
-    ctx.fillStyle = earGrad;
-    ctx.beginPath();
-    ctx.moveTo(-cat.radius * 0.62, -cat.radius * 0.55);
-    ctx.lineTo(-cat.radius * 0.18, -cat.radius * 1.22);
-    ctx.lineTo(cat.radius * 0.08, -cat.radius * 0.5);
-    ctx.closePath();
-    ctx.fill();
-    ctx.beginPath();
-    ctx.moveTo(-cat.radius * 0.5, -cat.radius * 0.62);
-    ctx.lineTo(-cat.radius * 0.24, -cat.radius * 1.02);
-    ctx.lineTo(-cat.radius * 0.08, -cat.radius * 0.56);
-    ctx.closePath();
-    ctx.fillStyle = '#FFD1B0';
-    ctx.fill();
-
-    ctx.fillStyle = earGrad;
-    ctx.beginPath();
-    ctx.moveTo(cat.radius * 0.62, -cat.radius * 0.55);
-    ctx.lineTo(cat.radius * 0.18, -cat.radius * 1.22);
-    ctx.lineTo(-cat.radius * 0.08, -cat.radius * 0.5);
-    ctx.closePath();
-    ctx.fill();
-    ctx.beginPath();
-    ctx.moveTo(cat.radius * 0.5, -cat.radius * 0.62);
-    ctx.lineTo(cat.radius * 0.24, -cat.radius * 1.02);
-    ctx.lineTo(cat.radius * 0.08, -cat.radius * 0.56);
-    ctx.closePath();
-    ctx.fillStyle = '#FFD1B0';
-    ctx.fill();
-
-    const bodyGrad = ctx.createRadialGradient(
-      -cat.radius * 0.3, -cat.radius * 0.4, cat.radius * 0.1,
-      0, 0, cat.radius * 1.15
-    );
+    // 头/身体（圆角矩形）
+    const bodyGrad = ctx.createRadialGradient(-r * 0.3, -r * 0.4, r * 0.1, 0, 0, r * 1.15);
     bodyGrad.addColorStop(0, '#FFD199');
     bodyGrad.addColorStop(0.55, '#FFA652');
     bodyGrad.addColorStop(1, '#F08425');
     ctx.beginPath();
-    ctx.arc(0, 0, cat.radius, 0, Math.PI * 2);
+    ctx.roundRect(-r * 1.015, -r * 0.95, r * 2.03, r * 1.9, r * 0.95);
     ctx.fillStyle = bodyGrad;
     ctx.fill();
     ctx.strokeStyle = '#E07B27';
     ctx.lineWidth = 2;
     ctx.stroke();
 
-    ctx.save();
-    ctx.globalAlpha = 0.35;
-    ctx.strokeStyle = '#E07B27';
-    ctx.lineWidth = cat.radius * 0.08;
+    // 额头条纹
+    ctx.strokeStyle = 'rgba(210,100,25,0.45)';
+    ctx.lineWidth = r * 0.08;
     ctx.lineCap = 'round';
     for (const dx of [-0.22, 0, 0.22]) {
       ctx.beginPath();
-      ctx.moveTo(cat.radius * dx, -cat.radius * 0.9);
-      ctx.lineTo(cat.radius * dx * 1.3, -cat.radius * 0.55);
+      ctx.moveTo(r * dx, -r * 0.9);
+      ctx.lineTo(r * dx * 1.3, -r * 0.55);
       ctx.stroke();
     }
-    ctx.restore();
 
+    // ===== 五官（整体下移） =====
     ctx.save();
-    ctx.globalAlpha = 0.55;
-    ctx.fillStyle = '#FF9E9E';
-    ctx.beginPath();
-    ctx.ellipse(-cat.radius * 0.55, cat.radius * 0.2, cat.radius * 0.16, cat.radius * 0.1, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.beginPath();
-    ctx.ellipse(cat.radius * 0.55, cat.radius * 0.2, cat.radius * 0.16, cat.radius * 0.1, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
+    ctx.translate(0, r * 0.2);
 
-    ctx.save();
-    ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+    // 嘴套、腮红
+    oval(0, r * 0.32, r * 0.38, r * 0.27, '#FFF1DC');
+    for (const s of [-1, 1]) {
+      oval(s * r * 0.56, r * 0.22, r * 0.16, r * 0.1, 'rgba(255,130,130,0.5)');
+    }
+
+    // 胡须
+    ctx.strokeStyle = 'rgba(122,70,35,0.6)';
     ctx.lineWidth = 1.4;
-    ctx.lineCap = 'round';
     for (const s of [-1, 1]) {
       for (let i = 0; i < 3; i++) {
-        const yy = cat.radius * (0.12 + i * 0.1);
+        const yy = r * (0.12 + i * 0.1);
         ctx.beginPath();
-        ctx.moveTo(s * cat.radius * 0.35, yy);
-        ctx.lineTo(s * cat.radius * (0.9 + i * 0.08), yy - cat.radius * 0.05 + i * cat.radius * 0.04);
+        ctx.moveTo(s * r * 0.38, yy);
+        ctx.lineTo(s * r * (0.9 + i * 0.08), yy - r * 0.05 + i * r * 0.04);
         ctx.stroke();
       }
     }
-    ctx.restore();
 
-    const eyeY = -cat.radius * 0.05;
+    // 眼睛
     for (const s of [-1, 1]) {
-      ctx.save();
-      ctx.translate(s * cat.radius * 0.33, eyeY);
+      const ex = s * r * 0.36;
+      const ey = -r * 0.08;
       if (isBlinking) {
         ctx.strokeStyle = '#3A2416';
-        ctx.lineWidth = cat.radius * 0.05;
-        ctx.lineCap = 'round';
+        ctx.lineWidth = r * 0.05;
         ctx.beginPath();
-        ctx.moveTo(-cat.radius * 0.1, 0);
-        ctx.lineTo(cat.radius * 0.1, 0);
+        ctx.moveTo(ex - r * 0.12, ey);
+        ctx.lineTo(ex + r * 0.12, ey);
         ctx.stroke();
       } else {
-        ctx.beginPath();
-        ctx.ellipse(0, 0, cat.radius * 0.11, cat.radius * 0.14, 0, 0, Math.PI * 2);
-        ctx.fillStyle = '#3A2416';
-        ctx.fill();
-        ctx.beginPath();
-        ctx.arc(-cat.radius * 0.03, -cat.radius * 0.05, cat.radius * 0.04, 0, Math.PI * 2);
-        ctx.fillStyle = '#ffffff';
-        ctx.fill();
+        oval(ex, ey, r * 0.15, r * 0.18, '#3A2416');
+        oval(ex - r * 0.04, ey - r * 0.07, r * 0.06, r * 0.06, '#ffffff');
       }
-      ctx.restore();
     }
 
+    // 鼻子
+    ctx.fillStyle = '#F2777A';
     ctx.beginPath();
-    ctx.moveTo(-cat.radius * 0.04, cat.radius * 0.13);
-    ctx.lineTo(cat.radius * 0.04, cat.radius * 0.13);
-    ctx.lineTo(0, cat.radius * 0.19);
-    ctx.closePath();
-    ctx.fillStyle = '#D35400';
+    ctx.moveTo(-r * 0.06, r * 0.13);
+    ctx.lineTo(r * 0.06, r * 0.13);
+    ctx.lineTo(0, r * 0.2);
     ctx.fill();
 
-    ctx.save();
+    // 嘴巴
     ctx.strokeStyle = '#B4552A';
     ctx.lineWidth = 1.6;
-    ctx.lineCap = 'round';
     ctx.beginPath();
-    ctx.moveTo(0, cat.radius * 0.19);
-    ctx.quadraticCurveTo(-cat.radius * 0.08, cat.radius * 0.3, -cat.radius * 0.18, cat.radius * 0.22);
-    ctx.moveTo(0, cat.radius * 0.19);
-    ctx.quadraticCurveTo(cat.radius * 0.08, cat.radius * 0.3, cat.radius * 0.18, cat.radius * 0.22);
+    ctx.moveTo(0, r * 0.19);
+    ctx.quadraticCurveTo(-r * 0.08, r * 0.31, -r * 0.18, r * 0.23);
+    ctx.moveTo(0, r * 0.19);
+    ctx.quadraticCurveTo(r * 0.08, r * 0.31, r * 0.18, r * 0.23);
     ctx.stroke();
+
+    ctx.restore();
+    // ===== 五官结束 =====
+
+    // 爪子
+    ctx.strokeStyle = '#E07B27';
+    ctx.lineWidth = 2;
+    for (const s of [-1, 1]) {
+      oval(s * r * 0.4, r * 0.88, r * 0.24, r * 0.168, '#FFB066');
+      ctx.stroke();
+    }
+
     ctx.restore();
 
+    // 数字气泡（抬高，避开耳朵）
     ctx.save();
-    ctx.globalAlpha = 0.9;
-    ctx.fillStyle = '#FFB066';
-    ctx.beginPath();
-    ctx.ellipse(-cat.radius * 0.4, cat.radius * 0.88, cat.radius * 0.2, cat.radius * 0.14, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.beginPath();
-    ctx.ellipse(cat.radius * 0.4, cat.radius * 0.88, cat.radius * 0.2, cat.radius * 0.14, 0, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-
-    ctx.restore();
-
-    ctx.save();
-    const ty = cat.y + bob - cat.radius * sq - 18;
+    const ty = cat.y + bob - r * 1.45 * sq - 16;
     ctx.font = `bold ${this.config.catNumberFontSize}px sans-serif`;
     const numText = (cat.display !== undefined && cat.display !== null) ? cat.display : String(cat.number);
     const textW = ctx.measureText(numText).width;
@@ -1511,7 +1535,6 @@ class Renderer {
     ctx.fillText(numText, cat.x, ty);
     ctx.restore();
   }
-
   updateCatAnim(cat, dt) {
     cat.bobPhase += dt * 2;
     cat.tailPhase += dt * 2.2;
@@ -1921,5 +1944,195 @@ window.addEventListener('load', () => {
   new MathCatGame();
 });
 </script>
+    <div id="growySoon" class="growy-soon" hidden>
+        <svg class="growy-soon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 4 5 5 5 9s-5 5-5 9M17 3c0 4-5 5-5 9s5 5 5 9"/></svg>
+        <span id="growySoonNum" class="growy-soon-num">0:30</span>
+        <span class="growy-soon-track"><i id="growySoonBar"></i></span>
+    </div>
+    <div id="growyRest" class="growy-rest" hidden>
+        <div class="growy-rest-card">
+            <div class="growy-rest-mark">🌿</div>
+            <div class="growy-rest-title">Time for a break</div>
+            <div class="growy-rest-sub">Rest your eyes. Come back in a little while.</div>
+            <div id="growyRestClock" class="growy-rest-clock">3:00</div>
+            <button id="growyRestUnlock" class="growy-rest-btn" type="button">Parent: end early</button>
+            <div id="growyRestGate" class="growy-rest-gate" hidden>
+                <div id="growyRestQ" class="growy-rest-q"></div>
+                <form id="growyRestForm" class="growy-rest-form">
+                    <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" aria-label="Answer" required>
+                    <button class="growy-rest-btn" type="submit">OK</button>
+                </form>
+                <div id="growyRestMsg" class="growy-rest-msg"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    (function () {
+        var CFG_KEY = 'growyParent', PLAY_KEY = 'growyPlay', S_REST = 'growyRestUntil', AWAY_KEY = 'growyAwayAt';
+        function cfg() { try { return JSON.parse(localStorage.getItem(CFG_KEY) || '{}') || {}; } catch (e) { return {}; } }
+        function saveCfg(c) { try { localStorage.setItem(CFG_KEY, JSON.stringify(c)); } catch (e) {} }
+        function limit(name, fallback) { var v = Number(cfg()[name]); return isFinite(v) && v >= 0 ? v : fallback; }
+        function playMs() { return limit('playMinutes', 20) * 60000; }
+        function restMs() { return limit('restMinutes', 3) * 60000; }
+        function ss(k) { try { return Number(sessionStorage.getItem(k)) || 0; } catch (e) { return 0; } }
+        function setS(k, v) { try { sessionStorage.setItem(k, String(v)); } catch (e) {} }
+        function delS(k) { try { sessionStorage.removeItem(k); } catch (e) {} }
+        function today() {
+            var d = new Date();
+            return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        }
+        function readPlay() {
+            try {
+                var p = JSON.parse(localStorage.getItem(PLAY_KEY) || '{}');
+                if (p && p.day === today() && isFinite(p.ms) && p.ms >= 0) return p;
+            } catch (e) {}
+            return { day: today(), ms: 0 };
+        }
+        function savePlay(p) { try { localStorage.setItem(PLAY_KEY, JSON.stringify(p)); } catch (e) {} }
+        function resetPlay() { var p = { day: today(), ms: 0 }; savePlay(p); return p; }
+        function markAway() {
+            if (ledger) savePlay(ledger);
+            try { if (!localStorage.getItem(AWAY_KEY)) localStorage.setItem(AWAY_KEY, String(Date.now())); } catch (e) {}
+        }
+        function checkAway() {
+            var t = 0;
+            try { t = Number(localStorage.getItem(AWAY_KEY)) || 0; localStorage.removeItem(AWAY_KEY); } catch (e) {}
+            if (t && Date.now() - t >= restMs()) resetPlay();
+            ledger = readPlay();
+        }
+
+        var playSel = document.getElementById('playMinutes');
+        var restSel = document.getElementById('restMinutes');
+        if (playSel && restSel) {
+            var c = cfg();
+            playSel.value = String(c.playMinutes != null ? c.playMinutes : 20);
+            restSel.value = String(c.restMinutes != null ? c.restMinutes : 3);
+            playSel.addEventListener('change', function () {
+                var n = cfg(); n.playMinutes = Number(playSel.value); saveCfg(n);
+            });
+            restSel.addEventListener('change', function () {
+                var n = cfg(); n.restMinutes = Number(restSel.value); saveCfg(n);
+            });
+            var resetBtn = document.getElementById('parentReset');
+            if (resetBtn) resetBtn.addEventListener('click', function () {
+                playSel.value = '20'; restSel.value = '3';
+            });
+        }
+
+        var restEl = document.getElementById('growyRest');
+        var soonEl = document.getElementById('growySoon');
+        var soonNum = document.getElementById('growySoonNum');
+        var soonBar = document.getElementById('growySoonBar');
+        var clockEl = document.getElementById('growyRestClock');
+        var gateEl = document.getElementById('growyRestGate');
+        var qEl = document.getElementById('growyRestQ');
+        var inputEl = document.getElementById('growyRestInput');
+        var msgEl = document.getElementById('growyRestMsg');
+        var ga = 0, gb = 0, lastTick = 0, lastSave = 0, ledger = null;
+
+        window.growyParentMathQuestion = function () {
+            var b = 2 + Math.floor(Math.random() * 8);
+            var lo = Math.ceil(10 / b), hi = Math.floor(99 / b);
+            return [lo + Math.floor(Math.random() * (hi - lo + 1)), b];
+        };
+        function newQ() {
+            var q = window.growyParentMathQuestion();
+            ga = q[0]; gb = q[1];
+            qEl.textContent = ga + ' × ' + gb + ' = ?';
+            msgEl.textContent = '';
+            inputEl.value = '';
+        }
+        function setClock(ms) {
+            var left = Math.ceil(ms / 1000);
+            clockEl.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0');
+        }
+        function showSoon(msLeft) {
+            if (!soonEl || !soonNum || !soonBar) return;
+            var left = Math.max(0, Math.min(30000, msLeft));
+            soonEl.hidden = false;
+            soonEl.classList.toggle('urgent', left <= 5000);
+            var sec = Math.ceil(left / 1000);
+            soonNum.textContent = Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
+            soonBar.style.width = (left / 30000 * 100) + '%';
+        }
+        function hideSoon() {
+            if (!soonEl) return;
+            soonEl.hidden = true;
+            soonEl.classList.remove('urgent');
+        }
+        function endRest() {
+            delS(S_REST);
+            resetPlay();
+            ledger = readPlay();
+            restEl.hidden = true;
+            document.body.style.overflow = '';
+            gateEl.hidden = true;
+            hideSoon();
+            lastTick = Date.now();
+        }
+        document.getElementById('growyRestUnlock').addEventListener('click', function () {
+            newQ(); gateEl.hidden = false; inputEl.focus();
+        });
+        document.getElementById('growyRestForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (Number(inputEl.value) === ga * gb) endRest();
+            else { newQ(); msgEl.textContent = 'Not quite. Try again.'; }
+        });
+
+        function enterRest(p) {
+            setS(S_REST, Date.now() + restMs());
+            restEl.hidden = false; document.body.style.overflow = 'hidden';
+            gateEl.hidden = true; hideSoon();
+            setClock(restMs());
+            if (p) savePlay(p);
+        }
+        function tick() {
+            var now = Date.now();
+            var duration = playMs();
+            if (duration <= 0) {
+                delS(S_REST);
+                restEl.hidden = true; document.body.style.overflow = ''; hideSoon();
+                lastTick = now;
+                return;
+            }
+            var until = ss(S_REST);
+            if (until > 0) {
+                if (now < until) {
+                    restEl.hidden = false; document.body.style.overflow = 'hidden'; hideSoon();
+                    setClock(until - now);
+                    lastTick = now;
+                    return;
+                }
+                endRest();
+                return;
+            }
+            if (!ledger) ledger = readPlay();
+            if (!lastTick) {
+                lastTick = now;
+                savePlay(ledger);
+                if (ledger.ms >= duration) { enterRest(ledger); return; }
+                if (ledger.ms >= duration - 30000) showSoon(duration - ledger.ms); else hideSoon();
+                return;
+            }
+            var delta = now - lastTick;
+            lastTick = now;
+            if (!document.hidden && delta > 0 && delta < 5000) {
+                ledger.ms += delta;
+                if (now - lastSave > 15000) { savePlay(ledger); lastSave = now; }
+            }
+            if (ledger.ms >= duration) { enterRest(ledger); return; }
+            if (ledger.ms >= duration - 30000) showSoon(duration - ledger.ms); else hideSoon();
+        }
+        checkAway();
+        tick();
+        setInterval(tick, 1000);
+        document.addEventListener('visibilitychange', function () {
+            if (document.hidden) markAway();
+            else { checkAway(); lastTick = Date.now(); tick(); }
+        });
+        window.addEventListener('pagehide', markAway);
+    })();
+    </script>
 </body>
 </html>
