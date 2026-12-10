@@ -14,6 +14,7 @@ process environment. Secret values are never printed or written to disk.
 import argparse
 import base64
 import json
+import re
 import unicodedata
 import uuid
 from pathlib import Path
@@ -234,6 +235,40 @@ def build_segment(client, text, folder, stem, rules=None, with_marks=True):
     return {"parts": parts, "duration": total_duration}
 
 
+def parse_parts(spec):
+    """--parts：逗号分隔 intro / line<N> / vern / all。"""
+    if not spec:
+        return None
+    wanted = set()
+    for tok in spec.split(","):
+        tok = tok.strip()
+        if tok in ("intro", "vern", "all"):
+            wanted.add(tok)
+        elif re.fullmatch(r"line\d+", tok):
+            wanted.add(tok)
+        else:
+            raise ValueError("非法 --parts 项：%r（可用 intro / line<N> / vern / all）" % tok)
+    return wanted
+
+
+def part_files(piece):
+    segs = [piece.get("intro")] + list(piece.get("lines") or []) + [piece.get("vern")]
+    out = set()
+    for seg in segs:
+        for part in (seg or {}).get("parts") or []:
+            out.add(part["file"])
+    return out
+
+
+def prune_part_files(piece, old_files):
+    used = part_files(piece)
+    for rel in sorted(old_files - used):
+        path = ROOT / rel
+        if path.exists():
+            path.unlink()
+            print("  prune", rel)
+
+
 def all_poems():
     items = []
     for name in ["poems.json", "poems_junior.json", "poems_primary_prose.json"]:
@@ -248,10 +283,26 @@ def main():
     ap.add_argument("--all", action="store_true", help="generate all primary + junior poems")
     ap.add_argument("--primary", action="store_true", help="generate all 123 primary poems only")
     ap.add_argument("--ids", help="comma separated piece ids to (re)generate; merged into existing manifest")
+    ap.add_argument("--parts", help="只重生成指定段：intro / line<N> / vern / all（须配合 --ids）")
+    ap.add_argument("--dry-run", action="store_true", help="只预览将重做哪些段，不调用 TTS")
     args = ap.parse_args()
 
     out = DATA / "audio_manifest.json"
-    client = make_client()
+    # Always merge into the existing manifest: a primary-only or pilot run must
+    # not silently drop audio entries generated for other corpora.
+    if out.exists():
+        manifest = json.load(open(out, encoding="utf-8"))
+    else:
+        manifest = {"version": 1, "pieces": {}}
+    manifest.setdefault("pieces", {})
+
+    try:
+        wanted_parts = parse_parts(args.parts)
+    except ValueError as exc:
+        raise SystemExit(str(exc))
+    if wanted_parts and not args.ids:
+        raise SystemExit("--parts 须配合 --ids 指定篇目")
+
     rules_by_id = load_rules()
     vern_rules = load_vernacular_rules()
     items = all_poems()
@@ -267,13 +318,75 @@ def main():
     elif not args.all:
         items = [(p, is_primary) for p, is_primary in items if p["id"] in PILOT_IDS]
 
-    # Always merge into the existing manifest: a primary-only or pilot run must
-    # not silently drop audio entries generated for other corpora.
-    if out.exists():
-        manifest = json.load(open(out, encoding="utf-8"))
-    else:
-        manifest = {"version": 1, "pieces": {}}
-    manifest.setdefault("pieces", {})
+    if wanted_parts:
+        client = None
+        old_files = {}
+        for p, is_primary in items:
+            pid = p["id"]
+            piece = manifest["pieces"].get(pid)
+            if not piece:
+                print("SKIP 无 manifest 条目", pid)
+                continue
+            old_files[pid] = part_files(piece)
+            keys = set(wanted_parts)
+            if "all" in keys:
+                keys = {"intro", "vern"} | {"line%d" % i for i in range(len(p["lines"]))}
+            for key in sorted(keys):
+                if key == "intro":
+                    text = "，".join(x for x in
+                                    [p["title"], p.get("dynasty"), p.get("author") or "佚名"] if x) + "。"
+                    rules = rules_by_id.get(pid, [])
+                    old = len((piece.get("intro") or {}).get("parts") or [])
+                    marks = False
+                elif key == "vern":
+                    text = p.get("vernacular") or ""
+                    rules = vern_rules
+                    old = len((piece.get("vern") or {}).get("parts") or [])
+                    marks = False
+                else:
+                    i = int(key[4:])
+                    if i >= len(p["lines"]):
+                        print("  %s %s 不存在" % (pid, key))
+                        continue
+                    text = p["lines"][i]["text"]
+                    rules = rules_by_id.get(pid, [])
+                    old = len(((piece.get("lines") or [])[i] or {}).get("parts") or [])
+                    marks = True
+                if args.dry_run:
+                    print("DRY %s %s %s %d字 part %d→%d" % (
+                        pid, p["title"], key, len(text), old, len(chunk_text(text))))
+                    continue
+                if client is None:
+                    client = make_client()
+                seg = build_segment(client, text, AUDIO / pid, key, rules, with_marks=marks)
+                if key == "intro":
+                    piece["intro"] = seg
+                elif key == "vern":
+                    piece["vern"] = seg
+                else:
+                    lines = list(piece.get("lines") or [])
+                    while len(lines) <= i:
+                        lines.append(None)
+                    lines[i] = seg
+                    piece["lines"] = lines
+                manifest["pieces"][pid] = piece
+                print("PART-OK", pid, p["title"], key, flush=True)
+        if not args.dry_run:
+            for p, _ in items:
+                piece = manifest["pieces"].get(p["id"])
+                if piece and p["id"] in old_files:
+                    prune_part_files(piece, old_files[p["id"]])
+            with open(out, "w", encoding="utf-8") as f:
+                json.dump(manifest, f, ensure_ascii=False, separators=(",", ":"))
+            print("wrote", out, "pieces", len(manifest["pieces"]))
+        return
+
+    if args.dry_run:
+        for p, _ in items:
+            print("DRY %s %s 全文重生成" % (p["id"], p["title"]))
+        return
+
+    client = make_client()
     manifest["voice"] = VOICE_TYPE
     manifest["voiceName"] = VOICE_NAME
     manifest["baseRate"] = BASE_RATE

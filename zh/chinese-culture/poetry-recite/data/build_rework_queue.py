@@ -9,9 +9,11 @@
 4. pinyin-header—— AUDIT_HEADER_*_decisions.json / header_pinyin_fixes.json 中
                    标题/朝代/作者注音修正（只在 intro 段朗读）
 
-口径（用户 2026-12-09 定）：
+口径（用户 2026-12-09 定，2026-12-10 修订）：
 - 无音频篇目不计入需重生成总数，只改语料注音。
 - 错哪段只重生成哪段，同一段多处只重生成一次。
+- 小学必背（poems.json）不重生成音频：既有智宇 501003 大模型音频质量已过关，
+  大模型已自行处理多音字；拼音修正只用于 UI 显示。
 - 只输出清单，不执行生成。
 """
 import json
@@ -23,14 +25,24 @@ HERE = Path(__file__).resolve().parent
 
 m = json.loads((HERE / 'audio_manifest.json').read_text(encoding='utf-8'))
 HAS_AUDIO = set(m['pieces'])
+PRIMARY_RECITE_IDS = {
+    p['id'] for p in json.loads((HERE / 'poems.json').read_text(encoding='utf-8'))
+}
+DONE = json.loads((HERE / 'rework_done.json').read_text(encoding='utf-8'))
+FINISHED = {(x['id'], x['part']) for x in DONE['done']} | {
+    (x['id'], x['part']) for x in DONE['skipped']}
 
 queue = defaultdict(set)  # (id, part) -> {source}
 
 
 def add(pid, part, source):
+    if pid in PRIMARY_RECITE_IDS:
+        return
     if pid in HAS_AUDIO and part is not None:
         if isinstance(part, int):
             part = 'line%d' % part
+        if (pid, part) in FINISHED:
+            return
         queue[(pid, part)].add(source)
 
 
