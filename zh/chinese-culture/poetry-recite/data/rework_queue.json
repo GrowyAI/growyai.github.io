@@ -294,6 +294,13 @@
  },
  {
   "id": "h必上_7",
+  "part": "line17",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h必上_7",
   "part": "line18",
   "sources": [
    "pinyin-new"
@@ -2131,6 +2138,13 @@
  {
   "id": "h选中_50",
   "part": "line2",
+  "sources": [
+   "pinyin-new"
+  ]
+ },
+ {
+  "id": "h选中_50",
+  "part": "line5",
   "sources": [
    "pinyin-new"
   ]
