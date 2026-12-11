@@ -358,20 +358,17 @@
         .icon-cat .heart-1 { top: 12px; right: 14px; font-size: 14px; }
         .icon-cat .heart-2 { top: 20px; right: 23px; font-size: 11px; opacity: 0.85; }
 
-        /* 图标 6: 中国文化小游戏——荷叶左下、荷花右上，降低饱和、提高明度 */
+        /* 图标 6: 中国文化之趣——居中荷花，降低饱和、提高明度 */
         .icon-lotus-art {
             width: 100%;
             height: 100%;
-            position: relative;
-        }
-        .icon-lotus-art span {
-            position: absolute;
-            font-size: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
             line-height: 1;
             filter: saturate(0.5) brightness(1.15);
         }
-        .icon-lotus-art .lotus-leaf { left: 10%; bottom: 10%; }
-        .icon-lotus-art .lotus-flower { right: 10%; top: 10%; }
 
         /* 图标 4: 写写画画——大写"Aa"居中，右上角配一支顺时针转90度的小铅笔 */
         .icon-trace {
@@ -655,10 +652,7 @@
         <!-- 游戏 6: 中国文化小游戏 -->
         <a href="/zh/games/chinese-culture/index.html" class="game-card" data-game="chineseCulture">
             <div class="card-icon icon-lotus">
-                <div class="icon-lotus-art">
-                    <span class="lotus-leaf">🍃</span>
-                    <span class="lotus-flower">🪷</span>
-                </div>
+                <div class="icon-lotus-art">🪷</div>
             </div>
             <div class="card-content">
                 <div class="card-header">
