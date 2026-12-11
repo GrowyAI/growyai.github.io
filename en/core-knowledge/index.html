@@ -51,7 +51,44 @@
   }
   h1 { font-size: 17px; margin: 0; font-weight: 650; min-width: 0; }
   .title-info { font-size: 12px; color: var(--muted); text-decoration: none; opacity: 0.75; margin-left: 5px; vertical-align: 1px; }
+  button.title-info { border: 0; padding: 0; background: none; font-family: inherit; cursor: pointer; }
   .title-info:hover { color: var(--accent); opacity: 1; }
+  .source-dialog {
+    position: relative;
+    width: min(92vw, 440px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 18px 48px rgba(15,23,42,0.2);
+  }
+  .source-dialog::backdrop { background: rgba(15,23,42,0.45); }
+  .source-dialog h2 { font-size: 16px; line-height: 1.35; margin: 0 0 10px; padding-right: 24px; }
+  .source-dialog p { font-size: 14px; line-height: 1.65; margin: 0 0 8px; }
+  .source-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .source-actions { display: flex; justify-content: flex-end; margin-top: 14px; }
+  .source-cta {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .source-cta:hover { filter: brightness(0.95); }
   .count { font-size: 12px; color: var(--muted); white-space: nowrap; }
   .controls { display: grid; gap: 8px; min-width: 0; }
   .controls > * { min-width: 0; max-width: 100%; }
@@ -309,7 +346,7 @@
 <body>
 <header>
   <div class="title-row">
-    <h1>PreK-G8 Core Knowledge<a class="title-info" href="https://www.coreknowledge.org/free-resource/core-knowledge-sequence/" target="_blank" rel="noopener noreferrer" title="Core Knowledge Sequence 2023">ⓘ</a> Explorer</h1>
+    <h1>PreK-G8 Core Knowledge<button class="title-info" type="button" data-source-info aria-label="What is Core Knowledge?" title="What is Core Knowledge?">ⓘ</button> Explorer</h1>
     <div class="header-actions">
       <a class="nav-btn" href="roadmap.html">Outline</a>
       <a class="nav-btn" href="attribution.html">Credits</a>
@@ -919,6 +956,36 @@
   refreshFilters();
   applyFilterState();
 })();
+</script>
+
+<dialog id="sourceInfoDialog" class="source-dialog" aria-labelledby="sourceInfoTitle">
+  <button class="source-close" type="button" aria-label="Close" data-source-close>×</button>
+  <h2 id="sourceInfoTitle">What is Core Knowledge?</h2>
+  <p>The Core Knowledge Foundation is an independent, nonprofit, nonpartisan organization founded in 1986 by E. D. Hirsch Jr., professor emeritus at the University of Virginia.</p>
+  <p>Its Core Knowledge Sequence offers a cumulative, coherent PreK–8 framework by grade and subject, and supports a growing network of Core Knowledge schools in the US. It is public, systematic, and organized grade by grade—a practical reference for what American children learn.</p>
+  <div class="source-actions">
+    <a class="source-cta" href="https://www.coreknowledge.org/" target="_blank" rel="noopener noreferrer">Visit Core Knowledge →</a>
+  </div>
+</dialog>
+
+<script>
+  (function () {
+    var dialog = document.getElementById("sourceInfoDialog");
+    var trigger = document.querySelector("[data-source-info]");
+    var closeBtn = dialog.querySelector("[data-source-close]");
+    var cta = dialog.querySelector(".source-cta");
+    trigger.addEventListener("click", function () {
+      if (typeof dialog.showModal === "function") dialog.showModal();
+      else window.open(cta.href, "_blank", "noopener,noreferrer");
+    });
+    closeBtn.addEventListener("click", function () { dialog.close(); });
+    dialog.addEventListener("click", function (e) {
+      var rect = dialog.getBoundingClientRect();
+      var inside = e.clientX >= rect.left && e.clientX <= rect.right
+        && e.clientY >= rect.top && e.clientY <= rect.bottom;
+      if (!inside) dialog.close();
+    });
+  })();
 </script>
 </body>
 </html>
