@@ -295,6 +295,7 @@
         .icon-click { background-color: #eef2f6; }      /* 淡雾蓝 */
         .icon-challenge { background-color: #fdf1ed; }  /* 淡杏粉 */
         .icon-sort { background: linear-gradient(to right, #faeaea 0 50%, #e7eff9 50% 100%); } /* 左淡红 / 右淡蓝 */
+        .icon-lotus { background-color: #eaf3ec; }      /* 淡莲荷绿 */
 
         /* 图标 1: 缩小字号并增加外围 Padding，使四宫格内聚且边距舒适 */
         .icon-grid {
@@ -356,6 +357,21 @@
         }
         .icon-cat .heart-1 { top: 12px; right: 14px; font-size: 14px; }
         .icon-cat .heart-2 { top: 20px; right: 23px; font-size: 11px; opacity: 0.85; }
+
+        /* 图标 6: 中国文化小游戏——荷叶左下、荷花右上，降低饱和、提高明度 */
+        .icon-lotus-art {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        .icon-lotus-art span {
+            position: absolute;
+            font-size: 32px;
+            line-height: 1;
+            filter: saturate(0.5) brightness(1.15);
+        }
+        .icon-lotus-art .lotus-leaf { left: 10%; bottom: 10%; }
+        .icon-lotus-art .lotus-flower { right: 10%; top: 10%; }
 
         /* 图标 4: 写写画画——大写"Aa"居中，右上角配一支顺时针转90度的小铅笔 */
         .icon-trace {
@@ -426,6 +442,7 @@
         .badge-click { background-color: #dde5ee; color: #55688a; }
         .badge-challenge { background-color: #f6e3da; color: #a2694a; }
         .badge-sort { background-color: #e4ddf0; color: #6b5b8a; }
+        .badge-culture { background-color: #dcebe0; color: #4a7d5c; }
 
         .card-desc {
             font-size: 14.5px;
@@ -635,6 +652,23 @@
             </div>
             <span class="arrow">→</span>
         </a>
+        <!-- 游戏 6: 中国文化小游戏 -->
+        <a href="/zh/games/chinese-culture/index.html" class="game-card" data-game="chineseCulture">
+            <div class="card-icon icon-lotus">
+                <div class="icon-lotus-art">
+                    <span class="lotus-leaf">🍃</span>
+                    <span class="lotus-flower">🪷</span>
+                </div>
+            </div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span class="card-title">中国文化之趣</span>
+                    <span class="age-badge badge-culture">4+</span>
+                </div>
+                <div class="card-desc">探寻中国传统文化里的趣味</div>
+            </div>
+            <span class="arrow">→</span>
+        </a>
         <div id="emptyHint" class="empty-hint" hidden>没有可展示的游戏，请在家长设置里勾选。</div>
     </main>
 
@@ -748,6 +782,9 @@
                 { id: 'mathChallenge', name: '数学挑战', levels: [
                     ['compareNumber', '比大小'], ['addition', '加法'], ['subtraction', '减法'],
                     ['multiplication', '乘法'], ['division', '除法']
+                ] },
+                { id: 'chineseCulture', name: '中国文化之趣', levels: [
+                    ['jiangnan', '江南可采莲']
                 ] }
             ];
 

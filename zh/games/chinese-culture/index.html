@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>中国文化之趣 - 边玩边学</title>
+    <meta name="theme-color" content="#fdfbf7">
+    <style>
+        :root {
+            --bg-top: #fdfbf7;
+            --bg-bottom: #f5f6f2;
+            --card-bg: #ffffff;
+            --text-main: #2b2622;
+            --text-muted: #85796e;
+            --radius: 20px;
+            --emoji-sat: .85;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 15px 20px;
+            -webkit-font-smoothing: antialiased;
+            background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+        }
+
+        .back-nav { width: 100%; max-width: 480px; margin-bottom: 12px; }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-decoration: none;
+            padding: 6px 12px;
+            border-radius: 12px;
+            background-color: rgba(133, 121, 110, 0.07);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+        .back-link:active { background-color: rgba(133, 121, 110, 0.13); transform: scale(0.97); }
+
+        header { width: 100%; max-width: 480px; margin-bottom: 16px; text-align: center; }
+        h1 {
+            font-size: 32px;
+            font-weight: 750;
+            letter-spacing: -0.01em;
+            display: inline-block;
+            background-image: linear-gradient(90deg, #e0975a 0%, #d6708a 45%, #7c8fc4 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        p.subtitle { font-size: 15.5px; color: var(--text-muted); margin-top: 4px; line-height: 1.5; }
+
+        main { width: 100%; max-width: 480px; display: flex; flex-direction: column; gap: 10px; }
+
+        .game-card {
+            background-color: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 14px;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            box-shadow: 0 6px 20px rgba(120, 108, 90, 0.07);
+            border: 1px solid rgba(120, 108, 90, 0.06);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .game-card:active { transform: scale(0.97); box-shadow: 0 3px 10px rgba(120, 108, 90, 0.05); }
+
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .icon-lotus { background-color: #eaf3ec; }
+        .icon-lotus-art { width: 100%; height: 100%; position: relative; }
+        .icon-lotus-art span {
+            position: absolute;
+            font-size: 32px;
+            line-height: 1;
+            filter: saturate(0.5) brightness(1.15);
+        }
+        .icon-lotus-art .lotus-leaf { left: 10%; bottom: 10%; }
+        .icon-lotus-art .lotus-flower { right: 10%; top: 10%; }
+
+        .card-content { flex: 1; min-width: 0; }
+        .card-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 2px; gap: 8px; }
+        .card-title { font-size: 18px; font-weight: 600; color: #221f1c; }
+        .age-badge {
+            font-size: 12.5px;
+            padding: 3px 9px;
+            border-radius: 8px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .badge-culture { background-color: #dcebe0; color: #4a7d5c; }
+        .card-desc { font-size: 14.5px; color: #8a7f74; line-height: 1.5; }
+        .arrow { color: #d8d0c6; font-size: 18px; margin-left: 2px; font-weight: bold; flex-shrink: 0; }
+
+        footer { margin-top: 12px; font-size: 13.5px; color: #a89e92; font-weight: 500; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="back-nav">
+        <a href="/zh/games/" class="back-link">← 返回游戏大厅</a>
+    </div>
+
+    <header>
+        <h1>中国文化之趣</h1>
+        <p class="subtitle">探寻中国传统文化里的趣味</p>
+    </header>
+
+    <main>
+        <!-- 游戏 1: 江南可采莲 -->
+        <a href="/zh/games/chinese-culture/jiangnan/index.html" class="game-card">
+            <div class="card-icon icon-lotus">
+                <div class="icon-lotus-art">
+                    <span class="lotus-leaf">🍃</span>
+                    <span class="lotus-flower">🪷</span>
+                </div>
+            </div>
+            <div class="card-content">
+                <div class="card-header">
+                    <span class="card-title">江南可采莲</span>
+                    <span class="age-badge badge-culture">4+</span>
+                </div>
+                <div class="card-desc">采莲蓬、看游鱼，认识汉乐府《江南》</div>
+            </div>
+            <span class="arrow">→</span>
+        </a>
+    </main>
+
+    <footer>
+        <p>Growy · 陪伴与新生</p>
+    </footer>
+
+</body>
+</html>
