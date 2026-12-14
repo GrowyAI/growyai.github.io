@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>敕勒歌 · 风吹草低见牛羊</title>
+<meta name="theme-color" content="#8fc5e8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    background: #cfe3f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+    display: flex; justify-content: center; align-items: center;
+    min-height: 100vh; overflow: hidden;
+  }
+  .game-topbar { position: absolute; top: 12px; left: 16px; z-index: 30; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font: 600 14px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #47606b; text-decoration: none;
+    padding: 8px 14px; border-radius: 12px;
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 2px 8px rgba(45, 65, 75, 0.12);
+  }
+  .back-link:active { transform: scale(0.97); }
+
+  .stage-wrap {
+    position: relative;
+    width: min(600px, 100vw, 75vh); aspect-ratio: 3 / 4;
+    border-radius: 20px; overflow: hidden;
+    box-shadow: 0 18px 45px rgba(45, 65, 75, 0.18);
+    background: #bcdcf0; cursor: pointer; touch-action: none;
+  }
+  canvas { display: block; width: 100%; height: 100%; }
+
+  .poem-overlay { position: absolute; top: 58px; left: 24px; pointer-events: none; z-index: 10; }
+  .poem-title {
+    font-size: 16px; color: #47606b; letter-spacing: 3px; margin-bottom: 6px;
+    pointer-events: auto; cursor: pointer;
+    text-shadow: 0 1px 8px rgba(255,255,255,.9);
+  }
+  .poem-text { font-size: 23px; line-height: 1.65; color: #2f4b46; font-weight: bold; letter-spacing: 2px; text-shadow: 0 1px 9px rgba(255,255,255,.95); }
+  .poem-text > div > span { pointer-events: auto; cursor: pointer; }
+  .poem-highlight { display: inline-block; color: #2c6e49; transition: transform .4s ease, color .4s ease; }
+  .poem-highlight.revealed { color: #165c35; transform: scale(1.04); }
+
+  .controls {
+    position: absolute; bottom: 26px; left: 0; right: 0;
+    display: flex; flex-direction: column; align-items: center; gap: 12px;
+    z-index: 10; pointer-events: none;
+  }
+  .wind-meter {
+    width: 210px; height: 8px; background: rgba(255,255,255,.65);
+    border-radius: 99px; overflow: hidden; backdrop-filter: blur(4px);
+    box-shadow: inset 0 1px 3px rgba(0,0,0,.1);
+  }
+  .wind-fill {
+    width: 0%; height: 100%;
+    background: linear-gradient(90deg, #8ecae6, #52b788);
+    border-radius: 99px; transition: width .06s linear;
+  }
+  .hold-btn {
+    pointer-events: auto;
+    background: rgba(255,255,255,.9); backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(92,138,122,.35); color: #2f5749;
+    font-family: inherit; font-size: 18px; font-weight: bold; letter-spacing: 2px;
+    padding: 12px 32px; border-radius: 99px;
+    box-shadow: 0 8px 20px rgba(38,68,58,.18); cursor: pointer;
+    transition: transform .15s ease, background .2s ease, box-shadow .2s ease;
+  }
+  .hold-btn:active, .hold-btn.pressing {
+    transform: scale(.95); background: #eef8f3;
+    border-color: #40916c; box-shadow: 0 4px 12px rgba(38,68,58,.22);
+  }
+  .sub-hint {
+    font-size: 13px; color: rgba(255,255,255,.95);
+    text-shadow: 0 1px 5px rgba(30,55,45,.65); letter-spacing: 1px;
+  }
+
+  @media (max-width: 500px) {
+    .stage-wrap { border-radius: 0; }
+    .game-topbar { top: 8px; left: 8px; }
+    .poem-overlay { top: 56px; left: 18px; }
+    .poem-title { font-size: 14px; letter-spacing: 2px; }
+    .poem-text { font-size: 20px; }
+    .controls { bottom: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="stage-wrap" id="stage">
+  <div class="game-topbar"><a href="../index.html" class="back-link">← 返回</a></div>
+  <canvas id="scene"></canvas>
+
+  <div class="poem-overlay">
+    <div class="poem-title" id="poemTitle">《敕勒歌》· 北朝民歌</div>
+    <div class="poem-text">
+      <div><span id="poemLine1">敕勒川，阴山下。</span></div>
+      <div><span id="poemLine2">天似穹庐，笼盖四野。</span></div>
+      <div><span id="poemLine3">天苍苍，野茫茫，</span></div>
+      <div><span class="poem-highlight" id="poemKey">风吹草低见牛羊。</span></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="wind-meter"><div class="wind-fill" id="windFill"></div></div>
+    <button class="hold-btn" id="blowBtn" type="button">按住呼风</button>
+    <div class="sub-hint">长按按钮或画面任意处，吹低牧草</div>
+  </div>
+</div>
+
+<script>
+var stage = document.getElementById('stage');
+var canvas = document.getElementById('scene');
+var ctx = canvas.getContext('2d');
+var blowBtn = document.getElementById('blowBtn');
+var windFill = document.getElementById('windFill');
+var poemKey = document.getElementById('poemKey');
+
+var W = 480, H = 780, dpr = 1;
+var isPressing = false;
+var windPower = 0;
+var grassRows = [];
+var bgImage = new Image();
+bgImage.onload = function () { drawBackground(); };
+bgImage.src = 'images/background.jpg';
+
+function speak(text) {
+  if (!('speechSynthesis' in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    u.rate = 0.85;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function bindSpeak(el, text) {
+  el.addEventListener('mousedown', function (e) { e.stopPropagation(); });
+  el.addEventListener('touchstart', function (e) { e.stopPropagation(); }, { passive: true });
+  el.addEventListener('click', function (e) { e.stopPropagation(); speak(text); });
+}
+bindSpeak(document.getElementById('poemTitle'), '敕勒歌，北朝民歌');
+bindSpeak(document.getElementById('poemLine1'), '敕勒川，阴山下。');
+bindSpeak(document.getElementById('poemLine2'), '天似穹庐，笼盖四野。');
+bindSpeak(document.getElementById('poemLine3'), '天苍苍，野茫茫，');
+bindSpeak(poemKey, '风吹草低见牛羊。');
+
+var backLink = document.querySelector('.back-link');
+backLink.addEventListener('mousedown', function (e) { e.stopPropagation(); });
+backLink.addEventListener('touchstart', function (e) { e.stopPropagation(); }, { passive: true });
+
+function resize() {
+  var rect = stage.getBoundingClientRect();
+  dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = rect.width;
+  H = rect.height;
+  canvas.width = W * dpr;
+  canvas.height = H * dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  buildGrass();
+}
+
+function buildGrass() {
+  grassRows = [];
+  var specs = [
+    { yRatio: 0.770, count: 100, minR: 0.095, maxR: 0.140, width: 8,  scale: 1.5, hFactor: 0.7, c1: '#8abb5e', c2: '#a7ce7d', bend: 0.86 },
+    { yRatio: 0.810, count: 100, minR: 0.125, maxR: 0.175, width: 10, scale: 1.2, hFactor: 0.8, c1: '#72a854', c2: '#97c256', bend: 0.95 },
+    { yRatio: 0.870, count: 100, minR: 0.150, maxR: 0.205, width: 11, scale: 1.0, hFactor: 0.9, c1: '#5f944d', c2: '#78a74b', bend: 1.00 },
+    { yRatio: 1.010, count: 100, minR: 0.171, maxR: 0.252, width: 16, scale: 1.0, hFactor: 1.0, c1: '#4f8742', c2: '#689c51', bend: 1.00 }
+  ];
+  specs.forEach(function (spec, rIdx) {
+    var blades = [];
+    for (var i = 0; i < spec.count; i++) {
+      var progress = (i + (Math.random() - 0.5) * 0.7) / spec.count;
+      blades.push({
+        x: progress * (W + 40) - 20,
+        y: H * spec.yRatio + (Math.random() - 0.5) * H * 0.035,
+        h: H * (spec.minR + Math.random() * (spec.maxR - spec.minR)) * spec.scale * spec.hFactor,
+        w: spec.width * spec.scale * (0.85 + Math.random() * 0.35),
+        baseTilt: (Math.random() - 0.5) * 16 * Math.PI / 180,
+        restCurve: (Math.random() - 0.5) * 12 * Math.PI / 180,
+        phase: Math.random() * Math.PI * 2 + rIdx * 0.6,
+        freq: 1.4 + Math.random() * 0.7,
+        tint: Math.random() > 0.5 ? spec.c1 : spec.c2,
+        bend: spec.bend
+      });
+    }
+    grassRows.push(blades);
+  });
+}
+
+function startBlow(e) {
+  if (e && e.cancelable) e.preventDefault();
+  isPressing = true;
+  blowBtn.classList.add('pressing');
+}
+function stopBlow() {
+  isPressing = false;
+  blowBtn.classList.remove('pressing');
+}
+stage.addEventListener('mousedown', startBlow);
+window.addEventListener('mouseup', stopBlow);
+window.addEventListener('blur', stopBlow);
+stage.addEventListener('touchstart', startBlow, { passive: false });
+window.addEventListener('touchend', stopBlow);
+window.addEventListener('touchcancel', stopBlow);
+window.addEventListener('keydown', function (e) {
+  if (e.code === 'Space' && !e.repeat) { e.preventDefault(); startBlow(e); }
+});
+window.addEventListener('keyup', function (e) { if (e.code === 'Space') stopBlow(); });
+
+function drawBackground() {
+  if (bgImage.complete && bgImage.naturalWidth > 0) {
+    var ir = bgImage.naturalWidth / bgImage.naturalHeight;
+    var sr = W / H;
+    var dw, dh, ox, oy;
+    if (ir > sr) {
+      dh = H; dw = H * ir; ox = (W - dw) / 2; oy = 0;
+    } else {
+      dw = W; dh = W / ir; ox = 0; oy = (H - dh) / 2;
+    }
+    ctx.drawImage(bgImage, ox, oy, dw, dh);
+  } else {
+    var g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, '#8fc5e8');
+    g.addColorStop(0.6, '#cfe6f2');
+    g.addColorStop(0.61, '#a7ce7d');
+    g.addColorStop(1, '#5f944d');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+  }
+}
+
+function drawGrassRow(blades, t) {
+  ctx.save();
+  ctx.globalAlpha = 1;
+  var segs = 6;
+  blades.forEach(function (b) {
+    var segLen = b.h / segs;
+    var baseAngle = -Math.PI / 2 + b.baseTilt;
+    var idle = Math.sin(t * b.freq + b.phase) * 0.035;
+    var flutter = windPower > 0.05 ? Math.sin(t * 9 + b.phase) * 0.055 * windPower : 0;
+    var windAngle = windPower * b.bend * 1.6;
+    var pts = [];
+    var x = b.x, y = b.y;
+    for (var i = 0; i < segs; i++) {
+      var f = (i + 0.5) / segs;
+      var a = baseAngle + (idle + flutter) * f + b.restCurve * Math.pow(f, 1.1) + windAngle * Math.pow(f, 0.85);
+      pts.push({ x: x, y: y, a: a, f: i / segs });
+      x += Math.cos(a) * segLen;
+      y += Math.sin(a) * segLen;
+    }
+    pts.push({ x: x, y: y, a: baseAngle + idle + flutter + b.restCurve + windAngle, f: 1 });
+
+    var left = [], right = [];
+    pts.forEach(function (p) {
+      var hw = b.w * 0.5 * (1 - p.f * 0.92);
+      var nx = Math.cos(p.a + Math.PI / 2);
+      var ny = Math.sin(p.a + Math.PI / 2);
+      left.push({ x: p.x + nx * hw, y: p.y + ny * hw });
+      right.push({ x: p.x - nx * hw, y: p.y - ny * hw });
+    });
+    ctx.beginPath();
+    ctx.moveTo(left[0].x, left[0].y);
+    for (var j = 1; j < left.length; j++) ctx.lineTo(left[j].x, left[j].y);
+    for (var k = right.length - 1; k >= 0; k--) ctx.lineTo(right[k].x, right[k].y);
+    ctx.closePath();
+    ctx.fillStyle = b.tint;
+    ctx.fill();
+  });
+  ctx.restore();
+}
+
+function render(now) {
+  var t = now * 0.001;
+  if (isPressing) windPower = Math.min(1, windPower + 0.028);
+  else windPower = Math.max(0, windPower - 0.022);
+
+  windFill.style.width = Math.round(windPower * 100) + '%';
+  poemKey.classList.toggle('revealed', windPower > 0.65);
+
+  ctx.clearRect(0, 0, W, H);
+  drawBackground();
+  grassRows.forEach(function (row) { drawGrassRow(row, t); });
+  requestAnimationFrame(render);
+}
+
+window.addEventListener('resize', resize);
+resize();
+requestAnimationFrame(render);
+</script>
+</body>
+</html>
