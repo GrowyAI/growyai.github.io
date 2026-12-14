@@ -13,17 +13,15 @@
     display: flex; justify-content: center; align-items: center;
     min-height: 100vh; overflow: hidden;
   }
-  .game-topbar { position: absolute; top: 12px; left: 16px; z-index: 30; }
+  .game-topbar { position: fixed; top: 12px; left: 16px; z-index: 30; }
   .back-link {
     display: inline-flex; align-items: center; gap: 6px;
-    font: 600 14px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-    color: #47606b; text-decoration: none;
-    padding: 8px 14px; border-radius: 12px;
-    background: rgba(255, 255, 255, 0.82);
-    backdrop-filter: blur(6px);
-    box-shadow: 0 2px 8px rgba(45, 65, 75, 0.12);
+    font-size: 14px; font-weight: 600; color: #85796e;
+    text-decoration: none; padding: 6px 12px; border-radius: 12px;
+    background-color: rgba(133, 121, 110, 0.07);
+    transition: background-color 0.2s ease, transform 0.2s ease;
   }
-  .back-link:active { transform: scale(0.97); }
+  .back-link:active { background-color: rgba(133, 121, 110, 0.13); transform: scale(0.97); }
 
   .stage-wrap {
     position: relative;
@@ -73,10 +71,6 @@
     transform: scale(.95); background: #eef8f3;
     border-color: #40916c; box-shadow: 0 4px 12px rgba(38,68,58,.22);
   }
-  .sub-hint {
-    font-size: 13px; color: rgba(255,255,255,.95);
-    text-shadow: 0 1px 5px rgba(30,55,45,.65); letter-spacing: 1px;
-  }
 
   @media (max-width: 500px) {
     .stage-wrap { border-radius: 0; }
@@ -90,8 +84,9 @@
 </head>
 <body>
 
+<div class="game-topbar"><a href="../index.html" class="back-link">← 返回</a></div>
+
 <div class="stage-wrap" id="stage">
-  <div class="game-topbar"><a href="../index.html" class="back-link">← 返回</a></div>
   <canvas id="scene"></canvas>
 
   <div class="poem-overlay">
@@ -106,8 +101,7 @@
 
   <div class="controls">
     <div class="wind-meter"><div class="wind-fill" id="windFill"></div></div>
-    <button class="hold-btn" id="blowBtn" type="button">按住呼风</button>
-    <div class="sub-hint">长按按钮或画面任意处，吹低牧草</div>
+    <button class="hold-btn" id="blowBtn" type="button">按住吹风</button>
   </div>
 </div>
 
