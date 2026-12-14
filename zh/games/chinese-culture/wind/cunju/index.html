@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>村居 · 忙趁东风放纸鸢</title>
+<meta name="theme-color" content="#b9ddef">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    background: #cfe3f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+    display: flex; justify-content: center; align-items: center;
+    min-height: 100vh; overflow: hidden;
+  }
+  .stage-wrap {
+    position: relative;
+    width: min(600px, 100vw, 100vh); aspect-ratio: 1 / 1;
+    border-radius: 20px; overflow: hidden;
+    box-shadow: 0 18px 45px rgba(45, 65, 75, 0.18);
+    background: #b9ddef; cursor: pointer; touch-action: none;
+  }
+  .scene-video {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%; object-fit: cover;
+    opacity: 0; pointer-events: none; transition: opacity .18s ease;
+  }
+  .scene-video.active { opacity: 1; }
+
+  .game-topbar { position: absolute; top: 12px; left: 16px; z-index: 30; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font: 600 14px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #47606b; text-decoration: none;
+    padding: 8px 14px; border-radius: 12px;
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 2px 8px rgba(45, 65, 75, 0.12);
+  }
+  .back-link:active { transform: scale(0.97); }
+
+  .poem-overlay { position: absolute; top: 58px; left: 24px; pointer-events: none; z-index: 10; }
+  .poem-title {
+    font-size: 20px; font-weight: bold; color: #47606b; letter-spacing: 2px; margin-bottom: 6px;
+    pointer-events: auto; cursor: pointer;
+    text-shadow: 0 1px 8px rgba(255,255,255,.9);
+  }
+  .poem-text { font-size: 20px; line-height: 1.65; color: #2f4b46; letter-spacing: 1.5px; text-shadow: 0 1px 9px rgba(255,255,255,.95); }
+  .poem-text > div > span { pointer-events: auto; cursor: pointer; }
+  .poem-highlight { display: inline-block; color: #2c6e49; font-weight: bold; transition: transform .4s ease, color .4s ease; }
+  .poem-highlight.revealed { color: #165c35; transform: scale(1.03); }
+
+  .controls {
+    position: absolute; bottom: 24px; left: 0; right: 0;
+    display: flex; flex-direction: column; align-items: center; gap: 12px;
+    z-index: 10; pointer-events: none;
+  }
+  .hold-btn {
+    pointer-events: auto;
+    background: rgba(255,255,255,.9); backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(92,138,122,.35); color: #2f5749;
+    font-family: inherit; font-size: 18px; font-weight: bold; letter-spacing: 2px;
+    padding: 12px 32px; border-radius: 99px;
+    box-shadow: 0 8px 20px rgba(38,68,58,.18); cursor: pointer;
+    transition: transform .15s ease, background .2s ease, box-shadow .2s ease;
+  }
+  .hold-btn:active, .hold-btn.pressing {
+    transform: scale(.95); background: #eef8f3;
+    border-color: #40916c; box-shadow: 0 4px 12px rgba(38,68,58,.22);
+  }
+  .sub-hint {
+    font-size: 13px; color: rgba(255,255,255,.96);
+    text-shadow: 0 1px 5px rgba(30,55,45,.65); letter-spacing: 1px;
+  }
+
+  @media (max-width: 500px) {
+    .stage-wrap { border-radius: 0; }
+    .game-topbar { top: 8px; left: 8px; }
+    .poem-overlay { top: 54px; left: 16px; }
+    .poem-title { font-size: 16px; letter-spacing: 1px; }
+    .poem-text { font-size: 16px; letter-spacing: 1px; }
+    .controls { bottom: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="stage-wrap" id="stage">
+  <div class="game-topbar"><a href="../index.html" class="back-link">← 返回</a></div>
+  <video id="vRise" class="scene-video active" src="videos/rise.mp4" poster="videos/poster.jpg" muted playsinline preload="auto"></video>
+  <video id="vFall" class="scene-video" src="videos/fall.mp4" muted playsinline preload="auto"></video>
+  <canvas id="swayCanvas" class="scene-video" width="640" height="640"></canvas>
+
+  <div class="poem-overlay">
+    <div class="poem-title" id="poemTitle">《村居》· 清·高鼎</div>
+    <div class="poem-text">
+      <div><span id="poemLine1">草长莺飞二月天，</span></div>
+      <div><span id="poemLine2">拂堤杨柳醉春烟。</span></div>
+      <div><span id="poemLine3">儿童散学归来早，</span></div>
+      <div><span class="poem-highlight" id="poemKey">忙趁东风放纸鸢。</span></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="hold-btn" id="blowBtn" type="button">按住吹风</button>
+    <div class="sub-hint">按住让风筝飞起，松开看它落下</div>
+  </div>
+</div>
+
+<script>
+var stage = document.getElementById('stage');
+var vRise = document.getElementById('vRise');
+var vFall = document.getElementById('vFall');
+var swayCanvas = document.getElementById('swayCanvas');
+var swayCtx = swayCanvas.getContext('2d');
+var blowBtn = document.getElementById('blowBtn');
+var poemKey = document.getElementById('poemKey');
+
+var holding = false;
+var frozen = false;
+var swayFrames = [];
+var swayOrder = [0, 1, 3, 5, 6, 5, 3, 1];
+var swayIdx = 0;
+var swayTimer = null;
+var SWAY_STEP_MS = 300;
+
+for (var fi = 1; fi <= 7; fi++) {
+  var frame = new Image();
+  frame.src = 'videos/sway/f' + fi + '.jpg';
+  swayFrames.push(frame);
+}
+
+function speak(text) {
+  if (!('speechSynthesis' in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    u.rate = 0.85;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function bindSpeak(el, text) {
+  el.addEventListener('mousedown', function (e) { e.stopPropagation(); });
+  el.addEventListener('touchstart', function (e) { e.stopPropagation(); }, { passive: true });
+  el.addEventListener('click', function (e) { e.stopPropagation(); speak(text); });
+}
+bindSpeak(document.getElementById('poemTitle'), '村居，清代高鼎');
+bindSpeak(document.getElementById('poemLine1'), '草长莺飞二月天，');
+bindSpeak(document.getElementById('poemLine2'), '拂堤杨柳醉春烟。');
+bindSpeak(document.getElementById('poemLine3'), '儿童散学归来早，');
+bindSpeak(poemKey, '忙趁东风放纸鸢。');
+
+var backLink = document.querySelector('.back-link');
+backLink.addEventListener('mousedown', function (e) { e.stopPropagation(); });
+backLink.addEventListener('touchstart', function (e) { e.stopPropagation(); }, { passive: true });
+
+function showLayer(el) {
+  vRise.classList.toggle('active', el === vRise);
+  vFall.classList.toggle('active', el === vFall);
+  swayCanvas.classList.toggle('active', el === swayCanvas);
+}
+function safePlay(v) {
+  var p = v.play();
+  if (p && p.catch) p.catch(function () {});
+}
+function stopSway() {
+  if (swayTimer) { clearInterval(swayTimer); swayTimer = null; }
+}
+function drawSway() {
+  var im = swayFrames[swayOrder[swayIdx]];
+  if (!im || !im.complete || !im.naturalWidth) return;
+  swayCtx.clearRect(0, 0, 640, 640);
+  swayCtx.drawImage(im, 0, 0, 640, 640);
+}
+function startSway() {
+  stopSway();
+  frozen = true;
+  showLayer(swayCanvas);
+  swayIdx = 0;
+  drawSway();
+  swayTimer = setInterval(function () {
+    swayIdx = (swayIdx + 1) % swayOrder.length;
+    drawSway();
+  }, SWAY_STEP_MS);
+}
+function playRise() {
+  stopSway();
+  vFall.pause();
+  frozen = false;
+  poemKey.classList.remove('revealed');
+  try { vRise.currentTime = 0; } catch (e) {}
+  showLayer(vRise);
+  safePlay(vRise);
+}
+function playFall() {
+  stopSway();
+  vRise.pause();
+  try { vFall.currentTime = 0; } catch (e) {}
+  showLayer(vFall);
+  safePlay(vFall);
+}
+vRise.addEventListener('ended', function () {
+  poemKey.classList.add('revealed');
+  if (holding) {
+    vRise.pause();
+    startSway();
+  } else {
+    playFall();
+  }
+});
+
+function startBlow(e) {
+  if (e && e.cancelable) e.preventDefault();
+  holding = true;
+  blowBtn.classList.add('pressing');
+  playRise();
+}
+function stopBlow() {
+  if (!holding) return;
+  holding = false;
+  blowBtn.classList.remove('pressing');
+  if (frozen) playFall();
+}
+stage.addEventListener('pointerdown', startBlow);
+window.addEventListener('pointerup', stopBlow);
+window.addEventListener('pointercancel', stopBlow);
+window.addEventListener('blur', stopBlow);
+window.addEventListener('keydown', function (e) {
+  if (e.code === 'Space' && !e.repeat) { e.preventDefault(); startBlow(e); }
+});
+window.addEventListener('keyup', function (e) { if (e.code === 'Space') stopBlow(); });
+</script>
+</body>
+</html>
