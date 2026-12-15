@@ -37,13 +37,13 @@
   }
   .back-link:active { background-color: rgba(133, 121, 110, 0.13); transform: scale(0.97); }
 
-  .poem-overlay { position: absolute; top: 58px; left: 24px; pointer-events: none; z-index: 10; }
+  .poem-overlay { position: absolute; top: 40px; left: 24px; pointer-events: none; z-index: 10; }
   .poem-title {
     font-size: 20px; font-weight: bold; color: #47606b; letter-spacing: 2px; margin-bottom: 6px;
     pointer-events: auto; cursor: pointer;
     text-shadow: 0 1px 8px rgba(255,255,255,.9);
   }
-  .poem-text { font-size: 20px; line-height: 1.65; color: #2f4b46; letter-spacing: 1.5px; text-shadow: 0 1px 9px rgba(255,255,255,.95); }
+  .poem-text { font-size: 20px; line-height: 1.4; color: #2f4b46; letter-spacing: 1.5px; text-shadow: 0 1px 9px rgba(255,255,255,.95); }
   .poem-text > div > span { pointer-events: auto; cursor: pointer; }
   .poem-highlight { display: inline-block; color: #2c6e49; font-weight: bold; transition: transform .4s ease, color .4s ease; }
   .poem-highlight.revealed { color: #165c35; transform: scale(1.03); }
@@ -70,7 +70,7 @@
   @media (max-width: 500px) {
     .stage-wrap { border-radius: 0; }
     .game-topbar { top: 8px; left: 8px; }
-    .poem-overlay { top: 54px; left: 16px; }
+    .poem-overlay { top: 38px; left: 16px; }
     .poem-title { font-size: 16px; letter-spacing: 1px; }
     .poem-text { font-size: 16px; letter-spacing: 1px; }
     .controls { bottom: 20px; }

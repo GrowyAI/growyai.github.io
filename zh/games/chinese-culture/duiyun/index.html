@@ -45,7 +45,12 @@ h1 { font-size: 26px; font-weight: 750; cursor: pointer; letter-spacing: -0.01em
 .game { display: flex; justify-content: center; align-items: flex-start; }
 .col { flex: 0 0 auto; display: flex; flex-direction: column; gap: 9px; }
 .mid { width: var(--gap-col); }
-.pair-row { display: flex; align-items: center; gap: var(--gap-x); height: var(--token-h); }
+.pair-row { position: relative; display: flex; align-items: center; gap: var(--gap-x); height: var(--token-h); }
+.pair-row::before {
+  content: ''; position: absolute;
+  left: var(--token-w); top: 50%; transform: translateY(-1px);
+  width: var(--gap-x); height: 2px; background: #ded6c9;
+}
 .drop-slot {
   width: var(--token-w); height: var(--token-h); flex: 0 0 auto;
   border: 2px dashed #ded6c9; border-radius: 14px;
@@ -210,6 +215,7 @@ function build() {
     token.className = 'token right';
     token.dataset.id = pair.id;
     token.dataset.word = pair.b[0];
+    token.dataset.pairText = pair.a[0] + '对' + pair.b[0];
     token.appendChild(pictureNode(pair.b[1]));
     token.appendChild(charsNode(pair.b[0]));
     token.addEventListener('pointerdown', onDown);
@@ -273,7 +279,7 @@ function onUp(e) {
         tk.style.cursor = 'default';
         matched++;
         progressEl.textContent = matched + ' / 6';
-        speak(tk.dataset.word);
+        speak(tk.dataset.pairText);
         if (matched === 6) doneEl.hidden = false;
       }, 280);
     })(best, token);
