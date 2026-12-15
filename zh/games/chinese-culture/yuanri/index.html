@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>元日 · 宋·王安石</title>
+<meta name="theme-color" content="#fdfbf7">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #2b2622; min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 60px 16px 20px; -webkit-font-smoothing: antialiased;
+    background: linear-gradient(180deg, #fdfbf7 0%, #f5f6f2 100%);
+  }
+  .game-topbar { position: fixed; top: 12px; left: 16px; z-index: 30; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 14px; font-weight: 600; color: #85796e;
+    text-decoration: none; padding: 6px 12px; border-radius: 12px;
+    background-color: rgba(133, 121, 110, 0.07);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+  }
+  .back-link:active { background-color: rgba(133, 121, 110, 0.13); transform: scale(0.97); }
+
+  .poem-title {
+    font-size: 21px; font-weight: bold; color: #3c5a4e; letter-spacing: 1px;
+    margin-bottom: 2px; text-align: center;
+  }
+  .poem-author { font-size: 17px; color: #9a9186; letter-spacing: 1px; margin-bottom: 16px; text-align: center; }
+
+  .grid {
+    width: 100%; max-width: 560px;
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+  }
+  .tile {
+    background: #fff; border-radius: 18px; padding: 8px;
+    box-shadow: 0 6px 20px rgba(120, 108, 90, 0.08);
+    border: 1px solid rgba(120, 108, 90, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .tile.playing { box-shadow: 0 8px 24px rgba(74, 125, 92, 0.22); }
+  .frame {
+    position: relative; width: 100%; aspect-ratio: 1 / 1;
+    border-radius: 12px; overflow: hidden; background: #eef3ef;
+    cursor: pointer;
+  }
+  .frame img, .frame video {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; display: block;
+  }
+  .frame video { opacity: 0; transition: opacity 0.18s ease; }
+  .frame video.active { opacity: 1; }
+  .firework-link {
+    display: inline-flex; align-items: center; gap: 6px; margin-top: 18px;
+    padding: 10px 22px; border-radius: 999px; text-decoration: none;
+    font-size: 15px; font-weight: 600; color: #2f6e4f;
+    background: rgba(255,255,255,.85); border: 1px solid rgba(74,125,92,.2);
+    box-shadow: 0 4px 14px rgba(74,125,92,.1);
+    transition: transform .2s ease, background .2s ease;
+  }
+  .firework-link:active { transform: scale(.97); background: #e8f5ec; }
+  .verse {
+    display: block; width: 100%; margin-top: 8px; padding: 4px 2px 2px;
+    border: none; background: none; cursor: pointer;
+    font-family: inherit; font-size: 21px; font-weight: 500;
+    color: #2f4b46; letter-spacing: 1px; text-align: center;
+    transition: color 0.2s ease;
+  }
+  .verse:active { color: #2c6e49; }
+  .tile.playing .verse { color: #2c6e49; font-weight: bold; }
+
+  @media (max-width: 500px) {
+    body { padding: 56px 10px 16px; }
+    .game-topbar { top: 8px; left: 8px; }
+    .poem-title { font-size: 19px; }
+    .grid { gap: 10px; }
+    .tile { padding: 6px; border-radius: 14px; }
+    .frame { border-radius: 10px; }
+    .verse { font-size: 19px; letter-spacing: 0; margin-top: 6px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="game-topbar"><a href="../index.html" class="back-link">← 返回</a></div>
+
+<div class="poem-title">元日</div>
+<div class="poem-author">宋 · 王安石</div>
+
+<main class="grid" id="grid">
+  <div class="tile" data-key="baozhu" data-verse="爆竹声中一岁除" data-speak="爆竹声中一岁除">
+    <div class="frame">
+      <img src="videos/baozhu.jpg" alt="爆竹声中送走旧岁">
+      <video src="videos/baozhu.mp4" poster="videos/baozhu.jpg" playsinline preload="auto"></video>
+    </div>
+    <button class="verse" type="button">爆竹声中一岁除</button>
+  </div>
+
+  <div class="tile" data-key="tusu" data-verse="春风送暖入屠苏" data-speak="春风送暖入屠苏">
+    <div class="frame">
+      <img src="videos/tusu.jpg" alt="春风送暖，亲人共饮屠苏酒">
+      <video src="videos/tusu.mp4" poster="videos/tusu.jpg" playsinline preload="auto"></video>
+    </div>
+    <button class="verse" type="button">春风送暖入屠苏</button>
+  </div>
+
+  <div class="tile" data-key="rimu" data-verse="千门万户曈曈日" data-speak="千门万户曈曈日">
+    <div class="frame">
+      <img src="videos/rimu.jpg" alt="朝阳照亮千家万户">
+      <video src="videos/rimu.mp4" poster="videos/rimu.jpg" playsinline preload="auto"></video>
+    </div>
+    <button class="verse" type="button">千门万户曈曈日</button>
+  </div>
+
+  <div class="tile" data-key="taofu" data-verse="总把新桃换旧符" data-speak="总把新桃换旧符">
+    <div class="frame">
+      <img src="videos/taofu.jpg" alt="把新桃符换下旧桃符">
+      <video src="videos/taofu.mp4" poster="videos/taofu.jpg" playsinline preload="auto"></video>
+    </div>
+    <button class="verse" type="button">总把新桃换旧符</button>
+  </div>
+</main>
+
+<a class="firework-link" href="firecracker/index.html">去放鞭炮</a>
+
+<script>
+  var tiles = Array.prototype.slice.call(document.querySelectorAll('.tile'));
+
+  function stopSpeech() {
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+  }
+
+  function stopAll(except) {
+    stopSpeech();
+    tiles.forEach(function (tile) {
+      var video = tile.querySelector('video');
+      if (tile === except) return;
+      video.pause();
+      try { video.currentTime = 0; } catch (e) {}
+      video.classList.remove('active');
+      tile.classList.remove('playing');
+    });
+  }
+
+  function playTile(tile) {
+    var video = tile.querySelector('video');
+    stopAll(tile);
+    if (!video.paused && !video.ended) {
+      video.pause();
+      try { video.currentTime = 0; } catch (e) {}
+      video.classList.remove('active');
+      tile.classList.remove('playing');
+      stopSpeech();
+      return;
+    }
+    try { video.currentTime = 0; } catch (e) {}
+    video.classList.add('active');
+    tile.classList.add('playing');
+    var p = video.play();
+    if (p && p.catch) {
+      p.catch(function () {
+        video.classList.remove('active');
+        tile.classList.remove('playing');
+        stopSpeech();
+      });
+    }
+    // 全部用浏览器语音朗读诗句
+    if (tile.dataset.speak && window.speechSynthesis && window.SpeechSynthesisUtterance) {
+      var utter = new SpeechSynthesisUtterance(tile.dataset.speak);
+      utter.lang = 'zh-CN';
+      utter.rate = 0.9;
+      window.speechSynthesis.speak(utter);
+    }
+  }
+
+  tiles.forEach(function (tile) {
+    var frame = tile.querySelector('.frame');
+    var verse = tile.querySelector('.verse');
+    frame.addEventListener('click', function () { playTile(tile); });
+    verse.addEventListener('click', function () { playTile(tile); });
+    tile.querySelector('video').addEventListener('ended', function () {
+      var video = this;
+      video.pause();
+      try { video.currentTime = 0; } catch (e) {}
+      video.classList.remove('active');
+      tile.classList.remove('playing');
+      stopSpeech();
+    });
+  });
+</script>
+
+</body>
+</html>

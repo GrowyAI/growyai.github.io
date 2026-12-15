@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>去放鞭炮 · 元日</title>
+<meta name="theme-color" content="#eef4f2">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; }
+  body {
+    background: #eef4f2;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 12px; padding: 48px 12px 12px;
+  }
+  .stage-wrap {
+    position: relative;
+    width: min(100vw - 24px, calc((100vh - 112px) * 1024 / 1365), 680px);
+    aspect-ratio: 1024 / 1365;
+    border-radius: 16px; overflow: hidden;
+    box-shadow: 0 14px 36px rgba(40, 60, 55, 0.16);
+    background: #e9f1ee; cursor: pointer; touch-action: manipulation;
+  }
+  canvas { display: block; width: 100%; height: 100%; }
+  .game-topbar { position: fixed; top: 12px; left: 16px; z-index: 30; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 14px; font-weight: 600; color: #85796e;
+    text-decoration: none; padding: 6px 12px; border-radius: 12px;
+    background-color: rgba(133,121,110,.07);
+  }
+  .back-link:active { background-color: rgba(133,121,110,.13); transform: scale(.97); }
+  .controls { display: flex; gap: 12px; align-items: center; }
+  .btn {
+    font-family: inherit; font-size: 14px; font-weight: 600; color: #5a6f63;
+    background: rgba(255,255,255,.72); border: 1px solid rgba(90,111,99,.18);
+    padding: 8px 18px; border-radius: 999px; cursor: pointer;
+  }
+  .btn:active { transform: scale(.97); background: #fff; }
+  .status { font-size: 13px; color: #8a9a90; }
+</style>
+</head>
+<body>
+
+<div class="game-topbar"><a href="../index.html" class="back-link">← 返回元日</a></div>
+
+<div class="stage-wrap" id="stage"><canvas id="scene"></canvas></div>
+<div class="controls">
+  <button class="btn" id="replayBtn" type="button">重放</button>
+  <span class="status" id="status">点击画面点燃</span>
+</div>
+
+<script>
+  var W = 1024, H = 1365;
+  var canvas = document.getElementById('scene');
+  var ctx = canvas.getContext('2d');
+  var stage = document.getElementById('stage');
+  var statusEl = document.getElementById('status');
+
+  var bg = new Image();
+  bg.src = 'background.jpg';
+
+  function resize() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+
+  // ---- 鞭炮串参数（背景图坐标系 1024×1365）----
+  var HOOK = { x: 451, y: 186 };        // 横竹竿上的挂点
+  var STR_TOP = 392;                    // 第一排绳子结点 y
+  var ROWS = 12;                        // 12 排，每排 2 个
+  var ROW_GAP = 50;                     // 排间距（缩小，鞭炮自然叠拢）
+  var CX = 451;                         // 鞭炮串中心 x
+  var CRACKER_W = 86;                   // 单个鞭炮长
+  var CRACKER_H = 25;                   // 单个鞭炮粗
+  var TIE_DX = 12;                      // 鞭炮内端相对引信的横向偏移
+  var TIE_DY = 5;                       // 鞭炮内端相对引信的纵向偏移
+  var ANG_MIN = Math.PI * 50 / 180;     // 水平偏下 50°
+  var ANG_MAX = Math.PI * 70 / 180;     // 水平偏下 70°
+  var GROUND_Y = 1208;                  // 院子里地面高度
+  var DEBRIS_CX = 430;                  // 落地碎屑椭圆中心 x（避开右侧小人）
+  var DEBRIS_CY = 1208;                 // 落地碎屑椭圆中心 y
+  var DEBRIS_RX = 215;                  // 碎屑椭圆横半径
+  var DEBRIS_RY = 78;                   // 碎屑椭圆纵半径
+  var STEP = 220;                       // 每个鞭炮之间的引爆间隔 ms
+  var FLASH_MS = 260;
+  var SMOKE_MS = 1900;
+  var GRAVITY = 780;
+
+  function rand(a, b) { return a + Math.random() * (b - a); }
+
+  // 每支鞭炮独立建模：内端靠近竖直引信，外端向下张开
+  var crackers = [];
+  (function buildCrackers() {
+    var id = 0;
+    for (var r = 0; r < ROWS; r++) {
+      var tieY = STR_TOP + r * ROW_GAP;
+      for (var s = 0; s < 2; s++) {
+        var side = s === 0 ? -1 : 1;
+        var ang = rand(ANG_MIN, ANG_MAX);     // 45°–60° 随机
+        var tipX = CX + side * TIE_DX;
+        var tipY = tieY + TIE_DY;
+        crackers.push({
+          id: id++, row: r, side: side, ang: ang,
+          rot: side * ang, tieY: tieY, tipX: tipX, tipY: tipY,
+          x: tipX + side * (CRACKER_W / 2) * Math.cos(ang),
+          y: tipY + (CRACKER_W / 2) * Math.sin(ang)
+        });
+      }
+    }
+  })();
+
+  // 从下往上；同一排先左后右，逐个炸开
+  var order = [];
+  for (var r = ROWS - 1; r >= 0; r--) {
+    order.push(crackers[r * 2]);
+    order.push(crackers[r * 2 + 1]);
+  }
+
+  var state = 'idle';       // idle | playing | done
+  var startTime = 0;
+  var fired = {};           // cracker.id -> true
+  var fragments = [];
+  var smokes = [];
+  var flashes = [];
+
+  function ignite() {
+    state = 'playing';
+    startTime = performance.now();
+    fired = {};
+    fragments = []; smokes = []; flashes = [];
+    statusEl.textContent = '爆炸中…';
+  }
+
+  function roundRect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function drawRope() {
+    ctx.save();
+    // 从竹竿垂下的绳子
+    ctx.strokeStyle = '#7b5b42';
+    ctx.lineWidth = 3;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(HOOK.x, HOOK.y + 6);
+    ctx.bezierCurveTo(HOOK.x + 6, 260, HOOK.x - 5, 320, CX, STR_TOP - 4);
+    ctx.stroke();
+
+    // 竖直引信：只画到仍有未炸鞭炮的最低一排
+    var lowestRow = -1;
+    for (var i = 0; i < crackers.length; i++) {
+      if (!fired[crackers[i].id] && crackers[i].row > lowestRow) lowestRow = crackers[i].row;
+    }
+    var fuseEnd = lowestRow < 0 ? STR_TOP : STR_TOP + lowestRow * ROW_GAP + TIE_DY;
+    ctx.strokeStyle = '#6d4d36';
+    ctx.lineWidth = 2.4;
+    ctx.beginPath();
+    ctx.moveTo(CX, STR_TOP - 8);
+    ctx.lineTo(CX, Math.max(STR_TOP, fuseEnd));
+    ctx.stroke();
+
+    // 引信与每支鞭炮之间的短连接线
+    ctx.lineWidth = 2;
+    for (var j = 0; j < crackers.length; j++) {
+      var c = crackers[j];
+      if (fired[c.id]) continue;
+      ctx.beginPath();
+      ctx.moveTo(CX, c.tieY);
+      ctx.lineTo(c.tipX, c.tipY);
+      ctx.stroke();
+    }
+
+    // 挂点小结
+    ctx.fillStyle = '#6d4d36';
+    ctx.beginPath();
+    ctx.arc(HOOK.x, HOOK.y + 4, 5, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function drawCracker(c, alpha) {
+    ctx.save();
+    ctx.translate(c.x, c.y);
+    ctx.rotate(c.rot);
+    ctx.globalAlpha = alpha;
+    // 阴影
+    ctx.fillStyle = 'rgba(70,40,30,.18)';
+    roundRect(-CRACKER_W / 2 + 3, -CRACKER_H / 2 + 4, CRACKER_W, CRACKER_H, 9);
+    ctx.fill();
+    // 炮身
+    var grad = ctx.createLinearGradient(0, -CRACKER_H / 2, 0, CRACKER_H / 2);
+    grad.addColorStop(0, '#e2664c');
+    grad.addColorStop(0.45, '#cf4a35');
+    grad.addColorStop(1, '#b83c2b');
+    ctx.fillStyle = grad;
+    roundRect(-CRACKER_W / 2, -CRACKER_H / 2, CRACKER_W, CRACKER_H, 8);
+    ctx.fill();
+    // 高光
+    ctx.fillStyle = 'rgba(255,220,190,.30)';
+    roundRect(-CRACKER_W / 2 + 4, -CRACKER_H / 2 + 3, CRACKER_W - 8, 5, 3);
+    ctx.fill();
+    // 两端金边
+    ctx.fillStyle = '#f0c269';
+    ctx.fillRect(-CRACKER_W / 2 + 10, -CRACKER_H / 2 + 1, 4, CRACKER_H - 2);
+    ctx.fillRect(CRACKER_W / 2 - 14, -CRACKER_H / 2 + 1, 4, CRACKER_H - 2);
+    ctx.restore();
+  }
+
+  function spawnExplosion(c) {
+    var now = performance.now();
+    flashes.push({ x: c.x, y: c.y, born: now });
+    // 红碎片：先采样椭圆落点（中心密、四周疏），再反算初速度，落地停住不消失
+    for (var i = 0; i < 22; i++) {
+      var ang = rand(0, Math.PI * 2);
+      var rr = Math.pow(Math.random(), 1.35);       // 指数>1 → 向中心聚集
+      var tx = DEBRIS_CX + Math.cos(ang) * rr * DEBRIS_RX;
+      var ty = DEBRIS_CY + Math.sin(ang) * rr * DEBRIS_RY;
+      var x0 = c.x + rand(-8, 8), y0 = c.y + rand(-6, 6);
+      var vy0 = rand(-340, -140);                    // 先向上抛
+      // 由 y0 + vy0*T + 0.5*g*T² = ty 求飞行时间 T
+      var T = (-vy0 + Math.sqrt(vy0 * vy0 + 2 * GRAVITY * (ty - y0))) / GRAVITY;
+      fragments.push({
+        x: x0, y: y0,
+        vx: (tx - x0) / T, vy: vy0,
+        rot: rand(0, Math.PI * 2), vr: rand(-10, 10),
+        w: rand(6, 14), h: rand(4, 8),
+        color: ['#c8412e','#d85336','#a93526','#e06a45'][i % 4],
+        ground: ty,
+        landed: false
+      });
+    }
+    // 浅色烟雾：从炸点升起
+    for (var j = 0; j < 7; j++) {
+      smokes.push({
+        x: c.x + rand(-24, 24), y: c.y + rand(-10, 14),
+        r0: rand(20, 36), grow: rand(0.028, 0.055),
+        vx: rand(-16, 16), vy: rand(-78, -42),
+        alpha: rand(0.26, 0.44),
+        born: now + j * 70, life: SMOKE_MS + rand(-250, 350)
+      });
+    }
+  }
+
+  function updateFragment(p, dt) {
+    if (p.landed) return;
+    p.vy += GRAVITY * dt;
+    p.x += p.vx * dt;
+    p.y += p.vy * dt;
+    p.rot += p.vr * dt;
+    if (p.y >= p.ground) {
+      p.y = p.ground;
+      p.vx = 0; p.vy = 0; p.vr = 0;
+      p.landed = true;
+    }
+  }
+
+  function drawFlash(f, now) {
+    var a = (now - f.born) / FLASH_MS;
+    if (a < 0 || a > 1) return;
+    ctx.save();
+    ctx.globalAlpha = (1 - a) * 0.9;
+    var g = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, 70 * (0.6 + a * 0.8));
+    g.addColorStop(0, 'rgba(255,248,205,.95)');
+    g.addColorStop(0.35, 'rgba(255,208,110,.55)');
+    g.addColorStop(1, 'rgba(255,190,90,0)');
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(f.x, f.y, 70 * (0.6 + a * 0.8), 0, Math.PI * 2);
+    ctx.fill();
+    // 放射线
+    ctx.strokeStyle = 'rgba(255,225,150,.85)';
+    ctx.lineWidth = 3;
+    for (var k = 0; k < 10; k++) {
+      var ang = k * Math.PI / 5 + 0.15;
+      var r1 = 16 + a * 20, r2 = r1 + 26 + a * 30;
+      ctx.beginPath();
+      ctx.moveTo(f.x + Math.cos(ang) * r1, f.y + Math.sin(ang) * r1);
+      ctx.lineTo(f.x + Math.cos(ang) * r2, f.y + Math.sin(ang) * r2);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawFragment(p) {
+    ctx.save();
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.rot);
+    ctx.fillStyle = p.color;
+    ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+    ctx.restore();
+  }
+
+  function drawSmoke(s, now) {
+    var age = now - s.born;
+    if (age < 0 || age > s.life) return;
+    var t = age / 1000;
+    var x = s.x + s.vx * t;
+    var y = s.y + s.vy * t;
+    var r = s.r0 + s.grow * age;
+    var fadeIn = Math.min(1, age / 260);
+    var alpha = s.alpha * fadeIn * (1 - age / s.life);
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    var g = ctx.createRadialGradient(x, y, r * 0.15, x, y, r);
+    g.addColorStop(0, 'rgba(255,255,255,.95)');
+    g.addColorStop(0.6, 'rgba(246,248,246,.55)');
+    g.addColorStop(1, 'rgba(240,244,241,0)');
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  var lastNow = performance.now();
+  function render(now) {
+    var dt = Math.min(now - lastNow, 60) / 1000;
+    lastNow = now;
+
+    ctx.clearRect(0, 0, W, H);
+    if (bg.complete && bg.naturalWidth) ctx.drawImage(bg, 0, 0, W, H);
+
+    drawRope();
+
+    var elapsed = state === 'idle' ? 0 : now - startTime;
+
+    if (state === 'playing' || state === 'done') {
+      // 按 order 逐个引爆（同一排左右先后）
+      for (var oi = 0; oi < order.length; oi++) {
+        var c = order[oi];
+        if (!fired[c.id] && elapsed >= oi * STEP) {
+          fired[c.id] = true;
+          spawnExplosion(c);
+        }
+      }
+    }
+
+    // 未炸的鞭炮
+    for (var ci = 0; ci < crackers.length; ci++) {
+      var cc = crackers[ci];
+      if (!fired[cc.id]) drawCracker(cc, 1);
+    }
+
+    flashes = flashes.filter(function (f) { return now - f.born <= FLASH_MS; });
+    smokes = smokes.filter(function (s) { return now - s.born <= s.life; });
+    fragments.forEach(function (p) { updateFragment(p, dt); });
+
+    // 先画碎片（在烟下方），再画闪光，最后画烟
+    fragments.forEach(function (p) { drawFragment(p); });
+    flashes.forEach(function (f) { drawFlash(f, now); });
+    smokes.forEach(function (s) { drawSmoke(s, now); });
+
+    if (state === 'playing') {
+      var total = (order.length - 1) * STEP + SMOKE_MS + 400;
+      if (elapsed > total) {
+        state = 'done';
+        statusEl.textContent = '点燃完成 · 点击重放';
+      }
+    }
+
+    requestAnimationFrame(render);
+  }
+  requestAnimationFrame(render);
+
+  function replay() { ignite(); }
+  stage.addEventListener('click', replay);
+  document.getElementById('replayBtn').addEventListener('click', replay);
+  window.addEventListener('resize', resize);
+</script>
+</body>
+</html>
