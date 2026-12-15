@@ -87,6 +87,7 @@
   var DEBRIS_RX = 215;                  // 碎屑椭圆横半径
   var DEBRIS_RY = 78;                   // 碎屑椭圆纵半径
   var STEP = 220;                       // 每个鞭炮之间的引爆间隔 ms
+  var JITTER = 40;                      // 每支引爆时刻前后随机抖动 ±ms
   var FLASH_MS = 260;
   var SMOKE_MS = 1900;
   var GRAVITY = 780;
@@ -127,12 +128,34 @@
   var fragments = [];
   var smokes = [];
   var flashes = [];
+  var crackSound = new Audio('crack.mp3');
+  crackSound.preload = 'auto';
+  var crackPool = [];
+  for (var ai = 0; ai < 6; ai++) {
+    var a = crackSound.cloneNode(true);
+    a.preload = 'auto';
+    crackPool.push(a);
+  }
+  var crackIndex = 0;
+
+  function playCrack() {
+    var a = crackPool[crackIndex++ % crackPool.length];
+    try { a.pause(); a.currentTime = 0; } catch (e) {}
+    a.volume = rand(0.5, 1);
+    a.playbackRate = rand(0.8, 1.2);
+    var p = a.play();
+    if (p && p.catch) p.catch(function () {});
+  }
 
   function ignite() {
     state = 'playing';
     startTime = performance.now();
     fired = {};
     fragments = []; smokes = []; flashes = [];
+    // 每次重放重新抽取各支的引爆抖动
+    for (var oi = 0; oi < order.length; oi++) {
+      order[oi].at = oi * STEP + rand(-JITTER, JITTER);
+    }
     statusEl.textContent = '爆炸中…';
   }
 
@@ -339,9 +362,10 @@
       // 按 order 逐个引爆（同一排左右先后）
       for (var oi = 0; oi < order.length; oi++) {
         var c = order[oi];
-        if (!fired[c.id] && elapsed >= oi * STEP) {
+        if (!fired[c.id] && elapsed >= c.at) {
           fired[c.id] = true;
           spawnExplosion(c);
+          playCrack();
         }
       }
     }
@@ -362,7 +386,7 @@
     smokes.forEach(function (s) { drawSmoke(s, now); });
 
     if (state === 'playing') {
-      var total = (order.length - 1) * STEP + SMOKE_MS + 400;
+      var total = (order.length - 1) * STEP + JITTER + SMOKE_MS + 400;
       if (elapsed > total) {
         state = 'done';
         statusEl.textContent = '点燃完成 · 点击重放';
