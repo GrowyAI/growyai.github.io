@@ -105,6 +105,7 @@
   </div>
 </div>
 
+<script src="../../poetry-audio.js"></script>
 <script>
 var stage = document.getElementById('stage');
 var canvas = document.getElementById('scene');
@@ -121,26 +122,17 @@ var bgImage = new Image();
 bgImage.onload = function () { drawBackground(); };
 bgImage.src = 'images/background.jpg';
 
-function speak(text) {
-  if (!('speechSynthesis' in window)) return;
-  try {
-    window.speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(text);
-    u.lang = 'zh-CN';
-    u.rate = 0.85;
-    window.speechSynthesis.speak(u);
-  } catch (e) {}
-}
-function bindSpeak(el, text) {
+var poemAudio = new PoemAudioPlayer('chilege', 'audio/');
+function bindPoem(el, fn) {
   el.addEventListener('mousedown', function (e) { e.stopPropagation(); });
   el.addEventListener('touchstart', function (e) { e.stopPropagation(); }, { passive: true });
-  el.addEventListener('click', function (e) { e.stopPropagation(); speak(text); });
+  el.addEventListener('click', function (e) { e.stopPropagation(); fn(); });
 }
-bindSpeak(document.getElementById('poemTitle'), '敕勒歌，北朝民歌');
-bindSpeak(document.getElementById('poemLine1'), '敕勒川，阴山下。');
-bindSpeak(document.getElementById('poemLine2'), '天似穹庐，笼盖四野。');
-bindSpeak(document.getElementById('poemLine3'), '天苍苍，野茫茫，');
-bindSpeak(poemKey, '风吹草低见牛羊。');
+bindPoem(document.getElementById('poemTitle'), function () { poemAudio.playIntro(); });
+bindPoem(document.getElementById('poemLine1'), function () { poemAudio.playLine(0, 0, 7); });
+bindPoem(document.getElementById('poemLine2'), function () { poemAudio.playLine(1, 0, 9); });
+bindPoem(document.getElementById('poemLine3'), function () { poemAudio.playLine(2, 0, 7); });
+bindPoem(poemKey, function () { poemAudio.playLine(2, 8, 15); });
 
 var backLink = document.querySelector('.back-link');
 backLink.addEventListener('mousedown', function (e) { e.stopPropagation(); });

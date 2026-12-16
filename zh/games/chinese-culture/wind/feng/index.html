@@ -44,6 +44,7 @@
   .frame {
     position: relative; width: 100%; aspect-ratio: 1 / 1;
     border-radius: 12px; overflow: hidden; background: #eef3ef;
+    cursor: pointer;
   }
   .frame img, .frame video {
     position: absolute; inset: 0; width: 100%; height: 100%;
@@ -51,16 +52,6 @@
   }
   .frame video { opacity: 0; transition: opacity 0.18s ease; }
   .frame video.active { opacity: 1; }
-  .wind-badge {
-    position: absolute; top: 8px; left: 8px; z-index: 5;
-    width: 41px; height: 41px; border-radius: 50%;
-    border: none; cursor: pointer;
-    background: rgba(255, 255, 255, 0.9); color: #2f6e4f;
-    font-family: inherit; font-size: 21px; font-weight: bold; line-height: 1;
-    box-shadow: 0 2px 8px rgba(30, 60, 45, 0.18);
-    transition: transform 0.15s ease, background 0.2s ease;
-  }
-  .wind-badge:active { transform: scale(0.9); background: #e8f5ec; }
   .verse {
     display: block; width: 100%; margin-top: 8px; padding: 4px 2px 2px;
     border: none; background: none; cursor: pointer;
@@ -78,7 +69,6 @@
     .grid { gap: 10px; }
     .tile { padding: 6px; border-radius: 14px; }
     .frame { border-radius: 10px; }
-    .wind-badge { top: 6px; left: 6px; width: 36px; height: 36px; font-size: 19px; }
     .verse { font-size: 19px; letter-spacing: 0; margin-top: 6px; }
   }
 </style>
@@ -91,47 +81,46 @@
 <div class="poem-author">唐 · 李峤</div>
 
 <main class="grid" id="grid">
-  <div class="tile" data-key="ye">
+  <div class="tile" data-key="ye" data-speak="解落三秋叶" data-line="0" data-from="0" data-to="5">
     <div class="frame">
       <img src="videos/ye.jpg" alt="秋风吹落树叶">
       <video src="videos/ye.mp4" poster="videos/ye.jpg" playsinline preload="auto"></video>
-      <button class="wind-badge" type="button" aria-label="播放解落三秋叶的视频">风</button>
     </div>
     <button class="verse" type="button">解落三秋叶</button>
   </div>
 
-  <div class="tile" data-key="hua">
+  <div class="tile" data-key="hua" data-speak="能开二月花" data-line="0" data-from="6" data-to="11">
     <div class="frame">
       <img src="videos/hua.jpg" alt="二月春风吹开梅花">
       <video src="videos/hua.mp4" poster="videos/hua.jpg" playsinline preload="auto"></video>
-      <button class="wind-badge" type="button" aria-label="播放能开二月花的视频">风</button>
     </div>
     <button class="verse" type="button">能开二月花</button>
   </div>
 
-  <div class="tile" data-key="lang">
+  <div class="tile" data-key="lang" data-speak="过江千尺浪" data-line="1" data-from="0" data-to="5">
     <div class="frame">
       <img src="videos/lang.jpg" alt="江上掀起千尺浪">
       <video src="videos/lang.mp4" poster="videos/lang.jpg" playsinline preload="auto"></video>
-      <button class="wind-badge" type="button" aria-label="播放过江千尺浪的视频">风</button>
     </div>
     <button class="verse" type="button">过江千尺浪</button>
   </div>
 
-  <div class="tile" data-key="zhu">
+  <div class="tile" data-key="zhu" data-speak="入竹万竿斜" data-line="1" data-from="6" data-to="11">
     <div class="frame">
       <img src="videos/zhu.jpg" alt="风吹竹林万竿倾斜">
       <video src="videos/zhu.mp4" poster="videos/zhu.jpg" playsinline preload="auto"></video>
-      <button class="wind-badge" type="button" aria-label="播放入竹万竿斜的视频">风</button>
     </div>
     <button class="verse" type="button">入竹万竿斜</button>
   </div>
 </main>
 
+<script src="../../poetry-audio.js"></script>
 <script>
   var tiles = Array.prototype.slice.call(document.querySelectorAll('.tile'));
+  var poemAudio = new PoemAudioPlayer('feng', 'audio/');
 
   function stopAll(except) {
+    poemAudio.stop();
     tiles.forEach(function (tile) {
       var video = tile.querySelector('video');
       if (tile === except) return;
@@ -150,6 +139,7 @@
       try { video.currentTime = 0; } catch (e) {}
       video.classList.remove('active');
       tile.classList.remove('playing');
+      poemAudio.stop();
       return;
     }
     try { video.currentTime = 0; } catch (e) {}
@@ -160,20 +150,22 @@
       p.catch(function () {
         video.classList.remove('active');
         tile.classList.remove('playing');
+        poemAudio.stop();
       });
     }
+    poemAudio.playLine(+tile.dataset.line, +tile.dataset.from, +tile.dataset.to);
   }
 
   tiles.forEach(function (tile) {
-    var badge = tile.querySelector('.wind-badge');
-    var verse = tile.querySelector('.verse');
-    badge.addEventListener('click', function () { playTile(tile); });
-    verse.addEventListener('click', function () { playTile(tile); });
+    tile.querySelector('.frame').addEventListener('click', function () { playTile(tile); });
+    tile.querySelector('.verse').addEventListener('click', function () { playTile(tile); });
     tile.querySelector('video').addEventListener('ended', function () {
       var video = this;
+      video.pause();
       try { video.currentTime = 0; } catch (e) {}
       video.classList.remove('active');
       tile.classList.remove('playing');
+      poemAudio.stop();
     });
   });
 </script>

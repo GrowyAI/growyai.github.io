@@ -38,7 +38,6 @@
     padding: 8px 18px; border-radius: 999px; cursor: pointer;
   }
   .btn:active { transform: scale(.97); background: #fff; }
-  .status { font-size: 13px; color: #8a9a90; }
 </style>
 </head>
 <body>
@@ -47,8 +46,7 @@
 
 <div class="stage-wrap" id="stage"><canvas id="scene"></canvas></div>
 <div class="controls">
-  <button class="btn" id="replayBtn" type="button">重放</button>
-  <span class="status" id="status">点击画面点燃</span>
+  <button class="btn" id="replayBtn" type="button">放鞭炮</button>
 </div>
 
 <script>
@@ -56,7 +54,7 @@
   var canvas = document.getElementById('scene');
   var ctx = canvas.getContext('2d');
   var stage = document.getElementById('stage');
-  var statusEl = document.getElementById('status');
+  var replayBtn = document.getElementById('replayBtn');
 
   var bg = new Image();
   bg.src = 'background.jpg';
@@ -138,16 +136,39 @@
   }
   var crackIndex = 0;
 
+  // 音量 1–1.5 需通过 Web Audio 增益（HTMLMediaElement.volume 上限为 1）
+  var audioCtx = null;
+  var crackGains = [];
+  function initCrackAudio() {
+    if (audioCtx) return;
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    audioCtx = new AC();
+    crackPool.forEach(function (a) {
+      var src = audioCtx.createMediaElementSource(a);
+      var gain = audioCtx.createGain();
+      src.connect(gain);
+      gain.connect(audioCtx.destination);
+      crackGains.push(gain);
+      a.volume = 1;
+    });
+  }
+
   function playCrack() {
-    var a = crackPool[crackIndex++ % crackPool.length];
+    var idx = crackIndex++ % crackPool.length;
+    var a = crackPool[idx];
     try { a.pause(); a.currentTime = 0; } catch (e) {}
-    a.volume = rand(0.5, 1);
+    var vol = rand(1, 1.5);
+    if (crackGains.length) crackGains[idx].gain.value = vol;
+    else a.volume = 1;
     a.playbackRate = rand(0.8, 1.2);
     var p = a.play();
     if (p && p.catch) p.catch(function () {});
   }
 
   function ignite() {
+    initCrackAudio();
+    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
     state = 'playing';
     startTime = performance.now();
     fired = {};
@@ -156,7 +177,20 @@
     for (var oi = 0; oi < order.length; oi++) {
       order[oi].at = oi * STEP + rand(-JITTER, JITTER);
     }
-    statusEl.textContent = '爆炸中…';
+    replayBtn.textContent = '放鞭炮';
+  }
+
+  function reset() {
+    state = 'idle';
+    fired = {};
+    fragments = []; smokes = []; flashes = [];
+    crackPool.forEach(function (a) { try { a.pause(); a.currentTime = 0; } catch (e) {} });
+    replayBtn.textContent = '放鞭炮';
+  }
+
+  function mainAction() {
+    if (state === 'done') reset();
+    else if (state === 'idle') ignite();
   }
 
   function roundRect(x, y, w, h, r) {
@@ -389,7 +423,7 @@
       var total = (order.length - 1) * STEP + JITTER + SMOKE_MS + 400;
       if (elapsed > total) {
         state = 'done';
-        statusEl.textContent = '点燃完成 · 点击重放';
+        replayBtn.textContent = '重置';
       }
     }
 
@@ -397,9 +431,8 @@
   }
   requestAnimationFrame(render);
 
-  function replay() { ignite(); }
-  stage.addEventListener('click', replay);
-  document.getElementById('replayBtn').addEventListener('click', replay);
+  stage.addEventListener('click', mainAction);
+  replayBtn.addEventListener('click', mainAction);
   window.addEventListener('resize', resize);
 </script>
 </body>

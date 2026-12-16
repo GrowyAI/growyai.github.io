@@ -90,7 +90,7 @@
 <div class="poem-author">宋 · 王安石</div>
 
 <main class="grid" id="grid">
-  <div class="tile" data-key="baozhu" data-verse="爆竹声中一岁除" data-speak="爆竹声中一岁除">
+  <div class="tile" data-key="baozhu" data-verse="爆竹声中一岁除" data-speak="爆竹声中一岁除" data-line="0" data-from="0" data-to="7">
     <div class="frame">
       <img src="videos/baozhu.jpg" alt="爆竹声中送走旧岁">
       <video src="videos/baozhu.mp4" poster="videos/baozhu.jpg" playsinline preload="auto"></video>
@@ -98,7 +98,7 @@
     <button class="verse" type="button">爆竹声中一岁除</button>
   </div>
 
-  <div class="tile" data-key="tusu" data-verse="春风送暖入屠苏" data-speak="春风送暖入屠苏">
+  <div class="tile" data-key="tusu" data-verse="春风送暖入屠苏" data-speak="春风送暖入屠苏" data-line="0" data-from="8" data-to="15">
     <div class="frame">
       <img src="videos/tusu.jpg" alt="春风送暖，亲人共饮屠苏酒">
       <video src="videos/tusu.mp4" poster="videos/tusu.jpg" playsinline preload="auto"></video>
@@ -106,7 +106,7 @@
     <button class="verse" type="button">春风送暖入屠苏</button>
   </div>
 
-  <div class="tile" data-key="rimu" data-verse="千门万户曈曈日" data-speak="千门万户曈曈日">
+  <div class="tile" data-key="rimu" data-verse="千门万户曈曈日" data-speak="千门万户曈曈日" data-line="1" data-from="0" data-to="7">
     <div class="frame">
       <img src="videos/rimu.jpg" alt="朝阳照亮千家万户">
       <video src="videos/rimu.mp4" poster="videos/rimu.jpg" playsinline preload="auto"></video>
@@ -114,7 +114,7 @@
     <button class="verse" type="button">千门万户曈曈日</button>
   </div>
 
-  <div class="tile" data-key="taofu" data-verse="总把新桃换旧符" data-speak="总把新桃换旧符">
+  <div class="tile" data-key="taofu" data-verse="总把新桃换旧符" data-speak="总把新桃换旧符" data-line="1" data-from="8" data-to="15">
     <div class="frame">
       <img src="videos/taofu.jpg" alt="把新桃符换下旧桃符">
       <video src="videos/taofu.mp4" poster="videos/taofu.jpg" playsinline preload="auto"></video>
@@ -125,15 +125,13 @@
 
 <a class="firework-link" href="firecracker/index.html">去放鞭炮</a>
 
+<script src="../poetry-audio.js"></script>
 <script>
   var tiles = Array.prototype.slice.call(document.querySelectorAll('.tile'));
-
-  function stopSpeech() {
-    if (window.speechSynthesis) window.speechSynthesis.cancel();
-  }
+  var poemAudio = new PoemAudioPlayer('yuanri', 'audio/');
 
   function stopAll(except) {
-    stopSpeech();
+    poemAudio.stop();
     tiles.forEach(function (tile) {
       var video = tile.querySelector('video');
       if (tile === except) return;
@@ -152,7 +150,7 @@
       try { video.currentTime = 0; } catch (e) {}
       video.classList.remove('active');
       tile.classList.remove('playing');
-      stopSpeech();
+      poemAudio.stop();
       return;
     }
     try { video.currentTime = 0; } catch (e) {}
@@ -163,16 +161,10 @@
       p.catch(function () {
         video.classList.remove('active');
         tile.classList.remove('playing');
-        stopSpeech();
+        poemAudio.stop();
       });
     }
-    // 全部用浏览器语音朗读诗句
-    if (tile.dataset.speak && window.speechSynthesis && window.SpeechSynthesisUtterance) {
-      var utter = new SpeechSynthesisUtterance(tile.dataset.speak);
-      utter.lang = 'zh-CN';
-      utter.rate = 0.9;
-      window.speechSynthesis.speak(utter);
-    }
+    poemAudio.playLine(+tile.dataset.line, +tile.dataset.from, +tile.dataset.to);
   }
 
   tiles.forEach(function (tile) {
@@ -186,7 +178,7 @@
       try { video.currentTime = 0; } catch (e) {}
       video.classList.remove('active');
       tile.classList.remove('playing');
-      stopSpeech();
+      poemAudio.stop();
     });
   });
 </script>

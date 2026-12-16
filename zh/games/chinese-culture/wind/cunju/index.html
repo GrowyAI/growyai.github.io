@@ -101,6 +101,7 @@
   </div>
 </div>
 
+<script src="../../poetry-audio.js"></script>
 <script>
 var stage = document.getElementById('stage');
 var vRise = document.getElementById('vRise');
@@ -128,26 +129,17 @@ function swayDelay() {
   return (f === 0 || f === 3) ? 300 : 150;
 }
 
-function speak(text) {
-  if (!('speechSynthesis' in window)) return;
-  try {
-    window.speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(text);
-    u.lang = 'zh-CN';
-    u.rate = 0.85;
-    window.speechSynthesis.speak(u);
-  } catch (e) {}
-}
-function bindSpeak(el, text) {
+var poemAudio = new PoemAudioPlayer('cunju', 'audio/');
+function bindPoem(el, fn) {
   el.addEventListener('mousedown', function (e) { e.stopPropagation(); });
   el.addEventListener('touchstart', function (e) { e.stopPropagation(); }, { passive: true });
-  el.addEventListener('click', function (e) { e.stopPropagation(); speak(text); });
+  el.addEventListener('click', function (e) { e.stopPropagation(); fn(); });
 }
-bindSpeak(document.getElementById('poemTitle'), '村居，清代高鼎');
-bindSpeak(document.getElementById('poemLine1'), '草长莺飞二月天，');
-bindSpeak(document.getElementById('poemLine2'), '拂堤杨柳醉春烟。');
-bindSpeak(document.getElementById('poemLine3'), '儿童散学归来早，');
-bindSpeak(poemKey, '忙趁东风放纸鸢。');
+bindPoem(document.getElementById('poemTitle'), function () { poemAudio.playIntro(); });
+bindPoem(document.getElementById('poemLine1'), function () { poemAudio.playLine(0, 0, 7); });
+bindPoem(document.getElementById('poemLine2'), function () { poemAudio.playLine(0, 8, 15); });
+bindPoem(document.getElementById('poemLine3'), function () { poemAudio.playLine(1, 0, 7); });
+bindPoem(poemKey, function () { poemAudio.playLine(1, 8, 15); });
 
 var backLink = document.querySelector('.back-link');
 backLink.addEventListener('mousedown', function (e) { e.stopPropagation(); });
