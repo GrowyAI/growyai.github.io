@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>动画解诗歌 · Growy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="back-link" href="../index.html">← 返回</a>
+  <div class="brand">
+    <h1 id="brandTitle">动画解诗歌</h1>
+    <p id="brandSub">24首零基诗歌启蒙：读到哪，画面就演到哪。</p>
+  </div>
+</header>
+
+<main id="listView" class="list-view">
+  <div id="grid" class="grid"></div>
+</main>
+
+<main id="detailView" class="detail-view" hidden>
+  <div class="detail">
+    <div class="video-wrap">
+      <video id="video" playsinline preload="metadata"></video>
+      <div id="poemOverlay" class="poem-overlay"></div>
+    </div>
+    <div class="detail-side">
+      <div class="controls">
+        <button id="prevBtn" class="term-nav prev" type="button" aria-label="上一首">‹</button>
+        <button id="modeA" class="btn primary" type="button">读诗歌</button>
+        <button id="modeB" class="btn" type="button">读解说</button>
+        <button id="nextBtn" class="term-nav next" type="button" aria-label="下一首">›</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </div>
+  </div>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
