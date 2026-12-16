@@ -5,11 +5,12 @@
   var listView = document.getElementById('listView');
   var detailView = document.getElementById('detailView');
   var grid = document.getElementById('grid');
+  var backLink = document.getElementById('backLink');
+  var brand = document.getElementById('brand');
   var brandTitle = document.getElementById('brandTitle');
   var brandSub = document.getElementById('brandSub');
   var video = document.getElementById('video');
   var overlay = document.getElementById('poemOverlay');
-  var statusEl = document.getElementById('status');
   var modeABtn = document.getElementById('modeA');
   var modeBBtn = document.getElementById('modeB');
   var prevBtn = document.getElementById('prevBtn');
@@ -20,6 +21,22 @@
   var current = null;
   var mode = null;
   var raf = 0;
+  var blobCache = {};
+
+  // 部分静态服务不支持 HTTP Range，video 无法 seek（seekable=[0,0]）。
+  // 用 Blob URL 加载可正常 seek；缓存避免重复 fetch。
+  function getBlobUrl(path, cb) {
+    if (blobCache[path]) { cb(blobCache[path]); return; }
+    if (!window.fetch) { cb(null); return; }
+    fetch(path).then(function (r) {
+      if (!r.ok) throw new Error('fetch failed');
+      return r.blob();
+    }).then(function (blob) {
+      var u = URL.createObjectURL(blob);
+      blobCache[path] = u;
+      cb(u);
+    }).catch(function () { cb(null); });
+  }
 
   function renderList() {
     grid.innerHTML = '';
@@ -65,6 +82,8 @@
     stopAll();
     current = null;
     document.title = '动画解诗歌 · Growy';
+    backLink.href = '../../index.html';
+    brand.classList.remove('inline');
     brandTitle.textContent = '动画解诗歌';
     brandSub.textContent = '24首零基诗歌启蒙：读到哪，画面就演到哪。';
     listView.hidden = false;
@@ -76,20 +95,21 @@
     stopAll();
     current = p;
     document.title = p.title + ' · 动画解诗歌';
+    backLink.href = 'index.html';
+    brand.classList.add('inline');
     brandTitle.textContent = p.title;
     brandSub.textContent = [p.dynasty, p.author].filter(Boolean).join(' · ');
     listView.hidden = true;
     detailView.hidden = false;
-    statusEl.textContent = '';
     video.src = p.video;
     video.poster = p.poster;
     video.load();
     overlay.textContent = '';
-    // 片头朗读标题与朝代作者：用一条字幕显示朝代作者，到首句开始前为止
+    // 片头朗读标题与朝代作者：用一条字幕显示《标题》朝代·作者，到首句开始前为止
     if (p.lines.length) {
       var metaLine = document.createElement('div');
       metaLine.className = 'poem-line';
-      metaLine.textContent = [p.dynasty, p.author].filter(Boolean).join(' · ');
+      metaLine.textContent = '《' + p.title + '》' + [p.dynasty, p.author].filter(Boolean).join(' · ');
       metaLine.dataset.start = 0;
       metaLine.dataset.end = p.lines[0].start;
       overlay.appendChild(metaLine);
@@ -128,14 +148,13 @@
     if (!current) return;
     stopAll();
     mode = 'A';
-    statusEl.textContent = '';
     overlay.classList.remove('hidden');
     video.muted = false;
     video.playbackRate = 1;
     video.currentTime = 0;
     updateHighlight(0);
     var play = video.play();
-    if (play && play.catch) play.catch(function () { statusEl.textContent = '点一下画面继续播放'; });
+    if (play && play.catch) play.catch(function () {});
     raf = requestAnimationFrame(loopHighlight);
   }
 
@@ -143,21 +162,21 @@
     if (!current) return;
     stopAll();
     mode = 'B';
-    statusEl.textContent = '讲解播放中…';
     overlay.classList.add('hidden');
     video.muted = true;
     vernAudio.src = current.vern;
-    vernAudio.currentTime = 0;
-    var audioPlay = vernAudio.play();
-    if (audioPlay && audioPlay.catch) audioPlay.catch(function () { statusEl.textContent = '讲解音频未能播放，请再点一次'; });
 
+    // 视频 seek 到片头之后，再与讲解音频同时起播，保证音画对齐
     function beginVideo() {
       if (mode !== 'B') return;
       video.playbackRate = current.playbackRate;
+      vernAudio.currentTime = 0;
+      var ap = vernAudio.play();
+      if (ap && ap.catch) ap.catch(function () {});
       var vp = video.play();
-      if (vp && vp.catch) vp.catch(function () { statusEl.textContent = '点一下画面继续播放'; });
+      if (vp && vp.catch) vp.catch(function () {});
     }
-    function seekAndPlay() {
+    function seekToIntro() {
       if (Math.abs(video.currentTime - current.introEnd) < 0.02) {
         beginVideo();
       } else {
@@ -165,11 +184,20 @@
         video.currentTime = current.introEnd;
       }
     }
-    if (video.readyState < 1) {
-      video.addEventListener('loadedmetadata', seekAndPlay, { once: true });
-    } else {
-      seekAndPlay();
+    function whenReady() {
+      if (mode !== 'B') return;
+      seekToIntro();
     }
+    // Blob URL 的 seekable 完整，规避无 Range 服务下 currentTime 被重置的问题
+    getBlobUrl(current.video, function (u) {
+      if (mode !== 'B') return;
+      if (u && video.src !== u) {
+        video.src = u;
+        video.load();
+      }
+      if (video.readyState >= 1) whenReady();
+      else video.addEventListener('loadedmetadata', whenReady, { once: true });
+    });
   }
 
   function step(delta) {
@@ -203,7 +231,6 @@
     if (raf) cancelAnimationFrame(raf);
     raf = 0;
     vernAudio.pause();
-    statusEl.textContent = '看完啦。可以再看一遍，或换下一首。';
   });
   window.addEventListener('hashchange', route);
 
