@@ -66,7 +66,10 @@ def apply_polyphones(lines, rules):
 
 
 def main():
-    raw = json.load(open("raw_source.json", encoding="utf-8"))
+    # raw_source.json 已归档到 archive/snapshots/（2026-12-14 清理），兼容两处
+    import os
+    raw_path = "raw_source.json" if os.path.exists("raw_source.json") else "archive/snapshots/raw_source.json"
+    raw = json.load(open(raw_path, encoding="utf-8"))
     poly_rules = json.load(open("polyphones.json", encoding="utf-8"))
     poly = {}
     for r in poly_rules:

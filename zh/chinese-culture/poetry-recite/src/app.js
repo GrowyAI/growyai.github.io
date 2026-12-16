@@ -305,6 +305,15 @@
     if (first) selectPoem(first.id);
   }
 
+  // 正文/解说是否含搜索词：逐行 text + vernacular（白话讲解/总结），纯字符串匹配。
+  function poemTextHas(p, q) {
+    var lines = p.lines || [];
+    for (var i = 0; i < lines.length; i++) {
+      if ((lines[i].text || '').indexOf(q) >= 0) return true;
+    }
+    return (p.vernacular || '').indexOf(q) >= 0;
+  }
+
   // 按 id 反查所属板块；搜索结果跨板块时用它定位和分组。
   function corpusOf(id) {
     var keys = Object.keys(CORPORA);
@@ -329,7 +338,9 @@
       Object.keys(CORPORA).forEach(function (key) {
         (CORPORA[key] || []).forEach(function (p) {
           if (isHidden(p)) return;
-          if (p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0) return;
+          // 匹配题名、作者、朝代，以及正文任意一行（可直接搜诗句/句子）
+          if (p.title.indexOf(q) < 0 && (p.author || '').indexOf(q) < 0 &&
+              (p.dynasty || '').indexOf(q) < 0 && !poemTextHas(p, q)) return;
           list.push(p);
         });
       });

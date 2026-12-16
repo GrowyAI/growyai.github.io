@@ -1575,8 +1575,8 @@
  {
   "id": "g2上_19",
   "title": "敕勒歌",
-  "dynasty": "南北朝",
-  "author": "乐府诗集",
+  "dynasty": "",
+  "author": "北朝民歌",
   "stage": "二年级上",
   "grade": 2,
   "term": "上",
@@ -1661,16 +1661,12 @@
    "lè",
    "gē"
   ],
-  "dynastyPinyin": [
-   "nán",
-   "běi",
-   "cháo"
-  ],
+  "dynastyPinyin": [],
   "authorPinyin": [
-   "yuè",
-   "fǔ",
-   "shī",
-   "jí"
+   "běi",
+   "cháo",
+   "mín",
+   "gē"
   ]
  },
  {
