@@ -62,7 +62,10 @@ src = (HERE / 'gen_char_audit.py').read_text(encoding='utf-8')
 fixblock = src.split('FIX = {')[1].split('\n}')[0]
 for pid, li, _i in re.findall(r'\("([^"]+)",(\d+),(\d+)\)', fixblock):
     add(pid, int(li), 'pinyin-new')
-for f in sorted(HERE.glob('AUDIT_CHAR_*_decisions.json')):
+# 决策表已归档到 archive/decisions/（2026-12-14 清理），同时兼容原位与归档路径
+_CHAR_DECISIONS = list(HERE.glob('AUDIT_CHAR_*_decisions.json')) + list(
+    (HERE / 'archive' / 'decisions').glob('AUDIT_CHAR_*_decisions.json'))
+for f in sorted(_CHAR_DECISIONS):
     for e in json.loads(f.read_text(encoding='utf-8')):
         add(e['id'], e['li'], 'pinyin-new')
 
@@ -71,7 +74,9 @@ INTRO = {pid for pid in HAS_AUDIO if 'intro' in m['pieces'][pid]}
 for r in json.loads((HERE / 'header_pinyin_fixes.json').read_text(encoding='utf-8')):
     if r['id'] in INTRO:
         add(r['id'], 'intro', 'pinyin-header')
-for f in sorted(HERE.glob('AUDIT_HEADER_*_decisions.json')):
+_HEADER_DECISIONS = list(HERE.glob('AUDIT_HEADER_*_decisions.json')) + list(
+    (HERE / 'archive' / 'decisions').glob('AUDIT_HEADER_*_decisions.json'))
+for f in sorted(_HEADER_DECISIONS):
     for e in json.loads(f.read_text(encoding='utf-8')):
         if e['id'] in INTRO:
             add(e['id'], 'intro', 'pinyin-header')

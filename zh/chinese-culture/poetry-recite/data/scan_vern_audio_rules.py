@@ -76,9 +76,11 @@ def load_pairs():
                 pairs.append((word, ch, rights[i], "专名表"))
     pairs.extend(EXTRA)
     # 逐字修正：取目标字及其后一字、前一字组成词窗口
+    # 决策表已归档到 archive/decisions/（2026-12-14 清理），同时兼容原位与归档路径
     pattern = str(HERE / "AUDIT_CHAR_*_decisions.json")
     pattern_h = str(HERE / "AUDIT_HEADER_*_decisions.json")
-    for fn in glob.glob(pattern) + glob.glob(pattern_h):
+    archived = str(HERE / "archive" / "decisions" / "AUDIT_*_decisions.json")
+    for fn in glob.glob(pattern) + glob.glob(pattern_h) + glob.glob(archived):
         for d in json.loads(Path(fn).read_text(encoding="utf-8")):
             old, new = d.get("old"), d.get("new")
             if not old or not new or old == new:

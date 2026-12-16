@@ -23,7 +23,10 @@ FILES = {
 
 def main():
     items = []
-    for path in sorted(glob.glob(str(HERE / "AUDIT_CHAR_*_decisions.json"))):
+    # 决策表已归档到 archive/decisions/（2026-12-14 清理），同时兼容原位与归档路径
+    _paths = glob.glob(str(HERE / "AUDIT_CHAR_*_decisions.json")) + glob.glob(
+        str(HERE / "archive" / "decisions" / "AUDIT_CHAR_*_decisions.json"))
+    for path in sorted(_paths):
         ch = re.search(r"AUDIT_CHAR_(.)_decisions", path).group(1)
         batch = json.loads(Path(path).read_text(encoding="utf-8"))
         items.extend(batch)

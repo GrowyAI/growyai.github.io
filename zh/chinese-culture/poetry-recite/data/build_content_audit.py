@@ -250,7 +250,7 @@ def main():
     out.append("生成脚本：`data/build_content_audit.py`（只读语料，重跑即刷新本文件）；"
                "原文核对结果来自 `data/verify_text_against_textbook.py` 生成的 `text_verification.json`。\n")
     out.append("相关盘点：`data/TEXTBOOK_INVENTORY.md`（教材篇目与文本可得性）、"
-               "`data/AUDIO_HEALTH.md`（音频体检）、`SCOPE.md` §3（汇总进度）。\n")
+               "`data/archive/snapshots/AUDIO_HEALTH.md`（历史音频体检快照）、`SCOPE.md` §3（汇总进度）。\n")
     out.append("## 状态口径\n")
     out.append("- **已核·教材text / 教材PDF / PDF**：规范化后的全文是统编版教材 text 层或整册 PDF 12pt 正文层的连续子串，"
                "逐字一致。「已核·PDF / 已核·16源 / 已核·PDF+转录」为逐篇人工核对的证据。\n")
