@@ -4979,7 +4979,7 @@
  {
   "id": "j7下_22",
   "title": "木兰诗",
-  "dynasty": "南北朝",
+  "dynasty": "",
   "author": "乐府诗集",
   "stage": "七年级下",
   "grade": 7,
@@ -4991,11 +4991,7 @@
    "lán",
    "shī"
   ],
-  "dynastyPinyin": [
-   "nán",
-   "běi",
-   "cháo"
-  ],
+  "dynastyPinyin": [],
   "authorPinyin": [
    "yuè",
    "fǔ",
@@ -20874,7 +20870,7 @@
  {
   "id": "j9上_99",
   "title": "十五从军征",
-  "dynasty": "两汉",
+  "dynasty": "",
   "author": "《乐府诗集》",
   "stage": "九年级上",
   "grade": 9,
@@ -20888,10 +20884,7 @@
    "jūn",
    "zhēng"
   ],
-  "dynastyPinyin": [
-   "liǎng",
-   "hàn"
-  ],
+  "dynastyPinyin": [],
   "authorPinyin": [
    null,
    "yuè",
