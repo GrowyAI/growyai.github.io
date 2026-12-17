@@ -1,0 +1,428 @@
+{
+ "g1上_2": [
+  {
+   "src": "images/p001.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "咏鹅_f04.jpg"
+  },
+  {
+   "src": "images/p002.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "咏鹅_f08.jpg"
+  }
+ ],
+ "g1上_4": [
+  {
+   "src": "images/p003.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "悯农_f04.jpg"
+  },
+  {
+   "src": "images/p004.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "悯农_f07.jpg"
+  }
+ ],
+ "g1下_7": [
+  {
+   "src": "images/p005.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "静夜思_f04.jpg"
+  },
+  {
+   "src": "images/p006.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "静夜思_f06.jpg"
+  },
+  {
+   "src": "images/p007.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "静夜思_f07.jpg"
+  }
+ ],
+ "g1下_12": [
+  {
+   "src": "images/p008.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "春晓_f03.jpg"
+  },
+  {
+   "src": "images/p009.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "春晓_f06.jpg"
+  }
+ ],
+ "g2下_25": [
+  {
+   "src": "images/p010.jpg",
+   "w": 640,
+   "h": 480,
+   "from": "绝句_f01_top.jpg"
+  },
+  {
+   "src": "images/p011.jpg",
+   "w": 640,
+   "h": 480,
+   "from": "绝句_f01_bottom.jpg"
+  }
+ ],
+ "g1下_11": [
+  {
+   "src": "images/p012.jpg",
+   "w": 640,
+   "h": 480,
+   "from": "小池_f06_top.jpg"
+  },
+  {
+   "src": "images/p013.jpg",
+   "w": 640,
+   "h": 480,
+   "from": "小池_f06_bottom.jpg"
+  }
+ ],
+ "g2下_23": [
+  {
+   "src": "images/p014.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "咏柳_f02.jpg"
+  },
+  {
+   "src": "images/p015.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "咏柳_f07.jpg"
+  }
+ ],
+ "g2下_26": [
+  {
+   "src": "images/p016.jpg",
+   "w": 640,
+   "h": 480,
+   "from": "晓出净慈寺送林子方_f07_top.jpg"
+  },
+  {
+   "src": "images/p017.jpg",
+   "w": 640,
+   "h": 480,
+   "from": "晓出净慈寺送林子方_f07_bottom.jpg"
+  }
+ ],
+ "g2上_16": [
+  {
+   "src": "images/p018.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "登鹳雀楼_f02.jpg"
+  },
+  {
+   "src": "images/p019.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "登鹳雀楼_f05.jpg"
+  },
+  {
+   "src": "images/p020.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "登鹳雀楼_f07.jpg"
+  }
+ ],
+ "g1上_3": [
+  {
+   "src": "images/p021.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "画_f03.jpg"
+  },
+  {
+   "src": "images/p022.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "画_f04.jpg"
+  },
+  {
+   "src": "images/p023.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "画_f06.jpg"
+  },
+  {
+   "src": "images/p024.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "画_f07.jpg"
+  }
+ ],
+ "g1上_6": [
+  {
+   "src": "images/p025.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "风_f03.jpg"
+  },
+  {
+   "src": "images/p026.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "风_f04.jpg"
+  },
+  {
+   "src": "images/p027.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "风_f06.jpg"
+  },
+  {
+   "src": "images/p028.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "风_f08.jpg"
+  }
+ ],
+ "g2上_20": [
+  {
+   "src": "images/p029.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "梅花_f03.jpg"
+  },
+  {
+   "src": "images/p030.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "梅花_f34.jpg"
+  },
+  {
+   "src": "images/p031.jpg",
+   "w": 1080,
+   "h": 1440,
+   "from": "梅花_f07.jpg"
+  }
+ ],
+ "g1下_14": [
+  {
+   "src": "images/p032.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "赠汪伦_f01.jpg"
+  },
+  {
+   "src": "images/p033.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "赠汪伦_f03.jpg"
+  },
+  {
+   "src": "images/p034.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "赠汪伦_f08.jpg"
+  }
+ ],
+ "g1下_15": [
+  {
+   "src": "images/p035.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "画鸡_f03.jpg"
+  },
+  {
+   "src": "images/p036.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "画鸡_f07.jpg"
+  },
+  {
+   "src": "images/p037.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "画鸡_f09.jpg"
+  }
+ ],
+ "g2上_17": [
+  {
+   "src": "images/p038.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "望庐山瀑布_f01.jpg"
+  },
+  {
+   "src": "images/p039.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "望庐山瀑布_f07.jpg"
+  }
+ ],
+ "g3下_46": [
+  {
+   "src": "images/p040.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "清明_f03.jpg"
+  },
+  {
+   "src": "images/p041.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "清明_f08.jpg"
+  }
+ ],
+ "g1上_1": [
+  {
+   "src": "images/p042.jpg",
+   "w": 720,
+   "h": 964,
+   "from": "对韵歌_f01.jpg"
+  },
+  {
+   "src": "images/p043.jpg",
+   "w": 720,
+   "h": 964,
+   "from": "对韵歌_f02.jpg"
+  },
+  {
+   "src": "images/p044.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "对韵歌_f08.jpg"
+  }
+ ],
+ "g1上_0": [
+  {
+   "src": "images/p045.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "江南_f03.jpg"
+  },
+  {
+   "src": "images/p046.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "江南_f07.jpg"
+  },
+  {
+   "src": "images/p047.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "江南_f09.jpg"
+  },
+  {
+   "src": "images/p048.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "江南_f10.jpg"
+  },
+  {
+   "src": "images/p049.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "江南_f12.jpg"
+  }
+ ],
+ "g2上_19": [
+  {
+   "src": "images/p050.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "敕勒歌_f01.jpg"
+  },
+  {
+   "src": "images/p051.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "敕勒歌_f08.jpg"
+  }
+ ],
+ "g1上_5": [
+  {
+   "src": "images/p052.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "古朗月行_f05.jpg"
+  },
+  {
+   "src": "images/p053.jpg",
+   "w": 1080,
+   "h": 1446,
+   "from": "古朗月行_f07.jpg"
+  }
+ ],
+ "g2下_24": [
+  {
+   "src": "images/p054.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "村居_f03.jpg"
+  },
+  {
+   "src": "images/p055.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "村居_f06.jpg"
+  }
+ ],
+ "g3上_31": [
+  {
+   "src": "images/p056.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "山行_f01.jpg"
+  },
+  {
+   "src": "images/p057.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "山行_f08.jpg"
+  }
+ ],
+ "g6下_121": [
+  {
+   "src": "images/p058.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "游园不值_f04.jpg"
+  },
+  {
+   "src": "images/p059.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "游园不值_f08.jpg"
+  }
+ ],
+ "g3下_45": [
+  {
+   "src": "images/p060.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "元日_f02.jpg"
+  },
+  {
+   "src": "images/p061.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "元日_f05.jpg"
+  },
+  {
+   "src": "images/p062.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "元日_f07.jpg"
+  },
+  {
+   "src": "images/p063.jpg",
+   "w": 720,
+   "h": 960,
+   "from": "元日_f08.jpg"
+  }
+ ]
+}

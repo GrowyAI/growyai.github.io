@@ -50,6 +50,7 @@
 | `apply_vernacular.py` | 从讲解 / 总结审校稿导入 `vernacular` 字段，校验序号、id、篇名后幂等注入对应语料 |
 | `audit_fix_primary.py` | 2026-12-02 小学数据专项复核修正：元数据、正文拼音、解说反幻觉；幂等，可重复运行 |
 | `audio_manifest.json` | 音频清单：题注 / 正文 / 解说的文件路径、时长、逐字 timestamps |
+| `poem_images.json` | 配图清单：24 篇小学古诗 / 63 张，记录 `images/pNNN.jpg` 路径、原始宽高、来源帧；图片实际放在工程根目录 `images/` |
 | `scan_audio_health.py` | 只读音频体检：文件、时长、异常静音（历史工具；旧体检报告与停顿候选已归档或删除，见 `CLEANUP_AUDIT.md`） |
 | `PENDING_REWORK.md`（已过时，仅历史留档） | 返工清单与重切方案的早期快照，文中「用户允许前不生成音频」「295 段需重生成」均已失效——实际六大语料正文音频已全部重做收口。**以 `REBUILD_READY.md` 为准**。 |
 | `chunk_rule.py` | 切分规则唯一源：≤140 字单条、超长在第 100–140 字窗口句号后切；三个生成脚本支持 `--parts` 段级重做 + `--dry-run`；前置测试 `src/test_audio_preflight.py` |

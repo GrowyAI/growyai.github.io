@@ -552,6 +552,7 @@
       box.appendChild(row);
     });
     renderExplain(p);
+    renderImages(p);
     updateProgress();
     layoutPinyinOverlaps();
     setHint('');
@@ -596,6 +597,24 @@
     if (persist) {
       try { localStorage.setItem(EXPLAIN_KEY, state.explainOpen ? '1' : '0'); } catch (e) {}
     }
+  }
+
+  // ---------- 正文下方配图：原比例一横排，不裁切 ----------
+  var IMAGE_MAP = window.POEM_IMAGES || {};
+  function renderImages(p) {
+    var box = $('poemImages');
+    if (!box) return;
+    var list = IMAGE_MAP[p.id] || [];
+    box.innerHTML = '';
+    box.className = 'poem-images count-' + (list.length <= 5 ? list.length : 'many');
+    box.style.display = list.length ? '' : 'none';
+    list.forEach(function (it, i) {
+      var img = document.createElement('img');
+      img.src = it.src;
+      img.alt = (p.title || '') + ' 配图 ' + (i + 1);
+      if (it.w && it.h) { img.width = it.w; img.height = it.h; }
+      box.appendChild(img);
+    });
   }
 
   function renderExplain(p) {

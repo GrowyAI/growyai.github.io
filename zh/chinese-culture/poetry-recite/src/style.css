@@ -144,6 +144,29 @@ body {
   border-radius: var(--radius); box-shadow: var(--shadow);
   padding: 14px 20px;
 }
+
+/* 正文下方配图：原比例一横排，不裁切；图片多时横向滚动 */
+.poem-images {
+  display: flex; align-items: flex-start; gap: 8px;
+  margin-top: 8px; padding: 0;
+  overflow-x: auto;
+}
+.poem-images img {
+  flex: 0 0 auto; display: block;
+  height: 120px; width: auto; max-width: none;
+  border: 1px solid var(--line); border-radius: 8px;
+  background: #f4f1ec;
+}
+/* 1–5 张：按可用宽度自然铺满，保持原比例；超过 5 张才用小横排滚动 */
+.poem-images.count-1 img,
+.poem-images.count-2 img,
+.poem-images.count-3 img,
+.poem-images.count-4 img,
+.poem-images.count-5 img {
+  flex: 1 1 0; min-width: 0;
+  width: 100%; height: auto; max-width: 100%;
+}
+
 .hl-rect {
   position: absolute; left: 0; top: 0; width: 0; height: 0;
   z-index: 0; pointer-events: none; opacity: 0;
@@ -260,6 +283,7 @@ body {
   .poem-list { max-height: 180px; }
   .main { padding: 20px 16px 40px; }
   .ch { font-size: 24px; }
+  .poem-images.count-many img { height: 96px; }
   .long-text .ch { font-size: 16px; }
   .long-text .ch.punct { font-size: 14px; }
 }
