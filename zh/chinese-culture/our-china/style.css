@@ -232,6 +232,7 @@ a { color: inherit; }
 .detail-meta { margin: 0 0 16px; color: var(--muted); font-size: 13px; }
 
 .detail-figure { margin: 0 0 18px; }
+.detail-image-scroll { width: 100%; }
 .detail-figure img {
   display: block;
   width: 100%;
@@ -240,7 +241,8 @@ a { color: inherit; }
   object-fit: cover;
   background: #efeae2;
 }
-.detail-figure.portrait {
+/* Medium-ratio full images: show the whole picture, no crop. */
+.detail-figure.portrait .detail-image-scroll {
   display: flex;
   justify-content: center;
   background: #f3efe9;
@@ -251,6 +253,47 @@ a { color: inherit; }
   max-width: 100%;
   max-height: 520px;
   object-fit: contain;
+}
+/* Very wide scrolls: fixed viewing height, scroll sideways at full detail. */
+.detail-figure.pan-x .detail-image-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 12px;
+  background: #efeae2;
+}
+.detail-figure.pan-x img {
+  width: auto;
+  height: 320px;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+}
+/* Very tall scrolls: a portrait 3:4 window, scroll vertically inside it. */
+.detail-figure.pan-y .detail-image-scroll {
+  width: min(100%, 420px);
+  aspect-ratio: 3 / 4;
+  margin: 0 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 12px;
+  background: #efeae2;
+}
+.detail-figure.pan-y img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+.scroll-hint {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.02em;
 }
 .credit-line {
   margin-top: 6px;
@@ -355,4 +398,7 @@ a { color: inherit; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
   .detail-card { padding: 18px 16px 22px; }
   .detail-figure img { max-height: 340px; }
+  .detail-figure.portrait img { max-height: 400px; }
+  .detail-figure.pan-x img { height: 240px; }
+  .detail-figure.pan-y .detail-image-scroll { width: min(100%, 300px); }
 }

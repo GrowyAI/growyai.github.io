@@ -48,6 +48,11 @@ def main():
             raise RuntimeError(f"{item['id']}: image missing {missing_image}")
         if not (HERE / item["image"]["thumb"]).is_file():
             raise RuntimeError(f"{item['id']}: missing thumbnail {item['image']['thumb']}")
+        # Optional full-view image (used by the scrollable detail view for
+        # very long / very wide paintings). If declared, it must exist.
+        full = item["image"].get("full")
+        if full and not (HERE / full).is_file():
+            raise RuntimeError(f"{item['id']}: missing full image {full}")
         source_ids = set()
         for source in item["sources"]:
             missing_source = [key for key in SOURCE_REQUIRED if key not in source]

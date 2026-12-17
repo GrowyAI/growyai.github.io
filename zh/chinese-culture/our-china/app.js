@@ -34,7 +34,9 @@
       imageFallback: '图片暂时无法显示',
       viewOriginal: '查看原图 ↗',
       introZh: '简介',
-      introEn: 'Introduction'
+      introEn: 'Introduction',
+      scrollHint: '← 左右滑动查看完整画面 →',
+      scrollHintV: '↑ 上下滑动查看完整画面 ↓'
     },
     en: {
       back: '← Back',
@@ -50,7 +52,9 @@
       imageFallback: 'Image unavailable',
       viewOriginal: 'View original ↗',
       introZh: 'Chinese',
-      introEn: 'Introduction'
+      introEn: 'Introduction',
+      scrollHint: '← Swipe sideways to see the full image →',
+      scrollHintV: '↑ Swipe up and down to see the full image ↓'
     }
   };
 
@@ -220,23 +224,43 @@
 
   function imageNode(item, large) {
     var img = el('img');
-    img.src = item.image.thumb;
+    // Cards keep the cropped thumbnail; the detail view uses the full picture
+    // when one is available, so long horizontal scrolls / tall hanging scrolls
+    // can be explored instead of showing only the centre crop.
+    img.src = large && item.image.full ? item.image.full : item.image.thumb;
     img.alt = uiLang() === 'en' ? item.image.alt_en : item.image.alt_zh;
     img.loading = 'lazy';
     img.dataset.id = item.id;
 
     if (!large) {
+      // Every card thumbnail uses the same landscape 4:3 frame, centre-cropped,
+      // so the grid stays uniform even for tall hanging scrolls.
       var box = el('div', 'card-img');
-      // Portrait works (scrolls, hanging scrolls) use a taller frame so the
-      // whole subject stays visible; landscapes keep the wide 4:3 frame.
-      if (item.image.orientation === 'portrait') box.classList.add('portrait');
       box.appendChild(img);
       return box;
     }
 
     var figure = el('figure', 'detail-figure');
-    if (item.image.orientation === 'portrait') figure.classList.add('portrait');
-    figure.appendChild(img);
+    var ratio = item.image.full_ratio;
+    // Decide scroll direction from the full image's true aspect ratio.
+    if (item.image.full) {
+      if (ratio && ratio >= 1.5) figure.classList.add('pan-x');
+      else if (ratio && ratio <= 0.75) figure.classList.add('pan-y');
+      else figure.classList.add('portrait');
+    } else if (item.image.orientation === 'portrait') {
+      figure.classList.add('portrait');
+    }
+
+    var scroller = el('div', 'detail-image-scroll');
+    scroller.appendChild(img);
+    figure.appendChild(scroller);
+
+    if (figure.classList.contains('pan-x') || figure.classList.contains('pan-y')) {
+      var hint = el('div', 'scroll-hint');
+      hint.textContent = figure.classList.contains('pan-x') ? t('scrollHint') : t('scrollHintV');
+      figure.appendChild(hint);
+    }
+
     var caption = el('figcaption', 'credit-line');
     caption.appendChild(el('span', '', item.image.author + ' · ' + item.image.license));
     var link = el('a', '', t('viewOriginal'));

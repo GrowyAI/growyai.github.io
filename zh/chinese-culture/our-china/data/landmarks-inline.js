@@ -1077,8 +1077,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Gu_Kaizhi_001.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gu_Kaizhi_001.jpg",
         "verified_on": "2026-12-17",
-        "modified": "从原图截取中段并缩放至 800px，转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "从原图截取中段并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/admonitions-scroll-full.webp",
+        "full_ratio": 13.769
       },
       "sources": [
         {
@@ -1168,8 +1170,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Gu_Kaizhi_river_Lo.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Gu_Kaizhi_river_Lo.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放并转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/nymph-luo-river-full.webp",
+        "full_ratio": 1.472
       },
       "sources": [
         {
@@ -1257,8 +1261,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Emperor_Taizong_Receiving_the_Tibetan_Envoy(Bunian_Tu).jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Emperor_Taizong_Receiving_the_Tibetan_Envoy%28Bunian_Tu%29.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放并转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/bunian-tu-full.webp",
+        "full_ratio": 2.0
       },
       "sources": [
         {
@@ -1349,8 +1355,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Han_Xizai_Night_Party_(part).jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Han_Xizai_Night_Party_%28part%29.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放并转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/night-revels-han-xizai-full.webp",
+        "full_ratio": 1.84
       },
       "sources": [
         {
@@ -1440,8 +1448,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Zhou_Fang._Court_Ladies_Wearing_Flowered_Headdresses._(46x180)_Liaoning_Provincial_Museum,_Shenyang..jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Zhou_Fang._Court_Ladies_Wearing_Flowered_Headdresses._%2846x180%29_Liaoning_Provincial_Museum%2C_Shenyang..jpg",
         "verified_on": "2026-12-17",
-        "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/court-ladies-flowered-headdresses-full.webp",
+        "full_ratio": 4.684
       },
       "sources": [
         {
@@ -1530,8 +1540,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Stroll_About_InSpring.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Stroll_About_InSpring.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放并转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/spring-outing-full.webp",
+        "full_ratio": 1.947
       },
       "sources": [
         {
@@ -1620,8 +1632,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Travelers_Among_Mountains_and_Streams.png",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Travelers_Among_Mountains_and_Streams.png",
         "verified_on": "2026-12-17",
-        "modified": "缩放至 1200px 高并转为 WebP（q80）",
-        "orientation": "portrait"
+        "modified": "缩放至 1200px 高并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
+        "orientation": "portrait",
+        "full": "images/travelers-mountains-streams-full.webp",
+        "full_ratio": 0.496
       },
       "sources": [
         {
@@ -1717,8 +1731,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Guo_Xi_-_Early_Spring_(large).jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Guo_Xi_-_Early_Spring_%28large%29.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放至 1200px 高并转为 WebP（q80）",
-        "orientation": "portrait"
+        "modified": "缩放至 1200px 高并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
+        "orientation": "portrait",
+        "full": "images/early-spring-full.webp",
+        "full_ratio": 0.688
       },
       "sources": [
         {
@@ -1805,8 +1821,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng._A_Thousand_Li_of_Rivers_and_Mountains._(Complete,_51,3x1191,5_cm)._1113._Palace_museum,_Beijing.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Wang_Ximeng._A_Thousand_Li_of_Rivers_and_Mountains._%28Complete%2C_51%2C3x1191%2C5_cm%29._1113._Palace_museum%2C_Beijing.jpg",
         "verified_on": "2026-12-17",
-        "modified": "从原图截取中段并缩放至 800px，转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "从原图截取中段并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/thousand-li-rivers-mountains-full.webp",
+        "full_ratio": 25.0
       },
       "sources": [
         {
@@ -1895,8 +1913,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E6%98%A5%E5%B1%B1%E5%B1%85%E5%9C%96(%E7%84%A1%E7%94%A8%E5%B8%AB%E5%8D%B7).jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E5%AF%8C%E6%98%A5%E5%B1%B1%E5%B1%85%E5%9C%96%28%E7%84%A1%E7%94%A8%E5%B8%AB%E5%8D%B7%29.jpg",
         "verified_on": "2026-12-17",
-        "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/fuchun-mountains-full.webp",
+        "full_ratio": 28.986
       },
       "sources": [
         {
@@ -1995,8 +2015,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Alongtheriver_QingMing.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Alongtheriver_QingMing.jpg",
         "verified_on": "2026-12-17",
-        "modified": "从原图截取虹桥一段并缩放至 800px，转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "从原图截取虹桥一段并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/qingming-festival-full.webp",
+        "full_ratio": 21.333
       },
       "sources": [
         {
@@ -2086,8 +2108,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Five_Oxen.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Five_Oxen.jpg",
         "verified_on": "2026-12-17",
-        "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/five-oxen-full.webp",
+        "full_ratio": 25.078
       },
       "sources": [
         {
@@ -2185,8 +2209,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Songhuizong4.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Songhuizong4.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放并转为 WebP（q80）",
-        "orientation": "portrait"
+        "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
+        "orientation": "portrait",
+        "full": "images/golden-pheasant-cotton-rose-full.webp",
+        "full_ratio": 0.672
       },
       "sources": [
         {
@@ -2275,8 +2301,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Su_Shi-Vieil_arbre_et_rocher_%C3%A9trange.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Su_Shi-Vieil_arbre_et_rocher_%C3%A9trange.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放并转为 WebP（q80）",
-        "orientation": "landscape"
+        "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
+        "orientation": "landscape",
+        "full": "images/old-tree-strange-rock-full.webp",
+        "full_ratio": 1.966
       },
       "sources": [
         {
@@ -2357,8 +2385,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Xu_Wei_Grapes.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Xu_Wei_Grapes.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放至 1200px 高并转为 WebP（q80）",
-        "orientation": "portrait"
+        "modified": "缩放至 1200px 高并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
+        "orientation": "portrait",
+        "full": "images/ink-grapes-full.webp",
+        "full_ratio": 0.38
       },
       "sources": [
         {
@@ -2445,8 +2475,10 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Bada_Shanren_-_Lotus_and_Ducks_-_Google_Art_Project.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bada_Shanren_-_Lotus_and_Ducks_-_Google_Art_Project.jpg",
         "verified_on": "2026-12-17",
-        "modified": "缩放至 1200px 高并转为 WebP（q80）",
-        "orientation": "portrait"
+        "modified": "缩放至 1200px 高并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
+        "orientation": "portrait",
+        "full": "images/lotus-and-ducks-full.webp",
+        "full_ratio": 0.546
       },
       "sources": [
         {
