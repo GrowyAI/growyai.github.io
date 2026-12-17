@@ -121,11 +121,16 @@ attribution.html           逐图署名与许可
   "name_en": "The Great Wall",
   "location_zh": "中国北方",
   "location_en": "Northern China",
-  "era_zh": "始建于西周，明代大规模修筑",
-  "era_en": "First built as early as the Western Zhou; largely rebuilt in the Ming dynasty",
+  "era_zh": "现存城墙多为明代修筑",
+  "era_en": "Most surviving walls date to the Ming dynasty",
   "intro_zh": "两到三句，孩子能懂。",
   "intro_en": "Two or three short sentences.",
-  "source_urls": ["https://whc.unesco.org/en/list/438/"],
+  "sources": [
+    { "id": "s1", "label_zh": "UNESCO 世界遗产中心", "label_en": "UNESCO World Heritage", "url": "https://whc.unesco.org/en/list/438/", "accessed_on": "2026-12-17" }
+  ],
+  "facts": [
+    { "key": "period", "zh": "…", "en": "…", "source_ids": ["s1"] }
+  ],
   "image": {
     "thumb": "images/great-wall.webp",
     "alt_zh": "长城",
@@ -210,19 +215,21 @@ function speak(text, lang) {
 
 ## 7. 内容与事实核查
 
-每条简介 2–3 句，固定信息骨架：
+简介不写死骨架，由 `facts[]` 派生：可读的连贯段落，但不引入底稿之外的新信息。`facts[]` 是内部核对清单（不在页面展示），每条 `{ key, zh, en, source_ids, note? }`；`key` 取自受控词表 `period / creator / commissioner / function / material / form / feature / status / discovery / location`，可随分类扩展。`sources[]` 提供 `{ id, label_zh, label_en, url, accessed_on }`，facts 按 id 引用，页面「资料来源」区按此渲染。
 
-1. 是什么 / 在哪里
-2. 大致年代
-3. 一个孩子能记住的特别之处
+核实规则：硬事实（年代 / 作者 / 身份）双源交叉，描述性事实单源即可；来源冲突时取两来源均成立的下界或交集，并把分歧写进 `note`（不进页面）。无来源、不确定的内容一律不写。
 
-来源优先级：UNESCO 世界遗产页 > 官方博物馆 / 景区页 > Commons 文件描述。每条 JSON 至少 1 个 `source_urls`。
+**总原则：不确定的、无来源的，一律不放；只放比较确定、正确的。**
+
+来源优先级：UNESCO 世界遗产页 > 官方博物馆 / 景区页 > Commons 文件描述。
 
 发布前检查：
 
-- 中英事实一致（年代、地点、数量不冲突）
+- 每条 `facts[].source_ids` 都能在 `sources[]` 中找到；无悬空引用
+- 中英事实一致（`facts` 逐条对齐，无单语多出信息）
 - 英文短句、非逐字直译、无生僻词
 - 无「最大 / 唯一 / 最早」等绝对化表述，除非来源明确写出
+- 无比喻、无未挂来源的细节性修饰语
 
 ---
 
@@ -245,7 +252,7 @@ function speak(text, lang) {
 - 中文 / 英文简介各有 🔊，点击可整段朗读；页面**不出现**语速控件 / 字级高亮 / 音频文件。
 - 不支持 `SpeechSynthesis` 时按钮降级隐藏或置灰，页面其余功能正常。
 - 每张图在卡片和 `attribution.html` 都有作者 / 许可 / 来源链接；许可页可达。
-- 12 条 JSON 字段齐全，`order` 唯一，`source_urls` 非空。
+- 12 条 JSON 字段齐全，`order` 唯一，`sources` / `facts` 非空且引用合法。
 - 只改模块目录 + `zh/index.html` 一行；不改 `BACKLOG.md`；不 commit。
 
 ---
@@ -274,12 +281,21 @@ function speak(text, lang) {
 ## 11. 后续想法与待决策（未实施）
 
 - **语言切换重复（已解决）**：原「界面语言」与「内容模式」两个开关已合并为「中文 / EN / 双语」单一开关；旧 localStorage 键自动迁移到 `ourChinaLang`。代价：不再支持「中文界面 + 只看英文内容」这类交叉组合。
-- **地图模式（未排期）**：首页可扩展地图视图，标出 12 处建筑 / 遗址的位置。动工前需先确认底图与地图数据的版权 / 授权，以及中国地图的合规要求；未确认前不实施。
+- **地图模式（2026-12-17 可行性调研：不建议直接做交互地图）**
+  - 法规：`地图管理条例` 第 15 条要求向社会公开的地图送审（简单景区图 / 街区图等除外），第 16 条由登载者送审，第 21–22 条审核通过才有审图号并须显著标注；第 7 / 16 条要求编制单位有测绘资质并提交证书；第 49 条对应送审未送审可罚 10 万元以下。第 31 条：地图著作权另依著作权法。
+  - 官方口径：自然资源部标准地图免费浏览 / 下载，**直接使用须标审图号**；「对地图内容编辑（包括放大、缩小和裁切）改动的，公开使用前需要送自然资源主管部门审核」；自助制图生成的地图同样须送审（2025-08-19 官方答复重申）。加标记属于编辑改动。
+  - 底图安全：OSM / Google / Mapbox / ArcGIS 等国际底图在国内属典型「问题地图」（台湾、南海诸岛、钓鱼岛、藏南、阿克赛钦表示错误），不可用。
+  - 路线对比：① 区域 / 省份索引（无地图图形）：零审核、成本最低，可回答「在哪里」到大区 / 省级，**推荐先做**；② 标准地图原图 + 审图号 + 侧边文字列表（不在图上标点）：合规最稳但交互弱；③ 天地图 / 高德 / 百度 / 腾讯 JS API：底图带审图号，需申请 key、域名白名单、复核服务条款并核对新增标注，可作后续真地图路线；④ 自绘 SVG / OSM + 标记：需测绘资质 + 送审 + 国界画法风险，**否决**。
+  - 排版方案（非地图）：只用经纬度决定卡片在画布上的相对位置，不画国界 / 省界 / 海岸线 / 经纬网格，仅展示地名与简介入口。本质是布局，不是地图，不纳入上述合规讨论。
+  - 若未来上 Etsy / 商用，②③ 需重新复核条款与授权，结论不自动沿用。
 
 ---
 
 ## 12. 参考链接
 
+- 《地图管理条例》（国务院令 664 号）：https://www.gov.cn/zhengce/2015-12/14/content_5023591.htm
+- 自然资源部标准地图服务系统（免费下载、审图号、编辑须送审）：https://bzdt.ch.mnr.gov.cn/
+- 自然资源部 2025-08-19 官方答复（编辑标准地图须重新审核）：https://gi.mnr.gov.cn/202508/t20250819_2897593.html
 - Commons 二次使用规则：https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/zh
 - The Met Open Access FAQ：https://metmuseum.org/policies/frequently-asked-questions-image-and-data-resources
 - The Met Terms（OA = CC0）：https://www.metmuseum.org/policies/terms-and-conditions

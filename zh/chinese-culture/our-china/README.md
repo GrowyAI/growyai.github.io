@@ -15,11 +15,13 @@ python build_data.py
 
 `data/landmarks.json` 是唯一事实源；不要手改生成的 `data/landmarks-inline.js`。
 
+每条含身份字段（名称 / 地点 / 年代）、`sources[]`（来源定义）与 `facts[]`（内部事实底稿，`{ key, zh, en, source_ids, note? }`）。简介由 facts 派生、不引入新信息；来源逐条内部标注，页面只显示条目级「资料来源」。原则：不确定的、无来源的，一律不放。
+
 ## 交互
 
 - 顶部「中文 / EN / 双语」单一开关：同时决定界面文案与详情内容；卡片固定显示中英双名。
 - 卡片进详情；详情里每个简介旁有 🔊，点一下用浏览器自带朗读读「名称 + 简介」。
-- 无朗读按钮、无逐字点读、无高亮、无语速控件、无 MP3；不支持 `SpeechSynthesis` 的浏览器会隐藏 🔊。
+- 无逐字点读、无高亮、无语速控件、无 MP3；不支持 `SpeechSynthesis` 的浏览器会隐藏 🔊。
 - 图片为本地 WebP 缩略图，原图只留外链；本地图片缺失时降级为文字 + Commons 链接。
 - 完整署名见 `attribution.html`。
 

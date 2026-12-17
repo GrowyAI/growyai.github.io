@@ -11,13 +11,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Great Wall",
       "location_zh": "中国北方",
       "location_en": "Northern China",
-      "era_zh": "始建于西周，明代大规模修筑",
-      "era_en": "First built as early as the Western Zhou; largely rebuilt in the Ming dynasty",
-      "intro_zh": "长城是中国古代为守卫北方边境而修建的城墙，绵延在很多山岭和平原上。我们今天看到的大部分砖石城墙是明代修筑的，沿线有烽火台和关城。",
-      "intro_en": "The Great Wall is a long line of walls built in northern China to guard the frontier. Most of the brick and stone walls we see today were built in the Ming dynasty, with watchtowers and fortified passes along the way.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/438/"
-      ],
+      "era_zh": "现存城墙多为明代修筑",
+      "era_en": "Most surviving walls date to the Ming dynasty",
+      "intro_zh": "古代的城墙沿北方边境连成防线。现存城墙多为明代所筑，沿线设有烽火台和关城。",
+      "intro_en": "Walls across the north formed a defensive line. Most of what survives today dates to the Ming dynasty, with watchtowers and fortified passes along the way.",
       "image": {
         "thumb": "images/great-wall.webp",
         "alt_zh": "慕田峪长城的城墙与敌楼",
@@ -31,7 +28,67 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "great-wall 万里长城 the great wall 中国北方 northern china 始建于西周，明代大规模修筑 first built as early as the western zhou; largely rebuilt in the ming dynasty 长城是中国古代为守卫北方边境而修建的城墙，绵延在很多山岭和平原上。我们今天看到的大部分砖石城墙是明代修筑的，沿线有烽火台和关城。 the great wall is a long line of walls built in northern china to guard the frontier. most of the brick and stone walls we see today were built in the ming dynasty, with watchtowers and fortified passes along the way. velatrix cc0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/438/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "function",
+          "zh": "守卫北方边境",
+          "en": "Guard the northern frontier",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "period",
+          "zh": "现存城墙多为明代修筑",
+          "en": "Most surviving walls date to the Ming dynasty",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "note": "早期始建年代各来源不一致，页面不展示"
+        },
+        {
+          "key": "material",
+          "zh": "夯土、砖石",
+          "en": "Rammed earth and brick",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "feature",
+          "zh": "烽火台与关城",
+          "en": "Watchtowers and fortified passes",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1987 年世界遗产",
+          "en": "World Heritage since 1987",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "great-wall 万里长城 the great wall 中国北方 northern china 现存城墙多为明代修筑 most surviving walls date to the ming dynasty 古代的城墙沿北方边境连成防线。现存城墙多为明代所筑，沿线设有烽火台和关城。 walls across the north formed a defensive line. most of what survives today dates to the ming dynasty, with watchtowers and fortified passes along the way. velatrix cc0"
     },
     {
       "id": "forbidden-city",
@@ -41,13 +98,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Forbidden City",
       "location_zh": "北京",
       "location_en": "Beijing",
-      "era_zh": "明永乐年间建成，1420 年",
-      "era_en": "Completed in 1420, during the Ming dynasty",
-      "intro_zh": "故宫又叫紫禁城，是明清两代皇帝居住和处理国事的地方，1420 年建成。它以木头为主要建筑材料，有成千上万间房屋和层层庭院。",
-      "intro_en": "The Forbidden City was the home of China's emperors during the Ming and Qing dynasties; its main palace was completed in 1420. Built mainly of wood, it has thousands of rooms and row upon row of courtyards.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/439/"
-      ],
+      "era_zh": "1420 年建成",
+      "era_en": "Completed in 1420",
+      "intro_zh": "明清两代皇帝在这里居住和处理国事。宫殿以木结构为主，共有九千多间房屋和层层庭院，是现存规模最大的宫殿建筑群。",
+      "intro_en": "Emperors of the Ming and Qing dynasties lived and governed here. Built mainly of timber, the palace has more than nine thousand rooms arranged around successive courtyards, and is the largest surviving palace complex in the world.",
       "image": {
         "thumb": "images/forbidden-city.webp",
         "alt_zh": "从景山眺望故宫",
@@ -61,7 +115,75 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "forbidden-city 故宫（紫禁城） the forbidden city 北京 beijing 明永乐年间建成，1420 年 completed in 1420, during the ming dynasty 故宫又叫紫禁城，是明清两代皇帝居住和处理国事的地方，1420 年建成。它以木头为主要建筑材料，有成千上万间房屋和层层庭院。 the forbidden city was the home of china's emperors during the ming and qing dynasties; its main palace was completed in 1420. built mainly of wood, it has thousands of rooms and row upon row of courtyards. pixelflake cc by-sa 3.0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/439/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Forbidden_City",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "1420 年建成",
+          "en": "Completed in 1420",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "key": "commissioner",
+          "zh": "明成祖永乐帝",
+          "en": "The Yongle Emperor",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "key": "function",
+          "zh": "明清皇宫",
+          "en": "Imperial palace of the Ming and Qing",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "九千余间房屋",
+          "en": "More than 9,000 rooms",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "material",
+          "zh": "木结构",
+          "en": "Timber frame",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1987 年世界遗产",
+          "en": "World Heritage since 1987",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "forbidden-city 故宫（紫禁城） the forbidden city 北京 beijing 1420 年建成 completed in 1420 明清两代皇帝在这里居住和处理国事。宫殿以木结构为主，共有九千多间房屋和层层庭院，是现存规模最大的宫殿建筑群。 emperors of the ming and qing dynasties lived and governed here. built mainly of timber, the palace has more than nine thousand rooms arranged around successive courtyards, and is the largest surviving palace complex in the world. pixelflake cc by-sa 3.0"
     },
     {
       "id": "temple-of-heaven",
@@ -71,13 +193,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Temple of Heaven",
       "location_zh": "北京",
       "location_en": "Beijing",
-      "era_zh": "15 世纪初建成，明清两代使用",
-      "era_en": "Built in the early 1400s and used by Ming and Qing emperors",
-      "intro_zh": "天坛是明清皇帝祭天、祈求五谷丰登的地方，始建于 15 世纪初。祈年殿是圆形的，蓝色琉璃瓦屋顶像天空，园里还有著名的回音壁。",
-      "intro_en": "The Temple of Heaven was where Ming and Qing emperors prayed to Heaven for good harvests, beginning in the early 1400s. Its round Hall of Prayer for Good Harvests has blue glazed tiles that suggest the sky, and the site includes the surprising Echo Wall.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/881/"
-      ],
+      "era_zh": "1420 年建成",
+      "era_en": "Completed in 1420",
+      "intro_zh": "皇帝在这里祭天、祈求五谷丰登。祈年殿为圆形，覆以蓝色琉璃瓦；园中还有著名的回音壁。",
+      "intro_en": "Emperors came here to pray to Heaven for a good harvest. The round Hall of Prayer for Good Harvests is roofed in blue glazed tiles, and the site includes the famous Echo Wall.",
       "image": {
         "thumb": "images/temple-of-heaven.webp",
         "alt_zh": "天坛祈年殿",
@@ -91,7 +210,65 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "temple-of-heaven 天坛 the temple of heaven 北京 beijing 15 世纪初建成，明清两代使用 built in the early 1400s and used by ming and qing emperors 天坛是明清皇帝祭天、祈求五谷丰登的地方，始建于 15 世纪初。祈年殿是圆形的，蓝色琉璃瓦屋顶像天空，园里还有著名的回音壁。 the temple of heaven was where ming and qing emperors prayed to heaven for good harvests, beginning in the early 1400s. its round hall of prayer for good harvests has blue glazed tiles that suggest the sky, and the site includes the surprising echo wall. marek śliwecki cc by-sa 4.0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/881/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Temple_of_Heaven",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "1420 年建成",
+          "en": "Completed in 1420",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "function",
+          "zh": "祭天祈谷",
+          "en": "Prayers to Heaven for a good harvest",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "圆形祈年殿",
+          "en": "Circular Hall of Prayer for Good Harvests",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "feature",
+          "zh": "回音壁",
+          "en": "Echo Wall",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1998 年世界遗产",
+          "en": "World Heritage since 1998",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "temple-of-heaven 天坛 the temple of heaven 北京 beijing 1420 年建成 completed in 1420 皇帝在这里祭天、祈求五谷丰登。祈年殿为圆形，覆以蓝色琉璃瓦；园中还有著名的回音壁。 emperors came here to pray to heaven for a good harvest. the round hall of prayer for good harvests is roofed in blue glazed tiles, and the site includes the famous echo wall. marek śliwecki cc by-sa 4.0"
     },
     {
       "id": "summer-palace",
@@ -101,13 +278,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Summer Palace",
       "location_zh": "北京",
       "location_en": "Beijing",
-      "era_zh": "清代皇家园林，18 世纪始建，19 世纪重建",
-      "era_en": "An imperial garden of the Qing dynasty, begun in the 1700s and rebuilt in the 1800s",
-      "intro_zh": "颐和园是北京的皇家园林，以万寿山和昆明湖为中心，清代曾多次修建。湖水、长廊和亭台楼阁连在一起，像一幅可以走进去的山水画。",
-      "intro_en": "The Summer Palace is an imperial garden in Beijing, laid out around Longevity Hill and Kunming Lake. Its lake, long covered corridor, pavilions and towers come together like a landscape painting you can walk through.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/880/"
-      ],
+      "era_zh": "1750 年始建，1886 年重建",
+      "era_en": "Created in 1750, rebuilt in 1886",
+      "intro_zh": "这座皇家园林以万寿山和昆明湖为中心，湖边有长廊和亭台楼阁。1860 年园林大部被毁，之后在原址重建。",
+      "intro_en": "This imperial garden is laid out around Longevity Hill and Kunming Lake, with a long covered corridor and pavilions along the shore. Much of it was destroyed in 1860 and later rebuilt on the original site.",
       "image": {
         "thumb": "images/summer-palace.webp",
         "alt_zh": "颐和园万寿山与昆明湖",
@@ -121,7 +295,57 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "summer-palace 颐和园 the summer palace 北京 beijing 清代皇家园林，18 世纪始建，19 世纪重建 an imperial garden of the qing dynasty, begun in the 1700s and rebuilt in the 1800s 颐和园是北京的皇家园林，以万寿山和昆明湖为中心，清代曾多次修建。湖水、长廊和亭台楼阁连在一起，像一幅可以走进去的山水画。 the summer palace is an imperial garden in beijing, laid out around longevity hill and kunming lake. its lake, long covered corridor, pavilions and towers come together like a landscape painting you can walk through. xiquinhosilva cc by 2.0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/880/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Summer_Palace",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "1750 年始建，1860 年被毁，1886 年重建",
+          "en": "Created in 1750, destroyed in 1860, rebuilt in 1886",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "function",
+          "zh": "清代皇家园林",
+          "en": "Qing imperial garden",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "万寿山、昆明湖、长廊、十七孔桥",
+          "en": "Longevity Hill, Kunming Lake, long corridor, Seventeen-Arch Bridge",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1998 年世界遗产",
+          "en": "World Heritage since 1998",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "summer-palace 颐和园 the summer palace 北京 beijing 1750 年始建，1886 年重建 created in 1750, rebuilt in 1886 这座皇家园林以万寿山和昆明湖为中心，湖边有长廊和亭台楼阁。1860 年园林大部被毁，之后在原址重建。 this imperial garden is laid out around longevity hill and kunming lake, with a long covered corridor and pavilions along the shore. much of it was destroyed in 1860 and later rebuilt on the original site. xiquinhosilva cc by 2.0"
     },
     {
       "id": "west-lake",
@@ -131,13 +355,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "West Lake, Hangzhou",
       "location_zh": "浙江杭州",
       "location_en": "Hangzhou, Zhejiang",
-      "era_zh": "自唐代以来不断营建的文化景观",
-      "era_en": "A cultural landscape shaped from the Tang dynasty onward",
-      "intro_zh": "西湖在杭州城西，是一处山水与城市相连的文化景观，历代不断修整。苏堤、白堤和小岛把湖面分成不同景致，许多诗人画家都从这里得到灵感。",
-      "intro_en": "West Lake lies west of Hangzhou and is a cultural landscape shaped by centuries of careful design. Causeways and small islands create changing views, and countless poets and painters have found inspiration here.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/1334/"
-      ],
+      "era_zh": "自唐代以来营建",
+      "era_en": "Shaped since the Tang dynasty",
+      "intro_zh": "苏堤、白堤和小岛把湖面分成不同景致。自唐代以来，这里的山水一直是诗人和画家灵感的来源。",
+      "intro_en": "Causeways and small islands divide the lake into changing views. Since the Tang dynasty, its scenery has inspired poets and painters.",
       "image": {
         "thumb": "images/west-lake.webp",
         "alt_zh": "杭州西湖的湖面与远山",
@@ -151,7 +372,65 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "west-lake 杭州西湖 west lake, hangzhou 浙江杭州 hangzhou, zhejiang 自唐代以来不断营建的文化景观 a cultural landscape shaped from the tang dynasty onward 西湖在杭州城西，是一处山水与城市相连的文化景观，历代不断修整。苏堤、白堤和小岛把湖面分成不同景致，许多诗人画家都从这里得到灵感。 west lake lies west of hangzhou and is a cultural landscape shaped by centuries of careful design. causeways and small islands create changing views, and countless poets and painters have found inspiration here. nat krause public domain"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/1334/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/West_Lake",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "location",
+          "zh": "杭州城西",
+          "en": "West of Hangzhou",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "period",
+          "zh": "自唐代以来营建",
+          "en": "Shaped since the Tang dynasty",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "苏堤、白堤、三岛",
+          "en": "Su and Bai causeways, three islands",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "feature",
+          "zh": "启发文人画家",
+          "en": "Inspired writers and artists",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "2011 年世界文化景观",
+          "en": "World Cultural Landscape since 2011",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "west-lake 杭州西湖 west lake, hangzhou 浙江杭州 hangzhou, zhejiang 自唐代以来营建 shaped since the tang dynasty 苏堤、白堤和小岛把湖面分成不同景致。自唐代以来，这里的山水一直是诗人和画家灵感的来源。 causeways and small islands divide the lake into changing views. since the tang dynasty, its scenery has inspired poets and painters. nat krause public domain"
     },
     {
       "id": "terracotta-army",
@@ -161,13 +440,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Terracotta Army",
       "location_zh": "陕西西安附近",
       "location_en": "Near Xi'an, Shaanxi",
-      "era_zh": "秦代，公元前 3 世纪；1974 年发现",
-      "era_en": "Qin dynasty, 3rd century BCE; discovered in 1974",
-      "intro_zh": "兵马俑是秦始皇陵的一部分，埋在陕西西安附近，1974 年被发现。几千个陶土做成的士兵、马和战车排成军阵，每个士兵的面容都不太一样。",
-      "intro_en": "The Terracotta Army is part of the mausoleum of China's first emperor, Qin Shi Huang, near modern Xi'an; it was discovered in 1974. Thousands of clay soldiers, horses and chariots stand in formation, and no two faces look quite the same.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/334/"
-      ],
+      "era_zh": "秦代，公元前 3 世纪",
+      "era_en": "Qin dynasty, 3rd century BCE",
+      "intro_zh": "这些陶俑是秦始皇陵的陪葬品，排成军阵守卫陵墓。士兵、战马和战车按军阵排列，陶俑的高矮和服饰随身份等级而不同。",
+      "intro_en": "These clay figures were buried with Qin Shi Huang to guard his mausoleum. Soldiers, horses and chariots stand in formation, and their height and dress vary with rank.",
       "image": {
         "thumb": "images/terracotta-army.webp",
         "alt_zh": "兵马俑一号坑的陶俑军阵",
@@ -181,7 +457,75 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "terracotta-army 秦始皇陵兵马俑 the terracotta army 陕西西安附近 near xi'an, shaanxi 秦代，公元前 3 世纪；1974 年发现 qin dynasty, 3rd century bce; discovered in 1974 兵马俑是秦始皇陵的一部分，埋在陕西西安附近，1974 年被发现。几千个陶土做成的士兵、马和战车排成军阵，每个士兵的面容都不太一样。 the terracotta army is part of the mausoleum of china's first emperor, qin shi huang, near modern xi'an; it was discovered in 1974. thousands of clay soldiers, horses and chariots stand in formation, and no two faces look quite the same. 沈澄心 cc0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/441/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "秦代，公元前 3 世纪",
+          "en": "Qin dynasty, 3rd century BCE",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "key": "creator",
+          "zh": "秦始皇",
+          "en": "Qin Shi Huang",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "key": "discovery",
+          "zh": "1974 年发现",
+          "en": "Discovered in 1974",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "function",
+          "zh": "陵墓陪葬、守卫",
+          "en": "Funerary guard for the mausoleum",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "陶俑军阵，高矮服饰随等级变化",
+          "en": "Figures in formation, size and dress varying by rank",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1987 年世界遗产",
+          "en": "World Heritage since 1987",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "terracotta-army 秦始皇陵兵马俑 the terracotta army 陕西西安附近 near xi'an, shaanxi 秦代，公元前 3 世纪 qin dynasty, 3rd century bce 这些陶俑是秦始皇陵的陪葬品，排成军阵守卫陵墓。士兵、战马和战车按军阵排列，陶俑的高矮和服饰随身份等级而不同。 these clay figures were buried with qin shi huang to guard his mausoleum. soldiers, horses and chariots stand in formation, and their height and dress vary with rank. 沈澄心 cc0"
     },
     {
       "id": "giant-wild-goose-pagoda",
@@ -191,14 +535,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Giant Wild Goose Pagoda",
       "location_zh": "陕西西安",
       "location_en": "Xi'an, Shaanxi",
-      "era_zh": "唐代，652 年始建",
-      "era_en": "First built in 652, during the Tang dynasty",
-      "intro_zh": "大雁塔在西安，是唐代高僧玄奘为保存从印度带回的佛经而主持修建的佛塔。它一层层向上收窄，是古都长安留下的地标之一。",
-      "intro_en": "The Giant Wild Goose Pagoda stands in Xi'an. It was first built under the Tang monk Xuanzang to store Buddhist texts he brought back from India. Its tiers taper as they rise, making it one of the landmarks of ancient Chang'an.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/1442/",
-        "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda"
-      ],
+      "era_zh": "652 年始建",
+      "era_en": "First built in 652",
+      "intro_zh": "唐代高僧玄奘主持修建这座佛塔，用来保存他从印度带回的佛经和佛像。塔身逐层收窄，是古都长安留下的地标。",
+      "intro_en": "The Tang monk Xuanzang oversaw the building of this pagoda to house the Buddhist texts and images he brought from India. Its tiers narrow as they rise, a landmark of ancient Chang'an.",
       "image": {
         "thumb": "images/giant-wild-goose-pagoda.webp",
         "alt_zh": "西安大雁塔",
@@ -212,7 +552,65 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "giant-wild-goose-pagoda 大雁塔 the giant wild goose pagoda 陕西西安 xi'an, shaanxi 唐代，652 年始建 first built in 652, during the tang dynasty 大雁塔在西安，是唐代高僧玄奘为保存从印度带回的佛经而主持修建的佛塔。它一层层向上收窄，是古都长安留下的地标之一。 the giant wild goose pagoda stands in xi'an. it was first built under the tang monk xuanzang to store buddhist texts he brought back from india. its tiers taper as they rise, making it one of the landmarks of ancient chang'an. 沈澄心 cc0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/1442/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "652 年始建",
+          "en": "First built in 652",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "creator",
+          "zh": "玄奘主持",
+          "en": "Under the monk Xuanzang",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "function",
+          "zh": "保存从印度带回的佛经佛像",
+          "en": "Store scriptures and images from India",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "方形砖塔，现存七层",
+          "en": "Square brick pagoda, seven storeys today",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "2014 年丝绸之路世界遗产",
+          "en": "World Heritage as part of the Silk Roads since 2014",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "giant-wild-goose-pagoda 大雁塔 the giant wild goose pagoda 陕西西安 xi'an, shaanxi 652 年始建 first built in 652 唐代高僧玄奘主持修建这座佛塔，用来保存他从印度带回的佛经和佛像。塔身逐层收窄，是古都长安留下的地标。 the tang monk xuanzang oversaw the building of this pagoda to house the buddhist texts and images he brought from india. its tiers narrow as they rise, a landmark of ancient chang'an. 沈澄心 cc0"
     },
     {
       "id": "leshan-buddha",
@@ -222,13 +620,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Leshan Giant Buddha",
       "location_zh": "四川乐山",
       "location_en": "Leshan, Sichuan",
-      "era_zh": "唐代开凿，约 713–803 年",
-      "era_en": "Carved during the Tang dynasty, about 713–803",
-      "intro_zh": "乐山大佛在四川，是一座依山凿刻出来的石佛，开凿于唐代，用了约九十年才完成。它坐在三条江交汇的江边，古代工匠还设计了排水道，帮助保护佛像。",
-      "intro_en": "The Leshan Giant Buddha in Sichuan was carved into a riverside cliff during the Tang dynasty, a project that took about ninety years. It sits where three rivers meet, and ancient builders included drainage channels to help protect the sculpture.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/779/"
-      ],
+      "era_zh": "约 713–803 年开凿",
+      "era_en": "Carved c. 713–803",
+      "intro_zh": "这是一尊依山凿刻的弥勒佛坐像，高约 71 米，坐落在三条江交汇处。开凿工程前后持续约九十年。",
+      "intro_en": "Carved into the hillside where three rivers meet, this seated Maitreya Buddha stands about 71 metres tall. The work took roughly ninety years to complete.",
       "image": {
         "thumb": "images/leshan-buddha.webp",
         "alt_zh": "依山凿刻的乐山大佛",
@@ -242,7 +637,65 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "leshan-buddha 乐山大佛 the leshan giant buddha 四川乐山 leshan, sichuan 唐代开凿，约 713–803 年 carved during the tang dynasty, about 713–803 乐山大佛在四川，是一座依山凿刻出来的石佛，开凿于唐代，用了约九十年才完成。它坐在三条江交汇的江边，古代工匠还设计了排水道，帮助保护佛像。 the leshan giant buddha in sichuan was carved into a riverside cliff during the tang dynasty, a project that took about ninety years. it sits where three rivers meet, and ancient builders included drainage channels to help protect the sculpture. jan kranendonk cc0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/779/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leshan_Giant_Buddha",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "约 713–803 年，历时约九十年",
+          "en": "c. 713–803, about ninety years",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "高约 71 米的弥勒佛坐像",
+          "en": "Seated Maitreya, about 71 metres tall",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "location",
+          "zh": "三江交汇处",
+          "en": "Confluence of three rivers",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "creator",
+          "zh": "海通和尚发起",
+          "en": "Initiated by the monk Haitong",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1996 年世界文化与自然双遗产",
+          "en": "Mixed World Heritage since 1996",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "leshan-buddha 乐山大佛 the leshan giant buddha 四川乐山 leshan, sichuan 约 713–803 年开凿 carved c. 713–803 这是一尊依山凿刻的弥勒佛坐像，高约 71 米，坐落在三条江交汇处。开凿工程前后持续约九十年。 carved into the hillside where three rivers meet, this seated maitreya buddha stands about 71 metres tall. the work took roughly ninety years to complete. jan kranendonk cc0"
     },
     {
       "id": "humble-administrators-garden",
@@ -252,13 +705,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Humble Administrator's Garden",
       "location_zh": "江苏苏州",
       "location_en": "Suzhou, Jiangsu",
-      "era_zh": "明代始建",
-      "era_en": "First laid out in the Ming dynasty",
-      "intro_zh": "拙政园是苏州古典园林中很有代表性的一座，明代由一位辞官回乡的人修建。园里以水为中心，亭子、走廊和花窗让游人每走一步都看到新的景色。",
-      "intro_en": "The Humble Administrator's Garden is one of the classical gardens of Suzhou, first laid out in the Ming dynasty by a retired official. Water lies at its heart; pavilions, corridors and carved windows reveal a new view at every turn.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/813/"
-      ],
+      "era_zh": "1509 年始建",
+      "era_en": "First laid out in 1509",
+      "intro_zh": "明代御史王献臣辞官回乡后修建了这座园林。园中以水为中心，亭子、走廊和花窗让景色层层展开。",
+      "intro_en": "The garden was laid out by the Ming official Wang Xianchen after he retired to Suzhou. Water lies at its heart, with pavilions, corridors and carved windows opening up new views.",
       "image": {
         "thumb": "images/humble-administrators-garden.webp",
         "alt_zh": "苏州拙政园的水面与亭台",
@@ -272,7 +722,65 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "humble-administrators-garden 拙政园 the humble administrator's garden 江苏苏州 suzhou, jiangsu 明代始建 first laid out in the ming dynasty 拙政园是苏州古典园林中很有代表性的一座，明代由一位辞官回乡的人修建。园里以水为中心，亭子、走廊和花窗让游人每走一步都看到新的景色。 the humble administrator's garden is one of the classical gardens of suzhou, first laid out in the ming dynasty by a retired official. water lies at its heart; pavilions, corridors and carved windows reveal a new view at every turn. ray in manila cc by 2.0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/813/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Humble_Administrator%27s_Garden",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "1509 年始建",
+          "en": "First laid out in 1509",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "creator",
+          "zh": "王献臣",
+          "en": "Wang Xianchen",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "以水为中心",
+          "en": "Centred on water",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "feature",
+          "zh": "亭台、走廊、花窗",
+          "en": "Pavilions, corridors, carved windows",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1997 年世界遗产",
+          "en": "World Heritage since 1997",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "humble-administrators-garden 拙政园 the humble administrator's garden 江苏苏州 suzhou, jiangsu 1509 年始建 first laid out in 1509 明代御史王献臣辞官回乡后修建了这座园林。园中以水为中心，亭子、走廊和花窗让景色层层展开。 the garden was laid out by the ming official wang xianchen after he retired to suzhou. water lies at its heart, with pavilions, corridors and carved windows opening up new views. ray in manila cc by 2.0"
     },
     {
       "id": "potala-palace",
@@ -282,13 +790,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Potala Palace",
       "location_zh": "中国西藏拉萨",
       "location_en": "Lhasa, Tibet Autonomous Region, China",
-      "era_zh": "7 世纪始建，17 世纪大规模重建",
-      "era_en": "First built in the 7th century; greatly rebuilt from the 1600s",
-      "intro_zh": "布达拉宫矗立在中国西藏拉萨的红山上，最早建于 7 世纪，17 世纪又大规模重建。白宫和红宫层层叠叠，远看像从山顶长出来，是藏式建筑的杰出代表。",
-      "intro_en": "The Potala Palace rises on Red Hill in Lhasa, Tibet Autonomous Region, China. First built in the seventh century and greatly rebuilt from the 1600s, its White and Red Palaces stack up the slope so that from afar it looks as if it grew out of the mountain.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/707/"
-      ],
+      "era_zh": "7 世纪始建，17 世纪重建",
+      "era_en": "Founded in the 7th century, rebuilt from the 1600s",
+      "intro_zh": "宫殿依红山而建，由白宫和红宫组成，曾是达赖喇嘛的冬宫。17 世纪的大规模重建形成了今天的规模。",
+      "intro_en": "Built on Red Hill, the palace comprises the White and Red Palaces and was the winter residence of the Dalai Lamas. A major rebuilding from the 1600s gave it its present form.",
       "image": {
         "thumb": "images/potala-palace.webp",
         "alt_zh": "拉萨红山上的布达拉宫",
@@ -302,7 +807,66 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "potala-palace 布达拉宫 the potala palace 中国西藏拉萨 lhasa, tibet autonomous region, china 7 世纪始建，17 世纪大规模重建 first built in the 7th century; greatly rebuilt from the 1600s 布达拉宫矗立在中国西藏拉萨的红山上，最早建于 7 世纪，17 世纪又大规模重建。白宫和红宫层层叠叠，远看像从山顶长出来，是藏式建筑的杰出代表。 the potala palace rises on red hill in lhasa, tibet autonomous region, china. first built in the seventh century and greatly rebuilt from the 1600s, its white and red palaces stack up the slope so that from afar it looks as if it grew out of the mountain. ondřej žváček cc by 2.5"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/707/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Potala_Palace",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "7 世纪始建，17 世纪重建",
+          "en": "Founded in the 7th century, rebuilt from the 1600s",
+          "source_ids": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "key": "creator",
+          "zh": "松赞干布",
+          "en": "Songtsen Gampo",
+          "source_ids": [
+            "s2"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "白宫与红宫",
+          "en": "White and Red Palaces",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "function",
+          "zh": "达赖喇嘛冬宫",
+          "en": "Winter palace of the Dalai Lamas",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1994 年世界遗产",
+          "en": "World Heritage since 1994",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "potala-palace 布达拉宫 the potala palace 中国西藏拉萨 lhasa, tibet autonomous region, china 7 世纪始建，17 世纪重建 founded in the 7th century, rebuilt from the 1600s 宫殿依红山而建，由白宫和红宫组成，曾是达赖喇嘛的冬宫。17 世纪的大规模重建形成了今天的规模。 built on red hill, the palace comprises the white and red palaces and was the winter residence of the dalai lamas. a major rebuilding from the 1600s gave it its present form. ondřej žváček cc by 2.5"
     },
     {
       "id": "fujian-tulou",
@@ -312,13 +876,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "Fujian Tulou",
       "location_zh": "福建",
       "location_en": "Fujian",
-      "era_zh": "主要为明清时期",
-      "era_en": "Mostly Ming and Qing periods",
-      "intro_zh": "福建土楼是用夯土筑成的大型圆形或方形民居，主要建于明清时期，供一个家族共同居住。厚厚的土墙围着院子，既有防御作用，也冬暖夏凉。",
-      "intro_en": "Fujian Tulou are large round or square earthen houses, mostly built in the Ming and Qing periods for whole clans to live together. Their thick rammed-earth walls enclose a courtyard, offering protection and keeping rooms cool in summer and warm in winter.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/1113/"
-      ],
+      "era_zh": "13—20 世纪陆续营建",
+      "era_en": "Built between the 13th and 20th centuries",
+      "intro_zh": "这种圆形或方形的夯土楼供整个家族共同居住，外墙厚实，只在高层开向外部的窗，兼有防御作用。",
+      "intro_en": "These round or square rammed-earth houses shelter entire clans. With thick outer walls and windows opening outward only above the ground floor, they also served as fortifications.",
       "image": {
         "thumb": "images/fujian-tulou.webp",
         "alt_zh": "福建土楼的一角",
@@ -332,7 +893,67 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "fujian-tulou 福建土楼 fujian tulou 福建 fujian 主要为明清时期 mostly ming and qing periods 福建土楼是用夯土筑成的大型圆形或方形民居，主要建于明清时期，供一个家族共同居住。厚厚的土墙围着院子，既有防御作用，也冬暖夏凉。 fujian tulou are large round or square earthen houses, mostly built in the ming and qing periods for whole clans to live together. their thick rammed-earth walls enclose a courtyard, offering protection and keeping rooms cool in summer and warm in winter. hgshg cc by-sa 4.0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/1113/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fujian_Tulou",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "period",
+          "zh": "13—20 世纪",
+          "en": "Built between the 13th and 20th centuries",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "note": "英文维基作 12—20 世纪；取两者交集"
+        },
+        {
+          "key": "form",
+          "zh": "圆形或方形夯土楼",
+          "en": "Round or square rammed-earth houses",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "function",
+          "zh": "家族共居、防御",
+          "en": "Communal living and defence",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "feature",
+          "zh": "厚墙、高层才开外窗",
+          "en": "Thick walls, outer windows only above ground floor",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "2008 年世界遗产",
+          "en": "World Heritage since 2008",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "fujian-tulou 福建土楼 fujian tulou 福建 fujian 13—20 世纪陆续营建 built between the 13th and 20th centuries 这种圆形或方形的夯土楼供整个家族共同居住，外墙厚实，只在高层开向外部的窗，兼有防御作用。 these round or square rammed-earth houses shelter entire clans. with thick outer walls and windows opening outward only above the ground floor, they also served as fortifications. hgshg cc by-sa 4.0"
     },
     {
       "id": "lijiang-old-town",
@@ -342,13 +963,10 @@ window.OUR_CHINA_DATA = {
       "name_en": "The Old Town of Lijiang",
       "location_zh": "云南丽江",
       "location_en": "Lijiang, Yunnan",
-      "era_zh": "约有八百多年历史",
-      "era_en": "More than 800 years of history",
-      "intro_zh": "丽江古城在云南，是纳西族聚居的古城，有八百多年历史。小桥、流水和瓦屋顶沿着街巷展开，古城没有城墙，却有自己独特的水系和集市。",
-      "intro_en": "The Old Town of Lijiang in Yunnan is a Naxi settlement with more than 800 years of history. Bridges, streams and tiled roofs line its lanes; the town has no city wall, but it has a distinctive water system and lively markets.",
-      "source_urls": [
-        "https://whc.unesco.org/en/list/811/"
-      ],
+      "era_zh": "至少 800 年历史",
+      "era_en": "At least 800 years of history",
+      "intro_zh": "纳西族在这里聚居，房屋多为木结构、瓦屋顶。古城沿街巷分布着小桥和流水，曾是茶马古道上的商贸集散地。",
+      "intro_en": "A Naxi settlement of timber-framed, tile-roofed houses, the town follows lanes crossed by bridges and streams. It was a trading centre on the Ancient Tea Horse Road.",
       "image": {
         "thumb": "images/lijiang-old-town.webp",
         "alt_zh": "丽江古城的街道与小桥",
@@ -362,7 +980,75 @@ window.OUR_CHINA_DATA = {
         "verified_on": "2026-12-17",
         "modified": "已缩放至 640px 并转为 WebP（q80）"
       },
-      "search": "lijiang-old-town 丽江古城 the old town of lijiang 云南丽江 lijiang, yunnan 约有八百多年历史 more than 800 years of history 丽江古城在云南，是纳西族聚居的古城，有八百多年历史。小桥、流水和瓦屋顶沿着街巷展开，古城没有城墙，却有自己独特的水系和集市。 the old town of lijiang in yunnan is a naxi settlement with more than 800 years of history. bridges, streams and tiled roofs line its lanes; the town has no city wall, but it has a distinctive water system and lively markets. chiraljon cc by 2.0"
+      "sources": [
+        {
+          "id": "s1",
+          "label_zh": "UNESCO 世界遗产中心",
+          "label_en": "UNESCO World Heritage",
+          "url": "https://whc.unesco.org/en/list/811/",
+          "accessed_on": "2026-12-17"
+        },
+        {
+          "id": "s2",
+          "label_zh": "维基百科",
+          "label_en": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang",
+          "accessed_on": "2026-12-17"
+        }
+      ],
+      "facts": [
+        {
+          "key": "location",
+          "zh": "云南丽江",
+          "en": "Lijiang, Yunnan",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "period",
+          "zh": "至少 800 年历史",
+          "en": "At least 800 years of history",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "note": "UNESCO 作 800 年、英文维基作 1000+ 年；取两来源均成立的下界"
+        },
+        {
+          "key": "creator",
+          "zh": "纳西族",
+          "en": "The Naxi people",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "form",
+          "zh": "木结构瓦屋顶民居、水系与桥梁",
+          "en": "Timber-framed tile-roofed houses, waterways and bridges",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "function",
+          "zh": "茶马古道商贸集散地",
+          "en": "Trading centre on the Tea Horse Road",
+          "source_ids": [
+            "s1"
+          ]
+        },
+        {
+          "key": "status",
+          "zh": "1997 年世界遗产",
+          "en": "World Heritage since 1997",
+          "source_ids": [
+            "s1"
+          ]
+        }
+      ],
+      "search": "lijiang-old-town 丽江古城 the old town of lijiang 云南丽江 lijiang, yunnan 至少 800 年历史 at least 800 years of history 纳西族在这里聚居，房屋多为木结构、瓦屋顶。古城沿街巷分布着小桥和流水，曾是茶马古道上的商贸集散地。 a naxi settlement of timber-framed, tile-roofed houses, the town follows lanes crossed by bridges and streams. it was a trading centre on the ancient tea horse road. chiraljon cc by 2.0"
     }
   ]
 };

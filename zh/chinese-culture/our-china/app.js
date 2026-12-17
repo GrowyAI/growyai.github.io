@@ -4,7 +4,7 @@
   var DATA = window.OUR_CHINA_DATA;
   var grid = document.getElementById('grid');
   if (!DATA || !DATA.items) {
-    grid.textContent = '数据未加载，请先运行 python build_data.py';
+    grid.textContent = '内容暂时无法显示，请稍后重试。';
     return;
   }
 
@@ -16,38 +16,34 @@
     zh: {
       back: '← 返回',
       title: '我们的中国 · 建筑',
-      attribution: '图片版权与署名 →',
-      searchPlaceholder: '搜索名称…',
-      location: '所在地',
-      era: '年代',
+      attribution: '图片来源与授权 →',
+      searchPlaceholder: '搜索…',
       sources: '资料来源',
       imageCredit: '图片',
-      listenZh: '中文朗读',
-      listenEn: '英文朗读',
-      resultCount: '共 {n} 处',
-      notFound: '没有找到匹配的建筑。',
-      imageFallback: '图片暂时无法加载',
-      viewOnCommons: '在 Commons 查看原图 ↗',
-      introZh: '中文简介',
-      introEn: '英文简介'
+      listenZh: '听中文',
+      listenEn: '听英文',
+      resultCount: '共{n}条',
+      notFound: '无匹配结果',
+      imageFallback: '图片暂时无法显示',
+      viewOriginal: '查看原图 ↗',
+      introZh: '简介',
+      introEn: 'Introduction'
     },
     en: {
       back: '← Back',
       title: 'Our China · Architecture',
-      attribution: 'Image credits & licenses →',
-      searchPlaceholder: 'Search names…',
-      location: 'Location',
-      era: 'Period',
+      attribution: 'Image credits →',
+      searchPlaceholder: 'Search…',
       sources: 'Sources',
       imageCredit: 'Image',
       listenZh: 'Listen in Chinese',
       listenEn: 'Listen in English',
-      resultCount: '{n} places',
-      notFound: 'No matching place found.',
+      resultCount: '{n} items',
+      notFound: 'No matches',
       imageFallback: 'Image unavailable',
-      viewOnCommons: 'View original on Commons ↗',
+      viewOriginal: 'View original ↗',
       introZh: 'Chinese',
-      introEn: 'English'
+      introEn: 'Introduction'
     }
   };
 
@@ -199,7 +195,7 @@
     figure.appendChild(img);
     var caption = el('figcaption', 'credit-line');
     caption.appendChild(el('span', '', item.image.author + ' · ' + item.image.license));
-    var link = el('a', '', 'Commons ↗');
+    var link = el('a', '', t('viewOriginal'));
     link.href = item.image.page_url;
     link.target = '_blank';
     link.rel = 'noopener';
@@ -213,7 +209,7 @@
     if (!item || !img.parentNode) return;
     var box = el('div', 'image-fallback');
     box.appendChild(el('span', '', t('imageFallback')));
-    var link = el('a', '', t('viewOnCommons'));
+    var link = el('a', '', t('viewOriginal'));
     link.href = item.image.page_url;
     link.target = '_blank';
     link.rel = 'noopener';
@@ -292,8 +288,11 @@
     card.appendChild(el('h2', 'detail-title', detailName(item)));
 
     var meta = el('p', 'detail-meta');
-    meta.textContent = (uiLang() === 'en' ? item.location_en : item.location_zh)
-      + ' · ' + (uiLang() === 'en' ? item.era_en : item.era_zh);
+    var metaZh = item.location_zh + ' · ' + item.era_zh;
+    var metaEn = item.location_en + ' · ' + item.era_en;
+    meta.textContent = state.lang === 'both'
+      ? metaZh + ' / ' + metaEn
+      : (state.lang === 'en' ? metaEn : metaZh);
     card.appendChild(meta);
 
     card.appendChild(imageNode(item, true));
@@ -306,10 +305,10 @@
     var sources = el('section', 'sources');
     sources.appendChild(el('h3', '', t('sources')));
     var list = el('ul');
-    item.source_urls.forEach(function (url) {
+    item.sources.forEach(function (source) {
       var li = el('li');
-      var a = el('a', '', url.replace(/^https?:\/\//, ''));
-      a.href = url;
+      var a = el('a', '', uiLang() === 'en' ? source.label_en : source.label_zh);
+      a.href = source.url;
       a.target = '_blank';
       a.rel = 'noopener';
       li.appendChild(a);

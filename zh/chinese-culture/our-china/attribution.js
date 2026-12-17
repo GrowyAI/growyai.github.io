@@ -13,7 +13,7 @@
     });
   }
   if (!DATA || !DATA.items) {
-    body.textContent = '数据未加载，请先运行 python build_data.py';
+    body.textContent = '图片信息暂时无法显示，请稍后重试。';
     return;
   }
 
@@ -44,7 +44,7 @@
     tr.appendChild(name);
 
     var source = cell('');
-    source.appendChild(link(item.image.page_url, item.image.commons_file));
+    source.appendChild(link(item.image.page_url, '文件页 ↗'));
     source.appendChild(document.createElement('br'));
     source.appendChild(link(item.image.original_url, '原图 ↗'));
     tr.appendChild(source);
@@ -57,7 +57,7 @@
 
     var changes = cell(item.image.modified);
     var verified = document.createElement('small');
-    verified.textContent = '核验：' + item.image.verified_on;
+    verified.textContent = '更新：' + item.image.verified_on;
     changes.appendChild(verified);
     tr.appendChild(changes);
 

@@ -15,8 +15,10 @@ OUTPUT = HERE / "data" / "landmarks-inline.js"
 REQUIRED = (
     "id", "order", "category", "name_zh", "name_en",
     "location_zh", "location_en", "era_zh", "era_en",
-    "intro_zh", "intro_en", "source_urls", "image",
+    "intro_zh", "intro_en", "sources", "facts", "image",
 )
+SOURCE_REQUIRED = ("id", "label_zh", "label_en", "url", "accessed_on")
+FACT_REQUIRED = ("key", "zh", "en", "source_ids")
 IMAGE_REQUIRED = (
     "thumb", "alt_zh", "alt_en", "commons_file", "author",
     "license", "license_url", "page_url", "original_url",
@@ -46,8 +48,20 @@ def main():
             raise RuntimeError(f"{item['id']}: image missing {missing_image}")
         if not (HERE / item["image"]["thumb"]).is_file():
             raise RuntimeError(f"{item['id']}: missing thumbnail {item['image']['thumb']}")
-        if not item["source_urls"]:
-            raise RuntimeError(f"{item['id']}: source_urls is empty")
+        source_ids = set()
+        for source in item["sources"]:
+            missing_source = [key for key in SOURCE_REQUIRED if key not in source]
+            if missing_source:
+                raise RuntimeError(f"{item['id']}: source missing {missing_source}")
+            source_ids.add(source["id"])
+        if not item["facts"]:
+            raise RuntimeError(f"{item['id']}: facts is empty")
+        for fact in item["facts"]:
+            missing_fact = [key for key in FACT_REQUIRED if key not in fact]
+            if missing_fact:
+                raise RuntimeError(f"{item['id']}: fact missing {missing_fact}")
+            if not fact["source_ids"] or not set(fact["source_ids"]) <= source_ids:
+                raise RuntimeError(f"{item['id']}: fact has invalid source_ids")
 
         search_blob = " ".join(
             str(value)
