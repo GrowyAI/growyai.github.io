@@ -14,7 +14,7 @@
 
   var I18N = {
     zh: {
-      back: '返回',
+      back: '← 返回',
       title: '我们的中国 · 建筑',
       attribution: '图片版权与署名 →',
       searchPlaceholder: '搜索名称…',
@@ -32,7 +32,7 @@
       introEn: '英文简介'
     },
     en: {
-      back: 'Back',
+      back: '← Back',
       title: 'Our China · Architecture',
       attribution: 'Image credits & licenses →',
       searchPlaceholder: 'Search names…',

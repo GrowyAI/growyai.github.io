@@ -6,7 +6,7 @@
 
   var backTop = document.getElementById('backTop');
   if (backTop) {
-    backTop.textContent = '返回';
+    backTop.textContent = '← 返回';
     backTop.addEventListener('click', function () {
       if (window.history && window.history.length > 1) window.history.back();
       else window.location.href = 'index.html';
