@@ -1,0 +1,192 @@
+{
+  "id": "aap-baby-vitamin-iron-supplements",
+  "stage": "baby",
+  "module": "feeding-nutrition",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx",
+  "title_en": "Where We Stand: Vitamin D & Iron Supplements for Babies",
+  "updated": "2022-05-24",
+  "body_en": "The American Academy of Pediatrics (AAP) recommends infants be fed breast milk (also known as human milk) exclusively for the first 6 months after birth. Human milk contains a natural balance of vitamins, especially C, E and the B vitamins. So, if you and your baby are both healthy, and you are well nourished, your child may not require any supplements of these vitamins. However, breastfed infants need supplemental vitamin D. \nWhy do babies need vitamin D supplements?\nOur bodies need sunlight to produce vitamin D, which is why exposure to sunlight is good in moderation. However, children should wear sunscreen, hats, and protective clothing when outdoors for extended periods of time to prevent sunburn and reduce the risk of skin cancer later in life. For this reason, the AAP recommends that all infants receive a vitamin D supplement (unless they are consuming more than 27 ounces per day of commercial formula that has the vitamin D supplement added.\n How much vitamin D do babies need?\nVitamin D supplements of 400 IU (10 mcg) per day are recommended for babies up until age one year, with 600 IU (15 mcg) per day for children over one year. Talk to your\npediatrician about supplemental vitamin D drops.\nDo babies need iron supplements?\nFor the first four months, your breastfed baby needs no additional iron. The iron in their body at birth was enough for their initial growth. But now the reserves will be low and as their growth increases, so will their need for iron. At four months of age infants who are partially or completely breastfeeding should be supplemented with 1 mg/kg per day of oral iron until appropriate iron-containing complementary foods (including iron-fortified cereals) are introduced in their diet.\nUniversal screening for iron deficiency\nThe AAP recommends that all babies be screened at 12 months of age for iron deficiency and iron deficiency anemia. See Anemia and Your Child: Parent FAQs for more information.\nIf there were pregnancy or birth complications such as diabetes, low birth weight, or prematurity, or if your baby was small for gestational age and is taking breast milk, iron supplementation may start in the first month after birth. Fortunately, once you start your baby on solid foods, they’ll also receive iron from meats, iron-fortified cereals and green vegetables.\nMore information \nVitamin D Deficiency and Rickets \nWhere We Stand: Vitamins\nTips to Reduce Arsenic in Your Baby's Diet \nDietary Supplements for Toddlers\n Article Body \n Last Updated\n 5/24/2022\n Source\n Adapted from Caring for Your Baby and Young Child: Birth to Age 5 7th Edition (Copyright © 2019 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "The American Academy of Pediatrics (AAP) recommends infants be fed breast milk (also known as human milk) exclusively for the first 6 months after birth",
+      "zh": "美国儿科学会（AAP）建议婴儿出生后头 6 个月纯母乳喂养。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "Human milk contains a natural balance of vitamins, especially C, E and the B vitamins",
+      "zh": "人乳含有天然平衡的维生素，尤其是 C、E 和 B 族维生素。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "So, if you and your baby are both healthy, and you are well nourished, your child may not require any supplements of these vitamins",
+      "zh": "所以，如果你和宝宝都健康、你营养良好，孩子可能不需要补充这些维生素。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "However, breastfed infants need supplemental vitamin D",
+      "zh": "不过，母乳宝宝需要补充维生素 D。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Our bodies need sunlight to produce vitamin D, which is why exposure to sunlight is good in moderation",
+      "zh": "我们的身体需要阳光来产生维生素 D，这就是为什么适度晒太阳有益。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "However, children should wear sunscreen, hats, and protective clothing when outdoors for extended periods of time to prevent sunburn and reduce the risk of skin cancer later in life",
+      "zh": "但孩子长时间在户外时应涂防晒霜、戴帽子、穿防护服，以防晒伤、降低日后皮肤癌风险。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "For this reason, the AAP recommends that all infants receive a vitamin D supplement (unless they are consuming more than 27 ounces per day of commercial formula that has the vitamin D supplement added",
+      "zh": "为此，AAP 建议所有婴儿补充维生素 D（除非他们每天喝超过 27 盎司添加了维生素 D 的商业配方奶）。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Vitamin D supplements of 400 IU (10 mcg) per day are recommended for babies up until age one year, with 600 IU (15 mcg) per day for children over one year",
+      "zh": "1 岁前宝宝建议每天补充 400 IU（10 微克）维生素 D；1 岁以上儿童每天 600 IU（15 微克）。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "就医",
+      "en": "Talk to your pediatrician about supplemental vitamin D drops",
+      "zh": "和儿科医生谈谈补充维生素 D 滴剂。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        4
+      ],
+      "domain": "进食与营养",
+      "en": "For the first four months, your breastfed baby needs no additional iron",
+      "zh": "头四个月，母乳宝宝不需要额外补铁。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        4
+      ],
+      "domain": "健康",
+      "en": "The iron in their body at birth was enough for their initial growth",
+      "zh": "他们出生时体内的铁足够最初的生长。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        4,
+        6
+      ],
+      "domain": "健康",
+      "en": "But now the reserves will be low and as their growth increases, so will their need for iron",
+      "zh": "但现在储备会变低，随着生长加快，对铁的需求也会增加。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        4,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "At four months of age infants who are partially or completely breastfeeding should be supplemented with 1 mg/kg per day of oral iron until appropriate iron-containing complementary foods (including iron-fortified cereals) are introduced in their diet",
+      "zh": "4 个月大时，部分或完全母乳喂养的婴儿应每天补充每公斤体重 1 毫克口服铁，直到饮食中引入含铁的辅食（包括强化铁谷物）。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        12,
+        12
+      ],
+      "domain": "就医",
+      "en": "Universal screening for iron deficiency The AAP recommends that all babies be screened at 12 months of age for iron deficiency and iron deficiency anemia",
+      "zh": "普遍筛查缺铁：AAP 建议所有宝宝在 12 个月大时筛查缺铁和缺铁性贫血。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "If there were pregnancy or birth complications such as diabetes, low birth weight, or prematurity, or if your baby was small for gestational age and is taking breast milk, iron supplementation may start in the first month after birth",
+      "zh": "如果有妊娠或分娩并发症，如糖尿病、低出生体重或早产，或宝宝是小于胎龄儿且吃母乳，铁补充可能在出生后第一个月就开始。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Fortunately, once you start your baby on solid foods, they’ll also receive iron from meats, iron-fortified cereals and green vegetables",
+      "zh": "幸运的是，一旦开始给宝宝吃固体食物，他们也会从肉类、强化铁谷物和绿色蔬菜中获得铁。",
+      "kind": "发展描述"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对；跳过尾部延伸阅读"
+}

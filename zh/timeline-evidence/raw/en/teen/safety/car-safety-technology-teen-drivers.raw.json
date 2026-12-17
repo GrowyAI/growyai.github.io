@@ -1,0 +1,80 @@
+{
+  "slug": "car-safety-technology-teen-drivers",
+  "url": "https://www.healthychildren.org/English/ages-stages/teen/safety/Pages/Car-Safety-Technology-Teen-Drivers.aspx",
+  "module": "safety",
+  "body_en": "When it comes to driving, teens and technology have a dangerous track record. \nAccording to the American Academy of Pediatrics (AAP) safe driving policy, teens make up 7% of drivers involved in fatal crashes but 13% of those distracted by cell phones at the time. \nThe car safety technologies―listed in this article―are available in more and more cars and are helping keep young drivers safer. \nBuilt-in Car Safety Technology:\nMany newer-model vehicles have built-in driver assistance safety features available, including:\nElectronic stability control (ESC). When a vehicle begins skidding on curvy or slippery roads, this computerized technology automatically applies the brakes to help drivers regain control of the steering. This technology is widely considered the most important vehicle safety advance since the introduction of seat belts and cuts the risk of a fatal single-vehicle crash by 50%. ESC has been required in most vehicles since 2012. Have an earlier model? Check for ESC availability here.\nRear vision cameras. As of May 1, 2018, all but the heaviest new vehicles sold in the United States must have rear vision cameras to help drivers back up safely. The law came about after pediatrician Greg Gulbransen, whose son died after a vehicle backed over him, helped promote awareness about the dangerous blind spot directly behind most vehicles.\nAutomatic braking. These systems use lasers, radar, or even video to gauge if the speed of the vehicle is greater than the speed of objects in front of it. If there's a big speed difference, signaling a potential crash, the system automatically slows or stops the vehicle. \nBlind spot threat detection. This technology alerts drivers when vehicles are near—approaching in the next lane, for example—but not yet visible, making lane changes safer. \nLane-maintenance alerts. Using video, laser or infrared sensors, a lane departure warning system alerts the driver if the vehicle drifts over the lane mark.\nTeen-specific driver safety technology. Automakers may soon offer built-in advanced driver assistance technology that can be tailored to new drivers. Some vehicles already have smart key fobs and other features that limit speed and block certain electronic distractions. Also, some insurance companies provide families with in-vehicle monitoring and feedback devices for new teen drivers.\nParental Control Safe Driving Apps:\nIn addition to in-car technology, a variety of smart phone apps are now available to help parents monitor their teen's driving. Some alert parents if their teen drives faster than a pre-set limit, goes outside certain boundaries or gets in a crash. Some apps warn drivers to slow down and turn off their cell phones if it senses a teen is driving. \nRemember:\nNothing can replace a parent's guidance and supervision to help keep teen drivers safe on the road. Let your teen driver know your expectations for when he or she is behind the wheel. Use our Parent-Teen Driving Agreement to be sure you and your teen agree to your family's \"rules of the road.\" \nAdditional Information:\nDriving Safety\nTeen Driving Agreement\nThe Teen Driver (AAP Policy Statement) \nTraffic Safety Facts – Distracted Driving 2014 (National Highway Traffic Safety Administration) \nDistraction.gov (National Highway Traffic Safety Administration) \n Article Body\n Last Updated\n 9/24/2018\n Source\n American Academy of Pediatrics (Copyright © 2018)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后抄写完整语义单元（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "安全",
+      "en": "According to the American Academy of Pediatrics (AAP) safe driving policy, teens make up 7% of drivers involved in fatal crashes but 13% of those distracted by cell phones at the time. The car safety technologies―listed in this article―are available in more and more cars and are helping keep young drivers safer.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_label": "drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Electronic stability control (ESC). When a vehicle begins skidding on curvy or slippery roads, this computerized technology automatically applies the brakes to help drivers regain control of the steering. This technology is widely considered the most important vehicle safety advance since the introduction of seat belts and cuts the risk of a fatal single-vehicle crash by 50%. ESC has been required in most vehicles since 2012.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_label": "drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Rear vision cameras. As of May 1, 2018, all but the heaviest new vehicles sold in the United States must have rear vision cameras to help drivers back up safely.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_label": "drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Automatic braking. These systems use lasers, radar, or even video to gauge if the speed of the vehicle is greater than the speed of objects in front of it. If there's a big speed difference, signaling a potential crash, the system automatically slows or stops the vehicle.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_label": "new teen drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Teen-specific driver safety technology. Automakers may soon offer built-in advanced driver assistance technology that can be tailored to new drivers. Some vehicles already have smart key fobs and other features that limit speed and block certain electronic distractions. Also, some insurance companies provide families with in-vehicle monitoring and feedback devices for new teen drivers.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_label": "teen drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "In addition to in-car technology, a variety of smart phone apps are now available to help parents monitor their teen's driving. Some alert parents if their teen drives faster than a pre-set limit, goes outside certain boundaries or gets in a crash. Some apps warn drivers to slow down and turn off their cell phones if it senses a teen is driving.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_label": "teen drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Remember: Nothing can replace a parent's guidance and supervision to help keep teen drivers safe on the road. Let your teen driver know your expectations for when he or she is behind the wheel.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    }
+  ]
+}

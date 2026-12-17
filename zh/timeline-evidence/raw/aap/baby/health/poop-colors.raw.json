@@ -1,0 +1,176 @@
+{
+  "id": "aap-baby-poop-colors",
+  "stage": "baby",
+  "module": "health",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
+  "title_en": "The Many Colors of Baby Poop",
+  "updated": "2024-07-11",
+  "body_en": "By: Laura Jana, MD, FAAP & Jennifer Shu, MD, FAAP\nLong after adjusting to parenthood and your role as principal poop watcher and wiper, you may still find yourself fretting over changes in the color of your baby's poop.\nIn reality, once your baby has pooped enough to get rid of the tarry meconium, all the varying shades of yellow, brown, and even green that may follow are considered perfectly acceptable. Mustardy yellow is the color of choice for most breastfed babies. For those who are formula fed, it's yellow-tan with hints of green.\nBeing presented with a changing palette of colors in your baby's diaper is not uncommon—particularly later on when your baby is introduced to solid foods and snotty nose colds, both of which can add new shades and substance to the mix. \nBlack, white and shades of red\nA few colors of baby poop, should you see them, always warrant discussion with your baby's doctor.\nRed\nSeeing red can mean blood, especially in the newborn period when your baby isn't eating or drinking anything red colored that could be mistaken for blood when it comes out the other end.\nBlood should not signal you to panic immediately, but you should bring it to the attention of your pediatrician. They can help sort out the cause of red stools. It is not uncommon for babies to swallow some blood during delivery that presents itself shortly thereafter—in either the baby's spit-up or poop.\nAdditionally, in the case of blood-streaked spit-up, remember to consider whether your own sore, cracked nipples might be the source. In any case, any amount of bloody poop should be evaluated because it can be a sign of a problem.\nBlack\n Black-colored poop is worth paying attention to because blood typically turns from red to black over time in the intestinal tract. Remember that this black color alert does not apply to your baby's first few meconium bowel movements, which you can fully expect to be black and tarry looking without having to be concerned about blood.\nWhite\n White poop is quite rare but needs to be brought to the attention of a doctor as soon as possible. Pale poop that's lacking in color can be caused by an underlying liver problem. The earlier it is assessed, the better, for peace of mind or for important medical management.\nMore information\nRed Stools in Children: Common Causes\nBaby's First Days: Bowel Movements & Urination\n Stools - Unusual Color (KidsDoc SymptomViewer)\nPoop: What's Normal & When to Worry (HealthyChildren Podcast)​\nAbout Dr. Jana\nLaura A. Jana, MD, FAAP, is a pediatrician and mother of 3 with a faculty appointment at the Penn State University Edna Bennett Pierce Prevention Research Center. She is the author of more than 30 parenting and children's books and serves as an early childhood expert/contributor for organizations including the Maternal and Child Health Bureau, Primrose Schools, and US News & World Report. She lives in Omaha, NE.\nAbout Dr. Shu\nJennifer Shu, MD, FAAP serves as the medical editor of HealthyChildren.org and provides oversight and direction for the site in conjunction with the staff editor. Dr. Shu is a practicing pediatrician at Children's Medical Group in Atlanta, Georgia, and she is also a mom. She earned her medical degree at the Medical College of Virginia in Richmond and specialized in pediatrics at the University of California, San Francisco. Her experience includes working in private practice, as well as working in an academic medical center. She served as director of the normal newborn nursery at Dartmouth-Hitchcock Medical Center in New Hampshire. Dr. Shu is also co-author of Food Fights and Heading Home with Your Newborn published by the American Academy of Pediatrics.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "In reality, once your baby has pooped enough to get rid of the tarry meconium, all the varying shades of yellow, brown, and even green that may follow are considered perfectly acceptable",
+      "zh": "实际上，一旦宝宝排完柏油样的胎便，之后出现的各种黄色、棕色甚至绿色都被认为完全正常。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "Mustardy yellow is the color of choice for most breastfed babies",
+      "zh": "芥末黄是大多数母乳宝宝的理想颜色。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "For those who are formula fed, it's yellow-tan with hints of green",
+      "zh": "配方奶喂养的宝宝则是黄褐色，带点绿色。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Being presented with a changing palette of colors in your baby's diaper is not uncommon—particularly later on when your baby is introduced to solid foods and snotty nose colds, both of which can add new shades and substance to the mix",
+      "zh": "尿布里颜色不断变化并不少见——尤其在添加辅食和感冒流鼻涕之后，两者都会给大便增添新的颜色和质地。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "Black, white and shades of red A few colors of baby poop, should you see them, always warrant discussion with your baby's doctor",
+      "zh": "有几种颜色一旦出现，都一定要和宝宝医生讨论。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "Red Seeing red can mean blood, especially in the newborn period when your baby isn't eating or drinking anything red colored that could be mistaken for blood when it comes out the other end",
+      "zh": "红色可能意味着血，尤其在新生儿期，因为宝宝没吃任何红色的东西，不太可能把食物误当成血排出。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "Blood should not signal you to panic immediately, but you should bring it to the attention of your pediatrician",
+      "zh": "看到血不必立刻恐慌，但应该告诉儿科医生。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "They can help sort out the cause of red stools",
+      "zh": "医生能帮你弄清红色大便的原因。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "It is not uncommon for babies to swallow some blood during delivery that presents itself shortly thereafter—in either the baby's spit-up or poop",
+      "zh": "宝宝在分娩时吞下一些血并不少见，不久后会通过吐奶或大便表现出来。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "Additionally, in the case of blood-streaked spit-up, remember to consider whether your own sore, cracked nipples might be the source",
+      "zh": "另外，如果吐奶带血丝，记得考虑是不是你自己乳头酸痛皲裂造成的。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "In any case, any amount of bloody poop should be evaluated because it can be a sign of a problem",
+      "zh": "无论如何，任何量的血便都应评估，因为它可能是问题的信号。",
+      "kind": "警示信号"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "Black Black-colored poop is worth paying attention to because blood typically turns from red to black over time in the intestinal tract",
+      "zh": "黑色大便值得注意，因为血液在肠道里通常会随时间从红变黑。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "Remember that this black color alert does not apply to your baby's first few meconium bowel movements, which you can fully expect to be black and tarry looking without having to be concerned about blood",
+      "zh": "记住，黑色警报不适用于宝宝最初几次胎便——那时排黑亮柏油样的大便完全正常，不用担心血。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "White White poop is quite rare but needs to be brought to the attention of a doctor as soon as possible",
+      "zh": "白色大便很少见，但需要尽快让医生查看。",
+      "kind": "警示信号"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "Pale poop that's lacking in color can be caused by an underlying liver problem",
+      "zh": "苍白、缺乏颜色的大便可能由潜在的肝脏问题引起。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "The earlier it is assessed, the better, for peace of mind or for important medical management",
+      "zh": "越早评估越好，无论是为了安心还是重要的医疗处理。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

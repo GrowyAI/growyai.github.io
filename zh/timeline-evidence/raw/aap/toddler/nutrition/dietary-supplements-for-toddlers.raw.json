@@ -1,0 +1,184 @@
+{
+  "id": "aap-toddler-dietary-supplements-for-toddlers",
+  "stage": "toddler",
+  "module": "nutrition",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Dietary-Supplements-for-Toddlers.aspx",
+  "title_en": "Dietary Supplements for Toddlers",
+  "updated": "2017-06-22",
+  "body_en": "​​If you provide your child with selections from each of the basic food groups and let your child experiment with a wide variety of tastes, colors, and textures, he or she should be eating a balanced diet with plenty of vitamins. Some vitamins, such as the fat-soluble vitamins (A and D), may even pose risks; they're stored in the tissues when consumed in excess, and at very high levels could make your child sick. High doses of minerals such as zinc and iron taken over an extended time can have negative effects, as well.\nSupplementation for Some Children\nFor some children, however, supplementation may be important. Your child may need some vitamin and/or mineral supplementation if your family's dietary practices limit the food groups available to him or her. For example, if your household is vegan—a type of strict vegetarian diet including no animal products such as eggs or dairy foods—the American Academy of Pediatrics (AAP) recommends that your child only be on this diet after consultation with your pediatrician or health care provider. It is possible to have a child on a safe vegan diet, but it should be done carefully. There are critical vitamins and minerals which can be deficient in a vegan diet, particularly vitamin B12, vitamin D, iron, vitamin A, calcium, zinc, and riboflavin.  \nChildhood is a critical time for growth and brain development, so particular vitamins and supplements may be recommended. Rickets, for example, is a disease in which the bones soften, and it is associated with inadequate vitamin D intake and decreased exposure to sunlight; although uncommon in the United States, it continues to be reported—especially in children with darker-pigmented skin. Consult your pediatrician about which supplements are needed and the amounts.\nIron Deficiency\nIron deficiency does occur among some young children and can lead to anemia—a condition that limits the ability of the blood to carry oxygen. In some cases, the problem is dietary. Toddlers need to receive at least 15 milligrams of iron a day in their food, but many fail to do so. \nDrinking large quantities of milk may lead to iron deficiency anemia, as the child will be less interested in other foods, some of which are potential sources of iron.\nToo Much Milk?\nIf your child is drinking 24 to 32 ounces (720–960 mL) of milk or less each day, there's little cause for concern. If he or she drinks much more than that and you can't get her to eat more iron-rich foods, consult your pediatrician about adding an iron supplement to his or her diet. In the meantime, continue to give vitamin D drops (600 IU per day after age one) if taking less than 32 ounces of milk per day, and keep offering a wide variety of iron-rich foods so that, eventually, supplementation won't be necessary. \nAdditional Information & Resources: \nFeeding & Nutrition Tips: Your 2-Year-Old \nVitamin D Deficiency and Rickets \nVitamin D & Iron Supplements for Babies: AAP Recommendations\nAnemia and Your Child: Parent FAQs\nDiagnosis and Prevention of Iron Deficiency and Iron Deficiency Anemia in Infants and Young Children (0-3 Years of Age) (AAP Clinical Report) \n​ \n Article Body\n Last Updated\n 6/22/2017\n Source\n Adapted from Caring for Your Baby and Young Child: Birth to Age 5, 6th Edition (Copyright © 2015 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "​​If you provide your child with selections from each of the basic food groups and let your child experiment with a wide variety of tastes, colors, and textures, he or she should be eating a balanced diet with plenty of vitamins",
+      "zh": "只要孩子每类基本食物都吃到、能尝试多种味道颜色质地，就能获得均衡饮食和充足维生素",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Some vitamins, such as the fat-soluble vitamins (A and D), may even pose risks; they're stored in the tissues when consumed in excess, and at very high levels could make your child sick",
+      "zh": "脂溶性维生素（A、D）过量会储存在组织里，剂量很高时可能让孩子生病",
+      "kind": "警示信号",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "High doses of minerals such as zinc and iron taken over an extended time can have negative effects, as well",
+      "zh": "长期大剂量补充锌、铁等矿物质也有负面影响",
+      "kind": "警示信号",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Your child may need some vitamin and/or mineral supplementation if your family's dietary practices limit the food groups available to him or her",
+      "zh": "如果家庭饮食限制某些食物类别，孩子可能需要补充维生素和矿物质",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "For example, if your household is vegan—a type of strict vegetarian diet including no animal products such as eggs or dairy foods—the American Academy of Pediatrics (AAP) recommends that your child only be on this diet after consultation with your pediatrician or health care provider",
+      "zh": "如果家庭是严格素食（纯素），美国儿科学会建议先咨询儿科医生再让孩子这样吃",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "There are critical vitamins and minerals which can be deficient in a vegan diet, particularly vitamin B12, vitamin D, iron, vitamin A, calcium, zinc, and riboflavin",
+      "zh": "纯素饮食可能缺的关键维生素矿物质：B12、D、铁、A、钙、锌、核黄素",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Rickets, for example, is a disease in which the bones soften, and it is associated with inadequate vitamin D intake and decreased exposure to sunlight; although uncommon in the United States, it continues to be reported—especially in children with darker-pigmented skin",
+      "zh": "佝偻病是骨骼软化，与维生素 D 摄入不足、日照少有关；美国少见但仍有报告，肤色较深的孩子尤其如此",
+      "kind": "发展描述",
+      "value": "核心"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "就医",
+      "en": "Consult your pediatrician about which supplements are needed and the amounts",
+      "zh": "该补哪些、补多少，咨询儿科医生",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Iron Deficiency Iron deficiency does occur among some young children and can lead to anemia—a condition that limits the ability of the blood to carry oxygen",
+      "zh": "缺铁确实发生在一些幼儿身上，会导致贫血，降低血液携氧能力",
+      "kind": "发展描述",
+      "value": "核心"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Toddlers need to receive at least 15 milligrams of iron a day in their food, but many fail to do so",
+      "zh": "幼儿每天食物中至少需要 15 毫克铁，但很多人达不到",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Drinking large quantities of milk may lead to iron deficiency anemia, as the child will be less interested in other foods, some of which are potential sources of iron",
+      "zh": "喝太多奶可能导致缺铁性贫血，因为孩子对其他食物（包括铁来源）兴趣下降",
+      "kind": "警示信号",
+      "value": "核心"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "If your child is drinking 24 to 32 ounces (720–960 mL) of milk or less each day, there's little cause for concern",
+      "zh": "每天喝奶 24 到 32 盎司（720-960 毫升）或更少，基本不用担心",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "就医",
+      "en": "If he or she drinks much more than that and you can't get her to eat more iron-rich foods, consult your pediatrician about adding an iron supplement to his or her diet",
+      "zh": "如果喝奶远超这个量、又不肯多吃富含铁的食物，咨询儿科医生是否加铁剂",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "In the meantime, continue to give vitamin D drops (600 IU per day after age one) if taking less than 32 ounces of milk per day, and keep offering a wide variety of iron-rich foods so that, eventually, supplementation won't be necessary",
+      "zh": "每天喝奶不到 32 盎司时，继续补充维生素 D 滴剂（1 岁后每天 600 国际单位），并持续提供多种富含铁的食物",
+      "kind": "行动建议",
+      "value": "核心"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

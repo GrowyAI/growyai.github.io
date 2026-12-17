@@ -1,0 +1,137 @@
+{
+  "id": "aap-baby-signs-of-feeding-difficulties",
+  "stage": "baby",
+  "module": "feeding-nutrition",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Signs-of-Feeding-Difficulties.aspx",
+  "title_en": "Signs of Feeding Difficulties in a 1 Month Old",
+  "updated": "2015-06-24",
+  "body_en": "The following are some possible warning signs of feeding problems, and should be discussed with your pediatrician.\nToo Much Feeding: \nIf \n bottle-fed, the baby is consuming more than 4 to 6 ounces (120 to 180 mL) per feeding. \nShe \n vomits most or all the food after a complete feeding. \nHer \n stools are loose and very watery, eight or more times a day. \n (Keep in mind that breastfed babies normally tend to have much more frequent and looser stools.) \nToo Little Feeding: \nIf \n breastfed, the baby stops feeding after ten minutes or less. \nShe wets fewer than four diapers per day; particularly if she has begun sleeping through the night, she may be feeding inadequately \n (since most babies feed at least once during the night), and may urinate less often and become mildly dehydrated. \nShe has \n infrequent or very hard stools in the first month. \nShe appears hungry, searching for something to suck shortly after feedings. \nShe becomes \n more yellow, instead of less, during the first week. \nFeeding Allergy or Digestive Disturbance: \nYour baby vomits most or all food after a complete feeding. \nShe produces loose and very watery stools eight or more times a day or has blood in the stools.\nShe has a severe skin rash.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "The following are some possible warning signs of feeding problems, and should be discussed with your pediatrician",
+      "zh": "以下是喂养问题的一些可能警示信号，应与你的儿科医生讨论。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "Too Much Feeding: If bottle-fed, the baby is consuming more than 4 to 6 ounces (120 to 180 mL) per feeding",
+      "zh": "吃奶过多：如果是奶瓶喂养，宝宝每次吃奶超过4到6盎司（120到180毫升）。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "She vomits most or all the food after a complete feeding",
+      "zh": "吃饱后，她把大部分或全部食物吐出来。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "Her stools are loose and very watery, eight or more times a day. (Keep in mind that breastfed babies normally tend to have much more frequent and looser stools.) Too Little Feeding: If breastfed, the baby stops feeding after ten minutes or less",
+      "zh": "她大便稀且水分很多，每天八次或更多。（请记住，母乳喂养的宝宝通常大便更频繁、也更稀。）吃奶过少：如果是母乳喂养，她吃十分钟或更短时间后就停止吃奶。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "She wets fewer than four diapers per day; particularly if she has begun sleeping through the night, she may be feeding inadequately (since most babies feed at least once during the night), and may urinate less often and become mildly dehydrated",
+      "zh": "她每天尿湿的尿布少于四块；特别是如果她已经开始整夜睡觉，可能吃得不够（因为大多数宝宝夜里至少吃一次奶），尿尿次数可能减少并出现轻度脱水。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "She has infrequent or very hard stools in the first month",
+      "zh": "出生后第一个月，她排便次数很少或大便很硬。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "She appears hungry, searching for something to suck shortly after feedings",
+      "zh": "她看起来仍然饿，吃完奶后不久就寻找东西吸吮。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "健康",
+      "en": "She becomes more yellow, instead of less, during the first week",
+      "zh": "出生后第一周，她皮肤变得更黄，而不是更淡。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "Feeding Allergy or Digestive Disturbance: Your baby vomits most or all food after a complete feeding",
+      "zh": "喂养过敏或消化紊乱：宝宝吃饱后把大部分或全部食物吐出来。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "She produces loose and very watery stools eight or more times a day or has blood in the stools",
+      "zh": "她每天排出稀薄且水样的大便八次或更多，或大便带血。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "健康",
+      "en": "She has a severe skin rash.",
+      "zh": "她出现严重皮疹。",
+      "kind": "警示信号"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

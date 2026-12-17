@@ -1,0 +1,244 @@
+{
+  "id": "aap-toddler-how-to-share-books-with-2-and-3-year-olds",
+  "stage": "toddler",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/How-to-Share-Books-with-2-and-3-Year-Olds.aspx",
+  "title_en": "How to Share Books with Children 2 and 3 Years Old",
+  "updated": "2021-08-06",
+  "body_en": "​​Even toddlers can enjoy books and learn from sharing books with you. Sharing books with your children can help them learn to talk better and get them ready to listen and learn in school.\nMaking books a part of your child's bedtime routine:\nSet aside 10 to 20 minutes with the TV off for sharing books as part of your regular \n bedtime routine. Regular bedtime routines started when children are young will help prevent future bedtime struggles. Teaching your children how to fall asleep alone by putting them in bed awake helps prevent future night wakings.\nYour 2-year-old child can…\nChoose a book to share.\nEnjoy sharing the same book over and over and over again!\nRepeat some of the words and phrases you say or read.\nAsk you questions, such as: \"What's that?\"\nEnjoy a trip to your local public library for story time or to borrow some books.\nWhat parents can do:\nFind a quiet, comfortable place for book sharing.\nUse book-sharing as a way to calm and comfort your child.\nStart a conversation by repeating an important word your child has just said, You can say: \"Balloon. Lots of balloons. The girl has lots of balloons.\" Then wait for your child to say something more.\nCount pictures and wait for your child to repeat the numbers after you.\nRespond with enthusiasm to your child's questions and comments.\nYour 3-year-old can… \nName the books they want to share with you.\nPretend to read a favorite book aloud to you.\nTell you how a story is like things they have seen or done.\nAsk you questions about books you are enjoying together.\n\"Correct\" you if you skip a word or page in a favorite book.\nTell you the story in a favorite book in their own words.\nWhat parents can do:\nFind a quiet, comfortable place for book sharing.\nAsk your child to tell you about the pictures and the story.\nRespond with enthusiasm to your child's questions and comments.\nAsk your child to show you all the things in a picture that are alike in some way. You can say: \n \"Can you find all the blue things?\" or \"Show me all the things that can fly.\"\nPoint out colors, shapes, numbers in their books.\nTake your child to the local public library to borrow books or to enjoy story time. \nMore information\n 10 Tips to Help Your Child Fall in Love with Reading\n Article Body\n Last Updated\n 8/6/2021\n Source\n American Academy of Pediatrics (Copyright © 2021)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 2,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Sharing books with your children can help them learn to talk better and get them ready to listen and learn in school",
+      "zh": "和孩子一起读书，能帮他说话更流利，也为上学后听讲学习做准备",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Making books a part of your child's bedtime routine: Set aside 10 to 20 minutes with the TV off for sharing books as part of your regular bedtime routine",
+      "zh": "把读书纳入睡前规律：关掉电视，留出 10 到 20 分钟固定共读",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "睡眠",
+      "en": "Regular bedtime routines started when children are young will help prevent future bedtime struggles",
+      "zh": "从小建立固定的睡前规律，有助于避免日后的入睡拉锯",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "睡眠",
+      "en": "Teaching your children how to fall asleep alone by putting them in bed awake helps prevent future night wakings",
+      "zh": "在孩子还醒着时放他上床，教他自己入睡，可避免日后的夜间醒来",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Your 2-year-old child can… Choose a book to share",
+      "zh": "2 岁孩子能：自己选一本书来读",
+      "kind": "里程碑",
+      "value": "辅助"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Enjoy sharing the same book over and over and over again!",
+      "zh": "2 岁孩子往往喜欢同一本书反复读",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Repeat some of the words and phrases you say or read",
+      "zh": "2 岁孩子能：重复你说或读的一些词句",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "What parents can do: Find a quiet, comfortable place for book sharing",
+      "zh": "找一处安静、舒服的地方共读",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "社交情绪",
+      "en": "Use book-sharing as a way to calm and comfort your child",
+      "zh": "可以用共读来让孩子平静、得到安抚",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Start a conversation by repeating an important word your child has just said, You can say: \"Balloon",
+      "zh": "重复孩子刚说的重要词来开启对话，然后等他说更多",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Count pictures and wait for your child to repeat the numbers after you",
+      "zh": "数图画里的东西，等孩子跟着你重复数字",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Respond with enthusiasm to your child's questions and comments",
+      "zh": "热情回应孩子的问题和评论",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Your 3-year-old can… Name the books they want to share with you",
+      "zh": "3 岁孩子能：说出想读哪本书",
+      "kind": "里程碑",
+      "value": "辅助"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Pretend to read a favorite book aloud to you",
+      "zh": "3 岁孩子能：假装大声读给您听",
+      "kind": "里程碑",
+      "value": "辅助"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Tell you the story in a favorite book in their own words",
+      "zh": "3 岁孩子能：用自己的话讲出喜欢书里的故事",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        36,
+        36
+      ],
+      "domain": "语言",
+      "en": "Ask your child to tell you about the pictures and the story",
+      "zh": "请孩子跟你讲图画和故事",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 26,
+      "age_months": [
+        36,
+        36
+      ],
+      "domain": "认知",
+      "en": "Ask your child to show you all the things in a picture that are alike in some way",
+      "zh": "让孩子找出图里所有有共同点的东西（比如所有蓝色的、所有会飞的）",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 27,
+      "age_months": [
+        36,
+        36
+      ],
+      "domain": "认知",
+      "en": "You can say: \"Can you find all the blue things?\" or \"Show me all the things that can fly.\" Point out colors, shapes, numbers in their books",
+      "zh": "指出书里的颜色、形状、数字",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 28,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "语言",
+      "en": "Take your child to the local public library to borrow books or to enjoy story time",
+      "zh": "带孩子去公共图书馆借书或听故事会",
+      "kind": "行动建议",
+      "value": "辅助"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

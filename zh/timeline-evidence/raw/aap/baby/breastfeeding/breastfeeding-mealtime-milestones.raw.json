@@ -1,0 +1,159 @@
+{
+  "id": "aap-baby-breastfeeding-mealtime-milestones",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-Mealtime-Milestones.aspx",
+  "title_en": "Breastfeeding Mealtime Milestones",
+  "updated": "2012-04-02",
+  "body_en": "Article BodyBreastfeeding throughout the first year includes many important mealtime milestones. Here's what you can expect.\nFirst Week\nCatching On to Latching On \nDuring the first week, focus on making sure your baby knows how to latch on correctly. This not only helps avoid sore, cracked, or blistered nipples, but ensures that your body will get the message to make more milk and cause your full milk supply to come in.\n2 Weeks–2 Months\nKeeping Up With Supply and Demand\nA lot of changes take place over the first couple of months, not the least of which will include an impressive amount of growth and development, sleeping longer stretches during the night, and settling into more of a predictable breastfeeding routine. Along with these changes, be prepared for growth spurts that will inevitably result in your baby’s increased demand for more milk.\n4–6 Months\nPreparing for Firsts\nMost notably first foods and first teeth, that is. Rest assured that babies don’t need teeth to start solid foods, and it’s entirely possible to continue breastfeeding babies comfortably even once teeth enter the picture! With the introduction of solid foods recommended at about 6 months*, now’s the time to add some baby cereal (which you’re welcome to mix with breast milk) along with pureed meats, fruits, and veggies to your baby’s mealtime menu. And while some babies hold off on first teeth until 9 to 12 months or even longer, this is also the time when you may start to see the first signs of front teeth popping through.\n*Note: The American Academy of Pediatrics recommends breastfeeding as the sole source of nutrition for your baby for about 6 months. When you add solid foods to your baby’s diet, continue breastfeeding until at least 12 months. You can continue to breastfeed after 12 months if you and your baby desire. Check with your child’s doctor about vitamin D and iron supplements during the first year.\n9 Months\nDistracted Dining\nNine-month-olds are notoriously inquisitive. With a newly developing interest in the world around them, you may find that your child is more easily distracted and seems more frequently disinterested in breastfeeding. Don’t let this discourage you, but rather treat it as a temporary developmental bump in the road that may simply require you to breastfeed in a dedicated, quieter place with fewer distractions.\n Last Updated\n 4/2/2012\n Source\n Adapted from Food Fights, 2nd Edition (Copyright © 2012 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Article BodyBreastfeeding throughout the first year includes many important mealtime milestones",
+      "zh": "第一年的母乳喂养包含许多重要的进餐里程碑。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Here's what you can expect",
+      "zh": "以下是你可以预期的变化。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "进食与营养",
+      "en": "First Week Catching On to Latching On During the first week, focus on making sure your baby knows how to latch on correctly",
+      "zh": "第一周：学会正确含接。第一周，重点是确保宝宝知道如何正确含接。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "进食与营养",
+      "en": "This not only helps avoid sore, cracked, or blistered nipples, but ensures that your body will get the message to make more milk and cause your full milk supply to come in. 2 Weeks–2 Months Keeping Up With Supply and Demand A lot of changes take place over the first couple of months, not the least of which will include an impressive amount of growth and development, sleeping longer stretches during the night, and settling into more of a predictable breastfeeding routine",
+      "zh": "这不仅有助于避免乳头酸痛、破裂或起泡，还能让你的身体收到信号，产生更多乳汁，让奶量完全下来。2周到2个月：跟上供需。最初几个月会发生很多变化，其中包括显著的生长发育、夜间睡眠时间变长，以及逐渐形成更可预测的母乳喂养规律。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        2,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "Along with these changes, be prepared for growth spurts that will inevitably result in your baby’s increased demand for more milk. 4–6 Months Preparing for Firsts Most notably first foods and first teeth, that is",
+      "zh": "随着这些变化，要做好准备：生长突增必然会让宝宝对奶的需求增加。4到6个月：为第一次做准备，尤其是第一次吃辅食和第一次长牙。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        4,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "Rest assured that babies don’t need teeth to start solid foods, and it’s entirely possible to continue breastfeeding babies comfortably even once teeth enter the picture!",
+      "zh": "请放心，宝宝开始吃辅食并不需要牙齿，即使长牙后也完全可能舒适地继续母乳喂养！",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        4,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "With the introduction of solid foods recommended at about 6 months*, now’s the time to add some baby cereal (which you’re welcome to mix with breast milk) along with pureed meats, fruits, and veggies to your baby’s mealtime menu",
+      "zh": "推荐大约6个月引入辅食，现在是时候在宝宝餐单里加入一些婴儿谷物（可以混母乳）以及肉泥、果泥和蔬菜泥了。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        4,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "And while some babies hold off on first teeth until 9 to 12 months or even longer, this is also the time when you may start to see the first signs of front teeth popping through. *Note: The American Academy of Pediatrics recommends breastfeeding as the sole source of nutrition for your baby for about 6 months",
+      "zh": "有些宝宝直到9到12个月甚至更久才长第一颗牙，但这也是你可能开始看到门牙冒头迹象的时候。注：美国儿科学会建议，大约前6个月只以母乳作为宝宝的营养来源。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "When you add solid foods to your baby’s diet, continue breastfeeding until at least 12 months",
+      "zh": "给宝宝添加辅食后，继续母乳喂养至少到12个月。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "You can continue to breastfeed after 12 months if you and your baby desire",
+      "zh": "如果你和宝宝愿意，12个月后也可以继续母乳喂养。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        9,
+        12
+      ],
+      "domain": "健康",
+      "en": "Check with your child’s doctor about vitamin D and iron supplements during the first year. 9 Months Distracted Dining Nine-month-olds are notoriously inquisitive",
+      "zh": "第一年向孩子的医生咨询维生素D和铁补充剂。9个月：吃饭容易分心。9个月大的孩子出了名地好奇。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        9,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "With a newly developing interest in the world around them, you may find that your child is more easily distracted and seems more frequently disinterested in breastfeeding",
+      "zh": "随着对周围世界产生新的兴趣，你可能会发现孩子更容易分心，似乎更频繁地对母乳喂养失去兴趣。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        9,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Don’t let this discourage you, but rather treat it as a temporary developmental bump in the road that may simply require you to breastfeed in a dedicated, quieter place with fewer distractions.",
+      "zh": "不要让这让你气馁，而要把它看作发育道路上的暂时小坑；可能只需要你在更安静、干扰更少的地方专心喂奶。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

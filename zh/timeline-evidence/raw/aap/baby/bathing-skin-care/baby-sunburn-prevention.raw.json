@@ -1,0 +1,346 @@
+{
+  "id": "aap-baby-baby-sunburn-prevention",
+  "stage": "baby",
+  "module": "bathing-skin-care",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Baby-Sunburn-Prevention.aspx",
+  "title_en": "Baby Sunburn Prevention Tips",
+  "updated": "2026-04-13",
+  "body_en": "By: Deepti Gupta, MD, FAAD, FAAP & Matthew Mahoney, DO\nSunny days invite outdoor family fun. When heading out with your little ones, keep in mind that babies need extra protection from sunburn. With a few simple precautions, you can help keep their skin healthy now and in the future. \nWhy are babies at special risk from sunburn?\nInfant skin is thinner and more delicate than adult skin. It can burn more quickly, sometimes after just a short period outside. Even babies with darker skin tones can develop sunburn. Babies are not able tell you when they are too hot or starting to burn, so they rely on adults to move them out of the sun and provide protection.\nWhy do we care so much about preventing sunburns? \nSunburns are uncomfortable for anyone, but especially for babies since their skin is thinner. A severe sunburn in a baby is a medical emergency and needs care right away. \nThe cells in babies' skin are especially sensitive to damage from sunlight. We know that avoiding sunburns early in life can help prevent skin cancer, including melanoma and signs of aging like wrinkles later in life. \nWhat is the best way to prevent sunburns in babies? \nIt is best to keep babies out of direct sunlight and in the shade as much as possible. Babies younger than 6 months should be kept out of direct and indirect sunlight entirely because of the risk of heat stroke. \nMore sun safety tips for infants:\nUse shade covered strollers and sunshades with UV protection. Seek shade under trees or a beach umbrella.\nDress babies in lightweight long sleeve clothing, long pants and wide brimmed hats to protect the skin.\nAvoid having a baby outside between 10 a.m. and 4 p.m., when the sun's rays are strongest.\nFor babies 6 months and older regularly apply sunscreen to uncovered areas like the hands and face.\nWhat type of sunscreen is recommended? \nChoose a sunscreen that says \"broad spectrum\" on the label. That means it will block the two main types of the sun's rays, UVA and UVB. Look for sunscreen with a sun protection factor (SPF) of at least 15.\nFor babies, mineral-based sunscreens are best. These work by using minerals that sit on top of the skin and block the harmful UV rays. Mineral-based sunscreens are perfect for sensitive baby skin, since they are unlikely to causes rashes or irritation. \nLook for natural mineral ingredients such as zinc oxide or titanium dioxide.\nAny type of sunscreen is better than none! For babies, mineral-based creams/lotions and stick sunscreens are preferred. Spray on sunscreens can contain propellant chemicals that are not recommended for babies.\nWhen, and how often, often should I put sunscreen on my baby? \nApply sunscreen 15 to 30 minutes before going outdoors.\nReapply sunscreen every 90 minutes to 2 hours, particularly if a baby goes into the water. Follow the instructions on the bottle.\nWatch this video for more tips:",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "When heading out with your little ones, keep in mind that babies need extra protection from sunburn",
+      "zh": "带宝宝外出时，要记住他们需要额外的防晒保护。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "With a few simple precautions, you can help keep their skin healthy now and in the future",
+      "zh": "做好几个简单防护，就能帮宝宝现在和将来保持皮肤健康。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Infant skin is thinner and more delicate than adult skin",
+      "zh": "婴儿皮肤比成人更薄、更娇嫩。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "It can burn more quickly, sometimes after just a short period outside",
+      "zh": "宝宝皮肤更快被晒伤，有时在户外待一小会儿就会晒伤。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Even babies with darker skin tones can develop sunburn",
+      "zh": "即使是深色皮肤的宝宝也可能晒伤。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "Babies are not able tell you when they are too hot or starting to burn, so they rely on adults to move them out of the sun and provide protection",
+      "zh": "宝宝不会告诉你他们太热或开始晒伤，只能靠大人把他们移到阴凉处并做好防护。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Sunburns are uncomfortable for anyone, but especially for babies since their skin is thinner",
+      "zh": "晒伤对谁都不舒服，宝宝尤其如此，因为他们皮肤更薄。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "就医",
+      "en": "A severe sunburn in a baby is a medical emergency and needs care right away",
+      "zh": "宝宝严重晒伤是医疗急症，需要立即处理。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "The cells in babies' skin are especially sensitive to damage from sunlight",
+      "zh": "宝宝皮肤细胞对阳光损伤特别敏感。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "We know that avoiding sunburns early in life can help prevent skin cancer, including melanoma and signs of aging like wrinkles later in life",
+      "zh": "我们知道，生命早期避免晒伤有助于预防皮肤癌（包括黑色素瘤）以及日后皱纹等老化迹象。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "It is best to keep babies out of direct sunlight and in the shade as much as possible",
+      "zh": "最好让宝宝尽量远离阳光直射、待在阴凉处。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "安全",
+      "en": "Babies younger than 6 months should be kept out of direct and indirect sunlight entirely because of the risk of heat stroke",
+      "zh": "6 个月以下的宝宝应完全避免直射和间接阳光，因为有中暑风险。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "More sun safety tips for infants: Use shade covered strollers and sunshades with UV protection",
+      "zh": "更多婴儿防晒提示：使用有遮阳篷的婴儿车和有防紫外线功能的遮阳罩。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "Seek shade under trees or a beach umbrella",
+      "zh": "在树下或沙滩伞下寻找阴凉。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "Dress babies in lightweight long sleeve clothing, long pants and wide brimmed hats to protect the skin",
+      "zh": "给宝宝穿轻薄长袖衣、长裤和宽檐帽来保护皮肤。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "Avoid having a baby outside between 10 a.m. and 4 p.m., when the sun's rays are strongest",
+      "zh": "避免在上午 10 点到下午 4 点之间带宝宝到户外，那时阳光最强。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "For babies 6 months and older regularly apply sunscreen to uncovered areas like the hands and face",
+      "zh": "6 个月及以上的宝宝，要定期在手、脸等裸露部位涂防晒霜。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Choose a sunscreen that says \"broad spectrum\" on the label",
+      "zh": "选择标签上写「广谱」（broad spectrum）的防晒霜。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "That means it will block the two main types of the sun's rays, UVA and UVB",
+      "zh": "这意味着它能阻挡两种主要紫外线：UVA 和 UVB。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 25,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Look for sunscreen with a sun protection factor (SPF) of at least 15",
+      "zh": "选择防晒系数（SPF）至少 15 的防晒霜。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 26,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "For babies, mineral-based sunscreens are best",
+      "zh": "对宝宝来说，矿物防晒霜最好。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 27,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "These work by using minerals that sit on top of the skin and block the harmful UV rays",
+      "zh": "矿物防晒霜靠覆盖在皮肤表面的矿物质阻挡有害紫外线。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 28,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Mineral-based sunscreens are perfect for sensitive baby skin, since they are unlikely to causes rashes or irritation",
+      "zh": "矿物防晒霜适合宝宝娇嫩皮肤，不太可能引起皮疹或刺激。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 29,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Look for natural mineral ingredients such as zinc oxide or titanium dioxide",
+      "zh": "寻找氧化锌或二氧化钛等天然矿物成分。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 30,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Any type of sunscreen is better than none!",
+      "zh": "任何种类的防晒霜都比不涂好！",
+      "kind": "行动建议"
+    },
+    {
+      "n": 31,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "For babies, mineral-based creams/lotions and stick sunscreens are preferred",
+      "zh": "对宝宝，优先选矿物乳霜/乳液和防晒棒。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 32,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Spray on sunscreens can contain propellant chemicals that are not recommended for babies",
+      "zh": "喷雾防晒霜可能含有推进剂化学成分，不推荐用于宝宝。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 34,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Apply sunscreen 15 to 30 minutes before going outdoors",
+      "zh": "出门前 15 到 30 分钟涂防晒霜。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 35,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Reapply sunscreen every 90 minutes to 2 hours, particularly if a baby goes into the water",
+      "zh": "每 90 分钟到 2 小时补涂一次，尤其宝宝下水后。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 36,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Follow the instructions on the bottle",
+      "zh": "按瓶身说明使用。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对；跳过视频与尾部延伸阅读"
+}

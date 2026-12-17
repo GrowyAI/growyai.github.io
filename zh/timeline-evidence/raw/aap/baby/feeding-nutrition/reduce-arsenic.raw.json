@@ -1,0 +1,280 @@
+{
+  "id": "aap-baby-reduce-arsenic",
+  "stage": "baby",
+  "module": "feeding-nutrition",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/reduce-arsenic.aspx",
+  "title_en": "5 Ways to Reduce Arsenic in Your Child’s Diet",
+  "updated": "2023-06-15",
+  "body_en": "Yes, arsenic. It occurs naturally in our environment in both organic (typically non-toxic) and inorganic forms. It also can get into soil and groundwater from some agricultural and industrial activities. Inorganic arsenic is toxic and carcinogenic (cancer-causing). The biggest \n health risks from exposure to inorganic arsenic occur during pregnancy, infancy and early childhood.\nHere are some tips to help reduce your baby's arsenic exposure:\n Breastfeed if possible. The American Academy of Pediatrics (AAP) recommends \n breastfeeding as the sole source of nutrition for your baby for about 6 months. When you add solid foods to your baby's diet, continue breastfeeding for as long as you and your baby desire, for 2 years or beyond. t. Check with your child's doctor about \n vitamin D and \n iron supplements during the first year.\n Vary the grains in your baby's diet. Rice cereal fortified with iron is a good source of nutrients. However, since rice tends to absorb more arsenic from groundwater than other crops, it shouldn't be the only cereal and does not need to be your baby's first one. Other options you can introduce as first foods besides rice cereal include oat, barley and multigrain cereals. (See \"Heavy Metals in Baby Food.\")\n Do not use rice milk as a dairy substitute for cow's milk. In many cases, dairy-sensitive children can be given other dietary sources of calcium instead of a highly processed dairy substitute. Also, avoid brown rice syrup as a sweetener in processed foods for kids. The arsenic in rice is concentrated in rice syrup, which is sometimes used as a sweetener in \n toddler snacks or puffs.\n Limit fruit juices. Concerns have also been raised about arsenic in apple juice and other juice products. For years, the AAP has recommended limited intake of all sweet beverages, including \n juice. Infants can be encouraged to eat whole fruits that are mashed or pureed. Toddlers and young children can be encouraged to eat whole fruits instead of juice.\n If your family's drinking water comes from a private well, test your water in the spring or early summer to make sure arsenic levels do not exceed 10 parts per billion. That is the the federal standard for safe drinking water. (See \"Well Water Safety & Testing: AAP Policy Explained.\")\nTalk with your pediatrician\nIf you're concerned about arsenic in your child's food, talk with your pediatrician. Your regional Pediatric Environmental Health Specialty Unit (PEHSU) have staff who can also talk with parents about concerns over environmental toxins. \nMore information\n Heavy Metals in Baby Food\n Starting Solid Foods\nBuilding Balanced Snacks for Toddlers\nPediatric Environmental Health Specialty Units (PEHSUs)\n Article Body\n Last Updated\n 6/15/2023\n Source\n American Academy of Pediatrics (Copyright © 2023)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        36
+      ],
+      "domain": "健康",
+      "en": "It occurs naturally in our environment in both organic (typically non-toxic) and inorganic forms",
+      "zh": "砷天然存在于环境中，有有机（通常无毒）和无机两种形式。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        36
+      ],
+      "domain": "健康",
+      "en": "It also can get into soil and groundwater from some agricultural and industrial activities",
+      "zh": "某些农业和工业活动也会让它进入土壤和地下水。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        36
+      ],
+      "domain": "健康",
+      "en": "Inorganic arsenic is toxic and carcinogenic (cancer-causing)",
+      "zh": "无机砷有毒且致癌。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        36
+      ],
+      "domain": "健康",
+      "en": "The biggest health risks from exposure to inorganic arsenic occur during pregnancy, infancy and early childhood",
+      "zh": "无机砷暴露最大的健康风险发生在孕期、婴儿期和幼儿期。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "Here are some tips to help reduce your baby's arsenic exposure: Breastfeed if possible",
+      "zh": "以下是帮助减少宝宝砷暴露的建议：可能的话母乳喂养。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "The American Academy of Pediatrics (AAP) recommends breastfeeding as the sole source of nutrition for your baby for about 6 months",
+      "zh": "美国儿科学会（AAP）建议约 6 个月内母乳作为宝宝唯一营养来源。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        6,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "When you add solid foods to your baby's diet, continue breastfeeding for as long as you and your baby desire, for 2 years or beyond. t",
+      "zh": "添加固体食物后，继续母乳喂养，只要你和宝宝愿意，喂到 2 岁或更久。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "就医",
+      "en": "Check with your child's doctor about vitamin D and iron supplements during the first year",
+      "zh": "向孩子的医生咨询第一年的维生素 D 和铁补充剂。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Vary the grains in your baby's diet",
+      "zh": "让宝宝饮食中的谷物多样化。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Rice cereal fortified with iron is a good source of nutrients",
+      "zh": "强化铁的大米谷物是良好的营养来源。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "健康",
+      "en": "However, since rice tends to absorb more arsenic from groundwater than other crops, it shouldn't be the only cereal and does not need to be your baby's first one",
+      "zh": "不过，由于大米往往比其他作物从地下水中吸收更多砷，它不应是唯一的谷物，也不必是宝宝第一种谷物。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Other options you can introduce as first foods besides rice cereal include oat, barley and multigrain cereals. (See \"Heavy Metals in Baby Food.\") Do not use rice milk as a dairy substitute for cow's milk",
+      "zh": "除大米谷物外，可作为第一种食物的还有燕麦、大麦和多谷物谷物。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Other options you can introduce as first foods besides rice cereal include oat, barley and multigrain cereals. (See \"Heavy Metals in Baby Food.\") Do not use rice milk as a dairy substitute for cow's milk",
+      "zh": "不要用米浆作为牛奶的乳制品替代品。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "In many cases, dairy-sensitive children can be given other dietary sources of calcium instead of a highly processed dairy substitute",
+      "zh": "很多情况下，乳制品敏感的孩子可以用其他膳食钙来源，而不是高度加工的乳制品替代品。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Also, avoid brown rice syrup as a sweetener in processed foods for kids",
+      "zh": "另外，避免糙米糖浆作为儿童加工食品中的甜味剂。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "健康",
+      "en": "The arsenic in rice is concentrated in rice syrup, which is sometimes used as a sweetener in toddler snacks or puffs",
+      "zh": "大米中的砷集中在米糖浆中，米糖浆有时被用作幼儿零食或泡芙的甜味剂。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Limit fruit juices",
+      "zh": "限制果汁。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "健康",
+      "en": "Concerns have also been raised about arsenic in apple juice and other juice products",
+      "zh": "人们也对苹果汁和其他果汁产品中的砷表示担忧。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "For years, the AAP has recommended limited intake of all sweet beverages, including juice",
+      "zh": "多年来，AAP 一直建议限制所有甜饮料的摄入，包括果汁。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Infants can be encouraged to eat whole fruits that are mashed or pureed",
+      "zh": "可以鼓励婴儿吃捣碎或泥状的完整水果。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Toddlers and young children can be encouraged to eat whole fruits instead of juice",
+      "zh": "可以鼓励幼儿和年幼儿童吃完整水果，而不是果汁。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "健康",
+      "en": "If your family's drinking water comes from a private well, test your water in the spring or early summer to make sure arsenic levels do not exceed 10 parts per billion",
+      "zh": "如果家庭饮用水来自私人水井，在春季或初夏检测水质，确保砷含量不超过十亿分之 10。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "健康",
+      "en": "That is the the federal standard for safe drinking water. (See \"Well Water Safety & Testing: AAP Policy Explained.\") Talk with your pediatrician If you're concerned about arsenic in your child's food, talk with your pediatrician",
+      "zh": "这是联邦安全饮用水标准。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        6,
+        36
+      ],
+      "domain": "就医",
+      "en": "Your regional Pediatric Environmental Health Specialty Unit (PEHSU) have staff who can also talk with parents about concerns over environmental toxins",
+      "zh": "如果你担心孩子食物中的砷，和儿科医生谈谈。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对；跳过尾部延伸阅读"
+}

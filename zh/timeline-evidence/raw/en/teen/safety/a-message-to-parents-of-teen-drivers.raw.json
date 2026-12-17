@@ -1,0 +1,120 @@
+{
+  "slug": "a-message-to-parents-of-teen-drivers",
+  "url": "https://www.healthychildren.org/English/ages-stages/teen/safety/Pages/A-Message-to-Parents-of-Teen-Drivers-.aspx",
+  "module": "safety",
+  "body_en": "Few moments may be as nerve-wracking for parents as watching their teenager pull out of the driveway alone for the first time. Traffic crashes are a leading cause of death for teens and young adults. \nThe good news is that parents can play an important role in helping to keep their teen drivers safe.\nRead more, below, and watch this video from pediatrician and longtime car safety advocate Dr. Ben Hoffman:\nWays to help keep teens safe on the road\nBe a role model. \n If you expect your teen to drive safely, you need to drive safely, too.\nAlways wear your seat belt.\nDon't drink and drive. Never allow any \n alcohol or illegal drugs in the car.\nDon't eat, drink, talk or \n text on your cell phone behind the wheel, or do anything else that could distract you from your driving.\nStay within the speed limit and obey all traffic signals.\nKnow the teen driver laws in your state. \nIt is important that you know and understand the \n graduated driver licensing (GDL) laws where you live. Specifically, you need to know the restrictions and limitations on teen drivers who have permits and provisional licenses. \nAlso, be sure to learn about your own legal responsibilities for providing a quality supervised driving experience for your teen.\n Set specific rules for driving. \nBefore you let your teen drive, set specific rules that must be followed (see \n Parent-Teen Driving Agreement). \nAt first, the restrictions you set should be strict. You can gradually relax the rules after your teen has demonstrated safe driving. And the rules you set should depend on the maturity level of your teen.\nBecause so many crashes occur in the first 6 months of unsupervised driving, your teen shouldn't drive teen passengers or drive after 9:00 pm at first. And don't ask your teen to give rides to younger siblings until they have had extensive driving experience.\nAfter your teen has practiced safe driving for 6 months, you might allow 1 passenger and a later curfew (for example, 10:00 pm). Before allowing more passengers, keep in mind that more passengers may make it more likely that your teen will have a crash. Research shows that 1 passenger can increase the risk of a crash by more than 40%, 2 passengers doubles the risk, and 3 passengers almost quadruples the risk. \n Enforce strict penalties. \nGenerally, penalties for breaking the parent-teen driving contract should match the seriousness of the rule broken. Punishments for reckless driving, such as speeding or drunk driving, should be strict and may involve loss of driving privileges. \n Take your teen on the road. \nThe 6 hours of driving practice in many driver education programs is not enough. Your teen needs a lot more supervised driving practice, and some nighttime driving is important, too. Some states require 50 hours of supervised practice. Remember that you'll probably need a lot of patience. If you need help, look for resources like driving schools.\nTalk with your teen's doctor if they take medicine for ADHD.\nContact the doctor if your teen is taking medicine for \n attention-deficit/hyperactivity disorder (ADHD). The doctor can discuss with you and your teen the possible benefits of taking a short-acting medicine prior to driving at night. Evidence shows that medicine helps teen drivers with ADHD stay better focused and less distracted.\n Check out the car.\n Make sure the car your teen is driving is safe and in good condition. If your teen is buying a car, help them research safety ratings and find a mechanic to inspect the car. \n Air bags and lap-shoulder belts in the rear seat are important safety features.\n Make a tough decision.\n If you're concerned that your teen may not be ready to drive, you can prevent them from getting a license. All states allow parents to block their teen from getting a license if the teen is thought to be immature or reckless.\nKey takeaways for parents\nYou play a big role in keeping your teen safe behind the wheel. Set a good example by following traffic laws, wearing your seat belt and avoiding distractions while driving.\n​\n​Set clear rules before your teen hits the road. Limit nighttime driving and teen passengers, especially during the first months of driving alone. A parent-teen driving agreement can help everyone stay on the same page.\nPractice builds safer, more confident drivers. Give your teen plenty of supervised driving experience in different conditions. Make sure they understand the rules of the road and are ready for the responsibility of driving independently.\nMore information\n Behind the Wheel: How to Help Your Teen Become a Safe Driver\n Parent-Teen Driving Agreement\n Driving High: Why Marijuana and Driving Are a Bad Mix\n Car Safety Technology: Designed to Keep Teen Drivers Safe\n A Parent's Guide to Teen Parties\n Article Body\n Last Updated\n 12/10/2026\n Source\n Adapted from Teen Driving and Parent-Teen Agreement (Copyright © 2026 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后抄写完整语义单元（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "age_label": "teens and young adults",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Traffic crashes are a leading cause of death for teens and young adults. The good news is that parents can play an important role in helping to keep their teen drivers safe.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_label": "teen drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Be a role model. If you expect your teen to drive safely, you need to drive safely, too. Always wear your seat belt. Don't drink and drive. Never allow any alcohol or illegal drugs in the car. Don't eat, drink, talk or text on your cell phone behind the wheel, or do anything else that could distract you from your driving. Stay within the speed limit and obey all traffic signals.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_label": "teen drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Know the teen driver laws in your state. It is important that you know and understand the graduated driver licensing (GDL) laws where you live. Specifically, you need to know the restrictions and limitations on teen drivers who have permits and provisional licenses. Also, be sure to learn about your own legal responsibilities for providing a quality supervised driving experience for your teen.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_label": "teen drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Set specific rules for driving. Before you let your teen drive, set specific rules that must be followed (see Parent-Teen Driving Agreement). At first, the restrictions you set should be strict. You can gradually relax the rules after your teen has demonstrated safe driving. And the rules you set should depend on the maturity level of your teen.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_label": "first 6 months of unsupervised driving",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Because so many crashes occur in the first 6 months of unsupervised driving, your teen shouldn't drive teen passengers or drive after 9:00 pm at first. And don't ask your teen to give rides to younger siblings until they have had extensive driving experience.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_label": "teens after 6 months of safe driving",
+      "age_years": [],
+      "domain": "安全",
+      "en": "After your teen has practiced safe driving for 6 months, you might allow 1 passenger and a later curfew (for example, 10:00 pm). Before allowing more passengers, keep in mind that more passengers may make it more likely that your teen will have a crash. Research shows that 1 passenger can increase the risk of a crash by more than 40%, 2 passengers doubles the risk, and 3 passengers almost quadruples the risk.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_label": "teen drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Enforce strict penalties. Generally, penalties for breaking the parent-teen driving contract should match the seriousness of the rule broken. Punishments for reckless driving, such as speeding or drunk driving, should be strict and may involve loss of driving privileges.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_label": "teen drivers",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Take your teen on the road. The 6 hours of driving practice in many driver education programs is not enough. Your teen needs a lot more supervised driving practice, and some nighttime driving is important, too. Some states require 50 hours of supervised practice.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 9,
+      "age_label": "teens taking ADHD medicine",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Talk with your teen's doctor if they take medicine for ADHD. Contact the doctor if your teen is taking medicine for attention-deficit/hyperactivity disorder (ADHD). The doctor can discuss with you and your teen the possible benefits of taking a short-acting medicine prior to driving at night. Evidence shows that medicine helps teen drivers with ADHD stay better focused and less distracted.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 10,
+      "age_label": "teen drivers buying a car",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Check out the car. Make sure the car your teen is driving is safe and in good condition. If your teen is buying a car, help them research safety ratings and find a mechanic to inspect the car. Air bags and lap-shoulder belts in the rear seat are important safety features.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 11,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Make a tough decision. If you're concerned that your teen may not be ready to drive, you can prevent them from getting a license. All states allow parents to block their teen from getting a license if the teen is thought to be immature or reckless.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    }
+  ]
+}

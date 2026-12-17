@@ -1,0 +1,269 @@
+{
+  "id": "aap-baby-forms-of-baby-formula",
+  "stage": "baby",
+  "module": "formula-feeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Forms-of-Baby-Formula.aspx",
+  "title_en": "Forms of Baby Formula: Powder, Concentrate & Ready-to-Feed",
+  "updated": "2022-05-09",
+  "body_en": "By: Laura Jana, MD, FAAP & Jennifer Shu, MD, FAAP\nInfant formulas generally come as ready-to-feed liquid, concentrated liquid and powder. Which type is going to work best for you is likely to depend on how much formula you plan to use, where you plan to use it and how much you want to spend.\nStart thinking in ounces\nBottle-feeding your baby will require you to think in ounces and adopt it as your standard unit of measurement. \nHere are the basic measurements you'll need for formula success:\n1 ounce = 30 cc (cubic centimeters) = 30 mL (milliliters)\n8 fluid ounces = 1 cup\n32 fluid ounces = 1 quart\nFormula prep by form\nPowder. The simple concept here is that you add powder to premeasured water and shake a lot. In what we can only assume was an enlightened attempt to eliminate room for mixing errors, most powdered formula is mixed according to the same recipe: 1 scoop of powder to every 2 fluid ounces of water. Powdered formula comes in cans containing enough powder to make anywhere from 90 ounces to more than 200 ounces of prepared formula. It is certainly your most economical choice, and quite frankly works perfectly well for most babies. You can decide whether to mix it up as you go or prepare a full day's worth at a time and refrigerate it for up to 24 hours.\nLiquid concentrate. This is the \"just add water as directed and shake\" formula option. Mixing and measuring is again quite straightforward, because all brands of concentrate call for equal amounts of water and concentrate. If you intend to end up with a total of 4 fluid ounces of prepared formula, you'll need to mix 2 fluid ounces of concentrate with 2 fluid ounces of water. Of course, many people choose to mix an entire can of concentrate (13 fluid ounces) with an equal amount of water. The resulting 26 fluid ounces of now-ready-to-feed formula can be covered and put in the refrigerator to be used over the next 48 hours. While some parents find concentrate to be easier, neater, and/or more convenient than powder, it is a convenience for which you will pay more.\nReady-to-feed. This is your no-mixing, no-measuring, no-mess option. Typically sold in 2-,6-or 8-fluid-ounce containers (with anywhere from 4 to 24 to a pack) or 1-quart (32-fluid-ounce) containers/cans, the use of ready-to-feed formula is hopefully self-explanatory—what you see is what you give. While the fairly small \"Ready-to-Feed\" caption isn't always prominently displayed on the label, you'd be hard pressed to miss the distinguishing price tag. While buying ready-to-feed formula inevitably costs the most, it leaves almost no room for error (assuming you don't mistake it for concentrate and dilute it with water). Unopened ready-to-feed formula can be conveniently stored at room temperature. Once opened, unused portions can be covered and then refrigerated for up to 48 hours.\nMore information\nHow to Safely Prepare Formula With Water\nAbout Dr. Jana\nLaura A. Jana, MD, FAAP, is a pediatrician and mother of 3 with a faculty appointment at the Penn State University Edna Bennett Pierce Prevention Research Center. She is the author of more than 30 parenting and children's books and serves as an early childhood expert/contributor for organizations including the Maternal and Child Health Bureau, Primrose Schools, and US News & World Report. She lives in Omaha, NE.\nAbout Dr. Shu\nJennifer Shu, MD, FAAP serves as the medical editor of HealthyChildren.org and provides oversight and direction for the site in conjunction with the staff editor. Dr. Shu is a practicing pediatrician at Children's Medical Group in Atlanta, Georgia, and she is also a mom. She earned her medical degree at the Medical College of Virginia in Richmond and specialized in pediatrics at the University of California, San Francisco. Her experience includes working in private practice, as well as working in an academic medical center. She served as director of the normal newborn nursery at Dartmouth-Hitchcock Medical Center in New Hampshire. Dr. Shu is also co-author of Food Fights and Heading Home with Your Newborn published by the American Academy of Pediatrics (AAP).\n Article Body\n Last Updated\n 5/9/2022\n Source\n Adapted from Heading Home With Your Newborn, Fourth Edition (Copyright 2020 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "By: Laura Jana, MD, FAAP & Jennifer Shu, MD, FAAP Infant formulas generally come as ready-to-feed liquid, concentrated liquid and powder",
+      "zh": "婴儿配方奶一般有即饮液体、浓缩液体和粉剂三种形式。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Which type is going to work best for you is likely to depend on how much formula you plan to use, where you plan to use it and how much you want to spend",
+      "zh": "哪种最适合你，可能取决于你打算用多少、在哪里用，以及想花多少钱。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Start thinking in ounces Bottle-feeding your baby will require you to think in ounces and adopt it as your standard unit of measurement",
+      "zh": "开始用盎司思考。用奶瓶喂宝宝需要你用盎司思考，并把它作为标准计量单位。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Here are the basic measurements you'll need for formula success: 1 ounce = 30 cc (cubic centimeters) = 30 mL (milliliters) 8 fluid ounces = 1 cup 32 fluid ounces = 1 quart Formula prep by form Powder",
+      "zh": "成功冲调配方奶需要的基本换算：1盎司=30立方厘米=30毫升；8液体盎司=1杯；32液体盎司=1夸脱。按形式冲调配方奶。粉剂。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "The simple concept here is that you add powder to premeasured water and shake a lot",
+      "zh": "原理很简单：把粉剂加入预先量好的水中，充分摇匀。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "In what we can only assume was an enlightened attempt to eliminate room for mixing errors, most powdered formula is mixed according to the same recipe: 1 scoop of powder to every 2 fluid ounces of water",
+      "zh": "我们只能推测，为了消除混合出错空间而做出的这一开明尝试是：大多数奶粉按同一比例冲调：每2液体盎司水加1勺粉。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Powdered formula comes in cans containing enough powder to make anywhere from 90 ounces to more than 200 ounces of prepared formula",
+      "zh": "奶粉罐里的粉，可冲出90盎司到200多盎司配方奶。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "It is certainly your most economical choice, and quite frankly works perfectly well for most babies",
+      "zh": "这当然是经济的选择，而且坦率说，对大多数宝宝完全适用。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "You can decide whether to mix it up as you go or prepare a full day's worth at a time and refrigerate it for up to 24 hours",
+      "zh": "你可以边用边冲，也可以一次准备一整天量，冷藏最多24小时。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Liquid concentrate",
+      "zh": "浓缩液体。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "This is the \"just add water as directed and shake\" formula option",
+      "zh": "这是“按说明加水并摇匀”的配方奶选择。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Mixing and measuring is again quite straightforward, because all brands of concentrate call for equal amounts of water and concentrate",
+      "zh": "混合和量取同样简单，因为所有品牌的浓缩液都要求等量的水和浓缩液。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "If you intend to end up with a total of 4 fluid ounces of prepared formula, you'll need to mix 2 fluid ounces of concentrate with 2 fluid ounces of water",
+      "zh": "如果最终想要总共4液体盎司冲好的配方奶，需要把2液体盎司浓缩液和2液体盎司水混合。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Of course, many people choose to mix an entire can of concentrate (13 fluid ounces) with an equal amount of water",
+      "zh": "当然，很多人选择把整罐浓缩液（13液体盎司）与等量水混合。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "The resulting 26 fluid ounces of now-ready-to-feed formula can be covered and put in the refrigerator to be used over the next 48 hours",
+      "zh": "这样得到26液体盎司即饮配方奶，可盖好放冰箱，在接下来48小时内使用。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "While some parents find concentrate to be easier, neater, and/or more convenient than powder, it is a convenience for which you will pay more",
+      "zh": "虽然有些家长觉得浓缩液比粉剂更容易、更整洁或更方便，但这种便利要花更多钱。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Ready-to-feed",
+      "zh": "即饮配方奶。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "This is your no-mixing, no-measuring, no-mess option",
+      "zh": "这是无需混合、无需量取、不会弄脏的选择。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Typically sold in 2-,6-or 8-fluid-ounce containers (with anywhere from 4 to 24 to a pack) or 1-quart (32-fluid-ounce) containers/cans, the use of ready-to-feed formula is hopefully self-explanatory—what you see is what you give",
+      "zh": "通常装在2、6或8液体盎司容器（每包4到24个）或1夸脱（32液体盎司）容器/罐中；即饮配方奶的用法一目了然——看到什么就给宝宝什么。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "While the fairly small \"Ready-to-Feed\" caption isn't always prominently displayed on the label, you'd be hard pressed to miss the distinguishing price tag",
+      "zh": "虽然标签上“即饮”字样不一定显眼，但它的价格标签一定让你很难忽视。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "While buying ready-to-feed formula inevitably costs the most, it leaves almost no room for error (assuming you don't mistake it for concentrate and dilute it with water)",
+      "zh": "购买即饮配方奶必然最贵，但几乎不留出错空间（前提是你不把它当浓缩液再加水稀释）。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Unopened ready-to-feed formula can be conveniently stored at room temperature",
+      "zh": "未开封的即饮配方奶可方便地在室温下储存。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Once opened, unused portions can be covered and then refrigerated for up to 48 hours",
+      "zh": "开封后，未用完部分可盖好冷藏最多48小时。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

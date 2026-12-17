@@ -1,0 +1,115 @@
+{
+  "id": "aap-baby-birth-control-and-breastfeeding",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/birth-control-and-breastfeeding.aspx",
+  "title_en": "Birth Control While Breastfeeding",
+  "updated": "2023-09-15",
+  "body_en": "Once you have settled into life as a nursing parent, you will no doubt enjoy renewing your relationship with your partner as well. One of the welcome advantages of exclusive round-the-clock breastfeeding (no water, juice, formula, solids or other supplements for the baby) is that it significantly reduces the chance of your becoming pregnant again during the first 6 months because it delays the return of your ovulation cycles.\nYou will probably not become pregnant while breastfeeding, even without active contraceptive use, if:\nyour baby is less than 6 months old,\nyour periods have not yet started again,\nAND you are fully breastfeeding both day and night. \nUsing contraceptives while breastfeeding\nAt about 4 to 6 weeks after giving birth, once your milk supply is firmly established, you may begin using contraceptives. But be sure to discuss the issue with your baby's pediatrician and your gynecologist first. \nThere are no harmful effects on infants when the nursing parent uses hormonal contraceptives, but their use may diminish \n milk supply, especially during the early weeks of breastfeeding. This is especially true when hormonal contraception is combined with stressors such as a return to work or less-frequent breastfeeding. Birth control pills with high doses of estrogen are more likely to decrease milk supply.\nIUDs, condoms, a diaphragm, or a cervical cap and spermicide may be considered as alternative contraceptive choices for now (even if somewhat less effective); these forms of birth control are unlikely to interfere with your milk supply.\n Article Body\n Last Updated\n 9/15/2023\n Source\n American Academy of Pediatrics Section on Breastfeeding (Copyright © 2023​)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "社交情绪",
+      "en": "Once you have settled into life as a nursing parent, you will no doubt enjoy renewing your relationship with your partner as well",
+      "zh": "当你适应了哺乳期家长的生活后，无疑也会乐意重新经营和伴侣的关系。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "One of the welcome advantages of exclusive round-the-clock breastfeeding (no water, juice, formula, solids or other supplements for the baby) is that it significantly reduces the chance of your becoming pregnant again during the first 6 months because it delays the return of your ovulation cycles",
+      "zh": "完全昼夜母乳喂养（不给宝宝水、果汁、配方奶、辅食或其他补充）的一个好处是，它能显著减少前6个月再次怀孕的机会，因为它会推迟排卵周期恢复。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "You will probably not become pregnant while breastfeeding, even without active contraceptive use, if: your baby is less than 6 months old, your periods have not yet started again, AND you are fully breastfeeding both day and night",
+      "zh": "如果宝宝不到6个月、你的月经还没有恢复，并且你白天黑夜都完全母乳喂养，即使没有采取主动避孕，你也可能不会怀孕。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        6,
+        8
+      ],
+      "domain": "进食与营养",
+      "en": "Using contraceptives while breastfeeding At about 4 to 6 weeks after giving birth, once your milk supply is firmly established, you may begin using contraceptives",
+      "zh": "母乳喂养期间使用避孕措施：大约产后4到6周，奶量稳定后，你可以开始使用避孕措施。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        6,
+        8
+      ],
+      "domain": "健康",
+      "en": "But be sure to discuss the issue with your baby's pediatrician and your gynecologist first",
+      "zh": "但一定要先和宝宝的儿科医生以及你的妇科医生讨论这个问题。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        6,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "There are no harmful effects on infants when the nursing parent uses hormonal contraceptives, but their use may diminish milk supply, especially during the early weeks of breastfeeding",
+      "zh": "哺乳期家长使用激素类避孕药对婴儿没有有害影响，但使用它们可能会减少奶量，尤其是在母乳喂养最初几周。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        6,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "This is especially true when hormonal contraception is combined with stressors such as a return to work or less-frequent breastfeeding",
+      "zh": "当激素避孕与重返工作或喂奶次数减少等压力因素叠加时，这种情况尤其明显。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        6,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Birth control pills with high doses of estrogen are more likely to decrease milk supply",
+      "zh": "雌激素剂量较高的避孕药更可能减少奶量。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        6,
+        24
+      ],
+      "domain": "健康",
+      "en": "IUDs, condoms, a diaphragm, or a cervical cap and spermicide may be considered as alternative contraceptive choices for now (even if somewhat less effective); these forms of birth control are unlikely to interfere with your milk supply.",
+      "zh": "目前可以考虑宫内节育器、避孕套、阴道隔膜或宫颈帽加杀精剂等其他避孕方式（即使效果稍差）；这些避孕方式不太可能干扰奶量。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

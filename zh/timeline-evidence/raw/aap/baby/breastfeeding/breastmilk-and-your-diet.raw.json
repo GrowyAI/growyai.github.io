@@ -1,0 +1,225 @@
+{
+  "id": "aap-baby-breastmilk-and-your-diet",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastmilk-And-Your-Diet.aspx",
+  "title_en": "Breast Milk and Your Diet: What Nursing Parents Need to Know",
+  "updated": "2025-01-21",
+  "body_en": "During pregnancy, your diet can directly affect your baby. Every food, beverage and drug you ingest may make its way to the fetus. This is not as much the case with breast milk. However, some substances may be passed along to a nursing baby. Here's what to know.\nHow does the body make breast milk?\nBreast milk is produced from the mammary glands in the breasts. These glands draw on the resources available in the form of nutrients from your diet, as well as our body's stores of nutrients. \nDrawing on nutrient resources\nIf your diet doesn't provide enough calories or nutrients to fully sustain both you and your nursing child, your mammary glands will have \"first shot\" at your body's available nutrients to produce highly nutritious breast milk. This leaves you to rely on whatever is left over. So, a less-than-ideal diet will probably not affect your breastfeeding child, but it may leave \n your body at nutritional risk. (If you have any concerns that you may not be getting the proper amount of nutrients, talk to your doctor or nutritionist about improving your diet or the possibility of taking supplements.)\nRegulating breast milk content\nThe mammary glands and cells that produce milk also help regulate how much of what you eat and drink actually reaches your baby. Moderate consumption of coffee, tea, caffeinated sodas, and an occasional glass of wine or other alcoholic beverage are fine when you are breastfeeding. However, some babies are more sensitive than others, so keep a close eye on your baby to see how they react.\nIt is also reassuring to know that the drugs injected for epidural blocks and other types of regional anesthesia during childbirth do not pass into breast milk sufficiently to cause long-term harm. They may make your baby a little sleepy at first, though. In cases when general anesthesia is used, your anesthesiologist or obstetrician should be informed in advance of your plans to breastfeed.\nTalk with your pediatrician\nMost \n medications are safe to take during breastfeeding, but there are a few—including some nonprescription substances—that may be harmful to the baby. These are not always the same medications that are dangerous for pregnant women to take, so be sure to get approval for all medications from your doctor and your baby's pediatrician. Excessive alcohol or any kind of recreational drug or medication that has not been approved by your pediatrician should not be indulged in, since enough of it could be passed on to your baby and cause serious harm. \nMore information\n Breastfeeding: AAP Policy Explained\nAlcohol & Pregnancy: It's Just Not Worth the Risks\n Maternal Diet and Breastfeeding (CDC)\n Article Body\n Last Updated\n 1/21/2025\n Source\n American Academy of Pediatrics Section on Breastfeeding (Copyright © 2025)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "During pregnancy, your diet can directly affect your baby",
+      "zh": "怀孕期间，你的饮食会直接影响宝宝。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "Every food, beverage and drug you ingest may make its way to the fetus",
+      "zh": "你摄入的每一种食物、饮料和药物都可能进入胎儿体内。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "This is not as much the case with breast milk",
+      "zh": "母乳的情况不那么明显。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "However, some substances may be passed along to a nursing baby",
+      "zh": "不过，有些物质仍可能传给正在吃奶的宝宝。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Here's what to know",
+      "zh": "以下是需要了解的内容。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "How does the body make breast milk?",
+      "zh": "身体如何制造乳汁？",
+      "kind": "发展描述"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Breast milk is produced from the mammary glands in the breasts",
+      "zh": "乳汁由乳房中的乳腺产生。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "These glands draw on the resources available in the form of nutrients from your diet, as well as our body's stores of nutrients",
+      "zh": "这些腺体利用饮食中的营养以及身体储存的营养来制造乳汁。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Drawing on nutrient resources If your diet doesn't provide enough calories or nutrients to fully sustain both you and your nursing child, your mammary glands will have \"first shot\" at your body's available nutrients to produce highly nutritious breast milk",
+      "zh": "调用营养资源：如果你的饮食提供的热量或营养不足以同时维持你和吃奶宝宝的需要，乳腺会“优先”使用身体可得的营养，制造营养丰富的乳汁。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "This leaves you to rely on whatever is left over",
+      "zh": "这就让你只能依赖剩下的营养。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "So, a less-than-ideal diet will probably not affect your breastfeeding child, but it may leave your body at nutritional risk. (If you have any concerns that you may not be getting the proper amount of nutrients, talk to your doctor or nutritionist about improving your diet or the possibility of taking supplements.) Regulating breast milk content The mammary glands and cells that produce milk also help regulate how much of what you eat and drink actually reaches your baby",
+      "zh": "所以，不太理想的饮食可能不会影响吃母乳的孩子，但可能让你的身体面临营养风险。（如果你担心自己营养不够，请和医生或营养师谈谈改善饮食或补充剂的可能性。）调节乳汁成分：制造乳汁的乳腺和细胞，也帮助调节你吃喝的东西有多少真正到达宝宝那里。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Moderate consumption of coffee, tea, caffeinated sodas, and an occasional glass of wine or other alcoholic beverage are fine when you are breastfeeding",
+      "zh": "母乳喂养期间，适量喝咖啡、茶、含咖啡因的汽水，偶尔喝一杯葡萄酒或其他含酒精饮料，是可以的。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "However, some babies are more sensitive than others, so keep a close eye on your baby to see how they react",
+      "zh": "不过，有些宝宝比其他宝宝更敏感，所以密切观察宝宝的反应。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "It is also reassuring to know that the drugs injected for epidural blocks and other types of regional anesthesia during childbirth do not pass into breast milk sufficiently to cause long-term harm",
+      "zh": "同样令人放心的是，分娩时用于硬膜外阻滞和其他区域麻醉注射的药物，不会以足以造成长期伤害的量进入乳汁。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "They may make your baby a little sleepy at first, though",
+      "zh": "不过，一开始它们可能让宝宝有点困。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "In cases when general anesthesia is used, your anesthesiologist or obstetrician should be informed in advance of your plans to breastfeed",
+      "zh": "如果使用全身麻醉，麻醉医生或产科医生应提前知道你打算母乳喂养。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Talk with your pediatrician Most medications are safe to take during breastfeeding, but there are a few—including some nonprescription substances—that may be harmful to the baby",
+      "zh": "和儿科医生谈谈。大多数药物在母乳喂养期间服用是安全的，但有少数药物——包括一些非处方物质——可能对宝宝有害。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "These are not always the same medications that are dangerous for pregnant women to take, so be sure to get approval for all medications from your doctor and your baby's pediatrician",
+      "zh": "这些药物并不总是对孕妇危险的那些药，所以所有药物都要得到你的医生和宝宝儿科医生的许可。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Excessive alcohol or any kind of recreational drug or medication that has not been approved by your pediatrician should not be indulged in, since enough of it could be passed on to your baby and cause serious harm",
+      "zh": "不要过量饮酒，也不要使用任何娱乐性药物或未经儿科医生批准的药物，因为足够多的量可能传给宝宝并造成严重伤害。",
+      "kind": "警示信号"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

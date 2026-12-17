@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>育儿要点速查 · 连续年龄轴</title>
+<style>
+  :root {
+    --bg: #f7f8fa; --surface: #fff; --surface-2: #f1f4f8;
+    --border: #dfe4ea; --text: #1f2933; --muted: #64748b;
+    --accent: #1B5E20; --accent-soft: #e8f3e8;
+    --warn: #b45309; --warn-soft: #fef3c7;
+    --dispute: #9a3412; --dispute-soft: #ffedd5;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 15px; line-height: 1.55;
+  }
+  header {
+    position: sticky; top: 0; z-index: 20; background: var(--surface);
+    border-bottom: 1px solid var(--border); padding: 10px 14px calc(10px + env(safe-area-inset-top));
+  }
+  .title-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
+  h1 { font-size: 17px; margin: 0; font-weight: 650; }
+  .title-row div { display: flex; flex-wrap: wrap; gap: 10px; }
+  .title-row a { font-size: 12px; color: var(--muted); text-decoration: none; }
+  .title-row a:hover { color: var(--accent); }
+  .search { width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; font-size: 15px; background: var(--surface-2); color: var(--text); }
+  .search:focus { outline: 2px solid var(--accent); background: var(--surface); }
+  main { max-width: 900px; margin: 0 auto; padding: 14px 14px 80px; }
+  .notice { background: var(--warn-soft); color: #78350f; border-radius: 10px; padding: 10px 12px; font-size: 13px; margin-bottom: 14px; }
+  h2 { font-size: 15px; margin: 18px 0 8px; font-weight: 600; }
+  .axis-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 12px 16px; }
+  .age-readout { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .age-readout strong { font-size: 21px; color: var(--accent); }
+  .age-readout span { font-size: 12px; color: var(--muted); }
+  input[type=range] { width: 100%; accent-color: var(--accent); margin: 8px 0 4px; }
+  .axis-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+  .axis-label { width: 78px; flex: 0 0 78px; font-size: 12px; color: var(--muted); text-align: right; }
+  .axis-track { position: relative; flex: 1; height: 18px; background: var(--surface-2); border-radius: 6px; }
+  .axis-bar { position: absolute; top: 0; height: 18px; border-radius: 5px; cursor: pointer; min-width: 5px; opacity: .92; }
+  .axis-bar:hover { outline: 2px solid var(--text); opacity: 1; z-index: 4; }
+  .axis-bar.dim { opacity: .18; }
+  .axis-bar.ok { background: var(--accent); }
+  .axis-bar.dispute { background: var(--dispute); }
+  .axis-bar.warn { background: var(--warn); }
+  .axis-bar.picked { outline: 2px solid var(--text); z-index: 3; }
+  .axis-cursor { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--text); z-index: 5; pointer-events: none; }
+  .axis-ticks { position: relative; height: 18px; margin: 8px 12px 0 86px; }
+  .axis-ticks span { position: absolute; top: 0; transform: translateX(-50%); font-size: 10px; color: var(--muted); white-space: nowrap; }
+  .axis-ticks span:first-child { transform: none; }
+  .axis-ticks span:last-child { transform: translateX(-100%); }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 11px; color: var(--muted); margin-top: 10px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
+  .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }
+  .chip { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; }
+  .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .crumb { color: var(--muted); font-size: 13px; flex: 1 1 200px; }
+  ul.claims { list-style: none; padding: 0; margin: 0; }
+  li.claim { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; margin-bottom: 10px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; align-items: center; }
+  .badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
+  .badge.warn { background: var(--warn-soft); color: var(--warn); }
+  .badge.dispute { background: var(--dispute-soft); color: var(--dispute); }
+  .zh { font-size: 15px; line-height: 1.6; }
+  .cite { color: var(--accent); text-decoration: none; font-size: 12px; vertical-align: super; }
+  .cite:hover { text-decoration: underline; }
+  details.src { margin-top: 8px; font-size: 12px; color: var(--muted); }
+  details.src summary { cursor: pointer; }
+  details.src ul { margin: 6px 0 0; padding-left: 18px; }
+  details.src li { margin-bottom: 4px; }
+  details.src a { color: var(--accent); }
+  .empty-state { text-align: center; color: var(--muted); padding: 28px 10px; }
+  footer { color: var(--muted); font-size: 12px; text-align: center; margin-top: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="title-row">
+    <h1>育儿要点速查 <span style="font-size:12px;color:var(--muted);font-weight:400">连续年龄轴 × 领域</span></h1>
+    <div>
+      <a href="timeline-prototype.html">0–18 岁发展时间线（证据版原型）</a>
+      <a href="attribution.html">版权与署名</a>
+      <a href="../index.html">返回 Growy</a>
+    </div>
+  </div>
+  <input class="search" id="q" type="search" placeholder="搜关键词，例如「15–30 分钟」「标签」「维生素 K」" autocomplete="off">
+</header>
+<main>
+  <div class="notice">
+    示例数据，仅用于验证形态。每条结论 ≤3 句、带行内引用；标「待核对」的条目尚未核对原文，不要直接当医疗建议用。年龄轴是<b>连续</b>的，每条结论保留自己的起止区间；刻度只用于定位，不代表结论边界。婴儿期刻度被放大，否则 0–1 个月在 18 年轴上几乎看不见。本站非 AAP 官方，未经其认可或背书，不能替代儿科医生诊疗。
+  </div>
+
+  <h2>1. 拖动年龄，或直接点彩色区间</h2>
+  <div class="axis-card">
+    <div class="age-readout">
+      <strong id="ageVal">1 个月</strong>
+      <span>当前年龄 · 只显示在这个时间点有效的结论</span>
+    </div>
+    <input type="range" id="ageSlider" min="0" max="100" step="0.5" aria-label="选择年龄">
+    <div id="axisRows"></div>
+    <div class="axis-ticks" id="axisTicks"></div>
+    <div class="legend">
+      <span><i style="background:var(--accent)"></i>共识</span>
+      <span><i style="background:var(--dispute)"></i>有争议</span>
+      <span><i style="background:var(--warn)"></i>待核对</span>
+      <span>竖线 = 当前年龄</span>
+    </div>
+  </div>
+
+  <h2>2. 看这个年龄的关键点</h2>
+  <div class="toolbar">
+    <div id="chips" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+  </div>
+  <div class="toolbar">
+    <div class="crumb" id="crumb"></div>
+    <button class="chip" id="clear">重置</button>
+  </div>
+  <ul class="claims" id="list"></ul>
+  <footer>数据为独立中文转述，原文版权归各来源方所有 · <a href="attribution.html">查看署名与许可</a></footer>
+</main>
+<script src="data/claims-inline.js"></script>
+<script>
+(function () {
+  var D = window.PARENT_GUIDE_DATA;
+  var DOMAINS = ["睡眠", "营养与喂养", "运动与感统", "情绪与社交", "安全与预防", "健康与就医", "屏幕与媒体"];
+  // 非线性刻度：月龄 → 轴百分比。前 12 个月占 34%，保证婴儿期可点。
+  var STOPS = [[0,0],[1,8],[3,16],[6,24],[12,34],[24,42],[36,50],[60,62],[96,74],[144,86],[216,100]];
+  var TICKS = ["出生","1月","3月","6月","1岁","2岁","3岁","5岁","8岁","12岁","18岁"];
+  var src = {};
+  D.sources.forEach(function (s) { src[s.id] = s; });
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function mToP(m) {
+    m = Math.max(0, Math.min(216, Number(m)));
+    for (var i = 1; i < STOPS.length; i++) {
+      var a = STOPS[i - 1], b = STOPS[i];
+      if (m <= b[0]) return a[1] + (m - a[0]) / (b[0] - a[0]) * (b[1] - a[1]);
+    }
+    return 100;
+  }
+  function pToM(p) {
+    p = Math.max(0, Math.min(100, Number(p)));
+    for (var i = 1; i < STOPS.length; i++) {
+      var a = STOPS[i - 1], b = STOPS[i];
+      if (p <= b[1]) return a[0] + (p - a[1]) / (b[1] - a[1]) * (b[0] - a[0]);
+    }
+    return 216;
+  }
+  function formatAge(m) {
+    if (m < 1) return (Math.round(m * 100) / 100) + " 个月";
+    if (m < 24) return (Math.round(m * 10) / 10) + " 个月";
+    var y = Math.floor(m / 12), mo = Math.round(m - y * 12);
+    if (mo === 12) { y++; mo = 0; }
+    return y + " 岁" + (mo ? " " + mo + " 个月" : "");
+  }
+  function clsFor(c) {
+    return c.evidence === "有争议" ? "dispute" : (c.evidence === "待核对" ? "warn" : "ok");
+  }
+  function matchesQ(c) {
+    var q = state.q.trim().toLowerCase();
+    return !q || (c.zh + " " + c.domain + " " + c.age_label).toLowerCase().indexOf(q) >= 0;
+  }
+  function isActive(c) {
+    return (state.age >= c.age_min && state.age < c.age_max) ||
+      (state.age === 216 && c.age_max === 216);
+  }
+
+  var params = new URLSearchParams(location.search);
+  var parsedAge = parseFloat(params.get("age"));
+  var state = {
+    age: isFinite(parsedAge) ? Math.max(0, Math.min(216, parsedAge)) : 1,
+    domain: params.get("domain") || "",
+    q: params.get("q") || ""
+  };
+  if (DOMAINS.indexOf(state.domain) < 0) state.domain = "";
+
+  function syncUrl() {
+    var p = new URLSearchParams();
+    p.set("age", String(Math.round(state.age * 100) / 100));
+    if (state.domain) p.set("domain", state.domain);
+    if (state.q) p.set("q", state.q);
+    history.replaceState(null, "", location.pathname + "?" + p);
+  }
+  function renderChips() {
+    var all = [""] .concat(DOMAINS);
+    document.getElementById("chips").innerHTML = all.map(function (d) {
+      return '<button class="chip' + (state.domain === d ? " active" : "") +
+        '" data-domain="' + esc(d) + '">' + (d || "全部领域") + "</button>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("#chips .chip"), function (b) {
+      b.addEventListener("click", function () {
+        state.domain = b.dataset.domain;
+        syncUrl(); renderChips(); renderAxis(); renderList();
+      });
+    });
+  }
+  function renderAxis() {
+    var rows = DOMAINS.filter(function (d) { return !state.domain || state.domain === d; });
+    var html = rows.map(function (d) {
+      var bars = D.claims.filter(function (c) { return c.domain === d; }).map(function (c) {
+        var left = mToP(c.age_min);
+        var width = Math.max(mToP(c.age_max) - left, 0.8);
+        var dim = matchesQ(c) ? "" : " dim";
+        var picked = isActive(c) ? " picked" : "";
+        return '<div class="axis-bar ' + clsFor(c) + dim + picked + '" style="left:' + left.toFixed(2) +
+          '%;width:' + width.toFixed(2) + '%" data-id="' + esc(c.id) + '" title="' +
+          esc(c.age_label + " · " + formatAge(c.age_min) + "–" + formatAge(c.age_max)) + '"></div>';
+      }).join("");
+      return '<div class="axis-row"><div class="axis-label">' + esc(d) +
+        '</div><div class="axis-track">' + bars + '<div class="axis-cursor"></div></div></div>';
+    }).join("");
+    document.getElementById("axisRows").innerHTML = html;
+    document.getElementById("axisTicks").innerHTML = STOPS.map(function (s, i) {
+      return '<span style="left:' + s[1] + '%">' + esc(TICKS[i]) + "</span>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll(".axis-bar"), function (bar) {
+      bar.addEventListener("click", function () {
+        var c = D.claims.filter(function (x) { return x.id === bar.dataset.id; })[0];
+        if (!c) return;
+        state.age = Math.min(c.age_min + 0.01, c.age_max - 0.01);
+        state.domain = c.domain;
+        document.getElementById("ageSlider").value = mToP(state.age);
+        syncUrl(); renderChips(); renderAxis(); updateCursor(); renderList();
+        document.getElementById("list").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+    updateCursor();
+  }
+  function updateCursor() {
+    var pct = mToP(state.age);
+    document.getElementById("ageVal").textContent = formatAge(state.age);
+    document.getElementById("ageSlider").value = pct;
+    Array.prototype.forEach.call(document.querySelectorAll(".axis-cursor"), function (el) {
+      el.style.left = pct.toFixed(2) + "%";
+    });
+  }
+  function withCites(text, ids) {
+    return esc(text).replace(/\[(\d+)\]/g, function (all, n) {
+      var s = src["s" + n];
+      if (!s) return all;
+      return '<a class="cite" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" title="' +
+        esc(s.title + " · " + s.org) + '">[' + n + "]</a>";
+    });
+  }
+  function renderList() {
+    var list = D.claims.filter(function (c) {
+      return isActive(c) && (!state.domain || c.domain === state.domain) && matchesQ(c);
+    });
+    document.getElementById("crumb").textContent = formatAge(state.age) + " · " +
+      (state.domain || "全部领域") + " · 共 " + list.length + " 条";
+    if (!list.length) {
+      document.getElementById("list").innerHTML =
+        '<div class="empty-state">这个年龄和筛选下没有已收录的结论；这不代表该年龄「不需要」做这件事。</div>';
+      return;
+    }
+    var html = "";
+    list.slice(0, 10).forEach(function (c) {
+      var badge = c.evidence === "有争议" ? "dispute" : (c.evidence === "待核对" ? "warn" : "");
+      var sources = c.source_ids.map(function (id) {
+        var s = src[id];
+        if (!s) return "";
+        return "<li>[" + id.slice(1) + '] <a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' +
+          esc(s.title) + "</a> · " + esc(s.org) + " · " + esc(s.rights_tier) + " · " + esc(s.checked || "") + "</li>";
+      }).join("");
+      html += '<li class="claim"><div class="badges"><span class="badge">' + esc(c.age_label) + "</span>" +
+        '<span class="badge">' + esc(c.domain) + "</span>" +
+        '<span class="badge ' + badge + '">' + esc(c.evidence) + "</span></div>" +
+        '<div class="zh">' + withCites(c.zh, c.source_ids) + "</div>" +
+        '<details class="src"><summary>查看来源与核对状态</summary><ul>' + sources + "</ul></details></li>";
+    });
+    if (list.length > 10) {
+      html += '<li class="claim" style="text-align:center;color:var(--muted)">本时间点还有 ' +
+        (list.length - 10) + " 条，按上限只显示前 10 条。</li>";
+    }
+    document.getElementById("list").innerHTML = html;
+  }
+
+  document.getElementById("q").value = state.q;
+  document.getElementById("clear").addEventListener("click", function () {
+    state.age = 1; state.domain = ""; state.q = "";
+    document.getElementById("q").value = "";
+    syncUrl(); renderChips(); renderAxis(); updateCursor(); renderList();
+  });
+  var timer;
+  document.getElementById("q").addEventListener("input", function (e) {
+    var v = e.target.value;
+    clearTimeout(timer);
+    timer = setTimeout(function () { state.q = v; syncUrl(); renderAxis(); renderList(); }, 150);
+  });
+  document.getElementById("ageSlider").addEventListener("input", function (e) {
+    state.age = pToM(parseFloat(e.target.value));
+    syncUrl(); updateCursor(); renderAxis(); renderList();
+  });
+  renderChips(); renderAxis(); updateCursor(); renderList();
+})();
+</script>
+</body>
+</html>

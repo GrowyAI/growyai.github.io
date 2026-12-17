@@ -1,0 +1,159 @@
+{
+  "id": "aap-baby-cereal-in-a-bottle-solid-food-shortcuts-to-avoid",
+  "stage": "baby",
+  "module": "feeding-nutrition",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Cereal-in-a-Bottle-Solid-Food-Shortcuts-to-Avoid.aspx",
+  "title_en": "Cereal in a Bottle: Solid Food Shortcuts to Avoid",
+  "updated": "2015-05-14",
+  "body_en": "Article BodyWhile the habit of adding cereal to an infant’s bottle is one that has been around for a long time, there are several compelling reasons why you really shouldn’t do it unless advised by your pediatrician.\nReady or Not:\n A baby’s digestive system is not thought to be well prepared to process cereal until about  6 months of age. When he is old enough to digest cereal, he should also be ready to eat it from a spoon. \n Note: \n The AAP recommends breastfeeding as the sole source of nutrition for your baby for about 6 months. When you add solid foods to your baby’s diet, continue breastfeeding until at least 12 months. You can continue to breastfeed after 12 months if you and your baby desire. Check with your child’s doctor about vitamin D and iron supplements during the first year.​\nToo Hard to Handle:\n Offering cereal in a bottle (or even on a spoon) before babies are developmentally ready can increase the likelihood of gagging and/or inhaling the thickened mixture into their lungs. Unless there’s a medical reason for giving it early, it’s not worth jumping the gun.\nAllergy Activation:\n Exposure to \n solid foods before the age of 4 months may put babies at risk for developing \n food allergies \n in the future—a risk that can be minimized by simply waiting until 4 to 6 months when the time is right.\nOverfeeding:\nPerhaps the biggest reason not to take the addition of cereal in a bottle too lightly relates to overfeeding. By instinct, your baby knows how much \n breast milk or \n formula to drink based on volume, not calories. While it is said to be difficult to overfeed a baby, this applies when you’re talking about breast milk or formula alone. As soon as cereal gets added in, things get a little murky—so murky, in fact, that putting cereal in the bottle is considered by some to be a form of force-feeding that can cause babies to “overdose” on calories.\nAdditional Information: \n Switching to Solid Foods​\n Working Together: Breastfeeding and Solid Foods ​\n ​\n Author\n Laura A. Jana, MD, FAAP and Jennifer Shu, MD, FAAP\n Last Updated\n 5/14/2015\n Source\n Adapted from Food Fights, 2nd Edition (Copyright © 2012 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "安全",
+      "en": "Article BodyWhile the habit of adding cereal to an infant’s bottle is one that has been around for a long time, there are several compelling reasons why you really shouldn’t do it unless advised by your pediatrician",
+      "zh": "给婴儿奶瓶里加谷物的习惯虽然由来已久，但有几个充分理由说明，除非儿科医生建议，否则真的不该这么做。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "健康",
+      "en": "Ready or Not: A baby’s digestive system is not thought to be well prepared to process cereal until about 6 months of age",
+      "zh": "准备与否：一般认为婴儿的消化系统到约 6 个月大才准备好处理谷物。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "健康",
+      "en": "When he is old enough to digest cereal, he should also be ready to eat it from a spoon",
+      "zh": "当他大到能消化谷物时，也应该准备好用勺子吃了。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "Note: The AAP recommends breastfeeding as the sole source of nutrition for your baby for about 6 months",
+      "zh": "AAP 建议约 6 个月内母乳作为宝宝唯一营养来源。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "When you add solid foods to your baby’s diet, continue breastfeeding until at least 12 months",
+      "zh": "添加固体食物后，继续母乳喂养至少到 12 个月。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "You can continue to breastfeed after 12 months if you and your baby desire",
+      "zh": "12 个月后如果你和宝宝愿意，可以继续母乳喂养。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        4,
+        12
+      ],
+      "domain": "安全",
+      "en": "Check with your child’s doctor about vitamin D and iron supplements during the first year.​ Too Hard to Handle: Offering cereal in a bottle (or even on a spoon) before babies are developmentally ready can increase the likelihood of gagging and/or inhaling the thickened mixture into their lungs",
+      "zh": "太难处理：在宝宝发育未准备好前给谷物（即使用勺子），会增加作呕和/或把增稠混合物吸入肺里的可能。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        4,
+        12
+      ],
+      "domain": "安全",
+      "en": "Unless there’s a medical reason for giving it early, it’s not worth jumping the gun",
+      "zh": "除非有医学原因要提前给，否则不值得抢先。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        4,
+        6
+      ],
+      "domain": "健康",
+      "en": "Allergy Activation: Exposure to solid foods before the age of 4 months may put babies at risk for developing food allergies in the future—a risk that can be minimized by simply waiting until 4 to 6 months when the time is right",
+      "zh": "过敏诱发：4 个月前接触固体食物，可能让宝宝日后有发生食物过敏的风险——只要等到 4 到 6 个月的合适时机，就能把这种风险降到最低。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Overfeeding: Perhaps the biggest reason not to take the addition of cereal in a bottle too lightly relates to overfeeding",
+      "zh": "喂养过量：也许最不该轻易在奶瓶里加谷物的最大原因，与喂养过量有关。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "By instinct, your baby knows how much breast milk or formula to drink based on volume, not calories",
+      "zh": "出于本能，宝宝根据容量而非热量知道该喝多少母乳或配方奶。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "While it is said to be difficult to overfeed a baby, this applies when you’re talking about breast milk or formula alone",
+      "zh": "虽说很难喂过量婴儿，但这只适用于单喂母乳或配方奶时。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "健康",
+      "en": "As soon as cereal gets added in, things get a little murky—so murky, in fact, that putting cereal in the bottle is considered by some to be a form of force-feeding that can cause babies to “overdose” on calories",
+      "zh": "一旦加入谷物，情况就变得模糊——模糊到有人认为奶瓶里加谷物是一种强迫进食形式，可能让宝宝「过量摄入」热量。",
+      "kind": "警示信号"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对；跳过作者署名"
+}

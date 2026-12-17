@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title": "育儿要点速查 · 来源登记表",
+    "note": "本文件只记录来源的元数据与外链，不保存原文正文。rights_tier：A=公有领域/CC，可短引；B=受版权保护，仅转述事实并外链；C=图书/条款不明，仅书目信息与外链。",
+    "retrieved": "2026-11-27"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Making Physical Activity a Way of Life: AAP Policy Explained",
+      "org": "American Academy of Pediatrics · HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/healthy-living/fitness/Pages/Making-Fitness-a-Way-of-Life.aspx",
+      "rights_tier": "B",
+      "locator": "How much physical activity do kids need each day?",
+      "verified": "已核对正文数字"
+    },
+    {
+      "id": "s2",
+      "title": "Sensory Integration Therapies for Children With Developmental and Behavioral Disorders",
+      "org": "American Academy of Pediatrics · Pediatrics 2012;129(6):1186–1189",
+      "url": "https://doi.org/10.1542/peds.2012-0876",
+      "rights_tier": "B",
+      "locator": "policy statement, conclusion",
+      "verified": "已核对正文结论"
+    },
+    {
+      "id": "s3",
+      "title": "Promoting Healthy Sleep for Atopic Dermatitis（含各年龄睡眠时长表）",
+      "org": "American Academy of Pediatrics",
+      "url": "https://www.aap.org/en/patient-care/atopic-dermatitis/treatment-of-atopic-dermatitis/promoting-healthy-sleep-for-atopic-dermatitis/",
+      "rights_tier": "B",
+      "locator": "recommended hours of sleep per day",
+      "verified": "已核对正文数字"
+    },
+    {
+      "id": "s4",
+      "title": "Why Newborns Need a Vitamin K Shot",
+      "org": "American Academy of Pediatrics · HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Where-We-Stand-Administration-of-Vitamin-K.aspx",
+      "rights_tier": "B",
+      "locator": "Where We Stand",
+      "verified": "已核对标题与摘要"
+    },
+    {
+      "id": "s5",
+      "title": "Are E-Bikes Safe for Kids?",
+      "org": "American Academy of Pediatrics · HealthyChildren.org · Ask the Pediatrician",
+      "url": "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/are-electric-bikes-e-bikes-safe-for-children.aspx",
+      "rights_tier": "B",
+      "locator": "Ask the Pediatrician",
+      "verified": "仅核对标题与摘要，具体建议待核对"
+    },
+    {
+      "id": "s6",
+      "title": "Lead Exposure in Children: FAQs for Families",
+      "org": "American Academy of Pediatrics · HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/lead-exposure-and-children-faqs-for-families.aspx",
+      "rights_tier": "B",
+      "locator": "FAQs for Families",
+      "verified": "仅核对标题与摘要，具体建议待核对"
+    },
+    {
+      "id": "s7",
+      "title": "Reasons to Be Thankful（如何培养感恩）",
+      "org": "American Academy of Pediatrics · HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/how-to-practice-gratitude.aspx",
+      "rights_tier": "B",
+      "locator": "5 simple tips",
+      "verified": "仅核对标题与摘要，具体建议待核对"
+    },
+    {
+      "id": "s8",
+      "title": "Food Allergies（含何时引入花生等常见过敏原）",
+      "org": "American Academy of Pediatrics · Campaigns and Toolkits",
+      "url": "https://www.aap.org/en/news-room/campaigns-and-toolkits/food-allergies/",
+      "rights_tier": "B",
+      "locator": "When to Introduce Egg, Peanut Butter & Other Common Food Allergens to a Baby",
+      "verified": "仅核对文章清单，具体建议待核对"
+    },
+    {
+      "id": "s9",
+      "title": "AAP Schedule of Well-Child Care Visits",
+      "org": "American Academy of Pediatrics · HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "rights_tier": "B",
+      "locator": "Schedule of well-child visits; bring your top three to five questions",
+      "verified": "已核对正文清单"
+    },
+    {
+      "id": "s10",
+      "title": "Healthy Sleep Habits: How Many Hours Does Your Child Need?",
+      "org": "American Academy of Pediatrics · HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx",
+      "rights_tier": "B",
+      "locator": "Keep to a regular daily routine; monitor screen time",
+      "verified": "已核对正文建议"
+    },
+    {
+      "id": "s11",
+      "title": "American Academy of Pediatrics Urges Physical Activity Prescriptions at Doctor Visits",
+      "org": "American Academy of Pediatrics · HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/news/Pages/Physical-Activity-Assessment-and-Counseling-.aspx",
+      "rights_tier": "B",
+      "locator": "AAP recommends that families strive to meet these national guidelines",
+      "verified": "已核对正文数字"
+    },
+    {
+      "id": "s12",
+      "title": "The Out-of-Sync Child, Third Edition（Carol Stock Kranowitz, 2022）",
+      "org": "Penguin Random House（书目页）",
+      "url": "https://www.penguinrandomhouse.ca/books/295627/the-out-of-sync-child-third-edition-by-carol-stock-kranowitz",
+      "rights_tier": "C",
+      "locator": "publisher book page",
+      "verified": "仅书目信息；不复制正文"
+    },
+    {
+      "id": "s13",
+      "title": "Back to Sleep, Tummy to Play: Give Your Baby a Safe, Strong Start",
+      "org": "American Academy of Pediatrics · HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Back-to-Sleep-Tummy-to-Play.aspx",
+      "rights_tier": "B",
+      "locator": "How much tummy time should a baby have?",
+      "verified": "已核对正文：2–3 次/天、3–5 分钟/次、7 周达 15–30 分钟/天"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "a-vitamin-a-day",
+  "url": "https://www.healthychildren.org/English/ages-stages/preschool/nutrition-fitness/Pages/A-Vitamin-a-Day.aspx",
+  "module": "nutrition",
+  "body_en": "Article BodyDo you ever glance despairingly at what goes untouched on your toddler’s plate or consider what never makes it there in the first place and wish you could buy yourself a nutritional safety net to go along with a good book on the subject of food fights? If so, you are not alone. It has been estimated that just over half of all preschoolers are given multivitamins. We’re pretty sure that’s a good bit more than are served broccoli on any given day. And we’re quite sure we can relate to the reasons why. When the going gets tough, it is often a whole lot easier to reach for a quick fix in a bottle of Flintstones vitamins and forget the fight. The fact that there are so many parents who do just that isn’t so much a food fight, per se, but a reflection on the parental feelings that so many share that what we’re feeding our children is nutritionally inadequate. While we can definitely understand the sentiment, it compels us to address the fundamental question: What role should multivitamins play in your child’s diet, and is it you or your child that stands to benefit from them more? Who Needs ‘Em, Anyway? We’ll come right out and say what most nutrition experts have been saying all along: Most children don’t need vitamin supplements at all! Yes, we realize that the perfect, vegetable-loving, cooperative eater we all long for doesn’t exist. But even taking all food fights into consideration, there are nevertheless very few instances in which a child’s diet is likely to leave him truly deficient. If you need further convincing, we suggest you consider the following facts: The amount your child needs to eat to get enough vitamins and minerals from his food alone is probably much smaller than you think. Even for the pickiest of eaters, it doesn’t take more than a very few picks from each of the basic food groups for children to get their recommended daily dose. Many vitamins can be stored in the body. This means that your child doesn’t have to eat each and every one every day—affording you the option of spreading your efforts at achieving a balanced diet out over the course of a week or two without spreading the vitamins too thin. Ironically enough, parents who are most likely to give multivitamins are also those who are most likely to be feeding their children healthy diets in the first place. Vitamins can be found in some unlikely sources. Calcium doesn’t just have to come from cows, since it is contained in both supplements and many nondairy foods ranging from salmon, tofu, spinach, and sardines to rhubarb, baked beans, bok choy, and almonds—admittedly not all of which are an easy sell at the dinner table, but at least you have plenty to choose from! And finally, many foods these days are fortified. That means that even if your child favors foods that do not come naturally loaded with all of the necessary nutrients, all hope is not lost; it’s entirely possible that food manufacturers have added them in for you. Classic examples include the vitamin D fortification of milk, margarine, and pudding, and the calcium contained in kid-friendly foods such as orange juice, cereals, breads, and even Eggo waffles. Last Updated 3/26/2012 Source Food Fights, 2nd Edition (Copyright © 2012 American Academy of Pediatrics) The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后直接抄写完整英文结论（stage1，仅英文）",
+  "items": [
+    {
+      "n": 10,
+      "domain": "进食与营养",
+      "en": "We’ll come right out and say what most nutrition experts have been saying all along: Most children don’t need vitamin supplements at all!",
+      "zh": "我们直说吧，这也是多数营养专家一直的说法：大多数孩子根本不需要维生素补充剂！",
+      "kind": "事实澄清",
+      "value": "核心",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "我们要直说多数营养专家一直以来的看法：大多数孩子根本不需要维生素补充剂！"
+    },
+    {
+      "n": 13,
+      "domain": "进食与营养",
+      "en": "The amount your child needs to eat to get enough vitamins and minerals from his food alone is probably much smaller than you think",
+      "zh": "孩子只靠食物就摄入足够维生素和矿物质所需的量，多半比你以为的少得多。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "孩子仅从食物中获取足够维生素和矿物质所需的量，可能比你以为的少得多。"
+    },
+    {
+      "n": 14,
+      "domain": "进食与营养",
+      "en": "Even for the pickiest of eaters, it doesn’t take more than a very few picks from each of the basic food groups for children to get their recommended daily dose",
+      "zh": "就算是最挑食的孩子，也不用从每类基本食物里吃上好几口，就能达到每日推荐量。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "即使是最挑食的孩子，也不需要从每个基本食物类别里吃很多口，就能达到推荐的每日摄入量。"
+    },
+    {
+      "n": 16,
+      "domain": "进食与营养",
+      "en": "Many vitamins can be stored in the body. This means that your child doesn’t have to eat each and every one every day—affording you the option of spreading your efforts at achieving a balanced diet out over the course of a week or two without spreading the vitamins too thin",
+      "zh": "很多维生素能存在体内。所以孩子不必每天都把每种都吃到——你可以把均衡饮食的功夫摊到一两周里，不用担心维生素「不够分」。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "许多维生素可以储存在体内。这意味着孩子不必每天都把每一种都吃到——你可以把实现均衡饮食的努力摊到一两周里，而不必把维生素「摊得太薄」。"
+    },
+    {
+      "n": 19,
+      "domain": "进食与营养",
+      "en": "Calcium doesn’t just have to come from cows, since it is contained in both supplements and many nondairy foods ranging from salmon, tofu, spinach, and sardines to rhubarb, baked beans, bok choy, and almonds—admittedly not all of which are an easy sell at the dinner table, but at least you have plenty to choose from!",
+      "zh": "钙不一定只来自牛奶：补充剂和很多非乳制品都含钙，从三文鱼、豆腐、菠菜、沙丁鱼，到大黄、烤豆子、小白菜、杏仁都有——当然，不是每样都容易端上桌让孩子接受，但至少选择很多！",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "钙不一定非要来自牛奶，因为补充剂和许多非乳制品食物都含钙，从三文鱼、豆腐、菠菜、沙丁鱼，到大黄、烤豆子、小白菜和杏仁都有——诚然，并非所有这些都容易在餐桌上推销成功，但至少你有大量选择！"
+    },
+    {
+      "n": 21,
+      "domain": "进食与营养",
+      "en": "And finally, many foods these days are fortified. That means that even if your child favors foods that do not come naturally loaded with all of the necessary nutrients, all hope is not lost; it’s entirely possible that food manufacturers have added them in for you",
+      "zh": "最后，如今很多食品都强化了营养。所以就算孩子偏爱那些天然不含全部营养素的食物，也还有办法——厂家很可能已经替你加进去了。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "最后，如今许多食品都经过了强化。这意味着，即使孩子偏爱那些天然不富含全部必需营养素的食物，也并非毫无办法；食品制造商很可能已经替你把营养加进去了。"
+    }
+  ]
+}

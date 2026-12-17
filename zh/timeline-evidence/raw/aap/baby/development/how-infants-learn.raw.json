@@ -1,0 +1,376 @@
+{
+  "id": "aap-baby-how-infants-learn",
+  "stage": "baby",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/how-do-infants-learn.aspx",
+  "title_en": "How Do Infants Learn?",
+  "updated": "2012-06-01",
+  "body_en": "Infants Are Amazing\nIn the very beginning, it may seem that your baby does nothing but eat, sleep, cry, and fill her diapers. But your infant is learning too. She can see and hear what is happening around her and can communicate her needs and interests to others. Parents can help their babies learn by playing with them.\nInfants have the ability to see faces and objects of different shapes, sizes, and colors. They can tell the difference between the voices of their parents and others. We’re surprised when they mold their bodies into our arms or shoulders. We marvel at how they came into the world able to \n suck, communicate certain needs by \n crying, and, at times, \n calm down on their own. Most infants can do all of these things as soon as they are born.\nYou Are Your Baby’s First Teacher\nFirst experiences have a very important effect on the future. That’s why you are so important to your baby’s growth and development. The growth of your baby’s brain is affected by the \n care and experiences you provide. Loving attention helps new brain cells connect in ways that help infants:\nFeel secure and confident.\nMake sense of new ideas and information.\nGrow healthy bodies.\nThings To Watch For\nYour baby has a different style or \n personality from all other babies. It’s fun to get to know your baby’s likes, needs, and abilities. Find out how your baby relates to other people and situations.\nSome infants like more activity, some like less.\nSome infants are louder when they laugh or cry, some are quieter by nature. \nAll infants let us know when they have had enough. Some ways your baby may tell you that it’s time for a nap are:\nAvoids making eye contact\nBecomes sleepy or fussy, may cry a lot\nCoughs or spits\nRubs eyes\nTake Care of Yourself\nChildren grow faster in their first year than at any other time in their lives. This will take a lot of your time and energy. You need to be healthy and happy to give your child the best start possible. When you feel good about yourself, you will be helping your baby feel happy and secure too. This is why you need to find the time to take care of yourself. Let people know when you need support or help. After you are rested, you will have more energy and you will be able to have more fun with your baby.\nOthers Who Care For Your Baby\nDeveloping a close bond with parents and family members is important. It helps infants form positive relationships with others.\nBy letting other people hold and talk with your baby when you are around, your baby learns how to relate to other people.\nWhen you cannot be with your baby, it is best if the same few trusted people are the \n caregivers. Your baby will learn to expect and enjoy their company and kindness.\nIf you decide to leave your baby with a \n relative, friend, or professional \n child care provider, make sure that the caregiver and surroundings adequately provide a healthy, safe and comforting environment. This way, you will feel confident about the safe and loving care being provided.\nA Strong Start for Life\nInfants spend the first year learning to feel secure about being loved. Love—expressed in the ways mentioned here, and in many other ways by you—will give your child the physical strength to fight illness, the emotional strength to feel confident, and the ability to learn new things.\n Article Body\n Last Updated\n 6/1/2012\n Source\n Adapted from Healthy Children Magazine (American Academy of Pediatrics Copyright © 2015)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "认知",
+      "en": "But your infant is learning too",
+      "zh": "但你的宝宝也在学习。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "认知",
+      "en": "She can see and hear what is happening around her and can communicate her needs and interests to others",
+      "zh": "他能看见和听见周围发生的事，也能向别人传达自己的需求和兴趣。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "认知",
+      "en": "Parents can help their babies learn by playing with them",
+      "zh": "父母可以通过和宝宝玩来帮助他学习。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "Infants have the ability to see faces and objects of different shapes, sizes, and colors",
+      "zh": "婴儿有能力看见人脸，以及不同形状、大小和颜色的物体。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "They can tell the difference between the voices of their parents and others",
+      "zh": "他们能分辨父母的声音和其他人的声音。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "We marvel at how they came into the world able to suck, communicate certain needs by crying, and, at times, calm down on their own",
+      "zh": "我们惊叹于他们来到世上就会吸吮、用哭表达某些需求，有时还能自己平静下来。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "认知",
+      "en": "Most infants can do all of these things as soon as they are born",
+      "zh": "大多数婴儿一出生就能做到这些事。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "You Are Your Baby’s First Teacher First experiences have a very important effect on the future",
+      "zh": "你是宝宝的第一位老师：最初的经历对未来有非常重要的影响。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "That’s why you are so important to your baby’s growth and development",
+      "zh": "所以你对宝宝的成长和发育非常重要。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "The growth of your baby’s brain is affected by the care and experiences you provide",
+      "zh": "宝宝大脑的发育受你提供的照护和经历影响。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Loving attention helps new brain cells connect in ways that help infants: Feel secure and confident",
+      "zh": "充满爱的关注帮助新脑细胞以某些方式连接，帮助婴儿：感到安全和自信。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "Make sense of new ideas and information",
+      "zh": "理解新的想法和信息。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Grow healthy bodies",
+      "zh": "长出健康的身体。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Things To Watch For Your baby has a different style or personality from all other babies",
+      "zh": "宝宝的气质或个性与其他每个宝宝都不同。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "It’s fun to get to know your baby’s likes, needs, and abilities",
+      "zh": "了解宝宝的喜好、需求和能力很有趣。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Find out how your baby relates to other people and situations",
+      "zh": "去发现宝宝如何与人和各种情境相处。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Some infants like more activity, some like less",
+      "zh": "有些婴儿喜欢更多活动，有些喜欢少些。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Some infants are louder when they laugh or cry, some are quieter by nature",
+      "zh": "有些婴儿笑或哭时声音大，有些天性安静。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "All infants let us know when they have had enough",
+      "zh": "所有婴儿都会让我们知道他们受够了。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "睡眠",
+      "en": "Some ways your baby may tell you that it’s time for a nap are: Avoids making eye contact Becomes sleepy or fussy, may cry a lot Coughs or spits Rubs eyes Take Care of Yourself Children grow faster in their first year than at any other time in their lives",
+      "zh": "宝宝表示该小睡的一些方式：避免眼神接触；变得困倦或烦躁、可能哭很多；咳嗽或吐奶；揉眼睛。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Some ways your baby may tell you that it’s time for a nap are: Avoids making eye contact Becomes sleepy or fussy, may cry a lot Coughs or spits Rubs eyes Take Care of Yourself Children grow faster in their first year than at any other time in their lives",
+      "zh": "照顾好你自己：孩子第一年的成长速度超过一生中任何时候。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "This will take a lot of your time and energy",
+      "zh": "这会耗费你大量时间和精力。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "You need to be healthy and happy to give your child the best start possible",
+      "zh": "你需要健康和快乐，才能给孩子最好的开端。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "When you feel good about yourself, you will be helping your baby feel happy and secure too",
+      "zh": "当你自我感觉良好时，也在帮助宝宝感到快乐和安全。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "This is why you need to find the time to take care of yourself",
+      "zh": "所以你需要找时间照顾好自己。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Let people know when you need support or help",
+      "zh": "需要支持或帮助时，让别人知道。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "After you are rested, you will have more energy and you will be able to have more fun with your baby",
+      "zh": "休息好后，你会有更多精力，也能和宝宝玩得更开心。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Others Who Care For Your Baby Developing a close bond with parents and family members is important",
+      "zh": "其他照护宝宝的人：与父母和家人建立亲密联结很重要。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "It helps infants form positive relationships with others",
+      "zh": "它帮助婴儿与他人建立积极的关系。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "By letting other people hold and talk with your baby when you are around, your baby learns how to relate to other people",
+      "zh": "当你在旁边时，让别人抱宝宝、和他说话，宝宝就学会如何与他人相处。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "When you cannot be with your baby, it is best if the same few trusted people are the caregivers",
+      "zh": "当你不能陪在宝宝身边时，最好由固定的几个可信赖的人照护。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Your baby will learn to expect and enjoy their company and kindness",
+      "zh": "宝宝会学会期待并享受他们的陪伴和善意。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "安全",
+      "en": "If you decide to leave your baby with a relative, friend, or professional child care provider, make sure that the caregiver and surroundings adequately provide a healthy, safe and comforting environment",
+      "zh": "如果你决定把宝宝交给亲戚、朋友或专业托儿提供者，要确保照护者和环境能提供健康、安全、安慰的环境。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "This way, you will feel confident about the safe and loving care being provided",
+      "zh": "这样你就能对所提供的高质量、安全、充满爱的照护感到放心。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "A Strong Start for Life Infants spend the first year learning to feel secure about being loved",
+      "zh": "人生美好的开端：婴儿花第一年学习在被爱中感到安全。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Love—expressed in the ways mentioned here, and in many other ways by you—will give your child the physical strength to fight illness, the emotional strength to feel confident, and the ability to learn new things.",
+      "zh": "爱——通过这里提到的以及你许多其他方式表达——会给孩子抵抗疾病的身体力量、感到自信的情感力量，以及学习新事物的能力。",
+      "kind": "发展描述"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

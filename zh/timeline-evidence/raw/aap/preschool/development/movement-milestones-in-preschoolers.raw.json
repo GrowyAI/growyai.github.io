@@ -1,0 +1,376 @@
+{
+  "id": "aap-preschool-movement-milestones-in-preschoolers",
+  "stage": "preschool",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Movement-Milestones-in-Preschoolers.aspx",
+  "title_en": "Movement Milestones in Preschoolers",
+  "updated": "2009-11-02",
+  "body_en": "​Your Child at Three Years \nAt age three, your preschooler no longer has to concentrate on the mechanics of standing, running, jumping, or walking. Her movements are now quite agile, whether she’s going forward, backward, or up and down stairs. While walking she stands erect, shoulders pulled back and belly held in by firm abdominal muscles. She uses a regular heel-toe motion, taking steps of the same length, width, and speed. She also can ride a tricycle with great ease.\nHowever, not everything comes easily yet. Your child still may need to make a conscious effort while standing on tiptoes or on one foot, while getting up from a squatting position, or while catching a ball. But if she keeps her arms extended and stiffly forward, she can catch a large ball as well as throw a smaller one overhand quite smoothly.\nYour three-year-old still may be as active as she was at two, but she’ll probably be more interested in structured games at this age. Instead of running aimlessly or flitting from one activity to another, she’ll probably ride her tricycle or play in the sandbox for long periods at a time. She also may enjoy active games such as tag, catch, or playing ball with other children.\nYour preschooler may seem to be in constant motion much of the time. This is because she uses her body to convey thoughts and emotions that she still can’t describe through language. Moving her body also helps her better understand many words and concepts that are new to her. \nFor example, if you start talking about an airplane, she may spread her wings and “fly” around the room. While at times this level of activity may be annoying and distracting for you, it’s a necessary part of her learning process and her fun.\nBecause your child’s self-control, judgment, and coordination are still developing, adult supervision remains essential to prevent injuries. However, it’s a mistake to fuss too much over her. A few bumps and bruises are inevitable and even necessary to help her discover her limits in physical activity. \nAs a general rule, usually you can leave her alone when she’s playing by herself in her room. She’ll play at her own pace, attempting only those tasks that are within her abilities. Your concern and attention should be reserved for situations when she’s around other children, hazardous equipment or machinery, and especially traffic. \nOther children may tease or tempt her to do things that are dangerous, while machines, equipment, and traffic defy her ability to predict their actions or speed. And she still cannot anticipate the consequences of actions such as chasing a ball into traffic or sticking her hand into the spokes of her tricycle, so you’ll have to protect her in these situations.\nYour Four to Five Year Old Child \nYour preschooler now has the coordination and balance of an adult. Watch him walk and run with long, swinging, confident strides, go up and down stairs without holding the handrail, stand on his tiptoes, whirl himself in a circle, and pump himself on a swing. He also has the muscular strength to perform challenging activities such as turning somersaults and doing a standing broad jump.\nIt will be a toss-up as to who is excited more by his progress—you or him. In your child’s eagerness to prove just how capable and independent he is, he’ll often run ahead of you when out on a walk. His motor skills are still way ahead of his judgment, however, so you’ll need to remind him frequently to wait and hold your hand when crossing the street. \nThe need for vigilance is just as important when he is anywhere near water. Even if he can swim, he probably can’t swim well or consistently. And should he accidentally go under, he may become frightened and forget how to keep himself afloat. So never leave him alone in a pool or in the water at the beach.​\n Article Body\n Last Updated\n 11/2/2009\n Source\n Caring for Your Baby and Young Child: Birth to Age 5 (Copyright © 2009 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "​Your Child at Three Years At age three, your preschooler no longer has to concentrate on the mechanics of standing, running, jumping, or walking",
+      "zh": "3岁孩子不再需要专注于站、跑、跳、走这些动作本身",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "Her movements are now quite agile, whether she’s going forward, backward, or up and down stairs",
+      "zh": "动作已相当灵活，前进后退、上下楼都行",
+      "kind": "里程碑",
+      "value": "辅助"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "While walking she stands erect, shoulders pulled back and belly held in by firm abdominal muscles",
+      "zh": "走路时身体挺直、肩膀后收、腹部收紧",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "She uses a regular heel-toe motion, taking steps of the same length, width, and speed",
+      "zh": "脚跟脚掌正常过渡，步幅、步宽、速度一致",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "She also can ride a tricycle with great ease",
+      "zh": "能很轻松地骑三轮车",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "Your child still may need to make a conscious effort while standing on tiptoes or on one foot, while getting up from a squatting position, or while catching a ball",
+      "zh": "踮脚、单脚站、从蹲姿起身、接球时仍可能需要刻意用力",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "But if she keeps her arms extended and stiffly forward, she can catch a large ball as well as throw a smaller one overhand quite smoothly",
+      "zh": "手臂前伸不僵时，能接大球、也能头上投小球",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "Your three-year-old still may be as active as she was at two, but she’ll probably be more interested in structured games at this age",
+      "zh": "3岁孩子活动量可能和2岁一样，但更喜欢有组织的游戏",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "Instead of running aimlessly or flitting from one activity to another, she’ll probably ride her tricycle or play in the sandbox for long periods at a time",
+      "zh": "不再漫无目的跑或频繁换活动，可能长时间骑三轮车或玩沙",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "玩具与活动",
+      "en": "She also may enjoy active games such as tag, catch, or playing ball with other children",
+      "zh": "也可能喜欢追人、接球、和其他孩子玩球等活跃游戏",
+      "kind": "玩具建议",
+      "value": "辅助"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "社交情绪",
+      "en": "This is because she uses her body to convey thoughts and emotions that she still can’t describe through language",
+      "zh": "孩子用身体表达还无法用语言描述的思想和情绪",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "认知",
+      "en": "Moving her body also helps her better understand many words and concepts that are new to her",
+      "zh": "活动身体也帮他理解新词和新概念",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "社交情绪",
+      "en": "While at times this level of activity may be annoying and distracting for you, it’s a necessary part of her learning process and her fun",
+      "zh": "这种活动量有时让人烦，却是他学习和玩乐的必要部分",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "安全",
+      "en": "Because your child’s self-control, judgment, and coordination are still developing, adult supervision remains essential to prevent injuries",
+      "zh": "孩子的自控、判断和协调还在发展，成人看护对防受伤必不可少",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "安全",
+      "en": "However, it’s a mistake to fuss too much over her",
+      "zh": "但也别对他过度紧张",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "安全",
+      "en": "A few bumps and bruises are inevitable and even necessary to help her discover her limits in physical activity",
+      "zh": "小磕碰不可避免，甚至有助于他发现自己的活动界限",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "安全",
+      "en": "As a general rule, usually you can leave her alone when she’s playing by herself in her room",
+      "zh": "通常孩子独自在房间玩时，可以不用管",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "安全",
+      "en": "She’ll play at her own pace, attempting only those tasks that are within her abilities",
+      "zh": "他会按自己的节奏玩，只尝试能力范围内的任务",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "安全",
+      "en": "Your concern and attention should be reserved for situations when she’s around other children, hazardous equipment or machinery, and especially traffic",
+      "zh": "关注应留给这些场合：和其他孩子一起、危险设备机器旁、尤其是车流附近",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "安全",
+      "en": "Other children may tease or tempt her to do things that are dangerous, while machines, equipment, and traffic defy her ability to predict their actions or speed",
+      "zh": "别的孩子可能怂恿他做危险的事；机器设备和车流超出他预判能力",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "安全",
+      "en": "And she still cannot anticipate the consequences of actions such as chasing a ball into traffic or sticking her hand into the spokes of her tricycle, so you’ll have to protect her in these situations",
+      "zh": "他还预判不了追球冲进车流、把手伸进三轮车轮辐的后果，这些场合你得保护他",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 25,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "Your Four to Five Year Old Child Your preschooler now has the coordination and balance of an adult",
+      "zh": "4-5岁孩子已有成人般的协调和平衡",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 26,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "Watch him walk and run with long, swinging, confident strides, go up and down stairs without holding the handrail, stand on his tiptoes, whirl himself in a circle, and pump himself on a swing",
+      "zh": "走路跑步步伐大而自信、不扶栏杆上下楼、踮脚、原地转圈、自己荡秋千",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 27,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "He also has the muscular strength to perform challenging activities such as turning somersaults and doing a standing broad jump",
+      "zh": "有肌肉力量做翻跟头、立定跳远等有挑战的活动",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 29,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "In your child’s eagerness to prove just how capable and independent he is, he’ll often run ahead of you when out on a walk",
+      "zh": "孩子急于证明自己能干独立，散步时常跑到你前面",
+      "kind": "安全提示",
+      "value": "辅助"
+    },
+    {
+      "n": 30,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "His motor skills are still way ahead of his judgment, however, so you’ll need to remind him frequently to wait and hold your hand when crossing the street",
+      "zh": "他的运动能力远超判断力，过马路时要反复提醒他等着、牵你的手",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 31,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "The need for vigilance is just as important when he is anywhere near water",
+      "zh": "在水边同样必须保持警惕",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 32,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "Even if he can swim, he probably can’t swim well or consistently",
+      "zh": "即使会游泳，也可能游得不好或不稳定",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 33,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "And should he accidentally go under, he may become frightened and forget how to keep himself afloat",
+      "zh": "万一不小心没入水中，他可能受惊忘记怎么保持漂浮",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 34,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "So never leave him alone in a pool or in the water at the beach.​",
+      "zh": "绝不要把他单独留在泳池或海滩的水里",
+      "kind": "安全提示",
+      "value": "核心"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

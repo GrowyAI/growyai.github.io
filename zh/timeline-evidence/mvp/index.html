@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>育儿要点速查 · Preschool MVP</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --surface:#fff; --surface-2:#f1f4f8;
+    --border:#dfe4ea; --text:#1f2933; --muted:#64748b;
+    --accent:#1B5E20; --accent-soft:#e8f3e8;
+    --warn:#b45309; --warn-soft:#fef3c7;
+    --radius:12px;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:15px;line-height:1.55}
+  header{position:sticky;top:0;z-index:20;background:var(--surface);
+    border-bottom:1px solid var(--border);padding:8px 14px calc(8px + env(safe-area-inset-top))}
+  .top-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .back{font-size:13px;color:var(--accent);text-decoration:none;background:none;border:0;padding:0;cursor:pointer}
+  .back:hover{text-decoration:underline}
+  h1{font-size:16px;margin:0;font-weight:650}
+  .sub{font-size:12px;color:var(--muted);margin-top:2px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+  .field{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)}
+  .search,.sel,.num{padding:8px 10px;border:1px solid var(--border);border-radius:9px;
+    font-size:14px;background:var(--surface-2);color:var(--text)}
+  .search{flex:1;min-width:170px}
+  .search:focus,.sel:focus,.num:focus{outline:2px solid var(--accent);background:var(--surface)}
+  .sel{max-width:150px}
+  .num{width:58px;text-align:center;font-variant-numeric:tabular-nums}
+  input[type=range]{width:120px;accent-color:var(--accent)}
+  .chip{padding:7px 11px;border:1px solid var(--border);border-radius:9px;
+    background:var(--surface);color:var(--muted);font-size:12px;cursor:pointer;white-space:nowrap}
+  .chip:hover{border-color:var(--accent);color:var(--accent)}
+  .chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  main{max-width:900px;margin:0 auto;padding:14px 14px 60px}
+  .notice{background:var(--warn-soft);color:#78350f;border-radius:10px;padding:9px 12px;font-size:12px;margin-bottom:12px}
+  .meta-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin:4px 2px 10px}
+  .reset{cursor:pointer;color:var(--accent)}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin-bottom:10px}
+  .card-head{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
+  .tag{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+  .tag.core{background:var(--accent-soft);color:var(--accent)}
+  .zh{font-size:15px}
+  .src{margin-top:8px;font-size:12px;color:var(--muted)}
+  .src a{color:var(--accent);text-decoration:none}
+  .src a:hover{text-decoration:underline}
+  details{margin-top:8px}
+  summary{font-size:12px;color:var(--muted);cursor:pointer;list-style:none;user-select:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"▸ ";color:var(--muted)}
+  details[open] summary::before{content:"▾ "}
+  .en{margin-top:6px;padding:8px 10px;background:var(--surface-2);border-radius:8px;font-size:12px;color:#475569;word-break:break-word}
+  .empty{text-align:center;color:var(--muted);padding:40px 0}
+  .group{font-size:13px;font-weight:650;color:var(--accent);margin:18px 0 8px;padding-left:2px}
+  footer{text-align:center;font-size:12px;color:var(--muted);padding:20px 14px}
+  footer a{color:var(--accent);text-decoration:none}
+  @media (max-width:600px){ .sel{max-width:none;flex:1;min-width:130px} input[type=range]{width:90px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="top-row">
+    <button class="back" id="back">← 返回</button>
+    <h1>育儿要点速查</h1>
+  </div>
+  <div class="sub" id="sub"></div>
+  <div class="filters">
+    <input class="search" id="q" type="search" placeholder="搜中文、年龄表述或原文" autocomplete="off">
+    <label class="field" id="ageField">孩子年龄
+      <input type="range" id="ageRange" min="3" max="5" step="1" value="4">
+      <input class="num" id="ageNum" type="number" min="3" max="5" step="1" value="4">岁
+    </label>
+    <button class="chip" id="anyAge">不限年龄</button>
+  </div>
+  <div class="filters">
+    <label class="field">领域 <select class="sel" id="domain"></select></label>
+    <label class="field">类型 <select class="sel" id="kind"></select></label>
+    <button class="chip" id="showAux">显示辅助内容</button>
+  </div>
+</header>
+<main>
+  <div class="notice">默认只显示对家长有判断价值的核心要点，并已合并重复表述。年龄按整岁：AAP 的「3-year-old」指满 3 岁到未满 4 岁。辅助内容、重复条目不默认展示；英文为正文精确子串，仅作核对。</div>
+  <div class="meta-row"><span id="count"></span><span class="reset" id="reset">重置筛选</span></div>
+  <div id="list"></div>
+</main>
+<footer>
+  <a href="../attribution.html">版权与署名</a> · 数据仅本地审查，不发布
+</footer>
+<script src="data.js"></script>
+<script>
+(function(){
+  "use strict";
+  var DATA = window.MVP_DATA;
+  if(!DATA || !DATA.items){ document.getElementById("list").innerHTML = '<div class="empty">数据文件未加载</div>'; return; }
+
+  var ALL = DATA.items;
+  var META = DATA.meta || {};
+  var DEFAULT_AGE = 4;
+  var state = { q:"", domain:"", kind:"", age:DEFAULT_AGE, anyAge:false, showAux:false };
+
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  }); }
+
+  document.getElementById("sub").textContent =
+    "Preschool（3–5 岁）· " + META.item_count + " 条 · " + META.article_count +
+    " 篇 AAP HealthyChildren 原文" +
+    (META.dup_count ? " · 已合并 " + META.dup_count + " 条重复" : "");
+
+  function ageSet(age){ return [Math.floor(age)]; } // AAP 按整岁分档：3-year-old = 满 3 岁至未满 4 岁
+  function ageMatch(it){
+    if(state.anyAge) return true;
+    var years = it.age_years || [];
+    if(!years.length) return true; // 通用表述，不限定具体年龄
+    var ys = ageSet(state.age);
+    return years.some(function(y){ return ys.indexOf(y) >= 0; });
+  }
+  function match(it){
+    if(state.domain && it.domain !== state.domain) return false;
+    if(state.kind && it.kind !== state.kind) return false;
+    if(!state.showAux && it.value !== "核心") return false;
+    if(!ageMatch(it)) return false;
+    if(state.q){
+      var hay = [it.zh, it.age_label, it.en, it.article, it.domain, it.kind].join(" ").toLowerCase();
+      if(hay.indexOf(state.q.toLowerCase()) < 0) return false;
+    }
+    return true;
+  }
+  function except(key, value){
+    var s = state[key]; state[key] = value;
+    var r = ALL.filter(match); state[key] = s;
+    return r;
+  }
+  function fillSelect(id, key, label){
+    var el = document.getElementById(id);
+    var counts = {};
+    // 选项数量按「当前其他筛选」计算，避免看到永远选不到的值
+    except(key, "").forEach(function(it){ counts[it[key]] = (counts[it[key]] || 0) + 1; });
+    var values = Object.keys(counts).sort(function(a,b){ return counts[b] - counts[a]; });
+    el.innerHTML = '<option value="">' + label + '（' + except(key, "").length + '）</option>' +
+      values.map(function(v){
+        return '<option value="' + esc(v) + '"' + (state[key] === v ? ' selected' : '') + '>' +
+          esc(v) + '（' + counts[v] + '）</option>';
+      }).join("");
+  }
+  function card(it){
+    var age = it.age_label ? '<span class="tag">'+esc(it.age_label)+'</span>' : '';
+    var kind = '<span class="tag">'+esc(it.kind)+'</span>';
+    var val = (it.value === "核心")
+      ? '<span class="tag core">核心</span>'
+      : '<span class="tag">辅助</span>';
+    var src = '<div class="src">来源：<a href="'+esc(it.url)+'" target="_blank" rel="noopener noreferrer">'+esc(it.article)+'</a></div>';
+    var en = '<details><summary>查看英文原文</summary><div class="en">'+esc(it.en)+'</div></details>';
+    return '<div class="card"><div class="card-head">'+age+kind+val+'</div>'+
+      '<div class="zh">'+esc(it.zh)+'</div>'+src+en+'</div>';
+  }
+  function render(){
+    fillSelect("domain", "domain", "全部领域");
+    fillSelect("kind", "kind", "全部类型");
+    document.getElementById("showAux").classList.toggle("active", state.showAux);
+    document.getElementById("anyAge").classList.toggle("active", state.anyAge);
+    document.getElementById("ageField").style.opacity = state.anyAge ? "0.45" : "1";
+    document.getElementById("ageRange").disabled = state.anyAge;
+    document.getElementById("ageNum").disabled = state.anyAge;
+
+    var hits = ALL.filter(match);
+    var ageText = state.anyAge ? "不限年龄" : state.age + " 岁";
+    var scopeText = state.showAux ? "核心+辅助" : "仅核心";
+    document.getElementById("count").textContent =
+      "命中 " + hits.length + " / " + ALL.length + " 条 · " + scopeText + " · " + ageText;
+    var box = document.getElementById("list");
+    if(!hits.length){ box.innerHTML='<div class="empty">没有匹配的内容</div>'; return; }
+    var groups = {};
+    hits.forEach(function(it){ (groups[it.domain] = groups[it.domain] || []).push(it); });
+    var html = "";
+    Object.keys(groups).sort(function(a,b){ return groups[b].length - groups[a].length; }).forEach(function(g){
+      html += '<div class="group">'+esc(g)+' · '+groups[g].length+' 条</div>';
+      groups[g].forEach(function(it){ html += card(it); });
+    });
+    box.innerHTML = html;
+  }
+  function setAge(v){
+    var n = Math.min(5, Math.max(3, Math.floor(Number(v)))); // 3 岁档 = [3, 4)
+    if(!isFinite(n)) n = DEFAULT_AGE;
+    state.age = n;
+    document.getElementById("ageRange").value = n;
+    document.getElementById("ageNum").value = n;
+    render();
+  }
+
+  document.getElementById("q").addEventListener("input", function(e){ state.q = e.target.value.trim(); render(); });
+  document.getElementById("domain").addEventListener("change", function(e){ state.domain = e.target.value; render(); });
+  document.getElementById("kind").addEventListener("change", function(e){ state.kind = e.target.value; render(); });
+  document.getElementById("ageRange").addEventListener("input", function(e){ setAge(e.target.value); });
+  document.getElementById("ageNum").addEventListener("change", function(e){ setAge(e.target.value); });
+  document.getElementById("anyAge").onclick = function(){ state.anyAge = !state.anyAge; render(); };
+  document.getElementById("showAux").onclick = function(){ state.showAux = !state.showAux; render(); };
+  document.getElementById("reset").onclick = function(){
+    state = { q:"", domain:"", kind:"", age:DEFAULT_AGE, anyAge:false, showAux:false };
+    document.getElementById("q").value = "";
+    document.getElementById("ageRange").value = DEFAULT_AGE;
+    document.getElementById("ageNum").value = DEFAULT_AGE;
+    render();
+  };
+  document.getElementById("back").onclick = function(){
+    if(window.history.length > 1) window.history.back();
+    else window.location.href = "../index.html";
+  };
+  render();
+})();
+</script>
+</body>
+</html>

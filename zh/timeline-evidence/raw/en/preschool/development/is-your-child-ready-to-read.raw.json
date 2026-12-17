@@ -1,0 +1,158 @@
+{
+  "slug": "is-your-child-ready-to-read",
+  "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Is-Your-Child-Ready-to-Read.aspx",
+  "module": "development",
+  "body_en": "Is your child interested in learning the names of letters? Do they look through books and magazines on their own? Do they like to \"write\" with a pencil or pen? Do they listen attentively during story time? If the answer is yes, they may be ready to learn some of the basics of reading. If not, they are like most preschoolers. They'll will likely take another year or two to develop the language skills, visual perception and memory needed to begin formal reading. Should my 4-year-old be reading? Although a few 4-year-olds really want to learn to read and will begin to recognize certain familiar words, there's no need to push your child. Even if you succeed in giving them a head start, it may or may not help them much once school begins. Some early readers lose their advantage over other children during the second or third grade, when the other students gain the same basic skills. Make reading fun, not forced The most crucial factor determining a student's success in school is a child's enthusiasm for learning, not how strongly they were pushed early on. Make learning to read fun, not forced. Encouraging your child's enthusiasm in learning is more important than the age at which a child actually learns to read. What's the most successful approach to early learning? Let your child set their own pace and enjoy the journey. Don't drill them on letters, numbers, colors, shapes or words. Instead, encourage their curiosity and desire to explore on their own. Read them books they enjoy, but don't push them to learn the words. Provide them with educational experiences, but make sure they're also entertaining. When your child is ready to learn letters When your child is ready to learn letters and reading, there are plenty of valuable tools to help—educational television programs, games, songs and even some educational media. But don't expect them to do the job alone. You need to be involved, too. If they're watching an educational TV show, for example, sit with them and talk about the concepts shown. If they're playing a computer program, do it with them to ensure it's appropriate for their abilities. If the game is too frustrating, it may dampen their enthusiasm and defeat the purpose. Remember that active learning in a warm, supportive environment is the key to success. More information 10 Tips to Help Your Child Fall in Love With Reading Brush, Book, Bed: How to Structure Your Child's Bedtime Routine Developmental Milestones of Early Literacy Playful Reading Tips: 4 Ways to Engage Your Child in the Magic of Books Article Body Last Updated 9/5/2024 Source Adapted from Caring for Your Baby and Young Child: Birth to Age Five 7th edition (Copyright © 2019 American Academy of Pediatrics) The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后直接抄写完整英文结论（stage1，仅英文）",
+  "items": [
+    {
+      "n": 5,
+      "domain": "语言",
+      "en": "Is your child interested in learning the names of letters? Do they look through books and magazines on their own? Do they like to \"write\" with a pencil or pen? Do they listen attentively during story time? If the answer is yes, they may be ready to learn some of the basics of reading. If not, they are like most preschoolers. They'll will likely take another year or two to develop the language skills, visual perception and memory needed to begin formal reading",
+      "zh": "孩子有兴趣学字母名称吗？会自己翻看图书和杂志吗？喜欢用铅笔或钢笔「写字」吗？听故事时专心吗？如果都符合，他也许已准备好学点阅读基础。如果不符合，那他和大多数学龄前孩子一样——多半还要一两年，才能发展出正式阅读所需的语言技能、视觉感知和记忆力。",
+      "kind": "里程碑",
+      "value": "核心",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "你的孩子有兴趣学习字母的名称吗？他们会自己翻看书籍和杂志吗？喜欢用铅笔或钢笔「写字」吗？听故事时专心吗？如果答案是肯定的，他们可能已经准备好学习一些阅读基础。如果不是，他们和大多数学龄前孩子一样，很可能还需要一两年，才能发展出开始正式阅读所需的语言技能、视觉感知和记忆力。"
+    },
+    {
+      "n": 9,
+      "domain": "语言",
+      "en": "Although a few 4-year-olds really want to learn to read and will begin to recognize certain familiar words, there's no need to push your child",
+      "zh": "少数四岁孩子确实很想学认字，也开始认出一些熟悉的词，但不必逼孩子。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-year-olds",
+      "age_years": [
+        4,
+        4
+      ],
+      "zh_round1": "虽然有少数四岁孩子真的很想学读书，并开始认出某些熟悉的词，但没必要逼孩子。"
+    },
+    {
+      "n": 10,
+      "domain": "语言",
+      "en": "Even if you succeed in giving them a head start, it may or may not help them much once school begins",
+      "zh": "就算你让他领先了一步，上学后这点优势也未必帮得上多少。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "即使你成功让他们领先一步，等上学后这也未必对他们帮助多大。"
+    },
+    {
+      "n": 11,
+      "domain": "语言",
+      "en": "Some early readers lose their advantage over other children during the second or third grade, when the other students gain the same basic skills",
+      "zh": "有些早学会认字的孩子，到二三年级、其他同学也掌握同样的基础技能时，优势就没了。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "有些早慧的读者，到二三年级、其他学生掌握同样的基础技能时，就失去了相对其他孩子的优势。"
+    },
+    {
+      "n": 12,
+      "domain": "语言",
+      "en": "The most crucial factor determining a student's success in school is a child's enthusiasm for learning, not how strongly they were pushed early on",
+      "zh": "决定孩子学业成功最关键的因素，是他对学习的热情，而不是早年被逼得多紧。",
+      "kind": "事实澄清",
+      "value": "核心",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "决定一个学生学业成功最关键的因素，是孩子对学习的热情，而不是早期被逼得多紧。",
+      "dup_of": "is-your-child-ready-to-read/14",
+      "dup_reason": "同义：学习热情比早早认字更重要；保留更贴合本主题的 n=14"
+    },
+    {
+      "n": 14,
+      "domain": "语言",
+      "en": "Encouraging your child's enthusiasm in learning is more important than the age at which a child actually learns to read",
+      "zh": "保护孩子的学习热情，比他几岁学会认字更重要。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "鼓励孩子的学习热情，比孩子实际学会阅读的年龄更重要。"
+    },
+    {
+      "n": 16,
+      "domain": "语言",
+      "en": "Let your child set their own pace and enjoy the journey",
+      "zh": "让孩子按自己的节奏来，享受这个过程。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "让孩子按自己的节奏来，享受这个过程。"
+    },
+    {
+      "n": 17,
+      "domain": "语言",
+      "en": "Don't drill them on letters, numbers, colors, shapes or words",
+      "zh": "别反复训练他字母、数字、颜色、形状或单词。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "不要反复训练他们字母、数字、颜色、形状或单词。"
+    },
+    {
+      "n": 18,
+      "domain": "语言",
+      "en": "Instead, encourage their curiosity and desire to explore on their own",
+      "zh": "要鼓励他的好奇心、让他自己去探索。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "相反，要鼓励他们的好奇心和自主探索的愿望。"
+    },
+    {
+      "n": 19,
+      "domain": "语言",
+      "en": "Read them books they enjoy, but don't push them to learn the words",
+      "zh": "给他读喜欢的书，但别逼他认字。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "给他们读喜欢的书，但不要逼他们认字。"
+    },
+    {
+      "n": 20,
+      "domain": "语言",
+      "en": "Provide them with educational experiences, but make sure they're also entertaining",
+      "zh": "给他有教育意义的体验，但也要有趣。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "提供有教育意义的体验，但也要确保它们有趣。"
+    },
+    {
+      "n": 22,
+      "domain": "语言",
+      "en": "But don't expect them to do the job alone. You need to be involved, too",
+      "zh": "但别指望他独自完成这件事，你自己也要参与进来。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "但别指望他们独自完成这件事。你自己也需要参与进来。"
+    },
+    {
+      "n": 24,
+      "domain": "屏幕与媒体",
+      "en": "If they're watching an educational TV show, for example, sit with them and talk about the concepts shown",
+      "zh": "比如他在看教育类电视节目时，坐下来和他一起聊聊节目里的概念。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "preschoolers",
+      "age_years": [],
+      "zh_round1": "例如，如果他们在看教育类电视节目，就坐下来和他们一起聊聊节目里讲的概念。"
+    }
+  ]
+}

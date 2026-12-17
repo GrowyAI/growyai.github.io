@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Growy儿童发展时间线(Beta)</title>
+    <style>
+        :root {
+            /* 品牌主视觉 */
+            --brand-deep-green: #1B5E20; 
+            --brand-light-gray: #F5F7FA;
+            
+            --primary: var(--brand-deep-green);
+            --bg: var(--brand-light-gray);
+            --card-bg: #FFFFFF;
+
+            /* 紧迫性颜色尺 */
+            --green-critical: #1B5E20; /* 关键期 (Critical) - 暗绿 */
+            --green-sensitive: #2E7D32; /* 敏感期 (Sensitive) - 中绿 */
+            --green-open: #7CB342;     /* 发展期 (Open) - 浅绿 */
+            
+            --gray-bar: #f0f0f0;
+            --text-main: #2C3E50;
+            --text-sub: #607D8B;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            padding: 20px 15px;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        /* 返回首页链接 */
+        .back-link {
+            position: absolute;
+            top: 20px;
+            left: 15px;
+            font-size: 0.85rem;
+            color: var(--text-sub);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            font-weight: 500;
+            z-index: 10;
+        }
+        .back-link:hover { color: var(--primary); }
+
+        /* Header */
+        .header { text-align: center; margin-bottom: 20px; position: relative; padding-top: 10px; }
+        
+        /* Language Switcher */
+        .lang-switcher {
+            position: absolute;
+            top: 0;
+            right: 0;
+            display: flex;
+            gap: 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            overflow: hidden;
+            background: white;
+        }
+        .lang-btn {
+            padding: 6px 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border: none;
+            background: white;
+            color: var(--text-sub);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+        .lang-btn:hover:not(.active) {
+            background: #f5f5f5;
+        }
+        
+        .logo-image { 
+            width: 40px; 
+            height: 40px; 
+            margin: 0 auto 10px; 
+            object-fit: contain;
+            display: block; 
+        } 
+
+        h1 { font-size: 1.4rem; margin: 0 0 5px 0; color: var(--primary); letter-spacing: -0.5px; }
+        .tagline { 
+            color: var(--text-sub); 
+            font-size: 0.8rem; 
+            line-height: 1.5;
+        }
+        .tagline-instruction {
+            display: block;
+            margin-top: 4px;
+            font-size: 0.75rem;
+        }
+
+        /* Control Panel */
+        .control-panel {
+            background: #fff;
+            border: 1px solid #eef2f5;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+        }
+
+        .age-row { display: flex; align-items: baseline; justify-content: center; margin-bottom: 5px; }
+        .age-display { font-size: 2.2rem; font-weight: 800; color: var(--primary); font-variant-numeric: tabular-nums; line-height: 1; margin-right: 5px; }
+        .age-unit { font-size: 0.9rem; font-weight: 500; color: var(--text-sub); }
+
+        /* Slider wrapper to match chart-row grid */
+        .slider-wrapper {
+            display: grid;
+            grid-template-columns: 85px 1fr;
+            gap: 10px;
+            align-items: center;
+            margin: 10px 0 15px 0;
+        }
+
+        .slider-label {
+            font-size: 0.75rem;
+            color: transparent;
+            height: 0;
+        }
+
+        input[type=range] { width: calc(100% + 40px); margin: 0 -20px; -webkit-appearance: none; appearance: none; background: transparent; }
+        input[type=range]:focus { outline: none; }
+        
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: var(--green-critical);
+            cursor: pointer;
+            margin-top: -10px;
+            box-shadow: 0 2px 5px rgba(27, 94, 32, 0.3);
+            border: 3px solid white;
+        }
+
+        input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; background: #e0e0e0; border-radius: 2px; }
+
+        /* Top Focus Bar */
+        .top-focus-bar { min-height: 24px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+        .mini-badge { font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; color: white; display: flex; align-items: center; gap: 4px; font-weight: 500; }
+
+        /* Chart Architecture */
+        .layer-section { margin-bottom: 15px; }
+        
+        .layer-header { display: flex; align-items: center; margin-bottom: 8px; padding-bottom: 4px; border-bottom: 1px solid #f0f0f0; }
+        .layer-icon { font-size: 1rem; margin-right: 6px; }
+        .layer-title { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px; color: #999; font-weight: 700; }
+
+        .chart-row {
+            display: grid;
+            grid-template-columns: 85px 1fr;
+            gap: 10px;
+            margin-bottom: 8px;
+            align-items: center;
+            min-height: 20px;
+        }
+
+        .skill-name {
+            text-align: left;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-main);
+            white-space: normal;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            line-height: 1;
+            cursor: pointer; 
+            transition: color 0.2s;
+            max-height: 2em;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            -webkit-box-orient: vertical;
+            gap: 0.3em;
+        }
+        .skill-name:hover {
+            color: var(--green-critical);
+        }
+
+        .bar-track { position: relative; height: 12px; background: var(--gray-bar); border-radius: 6px; width: 100%; overflow: hidden; }
+        .active-bar { position: absolute; height: 100%; top: 0; border-radius: 6px; }
+
+        /* Indicator Line - Fixed Alignment */
+        .indicator-container { 
+            position: absolute; 
+            top: 0; 
+            bottom: 0; 
+            left: 95px; /* 85px label + 10px gap */ 
+            right: 0; 
+            pointer-events: none; 
+            z-index: 10; 
+        }
+        .indicator-line { 
+            position: absolute; 
+            top: -5px; 
+            bottom: -5px; 
+            width: 2px; 
+            background-color: var(--primary); 
+            opacity: 0.6; 
+            transition: left 0.1s linear; 
+        }
+
+        /* Info Panel */
+        .info-panel { margin-top: 25px; background: #fff; border: 1px solid #eee; border-radius: 12px; overflow: hidden; }
+        .info-header { background: #fcfcfc; padding: 10px 15px; border-bottom: 1px solid #eee; font-weight: bold; font-size: 0.9rem; color: var(--primary); display: flex; justify-content: space-between; align-items: center; }
+        .info-content { padding: 15px; }
+
+        .advice-card { margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px dashed #f0f0f0; }
+        .advice-card:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .advice-title-row { display: flex; align-items: center; margin-bottom: 4px; flex-wrap: wrap; gap: 6px;}
+        .advice-name { font-weight: 700; font-size: 0.95rem; color: var(--text-main); }
+        .urgency-badge { font-size: 0.6rem; color: white; padding: 2px 6px; border-radius: 4px; font-weight: normal;}
+        .advice-desc { font-size: 0.85rem; color: #555; line-height: 1.5; margin-top: 4px;}
+
+        /* Disclaimer */
+        .disclaimer { margin-top: 15px; font-size: 0.65rem; color: #bbb; text-align: center; line-height: 1.4; padding-bottom: 10px; }
+
+        /* Detail Card Style */
+        .detail-card-overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.4); display: flex; justify-content: center; align-items: center;
+            z-index: 1000; opacity: 0; visibility: hidden; transition: opacity 0.3s;
+        }
+        .detail-card-overlay.visible { opacity: 1; visibility: visible; }
+        .detail-card {
+            background: var(--card-bg); padding: 20px; margin: 20px; border-radius: 12px;
+            width: 90%; max-width: 400px; max-height: 80vh; overflow-y: auto;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+            transform: translateY(20px); transition: transform 0.3s;
+        }
+        .detail-card-overlay.visible .detail-card { transform: translateY(0); }
+        .card-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f0f0f0; padding-bottom: 10px; margin-bottom: 15px; }
+        .card-title { font-size: 1.2rem; font-weight: 700; color: var(--primary); }
+        .card-close { background: none; border: none; font-size: 1.5rem; color: var(--text-sub); cursor: pointer; line-height: 1; }
+        .card-content p { font-size: 0.9rem; line-height: 1.6; margin: 0 0 10px 0; color: var(--text-main); }
+        .stage-divider { 
+            border-top: 2px solid #f0f0f0; 
+            margin: 15px 0; 
+            padding-top: 15px;
+        }
+        .stage-title {
+            font-size: 0.85rem;
+            color: var(--text-sub);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .theory-section { font-weight: 600; color: var(--text-main); margin-bottom: 5px; }
+        .advice-section { font-weight: normal; margin-top: 10px; color: #555; padding-left: 10px; border-left: 3px solid var(--green-sensitive); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <a href="../index.html" class="back-link">← 返回首页（原站）</a>
+
+    <div class="header">
+        <div class="lang-switcher">
+            <button class="lang-btn active" id="langZh" onclick="switchLanguage('zh')">中</button>
+            <button class="lang-btn" id="langEn" onclick="switchLanguage('en')">En</button>
+        </div>
+        <img src="../images/logo.png" alt="Growy Logo" class="logo-image" onerror="this.style.display='none'">
+        <h1>Growy儿童发展时间线 (Beta)</h1>
+        <p class="tagline">
+            基于脑科学与发展心理学的 0-18 岁能力培养时间线
+            <span class="tagline-instruction">👇 拖动下方滑动条查看孩子当前年龄段关注重点</span>
+        </p>
+    </div>
+
+    <div style="background:#fff7ed;color:#78350f;border:1px solid #fed7aa;border-radius:10px;padding:10px 12px;margin:0 0 14px;font-size:13px;line-height:1.6">
+        证据版升级中：原有时间线内容由 LLM 起草、未逐条核对，已标为「待核对」。新增的绿色/橙色条目来自 <a href="index.html" style="color:#9a3412">育儿要点速查</a>，每条带来源与核对状态。<b>默认只显示有出处的条目</b>；下方开关可查看全部草稿。证据强度不等于发展关键期，所以新增条目一律不标「关键」。
+        <label style="display:inline-flex;align-items:center;gap:6px;margin-top:6px;cursor:pointer">
+            <input type="checkbox" id="showUnverified"> 同时显示待核对的 LLM 草稿
+        </label>
+    </div>
+
+    <div class="control-panel">
+        <div class="age-row">
+            <div class="age-display" id="ageVal">1 个月</div>
+        </div>
+        <div id="topFocusBar" class="top-focus-bar"></div>
+        <div class="slider-wrapper">
+            <div class="slider-label"></div>
+            <input type="range" id="ageSlider" min="0" max="100" step="0.5" value="8">
+            <div id="ageTicks" style="position:relative;height:16px;font-size:10px;color:#888;margin-top:4px">
+                <span>出生</span><span>1月</span><span>3月</span><span>6月</span><span>1岁</span><span>2岁</span><span>3岁</span><span>5岁</span><span>8岁</span><span>12岁</span><span>18岁</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="chartArea" style="position: relative;">
+        <div class="indicator-container">
+            <div id="indicator" class="indicator-line"></div>
+        </div>
+    </div>
+
+    <div class="info-panel" id="infoPanel">
+        <div class="info-header"><span>当前年龄建议 (仅供参考)</span></div>
+        <div class="info-content" id="infoContent"></div>
+    </div>
+
+    <div class="disclaimer">
+        <p>免责声明：本工具仅供教育参考，不替代专业医疗诊断。</p>
+        <p>© 2025 GrowyAI · 保留所有权利</p>
+    </div>
+</div>
+
+<!-- Detail Card Modal -->
+<div class="detail-card-overlay" id="detailCardOverlay">
+    <div class="detail-card">
+        <div class="card-header">
+            <div class="card-title" id="cardTitle"></div>
+            <button class="card-close" onclick="hideDetailCard()">×</button>
+        </div>
+        <div class="card-content" id="cardContent"></div>
+    </div>
+</div>
+
+<script src="data/claims-inline.js"></script>
+<script src="data/timeline-evidence.js"></script>
+<script>
+    // Language Switcher
+    function switchLanguage(lang) {
+        if (lang === 'zh') {
+            // Already here
+        } else if (lang === 'en') {
+            window.location.href = '../en/timeline.html';
+        }
+    }
+
+    // Data - Merged Skills with Multiple Stages
+    const layers = [
+        {
+            id: "L1", title: "Layer 1: 底层基石", icon: "🌱",
+            skills: [
+                { 
+                    name: "身体健康", 
+                    segments: [
+                        { start: 0, end: 1, urgency: 3, desc: "**【婴儿期 0-1岁：关键期】** 建立基础健康。*培养建议：🍼 睡眠12-16小时。建立固定仪式，坚持仰卧。\n0-6月纯母乳/配方奶；6月后逐步添加辅食（首选补铁米粉）。\n每日多次Tummy Time（俯卧），鼓励翻身爬行。*" },
+                        { start: 1, end: 2, urgency: 3, desc: "**【幼儿期 1-2岁：关键期】** 适应多样化营养。*培养建议：👧 睡眠11-14小时。预防分离焦虑导致的倒退。\n尝试多样化家庭食物；每日350-500ml全脂奶。\n每日累计3小时活动，练习跑、扔、爬。*" },
+                        { start: 2, end: 3, urgency: 3, desc: "**【托幼期 2-3岁：关键期】** 建立进食和活动习惯。*培养建议：🎈 睡眠11-14小时。保持黑暗凉爽环境。\n预防挑食，限制含糖和加工食品，学习用餐具。\n练习平衡与协调（单脚跳、骑车）；屏幕时间<1小时。*" },
+                        { start: 3, end: 6, urgency: 2, desc: "**【学龄前 3-6岁：敏感期】** 锻炼与规律作息。*培养建议：🏫 睡眠10-13小时。建立规律作息以对接幼儿园。\n保证优质蛋白和全谷物，养成餐桌礼仪。\n每日60分钟中高强度运动，锻炼灵活性。屏幕时间<1小时，饮水以白开水为主禁糖。*" },
+                        { start: 6, end: 12, urgency: 1, desc: "**【学龄期 6-12岁：维持期】** 巩固运动与营养。*培养建议：📚 睡眠9-12小时。睡前1小时禁用电子产品。\n必须吃早餐，补充钙与维生素D。\n参与体育活动；每周3次以上力量训练（如攀爬）。*" },
+                        { start: 12, end: 18, urgency: 1, desc: "**【青春期 12-18岁：维持期】** 应对生理变化。*培养建议：👨 睡眠8-10小时。警惕晚睡引起的睡眠不足。\n能量需求激增，重点补铁补钙，避免节食。\n每日60分钟有氧+抗阻训练，通过运动解压。\n⚠️ 严重发育迟缓或睡眠障碍请就医。*" }
+                    ]
+                },
+                { 
+                    name: "安全依恋", 
+                    segments: [
+                        { start: 0, end: 1.5, urgency: 3, desc: "**【Bowlby 关键期】** 婴儿通过主要养育者**及时且一致**的回应，构建「内部工作模型」的基石。*培养建议：建立固定的安抚模式（Secure Base），并回应哭泣而非惩罚，以建立基本信任。*" },
+                        { start: 1.5, end: 3, urgency: 2, desc: "**【Erikson 信任 vs. 自主】** 在安全依恋基础上，孩子开始探索世界并寻求独立。*培养建议：鼓励孩子在「安全基地」附近自主探索，提供选择权，支持并接纳分离情绪。*" }
+                    ]
+                },
+                { 
+                    name: "自我意识", 
+                    segments: [
+                        { start: 1.5, end: 3, urgency: 2, desc: "**【镜子实验】** 孩子开始区分自我与他人，出现「我」的概念。*培养建议：在日常对话中多使用「你做到了」或「你感觉如何」，帮助孩子建立积极的自我描述。*" },
+                        { start: 12, end: 18, urgency: 2, desc: "**【Erikson 身份 vs. 迷失】** 青少年通过探索价值观和角色来回答「我是谁」。*培养建议：鼓励孩子参与各种活动，进行开放式讨论，接纳他们合理的质疑与探索。*" }
+                    ]
+                }
+            ]
+        },
+        {
+            id: "L2", title: "Layer 2: 深层能力", icon: "🧠",
+            skills: [
+                { 
+                    name: "内在动机", 
+                    segments: [
+                        { start: 0, end: 7, urgency: 3, desc: "**【Deci 自决理论】** 保护孩子与生俱来的好奇心。*培养建议：少用金钱或物质奖励，多赞美「过程」而非「结果」，强调自主性。*" }
+                    ]
+                },
+                { 
+                    name: "抑制控制", 
+                    segments: [
+                        { start: 3, end: 6, urgency: 3, desc: "**【执行功能核心】** 专注力与自律的基础。*培养建议：玩「红灯停、绿灯行」等规则游戏；使用延时满足策略。*" }
+                    ]
+                },
+                { 
+                    name: "情绪调节", 
+                    segments: [
+                        { start: 3, end: 7, urgency: 2, desc: "**【神经可塑性】** 建立应对负面情绪的神经回路。*培养建议：情绪崩溃时先接纳，再引导用语言表达，而不是立即制止。*" }
+                    ]
+                },
+                { 
+                    name: "观点采择", 
+                    segments: [
+                        { start: 4, end: 7, urgency: 2, desc: "**【心智理论】** 理解他人的意图。*培养建议：通过讲故事、提问（「他为什么哭？」）引导孩子换位思考。*" }
+                    ]
+                }
+            ]
+        },
+        {
+            id: "L3", title: "Layer 3: 显性表现", icon: "⚡",
+            skills: [
+                { 
+                    name: "语言(语音)", 
+                    segments: [
+                        { start: 0, end: 7, urgency: 3, desc: "**【大脑修剪期】** 听觉对音素敏感度下降。*培养建议：提供丰富输入，口音越纯正越好；亲子对话比听音频更重要。*" }
+                    ]
+                },
+                { 
+                    name: "逻辑", 
+                    segments: [
+                        { start: 7, end: 11, urgency: 2, desc: "**【Piaget 具体运算】** 理解守恒、分类。*培养建议：通过动手操作实验、收集与分类，理解事物属性。*" },
+                        { start: 12, end: 18, urgency: 1, desc: "**【Piaget 形式运算】** 假设-演绎推理。*培养建议：鼓励辩论、思考非现实和形而上的问题。*" }
+                    ]
+                },
+                { 
+                    name: "财商基础", 
+                    segments: [
+                        { start: 7, end: 18, urgency: 1, desc: "**【经济心理学】** 理解延迟满足和机会成本。*培养建议：利用零花钱和透明罐子进行「想要」和「需要」的分类实践。*" }
+                    ]
+                },
+                { 
+                    name: "绘画", 
+                    segments: [
+                        { start: 3, end: 7, urgency: 2, desc: "**【图式期】** 保护表达欲。*培养建议：不评价「像不像」，只提问：「你画的是什么？」*" },
+                        { start: 9, end: 12, urgency: 2, desc: "**【写实敏感期】** 引入观察法与技巧。*培养建议：教导基础几何结构和比例，帮助弥合视觉与表达的差距。*" }
+                    ]
+                },
+                { 
+                    name: "音乐", 
+                    segments: [
+                        { start: 3, end: 6, urgency: 3, desc: "**【极短窗口】** 听觉神经连接固定前，绝对音感培养的关键期。*培养建议：进行系统性音高听辨训练，错过难度指数级上升。*" },
+                        { start: 6, end: 10, urgency: 2, desc: "**【精细动作高峰】** 建立肌肉记忆。*培养建议：选择适合手部发育的乐器，规律短时练习。*" }
+                    ]
+                },
+                { 
+                    name: "运动", 
+                    segments: [
+                        { start: 5, end: 10, urgency: 2, desc: "**【韧带可塑性】** 骨骼生长前。*培养建议：鼓励体操、舞蹈或武术等大范围运动。*" },
+                        { start: 14, end: 18, urgency: 2, desc: "**【生理适应高峰】** 骨骼成熟与激素水平上升。*培养建议：从基础体能转向高负荷力量训练，需专业指导。*" }
+                    ]
+                }
+            ]
+        }
+    ];
+
+    // Merge evidence-backed skills into the prototype timeline (original page untouched).
+    // Legacy segments have no `evidence` field and are treated as 待核对.
+    (window.TIMELINE_EVIDENCE_SKILLS || []).forEach(function (entry) {
+        var layer = layers.filter(function (l) { return l.id === entry.layer; })[0];
+        if (layer) layer.skills.push(entry.skill);
+    });
+
+    // Nonlinear age scale (years): infancy is expanded so 0–1 month is visible.
+    const STOPS = [
+        [0,0],[1/12,8],[3/12,16],[6/12,24],[1,34],[2,42],
+        [3,50],[5,62],[8,74],[12,86],[18,100]
+    ];
+    function yToP(y) {
+        y = Math.max(0, Math.min(18, Number(y)));
+        for (var i = 1; i < STOPS.length; i++) {
+            var a = STOPS[i-1], b = STOPS[i];
+            if (y <= b[0]) return a[1] + (y - a[0]) / (b[0] - a[0]) * (b[1] - a[1]);
+        }
+        return 100;
+    }
+    function pToY(p) {
+        p = Math.max(0, Math.min(100, Number(p)));
+        for (var i = 1; i < STOPS.length; i++) {
+            var a = STOPS[i-1], b = STOPS[i];
+            if (p <= b[1]) return a[0] + (p - a[1]) / (b[1] - a[1]) * (b[0] - a[0]);
+        }
+        return 18;
+    }
+    function fmtAge(y) {
+        if (y < 1/12) return (Math.round(y * 120) / 10) + ' 个月';
+        if (y < 2) return (Math.round(y * 12 * 10) / 10) + ' 个月';
+        var yrs = Math.floor(y), mo = Math.round((y - yrs) * 12);
+        if (mo === 12) { yrs++; mo = 0; }
+        return yrs + ' 岁' + (mo ? ' ' + mo + ' 个月' : '');
+    }
+    function evidenceOf(seg) { return seg.evidence || '待核对'; }
+    function hasEvidence(seg) { return evidenceOf(seg) !== '待核对'; }
+    function withCites(text, ids) {
+        var sources = (window.PARENT_GUIDE_DATA || {}).sources || [];
+        return String(text).replace(/\[(\d+)\]/g, function (all, n) {
+            var s = sources.filter(function (x) { return x.id === 's' + n; })[0];
+            if (!s) return all;
+            return '<a href="' + s.url + '" target="_blank" rel="noopener noreferrer" title="' +
+                s.title + '">' + all + '</a>';
+        });
+    }
+    function badgeFor(seg) {
+        var ev = evidenceOf(seg);
+        var color = ev === '共识' ? '#1B5E20' : (ev === '有争议' ? '#9a3412' : '#b45309');
+        return '<span style="background:' + color + ';color:#fff;border-radius:999px;padding:1px 8px;font-size:11px">' + ev + '</span>';
+    }
+
+    // DOM Elements
+    const chartArea = document.getElementById('chartArea');
+    const indicator = document.getElementById('indicator');
+    const slider = document.getElementById('ageSlider');
+    const ageVal = document.getElementById('ageVal');
+    const infoContent = document.getElementById('infoContent');
+    const topFocusBar = document.getElementById('topFocusBar');
+    const showUnverified = document.getElementById('showUnverified');
+    Array.prototype.forEach.call(document.querySelectorAll('#ageTicks span'), function (el, i) {
+        if (STOPS[i]) el.style.cssText = 'position:absolute;left:' + STOPS[i][1] + '%;transform:translateX(-50%)';
+    });
+    const detailCardOverlay = document.getElementById('detailCardOverlay');
+    const cardTitle = document.getElementById('cardTitle');
+    const cardContent = document.getElementById('cardContent');
+    const colors = { 3: 'var(--green-critical)', 2: 'var(--green-sensitive)', 1: 'var(--green-open)' };
+
+    function renderChart() {
+        chartArea.querySelectorAll('.layer-section').forEach(e => e.remove());
+        layers.forEach(layer => {
+            const section = document.createElement('div');
+            section.className = 'layer-section';
+            section.innerHTML = `<div class="layer-header"><span class="layer-icon">${layer.icon}</span><span class="layer-title">${layer.title}</span></div>`;
+            layer.skills.forEach(skill => {
+                const shown = showUnverified.checked ? skill.segments : skill.segments.filter(hasEvidence);
+                if (!shown.length) return;
+                const row = document.createElement('div');
+                row.className = 'chart-row';
+                const label = document.createElement('div');
+                label.className = 'skill-name';
+                label.innerText = skill.name;
+                label.addEventListener('click', () => showDetailCard(skill));
+                const track = document.createElement('div');
+                track.className = 'bar-track';
+                
+                shown.forEach(segment => {
+                    const startPct = yToP(segment.start);
+                    const endPct = yToP(Math.min(segment.end, 18));
+                    const widthPct = Math.max(endPct - startPct, 0.8);
+                    const bar = document.createElement('div');
+                    bar.className = 'active-bar';
+                    bar.style.left = `${startPct}%`;
+                    bar.style.width = `${widthPct}%`;
+                    const ev = evidenceOf(segment);
+                    bar.style.backgroundColor = segment.evidence
+                        ? (ev === '共识' ? '#1B5E20' : (ev === '有争议' ? '#9a3412' : '#b45309'))
+                        : colors[segment.urgency];
+                    bar.title = skill.name + ' · ' + fmtAge(segment.start) + '–' + fmtAge(segment.end) + ' · ' + ev;
+                    bar.addEventListener('click', function () {
+                        slider.value = yToP(Math.min(segment.start + 0.002, segment.end - 0.002));
+                        updateUI();
+                    });
+                    track.appendChild(bar);
+                });
+                
+                row.appendChild(label);
+                row.appendChild(track);
+                section.appendChild(row);
+            });
+            chartArea.appendChild(section);
+        });
+    }
+
+    function getUrgencyText(urgency) { 
+        return urgency === 3 ? "关键" : urgency === 2 ? "重要" : "一般"; 
+    }
+
+    function showDetailCard(skill) {
+        cardTitle.innerText = skill.name;
+        var segs = showUnverified.checked ? skill.segments : skill.segments.filter(hasEvidence);
+        if (!segs.length) segs = skill.segments;
+        let contentHtml = '';
+        segs.forEach(function (segment, index) {
+            if (index > 0) contentHtml += '<div class="stage-divider"></div>';
+            contentHtml += '<div class="stage-title">' + fmtAge(segment.start) + '–' + fmtAge(segment.end) +
+                ' ' + badgeFor(segment) + '</div>';
+            contentHtml += '<div class="theory-section">' +
+                withCites(cleanDesc(segment.desc), segment.source_ids || []) + '</div>';
+            if (segment.checked) {
+                contentHtml += '<div style="font-size:11px;color:#888;margin-top:4px">核对状态：' + segment.checked + '</div>';
+            }
+        });
+        cardContent.innerHTML = contentHtml;
+        detailCardOverlay.classList.add('visible');
+    }
+    
+    function hideDetailCard() { 
+        detailCardOverlay.classList.remove('visible'); 
+    }
+    
+    detailCardOverlay.addEventListener('click', (e) => { 
+        if (e.target === detailCardOverlay) hideDetailCard(); 
+    });
+
+    function cleanDesc(text) {
+        var s = String(text).replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+        var m = s.match(/\*培养建议：([\s\S]*?)\*/);
+        var advice = m ? '<br><span style="color:#444">建议：' + m[1].trim().replace(/\*/g, '') + '</span>' : '';
+        if (m) s = s.replace(/\*培养建议：[\s\S]*?\*/, '');
+        return s.replace(/\*/g, '') + advice;
+    }
+
+    function updateUI() {
+        const age = pToY(parseFloat(slider.value));
+        ageVal.innerText = fmtAge(age);
+        indicator.style.left = yToP(age) + '%';
+
+        var groups = [];
+        layers.forEach(function (layer) {
+            layer.skills.forEach(function (skill) {
+                var segs = skill.segments.filter(function (seg) {
+                    if (!showUnverified.checked && !hasEvidence(seg)) return false;
+                    return (age >= seg.start && age < seg.end) || (age === 18 && seg.end === 18);
+                });
+                if (segs.length) groups.push({ name: skill.name, segments: segs });
+            });
+        });
+
+        topFocusBar.innerHTML = groups.length === 0
+            ? '<span style="color:#aaa;font-size:0.75rem;">当前年龄没有已核实的重点</span>'
+            : groups.slice(0, 3).map(function (g) {
+                return '<div class="mini-badge" style="background:var(--green-open,#7f9c7f)">' + g.name + '</div>';
+            }).join('');
+
+        if (!groups.length) {
+            infoContent.innerHTML = '<div style="text-align:center;color:#999;padding:10px;">当前年龄没有已核实的条目；这不代表该年龄「不需要」做这些事。</div>';
+            return;
+        }
+        infoContent.innerHTML = groups.map(function (g) {
+            var segs = g.segments.map(function (s) {
+                var tip = s.checked ? ' title="' + s.checked + '"' : '';
+                return '<div class="advice-desc"' + tip + '>' + badgeFor(s) + ' ' +
+                    withCites(cleanDesc(s.desc), s.source_ids || []) + '</div>';
+            }).join('');
+            return '<div class="advice-card"><div class="advice-title-row"><span class="advice-name">' +
+                g.name + '</span></div>' + segs + '</div>';
+        }).join('');
+    }
+
+    renderChart();
+    updateUI();
+    slider.addEventListener('input', updateUI);
+    showUnverified.addEventListener('change', function () { renderChart(); updateUI(); });
+    window.addEventListener('resize', updateUI);
+</script>
+</body>
+</html>

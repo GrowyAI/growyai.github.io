@@ -1,0 +1,226 @@
+{
+  "id": "aap-baby-first-1000-days",
+  "stage": "baby",
+  "module": "policy",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-1000-Days-AAP-Policy-Explained.aspx",
+  "title_en": "Infant Nutrition & Brain Development: AAP Policy Explained",
+  "updated": "2025-04-04",
+  "body_en": "​By: Sarah Jane Schwarzenberg, MD, FAAP & Michael Georgieff, MD, FAAP\nDid you know that children’s brains grow and change more in the first 1,000 days of their lives—that is, from the time of conception to their second birthdays—than at any other time?\nYour baby's brain: the first 1,000 days\nThe brain starts as a handful of microscopic cells. By 2 years of age, the brain has developed into a complex organ that allows children to learn to walk, talk and read. And it’s ready for new changes and experiences, like learning math, reasoning and complex thought.\nThese brain changes are amazing, but they are also dependent on each other. That means that if the brain lacks a necessary building block during this time, it will miss out on the developmental process that building block was supposed to make. This is why the first 1,000 days are so critical—and a great time to make sure your baby is off to a healthy start. \nFood for thought: brain-building nutrients\nHealthy eating and taking prenatal vitamins are some of the best things a pregnant woman can do to keep her child’s brain healthy. \nOnce baby arrives, these are important for healthy brain development too:\nBreastfeeding, which provides nutrients, growth factors and special types of cells not found in infant formula. The American Academy of Pediatrics (AAP) recommends exclusive breastfeeding for about the first months. It supports continued breastfeeding after solid foods are introduced as long as you and your baby desire, for 2 years or beyond.\nIf you are not breastfeeding, give your baby an approved infant formula, which has the nutrients babies need in the first 6 months of life to have healthy brain development. \nEating a variety of healthy foods is important. The brain has wonderful potential, but it depends on the body getting all the nutritional building blocks it needs. In those first 1,000 days, even before your child is born, it needs:\nCalories \nProtein\nIron\nZinc\nCholine \nFolate \nIodine \nVitamins A, D, B6, B12\nLong chain polyunsaturated fatty acids (the special fats found in breastmilk, fish and some nuts)\nYour pediatrician can help\nPediatricians have many resources to help families make good nutrition choices for their child’s developing brain. The AAP has teams of expert pediatricians who write guidelines, such as \n Advocacy for Improving Nutrition in the First 1000 Days to Support Childhood Development and Adult Health, that cover a wide variety of nutrition topics. Your pediatrician may refer to these when helping you make decisions about your child’s care.\nAnd since healthy food for babies and toddlers can be expensive, your pediatrician may be able to connect you to programs in your community such as:\nThe Special Supplemental Nutrition Program for Women, Infants, and Children (WIC)\nThe Supplemental Nutrition Assistance Program (SNAP)\nThe Child and Adult Care Food Program (CACFP)\nFood pantries and soup kitchens\nMaternal, infant, and early childhood home visiting program \nRemember\nHealthy brain development is so important in giving our children a long, healthy and productive life. Talk with your pediatrician about the best things to do to help your child get the nutrients they need to keep their development on track.\nMore information\nChildhood Nutrition\nImproving Access to Healthy Foods\n Article Body\n Last Updated\n 4/4/2025\n Source\n American Academy of Pediatrics (Copyright © 2018)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "认知",
+      "en": "​By: Sarah Jane Schwarzenberg, MD, FAAP & Michael Georgieff, MD, FAAP Did you know that children’s brains grow and change more in the first 1,000 days of their lives—that is, from the time of conception to their second birthdays—than at any other time?",
+      "zh": "你知道吗？孩子大脑在生命最初 1000 天——从受孕到两岁生日——的成长和变化，超过一生中任何其他时期。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "认知",
+      "en": "Your baby's brain: the first 1,000 days The brain starts as a handful of microscopic cells",
+      "zh": "宝宝的大脑最初只是少量微小细胞。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        24,
+        25
+      ],
+      "domain": "认知",
+      "en": "By 2 years of age, the brain has developed into a complex organ that allows children to learn to walk, talk and read",
+      "zh": "到 2 岁时，大脑已发育成一个复杂器官，让孩子能学会走路、说话和阅读。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        24,
+        25
+      ],
+      "domain": "认知",
+      "en": "And it’s ready for new changes and experiences, like learning math, reasoning and complex thought",
+      "zh": "它也准备好迎接新的变化和体验，比如学数学、推理和复杂思维。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "认知",
+      "en": "These brain changes are amazing, but they are also dependent on each other",
+      "zh": "这些大脑变化令人惊叹，但它们彼此依赖。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "认知",
+      "en": "That means that if the brain lacks a necessary building block during this time, it will miss out on the developmental process that building block was supposed to make",
+      "zh": "这意味着，如果大脑在这段时期缺少某种必要的“构建模块”，就会错过该模块本应带来的发育过程。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "认知",
+      "en": "This is why the first 1,000 days are so critical—and a great time to make sure your baby is off to a healthy start",
+      "zh": "这就是为什么最初 1000 天如此关键——也是确保宝宝健康起步的大好时机。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "进食与营养",
+      "en": "Food for thought: brain-building nutrients Healthy eating and taking prenatal vitamins are some of the best things a pregnant woman can do to keep her child’s brain healthy",
+      "zh": "健康饮食和服用孕期维生素，是孕妇能做的保护孩子大脑健康的最好事情之一。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "Once baby arrives, these are important for healthy brain development too: Breastfeeding, which provides nutrients, growth factors and special types of cells not found in infant formula",
+      "zh": "宝宝出生后，这些对健康大脑发育也很重要：母乳喂养，它提供婴儿配方奶中没有的营养、生长因子和特殊类型的细胞。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "The American Academy of Pediatrics (AAP) recommends exclusive breastfeeding for about the first months",
+      "zh": "美国儿科学会（AAP）推荐大约最初几个月进行纯母乳喂养。（原文如此，未标具体月数）",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        6,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "It supports continued breastfeeding after solid foods are introduced as long as you and your baby desire, for 2 years or beyond",
+      "zh": "它支持在引入辅食后继续母乳喂养，只要你和宝宝愿意，可持续 2 年或更久。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "If you are not breastfeeding, give your baby an approved infant formula, which has the nutrients babies need in the first 6 months of life to have healthy brain development",
+      "zh": "如果你不母乳喂养，给宝宝经批准的婴儿配方奶，它含有宝宝头 6 个月健康大脑发育所需的营养。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        6,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Eating a variety of healthy foods is important",
+      "zh": "吃各种健康食物很重要。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "认知",
+      "en": "The brain has wonderful potential, but it depends on the body getting all the nutritional building blocks it needs",
+      "zh": "大脑有惊人的潜力，但它依赖身体获得所需的全部营养构建模块。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "In those first 1,000 days, even before your child is born, it needs: Calories Protein Iron Zinc Choline Folate Iodine Vitamins A, D, B6, B12 Long chain polyunsaturated fatty acids (the special fats found in breastmilk, fish and some nuts) Your pediatrician can help Pediatricians have many resources to help families make good nutrition choices for their child’s developing brain",
+      "zh": "在最初 1000 天，甚至在孩子出生前，就需要：热量、蛋白质、铁、锌、胆碱、叶酸、碘、维生素 A/D/B6/B12、长链多不饱和脂肪酸（母乳、鱼类和某些坚果中的特殊脂肪）。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "就医",
+      "en": "In those first 1,000 days, even before your child is born, it needs: Calories Protein Iron Zinc Choline Folate Iodine Vitamins A, D, B6, B12 Long chain polyunsaturated fatty acids (the special fats found in breastmilk, fish and some nuts) Your pediatrician can help Pediatricians have many resources to help families make good nutrition choices for their child’s developing brain",
+      "zh": "儿科医生可以提供很多资源，帮助家庭为孩子发育中的大脑做出良好的营养选择。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "就医",
+      "en": "The AAP has teams of expert pediatricians who write guidelines, such as Advocacy for Improving Nutrition in the First 1000 Days to Support Childhood Development and Adult Health, that cover a wide variety of nutrition topics",
+      "zh": "AAP 有专家儿科医生团队撰写指南，如《为改善最初 1000 天营养以支持儿童发育和成人健康倡导》，涵盖广泛的营养主题。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "就医",
+      "en": "Your pediatrician may refer to these when helping you make decisions about your child’s care",
+      "zh": "儿科医生在帮助你为孩子照护做决定时，可能会参考这些指南。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "就医",
+      "en": "And since healthy food for babies and toddlers can be expensive, your pediatrician may be able to connect you to programs in your community such as: The Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) The Supplemental Nutrition Assistance Program (SNAP) The Child and Adult Care Food Program (CACFP) Food pantries and soup kitchens Maternal, infant, and early childhood home visiting program Remember Healthy brain development is so important in giving our children a long, healthy and productive life",
+      "zh": "由于婴幼儿健康食品可能很贵，儿科医生也许能帮你对接社区项目，如：妇女、婴儿和儿童特殊补充营养计划（WIC）；补充营养援助计划（SNAP）；儿童和成人托育食品计划（CACFP）；食品救济站和施粥所；孕产妇、婴儿和幼儿家庭访视项目。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "认知",
+      "en": "And since healthy food for babies and toddlers can be expensive, your pediatrician may be able to connect you to programs in your community such as: The Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) The Supplemental Nutrition Assistance Program (SNAP) The Child and Adult Care Food Program (CACFP) Food pantries and soup kitchens Maternal, infant, and early childhood home visiting program Remember Healthy brain development is so important in giving our children a long, healthy and productive life",
+      "zh": "请记住：健康的大脑发育，对于让我们的孩子拥有长寿、健康、富有成效的人生非常重要。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "就医",
+      "en": "Talk with your pediatrician about the best things to do to help your child get the nutrients they need to keep their development on track",
+      "zh": "和儿科医生谈谈，做什么最好能让孩子获得所需营养、让发育保持在正轨上。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对；原文 n10 写作 'about the first months'（疑似缺数字），按原样翻译不臆改"
+}

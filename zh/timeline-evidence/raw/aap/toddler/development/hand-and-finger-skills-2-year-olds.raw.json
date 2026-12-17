@@ -1,0 +1,208 @@
+{
+  "id": "aap-toddler-hand-and-finger-skills-2-year-olds",
+  "stage": "toddler",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Hand-and-Finger-Skills-2-Year-Olds.aspx",
+  "title_en": "Hand and Finger Skills for 2 Year Olds: Fine Motor Milestones",
+  "updated": "2026-11-09",
+  "body_en": "​​At age 2, most children handle small objects with ease. They’ll turn the pages of a book, build a tower 6 blocks high, pull off their shoes and unzip a zipper. They may be able to coordinate movements of their wrist, fingers and palm well enough to turn a doorknob, unscrew a jar lid, use a cup with one hand and unwrap candy wrappers. \nMore focused, hands-on playtime\nYour child’s quiet play at this age will be much more focused than it was at 18 months, when they were into everything. Their attention span is longer, and now that they can turn pages, they’ll be an active participant as you look at books together. They’ll also be interested in activities like drawing, building or manipulating objects. Blocks and interlocking construction sets may keep them entertained for long periods. And if you let them loose with a box of crayons or finger paints, their creative impulses will begin to flourish.\nSafety tips for curious 2-year-olds \nKids explore the world by touching, and even at this age they are still mouthing items. So, be make sure to keep all medications, supplements, cleaning products, batteries and other potentially dangerous items up high, out of their reach. When do children show a hand preference? \nBy 24 months, your toddler may demonstrate a clear tendency toward right- or left-handedness. However, many children don’t show this preference for several years. Other children are ambidextrous, meaning they use both hands equally well, and may never show a clear preference. \nThere’s no reason to encourage your child to use one hand more than the other or to rush the natural process that leads to a preference. \nKey takeaways for parents\nBy age 2, toddlers may turn book pages, stack blocks, unzip zippers and use a cup with one hand.\nPlay is one of the best ways to build fine motor skills. Books, blocks, drawing and other hands-on activities help strengthen hand and finger coordination.\nHand preference develops at different rates. Some children show signs of being right- or left-handed by age 2, while others may not develop a clear preference until later. \n Article Body\n Last Updated\n 11/9/2026\n Source\n Adapted From Caring for Your Baby and Young Child: Birth to Age 5, 8th Edition (Copyright © 2024 American Academy of Pediatrics\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "​​At age 2, most children handle small objects with ease",
+      "zh": "2 岁时，大多数孩子能轻松摆弄小物件",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "They’ll turn the pages of a book, build a tower 6 blocks high, pull off their shoes and unzip a zipper",
+      "zh": "会翻书页、搭 6 块高的积木塔、脱鞋、拉拉链",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "They may be able to coordinate movements of their wrist, fingers and palm well enough to turn a doorknob, unscrew a jar lid, use a cup with one hand and unwrap candy wrappers",
+      "zh": "可能能协调手腕、手指和手掌，转动门把手、拧开瓶盖、单手用杯子、拆糖纸",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "Their attention span is longer, and now that they can turn pages, they’ll be an active participant as you look at books together",
+      "zh": "注意力时间更长，会翻页，一起看书时能主动参与",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "玩具与活动",
+      "en": "They’ll also be interested in activities like drawing, building or manipulating objects",
+      "zh": "他会喜欢画画、搭建和摆弄物体这类活动",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "玩具与活动",
+      "en": "Blocks and interlocking construction sets may keep them entertained for long periods",
+      "zh": "积木和拼插玩具能让他专注玩很久",
+      "kind": "玩具建议",
+      "value": "辅助"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "安全",
+      "en": "Safety tips for curious 2-year-olds Kids explore the world by touching, and even at this age they are still mouthing items",
+      "zh": "2 岁孩子靠触摸探索，仍会把东西放进嘴里",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "安全",
+      "en": "So, be make sure to keep all medications, supplements, cleaning products, batteries and other potentially dangerous items up high, out of their reach",
+      "zh": "务必把药品、保健品、清洁剂、电池等危险物品放高处，够不着的地方",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "By 24 months, your toddler may demonstrate a clear tendency toward right- or left-handedness",
+      "zh": "到 24 个月，孩子可能表现出明显的左撇子或右撇子倾向",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "However, many children don’t show this preference for several years",
+      "zh": "但很多孩子要好几年后才显出偏好",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "Other children are ambidextrous, meaning they use both hands equally well, and may never show a clear preference",
+      "zh": "也有些孩子左右手都灵活，可能一直没有明显偏好",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "There’s no reason to encourage your child to use one hand more than the other or to rush the natural process that leads to a preference",
+      "zh": "没有必要、也不要催促孩子偏用某一只手",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "Key takeaways for parents By age 2, toddlers may turn book pages, stack blocks, unzip zippers and use a cup with one hand",
+      "zh": "2 岁里程碑：会翻书页、叠积木、拉拉链、单手用杯子",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "玩具与活动",
+      "en": "Play is one of the best ways to build fine motor skills",
+      "zh": "游戏是练精细动作的最好方式之一",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "玩具与活动",
+      "en": "Books, blocks, drawing and other hands-on activities help strengthen hand and finger coordination",
+      "zh": "书、积木、画画等动手活动，能增强手和手指的协调",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "Hand preference develops at different rates",
+      "zh": "利手出现的早晚因人而异",
+      "kind": "发展描述",
+      "value": "辅助"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

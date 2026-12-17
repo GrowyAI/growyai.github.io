@@ -1,0 +1,280 @@
+{
+  "id": "aap-baby-mastitis",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Mastitis.aspx",
+  "title_en": "Mastitis: What Breastfeeding Parents Need to Know",
+  "updated": "2024-06-25",
+  "body_en": "When an area of a nursing parent's breast does not drain enough, this can lead to inflammation and a condition called mastitis. In more severe cases, bacteria may begin to grow and cause an infection. Learn more about mastitis and what to do if you develop symptoms while breastfeeding.\nSymptoms of mastitis\nSymptoms of mastitis include swelling, warmth, burning, redness or pain. You may also have fever, flu-like symptoms or general aches. If you have any of these symptoms, let your doctor know right away. \nMastitis may start with inflammation that can be treated with medication like ibuprofen. If symptoms continue for more than 24 hours or get worse, contact your doctor. They may recommend antibiotics.\nHow is mastitis treated?\nTreatment for mastitis includes cold compresses and antibiotics, along with frequent breastfeeding, rest, plenty of fluids and anti-inflammatory pain medication.\nWhen your doctor prescribes antibiotics for mastitis, it is important to complete the entire amount prescribed. If you are not feeling better within 72 hours after starting the antibiotic, talk with your provider. Another antibiotic or treatment approach may be needed.\nMany nursing parents are concerned about the antibiotic being transmitted in the breast milk and affecting the baby, so they either don't take the medicine or stop earlier than recommended. However, the antibiotics given to treat mastitis generally do not cause any problems for the nursing infant.\nPlus, failure to complete the course of antibiotics may increase your chance of developing another episode of the infection. Repeat or untreated breast infections may cause scarring, which can impact your milk production even with future pregnancies and breastfeeding experiences.\nShould I keep breastfeeding with mastitis?\nIt's important to continue breastfeeding or expressing your milk while you have mastitis; frequent nursing helps drain your breasts and prevent the infection from worsening. Your baby will not be harmed by drinking your breast milk. \nIf it is too painful to have your baby nurse on the infected breast, move to the other breast. Milk should be emptied from the breast either by the baby or by expressing or pumping it. Be cautious about only expressing what your baby would normally be eating and not overpumping.\nMore information\nWarning Signs of Breastfeeding Issues\nPlugged Ducts, Mastitis & Breast Infections (USDA)\n Article Body\n Last Updated\n 6/25/2024\n Source\n American Academy of Pediatrics Section on Breastfeeding (Copyright © 2024)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "When an area of a nursing parent's breast does not drain enough, this can lead to inflammation and a condition called mastitis",
+      "zh": "当哺乳家长乳房某一区域排空不足时，可能导致炎症和一种叫乳腺炎的状况。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "In more severe cases, bacteria may begin to grow and cause an infection",
+      "zh": "更严重时，细菌可能开始生长并引起感染。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Learn more about mastitis and what to do if you develop symptoms while breastfeeding",
+      "zh": "进一步了解乳腺炎，以及母乳喂养期间出现症状该怎么办。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Symptoms of mastitis Symptoms of mastitis include swelling, warmth, burning, redness or pain",
+      "zh": "乳腺炎症状包括肿胀、发热、灼热、发红或疼痛。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "You may also have fever, flu-like symptoms or general aches",
+      "zh": "你可能还有发烧、类似流感的症状或全身酸痛。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If you have any of these symptoms, let your doctor know right away",
+      "zh": "如果出现任何这些症状，立即告诉医生。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Mastitis may start with inflammation that can be treated with medication like ibuprofen",
+      "zh": "乳腺炎可能一开始是炎症，可用布洛芬等药物治疗。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If symptoms continue for more than 24 hours or get worse, contact your doctor",
+      "zh": "如果症状持续超过24小时或加重，联系医生。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "They may recommend antibiotics",
+      "zh": "医生可能建议使用抗生素。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "How is mastitis treated?",
+      "zh": "乳腺炎如何治疗？",
+      "kind": "发展描述"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Treatment for mastitis includes cold compresses and antibiotics, along with frequent breastfeeding, rest, plenty of fluids and anti-inflammatory pain medication",
+      "zh": "乳腺炎治疗包括冷敷和抗生素，以及频繁母乳喂养、休息、大量饮水和抗炎止痛药。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "When your doctor prescribes antibiotics for mastitis, it is important to complete the entire amount prescribed",
+      "zh": "医生为乳腺炎开抗生素时，务必完成全部处方剂量。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If you are not feeling better within 72 hours after starting the antibiotic, talk with your provider",
+      "zh": "如果开始服用抗生素72小时内没有好转，和你的医疗提供者谈谈。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Another antibiotic or treatment approach may be needed",
+      "zh": "可能需要另一种抗生素或治疗方法。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Many nursing parents are concerned about the antibiotic being transmitted in the breast milk and affecting the baby, so they either don't take the medicine or stop earlier than recommended",
+      "zh": "许多哺乳家长担心抗生素进入乳汁影响宝宝，因此不吃药或提前停药。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "However, the antibiotics given to treat mastitis generally do not cause any problems for the nursing infant",
+      "zh": "不过，治疗乳腺炎所用的抗生素通常不会给吃母乳的婴儿带来问题。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Plus, failure to complete the course of antibiotics may increase your chance of developing another episode of the infection",
+      "zh": "此外，未完成整个疗程可能增加再次感染的几率。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Repeat or untreated breast infections may cause scarring, which can impact your milk production even with future pregnancies and breastfeeding experiences",
+      "zh": "反复发作或未治疗的乳腺感染可能造成瘢痕，即使以后再次怀孕和母乳喂养，也会影响产奶。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Should I keep breastfeeding with mastitis?",
+      "zh": "患乳腺炎时我该继续母乳喂养吗？",
+      "kind": "发展描述"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "It's important to continue breastfeeding or expressing your milk while you have mastitis; frequent nursing helps drain your breasts and prevent the infection from worsening",
+      "zh": "患乳腺炎期间继续母乳喂养或挤奶很重要；频繁吃奶有助于排空乳房，防止感染恶化。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Your baby will not be harmed by drinking your breast milk",
+      "zh": "宝宝喝你的乳汁不会受到伤害。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "If it is too painful to have your baby nurse on the infected breast, move to the other breast",
+      "zh": "如果宝宝吸感染侧乳房太疼，就换另一侧。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Milk should be emptied from the breast either by the baby or by expressing or pumping it",
+      "zh": "乳汁应由宝宝吸出，或通过挤奶/吸奶排空。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Be cautious about only expressing what your baby would normally be eating and not overpumping",
+      "zh": "注意只挤出宝宝平常会吃的量，不要过度吸奶。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

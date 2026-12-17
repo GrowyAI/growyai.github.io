@@ -1,0 +1,110 @@
+{
+  "slug": "anabolic-steroids",
+  "url": "https://www.healthychildren.org/English/ages-stages/teen/substance-abuse/Pages/Anabolic-Steroids.aspx",
+  "module": "substance-abuse",
+  "body_en": "You're an athlete. You play to win. You're always looking for a way to get an edge over your opponents. Steroids and performance enhancers aren't the answer. Read on to learn how these powerful drugs can cause serious harm and why the best athletes rely on smart training, practice, proper nutrition and sleep.\nWhat are anabolic steroids?\nAnabolic-androgenic steroids are powerful prescription drugs. Some athletes use them not for medical reasons but as a way to boost athletic performance and build muscle and body mass. They may be called \n steroids, roids, juice, hype or \n pump.\nWhat do steroids do to the body?\nAnabolic-androgenic steroids work by acting like the body's natural male hormone, testosterone. They are taken by mouth (pills), by injection, or on a patch placed onto the skin. \nSome athletes take very large doses, called \"megadoses.\" Others increase how much they take over time, called \"pyramiding.\" Some \"cycle\" on and off steroids. Taking different kinds of steroids together, sometimes with other drugs, is called \"stacking.\"\nSteroid use is dangerous, so it has been banned by most professional and amateur athletic organizations. These organizations include the International Olympic Committee, \n National Collegiate Athletic Association and National Football League.\nAre prescription corticosteroid medicines different?\nSome people confuse anabolic-androgenic steroids with \n corticosteroids. Corticosteroids are a very different type of steroid used to treat diseases like asthma, arthritis and other medical conditions.\nHow is steroid use harmful to athletes?\nAnabolic steroid use always causes bad side effects. They can really mess up your body. Megadoses do not give faster results, and using in cycles is not safer. Stacking is dangerous. \nEven though some of the side effects go away when you stop using steroids, some may not.\n Steroid side effects for teens of any sex include:\nAcne, especially on the face and back\nBaldness\nHigh blood pressure, unhealthy cholesterol and heart disease\nBlood clots and stroke\nSleep problems\nLiver damage or liver cancer\nHeadaches, aching joints and muscle cramps\nNausea, vomiting and diarrhea\nSlowdown of growth in athletes who are still developing\nIncreased risk for ligament and tendon injuries\nImpotence (inability to get an erection) and breast and nipple growth (for teens assigned male at birth)\nBreast shrinkage, more face and body hair, and menstrual problems (for teens assigned female at birth)\nHarm to the mind and mental health, including\n\"Roid rage\"—severe, aggressive behavior that may lead to fighting or destroying property\nSevere mood swings\nHallucinations—seeing or hearing things that are not really there\nParanoia—extreme feelings of mistrust or fear\nAnxiety and panic attacks\nDepression and thoughts of suicide\nIn addition, injecting steroids with a needle and sharing needles with others puts you at higher risk for serious infections like hepatitis or HIV infection.\nCreatine & other sports performance enhancers\nBesides steroids, some athletes use other substances that they think will make them better athletes. Some are illegal. All are unsafe. None can take the place of a good strength and conditioning program and a well-balanced diet. \nSome common sports \"performance enhancers\" and their known effects include:\n Androstenedione (also called \n andro)—an over-the-counter supplement that claims to build muscle and increase strength (although scientific studies have shown it doesn't). It poses the same risks as steroids. Andro has been banned by most major sport organizations and the U.S. Food and Drug Administration (FDA).\n Creatine—an over-the-counter supplement that claims to build muscle and bulk. Can cause muscle and stomach cramps and dehydration. While not legally banned, its use is prohibited by the National Collegiate Athletic Association.\n Ephedra—a supplement that claims to burn fat and help you lose weight. Can cause heart attacks, stroke, seizures, and sudden death. Banned by all major sports organizations and the FDA.\n Protein supplements—over-the-counter supplements that claim to build muscle and bulk. Can cause serious kidney problems from protein overload. Not banned at this time.\nIt is important to know that these substances are considered dietary supplements, so they are not approved by the FDA. \n That means they are not tested by the FDA to see if they really work or are safe.\nWinning healthy\nKeep in mind that athletic ability comes from a combination of things like your body size, age, gender, diet and proper training—not just strength or muscle mass. Here are ways to stay healthy:\nTrain, practice and play safely (do not take drugs; wear protective gear; set realistic goals).\nGet training, coaching and advice from reliable professionals.\n Eat and \n sleep well.\nRemember to schedule recommended health \n visits with your doctor. Ask questions, if you have them.\nMore information\n Performance-Enhancing Sports Supplements\n \"Dry Scooping\" Sports Supplements\n What are Corticosteroids?\n Preventing Burnout: How to Keep the Fun in Sports\n Mental Health in Teen Athletes\n Article Body\n Last Updated\n 6/9/2025\n Source\n Adapted from Steroid Use: What Teens Need to Know (American Academy of Pediatrics Copyright © 2024)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后抄写完整语义单元（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "age_label": "athletes",
+      "age_years": [],
+      "domain": "健康",
+      "en": "Steroids and performance enhancers aren't the answer. Read on to learn how these powerful drugs can cause serious harm and why the best athletes rely on smart training, practice, proper nutrition and sleep.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_label": "athletes",
+      "age_years": [],
+      "domain": "健康",
+      "en": "Some athletes use them not for medical reasons but as a way to boost athletic performance and build muscle and body mass. They may be called steroids, roids, juice, hype or pump.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_label": "athletes",
+      "age_years": [],
+      "domain": "健康",
+      "en": "Some people confuse anabolic-androgenic steroids with corticosteroids. Corticosteroids are a very different type of steroid used to treat diseases like asthma, arthritis and other medical conditions.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_label": "teens of any sex",
+      "age_years": [],
+      "domain": "健康",
+      "en": "Anabolic steroid use always causes bad side effects. They can really mess up your body. Megadoses do not give faster results, and using in cycles is not safer. Stacking is dangerous. Even though some of the side effects go away when you stop using steroids, some may not.",
+      "zh": "",
+      "kind": "警示",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_label": "teens of any sex",
+      "age_years": [],
+      "domain": "健康",
+      "en": "Steroid side effects for teens of any sex include: Acne, especially on the face and back Baldness High blood pressure, unhealthy cholesterol and heart disease Blood clots and stroke Sleep problems Liver damage or liver cancer Headaches, aching joints and muscle cramps Nausea, vomiting and diarrhea Slowdown of growth in athletes who are still developing Increased risk for ligament and tendon injuries Impotence (inability to get an erection) and breast and nipple growth (for teens assigned male at birth) Breast shrinkage, more face and body hair, and menstrual problems (for teens assigned female at birth)",
+      "zh": "",
+      "kind": "警示",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "心理",
+      "en": "Harm to the mind and mental health, including \"Roid rage\"—severe, aggressive behavior that may lead to fighting or destroying property Severe mood swings Hallucinations—seeing or hearing things that are not really there Paranoia—extreme feelings of mistrust or fear Anxiety and panic attacks Depression and thoughts of suicide",
+      "zh": "",
+      "kind": "警示",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_label": "athletes",
+      "age_years": [],
+      "domain": "健康",
+      "en": "In addition, injecting steroids with a needle and sharing needles with others puts you at higher risk for serious infections like hepatitis or HIV infection.",
+      "zh": "",
+      "kind": "警示",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_label": "athletes",
+      "age_years": [],
+      "domain": "健康",
+      "en": "Besides steroids, some athletes use other substances that they think will make them better athletes. Some are illegal. All are unsafe. None can take the place of a good strength and conditioning program and a well-balanced diet.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 9,
+      "age_label": "athletes",
+      "age_years": [],
+      "domain": "健康",
+      "en": "It is important to know that these substances are considered dietary supplements, so they are not approved by the FDA. That means they are not tested by the FDA to see if they really work or are safe.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 10,
+      "age_label": "athletes",
+      "age_years": [],
+      "domain": "健康",
+      "en": "Keep in mind that athletic ability comes from a combination of things like your body size, age, gender, diet and proper training—not just strength or muscle mass. Here are ways to stay healthy: Train, practice and play safely (do not take drugs; wear protective gear; set realistic goals). Get training, coaching and advice from reliable professionals. Eat and sleep well. Remember to schedule recommended health visits with your doctor.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    }
+  ]
+}

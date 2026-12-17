@@ -1,0 +1,124 @@
+{
+  "id": "aap-toddler-from-motor-skills-to-sports-skills",
+  "stage": "toddler",
+  "module": "fitness",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/fitness/Pages/From-Motor-Skills-to-Sports-Skills.aspx",
+  "title_en": "From Motor Skills to Sports Skills",
+  "updated": "2009-11-02",
+  "body_en": "Children in the 2- to 5-year-old age group get their motivation and develop motor skills from self-play behaviors. Active games and play in the backyard, with friends at the park, or in heavily padded rooms can provide great sources of exercise in addition to nurturing that important relationship between parent and child. \nToddlers and preschoolers spend a lot of time just trying to master basic fundamental skills such as running, skipping, kicking, jumping, hopping, catching, and throwing. Kids acquire most of these skills by early elementary school. \nAdults may not be able to understand that these activities really do take some effort for children. Much of the maturation process of controlling movement in children involves being able to move in different ways without falling over. Obviously, mastering those basic skills is a fundamental step children have to complete before they can proceed much further.\nInfants may rely mostly on visual and oral information, but toddlers move away from the mouth being Command Central. They begin to process signals and cues from their brains and inner ears that may even cause a temporary decrease in their ability to maintain good balance as they approach their fourth or fifth birthdays. \nChildren can become overloaded with these signals while walking or running, and they must concentrate just to stay upright. Putting all of their attention into balance control may temporarily interfere with their ability to improve performance in other skills if there are other variables in the environment, such as many other players or uneven playing surfaces. Certainly with time, the act of jumping up and down and running around becomes easier without requiring as much focus to stay vertical. \nIf we could see what is going on in the minds of some young children, it might be very educational. While adults are yelling, “Get the ball! Get the ball!” the child may be thinking, “Don’t fall down! Don’t fall down!” That is why early soccer teams have been referred to as \n beehive soccer—many players simply swarm and follow the ball just trying to kick it, much to the dismay of the coach, who realizes that none of them are following the instructions of the detailed play outlined just moments before. \nThere is obviously a wide range of abilities in this age group, but relatively few children are really talented at these basic skills. It has been found that fewer than one third of 2- to 5-year-olds are truly effective at throwing and catching.\n Article Body\n Author\n Paul R. Stricker, MD, FAAP\n Last Updated\n 11/2/2009\n Source\n Sports Success Rx! Your Child's Prescription for the Best Experience (Copyright © 2006 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        24,
+        60
+      ],
+      "domain": "运动",
+      "en": "Children in the 2- to 5-year-old age group get their motivation and develop motor skills from self-play behaviors",
+      "zh": "2 到 5 岁孩子通过自主玩耍获得动力、发展运动技能",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        24,
+        60
+      ],
+      "domain": "运动",
+      "en": "Toddlers and preschoolers spend a lot of time just trying to master basic fundamental skills such as running, skipping, kicking, jumping, hopping, catching, and throwing",
+      "zh": "幼儿和学龄前儿童花大量时间掌握跑、跳、踢、蹦、接、扔等基本技能",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        60,
+        72
+      ],
+      "domain": "运动",
+      "en": "Kids acquire most of these skills by early elementary school",
+      "zh": "多数孩子在小学低年级前掌握这些基本技能",
+      "kind": "里程碑",
+      "value": "辅助"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        24,
+        60
+      ],
+      "domain": "运动",
+      "en": "Much of the maturation process of controlling movement in children involves being able to move in different ways without falling over",
+      "zh": "控制动作成熟的过程，很大一部分是学会用不同方式移动而不摔倒",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "运动",
+      "en": "They begin to process signals and cues from their brains and inner ears that may even cause a temporary decrease in their ability to maintain good balance as they approach their fourth or fifth birthdays",
+      "zh": "接近 4、5 岁时，孩子开始更多依赖大脑和内耳的信号，平衡能力可能暂时下降",
+      "kind": "发展描述",
+      "value": "核心"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "运动",
+      "en": "Children can become overloaded with these signals while walking or running, and they must concentrate just to stay upright",
+      "zh": "走跑时孩子可能信号过载，必须集中注意力才能站稳",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        24,
+        60
+      ],
+      "domain": "运动",
+      "en": "Certainly with time, the act of jumping up and down and running around becomes easier without requiring as much focus to stay vertical",
+      "zh": "随着时间，跳和跑会变容易，不再需要那么多注意力来保持平衡",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        24,
+        60
+      ],
+      "domain": "运动",
+      "en": "There is obviously a wide range of abilities in this age group, but relatively few children are really talented at these basic skills",
+      "zh": "这个年龄能力差异很大，真正擅长这些基本技能的孩子相对少",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        24,
+        60
+      ],
+      "domain": "运动",
+      "en": "It has been found that fewer than one third of 2- to 5-year-olds are truly effective at throwing and catching.",
+      "zh": "研究发现，不到三分之一的 2 到 5 岁孩子能真正有效地扔和接球",
+      "kind": "事实澄清",
+      "value": "辅助"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

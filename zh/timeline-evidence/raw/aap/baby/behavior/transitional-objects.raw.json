@@ -1,0 +1,266 @@
+{
+  "id": "aap-baby-transitional-objects",
+  "stage": "baby",
+  "module": "behavior",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Transitional-Objects.aspx",
+  "title_en": "Transitional Objects: Security Blankets & Beyond",
+  "updated": "2021-11-22",
+  "body_en": "​​​Remember the Charles Schulz character Linus and his blanket? He dragged it around wherever he went, nibbling on its corner or curling up with it when the going got tough. You may still remember your own favorite childhood blanket, doll or teddy bear, too. Security objects such as blankets are part of the emotional support system every child needs in their early years.\nYour child may not choose a blanket, of course. They may prefer a soft toy instead. Chances are they'll make her choice between months eight and twelve, and keep it for years to come. When your child is tired, it will help them sleep. When they are separated from you, it will reassure them. When they are upset, it will comfort them. When they're in a strange place, it will help them feel at home. \nFrom dependence to independence\nThese special comforts are called transitional objects. They help children make the emotional transition from dependence to independence. They work, in part, because they feel good: they're soft, cuddly, and nice to touch. They're also effective because of familiarity. This \"lovey\" has your child's scent on it, and it reminds them of the comfort and security of their room. It makes them feel everything is going to be OK. \nDespite myths to the contrary, transitional objects are not a sign of weakness or insecurity, and there's no reason to keep your child from using one. In fact, a transitional object can be so helpful you may want to help then choose one and build it into their nighttime ritual. \nWhy having a duplicate is a good idea\nThe value of You can also make things easier by having two identical security objects. Doing this allows you to wash one while the other is being used, thus sparing your baby (and yourself) a potential emotional crisis and a bedraggled lovey.\nIf your baby chooses a large blanket for her security object, you can easily cut it into two. They have little sense of size and won't notice. If they've chosen a toy instead, try to find a duplicate as soon as possible. If you don't start rotating them early, your child may refuse the second one because it feels too new and foreign. \nDon't worry about thumb sucking\nParents often worry that transitional objects promote thumb sucking, and in fact they sometimes do (but not always). But it's important to remember that thumb or finger sucking is a normal, natural way for young children to comfort themselves. They'll gradually give up both the transitional object and the sucking as they matures and find other ways to cope with stress.\nMore information​​\nSocial and Emotional Development: 8 to 12 Months​\n Article Body\n Last Updated\n 11/22/2021\n Source\n Caring for Your Baby and Young Child: Birth to Age 5 7th Edition (Copyright © 2019 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Security objects such as blankets are part of the emotional support system every child needs in their early years",
+      "zh": "像毯子这样的安慰物，是每个孩子早年所需的情感支持系统的一部分。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Your child may not choose a blanket, of course",
+      "zh": "当然，你的孩子选的不一定是毯子。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "They may prefer a soft toy instead",
+      "zh": "他可能更喜欢柔软的玩具。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Chances are they'll make her choice between months eight and twelve, and keep it for years to come",
+      "zh": "多半会在 8 到 12 个月之间做出选择，并保留好几年。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "睡眠",
+      "en": "When your child is tired, it will help them sleep",
+      "zh": "孩子疲倦时，它帮助他入睡。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "When they are separated from you, it will reassure them",
+      "zh": "与你分开时，它让他安心。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "When they are upset, it will comfort them",
+      "zh": "他难过时，它安慰他。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "When they're in a strange place, it will help them feel at home",
+      "zh": "在陌生地方，它让他感到像在家一样。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "From dependence to independence These special comforts are called transitional objects",
+      "zh": "从依赖到独立：这些特殊的安慰物叫过渡性客体。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        24
+      ],
+      "domain": "社交情绪",
+      "en": "They help children make the emotional transition from dependence to independence",
+      "zh": "它们帮助孩子完成从依赖到独立的情感过渡。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "They work, in part, because they feel good: they're soft, cuddly, and nice to touch",
+      "zh": "它们部分起作用是因为手感好：柔软、可抱、摸着舒服。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "They're also effective because of familiarity",
+      "zh": "它们有效还因为熟悉。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "This \"lovey\" has your child's scent on it, and it reminds them of the comfort and security of their room",
+      "zh": "这个“安抚物”上有你孩子的气味，让他想起自己房间的舒适和安全。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "It makes them feel everything is going to be OK",
+      "zh": "它让他觉得一切都会好起来。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Despite myths to the contrary, transitional objects are not a sign of weakness or insecurity, and there's no reason to keep your child from using one",
+      "zh": "尽管有相反的说法，过渡性客体并不是软弱或不安全的表现，也没有理由不让孩子用。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "睡眠",
+      "en": "In fact, a transitional object can be so helpful you may want to help then choose one and build it into their nighttime ritual",
+      "zh": "事实上，过渡性客体可能非常有帮助，你不妨帮他选一个，并纳入夜间常规。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Why having a duplicate is a good idea The value of You can also make things easier by having two identical security objects",
+      "zh": "准备两个相同安慰物的好处：准备两个一模一样的安慰物能让事情更轻松。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Doing this allows you to wash one while the other is being used, thus sparing your baby (and yourself) a potential emotional crisis and a bedraggled lovey",
+      "zh": "这样可以洗一个、用另一个，让宝宝（和你）免于一场潜在的情感危机和一个皱巴巴的安抚物。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "If your baby chooses a large blanket for her security object, you can easily cut it into two",
+      "zh": "如果宝宝选了条大毯子当安慰物，可以轻松剪成两块。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "They have little sense of size and won't notice",
+      "zh": "他们几乎没有大小概念，不会察觉。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "If they've chosen a toy instead, try to find a duplicate as soon as possible",
+      "zh": "如果选的是玩具，尽快找一个一模一样的。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "If you don't start rotating them early, your child may refuse the second one because it feels too new and foreign",
+      "zh": "如果不早点开始轮换，孩子可能会拒绝第二个，因为它感觉太新、太陌生。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Don't worry about thumb sucking Parents often worry that transitional objects promote thumb sucking, and in fact they sometimes do (but not always)",
+      "zh": "别担心吸拇指：父母常担心过渡性客体会导致吸拇指，事实上有时会（但不总是）。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "But it's important to remember that thumb or finger sucking is a normal, natural way for young children to comfort themselves",
+      "zh": "但要记住，吸拇指或手指是幼儿自我安慰的正常、自然方式。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "社交情绪",
+      "en": "They'll gradually give up both the transitional object and the sucking as they matures and find other ways to cope with stress",
+      "zh": "随着成长成熟、找到其他应对压力的方式，他们会逐渐同时放下过渡性客体和吸吮。",
+      "kind": "发展描述"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

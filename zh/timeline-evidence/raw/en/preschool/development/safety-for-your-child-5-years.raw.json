@@ -1,0 +1,252 @@
+{
+  "slug": "safety-for-your-child-5-years",
+  "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Safety-for-Your-Child-5-Years.aspx",
+  "module": "development",
+  "body_en": "Did you know that injuries are the greatest threat to the life and health of your child? Injuries are the leading cause of death of school-age children. Yet you can prevent most major injuries! At age 5, your child is learning to do many things that can cause serious injury, such as riding a bicycle or crossing a street. Although children learn fast, they still cannot judge what is safe. You must protect your child. You can prevent common major injuries by taking a few simple steps. Bike Safety Your child should always wear a helmet when riding a bike. Buy the helmet when you buy the bike! Make sure your child wears a helmet every time he or she rides. A helmet helps prevent head injuries and can save your child's life. Never let your child ride a bike in the street. Your child is too young to ride in the street safely. Be sure that the bike your child rides is the right size. Your child must be able to place the balls of both feet on the ground when sitting on the seat with hands on the handlebars. Your child's first bicycle should have coaster brakes. Five-year-olds are often unable to use hand brakes correctly. Street Safety Your child is in danger of being hit by a car if he or she darts out into the street while playing. Take your child to the playground or park to play. Show your child the curb and teach him or her to always stop at the curb and never cross the street without a grown-up. Water Safety Now is the time to teach your child to swim. Even if your child knows how to swim, never let him or her swim alone. Do not let your child play around any water (lake, stream, pool, or ocean) unless an adult is watching. NEVER let your child swim in canals or any fast-moving water. Teach your child to never dive into water unless an adult has checked the depth of the water. And when on any boat, be sure your child is wearing a life jacket. Fire Safety Household fires are a threat to your child's life, as well as your own. Install smoke alarms in your house, and test the batteries every month to make sure they work. Change the batteries once a year. Teach your child not to play with matches or lighters, and keep matches and lighters out of your child's reach. Also, do not smoke in your home. Most fires are caused by a lit cigarette that has not been put out completely. Car Safety Car crashes are the greatest danger to your child's life and health. The crushing forces to your child's brain and body in a collision or sudden stop, even at low speeds, can cause injuries or death. To prevent these injuries, correctly USE a car safety seat or booster seat and seat belt EVERY TIME your child is in the car. Your child should use a car safety seat or a booster seat until the lap belt can be worn low and flat on the hips and the shoulder belt can be worn across the shoulder rather than the face or neck (usually at about 80 pounds and 4 feet 9 inches tall). The safest place for all children to ride is the back seat. Set a good example. Make sure you and other adults buckle up, too! Firearm Hazards Children in homes where guns are present are in more danger of being shot by themselves, their friends, or family members than of being injured by an intruder. Handguns are especially dangerous. It is best to keep all guns out of the home. If you choose to keep a gun, it should be kept unloaded and in a locked place separate from the ammunition. Ask if the homes where your child visits or is cared for have guns and how they are stored. Would you be able to help your child in case of an injury? Put emergency numbers by or on your phone today. Learn first aid and CPR. Be prepared...for your child's sake! Article Body Last Updated 5/27/2015 Source TIPP: The Injury Prevention Program (Copyright © 1994 American Academy of Pediatrics, Updated 9/2005) The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后直接抄写完整英文结论（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "domain": "安全",
+      "en": "Did you know that injuries are the greatest threat to the life and health of your child?",
+      "zh": "你知道吗？意外伤害是孩子生命和健康最大的威胁。",
+      "kind": "事实澄清",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "你知道吗？伤害是对孩子生命和健康最大的威胁。"
+    },
+    {
+      "n": 4,
+      "domain": "安全",
+      "en": "At age 5, your child is learning to do many things that can cause serious injury, such as riding a bicycle or crossing a street. Although children learn fast, they still cannot judge what is safe. You must protect your child. You can prevent common major injuries by taking a few simple steps",
+      "zh": "五岁时，孩子正学做很多可能导致重伤的事，比如骑车、过马路。虽然孩子学得快，但还是判断不了什么才安全。你必须保护他。做好几个简单步骤，就能防住常见的重大伤害。",
+      "kind": "事实澄清",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "五岁时，孩子正在学做很多可能导致严重伤害的事，比如骑自行车或过马路。虽然孩子学得快，但他们仍然无法判断什么才安全。你必须保护孩子。只要采取几个简单步骤，就能预防常见的重大伤害。"
+    },
+    {
+      "n": 8,
+      "domain": "安全",
+      "en": "Bike Safety Your child should always wear a helmet when riding a bike",
+      "zh": "骑车安全：孩子骑车时应始终戴头盔。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "骑车安全：孩子骑自行车时应始终戴头盔。",
+      "dup_of": "safety-for-your-child-5-years/10",
+      "dup_reason": "同义：骑车必须戴头盔；保留更直接的 n=10"
+    },
+    {
+      "n": 10,
+      "domain": "安全",
+      "en": "Make sure your child wears a helmet every time he or she rides a bike",
+      "zh": "孩子每次骑车都要戴头盔。",
+      "kind": "安全提示",
+      "value": "核心",
+      "en_source": "Make sure your child wears a helmet every time he or she rides",
+      "en_patch": "补 rides 宾语 a bike，使单条独立可读",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "确保孩子每次骑自行车都戴头盔。"
+    },
+    {
+      "n": 12,
+      "domain": "安全",
+      "en": "Never let your child ride a bike in the street. Your child is too young to ride in the street safely",
+      "zh": "绝不要让孩子在马路上骑车。他还太小，没法安全地在马路上骑。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "绝不要让孩子在马路上骑车。孩子还太小，无法安全地在马路上骑行。"
+    },
+    {
+      "n": 14,
+      "domain": "安全",
+      "en": "Be sure that the bike your child rides is the right size. Your child must be able to place the balls of both feet on the ground when sitting on the seat with hands on the handlebars. Your child's first bicycle should have coaster brakes. Five-year-olds are often unable to use hand brakes correctly",
+      "zh": "车的大小要合适：孩子坐在车座上、双手扶车把时，两脚脚掌必须都能踩到地。第一辆车应该用倒闸（脚刹），五岁孩子常不会正确使用手刹。",
+      "kind": "安全提示",
+      "value": "辅助",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "确保孩子骑的车尺寸合适。孩子坐在车座上、双手扶车把时，两脚的脚掌必须都能平放在地上。孩子的第一辆自行车应该有倒闸（脚刹）。五岁孩子常常无法正确使用手刹。"
+    },
+    {
+      "n": 18,
+      "domain": "安全",
+      "en": "Street Safety Your child is in danger of being hit by a car if he or she darts out into the street while playing",
+      "zh": "街道安全：孩子玩耍时突然冲到马路上，就有被车撞的危险。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "街道安全：如果孩子玩耍时突然冲到街上，就有被车撞的危险。"
+    },
+    {
+      "n": 20,
+      "domain": "安全",
+      "en": "Show your child the curb and teach him or her to always stop at the curb and never cross the street without a grown-up",
+      "zh": "指给孩子看路缘石，教他总在路边停下来，没有大人陪绝不横穿马路。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "指给孩子看路缘石，教他们总是在路边停下，没有大人陪同绝不横穿马路。"
+    },
+    {
+      "n": 21,
+      "domain": "安全",
+      "en": "Water Safety Now is the time to teach your child to swim. Even if your child knows how to swim, never let him or her swim alone. Do not let your child play around any water (lake, stream, pool, or ocean) unless an adult is watching. NEVER let your child swim in canals or any fast-moving water. Teach your child to never dive into water unless an adult has checked the depth of the water. And when on any boat, be sure your child is wearing a life jacket",
+      "zh": "水上安全：现在该教孩子游泳了。即使他会游，也绝不能让他独自游。除非有大人在看，否则别让他在任何水域（湖泊、溪流、泳池或大海）附近玩。绝不要让他到运河或任何水流湍急的地方游泳。教他：没经大人确认水深，绝不能跳水。在任何船上，都要给他穿好救生衣。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "水上安全：现在正是教孩子游泳的时候。即使孩子会游泳，也绝不要让他们独自游泳。除非有大人在看护，否则不要让孩子在任何水域（湖泊、溪流、泳池或大海）附近玩耍。绝不要让孩子在运河或任何水流湍急的水域游泳。教孩子，除非大人确认了水深，否则绝不要跳水。在任何船上，都要确保孩子穿着救生衣。"
+    },
+    {
+      "n": 28,
+      "domain": "安全",
+      "en": "Fire Safety Household fires are a threat to your child's life, as well as your own. Install smoke alarms in your house, and test the batteries every month to make sure they work. Change the batteries once a year",
+      "zh": "消防安全：家庭火灾既威胁孩子的命，也威胁你的。家里装上烟雾报警器，每月测一次电池确保能用，每年换一次电池。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "消防安全：家庭火灾既威胁孩子的生命，也威胁你自己的。在家中安装烟雾报警器，每月测试电池确保正常工作，每年更换一次电池。"
+    },
+    {
+      "n": 30,
+      "domain": "安全",
+      "en": "Teach your child not to play with matches or lighters, and keep matches and lighters out of your child's reach",
+      "zh": "教孩子别玩火柴、打火机，并把它们放在他够不到的地方。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "教孩子不要玩火柴或打火机，并把它们放在孩子够不到的地方。"
+    },
+    {
+      "n": 35,
+      "domain": "安全",
+      "en": "To prevent these injuries, correctly USE a car safety seat or booster seat and seat belt EVERY TIME your child is in the car",
+      "zh": "要防住这些伤害，孩子每次坐车都必须正确使用儿童安全座椅、增高座椅和安全带。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "要预防这些伤害，孩子每次坐车时都要正确使用儿童安全座椅、增高座椅和安全带。"
+    },
+    {
+      "n": 36,
+      "domain": "安全",
+      "en": "Your child should use a car safety seat or a booster seat until the lap belt can be worn low and flat on the hips and the shoulder belt can be worn across the shoulder rather than the face or neck (usually at about 80 pounds and 4 feet 9 inches tall)",
+      "zh": "孩子应一直用安全座椅或增高座椅，直到腰带能低平地贴住髋部、肩带能跨过肩膀而不是勒到脸或脖子（通常约 80 磅、4 英尺 9 英寸高时）。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "孩子应一直使用儿童安全座椅或增高座椅，直到腰带能低平地贴在大腿上、肩带能跨过肩膀而不是脸或脖子为止（通常体重大约 80 磅、身高约 4 英尺 9 英寸时）。"
+    },
+    {
+      "n": 37,
+      "domain": "安全",
+      "en": "The safest place for all children to ride is the back seat. Set a good example. Make sure you and other adults buckle up, too!",
+      "zh": "所有孩子乘车最安全的位置都是后排。以身作则——你自己和其他大人也都要系好安全带！",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "所有孩子乘车最安全的位置是后排座位。以身作则！确保你自己和其他大人也都系好安全带！"
+    },
+    {
+      "n": 40,
+      "domain": "安全",
+      "en": "Firearm Hazards Children in homes where guns are present are in more danger of being shot by themselves, their friends, or family members than of being injured by an intruder",
+      "zh": "枪支危险：家中有枪的孩子，被自己、朋友或家人射伤的风险，大于被入侵者伤害的风险。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "枪支危险：家中有枪的孩子，被自己、朋友或家人射伤的危险，要大于被入侵者伤害的危险。"
+    },
+    {
+      "n": 42,
+      "domain": "安全",
+      "en": "It is best to keep all guns out of the home. If you choose to keep a gun, it should be kept unloaded and in a locked place separate from the ammunition. Ask if the homes where your child visits or is cared for have guns and how they are stored",
+      "zh": "最好把所有枪都移出家门。如果一定要留，就空枪存放，和弹药分开上锁。也要问问孩子常去或被照看的人家有没有枪、怎么存放。",
+      "kind": "安全提示",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "最好把所有枪支都移出家门。如果选择保留枪支，应使其保持未装填状态，并与弹药分开锁在安全的地方。询问孩子拜访或托管他们的家庭是否有枪、如何存放。"
+    },
+    {
+      "n": 46,
+      "domain": "安全",
+      "en": "Put emergency numbers by or on your phone today. Learn first aid and CPR",
+      "zh": "今天就行动：把急救电话设在电话旁或存进手机。学会急救和心肺复苏（CPR）。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "5 Years",
+      "age_years": [
+        5,
+        5
+      ],
+      "zh_round1": "今天就行动：把急救电话写在电话旁或存进手机里。学习急救和心肺复苏（CPR）。"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "aap-baby-engorgement",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Engorgement.aspx",
+  "title_en": "Engorgement While Breastfeeding: Prevention & Relief",
+  "updated": "2025-03-10",
+  "body_en": "As a nursing parent, you may find that your breasts ache at times when they become uncomfortably full or engorged. This feeling of fullness is not uncommon as your body readjusts to a baby’s changing demands for breast milk. \nA little fullness during the first few days after birth is normal. But excessive breast engorgement, which can occur from missed feedings or a change in how often your baby nurses, can be quite painful. It can also decrease your milk supply.\nFeeding on demand & more tips to try\nFeeding on demand helps prevent engorgement. If your baby is nursing as often as they want and is gaining weight, though, you may have to take extra measures to relieve the pressure on your breasts. \nYou can soak a cloth in warm water and put it on your breasts, for example. Or, take a warm shower before feeding your baby. It may also help to express a small amount of milk before breastfeeding, either manually or with a breast pump. \nCan cabbage leaves help ease engorgement?\nYes, clean, refrigerated cabbage can provide comfort. That's because they are cold and fit nicely around the entire breast as a compress. For engorgement, cabbage should be used only until the swelling and pain begin to subside. Continued use may decrease the milk supply too much. In fact, some nursing parents use cabbage leaves when weaning their child over a brief period of time tp hasten the resolution of swelling or discomfort that can occur. For severe engorgement, use a cool compress, gel pack, or ice pack between feedings to relieve discomfort and reduce swelling. Taking a recommended dose of acetaminophen or ibuprofen to relieve your discomfort also may be useful.\n Article Body\n Last Updated\n 3/10/2025\n Source\n American Academy of Pediatrics Section on Breastfeeding (Copyright © 2025)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "As a nursing parent, you may find that your breasts ache at times when they become uncomfortably full or engorged",
+      "zh": "作为哺乳家长，你可能会发现乳房有时会因为胀满或淤胀而疼痛。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "This feeling of fullness is not uncommon as your body readjusts to a baby’s changing demands for breast milk",
+      "zh": "随着身体重新适应宝宝不断变化的吃奶需求，这种胀满感并不少见。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "健康",
+      "en": "A little fullness during the first few days after birth is normal",
+      "zh": "分娩后最初几天轻微胀满是正常的。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "But excessive breast engorgement, which can occur from missed feedings or a change in how often your baby nurses, can be quite painful",
+      "zh": "但过度乳房淤胀（可能由漏掉喂奶或宝宝吃奶频率改变引起）可能非常疼痛。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "It can also decrease your milk supply",
+      "zh": "它还可能降低你的奶量。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "Feeding on demand & more tips to try Feeding on demand helps prevent engorgement",
+      "zh": "按需喂奶及其他可尝试的方法：按需喂奶有助于预防乳房淤胀。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "If your baby is nursing as often as they want and is gaining weight, though, you may have to take extra measures to relieve the pressure on your breasts",
+      "zh": "不过，如果宝宝想吃就吃并且体重增长良好，你可能需要额外措施来缓解乳房压力。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "You can soak a cloth in warm water and put it on your breasts, for example",
+      "zh": "例如，可以把布浸温水后敷在乳房上。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "Or, take a warm shower before feeding your baby",
+      "zh": "或者，喂宝宝前洗个温水澡。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "It may also help to express a small amount of milk before breastfeeding, either manually or with a breast pump",
+      "zh": "母乳喂养前用手或吸奶器挤出少量乳汁，也可能有帮助。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "Can cabbage leaves help ease engorgement?",
+      "zh": "卷心菜叶能帮助缓解淤胀吗？",
+      "kind": "发展描述"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "Yes, clean, refrigerated cabbage can provide comfort",
+      "zh": "可以，干净、冷藏过的卷心菜能带来舒适感。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "That's because they are cold and fit nicely around the entire breast as a compress",
+      "zh": "因为它很凉，而且能很好地贴合整个乳房作为冷敷。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "For engorgement, cabbage should be used only until the swelling and pain begin to subside",
+      "zh": "对于乳房淤胀，卷心菜只应使用到肿胀和疼痛开始消退为止。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "Continued use may decrease the milk supply too much",
+      "zh": "继续使用可能使奶量下降太多。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "In fact, some nursing parents use cabbage leaves when weaning their child over a brief period of time tp hasten the resolution of swelling or discomfort that can occur",
+      "zh": "事实上，有些哺乳家长在短时间内断奶时，会用卷心菜叶来加快可能出现的肿胀或不适消退。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "For severe engorgement, use a cool compress, gel pack, or ice pack between feedings to relieve discomfort and reduce swelling",
+      "zh": "严重淤胀时，可在两次喂奶之间使用冷敷布、凝胶袋或冰袋，以缓解不适、减轻肿胀。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "Taking a recommended dose of acetaminophen or ibuprofen to relieve your discomfort also may be useful.",
+      "zh": "服用推荐剂量的对乙酰氨基酚或布洛芬来缓解不适，也可能有用。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对；保留原文拼写 tp"
+}

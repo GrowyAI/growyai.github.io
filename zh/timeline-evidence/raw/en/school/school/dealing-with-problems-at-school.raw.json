@@ -1,0 +1,100 @@
+{
+  "slug": "dealing-with-problems-at-school",
+  "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Dealing-with-Problems-at-School.aspx",
+  "module": "school",
+  "body_en": "At some point during your child's school years, their teacher may ask you to come to school to discuss a specific concern or issue. If this happens, schedule the meeting as soon as possible, since most problems are best dealt with early. During this parent-teacher meeting, some parents feel they are on the defensive and are unsure how to react. Here are some helpful tips to keep in mind: Don't feel threatened. The development of most children is uneven, and there is often one area of a child's performance that could use improvement. Withhold judgment and listen carefully to what the teacher has to say. Ask for specifics about what's happening. For instance: \"Could you give me an example of what is taking place? How often is this happening? How do the teacher and the other students respond to this particular behavior? Is this an isolated episode or a pattern of behavior?\" Be open to the idea that situations within your family might be contributing to your child's difficulties. Share them as you deem appropriate (such as a recent job loss or death in the family). As you discuss the problem and possible solutions, approach the situation as a partnership. Look for ways to work together and improve the situation. If the problem is relatively uncomplicated, you and the teacher may decide during your conversation what action needs to be taken. Before the meeting ends, determine how and when you will follow up with each other to evaluate the success of the interventions and the progress of your child. What are the things you will be looking for to judge their progress (for instance, misbehaving less in class)? And how will this progress be communicated to you? If you feel that the opinion of another professional would be helpful in evaluating the problem or suggesting possible solutions, speak with the principal or another member of the support staff (counselor, nurse, psychologist). This can be with or without the teacher present. You also might decide to seek out an independent opinion from someone outside the school system. Ask your pediatrician for their opinion or for a referral. More information What to Do If Your Child Is Falling Behind in School",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后抄写完整语义单元（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "If this happens, schedule the meeting as soon as possible, since most problems are best dealt with early.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "The development of most children is uneven, and there is often one area of a child's performance that could use improvement.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "Withhold judgment and listen carefully to what the teacher has to say.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "Ask for specifics about what's happening.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "Be open to the idea that situations within your family might be contributing to your child's difficulties.",
+      "zh": "",
+      "kind": "建议",
+      "value": "辅助"
+    },
+    {
+      "n": 6,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "As you discuss the problem and possible solutions, approach the situation as a partnership.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "Before the meeting ends, determine how and when you will follow up with each other to evaluate the success of the interventions and the progress of your child.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "If you feel that the opinion of another professional would be helpful in evaluating the problem or suggesting possible solutions, speak with the principal or another member of the support staff",
+      "zh": "",
+      "kind": "建议",
+      "value": "辅助"
+    },
+    {
+      "n": 9,
+      "age_label": "school-age",
+      "age_years": [],
+      "domain": "家校沟通",
+      "en": "You also might decide to seek out an independent opinion from someone outside the school system.",
+      "zh": "",
+      "kind": "建议",
+      "value": "辅助"
+    }
+  ]
+}

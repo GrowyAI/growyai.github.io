@@ -29,3 +29,6 @@ zh/china-curriculum/source/
 
 # Solar terms: TTS sample intermediate chunks
 zh/chinese-culture/solar-terms/voice-samples-free/_parts/
+
+# AAP evidence prototype: downloaded pages / translation drafts (local only, copyright)
+zh/timeline-evidence/.cache/

@@ -1,0 +1,170 @@
+{
+  "id": "aap-baby-clogged-milk-ducts",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Clogged-Milk-Ducts.aspx",
+  "title_en": "Clogged Milk Ducts",
+  "updated": "2015-11-02",
+  "body_en": "Sometime during the course of breastfeeding, you may experience a sore breast or notice a small lump on your breast that may be red or irritated and hurts when you touch it. This lump may be the result of a clogged milk duct, which can happen if there’s an abrupt change in the feeding schedule, inadequate draining of the breast, not varying nursing positions, or wearing clothes or bras that are too tight. \nTreatment​\nA clogged duct should be dealt with immediately since it can lead to a breast infection. The best initial treatment for a clogged duct is to continue nursing, taking care to drain the breast as much as possible with each feeding. (If you suddenly stop breastfeeding, your breast will probably become engorged, which could make the condition worse and lead to an infection.) \nBefore each feeding, gently massage the breast, beginning on the outside and working your way toward the nipple, paying particular attention to the firm area. Breastfeed as often and as long as possible, offering your baby the sore breast first if you can tolerate it, because your baby will nurse most vigorously on the first breast, thus draining it more effectively. \nTry switching positions to allow better drainage. Express milk from that breast after each feeding if your baby has not completely relieved breast fullness. Apply comfortably warm, moist towels on the affected breast several times a day (or take several warm baths or showers), gently massaging the area around the clogged duct down toward the nipple. \nIf the lump on your breast remains for more than a few days, if it increases in size or redness, or if you develop a fever or significant discomfort, make an appointment to see your doctor.\nPrevention\nKeeping pressure off your breasts will help prevent clogged ducts. You can do this by wearing clothing that is not restrictive (avoid tight tops, bras, or underwire bras; if necessary, switch to a larger bra size, or go without a bra for a while); by changing your nursing position so that your baby drains the milk from all areas of the breast equally; and by not sleeping on your stomach. \nIf you notice dried milk plugging the openings in your nipples, wash them gently with warm water after each breastfeeding session. Continued difficulties with clogged ducts may signal a problem with your baby’s latching on or with your nursing position. Arrange for a visit with your pediatrician or lactation specialist to correct these problems.\n Article Body​\n Last Updated\n 11/2/2015\n Source\n New Mother's Guide to Breastfeeding, 2nd Edition (Copyright © 2011 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Sometime during the course of breastfeeding, you may experience a sore breast or notice a small lump on your breast that may be red or irritated and hurts when you touch it",
+      "zh": "母乳喂养期间某个时候，你可能出现乳房酸痛，或发现乳房上有个小硬块，可能发红或受刺激，触摸时疼痛。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "This lump may be the result of a clogged milk duct, which can happen if there’s an abrupt change in the feeding schedule, inadequate draining of the breast, not varying nursing positions, or wearing clothes or bras that are too tight",
+      "zh": "这个硬块可能是乳腺管堵塞造成的；喂奶时间突然改变、乳房排空不充分、不变换喂奶姿势，或穿过紧的衣服/文胸，都可能导致堵塞。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Treatment​ A clogged duct should be dealt with immediately since it can lead to a breast infection",
+      "zh": "处理：乳腺管堵塞应立即处理，因为它可能导致乳腺感染。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "The best initial treatment for a clogged duct is to continue nursing, taking care to drain the breast as much as possible with each feeding. (If you suddenly stop breastfeeding, your breast will probably become engorged, which could make the condition worse and lead to an infection.) Before each feeding, gently massage the breast, beginning on the outside and working your way toward the nipple, paying particular attention to the firm area",
+      "zh": "堵塞最初最好的处理是继续喂奶，注意每次尽量把乳房排空。（如果突然停止母乳喂养，乳房可能胀满，使情况恶化并导致感染。）每次喂奶前，从乳房外侧朝乳头方向轻轻按摩，尤其注意硬块区域。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Breastfeed as often and as long as possible, offering your baby the sore breast first if you can tolerate it, because your baby will nurse most vigorously on the first breast, thus draining it more effectively",
+      "zh": "尽可能频繁、尽可能长时间喂奶；如果能忍受，先喂患侧乳房，因为宝宝吸第一边时最有力，排空更有效。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Try switching positions to allow better drainage",
+      "zh": "尝试变换姿势，以便更好地排空。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Express milk from that breast after each feeding if your baby has not completely relieved breast fullness",
+      "zh": "如果宝宝没有完全缓解乳房胀满，每次喂奶后从该侧乳房挤出一些奶。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Apply comfortably warm, moist towels on the affected breast several times a day (or take several warm baths or showers), gently massaging the area around the clogged duct down toward the nipple",
+      "zh": "每天数次在患侧乳房敷舒适温热的湿毛巾（或洗几次温水澡/淋浴），轻轻把堵塞处周围朝乳头方向按摩。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If the lump on your breast remains for more than a few days, if it increases in size or redness, or if you develop a fever or significant discomfort, make an appointment to see your doctor",
+      "zh": "如果乳房硬块持续超过几天、变大或更红，或者你发烧或明显不适，请预约看医生。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Prevention Keeping pressure off your breasts will help prevent clogged ducts",
+      "zh": "预防：避免乳房受压有助于预防乳腺管堵塞。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "You can do this by wearing clothing that is not restrictive (avoid tight tops, bras, or underwire bras; if necessary, switch to a larger bra size, or go without a bra for a while); by changing your nursing position so that your baby drains the milk from all areas of the breast equally; and by not sleeping on your stomach",
+      "zh": "你可以穿不束缚的衣服（避免紧身上衣、文胸或有钢圈文胸；必要时换大一码，或暂时不穿文胸）；变换喂奶姿势，让宝宝均匀吸空乳房各区域；不要趴着睡。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If you notice dried milk plugging the openings in your nipples, wash them gently with warm water after each breastfeeding session",
+      "zh": "如果发现乳头开口被干奶堵住，每次喂奶后用温水轻轻清洗。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Continued difficulties with clogged ducts may signal a problem with your baby’s latching on or with your nursing position",
+      "zh": "乳腺管反复堵塞可能说明宝宝含接或你的喂奶姿势有问题。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Arrange for a visit with your pediatrician or lactation specialist to correct these problems",
+      "zh": "安排一次儿科医生或哺乳专家门诊来纠正这些问题。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

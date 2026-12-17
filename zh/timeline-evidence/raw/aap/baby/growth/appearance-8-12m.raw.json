@@ -1,0 +1,226 @@
+{
+  "id": "aap-baby-appearance-8-12m",
+  "stage": "baby",
+  "module": "growth",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Physical-Appearance-and-Growth-8-to-12-Months.aspx",
+  "title_en": "Your Baby's Growth & Physical Development: 8 to 12 Months Old",
+  "updated": "2026-04-13",
+  "body_en": "Babies continue to grow rapidly between 8 and 12 months of age. The typical 8-month-old boy weighs between 17.5 and 22 pounds (8 to 10 kg). Girls tend to weigh half a pound less. By their first birthday, the average child has tripled their birth weight and is 28 to 32 inches (71 to 81 cm) tall. \nYour baby's growth curve\nDo not be alarmed if your child does not follow the typical growth curve in the middle, but follows their own curve. If they were born small, they may stay under the bottom line of the growth curve for the first few years. As long as they are following an upward curve, this is fine.\nHead circumference\nHead growth between 8 and 12 months slows down from the 6 months. Typical head size at 8 months is 17 1⁄2 inches (44.5 cm) in circumference; by one year, it's 18 inches (46 cm).\nEach baby grows at their own rate. But you should check your child's height and weight curves on growth charts to make sure they're following the pattern set in their first 8 months.Standing up\nWhen your child first stands, you may be surprised by their posture. Their belly will protrude, their rear will stick out, and their back will have a forward sway to it. It may look unusual, but this stance is perfectly normal until they develop a confident sense of balance sometime in the second year. \nFirst steps: your baby's feet & legs\nWhen your child takes their first teetering steps, you may notice their feet turning outward. This happens because the ligaments of their hips are still loose and their legs naturally rotate outward. During the first half of their second year, the ligaments will tighten and then their feet should point nearly straight.\nAt this age, your child's feet will seem flat. That's because the arch is hidden by a pad of fat. In 2 to 3 years, this fat will disappear and their arch will emerge.\nRemember\nIf you have any questions about your baby's growth and appearance at this age, don't hesitate to talk with their pediatrician.\nMore information\nUnderstanding Growth Charts: A Parent's Guide to Percentiles & Z-Scores\nMovement Milestones in Babies 8 to 12 Months Old\nCheckup Checklist: 9 Months Old\nCheckup Checklist: First Birthday (12 Months Old)\n Article Body\n Last Updated\n 4/13/2026\n Source\n Caring for Your Baby and Young Child: Birth to Age 5, 8th Edition (Copyright © 2024 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "健康",
+      "en": "Babies continue to grow rapidly between 8 and 12 months of age",
+      "zh": "宝宝在 8 到 12 个月间继续快速生长。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        9
+      ],
+      "domain": "健康",
+      "en": "The typical 8-month-old boy weighs between 17.5 and 22 pounds (8 to 10 kg)",
+      "zh": "典型的 8 个月男婴体重在 8 到 10 公斤（17.5 到 22 磅）之间。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        8,
+        9
+      ],
+      "domain": "健康",
+      "en": "Girls tend to weigh half a pound less",
+      "zh": "女婴通常轻半磅左右。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        12,
+        13
+      ],
+      "domain": "健康",
+      "en": "By their first birthday, the average child has tripled their birth weight and is 28 to 32 inches (71 to 81 cm) tall",
+      "zh": "到周岁时，一般孩子体重是出生时的三倍，身高 71 到 81 厘米（28 到 32 英寸）。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "健康",
+      "en": "Your baby's growth curve Do not be alarmed if your child does not follow the typical growth curve in the middle, but follows their own curve",
+      "zh": "如果孩子不沿中间的典型生长曲线、而是走自己的曲线，不必惊慌。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "健康",
+      "en": "If they were born small, they may stay under the bottom line of the growth curve for the first few years",
+      "zh": "如果出生时偏小，头几年可能一直低于生长曲线底线。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "健康",
+      "en": "As long as they are following an upward curve, this is fine",
+      "zh": "只要沿着一条向上的曲线走，就没问题。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "健康",
+      "en": "Head circumference Head growth between 8 and 12 months slows down from the 6 months",
+      "zh": "8 到 12 个月的头围增长比 6 个月时放缓。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "健康",
+      "en": "Typical head size at 8 months is 17 1⁄2 inches (44.5 cm) in circumference; by one year, it's 18 inches (46 cm)",
+      "zh": "8 个月时典型头围约 44.5 厘米（17.5 英寸）；到 1 岁约 46 厘米（18 英寸）。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "健康",
+      "en": "Each baby grows at their own rate",
+      "zh": "每个宝宝都按自己的速率生长。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "就医",
+      "en": "But you should check your child's height and weight curves on growth charts to make sure they're following the pattern set in their first 8 months.Standing up When your child first stands, you may be surprised by their posture",
+      "zh": "但你要在生长曲线上查看孩子的身高体重，确保沿着头 8 个月形成的模式走。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "运动",
+      "en": "But you should check your child's height and weight curves on growth charts to make sure they're following the pattern set in their first 8 months.Standing up When your child first stands, you may be surprised by their posture",
+      "zh": "孩子第一次站立时，你可能会被他的姿势惊讶到。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "运动",
+      "en": "Their belly will protrude, their rear will stick out, and their back will have a forward sway to it",
+      "zh": "肚子会凸出来，屁股向后翘，背向前弯。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "运动",
+      "en": "It may look unusual, but this stance is perfectly normal until they develop a confident sense of balance sometime in the second year",
+      "zh": "看起来可能不寻常，但在第二年形成可靠平衡感之前，这种姿势完全正常。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        9,
+        15
+      ],
+      "domain": "运动",
+      "en": "First steps: your baby's feet & legs When your child takes their first teetering steps, you may notice their feet turning outward",
+      "zh": "孩子迈出最初摇晃的几步时，你可能注意到脚向外撇。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        9,
+        15
+      ],
+      "domain": "健康",
+      "en": "This happens because the ligaments of their hips are still loose and their legs naturally rotate outward",
+      "zh": "这是因为髋部韧带仍松弛，腿自然向外旋转。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        12,
+        18
+      ],
+      "domain": "健康",
+      "en": "During the first half of their second year, the ligaments will tighten and then their feet should point nearly straight",
+      "zh": "第二年的前半段，韧带会收紧，脚应该会几乎指向正前方。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        9,
+        15
+      ],
+      "domain": "健康",
+      "en": "At this age, your child's feet will seem flat",
+      "zh": "这个年龄孩子的脚看起来会是平的。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        9,
+        15
+      ],
+      "domain": "健康",
+      "en": "That's because the arch is hidden by a pad of fat",
+      "zh": "那是因为足弓被一层脂肪垫盖住了。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "健康",
+      "en": "In 2 to 3 years, this fat will disappear and their arch will emerge",
+      "zh": "2 到 3 年后这层脂肪消失，足弓就会显现。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        8,
+        12
+      ],
+      "domain": "就医",
+      "en": "Remember If you have any questions about your baby's growth and appearance at this age, don't hesitate to talk with their pediatrician",
+      "zh": "如果你对这个年龄孩子的生长或外观有疑问，别犹豫，和儿科医生谈谈。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

@@ -1,0 +1,226 @@
+{
+  "id": "aap-baby-consciousness",
+  "stage": "baby",
+  "module": "newborn",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/States-of-Consciousness-in-Newborns.aspx",
+  "title_en": "Your Baby's Environment, States of Consciousness & Brain Development",
+  "updated": "2026-09-14",
+  "body_en": "It may seem that a baby’s brain activity would be relatively simple compared to an adult’s, right? Actually, a baby’s brain is twice as active as an adult’s. In fact, hundreds of new neural connections form every second as babies learn from the people and experiences around them! \nMore and more, behavioral researchers are discovering how much environment plays a role in shaping a baby’s life and ways parents can support early brain development. Here are some tips:\nHow to build a positive environment for your baby in your home and in your community \n If you’re pregnant, prioritize prenatal care. Since brain development begins in the womb, good prenatal care can help ensure the healthy development of your child’s brain. Start prenatal care early, see a doctor regularly and follow their recommendations. Eat a balanced, healthy diet, take prenatal vitamins and avoid recreational drugs, including alcohol, marijuana and tobacco. \n Try to create a \"village\" around you. Since it’s hard to raise a child on your own, seek support from your family, friends and community. Talk to your pediatrician about parent support groups and activities.\n Interact with your child as much as possible. Talk with your child, read, listen to music, draw pictures and play together. These kinds of activities allow you to spend time focused on your child’s thoughts and interests, making your child feel special and important. You also can teach the language of communication that your child will use to form healthy relationships over a lifetime.\n Feed your baby when they show signs of hunger, and do not overfeed them. \n Give your child plenty of love and attention. A warm and loving environment helps children feel safe, competent and cared for, and it allows them to develop concern for others. Such attention cannot spoil a child. \n Provide consistent routines. Be sure you and other care providers are working with the same routines. Also, be sure your own guidelines are consistent while taking into account your child’s growing competency. Consistency helps children feel confident about what to expect from their environment.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "Actually, a baby’s brain is twice as active as an adult’s",
+      "zh": "实际上，婴儿的大脑活跃程度是成年人的两倍。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "In fact, hundreds of new neural connections form every second as babies learn from the people and experiences around them!",
+      "zh": "宝宝从身边的人和经历中学习时，每秒会形成数百个新的神经连接！",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "More and more, behavioral researchers are discovering how much environment plays a role in shaping a baby’s life and ways parents can support early brain development",
+      "zh": "行为研究者越来越发现，环境对宝宝一生的塑造作用有多大，以及父母可以怎样支持早期大脑发育。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "认知",
+      "en": "Since brain development begins in the womb, good prenatal care can help ensure the healthy development of your child’s brain",
+      "zh": "大脑发育从子宫里就开始了，良好的产前保健有助于孩子大脑的健康发育。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "Start prenatal care early, see a doctor regularly and follow their recommendations",
+      "zh": "尽早开始产检、定期看医生并遵医嘱。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "进食与营养",
+      "en": "Eat a balanced, healthy diet, take prenatal vitamins and avoid recreational drugs, including alcohol, marijuana and tobacco",
+      "zh": "均衡健康饮食、服用孕期维生素，避免娱乐性药物，包括酒精、大麻和烟草。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Try to create a \"village\" around you",
+      "zh": "努力在你身边建立一个“村庄”（支持网络）。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Since it’s hard to raise a child on your own, seek support from your family, friends and community",
+      "zh": "一个人带孩子很难，要向家人、朋友和社区寻求支持。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Talk to your pediatrician about parent support groups and activities",
+      "zh": "可以向儿科医生咨询家长支持小组和活动。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Interact with your child as much as possible",
+      "zh": "尽可能多和孩子互动。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "语言",
+      "en": "Talk with your child, read, listen to music, draw pictures and play together",
+      "zh": "和孩子说话、读书、听音乐、画画、一起玩。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "These kinds of activities allow you to spend time focused on your child’s thoughts and interests, making your child feel special and important",
+      "zh": "这些活动让你专注于孩子的想法和兴趣，让他觉得自己特别、重要。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "语言",
+      "en": "You also can teach the language of communication that your child will use to form healthy relationships over a lifetime",
+      "zh": "你还可以教他交流的语言，供他一生建立健康的人际关系。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Feed your baby when they show signs of hunger, and do not overfeed them",
+      "zh": "宝宝表现出饥饿信号时喂他，不要过度喂养。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Give your child plenty of love and attention",
+      "zh": "给孩子充足的爱和关注。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "A warm and loving environment helps children feel safe, competent and cared for, and it allows them to develop concern for others",
+      "zh": "温暖有爱的环境让孩子感到安全、能干、被照顾，也让他能发展出对他人的关心。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Such attention cannot spoil a child",
+      "zh": "这样的关注不会宠坏孩子。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Provide consistent routines",
+      "zh": "提供一致的日常规律。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Be sure you and other care providers are working with the same routines",
+      "zh": "确保你和其他照护者执行的是同一套规律。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Also, be sure your own guidelines are consistent while taking into account your child’s growing competency",
+      "zh": "同时也要确保你的规则前后一致，并考虑到孩子不断增长的能力。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Consistency helps children feel confident about what to expect from their environment.",
+      "zh": "一致性让孩子对接下来的事更有信心。",
+      "kind": "发展描述"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

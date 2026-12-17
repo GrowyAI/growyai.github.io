@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>版权与署名 · 育儿要点速查</title>
+<style>
+:root{--primary:#1B5E20;--bg:#F5F7FA;--text:#2C3E50;--muted:#6b7280;--line:#e5e7eb;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;padding:20px}
+.card{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 24px}
+a{color:var(--primary)}
+.back{display:inline-block;margin-bottom:16px;font-size:14px;text-decoration:none}
+h1{font-size:1.5rem;margin:0 0 8px;color:var(--primary)}
+.sub{color:var(--muted);font-size:14px;margin-bottom:24px}
+h2{font-size:1.05rem;margin:24px 0 8px;color:var(--primary)}
+p,li{font-size:14px}
+blockquote{margin:12px 0;padding:12px 14px;background:#f7f9f7;border-left:4px solid var(--primary);border-radius:0 8px 8px 0;font-size:14px}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px;font-size:13px}
+.warn{background:#fef3c7;color:#78350f;border-radius:10px;padding:12px 14px;font-size:14px}
+.footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="card">
+  <a class="back" href="index.html">← 返回育儿要点速查</a>
+  <h1>版权与署名</h1>
+  <div class="sub">育儿要点速查 · 年龄 × 领域 · 示例原型</div>
+
+  <div class="warn">
+    这是<strong>非官方</strong>整理页面，未经美国儿科学会（AAP）认可或背书。页面内容不能替代儿科医生的诊疗建议。
+  </div>
+
+  <h2>1. 这个页面做了什么</h2>
+  <p>把多个来源中的单条建议，独立改写为中文短结论（每条不超过 3 句），按「年龄 × 领域」重新组织，并用行内编号链接回原始网页。没有复制原文段落，也没有转载图片、图表。</p>
+
+  <h2>2. 来源与权利分级</h2>
+  <p>每个来源在 <code>data/sources.json</code> 中登记一次，带 <code>rights_tier</code> 字段：</p>
+  <ul>
+    <li><strong>A</strong>：公有领域或 CC 授权，可短引并署名。</li>
+    <li><strong>B</strong>：受版权保护的网页（如 AAP / HealthyChildren.org），只做事实转述 + 外链，不落地原文。</li>
+    <li><strong>C</strong>：图书或条款不明来源，只给书目信息和外链，不摘录正文。</li>
+  </ul>
+  <p>本原型当前来源包括：</p>
+  <ul>
+    <li><a href="https://www.healthychildren.org/English/healthy-living/fitness/Pages/Making-Fitness-a-Way-of-Life.aspx" target="_blank" rel="noopener">HealthyChildren.org · Making Physical Activity a Way of Life</a></li>
+    <li><a href="https://doi.org/10.1542/peds.2012-0876" target="_blank" rel="noopener">Pediatrics · Sensory Integration Therapies for Children With Developmental and Behavioral Disorders (2012)</a></li>
+    <li><a href="https://www.aap.org/en/patient-care/atopic-dermatitis/treatment-of-atopic-dermatitis/promoting-healthy-sleep-for-atopic-dermatitis/" target="_blank" rel="noopener">AAP · Promoting Healthy Sleep for Atopic Dermatitis（睡眠时长表）</a></li>
+    <li><a href="https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx" target="_blank" rel="noopener">HealthyChildren.org · AAP Schedule of Well-Child Care Visits</a></li>
+    <li><a href="https://www.penguinrandomhouse.ca/books/295627/the-out-of-sync-child-third-edition-by-carol-stock-kranowitz" target="_blank" rel="noopener">The Out-of-Sync Child, Third Edition（书目页，非正文）</a></li>
+  </ul>
+  <p>完整清单以页面内「查看来源与核对状态」为准。</p>
+
+  <h2>3. 重要说明</h2>
+  <p>AAP 的 <a href="https://publications.aap.org/pages/licensing-permissions" target="_blank" rel="noopener">Licensing and Permissions</a> 页面写明：复用 aap.org / HealthyChildren.org 内容需联系其授权部门；期刊内容走 Copyright Clearance Center，且不授予正文片段的重用许可。因此本站<strong>只链接、不复制</strong>。AAP 另在 <a href="https://healthychildren.org/english/our-mission/pages/spread-the-word.aspx" target="_blank" rel="noopener">Spread the Word</a> 页面鼓励链接到其文章。</p>
+  <p>标为「待核对」的条目只核对了标题与摘要，正式发布前应逐条核对原文。中国《著作权法》第二十四条允许为介绍、评论或说明问题适当引用，但须指明作者与作品名，且不得影响作品正常使用、不得不合理损害权利人合法权益；本站按更保守的方式处理：不摘录原文表达。</p>
+
+  <h2>4. 许可</h2>
+  <p>本模块的 HTML / CSS / JavaScript 沿用 Growy 仓库根目录的 <a href="../../LICENSE" target="_blank" rel="noopener">CC BY-NC 4.0</a>。新增的中文结论卡与来源登记表为示例数据，<strong>不构成对原作品的翻译或改编发布</strong>；如后续正式发布，应逐条确认权利状态并单独标注许可。</p>
+
+  <div class="footer">
+    © 2025 GrowyAI · American Academy of Pediatrics、HealthyChildren.org 等为各权利方商标。本站未经相关权利方认可或背书。
+  </div>
+</div>
+</body>
+</html>

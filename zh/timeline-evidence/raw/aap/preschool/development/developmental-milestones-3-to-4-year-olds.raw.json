@@ -1,0 +1,136 @@
+{
+  "id": "aap-preschool-developmental-milestones-3-to-4-year-olds",
+  "stage": "preschool",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Developmental-Milestones-3-to-4-Year-Olds.aspx",
+  "title_en": "Developmental Milestones: 3 to 4 Year Olds",
+  "updated": "2023-04-04",
+  "body_en": "​​No longer a toddler, your 3-year-old can do more things on their own. They're also starting to interact more with other children. Thi​s is a perfect age to introduce them to school or an organized play group. This can let them ​stretch their skills while learning to socialize. \nHere are some milestones you can look for at this age.\nMovement milestones\nHops and stands on one foot up to 5 seconds\nGoes upstairs and downstairs without support\nKicks ball forward\nThrows ball overhand\nCatches bounced ball most of the time\nMoves forward and backward with agility\nPedals tricycle\nClimbs on and off couch or chair\nMilestones in hand and finger skills\nCopies square shapes\nDraws a person with head and one other body part\nUses child-safe scissors\nDraws circles and squares\nBegins to copy some capital letters\nLanguage milestones\nUnderstands the concepts of \"same\" and \"different\"\nUnderstands simple prepositions such as \"on\" and \"under\"\nUses 3-word sentences\nUses words that are 75% understandable by strangers\nTells stories\nCognitive milestones\nCorrectly names some colors\nUnderstands the concept of counting and may know a few numbers\nApproaches problems from a single point of view\nBegins to have a clearer sense of time\nFollows three-part commands\nRecalls parts of a story\nEngages in imaginative play\nSocial milestones\nInterested in new experiences\nCooperates with other children and shares\nPlays \"Mom\" or \"Dad\"\nIncreasingly inventive in fantasy play\nDresses and undresses self (coat, jacket, shirt)\nNegotiates solutions to conflicts\nEats independently\nEnters bathroom and urinates by self\nEmotional Milestones\nImagines that many unfamiliar images may be \"monsters\"\nViews self as a whole person involving body, mind and feelings\nOften cannot distinguish between fantasy and reality\nDevelopmental health watch\nBecause each child develops in their own manner, it's impossible to tell exactly when or how they'll perfect a given skill. \nThe developmental milestones listed here will give you a general idea of the changes you can expect as your child gets older. However, don't be alarmed if their development takes a slightly different course.Talk with your pediatrician, however, if your child displays any of the following signs of possible developmental delay for this age range.\nCannot throw a ball overhand\nCannot jump in place\nCannot ride a tricycle\nCannot grasp a crayon between thumb and fingers\nHas difficulty scribbling\nCannot stack four blocks\nStill clings or cries whenever their parents leave them\nShows no interest in interactive games\nIgnores other children\nDoesn't respond to people outside the family\nDoesn't engage in fantasy play\nResists dressing, sleeping, using the toilet\nLashes out without any self-control when angry or upset\nCannot copy a circle\nDoesn't use sentences of more than three words\nDoesn't use \"me\" and \"you\" appropriately \nMore information\n Milestones Matter: Your Child's Growth & Development By Age 5\n Using a Team Approach to Support & Monitor Your Child's Development\n Your Checkup Checklist: 3 Years Old\n Your Checkup Checklist: 4 Years Old\n Important Milestones: Your Child By 3 Years (CDC)\n Article Body\n Last Updated\n 4/4/2023\n Source\n Caring for Your Baby and Young Child: Birth to Age 5 7th Edition (Copyright © 2019 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 6,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "Movement milestones Hops and stands on one foot up to 5 seconds Goes upstairs and downstairs without support Kicks ball forward Throws ball overhand Catches bounced ball most of the time Moves forward and backward with agility Pedals tricycle Climbs on and off couch or chair",
+      "zh": "运动里程碑：单脚站最多5秒、不扶上下楼、向前踢球、头上投球、多数时候接住弹起的球、灵活前后移动、骑三轮车、自己上下沙发椅子",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "运动",
+      "en": "Milestones in hand and finger skills Copies square shapes Draws a person with head and one other body part Uses child-safe scissors Draws circles and squares Begins to copy some capital letters",
+      "zh": "精细动作里程碑：照着画方形、画有头和另一部位的人、用儿童安全剪刀、画圆形方形、开始仿写一些大写字母",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "语言",
+      "en": "Language milestones Understands the concepts of \"same\" and \"different\" Understands simple prepositions such as \"on\" and \"under\" Uses 3-word sentences Uses words that are 75% understandable by strangers Tells stories",
+      "zh": "语言里程碑：理解“相同/不同”、理解“上面/下面”等简单介词、说三词句、陌生人能听懂75%的话、会讲故事",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "认知",
+      "en": "Cognitive milestones Correctly names some colors Understands the concept of counting and may know a few numbers Approaches problems from a single point of view Begins to have a clearer sense of time Follows three-part commands Recalls parts of a story Engages in imaginative play",
+      "zh": "认知里程碑：正确说出一些颜色、理解数的概念可能认得几个数字、看问题只用单一角度、时间感更清楚、执行三步指令、复述故事片段、玩想象游戏",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "社交情绪",
+      "en": "Social milestones Interested in new experiences Cooperates with other children and shares Plays \"Mom\" or \"Dad\" Increasingly inventive in fantasy play Dresses and undresses self (coat, jacket, shirt) Negotiates solutions to conflicts Eats independently Enters bathroom and urinates by self",
+      "zh": "社交里程碑：对新体验感兴趣、与其他孩子合作分享、玩“爸爸妈妈”角色游戏、幻想游戏更有创意、自己穿衣脱衣、协商解决办法、独立吃饭、自己进卫生间小便",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "社交情绪",
+      "en": "Emotional Milestones Imagines that many unfamiliar images may be \"monsters\" Views self as a whole person involving body, mind and feelings Often cannot distinguish between fantasy and reality",
+      "zh": "情绪里程碑：可能把陌生影像想象成“怪物”、把自己看作身体心智情感的整体、常分不清幻想与现实",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        2528
+      ],
+      "domain": "综合",
+      "en": "Developmental health watch Because each child develops in their own manner, it's impossible to tell exactly when or how they'll perfect a given skill. The developmental milestones listed here will give you a general idea of the changes you can expect as your child gets older",
+      "zh": "因为每个孩子发育方式不同，无法确切说出某项技能何时、怎样掌握；下面里程碑只是大致参考",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "综合",
+      "en": "Thi​s is a perfect age to introduce them to school or an organized play group",
+      "zh": "3岁正是引入学校或集体游戏的好时机，可让孩子在社交中伸展技能",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        1456,
+        2875
+      ],
+      "domain": "就医",
+      "en": "The developmental milestones listed here will give you a general idea of the changes you can expect as your child gets older. However, don't be alarmed if their development takes a slightly different course.Talk with your pediatrician, however, if your child displays any of the following signs of possible developmental delay for this age range",
+      "zh": "里程碑只是大致参考，发育稍不同不必惊慌；但出现下列信号要与儿科医生沟通",
+      "kind": "警示信号",
+      "value": "核心"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "就医",
+      "en": "Cannot throw a ball overhand Cannot jump in place Cannot ride a tricycle Cannot grasp a crayon between thumb and fingers Has difficulty scribbling Cannot stack four blocks Still clings or cries whenever their parents leave them Shows no interest in interactive games Ignores other children Doesn't respond to people outside the family Doesn't engage in fantasy play Resists dressing, sleeping, using the toilet Lashes out without any self-control when angry or upset Cannot copy a circle Doesn't use sentences of more than three words Doesn't use \"me\" and \"you\" appropriately",
+      "zh": "发育迟缓信号：不会头上投球、不会原地跳、不会骑三轮车、不会用拇指食指握蜡笔、不会乱涂、不会搭4块积木；父母离开仍哭闹黏人、对互动游戏无兴趣、无视其他孩子、对家人以外的人无反应、不玩假想游戏、抗拒穿衣睡觉如厕、生气时完全失控、不会照着画圆、不说超过三词的句子、不会正确使用“我/你”",
+      "kind": "警示信号",
+      "value": "核心"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

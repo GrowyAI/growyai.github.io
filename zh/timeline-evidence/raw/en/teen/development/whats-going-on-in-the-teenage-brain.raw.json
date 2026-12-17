@@ -1,0 +1,110 @@
+{
+  "slug": "whats-going-on-in-the-teenage-brain",
+  "url": "https://www.healthychildren.org/English/ages-stages/teen/Pages/Whats-Going-On-in-the-Teenage-Brain.aspx",
+  "module": "development",
+  "body_en": "By: Andrew Garner, MD, PhD, FAAP\nA growing child's body goes through physical changes that are obvious to all parents. Less obvious are the vital changes taking place in a child's brain, particularly as they enter their teenage years. The brain, after all, is a part of the body and, more importantly, it is the organ that controls—or tries to control—the body's activities.\nTeens often confront many challenges, pressures, temptations and sources of stress before their brains are fully developed. It's not just that teenagers haven't had the time and experience to acquire a wide sense of the world; quite simply, their brains just haven't physically matured yet.\nBrain development in tweens & teens\nDealing with pressure and stress is no small challenge for a fully mature brain. So, it can be much trickier for a brain that's in transition from childhood to adulthood, and from concrete to abstract thinking. It's important for parents to understand the changes a child's brain is going through as they monitor—and often worry about—their children's social, academic and emotional challenges.\nHow brain growth affects adolescent behavior\nDifferent children's brains develop at different speeds, just like their bodies do. Not only that, brain scans show that different parts of the brain mature at different rates. In fact, some parts of the brain, like the prefrontal cortex, do not appear fully mature until 24 years old! Other parts of the brain, like the walnut-shaped amygdala that sits deep in the brain, appear to be fully mature much earlier. \nMany neuroscientists think that this mismatch in brain maturity may explain much of adolescent behavior. For example, the prefontal cortex plays an important role in regulating mood, attention, impulse control and the ability to think abstractly. This includes both the ability to plan ahead and to see the potential consequences of one's behavior before taking action.\nThe amygdala, on the other hand, is activated by potential threats and strong emotions like fear and anger, leading to \"fight or flight\" behaviors, aggression and reflex-like responses. Neuroscientists have long thought that the mature prefrontal cortex regulates the amygdala, putting a break on emotional, aggressive, or instinctual outbursts. But the reverse seems to be true as well: when the amygdala is activated during emotional experiences, it shuts down the prefrontal cortex. \nRisky decisions: when the prefrontal cortex can't keep up\nThe fact that the amygdala matures, or \"finds its voice\" sooner than the prefrontal cortex may be one reason that adolescents tend to be more moody and impulsive. While the prefrontal cortex does function during adolescence, it may be more of a whisper—particularly when the amygdala is screaming—until it matures later in life.\nThat difference in brain maturation can have tragic consequences. If you ask teenagers whether it is a good idea to get into a car with friends who are drunk, most will ay, \"no way.\" That's the prefrontal cortex talking. \nIn calmer moments, the prefrontal cortex is able to think abstractly and see the potentially dire consequences of drunk driving or other risky decisions. But in the heat of the moment when their peers are anxiously waiting for them to get into the car, the relatively more developed amygdala screams \"just do it\" before the PFC knows what happened. The same process might pay a role in teen violence, substance use, and even \n suicide.\nManaging extreme emotions & behavior in teens\nExtreme behavior and emotions clearly call for professional support, especially as teens face an ongoing \n mental health crisis. But it's also true that all adolescents have at least occasional outbursts or episodes of misjudgment. Teenagers are human, after all—and so are their brains.\nHere are three important ways you can help your teen get through the transition to adulthood:\n1. Helping teens slow down & think things through\nKnowing that a teen's behavior may reflect a normal part of brain development, parents can help. We can get them to slow down and help them think through what they are doing. \nBut to do that, we need to \n regulate, \n relate, and then \n reason. First, we need to regulate our own emotions. If we are scared, upset or angry, we will likely trigger their amygdala and end up with a teen who is also scared, upset or angry. Once we are calm, we can try to relate to what the teen is experiencing. Feeling heard or being understood may help the teen to calm, to turn off their amygdala, and to engage their prefrontal cortex. Only then can we actually work with them to begin reasoning out what the potential options and consequences might be. \n2. Focus on the future\nHaving a plan for after high school can help. That plan will likely change, so it is not that we expect teens to have their entire life mapped out. But a future orientation helps teens to tolerate the bumps along the way and to remain hopeful about better days ahead. Having that future focus is a good predictor for transitioning through adolescence well, as it may be a good marker for prefrontal cortex functioning and the ability to handle abstract thought.\n3. Watch for signs your teen needs more support\nBe alert to the warning signs of emotional problems—whether or not those problems are directly related to brain development. As long as teens are still social, sleeping, eating and exercising well, and have future goals that they're working toward, then I'm reassured that they are maturing appropriately. \nIf, on the other hand, they are withdrawn or acting out, not eating, exercising or sleeping regularly, or are letting their grades or dreams pass them by, then I would encourage parents to talk with their child's doctor to see if some additional supports might be helpful.\nMore information\nStages of Adolescence\nDangerous Social Media Challenges: Understanding Their Appeal to Teens\nWhen Teens Have Trouble Sleeping\nTeen Suicide Risk\nCognitive Development in Adolescents (U.S. Department of Health & Human Services)\nAbout Dr. Garner\nAndrew Garner, MD, PhD, FAAP is a Clinical Professor of Pediatrics at Case Western Reserve University, and a primary care pediatrician with University Hospitals Medical Practices in Cleveland. A member of the American Academy of Pediatrics (AAP) Section on Developmental and Behavioral Pediatrics, Dr. Garner is co-author of the AAP policy statement \"Preventing Childhood Toxic Stress: Partnering with Families and Communities to Promote Relational Health.\" In addition, Dr. Garner is co-author of an AAP-published book, Thinking Developmentally: Nurturing Wellness in Childhood to Promote Lifelong Health.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后抄写完整语义单元（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "age_label": "tweens & teens",
+      "age_years": [],
+      "domain": "认知",
+      "en": "Teens often confront many challenges, pressures, temptations and sources of stress before their brains are fully developed. It's not just that teenagers haven't had the time and experience to acquire a wide sense of the world; quite simply, their brains just haven't physically matured yet.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_label": "adolescents",
+      "age_years": [],
+      "domain": "认知",
+      "en": "Different children's brains develop at different speeds, just like their bodies do. Not only that, brain scans show that different parts of the brain mature at different rates. In fact, some parts of the brain, like the prefrontal cortex, do not appear fully mature until 24 years old! Other parts of the brain, like the walnut-shaped amygdala that sits deep in the brain, appear to be fully mature much earlier. Many neuroscientists think that this mismatch in brain maturity may explain much of adolescent behavior.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_label": "adolescents",
+      "age_years": [],
+      "domain": "认知",
+      "en": "For example, the prefontal cortex plays an important role in regulating mood, attention, impulse control and the ability to think abstractly. This includes both the ability to plan ahead and to see the potential consequences of one's behavior before taking action. The amygdala, on the other hand, is activated by potential threats and strong emotions like fear and anger, leading to \"fight or flight\" behaviors, aggression and reflex-like responses.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_label": "adolescents",
+      "age_years": [],
+      "domain": "认知",
+      "en": "Neuroscientists have long thought that the mature prefrontal cortex regulates the amygdala, putting a break on emotional, aggressive, or instinctual outbursts. But the reverse seems to be true as well: when the amygdala is activated during emotional experiences, it shuts down the prefrontal cortex.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_label": "adolescents",
+      "age_years": [],
+      "domain": "认知",
+      "en": "The fact that the amygdala matures, or \"finds its voice\" sooner than the prefrontal cortex may be one reason that adolescents tend to be more moody and impulsive. While the prefrontal cortex does function during adolescence, it may be more of a whisper—particularly when the amygdala is screaming—until it matures later in life.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_label": "teenagers",
+      "age_years": [],
+      "domain": "认知",
+      "en": "If you ask teenagers whether it is a good idea to get into a car with friends who are drunk, most will ay, \"no way.\" That's the prefrontal cortex talking. In calmer moments, the prefrontal cortex is able to think abstractly and see the potentially dire consequences of drunk driving or other risky decisions. But in the heat of the moment when their peers are anxiously waiting for them to get into the car, the relatively more developed amygdala screams \"just do it\" before the PFC knows what happened.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "心理",
+      "en": "Extreme behavior and emotions clearly call for professional support, especially as teens face an ongoing mental health crisis. But it's also true that all adolescents have at least occasional outbursts or episodes of misjudgment.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "心理",
+      "en": "Knowing that a teen's behavior may reflect a normal part of brain development, parents can help. We can get them to slow down and help them think through what they are doing. But to do that, we need to regulate, relate, and then reason. First, we need to regulate our own emotions. If we are scared, upset or angry, we will likely trigger their amygdala and end up with a teen who is also scared, upset or angry. Once we are calm, we can try to relate to what the teen is experiencing. Feeling heard or being understood may help the teen to calm, to turn off their amygdala, and to engage their prefrontal cortex. Only then can we actually work with them to begin reasoning out what the potential options and consequences might be.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 9,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "心理",
+      "en": "Having a plan for after high school can help. That plan will likely change, so it is not that we expect teens to have their entire life mapped out. But a future orientation helps teens to tolerate the bumps along the way and to remain hopeful about better days ahead. Having that future focus is a good predictor for transitioning through adolescence well, as it may be a good marker for prefrontal cortex functioning and the ability to handle abstract thought.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 10,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "心理",
+      "en": "Be alert to the warning signs of emotional problems—whether or not those problems are directly related to brain development. As long as teens are still social, sleeping, eating and exercising well, and have future goals that they're working toward, then I'm reassured that they are maturing appropriately. If, on the other hand, they are withdrawn or acting out, not eating, exercising or sleeping regularly, or are letting their grades or dreams pass them by, then I would encourage parents to talk with their child's doctor to see if some additional supports might be helpful.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    }
+  ]
+}

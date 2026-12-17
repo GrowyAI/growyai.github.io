@@ -1,0 +1,40 @@
+{
+  "slug": "sports-and-teens-visual-abilities",
+  "url": "https://www.healthychildren.org/English/ages-stages/teen/fitness/Pages/Sports-and-Teens-Visual-Abilities.aspx",
+  "module": "fitness",
+  "body_en": "Maturation of the eyeball-to-brain pathways improves rapidly to enable more complex patterns of action. Now the brain can see an object, judge where and how fast it is going, and tell the body what to do to get there at the same time. \n Isn’t it amazing how the body works? That ability did not occur because Johnny ate more Wheaties, had a personal trainer, or practiced 4 hours a day starting at age 2. Changes like that happen on a genetic time clock ticking away in the DNA coupled with good exposure to the sport. \n Improvement in visual precision has an obvious effect for every sport. Being able to see the swimmer in the next lane while judging the distance to the wall can make all the difference in executing the best possible finish. Seeing where to place the tennis ball, volleyball, or basketball can lead to an ace serve or a made free throw. \n Visual maturity will help wrestlers and martial artists carry out more difficult moves as their peripheral vision becomes more effective. The implications of visual maturity are obvious for all of the ball sports, as well as sports like diving, gymnastics, and skating that rely on visual markers to perform certain maneuvers.\n Article Body\n Author\n Paul R. Stricker, MD, FAAP\n Last Updated\n 11/2/2009\n Source\n Sports Success Rx! Your Child's Prescription for the Best Experience (Copyright © 2006 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后抄写完整语义单元（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "运动",
+      "en": "Maturation of the eyeball-to-brain pathways improves rapidly to enable more complex patterns of action. Now the brain can see an object, judge where and how fast it is going, and tell the body what to do to get there at the same time.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "运动",
+      "en": "That ability did not occur because Johnny ate more Wheaties, had a personal trainer, or practiced 4 hours a day starting at age 2. Changes like that happen on a genetic time clock ticking away in the DNA coupled with good exposure to the sport.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "运动",
+      "en": "Improvement in visual precision has an obvious effect for every sport. Being able to see the swimmer in the next lane while judging the distance to the wall can make all the difference in executing the best possible finish. Seeing where to place the tennis ball, volleyball, or basketball can lead to an ace serve or a made free throw.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    }
+  ]
+}

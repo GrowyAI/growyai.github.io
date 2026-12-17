@@ -1,0 +1,124 @@
+{
+  "id": "aap-toddler-sample-one-day-menu-for-a-two-year-old",
+  "stage": "toddler",
+  "module": "nutrition",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Sample-One-Day-Menu-for-a-Two-Year-Old.aspx",
+  "title_en": "Sample Menu for a 2-Year-Old Child",
+  "updated": "2024-10-03",
+  "body_en": "By: Anthony Porto, MD, MPH, FAAP & Sarah Abu-Alreesh, MD, FAAP\nNow that your little one has become a more independent toddler, they can eat the same food as the rest of the family. This helps make meals a shared and enjoyable family experience.\nHere are tips and a sample menu to provide your 2-year-old the nutrition they need.\nHow much does a 2-year-old need to eat?\nBy \n age two, your child should be eating three healthy meals a day, plus one or two \n snacks. An average 2-year-old needs about 1,000 to 1,400 calories a day, based on their level of activity.\nIt is important to not make mealtimes a \n battle, though. Try not to fixate on the amount of food that your child eats at one meal; instead, focus on their overall \n growth and how much they eat over the course of a week.\nA typical daily menu for a 2-year-old includes:\n2 - 2½ cups of dairy \n2 - 3 servings of grains \n1 cup of fruits \n1 cup of vegetables \n1½ - 2 ounces of protein\n 3 teaspoons of fats and oils \nYou can try different recipes to include these food groups and suggested portions. Whenever possible, offer your child finger foods instead of soft ones that require a fork or spoon to eat. \n (See \"Feeding & Nutrition Tips for Your 2-Year-Old.\")\nWhat should a 2-year-old drink?\nPlain milk and water are your best \n beverage choices. Now that your child is 2 years old, they can transition from whole milk to low fat milk or skim milk (no fat milk). If your child has a milk allergy, or you decide to use a milk alternative, be sure to read the label. It is important to choose one that has similar levels of calories and protein and added vitamins. \n (See \"Cow's Milk Alternatives.\") \nSample menu for a 2-year-old\n Note: This menu is planned for a 2-year-old child who weighs about 27 pounds (12.5 kg). *To convert these amounts to milliliters (mL), see below.\nBreakfast\n½ cup nonfat or low-fat milk\n½ cup iron- fortified, whole-grain, low-sugar cereal or 1 slice whole-grain toast\n ⅓ cup fruit (for example, banana, cut-up cantaloupe or strawberries)\n1 egg\nMorning snack\n4 crackers with cheese or hummus or ½ cup cut-up fruit or berries\n½ cup water\nLunch\n½ cup milk\n½ sandwich: 1 slice whole-grain bread, 1 ounce meat or fish, slice of cheese, veggie (avocado, lettuce or tomato)\n2 - 3 carrot sticks (cut up or cooked until soft) or 2 tablespoons other yellow or green vegetable\n½ cup fruit (such as berries)\nAfternoon snack\n½ cup milk or ½ cup of yogurt mixed with 1 tablespoon of nut butter \n½ apple (thinly sliced), 3 prunes, \n ⅓ cup grapes (cut up) or ½ orange\nDinner\n½ cup milk or yogurt \n2 ounces fish, meat or cooked beans \n ⅓ cup whole-grain pasta, rice or potato\n⅓ cup vegetables \n*Quick conversions\n1 tablespoon = 3 teaspoons (15 mL)\n1 tablespoon = ½ ounce (15 mL) \n1 ounce = 30 mL\n1 cup = 8 ounces (240 mL)\nMore information\n Choking Prevention for Babies & Young Children\n Building Balanced Snacks to Feed Toddlers\n Ask the Pediatrician: How do I help my picky eater try more healthy foods?\n Recommended Drinks for Children Age 5 & Younger\n AAP: Most Toddlers Do Not Need Toddler Formula\nAbout Dr. Porto\n Anthony Porto, MD, MPH, FAAP is a board-certified pediatrician and board-certified pediatric gastroenterologist. He is an Associate Professor of Pediatrics and Associate Clinical Chief of Pediatric Gastroenterology at Yale University and Director, Pediatric Gastroenterology at Greenwich Hospital in Greenwich, CT. He is also the medical director of the Yale Pediatric Celiac Program. Within the American Academy of Pediatrics (AAP), Dr. Porto sits on the PREP Gastroenterology Advisory Board and is a member of the Section on Gastroenterology, Hepatology and Nutrition. He is also a member of the North American Society of Pediatric Gastroenterology, Hepatology and Nutrition's Public Education Committee, a pediatric expert on nutrition for The Bump's \n Real Answers, and is the co-author of \n The Pediatrician's Guide to Feeding Babies and Toddlers. You can follow him on Instagram \n @Pediatriciansguide.\nAbout Dr. Abu-Alreesh\n Sarah Abu-Alreesh, MD, FAAP, is a \n Pediatric Gastroenterology, Hepatology and Nutrition Fellow at Yale University School of Medicine. Within the AAP, Dr. Abu-Alreesh is a member of the Section on Gastroenterology, Hepatology and Nutrition and the Section on Obesity.\n Article Body\n Last Updated\n 10/3/2024\n Source\n American Academy of Pediatrics Section on Gastroenterology, Hepatology and Nutrition (Copyright © 2024)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "By: Anthony Porto, MD, MPH, FAAP & Sarah Abu-Alreesh, MD, FAAP Now that your little one has become a more independent toddler, they can eat the same food as the rest of the family",
+      "zh": "孩子成为更独立的幼儿后，可以和家人吃一样的食物",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "By age two, your child should be eating three healthy meals a day, plus one or two snacks",
+      "zh": "2 岁时应每天三顿健康正餐，加一到两次点心",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "An average 2-year-old needs about 1,000 to 1,400 calories a day, based on their level of activity",
+      "zh": "2 岁孩子平均每天约需 1000 到 1400 卡路里，取决于活动量",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "It is important to not make mealtimes a battle, though",
+      "zh": "别让吃饭变成拉锯战",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Try not to fixate on the amount of food that your child eats at one meal; instead, focus on their overall growth and how much they eat over the course of a week",
+      "zh": "别盯着孩子一顿吃了多少，而要看他整体的生长和一周内吃的总量",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "A typical daily menu for a 2-year-old includes: 2 - 2½ cups of dairy 2 - 3 servings of grains 1 cup of fruits 1 cup of vegetables 1½ - 2 ounces of protein 3 teaspoons of fats and oils You can try different recipes to include these food groups and suggested portions",
+      "zh": "2 岁孩子典型每日菜单：2-2.5 杯奶制品、2-3 份谷物、1 杯水果、1 杯蔬菜、1.5-2 盎司蛋白质、3 茶匙油脂",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Plain milk and water are your best beverage choices",
+      "zh": "白奶和水是最好的饮料选择",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Now that your child is 2 years old, they can transition from whole milk to low fat milk or skim milk (no fat milk)",
+      "zh": "2 岁后可以从全脂奶转为低脂奶或脱脂奶",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "If your child has a milk allergy, or you decide to use a milk alternative, be sure to read the label",
+      "zh": "如果孩子奶过敏或改用奶替代品，务必看标签，选择热量、蛋白质和添加维生素水平相近的",
+      "kind": "行动建议",
+      "value": "核心"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

@@ -1,0 +1,296 @@
+{
+  "id": "aap-baby-language-4-7m",
+  "stage": "baby",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Language-Development-4-to-7-Months.aspx",
+  "title_en": "Baby Language Development at 4 to 7 Months",
+  "updated": "2026-12-10",
+  "body_en": "​​​​​​​Your baby learns language in stages. From birth, they receive information about language by hearing people make sounds and watching how them communicate. \nAt first they are most interested in the pitch and level of your voice. By 4 months old, your baby will begin noticing not only the way you talk but the individual sounds you make. They’ll listen to the vowels and consonants and begin to notice the way these combine into syllables, words and sentences. \nHow babies respond to your tone of voice\nThey’ll also be more sensitive to your tone of voice and the emphasis you put on words or phrases. As you move through each day together, they’ll learn from your voice when you’re going to feed them, change their diaper, go for a walk or place them in their crib. \nThe way you talk teaches your baby about your mood and personality, and the way they respond shows you a lot about them. If you speak in an upbeat or comforting way, they may smile or coo. Yell or talk angrily, and they’ll probably startle or cry.​ \nWhen babies start babbling​\nBesides hearing sounds, your baby also has been producing them from the very beginning, first as cries and then as coos. At about 4 months, they’ll start to babble, using many of the rhythms and characteristics of their  native language. Although it may sound like gibberish, if you listen closely, you’ll hear them raise and drop their voice as if they were making a statement or asking a question. \nEncourage them by talking to them throughout the day. When they say a recognizable syllable, repeat it back and then say some simple words that contain that sound. For example, if their sound of the day is “bah,” introduce them to “bottle,” “box” and “Baa, Baa, Black Sheep.”\nReading to your baby from birth​ is a wonderful and enjoyable way to help develop their language skills, even if they don’t yet seem to understand the words.​\nHelping your baby imitate sounds and words\nYour participation in your child’s language development will become even more important after 6 or 7 months, when they begin actively imitating the sounds of speech. Up until then, they might repeat one sound for a whole day or even several days at a stretch before trying another. Now they’ll become much more responsive to the sounds they hear you make, and they’ll try to follow. \nIntroduce them to simple syllables and words such as “baby,” “cat,” “dog,” “go,” “hot,” “cold” and “walk,” as well as “mama” and “dada.” Although it may be as much as a year or more before you can i​nterpret any of their babbling, your baby can understand many of words well before their first birthday.​\nInfant language & communication milestones\nAt 4 months\nMakes sounds like “oooo,” “aahh” (cooing)\nMakes sounds back when you talk to them\nTurns head toward the sound of your voice\nAt 6 months\n​Takes turns making sounds with you\nBlows “raspberries” (sticks tongue out and blows)\nMakes squealing noises​",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        0,
+        4
+      ],
+      "domain": "语言",
+      "en": "Your baby learns language in stages.",
+      "zh": "宝宝学语言是分阶段的。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        4
+      ],
+      "domain": "语言",
+      "en": "From birth, they receive information about language by hearing people make sounds and watching how them communicate.",
+      "zh": "从出生起，他就通过听人发出声音、看人怎么交流，接收语言信息。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        4
+      ],
+      "domain": "语言",
+      "en": "At first they are most interested in the pitch and level of your voice.",
+      "zh": "一开始，他最感兴趣的是你声音的高低和语调。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "By 4 months old, your baby will begin noticing not only the way you talk but the individual sounds you make.",
+      "zh": "到 4 个月，宝宝不只注意你说话的方式，还会注意你发出的单个音。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "They'll listen to the vowels and consonants and begin to notice the way these combine into syllables, words and sentences.",
+      "zh": "他会听元音和辅音，并开始注意它们怎么组合成音节、词和句子。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "They'll also be more sensitive to your tone of voice and the emphasis you put on words or phrases.",
+      "zh": "他也会更敏感于你的语气，以及你在哪些词或短语上加重读音。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "As you move through each day together, they'll learn from your voice when you're going to feed them, change their diaper, go for a walk or place them in their crib.",
+      "zh": "在一天天的相处里，他会从你的声音中听出你什么时候要喂奶、换尿布、出门散步，或把他放进婴儿床。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "社交情绪",
+      "en": "The way you talk teaches your baby about your mood and personality, and the way they respond shows you a lot about them.",
+      "zh": "你说话的方式让宝宝认识你的情绪和性格；他的反应也会告诉你很多关于他的事。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "社交情绪",
+      "en": "If you speak in an upbeat or comforting way, they may smile or coo.",
+      "zh": "如果你用轻快或安慰的语气说话，他可能会笑或咕咕作声。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "社交情绪",
+      "en": "Yell or talk angrily, and they'll probably startle or cry.",
+      "zh": "如果你大喊或生气地说话，他可能会吓一跳或哭起来。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        4
+      ],
+      "domain": "语言",
+      "en": "Besides hearing sounds, your baby also has been producing them from the very beginning, first as cries and then as coos.",
+      "zh": "除了听声音，宝宝从一开始就在发出声音：先是哭声，然后是咕咕声。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "At about 4 months, they'll start to babble, using many of the rhythms and characteristics of their native language.",
+      "zh": "大约 4 个月时，他开始喃语，其中带着母语的许多节奏和特点。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "Although it may sound like gibberish, if you listen closely, you'll hear them raise and drop their voice as if they were making a statement or asking a question.",
+      "zh": "虽然听起来像胡言乱语，但仔细听，你会发现他会抬高或压低声音，像是在陈述或提问。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "Encourage them by talking to them throughout the day.",
+      "zh": "整天都跟他说话，鼓励他。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "When they say a recognizable syllable, repeat it back and then say some simple words that contain that sound.",
+      "zh": "他发出一个能听清的音节时，你跟着重复，然后再说几个含这个音的简单词。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        4,
+        7
+      ],
+      "domain": "语言",
+      "en": "For example, if their sound of the day is \"bah,\" introduce them to \"bottle,\" \"box\" and \"Baa, Baa, Black Sheep.\"",
+      "zh": "比如他那天总发“ba”，你就跟他说“bottle（奶瓶）”“box（盒子）”和《Baa, Baa, Black Sheep》这首儿歌。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        7
+      ],
+      "domain": "语言",
+      "en": "Reading to your baby from birth is a wonderful and enjoyable way to help develop their language skills, even if they don't yet seem to understand the words.",
+      "zh": "从出生起就给宝宝读书，是帮助他发展语言能力的好办法，也很有乐趣——即使他看起来还听不懂那些词。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        6,
+        8
+      ],
+      "domain": "语言",
+      "en": "Your participation in your child's language development will become even more important after 6 or 7 months, when they begin actively imitating the sounds of speech.",
+      "zh": "6、7 个月之后，宝宝开始主动模仿说话的声音，你的参与就更加重要了。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        4,
+        6
+      ],
+      "domain": "语言",
+      "en": "Up until then, they might repeat one sound for a whole day or even several days at a stretch before trying another.",
+      "zh": "在那之前，他可能一整天甚至连续好几天都重复同一个音，然后才换别的。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        6,
+        8
+      ],
+      "domain": "语言",
+      "en": "Now they'll become much more responsive to the sounds they hear you make, and they'll try to follow.",
+      "zh": "现在他对你发出的声音反应会多得多，还会试着跟着学。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        6,
+        8
+      ],
+      "domain": "语言",
+      "en": "Introduce them to simple syllables and words such as \"baby,\" \"cat,\" \"dog,\" \"go,\" \"hot,\" \"cold\" and \"walk,\" as well as \"mama\" and \"dada.\"",
+      "zh": "教他简单的音节和词，比如“宝宝”“猫”“狗”“走”“热”“冷”“走路”，还有“妈妈”“爸爸”。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        6,
+        12
+      ],
+      "domain": "语言",
+      "en": "Although it may be as much as a year or more before you can interpret any of their babbling, your baby can understand many of words well before their first birthday.",
+      "zh": "也许要一年甚至更久，你才听得懂他的喃语；但宝宝在周岁前很久就能听懂很多词了。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        4,
+        5
+      ],
+      "domain": "语言",
+      "en": "Makes sounds like \"oooo,\" \"aahh\" (cooing)",
+      "zh": "会发出“哦——”“啊——”这样的咕咕声。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        4,
+        5
+      ],
+      "domain": "语言",
+      "en": "Makes sounds back when you talk to them",
+      "zh": "你跟他说话时，会用声音回应你。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        4,
+        5
+      ],
+      "domain": "语言",
+      "en": "Turns head toward the sound of your voice",
+      "zh": "听到你的声音会转头过去。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        6,
+        7
+      ],
+      "domain": "语言",
+      "en": "Takes turns making sounds with you",
+      "zh": "会和你轮流发出声音“对话”。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        6,
+        7
+      ],
+      "domain": "语言",
+      "en": "Blows \"raspberries\" (sticks tongue out and blows)",
+      "zh": "会吐着舌头“噗噗”地吹气。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        6,
+        7
+      ],
+      "domain": "语言",
+      "en": "Makes squealing noises",
+      "zh": "会发出尖细的叫声。",
+      "kind": "里程碑"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 逐句人工核对；页脚样板未录入"
+}

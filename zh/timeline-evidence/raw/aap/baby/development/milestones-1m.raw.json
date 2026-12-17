@@ -1,0 +1,186 @@
+{
+  "id": "aap-baby-milestones-1m",
+  "stage": "baby",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-1-Month.aspx",
+  "title_en": "Developmental Milestones At 1 Month Old",
+  "updated": "2026-04-21",
+  "source_note": "Adapted from Caring for Your Baby and Young Child: Birth to Age Five, 8th edition (Copyright © 2024 American Academy of Pediatrics)",
+  "rights": "B",
+  "verification": "full_text",
+  "verified_by": "curl 正文抓取 + 逐句人工核对",
+  "_note": "本地原始素材，仅供核对与翻译，不发布、不导入卡片数据。英文为原文摘录（非全文复制），中文为独立翻译。",
+  "items": [
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "By the end of the first month, they'll be much more alert and responsive.",
+      "zh": "到满 1 个月时，宝宝会明显更清醒、反应更灵敏。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "Gradually they'll begin moving their body more smoothly and with much greater coordination—especially in getting their hand to their mouth.",
+      "zh": "运动会逐渐变得更流畅、更协调，尤其是把手送到嘴边这个动作。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "Makes jerky, quivering arm thrusts",
+      "zh": "手臂会做出抽动、颤抖式的伸出动作。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "Brings hands within range of eyes and mouth",
+      "zh": "能把双手移到眼睛和嘴巴能够到的范围内。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "Moves head from side to side while lying on stomach",
+      "zh": "趴着时能把头从一侧转向另一侧。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "Head flops backward if unsupported",
+      "zh": "没有支撑时头会向后仰——这是该年龄的正常现象。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "Keeps hands in tight fists",
+      "zh": "双手常握成紧拳。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "Focuses vision 8 to 12 inches (20.3 to 30.4 cm) away",
+      "zh": "视力聚焦在约 20–30 厘米（8–12 英寸）处。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "Prefers black-and-white or high-contrast patterns",
+      "zh": "更偏好黑白或高对比度图案。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "Prefers the human face to other patterns",
+      "zh": "相比其他图案，更偏好人脸。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "Hearing is fully mature",
+      "zh": "听觉已完全发育成熟。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "Recognizes and reacts to loud sounds",
+      "zh": "能识别并对大的声音作出反应。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "嗅觉与触觉",
+      "en": "Prefers sweet smells; Avoids bitter or acidic smells",
+      "zh": "偏好甜味气味，回避苦味或酸味气味。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "嗅觉与触觉",
+      "en": "Recognizes the scent of their own mother's breastmilk",
+      "zh": "能识别自己母亲母乳的气味。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "安全",
+      "en": "Mobile with highly contrasting colors and patterns (do not attach to the sleeping surface)",
+      "zh": "颜色与图案对比强烈的床铃——注意不要固定在睡眠区域上。",
+      "kind": "安全提示"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "安全",
+      "en": "Soft, brightly colored and patterned toys that make gentle sounds (remember not to leave these in the crib during sleep times)",
+      "zh": "柔软、色彩鲜艳、能发出轻柔声音的玩具——睡觉时不要留在婴儿床里。",
+      "kind": "安全提示"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "就医",
+      "en": "If you have any concerns about your child's development, talk with their pediatrician.",
+      "zh": "如果对孩子的发育有任何担心，和儿科医生谈。",
+      "kind": "行动建议"
+    }
+  ],
+  "body_en": "In the very beginning, it may seem that your baby does nothing but eat, sleep, cry, and fill their diapers. By the end of the first month, they'll be much more alert and responsive. Gradually they'll begin moving their body more smoothly and with much greater coordination—especially in getting their hand to their mouth. You'll realize that they listen when you speak, watch you as you hold them, and occasionally move their own body to respond to you or attract your attention. Here are some other typical milestones you can look for in a baby this age. Movement milestones: Makes jerky, quivering arm thrusts; Brings hands within range of eyes and mouth; Moves head from side to side while lying on stomach; Head flops backward if unsupported; Keeps hands in tight fists; Strong reflex movements. Visual and hearing milestones: Focuses vision 8 to 12 inches (20.3 to 30.4 cm) away; Eyes wander and occasionally cross or drift outward; Prefers black-and-white or high-contrast patterns; Prefers the human face to other patterns; Hearing is fully mature; Recognizes and reacts to loud sounds; May look or turn toward familiar sounds and voices. Smell and touch milestones: Prefers sweet smells; Avoids bitter or acidic smells; Recognizes the scent of their own mother's breastmilk; Prefers soft to coarse sensations; Dislikes rough or abrupt handling. Toys appropriate for a 1 month old baby: Mobile with highly contrasting colors and patterns (do not attach to the sleeping surface); Music players with soft music; Soft, brightly colored and patterned toys that make gentle sounds (remember not to leave these in the crib during sleep times). Remember: If you have any concerns about your child's development, talk with their pediatrician."
+}

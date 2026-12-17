@@ -1,0 +1,90 @@
+{
+  "slug": "dating-violence-tips-for-parents",
+  "url": "https://www.healthychildren.org/English/ages-stages/teen/dating-sex/Pages/Dating-Violence-Tips-for-Parents.aspx",
+  "module": "dating-sex",
+  "body_en": "Dating can be an exciting milestone for teens. But when the smartphone is constantly buzzing with messages from a significant other, it could be a sign of dating violence. The best solution is prevention, according to the American Academy of Pediatrics (AAP).\nDating Violence Can Be Physical or Emotional:\nViolent partners can be boys or girls. They often have an explosive temper, are jealous, put their partner down, isolate their date from friends and families, make false accusations, have mood swings, seem possessive or bossy, and will pressure their date to do things against his or her will.\nSocial media can complicate the situation.\nJealous partners might text, call or email constantly or ask for their partner's passwords and look over their date's shoulder to view who is sending messages. A survey found that more than one of every three middle-school students has been a victim of this type of psychological dating violence.\nTeens who are victims of dating violence are more likely to have problems with school, substance abuse, \n depression and social experiences, according to a recent study. Patterns of dating violence often start early.\nWhat Parents Can Do:\nThe AAP urges parents to \n talk to their children about healthy relationships in middle school, before dating starts. This is particularly important for preteens who see intimate partner violence at home. They have a greater risk of becoming involved in an abusive act and traumatized in their own relationships, according to the AAP.\nParents can play a key role in prevention by being a positive role model. When children understand what a \n healthy relationship is, they are less likely to accept dating violence and are more likely to have positive attitudes toward gender equality, according to a recent study. Healthy parent-child relationships also lead to more satisfaction in romantic relationships.\nSigns of a Healthy Relationship:\nRespecting each other\nKnowing that you make each other better people\nSharing common interests but also having outside activities and friends\nSettling disagreements peacefully, with respect\nGetting Help:\nTeens in violent relationships often are afraid to seek help. A hotline is available, as well as a website that offers solutions on how to handle abusive teen dating relationships. For details, call 866-331-9474, text \"loveis\" to 22522 or visit \n www.loveisrespect.org.\nAdditional Information from HealthyChildren.org: \n Expect Respect: Healthy Relationships\n Helping Teens Resist Sexual Pressure \n School Avoidance\n If Your Child Tells You They Have Been Sexually Abused (Video)",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后抄写完整语义单元（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Dating can be an exciting milestone for teens. But when the smartphone is constantly buzzing with messages from a significant other, it could be a sign of dating violence. The best solution is prevention, according to the American Academy of Pediatrics (AAP).",
+      "zh": "",
+      "kind": "警示",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Dating Violence Can Be Physical or Emotional: Violent partners can be boys or girls. They often have an explosive temper, are jealous, put their partner down, isolate their date from friends and families, make false accusations, have mood swings, seem possessive or bossy, and will pressure their date to do things against his or her will.",
+      "zh": "",
+      "kind": "警示",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_label": "middle-school students",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Social media can complicate the situation. Jealous partners might text, call or email constantly or ask for their partner's passwords and look over their date's shoulder to view who is sending messages. A survey found that more than one of every three middle-school students has been a victim of this type of psychological dating violence.",
+      "zh": "",
+      "kind": "警示",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "健康",
+      "en": "Teens who are victims of dating violence are more likely to have problems with school, substance abuse, depression and social experiences, according to a recent study. Patterns of dating violence often start early.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_label": "preteens / middle school",
+      "age_years": [],
+      "domain": "安全",
+      "en": "The AAP urges parents to talk to their children about healthy relationships in middle school, before dating starts. This is particularly important for preteens who see intimate partner violence at home. They have a greater risk of becoming involved in an abusive act and traumatized in their own relationships, according to the AAP.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_label": "children",
+      "age_years": [],
+      "domain": "心理",
+      "en": "Parents can play a key role in prevention by being a positive role model. When children understand what a healthy relationship is, they are less likely to accept dating violence and are more likely to have positive attitudes toward gender equality, according to a recent study. Healthy parent-child relationships also lead to more satisfaction in romantic relationships.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_label": "teens",
+      "age_years": [],
+      "domain": "心理",
+      "en": "Signs of a Healthy Relationship: Respecting each other Knowing that you make each other better people Sharing common interests but also having outside activities and friends Settling disagreements peacefully, with respect",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_label": "teens in violent relationships",
+      "age_years": [],
+      "domain": "安全",
+      "en": "Teens in violent relationships often are afraid to seek help. A hotline is available, as well as a website that offers solutions on how to handle abusive teen dating relationships. For details, call 866-331-9474, text \"loveis\" to 22522 or visit www.loveisrespect.org.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "aap-toddler-using-a-public-bathroom",
+  "stage": "toddler",
+  "module": "toilet-training",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Using-a-Public-Bathroom.aspx",
+  "title_en": "Using a Public Bathroom: Information for Parents of Toddlers",
+  "updated": "2015-04-29",
+  "body_en": "Article Body​Helping an opposite-sex child on the toilet is certainly easier during the toddler years. As children grow and become more aware of \n gender differences—and more aware of their surroundings in general—public bathrooms can become an increasingly uncomfortable place for both parent and child.\nIt is best to take your child to the bathroom corresponding with your own gender through at least age four. After that, if he objects or if you feel uncomfortable, you may decide to send him into his own gender’s bathroom while you wait within hearing distance right outside the door. \nFirst, though, hel​p him practice removing and refastening his clothes, flushing the toilet and \n washing his hands​, and performing all the other routines of bathroom use that you have been reinforcing up to now. \nNow is also a good time to reinforce the concept of “private parts” and to instruct him to come to you immediately if he is approached in the bathroom by someone he doesn’t know.\nAdditional Information: \n Preventing Child Abductions \n How to Ease Your Child's Separation Anxiety\n​\n Last Updated\n 4/29/2015\n Source\n Guide to Toilet Training (Copyright © 2003 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        24,
+        48
+      ],
+      "domain": "社交情绪",
+      "en": "Article Body​Helping an opposite-sex child on the toilet is certainly easier during the toddler years",
+      "zh": "幼儿期帮异性孩子上厕所比较容易",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        24,
+        48
+      ],
+      "domain": "社交情绪",
+      "en": "As children grow and become more aware of gender differences—and more aware of their surroundings in general—public bathrooms can become an increasingly uncomfortable place for both parent and child",
+      "zh": "随着孩子长大、更意识到性别差异和环境，公共卫生间对家长和孩子都会越来越尴尬",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        24,
+        48
+      ],
+      "domain": "安全",
+      "en": "It is best to take your child to the bathroom corresponding with your own gender through at least age four",
+      "zh": "至少到 4 岁，都最好带孩子去和自己性别一致的卫生间",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "After that, if he objects or if you feel uncomfortable, you may decide to send him into his own gender’s bathroom while you wait within hearing distance right outside the door",
+      "zh": "之后如果孩子反对或你觉得不妥，可以让他进他自己性别的卫生间，你就在门外听得见的地方等",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        24,
+        48
+      ],
+      "domain": "运动",
+      "en": "First, though, hel​p him practice removing and refastening his clothes, flushing the toilet and washing his hands​, and performing all the other routines of bathroom use that you have been reinforcing up to now",
+      "zh": "首先帮他练习脱和重新穿好衣服、冲水、洗手等你一直在强化的如厕流程",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        24,
+        48
+      ],
+      "domain": "安全",
+      "en": "Now is also a good time to reinforce the concept of “private parts” and to instruct him to come to you immediately if he is approached in the bathroom by someone he doesn’t know",
+      "zh": "现在也是强化\"隐私部位\"概念的好时机，并教他在卫生间如果被不认识的人靠近，要立刻来找你",
+      "kind": "安全提示",
+      "value": "核心"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

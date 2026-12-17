@@ -1,0 +1,335 @@
+{
+  "id": "aap-baby-medications-and-breastfeeding",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Medications-and-Breastfeeding.aspx",
+  "title_en": "Medication Safety Tips for Breastfeeding Parents",
+  "updated": "2026-02-27",
+  "body_en": "Breastfeeding offers many important health benefits for both you and your baby. In most cases, breastfeeding can continue safely even if you're taking medication. But you should always consult your doctor or your baby's pediatrician before taking a medication while breastfeeding. They can help you weigh the well-established benefits of breastfeeding against any potential risks of a specific drug, so you can make the best choice for both you and your baby.\nBreastfeeding & medication use: what the AAP recommends\nResearchers continue to study how different medicines pass into breastmilk, but there’s still a lot we don’t know about the long‑term effects on babies. Because of this, the American Academy of Pediatrics (AAP) offers the following guidance for parents who are breastfeeding:\ntaking medication only when absolutely necessary\n taking the lowest dose for the shortest time possible\nMore safety considerations if taking medication while breastfeeding\nIs your medication short-acting or long-acting?\n When possible, use short-acting medications \n (those eliminated by your body quickly) rather than longer-acting medication. Short-acting medicines are best taken immediately after a nursing session, while longer-acting medicines should be taken just before your baby's longest sleep period. When a short-acting medication is taken immediately after a nursing session, there is a good chance that much of it will already be out of your body's system by the time your baby is ready to nurse again.\nWatch for reactions in your baby:\n When taking any medication, watch closely for \n reactions in your baby, including loss of appetite, diarrhea, sleepiness, excessive crying, vomiting or skin rashes. Call your baby's pediatrician immediately if any of these symptoms appear.\nWhen to express and store your milk:\n If your doctor needs to prescribe a potentially harmful drug for a short time, you may \n express and store your milk until the medication is cleared from your body. The length of time required to clear the drug from your system varies based on the particular medication, but your doctor can advise you about this. Pumping and discarding breast milk exposed to medication is rarely indicated. It is recommended that you have a discussion with both your doctor and a lactation consultant prior to discarding any milk.\nWhat about birth control while breastfeeding?\nFrequent, exclusive breastfeeding (no water, juice, formula, solid foods, or other supplements for the baby), including at least one night feeding, may delay your chances of becoming pregnant during the first 6 months after birth. After about 6 weeks, especially if you are only partially breastfeeding, you can begin using \n contraceptives if your milk supply is firmly established. You should discuss the issue with your doctor.\nKeep in mind:\nWhile there are no harmful effects on infants when nursing parents use contraceptives, research has shown that birth control pills with high doses of estrogen may \n decrease milk supply.\nProgestin-only pills \n (sometimes referred to as mini-pills) are least likely to interfere with breastfeeding, although they have increased side effects for the mother.\nConsider using condoms, a diaphragm, intrauterine device (IUD) or a cervical cap and spermicide instead; these forms of birth control are least likely to interfere with your milk supply.\nAre homeopathic & herbal medicines safe while breastfeeding?\nWhile many \n homeopathic and herbal remedies are generally safe, some remedies may be harmful for breastfeeding women and infants. In many cases, very little scientific research has been done on the use of such treatments while nursing.\nIt's safest to avoid taking herbs or other homeopathic medications before discussing it with your doctor first. If you do take a homeopathic or herbal remedy, the same recommendations apply as with any other medication: take the smallest dose possible, and always take right after nursing to minimize medication amounts in your breast milk.\nRemember\nAlways make your doctor aware of any medications you are taking while you are breastfeeding. Communication is key to the safety of both you and your baby.\nMore information\n Birth Control and Breastfeeding\n Serious Illnesses and Breastfeeding\n Depression During & After Pregnancy: You Are Not Alone\n LactMed (National Library of Medicine) - a free online database/mobile app with the most up-to-date information on which medications are safe for breastfeeding parents.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Breastfeeding offers many important health benefits for both you and your baby",
+      "zh": "母乳喂养对你和宝宝都有许多重要健康益处。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "In most cases, breastfeeding can continue safely even if you're taking medication",
+      "zh": "大多数情况下，即使你在服药，也能安全继续母乳喂养。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "But you should always consult your doctor or your baby's pediatrician before taking a medication while breastfeeding",
+      "zh": "但母乳喂养期间服药前，一定要咨询你的医生或宝宝的儿科医生。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "They can help you weigh the well-established benefits of breastfeeding against any potential risks of a specific drug, so you can make the best choice for both you and your baby",
+      "zh": "他们可以帮你权衡母乳喂养公认的益处与某种药物潜在风险，让你和宝宝做出最佳选择。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Breastfeeding & medication use: what the AAP recommends Researchers continue to study how different medicines pass into breastmilk, but there’s still a lot we don’t know about the long‑term effects on babies",
+      "zh": "母乳喂养与用药：美国儿科学会的建议。研究人员继续研究不同药物如何进入乳汁，但对婴儿长期影响仍有很多未知。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Because of this, the American Academy of Pediatrics (AAP) offers the following guidance for parents who are breastfeeding: taking medication only when absolutely necessary taking the lowest dose for the shortest time possible More safety considerations if taking medication while breastfeeding Is your medication short-acting or long-acting?",
+      "zh": "因此，美国儿科学会为哺乳家长提供以下指导：只在绝对必要时服药；用最低剂量、最短时间。母乳喂养期间服药的其他安全考虑：你的药是短效还是长效？",
+      "kind": "行动建议"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "When possible, use short-acting medications (those eliminated by your body quickly) rather than longer-acting medication",
+      "zh": "可能时，使用短效药（身体快速清除的药），而不是长效药。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Short-acting medicines are best taken immediately after a nursing session, while longer-acting medicines should be taken just before your baby's longest sleep period",
+      "zh": "短效药最好在喂奶后立刻服用，长效药应在宝宝最长睡眠时段前服用。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "When a short-acting medication is taken immediately after a nursing session, there is a good chance that much of it will already be out of your body's system by the time your baby is ready to nurse again",
+      "zh": "短效药在喂奶后立刻服用时，到宝宝下次要吃奶时，很可能大部分已经排出体外。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Watch for reactions in your baby: When taking any medication, watch closely for reactions in your baby, including loss of appetite, diarrhea, sleepiness, excessive crying, vomiting or skin rashes",
+      "zh": "观察宝宝的反应：服用任何药物时，密切观察宝宝是否食欲下降、腹泻、嗜睡、过度哭闹、呕吐或皮疹。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Call your baby's pediatrician immediately if any of these symptoms appear",
+      "zh": "如果出现任何这些症状，立即打电话给宝宝的儿科医生。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "When to express and store your milk: If your doctor needs to prescribe a potentially harmful drug for a short time, you may express and store your milk until the medication is cleared from your body",
+      "zh": "何时挤奶和储存：如果医生需要短期开可能有危害的药，你可以挤出并储存乳汁，直到药物从体内清除。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "The length of time required to clear the drug from your system varies based on the particular medication, but your doctor can advise you about this",
+      "zh": "药物从体内清除所需时间因具体药物而异，医生可以就此给你建议。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Pumping and discarding breast milk exposed to medication is rarely indicated",
+      "zh": "很少需要把接触过药物的母乳挤出丢弃。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "It is recommended that you have a discussion with both your doctor and a lactation consultant prior to discarding any milk",
+      "zh": "在丢弃任何乳汁前，建议先和你的医生以及哺乳顾问讨论。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "What about birth control while breastfeeding?",
+      "zh": "母乳喂养期间避孕怎么样？",
+      "kind": "发展描述"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "Frequent, exclusive breastfeeding (no water, juice, formula, solid foods, or other supplements for the baby), including at least one night feeding, may delay your chances of becoming pregnant during the first 6 months after birth",
+      "zh": "频繁、纯母乳喂养（不给宝宝水、果汁、配方奶、辅食或其他补充），且每晚至少喂一次，可能推迟产后前6个月怀孕的机会。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "After about 6 weeks, especially if you are only partially breastfeeding, you can begin using contraceptives if your milk supply is firmly established",
+      "zh": "大约6周后，尤其如果你只是部分母乳喂养，只要奶量已经稳定，就可以开始使用避孕措施。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "You should discuss the issue with your doctor",
+      "zh": "你应该和医生讨论这个问题。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Keep in mind: While there are no harmful effects on infants when nursing parents use contraceptives, research has shown that birth control pills with high doses of estrogen may decrease milk supply",
+      "zh": "请记住：虽然哺乳家长使用避孕药对婴儿没有有害影响，但研究显示，高剂量雌激素避孕药可能减少奶量。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Progestin-only pills (sometimes referred to as mini-pills) are least likely to interfere with breastfeeding, although they have increased side effects for the mother",
+      "zh": "仅含孕激素的药片（有时称为迷你避孕药）最不可能干扰母乳喂养，不过对母亲的副作用更大。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Consider using condoms, a diaphragm, intrauterine device (IUD) or a cervical cap and spermicide instead; these forms of birth control are least likely to interfere with your milk supply",
+      "zh": "可以考虑改用避孕套、阴道隔膜、宫内节育器或宫颈帽加杀精剂；这些避孕方式最不可能干扰你的奶量。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Are homeopathic & herbal medicines safe while breastfeeding?",
+      "zh": "母乳喂养期间顺势疗法和草药安全吗？",
+      "kind": "发展描述"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "While many homeopathic and herbal remedies are generally safe, some remedies may be harmful for breastfeeding women and infants",
+      "zh": "虽然许多顺势疗法和草药一般安全，但有些疗法可能对哺乳女性和婴儿有害。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 25,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "In many cases, very little scientific research has been done on the use of such treatments while nursing",
+      "zh": "在很多情况下，关于哺乳期间使用这类疗法，几乎没有科学研究。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 26,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "It's safest to avoid taking herbs or other homeopathic medications before discussing it with your doctor first",
+      "zh": "最安全的做法是先和医生讨论，再服用草药或其他顺势疗法药物。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 27,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If you do take a homeopathic or herbal remedy, the same recommendations apply as with any other medication: take the smallest dose possible, and always take right after nursing to minimize medication amounts in your breast milk",
+      "zh": "如果确实服用顺势疗法或草药，准则和任何其他药物相同：用尽可能小的剂量，并且总是在喂奶后立刻服用，以减少乳汁中的药量。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 28,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Remember Always make your doctor aware of any medications you are taking while you are breastfeeding",
+      "zh": "记住：母乳喂养期间，一定要让医生知道你正在服用的任何药物。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 29,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Communication is key to the safety of both you and your baby",
+      "zh": "沟通是你和宝宝安全的关键。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

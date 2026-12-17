@@ -1,0 +1,291 @@
+{
+  "id": "aap-baby-amount-and-schedule-of-formula-feedings",
+  "stage": "baby",
+  "module": "formula-feeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/amount-and-schedule-of-formula-feedings.aspx",
+  "title_en": "Amount and Schedule of Baby Formula Feedings",
+  "updated": "2022-05-16",
+  "body_en": "​In the first week after birth, babies should be eating no more than about 1 to 2 ounces (30 to 60 ml) per feed.\nDuring the first month, babies gradually eat more until they take 3 to 4 ounces (90 to 120 ml) per feed, amounting to 32 ounces per day. Formula-fed babies typically feed on a more regular schedule, such as every 3 or 4 hours. Breastfed babies usually take smaller, more frequent feedings than formula-fed infants.\nIf your baby sleeps longer than 4 to 5 hours during the first few weeks after birth and starts missing feedings, wake them up and offer a bottle.By the end of the first month: Your baby will be up to at least 3 to 4 ounces (120 mL) per feeding, with a fairly predictable schedule of feedings about every 3 to 4 hours.\nBy 6 months: Your baby will consume 6 to 8 ounces (180–240 mL) at each of 4 or 5 feedings in 24 hours.\nFormula feeding based on body weight\nOn average, your baby should take in about 2½ ounces (75 mL) of infant formula a day for every pound (453 g) of body weight. But they probably will regulate their intake from day to day to meet their own specific needs, so let them tell you when they've had enough. If they become fidgety or easily distracted during a feeding, they're probably finished. If they drain the bottle and continues smacking their lips, they might still be hungry.\nThere are high and low limits, however. If your baby consistently seems to want more or less than this, discuss it with your pediatrician. Your baby should usually drink no more than an average of about 32 ounces (960 mL) of formula in 24 hours. Some babies have higher needs for sucking and may just want to suck on a pacifier after feeding.\nOn-demand feeding\nInitially it is best to feed your formula-fed newborn a bottle on demand, or whenever they cry with hunger. As time passes, your baby will begin to develop a fairly regular timetable of their own. As you become familiar with their signals and needs, you'll be able to schedule their feedings around their routine.\nEating & sleeping patterns\nBetween 2 and 4 months of age (or when the baby weighs more than 12 lb. [5.4 kg]), most formula-fed babies no longer need a middle-of-the-night feedings. They're consuming more during the day, and their sleeping patterns have become more regular (although this varies considerably from baby to baby). Their stomach capacity has increased, too, which means they may go longer between daytime feedings—occasionally up to 4 or 5 hours at a time.\nIf your baby still seems to feed very frequently or consume larger amounts, try distracting them with play or with a pacifier. Sometimes patterns of obesity begin during infancy, so it is important not to overfeed your baby.\nGetting to know your baby's feeding needs\nThe most important thing to remember, whether you breastfeed or bottlefeed, is that your baby's feeding needs are unique. No book―or website―can tell you precisely how much or how often they need to be fed or exactly how you should handle them during feedings. You will discover these things for yourself as you and your baby get to know each other.\nMore information\nHow Often and How Much Should Your Baby Eat?\nMaking Sure Your Baby is Getting Enough Milk\nIs Your Baby Hungry or Full? Responsive Feeding Explained (Video)\nRemedies for Spitty Babies\n Article Body\n Last Updated\n 5/16/2022\n Source\n Adapted from Caring for Your Baby and Young Child: Birth to Age 5 7th Edition (Copyright © 2019 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "进食与营养",
+      "en": "​In the first week after birth, babies should be eating no more than about 1 to 2 ounces (30 to 60 ml) per feed",
+      "zh": "出生后第一周，宝宝每次吃奶不应超过约1到2盎司（30到60毫升）。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "进食与营养",
+      "en": "During the first month, babies gradually eat more until they take 3 to 4 ounces (90 to 120 ml) per feed, amounting to 32 ounces per day",
+      "zh": "第一个月里，宝宝逐渐吃更多，直到每次3到4盎司（90到120毫升），每天总量32盎司。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Formula-fed babies typically feed on a more regular schedule, such as every 3 or 4 hours",
+      "zh": "配方奶喂养的宝宝通常按较规律的时间表吃奶，例如每3或4小时一次。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Breastfed babies usually take smaller, more frequent feedings than formula-fed infants",
+      "zh": "母乳喂养的宝宝通常比配方奶喂养的宝宝吃得少、次数多。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "进食与营养",
+      "en": "If your baby sleeps longer than 4 to 5 hours during the first few weeks after birth and starts missing feedings, wake them up and offer a bottle.By the end of the first month: Your baby will be up to at least 3 to 4 ounces (120 mL) per feeding, with a fairly predictable schedule of feedings about every 3 to 4 hours",
+      "zh": "出生后最初几周，如果宝宝睡超过4到5小时并开始漏掉喂奶，叫醒他们并提供奶瓶。到第一个月末：宝宝每次最多至少3到4盎司（120毫升），喂奶时间表相当可预测，大约每3到4小时一次。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        6,
+        6
+      ],
+      "domain": "进食与营养",
+      "en": "By 6 months: Your baby will consume 6 to 8 ounces (180–240 mL) at each of 4 or 5 feedings in 24 hours",
+      "zh": "到6个月时，宝宝在24小时内4或5次喂奶中，每次喝6到8盎司（180到240毫升）。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Formula feeding based on body weight On average, your baby should take in about 2½ ounces (75 mL) of infant formula a day for every pound (453 g) of body weight",
+      "zh": "按体重计算配方奶量。平均而言，宝宝每天每磅体重（453克）应摄入约2½盎司（75毫升）婴儿配方奶。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "But they probably will regulate their intake from day to day to meet their own specific needs, so let them tell you when they've had enough",
+      "zh": "不过，他们可能会每天自行调节摄入量以满足具体需要，所以让他们告诉你什么时候吃饱了。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "If they become fidgety or easily distracted during a feeding, they're probably finished",
+      "zh": "如果他们在吃奶时变得坐立不安或容易分心，可能已经吃完了。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "If they drain the bottle and continues smacking their lips, they might still be hungry",
+      "zh": "如果他们喝光奶瓶还继续咂嘴，可能还饿。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "There are high and low limits, however",
+      "zh": "不过，摄入量有上限和下限。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "If your baby consistently seems to want more or less than this, discuss it with your pediatrician",
+      "zh": "如果宝宝持续想喝得比这个量更多或更少，和儿科医生讨论。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Your baby should usually drink no more than an average of about 32 ounces (960 mL) of formula in 24 hours",
+      "zh": "宝宝通常每24小时喝配方奶平均不应超过约32盎司（960毫升）。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "Some babies have higher needs for sucking and may just want to suck on a pacifier after feeding",
+      "zh": "有些宝宝吸吮需求较高，吃完奶后可能只是想吸安抚奶嘴。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "进食与营养",
+      "en": "On-demand feeding Initially it is best to feed your formula-fed newborn a bottle on demand, or whenever they cry with hunger",
+      "zh": "按需喂养。一开始最好在宝宝饥饿哭闹时，按需给配方奶新生儿喂奶。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "As time passes, your baby will begin to develop a fairly regular timetable of their own",
+      "zh": "随着时间推移，宝宝会开始形成自己相当规律的时间表。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "进食与营养",
+      "en": "As you become familiar with their signals and needs, you'll be able to schedule their feedings around their routine",
+      "zh": "随着你熟悉他们的信号和需求，可以围绕他们的日常安排喂奶。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        2,
+        4
+      ],
+      "domain": "进食与营养",
+      "en": "Eating & sleeping patterns Between 2 and 4 months of age (or when the baby weighs more than 12 lb. [5.4 kg]), most formula-fed babies no longer need a middle-of-the-night feedings",
+      "zh": "饮食与睡眠模式。在2到4月龄之间（或宝宝体重超过12磅[5.4公斤]时），大多数配方奶喂养宝宝不再需要半夜那次奶。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        2,
+        4
+      ],
+      "domain": "进食与营养",
+      "en": "They're consuming more during the day, and their sleeping patterns have become more regular (although this varies considerably from baby to baby)",
+      "zh": "他们白天吃得更多，睡眠模式也更有规律（不过宝宝之间差异很大）。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        2,
+        4
+      ],
+      "domain": "进食与营养",
+      "en": "Their stomach capacity has increased, too, which means they may go longer between daytime feedings—occasionally up to 4 or 5 hours at a time",
+      "zh": "胃容量也增加了，这意味着白天两次喂奶间隔可能更长——偶尔长达4或5小时。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        2,
+        4
+      ],
+      "domain": "进食与营养",
+      "en": "If your baby still seems to feed very frequently or consume larger amounts, try distracting them with play or with a pacifier",
+      "zh": "如果宝宝仍吃得很频繁或量很大，试着用游戏或安抚奶嘴转移注意力。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "健康",
+      "en": "Sometimes patterns of obesity begin during infancy, so it is important not to overfeed your baby",
+      "zh": "有时肥胖模式从婴儿期开始，所以不要过度喂养宝宝很重要。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Getting to know your baby's feeding needs The most important thing to remember, whether you breastfeed or bottlefeed, is that your baby's feeding needs are unique",
+      "zh": "了解宝宝的喂养需求。无论母乳还是奶瓶喂养，最重要的是记住，宝宝的喂养需求独一无二。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "No book―or website―can tell you precisely how much or how often they need to be fed or exactly how you should handle them during feedings",
+      "zh": "没有哪本书或网站能准确告诉你该喂多少、多久喂一次，或在喂奶时具体该怎么抱。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 25,
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "You will discover these things for yourself as you and your baby get to know each other",
+      "zh": "你和宝宝互相熟悉后，会自己发现这些事情。",
+      "kind": "发展描述"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

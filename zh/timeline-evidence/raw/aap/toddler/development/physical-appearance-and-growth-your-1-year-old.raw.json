@@ -1,0 +1,136 @@
+{
+  "id": "aap-toddler-physical-appearance-and-growth-your-1-year-old",
+  "stage": "toddler",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Physical-Appearance-and-Growth-Your-1-Year-Old.aspx",
+  "title_en": "Your Child's Growth & Physical Development: 1 Year Old",
+  "updated": "2026-03-11",
+  "body_en": "By the end of their first year, your baby's growth rate will begin to slow. From now until their next growth spurt (later in adolescence), their height and weight should increase steadily, but not as rapidly as during those first months of life. \nHow your baby’s growth changes at 1 year\nAs an infant, they may have gained 4 pounds (1.8 kg) in 4 months or less, but during the entire second year, they'll probably add 3 to 5 pounds (1.4–2.3 kg). You can plot their measurements every few months on a growth chart to make sure they're generally following the normal growth curve. As you'll see, there's now a broader range of what's \"normal\" than at earlier ages.\nBaby-to-todder body changes\nYour baby's head growth also will slow dramatically. Although they'll probably gain only about 1 inch (2.5 cm) in head circumference this entire year, by age 2 they'll have attained about 90 percent of their adult head size.\nYour toddler's looks, however, probably will change more than their size. At 12 months old, they still look like a baby. Their head and abdomen are still the largest parts of their body. Their belly sticks out when they are upright, and their buttocks, by comparison, seem small—at least with their diaper off. Their arms and legs are relatively short and soft, rather than muscular, and their face has softly rounded contours.\nAll this will change as they become more active, developing muscles and trimming away some of their baby fat. Their arms and legs will start to lengthen, and their feet will start to point forward as they walk, instead of to the sides. Their face will become more angular, and their jawline better defined. \nBy their second birthday, it will be hard to remember how they looked as an infant!\nRemember\nIf you have any questions about your baby's physical development and growth at this age, talk with their pediatrician.\nMore information\nUnderstand Growth Charts: A Parent’s Guide to Percentiles and Z-Scores\nAAP Schedule of Well-Child Care Visits\n Article Body\n Last Updated\n 3/11/2026\n Source\n Adapted from Caring for Your Baby and Young Child: Birth to Age Five 8th edition (Copyright © 2024 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "健康",
+      "en": "By the end of their first year, your baby's growth rate will begin to slow",
+      "zh": "满一周岁后，宝宝的生长速度开始放慢",
+      "kind": "发展描述",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "健康",
+      "en": "From now until their next growth spurt (later in adolescence), their height and weight should increase steadily, but not as rapidly as during those first months of life",
+      "zh": "从现在到青春期下一次猛长期，身高体重会稳步增长，但不如头几个月快",
+      "kind": "发展描述",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "健康",
+      "en": "How your baby’s growth changes at 1 year As an infant, they may have gained 4 pounds (1.8 kg) in 4 months or less, but during the entire second year, they'll probably add 3 to 5 pounds (1.4–2.3 kg)",
+      "zh": "婴儿期可能 4 个月就长 4 磅，但整个第二年大概只长 3 到 5 磅",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "健康",
+      "en": "You can plot their measurements every few months on a growth chart to make sure they're generally following the normal growth curve",
+      "zh": "每隔几个月在生长曲线图上标一下测量值，确认大致沿着正常曲线走",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "健康",
+      "en": "As you'll see, there's now a broader range of what's \"normal\" than at earlier ages",
+      "zh": "现在\"正常\"的范围比小月龄时更宽",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "健康",
+      "en": "Baby-to-todder body changes Your baby's head growth also will slow dramatically",
+      "zh": "头围增长也明显放慢",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        24,
+        24
+      ],
+      "domain": "健康",
+      "en": "Although they'll probably gain only about 1 inch (2.5 cm) in head circumference this entire year, by age 2 they'll have attained about 90 percent of their adult head size",
+      "zh": "这一年头围大概只长 1 英寸，但到 2 岁时头围已达成人大小的约 90%",
+      "kind": "里程碑",
+      "value": "核心"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "运动",
+      "en": "All this will change as they become more active, developing muscles and trimming away some of their baby fat",
+      "zh": "随着活动增多，孩子会长肌肉、褪去一些婴儿肥",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "运动",
+      "en": "Their arms and legs will start to lengthen, and their feet will start to point forward as they walk, instead of to the sides",
+      "zh": "四肢会变长，走路时脚从向两侧变成朝前",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "就医",
+      "en": "Remember If you have any questions about your baby's physical development and growth at this age, talk with their pediatrician",
+      "zh": "如果对这个年龄的身体发育有疑问，去问儿科医生",
+      "kind": "行动建议",
+      "value": "核心"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

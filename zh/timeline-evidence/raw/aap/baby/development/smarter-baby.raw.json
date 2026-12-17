@@ -1,0 +1,306 @@
+{
+  "id": "aap-baby-smarter-baby",
+  "stage": "baby",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Secret-to-a-Smarter-Baby.aspx",
+  "title_en": "5 Secrets to a Smarter Baby: School Readiness Can Start Now",
+  "updated": "2019-07-23",
+  "body_en": "As parents, we all want happy, healthy babies. Not only that, we want them to be smart. \nGrowing research in early brain development shows there are some basic things you can do right now to start raising a child who is curious about the world and ready to learn. These early education activities we're talking about are simple―and screen free!\n The American Academy of Pediatrics (AAP) recommends parents talk with their pediatrician about how to create a supportive, stimulating environment for their baby―starting at birth―that promotes healthy brain development and builds the social and emotional skills necessary for school readiness.\nUse the \"5 Rs of Early Education\" in your daily activities right from birth: \n 1. READ together as a daily, fun, family activity. \nThe AAP \n recommends this to build language, literacy, and social-emotional skills that last a lifetime. It's never too young to start reading with your baby. Reading to your child, \n research suggests, boosts activity in parts of the brain that form the building blocks of language, literacy skills and imagination.\n 2. RHYME, play, talk, sing, and cuddle together often throughout the day. \nThe AAP encourages parents to use play to help meet their child's health and developmental milestones, beginning from birth. Need ideas? \n Here are some great ways to do this based on your child's age. Talk with them about things they see around them, at home, at the store, or while traveling. Enroll in \n quality early education programs and activities, take time to visit a children's museum or local library, and enjoy story time. \n 3. Build ROUTINES for meals, play, and sleep. \nThis helps children know what to expect and what is expected of them. \n Brush, Book, Bed, for example, is a great way to structure your child's nighttime routine. Eating at least three \n family meals together each week is associated with healthier kids, according to a study published in Pediatrics. \n 4. REWARD everyday successes (especially for effort toward goals like helping others).\nCatch your child doing something good and praise them for it! Praise from those closest to a child is a very powerful reward. Talk with your pediatrician about \n how to shape and manage your child's behavior, model the good behavior, and reinforce it by using \n positive discipline techniques that build a child's self-regulation skills. Your child's social, emotional, and behavior skills are equally critical to \n school success.\n 5. Develop RELATIONSHIPS that are nurturing, respectful, and consistent.\nA strong parent-child relationship helps protect against the lasting effects of \n adverse childhood experiences (ACEs), traumatic situations that can lower a child's chance of \n doing well in school. As you strive to teach your child about healthy relationships and choosing \n friends wisely, don't forget to model them in your own life. Demonstrating good relationships skills with your spouse or partner, and taking time to nurture close friendships with others, is as important as simply talking about these skills--if not more so.\nYou are your baby's best teacher. \nA certain toy is not necessary for your child to reach his or her next developmental milestone. There is no one app that will teach your child to read. While it's easy to fall victim to the marketing, YOU are what your child needs to start on the path toward school readiness with daily reading, rhyming, routines, rewards, and relationship building. \nAdditional Information: \n Is Your Preschooler Ready for Kindergarten?\n The Power of Play - How Fun and Games Help Children Thrive\n Toy Buying Tips for Babies & Young Children: AAP Report Explained\n Toy Buying Tips for Children with Special Needs\n Healthy Digital Media Use Habits for Babies, Toddlers & Preschoolers\n School Readiness (AAP Technical Report)\n Article Body\n Last Updated\n 7/23/2019\n Source\n American Academy of Pediatrics (Copyright © 2019)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "Growing research in early brain development shows there are some basic things you can do right now to start raising a child who is curious about the world and ready to learn",
+      "zh": "越来越多的早期大脑发育研究表明，你现在就能做一些基本的事，培养一个对世界好奇、准备好学习的孩子。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "These early education activities we're talking about are simple―and screen free!",
+      "zh": "我们说的这些早期教育活动很简单——而且不用屏幕！",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "The American Academy of Pediatrics (AAP) recommends parents talk with their pediatrician about how to create a supportive, stimulating environment for their baby―starting at birth―that promotes healthy brain development and builds the social and emotional skills necessary for school readiness",
+      "zh": "美国儿科学会（AAP）建议父母和儿科医生讨论，如何从出生起就为孩子创造一个支持性、有丰富刺激的环境，促进健康大脑发育，并建立入学准备所需的社交情感技能。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "Use the \"5 Rs of Early Education\" in your daily activities right from birth: 1",
+      "zh": "从出生起就在日常活动中运用“早期教育的 5 个 R”。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "语言",
+      "en": "READ together as a daily, fun, family activity",
+      "zh": "READ（阅读）：把一起阅读当作每天有趣的家庭活动。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "语言",
+      "en": "The AAP recommends this to build language, literacy, and social-emotional skills that last a lifetime",
+      "zh": "AAP 推荐这样做，以建立受益终生的语言、读写和社交情感技能。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "语言",
+      "en": "It's never too young to start reading with your baby",
+      "zh": "给孩子读书永远不嫌早。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "语言",
+      "en": "Reading to your child, research suggests, boosts activity in parts of the brain that form the building blocks of language, literacy skills and imagination. 2",
+      "zh": "研究表明，给孩子读书能激活大脑中构成语言、读写技能和想象力基础的部分。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "语言",
+      "en": "RHYME, play, talk, sing, and cuddle together often throughout the day",
+      "zh": "RHYME（韵文）：一天中经常一起玩耍、说话、唱歌和拥抱。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "运动",
+      "en": "The AAP encourages parents to use play to help meet their child's health and developmental milestones, beginning from birth",
+      "zh": "AAP 鼓励父母从出生起就用游戏帮助孩子达到健康和发育里程碑。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "语言",
+      "en": "Talk with them about things they see around them, at home, at the store, or while traveling",
+      "zh": "跟他们聊聊在家里、商店里或路上看到的东西。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "认知",
+      "en": "Enroll in quality early education programs and activities, take time to visit a children's museum or local library, and enjoy story time. 3",
+      "zh": "参加优质的早期教育项目和活动，抽时间参观儿童博物馆或当地图书馆，享受故事时间。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Build ROUTINES for meals, play, and sleep",
+      "zh": "ROUTINES（规律）：为吃饭、玩耍和睡眠建立规律。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "This helps children know what to expect and what is expected of them",
+      "zh": "这帮助孩子知道会发生什么、自己被期待做什么。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "睡眠",
+      "en": "Brush, Book, Bed, for example, is a great way to structure your child's nighttime routine",
+      "zh": "例如“刷牙、读书、上床”（Brush, Book, Bed）是安排孩子夜间常规的好办法。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        36
+      ],
+      "domain": "健康",
+      "en": "Eating at least three family meals together each week is associated with healthier kids, according to a study published in Pediatrics. 4",
+      "zh": "根据发表在《Pediatrics》上的一项研究，每周至少一起吃三顿家庭餐，与孩子更健康相关。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "REWARD everyday successes (especially for effort toward goals like helping others)",
+      "zh": "REWARD（奖励）：奖励每天的成功，尤其是为帮助他人等目标付出的努力。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Catch your child doing something good and praise them for it!",
+      "zh": "发现孩子做得好的地方，表扬他！",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Praise from those closest to a child is a very powerful reward",
+      "zh": "来自最亲近的人的表扬，是非常有力的奖励。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Talk with your pediatrician about how to shape and manage your child's behavior, model the good behavior, and reinforce it by using positive discipline techniques that build a child's self-regulation skills",
+      "zh": "和儿科医生讨论如何塑造和管理孩子的行为、示范良好行为，并用积极管教技巧强化它，培养孩子的自我调节能力。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Your child's social, emotional, and behavior skills are equally critical to school success. 5",
+      "zh": "孩子的社交、情感和行为技能，对学业成功同样至关重要。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Develop RELATIONSHIPS that are nurturing, respectful, and consistent",
+      "zh": "RELATIONSHIPS（关系）：建立充满关爱、尊重和一致的关系。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "A strong parent-child relationship helps protect against the lasting effects of adverse childhood experiences (ACEs), traumatic situations that can lower a child's chance of doing well in school",
+      "zh": "牢固的亲子关系有助于抵御不良童年经历（ACEs）的长期影响——这些创伤性处境会降低孩子在学业上表现良好的机会。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "As you strive to teach your child about healthy relationships and choosing friends wisely, don't forget to model them in your own life",
+      "zh": "当你努力教孩子健康的关系和如何明智择友时，别忘了在自己生活中示范这些。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "Demonstrating good relationships skills with your spouse or partner, and taking time to nurture close friendships with others, is as important as simply talking about these skills--if not more so",
+      "zh": "在伴侣面前展示良好的关系技能、花时间维系亲密友谊，和仅仅谈论这些技能一样重要（甚至更重要）。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "You are your baby's best teacher",
+      "zh": "你是宝宝最好的老师。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "玩具与活动",
+      "en": "A certain toy is not necessary for your child to reach his or her next developmental milestone",
+      "zh": "孩子达到下一个发育里程碑，并不需要某个特定的玩具。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        0,
+        36
+      ],
+      "domain": "屏幕与媒体",
+      "en": "There is no one app that will teach your child to read",
+      "zh": "没有任何一款应用能教会孩子阅读。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        0,
+        12
+      ],
+      "domain": "社交情绪",
+      "en": "While it's easy to fall victim to the marketing, YOU are what your child needs to start on the path toward school readiness with daily reading, rhyming, routines, rewards, and relationship building",
+      "zh": "营销很容易让人上当，但你才是孩子踏上入学准备之路所需要的——通过每天的阅读、韵文、规律、奖励和建立关系。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

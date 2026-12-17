@@ -1,0 +1,110 @@
+{
+  "slug": "monitoring-what-your-child-eats",
+  "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/nutrition/Pages/Monitoring-What-Your-Child-Eats.aspx",
+  "module": "nutrition",
+  "body_en": "In general, it is the parents' job to monitor what their child eats, while the child is in the best position to decide how much to eat. Normally, healthy and active children's bodies do a good job of \"asking\" for just the right amount of food, although their minds may lead them astray when choosing which foods to eat. You can easily overestimate the amount of food your child actually needs, especially during the younger years of middle childhood. Youngsters of this age do not need adult-sized servings of food. However, if you are unaware of this, you might place almost as much food on your child's plate as on your own. As a result, your child must choose between being criticized for leaving food on his plate, or for overeating and running the risk of obesity. Weighing your children occasionally is one way for you to monitor your youngsters' nutrition. There is rarely a reason for you to count calories for your children, since most youngsters control their intake quite well. As the middle years progress, children's total energy needs will increase and thus their food intake will rise, especially as they approach puberty. Between ages seven and ten, both boys and girls consume about 1,600 to 2,400 calories per day, although caloric needs obviously vary considerably even under normal circumstances. Most girls experience a significant increase in their growth rate between ages ten and twelve and will take in about 200 calories more each day, while boys go through their growth spurt about two years later and increase their food intake by nearly 500 calories a day. During this time of rapid growth, they will probably require more total calories and nutrients than at any other period in their lives—from calcium to encourage bone growth, to protein to build body tissue. At most ages boys require more calories than girls, primarily because of their larger body size. But appetites can vary, even from day to day, depending on factors like activity levels. A child who spends the afternoon doing homework, for example, may have fewer caloric needs than one who plays outdoors after school. Every child's caloric needs are different. Article Body Last Updated 11/3/2009 Source Caring for Your School-Age Child: Ages 5 to 12 (Copyright © 2004 American Academy of Pediatrics) The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后抄写完整语义单元（stage1，仅英文）",
+  "items": [
+    {
+      "n": 1,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "In general, it is the parents' job to monitor what their child eats, while the child is in the best position to decide how much to eat.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "Normally, healthy and active children's bodies do a good job of \"asking\" for just the right amount of food, although their minds may lead them astray when choosing which foods to eat.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "You can easily overestimate the amount of food your child actually needs, especially during the younger years of middle childhood.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "Youngsters of this age do not need adult-sized servings of food.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "Weighing your children occasionally is one way for you to monitor your youngsters' nutrition.",
+      "zh": "",
+      "kind": "建议",
+      "value": "辅助"
+    },
+    {
+      "n": 6,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "There is rarely a reason for you to count calories for your children, since most youngsters control their intake quite well.",
+      "zh": "",
+      "kind": "建议",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "Between ages seven and ten, both boys and girls consume about 1,600 to 2,400 calories per day, although caloric needs obviously vary considerably even under normal circumstances.",
+      "zh": "",
+      "kind": "事实",
+      "value": "辅助"
+    },
+    {
+      "n": 8,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "Most girls experience a significant increase in their growth rate between ages ten and twelve and will take in about 200 calories more each day, while boys go through their growth spurt about two years later and increase their food intake by nearly 500 calories a day.",
+      "zh": "",
+      "kind": "事实",
+      "value": "辅助"
+    },
+    {
+      "n": 9,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "At most ages boys require more calories than girls, primarily because of their larger body size.",
+      "zh": "",
+      "kind": "事实",
+      "value": "辅助"
+    },
+    {
+      "n": 10,
+      "age_label": "middle childhood",
+      "age_years": [],
+      "domain": "营养",
+      "en": "Every child's caloric needs are different.",
+      "zh": "",
+      "kind": "事实",
+      "value": "核心"
+    }
+  ]
+}

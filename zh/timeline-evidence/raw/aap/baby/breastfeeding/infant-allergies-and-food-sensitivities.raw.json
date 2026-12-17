@@ -1,0 +1,214 @@
+{
+  "id": "aap-baby-infant-allergies-and-food-sensitivities",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Infant-Allergies-and-Food-Sensitivities.aspx",
+  "title_en": "Infant Allergies and Food Sensitivities",
+  "updated": "2011-11-02",
+  "body_en": "Human breast milk typically does not cause allergic reactions in breastfeeding infants, but mothers sometimes worry that their babies may be allergic to something that they themselves are eating and passing into their breast milk. In fact, only two or three out of every one hundred babies who are exclusively breastfed demonstrate an allergic reaction—and that’s most often to the cow’s milk in their mother’s diet. In this case, the infant may show signs of severe colic, abdominal discomfort, or a skin rash such as eczema or hives, or may react with vomiting, severe diarrhea (often with blood in the stool), or difficulty breathing that lasts up to several hours after breastfeeding. \n If you note any of these symptoms, contact your pediatrician right away. While rare—especially among breastfed babies—milk allergies can be severe or fatal. Most babies eventually outgrow their allergy to cow’s milk, although food allergies to other substances may be lifelong.\n Breastfeeding exclusively for the first six months of life has been shown to significantly lessen the risk and severity of \n food allergies in families with a strong history of them. Exclusive breastfeeding or breastfeeding in combination with partially or extensively hydrolyzed infant formula also reduces the risk for \n eczema, a condition of excessively dry and easily irritated skin.\n So far, there is no evidence that avoiding certain foods while breastfeeding can help prevent your child from developing allergies or asthma. The exception to that might be eczema: some studies suggest that avoiding certain foods may reduce your baby’s risk for developing eczema. Still, if your family has experienced severe food allergies, you might consider limiting your intake of milk and dairy products, fish, eggs, peanuts, and other nuts during pregnancy and while breastfeeding. Monitor your baby carefully for skin rashes, breathing problems, unusual stools, or other allergic symptoms, and be sure to tell your pediatrician about your family’s medical history.\n Food Sensitivities\n A few mothers notice minor reactions to other foods in their diet. Some babies cry, fuss, or even nurse more often after their mother has eaten spicy or \"gassy\" foods (such as cabbage). These reactions differ from allergies in that they cause less-serious symptoms (no rashes or abnormal breathing) and almost always last less than twenty-four hours. \n If your baby reacts negatively every time you eat a certain type of food and you find this troubling, you can just avoid that particular food temporarily. If these symptoms continue on a daily basis and last for long periods, they may indicate \n colic rather than food sensitivity. Talk with your pediatrician about this possibility, if eliminating various foods has no effect on your child’s symptoms.\n Article Body\n Last Updated\n 11/2/2011\n Source\n New Mother's Guide to Breastfeeding, 2nd Edition (Copyright © 2011 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Human breast milk typically does not cause allergic reactions in breastfeeding infants, but mothers sometimes worry that their babies may be allergic to something that they themselves are eating and passing into their breast milk",
+      "zh": "人乳通常不会在吃母乳的婴儿中引起过敏反应，但妈妈有时会担心宝宝对自己吃的、进入乳汁中的某种食物过敏。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "In fact, only two or three out of every one hundred babies who are exclusively breastfed demonstrate an allergic reaction—and that’s most often to the cow’s milk in their mother’s diet",
+      "zh": "事实上，纯母乳喂养的宝宝中，每一百个只有两三个出现过敏反应——而且最常是对妈妈饮食中的牛奶过敏。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "In this case, the infant may show signs of severe colic, abdominal discomfort, or a skin rash such as eczema or hives, or may react with vomiting, severe diarrhea (often with blood in the stool), or difficulty breathing that lasts up to several hours after breastfeeding",
+      "zh": "这种情况下，婴儿可能出现严重肠绞痛、腹部不适、皮疹（如湿疹或荨麻疹），或者出现呕吐、严重腹泻（常带血便）、母乳喂养后持续数小时的呼吸困难。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If you note any of these symptoms, contact your pediatrician right away",
+      "zh": "如果发现任何这些症状，立即联系儿科医生。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "While rare—especially among breastfed babies—milk allergies can be severe or fatal",
+      "zh": "牛奶过敏虽然少见（在母乳喂养宝宝中尤其少见），但可能严重甚至致命。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Most babies eventually outgrow their allergy to cow’s milk, although food allergies to other substances may be lifelong",
+      "zh": "大多数宝宝最终会摆脱牛奶过敏，尽管对其他食物的过敏可能终生存在。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        6
+      ],
+      "domain": "健康",
+      "en": "Breastfeeding exclusively for the first six months of life has been shown to significantly lessen the risk and severity of food allergies in families with a strong history of them",
+      "zh": "在有强烈过敏家族史的家庭中，出生后前6个月纯母乳喂养已被证明能显著降低食物过敏风险和严重程度。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Exclusive breastfeeding or breastfeeding in combination with partially or extensively hydrolyzed infant formula also reduces the risk for eczema, a condition of excessively dry and easily irritated skin",
+      "zh": "纯母乳喂养，或母乳喂养结合部分/深度水解婴儿配方奶，也能降低湿疹风险；湿疹是皮肤过度干燥、容易受刺激的状况。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "So far, there is no evidence that avoiding certain foods while breastfeeding can help prevent your child from developing allergies or asthma",
+      "zh": "到目前为止，没有证据表明母乳喂养期间避开某些食物，可以帮助预防孩子发生过敏或哮喘。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "The exception to that might be eczema: some studies suggest that avoiding certain foods may reduce your baby’s risk for developing eczema",
+      "zh": "可能的例外是湿疹：一些研究表明，避开某些食物可能降低宝宝发生湿疹的风险。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Still, if your family has experienced severe food allergies, you might consider limiting your intake of milk and dairy products, fish, eggs, peanuts, and other nuts during pregnancy and while breastfeeding",
+      "zh": "尽管如此，如果家族有严重食物过敏史，可以考虑在孕期和母乳喂养期间限制奶制品、鱼类、鸡蛋、花生和其他坚果的摄入。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Monitor your baby carefully for skin rashes, breathing problems, unusual stools, or other allergic symptoms, and be sure to tell your pediatrician about your family’s medical history",
+      "zh": "密切观察宝宝是否有皮疹、呼吸问题、异常大便或其他过敏症状，并务必告诉儿科医生家族病史。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Food Sensitivities A few mothers notice minor reactions to other foods in their diet",
+      "zh": "食物敏感：少数妈妈注意到，宝宝对自己饮食中其他食物有轻微反应。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Some babies cry, fuss, or even nurse more often after their mother has eaten spicy or \"gassy\" foods (such as cabbage)",
+      "zh": "有些宝宝在妈妈吃了辛辣或“容易产气”的食物（如卷心菜）后，会哭闹、烦躁，甚至更频繁吃奶。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "These reactions differ from allergies in that they cause less-serious symptoms (no rashes or abnormal breathing) and almost always last less than twenty-four hours",
+      "zh": "这些反应不同于过敏，因为它们引起的症状较轻（没有皮疹或呼吸异常），而且几乎总是在24小时内结束。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "If your baby reacts negatively every time you eat a certain type of food and you find this troubling, you can just avoid that particular food temporarily",
+      "zh": "如果宝宝每次在你吃某类食物后都有不良反应，而你因此困扰，可以暂时避开这种特定食物。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If these symptoms continue on a daily basis and last for long periods, they may indicate colic rather than food sensitivity",
+      "zh": "如果这些症状每天持续、且持续很长时间，可能说明是肠绞痛而不是食物敏感。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Talk with your pediatrician about this possibility, if eliminating various foods has no effect on your child’s symptoms.",
+      "zh": "如果避开多种食物对孩子症状都没有影响，请和儿科医生讨论这种可能性。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

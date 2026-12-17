@@ -1,0 +1,459 @@
+{
+  "slug": "feeding-and-nutrition-your-4-to-5-year-old",
+  "url": "https://www.healthychildren.org/English/ages-stages/preschool/nutrition-fitness/Pages/Feeding-and-Nutrition-Your-4-to-5-Year-Old.aspx",
+  "module": "nutrition",
+  "body_en": "Children feel better when they eat well. During the preschool and kindergarten years, your child should be eating the same foods as the rest of the family. Your job as a parent is to offer foods with nutritional value in a calm environment and to have regular times for eating. Your child's job is to decide whether he or she is hungry and how much food to eat when it's offered. 8 Tips for Parents: Offer a range of healthy foods. When children eat a variety of foods, they get a balance of the vitamins they need to grow. Healthy options include fresh vegetables and fruits, low-fat dairy products (milk, yogurt, cheeses) or dairy substitutes, lean proteins (beans, chicken, turkey, fish, lean hamburger, tofu, eggs), and whole-grain cereals and bread. Don't expect children to \"clean their plates.\" Serve appropriate portion sizes, but do not expect your child to always eat everything served. Even better, let your children choose their own portion sizes. It is okay if children do not eat everything on their plates. At this age, they should learn to know when they are full. Some four-year-olds may still be picky eaters. Parents can encourage their children to try new foods, but they should not pressure eating. Offer regular meal times and sit together. Serve foods at regular meal and snack times. Try to be careful to not offer foods between these eating times. Children who are eating or \"grazing\" throughout the day may not be hungry at mealtimes, when healthier foods tend to be available. When it is meal or snack time, turn off the TV, and eat together at the table. This helps create a calm environment for eating. Limit processed food and sugary drinks. Another parent role is to limit how much processed food is in the house and to limit fast food. Most important is to limit sugary drinks. Sugary drinks include soda, juice drinks, lemonade, sweet tea, and sports drinks. Sugary drinks can lead to cavities and unhealthy weight gain. The best drinks are water and milk. The best drinks for children are water and milk (including non-dairy milk). Milk provides calcium and vitamin D to build strong bones. Ice cream is okay once in a while, but it should not be offered every day. Whole fruit is preferable to fruit juice—even if it is 100% juice—as juice is a concentrated source of sugar and low in fiber. If you offer juice, make it 100% fruit juice and limit it to 4 oz. or less per day. It is best to serve juice with a meal, as juice is more likely to cause cavities when served between meals. Small portions for small children. It is important to pay attention to portion sizes. Four- and five-year-olds need smaller servings than adults. Encourage your children to choose their own serving size, but use smaller plates, bowls, and cups. See Energy In: Recommended Food & Drink Amounts for Children. Turn off the TV—especially at mealtimes. Television advertising can be a big challenge to your child's good nutrition. Four- and five-year-olds are easily influenced by ads for unhealthy foods like sugary cereals, fast food, and sweets. The best way to avoid this is put in place a \"media curfew\" at mealtime and bedtime, putting all devices away or plugging them into a charging station for the night. Teach table manners. At this age, your child should be ready to learn basic table manners. By age four, he or she will no longer grip the fork or spoon in his or her fist and be able to hold them like an adult. With your help, he or she can begin learning the proper use of a table knife. You can also teach other table manners, such as not talking with a full mouth, using a napkin, and not reaching across another person's plate. While it's necessary to explain these rules, it's much more important to model them. Your child will watch to see how the rest of the family is behaving and follow their lead. It's easier to develop table manners if you have a family custom of eating together. Make at least one meal a day a special and pleasant family time. Have your child set the table or help in some other way in preparing the meal. Additional Information: Preschoolers' Diets Shouldn't Be Fat-Free: Here's Why Sample Menu for a Preschooler Food and TV: Not a Healthy Mix Choosing Healthy Snacks for Kids How to Shape & Manage Your Young Child's Behavior Article Body Last Updated 9/26/2016 Source Section on Obesity (Copyright © 2016 American Academy of Pediatrics) The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "verification": "stage1_en_only",
+  "verified_by": "人工逐句读原文后直接抄写完整英文结论（stage1，仅英文）",
+  "items": [
+    {
+      "n": 2,
+      "domain": "进食与营养",
+      "en": "During the preschool and kindergarten years, your child should be eating the same foods as the rest of the family",
+      "zh": "学龄前和幼儿园这几年，孩子应该和家人吃一样的食物。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "kindergarten",
+      "age_years": [],
+      "zh_round1": "在学龄前和幼儿园阶段，孩子应该和家人吃同样的食物。"
+    },
+    {
+      "n": 3,
+      "domain": "进食与营养",
+      "en": "Your job as a parent is to offer foods with nutritional value in a calm environment and to have regular times for eating",
+      "zh": "家长的任务是在轻松的氛围里提供有营养的食物，并固定吃饭时间。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "作为家长，你的职责是在平静的环境中提供有营养价值的食物，并固定在正常时间吃饭。"
+    },
+    {
+      "n": 4,
+      "domain": "进食与营养",
+      "en": "Your child's job is to decide whether he or she is hungry and how much food to eat when it's offered",
+      "zh": "孩子的任务是自己决定饿不饿、端上来后吃多少。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "孩子的职责，是决定自己饿不饿、以及端上来时吃多少。"
+    },
+    {
+      "n": 5,
+      "domain": "进食与营养",
+      "en": "When children eat a variety of foods, they get a balance of the vitamins they need to grow",
+      "zh": "孩子吃到各种各样的食物，才能获得成长所需的各种维生素，做到营养均衡。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "当孩子吃多种多样的食物时，他们就能获得成长所需各种维生素的平衡。"
+    },
+    {
+      "n": 6,
+      "domain": "进食与营养",
+      "en": "Healthy options include fresh vegetables and fruits, low-fat dairy products (milk, yogurt, cheeses) or dairy substitutes, lean proteins (beans, chicken, turkey, fish, lean hamburger, tofu, eggs), and whole-grain cereals and bread",
+      "zh": "健康的选择有：新鲜蔬果、低脂乳制品（牛奶、酸奶、奶酪）或替代品、瘦肉蛋白（豆类、鸡肉、火鸡肉、鱼、瘦牛肉、豆腐、鸡蛋），以及全谷物麦片和面包。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "健康的选择包括：新鲜蔬菜和水果、低脂乳制品（牛奶、酸奶、奶酪）或乳制品替代品、瘦肉蛋白（豆类、鸡肉、火鸡、鱼、瘦汉堡肉、豆腐、鸡蛋），以及全谷物麦片和面包。"
+    },
+    {
+      "n": 7,
+      "domain": "进食与营养",
+      "en": "Don't expect children to \"clean their plates.\" Serve appropriate portion sizes, but do not expect your child to always eat everything served",
+      "zh": "别指望孩子「光盘」。按合适的量盛，但别期待他每次都吃光。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "别指望孩子「把盘子吃光」。按合适的份量盛饭，但不要期待孩子总把端上来的都吃完。"
+    },
+    {
+      "n": 8,
+      "domain": "进食与营养",
+      "en": "Even better, let your children choose their own portion sizes",
+      "zh": "更好的是让孩子自己决定盛多少。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "更好的做法，是让孩子自己选择份量。",
+      "dup_of": "feeding-and-nutrition-your-4-to-5-year-old/34",
+      "dup_reason": "同义：孩子自己决定盛多少；保留含小号餐具建议的 n=34"
+    },
+    {
+      "n": 10,
+      "domain": "进食与营养",
+      "en": "At this age, they should learn to know when they are full",
+      "zh": "这个年龄，他该学会感觉到自己吃饱了。",
+      "kind": "里程碑",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "这个年龄，他们应该学会知道自己什么时候吃饱了。"
+    },
+    {
+      "n": 12,
+      "domain": "进食与营养",
+      "en": "Parents can encourage their children to try new foods, but they should not pressure eating",
+      "zh": "家长可以鼓励孩子尝新食物，但别给压力。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "家长可以鼓励孩子尝试新食物，但不该施加压力。"
+    },
+    {
+      "n": 13,
+      "domain": "进食与营养",
+      "en": "Offer regular meal times and sit together",
+      "zh": "固定用餐时间，全家人坐一起吃。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "固定用餐时间，并坐在一起吃。"
+    },
+    {
+      "n": 14,
+      "domain": "进食与营养",
+      "en": "Serve foods at regular meal and snack times",
+      "zh": "正餐和加餐都按固定时间提供。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "在固定的正餐和加餐时间提供食物。"
+    },
+    {
+      "n": 15,
+      "domain": "进食与营养",
+      "en": "Try to be careful to not offer foods between these eating times",
+      "zh": "尽量别在这些吃饭时间之外再给食物。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "尽量注意不要在这些吃饭时间之外给食物。"
+    },
+    {
+      "n": 16,
+      "domain": "进食与营养",
+      "en": "Children who are eating or \"grazing\" throughout the day may not be hungry at mealtimes, when healthier foods tend to be available",
+      "zh": "一天到晚不停吃、零食不离手的孩子，到了饭点可能就不饿，而更有营养的食物往往正是在饭点供应。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "一整天都在吃或「零食不停」的孩子，到了饭点可能不饿，而更有营养的食物往往正是在饭点提供的。"
+    },
+    {
+      "n": 17,
+      "domain": "进食与营养",
+      "en": "When it is meal or snack time, turn off the TV, and eat together at the table",
+      "zh": "吃饭或加点心时，关掉电视，一家人坐到餐桌旁一起吃。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "到了吃饭或加餐时间，关掉电视，一起坐在餐桌旁吃。"
+    },
+    {
+      "n": 20,
+      "domain": "进食与营养",
+      "en": "Another parent role is to limit how much processed food is in the house and to limit fast food",
+      "zh": "家长的另一项任务，是限制家里的加工食品和快餐。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "家长的另一个职责，是限制家里的加工食品量，并限制快餐。"
+    },
+    {
+      "n": 21,
+      "domain": "进食与营养",
+      "en": "Most important is to limit sugary drinks",
+      "zh": "最重要的是少喝含糖饮料。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "最重要的是限制含糖饮料。"
+    },
+    {
+      "n": 23,
+      "domain": "进食与营养",
+      "en": "Sugary drinks can lead to cavities and unhealthy weight gain",
+      "zh": "含糖饮料会导致蛀牙和不健康的体重增长。",
+      "kind": "事实澄清",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "含糖饮料会导致蛀牙和不健康的体重增长。"
+    },
+    {
+      "n": 24,
+      "domain": "进食与营养",
+      "en": "The best drinks are water and milk",
+      "zh": "最好的饮料是白开水和牛奶。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "最好的饮品是水和牛奶。"
+    },
+    {
+      "n": 26,
+      "domain": "进食与营养",
+      "en": "Milk provides calcium and vitamin D to build strong bones",
+      "zh": "牛奶提供钙和维生素 D，帮孩子长出结实的骨骼。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "牛奶提供钙和维生素 D，帮助长健壮的骨骼。"
+    },
+    {
+      "n": 28,
+      "domain": "进食与营养",
+      "en": "Whole fruit is preferable to fruit juice—even if it is 100% juice—as juice is a concentrated source of sugar and low in fiber",
+      "zh": "吃完整水果优于喝果汁——哪怕是 100% 纯果汁；因为果汁糖分集中、纤维少。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "完整水果优于果汁——即使是 100% 纯果汁；因为果汁是浓缩的糖来源，纤维含量低。"
+    },
+    {
+      "n": 29,
+      "domain": "进食与营养",
+      "en": "If you offer juice, make it 100% fruit juice and limit it to 4 oz. or less per day",
+      "zh": "要给就给 100% 纯果汁，而且每天不超过 4 盎司（约 120 毫升）。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "如果给果汁，要给 100% 纯果汁，并限制在每天 4 盎司（约 120 毫升）或更少。"
+    },
+    {
+      "n": 30,
+      "domain": "进食与营养",
+      "en": "It is best to serve juice with a meal, as juice is more likely to cause cavities when served between meals",
+      "zh": "果汁最好随餐喝，两餐之间喝更容易蛀牙。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "最好随餐喝果汁，因为在两餐之间喝果汁更容易导致蛀牙。"
+    },
+    {
+      "n": 32,
+      "domain": "进食与营养",
+      "en": "It is important to pay attention to portion sizes",
+      "zh": "注意份量很重要。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "注意份量很重要。"
+    },
+    {
+      "n": 33,
+      "domain": "进食与营养",
+      "en": "Four- and five-year-olds need smaller servings than adults",
+      "zh": "四五岁孩子需要的份量比成人小。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "四五岁孩子需要的份量比成人小。"
+    },
+    {
+      "n": 34,
+      "domain": "进食与营养",
+      "en": "Encourage your children to choose their own serving size, but use smaller plates, bowls, and cups",
+      "zh": "鼓励孩子自己决定盛多少，但用小一号的盘子、碗和杯子。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "鼓励孩子自己选择份量大小，但要用小号的盘子、碗和杯子。"
+    },
+    {
+      "n": 36,
+      "domain": "屏幕与媒体",
+      "en": "Turn off the TV—especially at mealtimes",
+      "zh": "关掉电视——吃饭时尤其要关。",
+      "kind": "行动建议",
+      "value": "核心",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "关掉电视——尤其是在吃饭时。",
+      "dup_of": "feeding-and-nutrition-your-4-to-5-year-old/17",
+      "dup_reason": "同义：吃饭时关电视；保留含全家同桌的 n=17"
+    },
+    {
+      "n": 38,
+      "domain": "屏幕与媒体",
+      "en": "Four- and five-year-olds are easily influenced by ads for unhealthy foods like sugary cereals, fast food, and sweets",
+      "zh": "四五岁孩子很容易被不健康食品的广告打动，比如含糖麦片、快餐和甜食。",
+      "kind": "事实澄清",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "四五岁孩子很容易受不健康食品广告的影响，比如含糖麦片、快餐和甜食。"
+    },
+    {
+      "n": 39,
+      "domain": "屏幕与媒体",
+      "en": "The best way to avoid this is put in place a \"media curfew\" at mealtime and bedtime, putting all devices away or plugging them into a charging station for the night",
+      "zh": "最好的办法是定下「媒体宵禁」：吃饭和睡前把所有设备收起来，或插到充电站过夜。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "避免这种情况的最好办法，是在吃饭和睡觉时实行「媒体宵禁」：把所有设备收起来，或插到充电站过夜。"
+    },
+    {
+      "n": 41,
+      "domain": "综合",
+      "en": "At this age, your child should be ready to learn basic table manners",
+      "zh": "这个年龄，孩子应该可以开始学基本的餐桌礼仪了。",
+      "kind": "里程碑",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "这个年龄，孩子应该已经准备好学习基本的餐桌礼仪。"
+    },
+    {
+      "n": 42,
+      "domain": "综合",
+      "en": "By age four, he or she will no longer grip the fork or spoon in his or her fist and be able to hold them like an adult",
+      "zh": "到四岁，他不再攥着叉子或勺子，能像大人一样拿。",
+      "kind": "里程碑",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "到四岁时，他或她不再用拳头握叉子或勺子，能像成人一样拿。"
+    },
+    {
+      "n": 44,
+      "domain": "综合",
+      "en": "You can also teach other table manners, such as not talking with a full mouth, using a napkin, and not reaching across another person's plate. While it's necessary to explain these rules, it's much more important to model them",
+      "zh": "还可以教其他礼仪，比如嘴里有东西别说话、用餐巾、别伸手越过别人的盘子。讲解这些规则固然要，但自己以身作则更重要。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "你还可以教其他餐桌礼仪，比如嘴里有食物时不要说话、使用餐巾、不要伸手越过别人的盘子。虽然解释这些规则是必要的，但以身作则重要得多。"
+    },
+    {
+      "n": 47,
+      "domain": "综合",
+      "en": "It's easier to develop table manners if you have a family custom of eating together",
+      "zh": "家里如果有一起吃饭的习惯，孩子更容易学会餐桌礼仪。",
+      "kind": "行动建议",
+      "value": "辅助",
+      "age_label": "4-to 5-Year-Olds",
+      "age_years": [
+        4,
+        5
+      ],
+      "zh_round1": "如果家里有一起吃饭的习惯，培养餐桌礼仪会更容易。"
+    }
+  ]
+}

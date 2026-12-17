@@ -1,0 +1,286 @@
+{
+  "id": "aap-baby-newborn-behavior",
+  "stage": "baby",
+  "module": "newborn",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/How-Your-Newborn-Behaves.aspx",
+  "title_en": "Newborn Behavior: Your Baby's Posture, Sounds & Senses",
+  "updated": "2026-11-30",
+  "body_en": "​Lying in your arms or in the crib beside you, your newborn makes a tight little bundle. Just as they did in the womb, they’ll keep their arms and legs bent up close to their body and their fingers tightly clenched, although you should be able to gently straighten them. Their feet will naturally curve inward. It may take several weeks for their body to unfold from this preferred fetal position.\nMaking & hearing sounds\nYou’ll have to wait even longer for them to make the cooing or babbling sounds we think of as \"baby talk.\" However, from the beginning they’ll be very noisy. Besides crying when something is wrong, your newborn will have a wide variety of grunts, squeaks, sighs, sneezes and hiccups. (You may even remember the hiccups from pregnancy!) \nMany of these sounds, just like their sudden movements, are reactions to disturbances around them; a shrill sound or a strong odor may be all it takes to make them jump or cry. These reactions, as well as more subtle ones, are signs of how your baby’s senses are functioning at birth. \nAfter all those months in the womb, they’ll quickly recognize their mother’s voice (and possibly their partner’s, as well). If you play soothing music, they may become quiet as they listen or move gently in time with it.\nSmell, taste & vision\nBy using smell and taste, your newborn is able to distinguish breast milk from other liquids. You may notice your baby start to root when you hold them because you smell of breast milk. Your baby’s vision will be best within an 8- to 12-inch (20.3 to 30.5 cm) range, which means they can see your face well as you hold and feed them.\n Is it normal for newborns to look cross-eyed sometimes?\nWhen you are farther away, their eyes may wander, giving a cross-eyed appearance. Don't worry about this during the first couple of months. Between 2 and 3 months of age, your newborn's eye muscles will mature, their vision will improve, and both eyes will stay focused on the same thing more of the time. If this does not, bring it to the attention of your baby’s pediatrician.\nCan newborns see colors right away?\nWhile able to tell light from dark at birth, your newborn ill not yet see the full range of colors. Young infants who are shown a pattern of black and white or sharply contrasting colors may study them with interest. However, they are not likely to respond at all when shown a picture with lots of closely related colors.\nSense of touch\nPerhaps the newborn's most important sense is touch. After months of being in the womb, your baby is now exposed to all sorts of new sensations — some harsh, some comforting. While they may cringe at a sudden gust of cold air, they'll love the feel of a soft blanket and the warmth of your arms around them. \nHolding your baby gives them as much pleasure as it does you. It will give them a sense of security and comfort, and tell them they are loved. Research shows that close emotional bonding actually will promote his growth and development.\nKey takeaways for parents\n• In the first few weeks, newborn babies unfold arms, legs, hands and feet from the clenched fetal position. \n• A newborn's grunts, squeaks, sighs, sneezes, hiccups and sudden movements are signs of how your baby’s senses are functioning.\n• Holding your baby gives them a sense of security and comfort, and helps promote their growth and development.\n Article Body\n Last Updated\n 11/30/2026\n Source\n Adapted from Caring for Your Baby and Young Child: Birth to Age Five 8th edition (Copyright © 2024 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "​Lying in your arms or in the crib beside you, your newborn makes a tight little bundle",
+      "zh": "躺在你怀里或婴儿床里，新生儿会缩成一个紧紧的小团。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "Just as they did in the womb, they’ll keep their arms and legs bent up close to their body and their fingers tightly clenched, although you should be able to gently straighten them",
+      "zh": "像在子宫里一样，他会把手臂和腿弯曲贴紧身体、手指紧握，不过你应该能轻轻把它们伸直。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "运动",
+      "en": "Their feet will naturally curve inward",
+      "zh": "双脚会自然向内弯。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "运动",
+      "en": "It may take several weeks for their body to unfold from this preferred fetal position",
+      "zh": "身体从偏好的胎儿姿势舒展开来，可能需要几周时间。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        3
+      ],
+      "domain": "语言",
+      "en": "Making & hearing sounds You’ll have to wait even longer for them to make the cooing or babbling sounds we think of as \"baby talk.\" However, from the beginning they’ll be very noisy",
+      "zh": "要等更久才会听到我们熟悉的“儿语”咕咕声和喃语；但从一开始宝宝就很“吵”。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "语言",
+      "en": "Besides crying when something is wrong, your newborn will have a wide variety of grunts, squeaks, sighs, sneezes and hiccups. (You may even remember the hiccups from pregnancy!) Many of these sounds, just like their sudden movements, are reactions to disturbances around them; a shrill sound or a strong odor may be all it takes to make them jump or cry",
+      "zh": "除了哭，新生儿还会发出各种咕哝、吱声、叹气、打喷嚏和打嗝的声音；这些声音和突然的动作一样，是对周围干扰的反应，尖锐声响或强烈气味就可能让他一跳或哭起来。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "These reactions, as well as more subtle ones, are signs of how your baby’s senses are functioning at birth",
+      "zh": "这些以及更细微的反应，显示宝宝出生时各种感官的运作情况。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "After all those months in the womb, they’ll quickly recognize their mother’s voice (and possibly their partner’s, as well)",
+      "zh": "在子宫里待了那么久之后，他会很快认出妈妈的声音（可能还有伴侣的）。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "If you play soothing music, they may become quiet as they listen or move gently in time with it",
+      "zh": "播放舒缓的音乐时，他可能会安静地听，或随着节奏轻轻动。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "嗅觉与触觉",
+      "en": "Smell, taste & vision By using smell and taste, your newborn is able to distinguish breast milk from other liquids",
+      "zh": "靠嗅觉和味觉，新生儿能分辨母乳和其他液体。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "嗅觉与触觉",
+      "en": "You may notice your baby start to root when you hold them because you smell of breast milk",
+      "zh": "你抱着他时，他可能因为你身上有母乳味而开始觅食。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "视觉与听觉",
+      "en": "Your baby’s vision will be best within an 8- to 12-inch (20.3 to 30.5 cm) range, which means they can see your face well as you hold and feed them",
+      "zh": "宝宝视力最好的范围是 20–30 厘米（8–12 英寸），也就是说你抱着或喂他时，他能看清你的脸。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        3
+      ],
+      "domain": "视觉与听觉",
+      "en": "Is it normal for newborns to look cross-eyed sometimes?",
+      "zh": "新生儿有时会看起来对眼，这正常吗？",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "视觉与听觉",
+      "en": "When you are farther away, their eyes may wander, giving a cross-eyed appearance",
+      "zh": "看远处时，他的眼睛可能游移，显得像对眼。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "视觉与听觉",
+      "en": "Don't worry about this during the first couple of months",
+      "zh": "头两个月不必担心这个。",
+      "kind": "事实澄清"
+    },
+    {
+      "age_months": [
+        2,
+        3
+      ],
+      "domain": "视觉与听觉",
+      "en": "Between 2 and 3 months of age, your newborn's eye muscles will mature, their vision will improve, and both eyes will stay focused on the same thing more of the time",
+      "zh": "2 到 3 个月时，眼部肌肉成熟、视力改善，双眼会更经常地聚焦在同一物体上。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        2,
+        3
+      ],
+      "domain": "就医",
+      "en": "If this does not, bring it to the attention of your baby’s pediatrician",
+      "zh": "如果到时还没有改善，要告诉儿科医生。",
+      "kind": "警示信号"
+    },
+    {
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "视觉与听觉",
+      "en": "Can newborns see colors right away?",
+      "zh": "新生儿一出生就能看见颜色吗？",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        2
+      ],
+      "domain": "视觉与听觉",
+      "en": "While able to tell light from dark at birth, your newborn ill not yet see the full range of colors",
+      "zh": "出生时能分辨明暗，但还不能看到完整的颜色范围。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        3
+      ],
+      "domain": "视觉与听觉",
+      "en": "Young infants who are shown a pattern of black and white or sharply contrasting colors may study them with interest",
+      "zh": "给他看黑白或对比强烈的图案，他可能会很有兴趣地盯着看。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        3
+      ],
+      "domain": "视觉与听觉",
+      "en": "However, they are not likely to respond at all when shown a picture with lots of closely related colors",
+      "zh": "但给他看颜色相近的图案，他可能完全没有反应。",
+      "kind": "里程碑"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "嗅觉与触觉",
+      "en": "Sense of touch Perhaps the newborn's most important sense is touch",
+      "zh": "也许新生儿最重要的感官是触觉。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "嗅觉与触觉",
+      "en": "After months of being in the womb, your baby is now exposed to all sorts of new sensations — some harsh, some comforting",
+      "zh": "在子宫里待了几个月后，宝宝现在接触到各种新感觉——有些刺激，有些舒服。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "嗅觉与触觉",
+      "en": "While they may cringe at a sudden gust of cold air, they'll love the feel of a soft blanket and the warmth of your arms around them",
+      "zh": "一阵冷风会让他退缩，但柔软毯子的触感和你怀抱的温暖会让他喜欢。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "社交情绪",
+      "en": "Holding your baby gives them as much pleasure as it does you",
+      "zh": "抱着宝宝带给他的快乐，和你一样多。",
+      "kind": "发展描述"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "社交情绪",
+      "en": "It will give them a sense of security and comfort, and tell them they are loved",
+      "zh": "抱抱给他安全感和舒适感，也告诉他自己被爱着。",
+      "kind": "行动建议"
+    },
+    {
+      "age_months": [
+        0,
+        1
+      ],
+      "domain": "社交情绪",
+      "en": "Research shows that close emotional bonding actually will promote his growth and development",
+      "zh": "研究表明，亲密的情感联结实际上能促进他的成长和发育。",
+      "kind": "发展描述"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

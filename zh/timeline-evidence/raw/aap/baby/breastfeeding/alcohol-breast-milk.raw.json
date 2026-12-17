@@ -1,0 +1,335 @@
+{
+  "id": "aap-baby-alcohol-breast-milk",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Alcohol-Breast-Milk.aspx",
+  "title_en": "Alcohol & Breast Milk: Is It Safe to Drink While Breastfeeding?",
+  "updated": "2026-11-16",
+  "body_en": "​Alcohol passes through your breast milk to your baby. That's why the American Academy of Pediatrics (AAP) recommends avoiding drinking alcohol while breastfeeding.\n5 reasons to avoid alcohol while breastfeeding:\nDrinking beer does not increase your milk supply, as urban myth(s) suggests. \nConsuming alcohol of any kind may decrease the amount of milk your baby drinks.\nAlcohol can change the taste of your milk, and some babies may not like it.\nBreastfeeding your baby while consuming alcohol can pose a risk to your infant if he or they consume breast milk with alcohol.\nExpressing or pumping milk after drinking alcohol, and then discarding it (\"pumping and dumping\"), does NOT reduce the amount of alcohol present in your milk quicker. As your alcohol blood level falls over time, the level of alcohol in your breast milk will also decrease. Breast milk continues to contain alcohol if alcohol is still in your bloodstream.\nIf you choose to have an alcoholic drink while breastfeeding:\n If you are going to have an alcohol containing beverage, it is best to do so just after you nurse or pump milk rather than before.\n Breastfeeding or pumping breast milk is OK 2 hours after your last drink. That way, your body will have as much time as possible to rid itself of the alcohol before the next feeding and less will reach your infant. \nAlso remember that caring for a baby while intoxicated is not safe. Drinking alcohol could impair your judgment and your ability to safely care for your baby. If you drink excessively, arrange for a sober adult to care for your baby during this time.\nMore things to avoid when breastfeeding\nCaffeine \nBreast milk usually contains less than 1% of the caffeine ingested by the mom. If you drink no more than three cups of coffee spread throughout the day, there is little to no caffeine detected in the baby's urine. However, if you feel that your infant becomes more fussy or irritable when you consume excessive amounts of caffeine―usually more than five caffeinated beverages per day―consider decreasing your intake.\nFoods that may contain mercury \nMost people are not affected by these tiny amounts of mercury, but mercury can cause damage to the nervous system in babies and small children. The American College of Obstetricians and Gynecologists (ACOG) encourages breastfeeding mothers to follow the FDA and U.S. Environmental Protection Agency (EPA) advice regarding fish consumption:\nEat 2-3 servings a week (8 to 12 ounces in total) of a variety of fish\nEat only 1 serving a week (no more than 6 ounces) of some fish, such as albacore (white) tuna and fish with similar mercury concentrations to albacore (white) tuna\nAvoid certain fish with the highest mercury concentrations\nCheck for advisories for fish caught by family and friends and where no advisories exist; limit eating those fish to one serving a week and do not eat other fish that week.\nMarijuana \nNo amount of marijuana has been proven safe to use during pregnancy or while breastfeeding. You may pass the chemicals from marijuana to your baby through breastmilk. A study in the September 2018 Pediatrics confirms earlier findings that THC can transfer into breastmilk. The AAP also reminds that a mother's ability to care for an infant may be impaired while using marijuana. Bottomline: If you are breastfeeding, don't use marijuana.\nTobacco, including e-cigarettes \nInhaled nicotine enters a mother's blood through her lungs, and then easily passes into breastmilk. Research shows that nicotine in a mother's breastmilk can affect infant sleep pattern. Nicotine is also thought to decrease milk supply in nursing mothers, possibly by lowering levels of the breastmilk-stimulating hormone prolactin.\nNote: Because of the many benefits breastfeeding has for infants and moms, the AAP and the ACOG recommend breastfeeding even if you continue to use e-cigarettes. If it's not the right time for you to quit, make a plan to reduce your baby's exposure to cigarette smoke. Learn more here.\n Article Body\n Last Updated\n 11/16/2026\n Source\n American Academy of Pediatrics (Copyright © 2026)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "​Alcohol passes through your breast milk to your baby",
+      "zh": "酒精会通过你的乳汁传给宝宝。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "That's why the American Academy of Pediatrics (AAP) recommends avoiding drinking alcohol while breastfeeding. 5 reasons to avoid alcohol while breastfeeding: Drinking beer does not increase your milk supply, as urban myth(s) suggests",
+      "zh": "因此美国儿科学会建议母乳喂养期间避免饮酒。母乳喂养期间避免饮酒的5个理由：正如城市传言所说，喝啤酒并不会增加奶量。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Consuming alcohol of any kind may decrease the amount of milk your baby drinks",
+      "zh": "摄入任何种类的酒精都可能减少宝宝喝下的奶量。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Alcohol can change the taste of your milk, and some babies may not like it",
+      "zh": "酒精会改变乳汁的味道，有些宝宝可能不喜欢。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Breastfeeding your baby while consuming alcohol can pose a risk to your infant if he or they consume breast milk with alcohol",
+      "zh": "饮酒时给宝宝喂奶，如果宝宝摄入了含酒精的乳汁，可能给婴儿带来风险。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Expressing or pumping milk after drinking alcohol, and then discarding it (\"pumping and dumping\"), does NOT reduce the amount of alcohol present in your milk quicker",
+      "zh": "饮酒后挤奶或吸奶再丢掉（“挤出丢弃”），并不会更快减少乳汁中的酒精含量。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "As your alcohol blood level falls over time, the level of alcohol in your breast milk will also decrease",
+      "zh": "随着血液中的酒精水平随时间下降，乳汁中的酒精水平也会下降。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Breast milk continues to contain alcohol if alcohol is still in your bloodstream",
+      "zh": "只要血液中还有酒精，乳汁就会继续含有酒精。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "If you choose to have an alcoholic drink while breastfeeding: If you are going to have an alcohol containing beverage, it is best to do so just after you nurse or pump milk rather than before",
+      "zh": "如果你选择在母乳喂养期间喝含酒精饮品：最好在喂奶或吸奶之后喝，而不是之前。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Breastfeeding or pumping breast milk is OK 2 hours after your last drink",
+      "zh": "最后一次饮酒2小时后，喂奶或吸奶是可以的。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "That way, your body will have as much time as possible to rid itself of the alcohol before the next feeding and less will reach your infant",
+      "zh": "这样，你的身体在下一次喂奶前有尽可能多的时间清除酒精，进入宝宝体内的酒精也会更少。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Also remember that caring for a baby while intoxicated is not safe",
+      "zh": "还要记住，醉酒时照顾宝宝并不安全。",
+      "kind": "安全提示"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Drinking alcohol could impair your judgment and your ability to safely care for your baby",
+      "zh": "饮酒会损害你的判断力和安全照顾宝宝的能力。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If you drink excessively, arrange for a sober adult to care for your baby during this time",
+      "zh": "如果你饮酒过量，请在这段时间安排一位清醒的成年人照顾宝宝。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "More things to avoid when breastfeeding Caffeine Breast milk usually contains less than 1% of the caffeine ingested by the mom",
+      "zh": "母乳喂养时还要避免的事项：咖啡因。乳汁中通常只含有妈妈摄入咖啡因的不到1%。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "If you drink no more than three cups of coffee spread throughout the day, there is little to no caffeine detected in the baby's urine",
+      "zh": "如果你一天不超过三杯咖啡，并且分散在一天中喝，宝宝尿液里几乎检测不到咖啡因。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "However, if you feel that your infant becomes more fussy or irritable when you consume excessive amounts of caffeine―usually more than five caffeinated beverages per day―consider decreasing your intake",
+      "zh": "不过，如果你觉得摄入过多咖啡因（通常每天超过五杯含咖啡因饮料）后宝宝变得更烦躁或易怒，可以考虑减少摄入。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Foods that may contain mercury Most people are not affected by these tiny amounts of mercury, but mercury can cause damage to the nervous system in babies and small children",
+      "zh": "可能含汞的食物：大多数人不会受到这些微量汞的影响，但汞会损害婴儿和幼儿的神经系统。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "The American College of Obstetricians and Gynecologists (ACOG) encourages breastfeeding mothers to follow the FDA and U.S. Environmental Protection Agency (EPA) advice regarding fish consumption: Eat 2-3 servings a week (8 to 12 ounces in total) of a variety of fish Eat only 1 serving a week (no more than 6 ounces) of some fish, such as albacore (white) tuna and fish with similar mercury concentrations to albacore (white) tuna Avoid certain fish with the highest mercury concentrations Check for advisories for fish caught by family and friends and where no advisories exist; limit eating those fish to one serving a week and do not eat other fish that week",
+      "zh": "美国妇产科医师学会鼓励母乳喂养的妈妈遵循美国食品药品监督管理局和美国环境保护署关于吃鱼的建议：每周吃2到3份（总量8到12盎司）多种鱼类；某些鱼每周只吃1份（不超过6盎司），例如长鳍金枪鱼（白肉金枪鱼）和汞浓度类似的鱼；避免食用某些汞浓度最高的鱼；家人朋友钓的鱼以及没有通告的水域捕捞的鱼，要查询食用建议；没有建议时，每周只吃一份这类鱼，并且那一周不要再吃其他鱼。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Marijuana No amount of marijuana has been proven safe to use during pregnancy or while breastfeeding",
+      "zh": "大麻：没有任何剂量的大麻被证明在怀孕或母乳喂养期间使用是安全的。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "You may pass the chemicals from marijuana to your baby through breastmilk",
+      "zh": "你可能通过乳汁把大麻中的化学物质传给宝宝。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "A study in the September 2018 Pediatrics confirms earlier findings that THC can transfer into breastmilk",
+      "zh": "2018年9月《儿科学》上的一项研究证实了之前的发现：四氢大麻酚可以进入乳汁。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "The AAP also reminds that a mother's ability to care for an infant may be impaired while using marijuana",
+      "zh": "美国儿科学会还提醒，使用大麻时，母亲照顾婴儿的能力可能受损。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Bottomline: If you are breastfeeding, don't use marijuana",
+      "zh": "结论：如果你正在母乳喂养，不要使用大麻。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 25,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "Tobacco, including e-cigarettes Inhaled nicotine enters a mother's blood through her lungs, and then easily passes into breastmilk",
+      "zh": "烟草，包括电子烟：吸入的尼古丁通过肺部进入母亲血液，然后很容易进入乳汁。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 26,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "睡眠",
+      "en": "Research shows that nicotine in a mother's breastmilk can affect infant sleep pattern",
+      "zh": "研究表明，母亲乳汁中的尼古丁会影响婴儿的睡眠模式。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 27,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Nicotine is also thought to decrease milk supply in nursing mothers, possibly by lowering levels of the breastmilk-stimulating hormone prolactin",
+      "zh": "尼古丁还被认为会降低哺乳妈妈的奶量，可能是通过降低刺激乳汁分泌的催乳素水平。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 28,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Note: Because of the many benefits breastfeeding has for infants and moms, the AAP and the ACOG recommend breastfeeding even if you continue to use e-cigarettes",
+      "zh": "注意：由于母乳喂养对婴儿和妈妈有很多好处，美国儿科学会和美国妇产科医师学会建议，即使你继续使用电子烟，也仍然进行母乳喂养。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 29,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If it's not the right time for you to quit, make a plan to reduce your baby's exposure to cigarette smoke",
+      "zh": "如果现在还不是你戒烟的合适时机，请制定计划，减少宝宝接触香烟烟雾。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

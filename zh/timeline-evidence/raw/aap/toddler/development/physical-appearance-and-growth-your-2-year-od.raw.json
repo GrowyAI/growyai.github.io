@@ -1,0 +1,232 @@
+{
+  "id": "aap-toddler-physical-appearance-and-growth-your-2-year-od",
+  "stage": "toddler",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Physical-Appearance-and-Growth-Your-2-Year-Od.aspx",
+  "title_en": "Physical Appearance and Growth at Age 2",
+  "updated": "2026-11-10",
+  "body_en": "At 2 years old, your child continues their remarkable physical transformation from baby to child. \nThe most dramatic change will occur in their body proportions. As an infant, they had a relatively large head and short legs and arms; now their head will grow more slowly. Their height will increase quickly, primarily in their legs and, to some degree, the rest of their body. With these changes in growth, their body and legs will look much more in proportion. \nWhy your toddler looks taller and leaner \nAs your child grows, it is normal for body fat to become less noticeable and for arms and legs to appear more slender and the face less round. Even the pads of fat under the foot arches, which had been giving the appearance of flat feet, may begin to disappear.\nChanges in posture and muscle strength at age 2 \nTheir posture will change, as well, during this time. The pudgy, babyish look of a toddler was partly due to their posture, particularly his protruding abdomen and inwardly curving lower back. But as muscle tone improves and their posture becomes more erect, they tend to develop a longer, leaner, stronger appearance. \nHow much do 2-year-olds typically grow? \nYour child will continue to grow steadily. Preschoolers grow an average of 2 1⁄2 inches (6 cm) annually and gain about 4 pounds (2 kg) each year. Tracking your child's height and weight on a growth chart can help you see how they're growing over time. If your child seems to stop growing or grows much more slowly than expected, talk with your pediatrician. They probably will tell you there is no need to become overly concerned, as some healthy children just may not grow as quickly during their second and third years as others.\nWhen to talk with your pediatrician about growth concerns \nLess commonly, this pause in growth during the toddler or preschool years may signal something else — a recurrent infection or a chronic health problem such as kidney or liver disease. In rare cases, slow growth may be due to a disorder of one of the hormone glands or to gastrointestinal complications of some chronic illnesses. Your pediatrician will take all of these things into consideration when they examine your child.\nWhy 2-year-olds sometimes eat less than expected \nDon’t be surprised if your 2-year-old eats less than you think they should. Children generally need fewer calories at this time because they’re growing more slowly.\n Don’t worry if your child shows less interest in food at any particular meal. Continue to offer a nutritious variety of foods and make mealtime is a quiet, engaging time together. Over time, this helps your child learn to listen to their hunger and fullness cues and eat what their body needs. \nKey takeaways for parents\nYour toddler's body is becoming more childlike. As your 2-year-old grows, they'll likely look taller and leaner as baby fat decreases and their body proportions become more balanced.\nGrowth may be slower, but it's usually steady. Most children continue growing at a predictable pace. Tracking height and weight over time can help you and your pediatrician monitor healthy growth.\nChanges in appetite are normal. Many 2-year-olds eat less than parents expect. Offering a variety of nutritious foods and keeping mealtimes positive can help support healthy eating habits.\n Article Body\n Last Updated\n 11/10/2026\n Source\n Caring for Your Baby and Young Child: Birth to Age 5, 8th Edition (Copyright © 2024 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 3,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "健康",
+      "en": "As an infant, they had a relatively large head and short legs and arms; now their head will grow more slowly",
+      "zh": "婴儿期头相对大、四肢短，现在头长得慢了",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "健康",
+      "en": "Their height will increase quickly, primarily in their legs and, to some degree, the rest of their body",
+      "zh": "身高快速增长，主要在腿部",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "健康",
+      "en": "Why your toddler looks taller and leaner As your child grows, it is normal for body fat to become less noticeable and for arms and legs to appear more slender and the face less round",
+      "zh": "身体脂肪变不明显、四肢显得更细、脸没那么圆，是正常的",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "健康",
+      "en": "Even the pads of fat under the foot arches, which had been giving the appearance of flat feet, may begin to disappear",
+      "zh": "足弓下原本显得扁平的脂肪垫可能开始消失",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "The pudgy, babyish look of a toddler was partly due to their posture, particularly his protruding abdomen and inwardly curving lower back",
+      "zh": "幼儿期圆胖的样子部分是姿势造成的——腹部突出、腰部内弯",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "运动",
+      "en": "But as muscle tone improves and their posture becomes more erect, they tend to develop a longer, leaner, stronger appearance",
+      "zh": "随着肌张力改善、姿势更直，孩子会显得更高、更瘦、更强壮",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        36,
+        48
+      ],
+      "domain": "健康",
+      "en": "Preschoolers grow an average of 2 1⁄2 inches (6 cm) annually and gain about 4 pounds (2 kg) each year",
+      "zh": "学龄前儿童平均每年长约 2.5 英寸（6 厘米）、重约 4 磅（2 公斤）",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "健康",
+      "en": "Tracking your child's height and weight on a growth chart can help you see how they're growing over time",
+      "zh": "在生长曲线上追踪身高体重，能看出随时间的生长趋势",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "就医",
+      "en": "If your child seems to stop growing or grows much more slowly than expected, talk with your pediatrician",
+      "zh": "如果孩子似乎停止生长或长得比预期慢很多，去问儿科医生",
+      "kind": "警示信号",
+      "value": "核心"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "就医",
+      "en": "They probably will tell you there is no need to become overly concerned, as some healthy children just may not grow as quickly during their second and third years as others",
+      "zh": "医生多半会说不用太担心，有些健康孩子在两三岁长得就是没别人快",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "就医",
+      "en": "When to talk with your pediatrician about growth concerns Less commonly, this pause in growth during the toddler or preschool years may signal something else — a recurrent infection or a chronic health problem such as kidney or liver disease",
+      "zh": "较少见的情况是，幼儿期生长停滞可能预示反复感染或慢性病（如肝肾疾病）",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "就医",
+      "en": "In rare cases, slow growth may be due to a disorder of one of the hormone glands or to gastrointestinal complications of some chronic illnesses",
+      "zh": "极少数情况是激素腺体疾病或慢性病的胃肠道并发症",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Why 2-year-olds sometimes eat less than expected Don’t be surprised if your 2-year-old eats less than you think they should",
+      "zh": "2 岁孩子吃得比你想的少，不用惊讶",
+      "kind": "发展描述",
+      "value": "核心"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Children generally need fewer calories at this time because they’re growing more slowly",
+      "zh": "这时孩子长得慢了，通常需要的热量更少",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Don’t worry if your child shows less interest in food at any particular meal",
+      "zh": "某一顿饭孩子对食物兴趣不大，不用担心",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Continue to offer a nutritious variety of foods and make mealtime is a quiet, engaging time together",
+      "zh": "继续提供营养丰富的多样食物，让用餐时间安静而愉快",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Over time, this helps your child learn to listen to their hunger and fullness cues and eat what their body needs",
+      "zh": "久而久之，孩子能学会听从饥饱信号，吃到身体需要的量",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 30,
+      "age_months": [
+        24,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Changes in appetite are normal",
+      "zh": "食欲变化是正常的",
+      "kind": "发展描述",
+      "value": "辅助"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

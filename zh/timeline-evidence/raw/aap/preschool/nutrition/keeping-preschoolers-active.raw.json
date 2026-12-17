@@ -1,0 +1,376 @@
+{
+  "id": "aap-preschool-keeping-preschoolers-active",
+  "stage": "preschool",
+  "module": "nutrition",
+  "url": "https://www.healthychildren.org/English/ages-stages/preschool/nutrition-fitness/Pages/Keeping-Preschoolers-Active.aspx",
+  "title_en": "How to Keep Preschoolers Active & Getting the Exercise They Need",
+  "updated": "2026-12-08",
+  "body_en": "​Your child’s preschool years are a good time to adopt a healthy, active lifestyle for the entire family. The habits your child learns at ages 4 and 5 can shape their health choices for years to come. \nPediatricians are more aware than ever that a growing number of children have overweight and obesity. Your doctor has been keeping track of your child's height and weight since infancy. They'll be able to calculate whether your child weighs more than they should.\nHelping to prevent obesity & stay healthy\nFortunately, there are steps you can take now to reduce your child’s likelihood of developing obesity, and to keep them on track for a healthy life. Here are some tips.\nGive thought to your child’s physical activity. \nAim for 3 hours of movement a day. It’s important for kids this age to be active for at least 3 hours a day. Although some of this activity does happen at school, much still needs to happen while at home. \nEncourage active play whenever possible. These preschool years are a time when they should be developing their motor skills, improving their coordination and playing games and sports with greater skill. Make sure that they have access to age-appropriate play equipment, such as balls and plastic bats that will make exercise fun and something they look forward to doing. \nJoin in. Of course, these play periods must be supervised; keep them away from dangerous situations like running into the street to chase a ball. You can serve as a playmate and role model by practicing exercise and active play yourself. \nMake an effort to have family time be physically active. \nRather than going to an afternoon movie, take the entire family on a hike. Or fly a kite, play tag or throw a ball back and forth.\nWhenever possible, spend time outdoors with your family. Research shows that spending time in nature can help to improve attention span, memory, and brain growth, while lessening anxiety.\nBe mindful about media use.\nChoose screen time wisely. Television, computers, video games, tablets and mobile phones all compete with more active pursuits for your child’s attention and time. Some gaming consoles can promote activity (\"exergaming\"), which may be useful when weather or other circumstances limit outside play. Mobile phone and tablet apps may also encourage activity or exploration. But keep in mind that most screen-based pursuits can distract your child from more active or imaginative play. \nTo decide the role screen time will play in your child’s life, first think about your goals for activity, sleep and family time, then assign some remaining time to age-appropriate, constructive electronic activities. (Our Family Media Plan can help.) Your participation can help your child get the most from these programs and apps.\nKey takeaways for parents\nPreschoolers need at least 3 hours of physical activity daily. Some of it happens at school, but plenty still needs to happen at home.\nGive your child age-appropriate gear like balls and plastic bats. Supervise their play. Join in, because you're their favorite playmate and role model.\nTurn family time into active time together. Time outdoors is a bonus. Plan screen time around your family's activity, sleep and together-time goals.\nMore information\nPlaying Outside: Why It's Important for Kids\nHelping Kids Build Healthy, Active Lives​",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "健康",
+      "en": "​Your child’s preschool years are a good time to adopt a healthy, active lifestyle for the entire family",
+      "zh": "孩子学龄前几年是全家人养成健康活跃生活方式的好时机",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "健康",
+      "en": "The habits your child learns at ages 4 and 5 can shape their health choices for years to come",
+      "zh": "孩子4-5岁学到的习惯，会影响他今后多年的健康选择",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "健康",
+      "en": "Helping to prevent obesity & stay healthy Fortunately, there are steps you can take now to reduce your child’s likelihood of developing obesity, and to keep them on track for a healthy life",
+      "zh": "现在就能采取措施，降低孩子肥胖的可能性、让他保持健康",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "Aim for 3 hours of movement a day",
+      "zh": "目标：每天3小时活动",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "It’s important for kids this age to be active for at least 3 hours a day",
+      "zh": "这个年龄的孩子每天至少活动3小时很重要",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "Although some of this activity does happen at school, much still needs to happen while at home",
+      "zh": "虽然有些活动在学校完成，但很多仍需在家里进行",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "玩具与活动",
+      "en": "Encourage active play whenever possible",
+      "zh": "尽可能鼓励主动玩耍",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "These preschool years are a time when they should be developing their motor skills, improving their coordination and playing games and sports with greater skill",
+      "zh": "学龄前这几年应发展运动技能、改善协调性、更有技巧地玩游戏和运动",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "玩具与活动",
+      "en": "Make sure that they have access to age-appropriate play equipment, such as balls and plastic bats that will make exercise fun and something they look forward to doing",
+      "zh": "确保孩子有适龄的玩耍设备，如球和塑料球棒，让锻炼变得有趣、让他期待",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "Of course, these play periods must be supervised; keep them away from dangerous situations like running into the street to chase a ball",
+      "zh": "玩耍时间必须有大人看护；让他远离追球冲进马路之类的危险",
+      "kind": "安全提示",
+      "value": "核心"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "社交情绪",
+      "en": "You can serve as a playmate and role model by practicing exercise and active play yourself",
+      "zh": "你自己练习运动、主动玩耍，可以当孩子的玩伴和榜样",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "社交情绪",
+      "en": "Make an effort to have family time be physically active",
+      "zh": "让家庭时光变得有活力",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "玩具与活动",
+      "en": "Rather than going to an afternoon movie, take the entire family on a hike",
+      "zh": "下午别去看电影，带全家去徒步",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "玩具与活动",
+      "en": "Or fly a kite, play tag or throw a ball back and forth",
+      "zh": "或者放风筝、玩追人、来回抛球",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "健康",
+      "en": "Whenever possible, spend time outdoors with your family",
+      "zh": "尽可能花时间带孩子到户外",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "健康",
+      "en": "Research shows that spending time in nature can help to improve attention span, memory, and brain growth, while lessening anxiety",
+      "zh": "研究表明待在自然中能改善注意力、记忆和大脑发育，同时减轻焦虑",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "屏幕与媒体",
+      "en": "Choose screen time wisely",
+      "zh": "明智选择屏幕时间",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 25,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "屏幕与媒体",
+      "en": "Television, computers, video games, tablets and mobile phones all compete with more active pursuits for your child’s attention and time",
+      "zh": "电视、电脑、电子游戏、平板、手机都在争夺孩子的注意力和时间",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 26,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "屏幕与媒体",
+      "en": "Some gaming consoles can promote activity (\"exergaming\"), which may be useful when weather or other circumstances limit outside play",
+      "zh": "有些游戏机能促进活动（“体感游戏”），在天气不好限制户外玩时可能有用",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 27,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "屏幕与媒体",
+      "en": "Mobile phone and tablet apps may also encourage activity or exploration",
+      "zh": "手机和平板应用也可能鼓励活动或探索",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 28,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "屏幕与媒体",
+      "en": "But keep in mind that most screen-based pursuits can distract your child from more active or imaginative play",
+      "zh": "但记住，多数屏幕活动会让孩子从更活跃或更有想象力的玩耍中分心",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 29,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "屏幕与媒体",
+      "en": "To decide the role screen time will play in your child’s life, first think about your goals for activity, sleep and family time, then assign some remaining time to age-appropriate, constructive electronic activities. (Our Family Media Plan can help.) Your participation can help your child get the most from these programs and apps",
+      "zh": "决定屏幕时间的角色前，先想清楚你对活动、睡眠、家庭时光的目标，再把剩下的时间分配给适龄、有建设性的电子活动；你的参与能让孩子从中获益最多",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 30,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "Key takeaways for parents Preschoolers need at least 3 hours of physical activity daily",
+      "zh": "学龄前孩子每天至少需要3小时身体活动",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 31,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "运动",
+      "en": "Some of it happens at school, but plenty still needs to happen at home",
+      "zh": "部分在学校完成，但很多仍需在家里",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 32,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "玩具与活动",
+      "en": "Give your child age-appropriate gear like balls and plastic bats",
+      "zh": "给孩子适龄装备，如球和塑料球棒",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 33,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "安全",
+      "en": "Supervise their play",
+      "zh": "看护好他们的玩耍",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 34,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "社交情绪",
+      "en": "Join in, because you're their favorite playmate and role model",
+      "zh": "加入进去，因为你是孩子最喜欢的玩伴和榜样",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 35,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "社交情绪",
+      "en": "Turn family time into active time together",
+      "zh": "把家庭时光变成一起活动的时间",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 36,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "健康",
+      "en": "Time outdoors is a bonus",
+      "zh": "户外时间是额外的好处",
+      "kind": "行动建议",
+      "value": "辅助"
+    },
+    {
+      "n": 37,
+      "age_months": [
+        48,
+        60
+      ],
+      "domain": "屏幕与媒体",
+      "en": "Plan screen time around your family's activity, sleep and together-time goals",
+      "zh": "围绕家庭的活动、睡眠和共处目标来规划屏幕时间",
+      "kind": "行动建议",
+      "value": "核心"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

@@ -1,0 +1,313 @@
+{
+  "id": "aap-baby-expressing-breastmilk-on-the-job",
+  "stage": "baby",
+  "module": "breastfeeding",
+  "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx",
+  "title_en": "Expressing Breast Milk at Work: Tips for Nursing Parents",
+  "updated": "2025-07-07",
+  "body_en": "After having a baby, readjusting to your previous work routine can be challenging. Here are some helpful tips that can help make your transition as smooth as possible:\n Start back to work in the middle of the work week if possible. This will make it easier for everyone to adjust to the change, since this will provide you with a 2- or 3-day trial period before you take on a full workweek. \nPlan ahead to take certain items to work with you each day. Many parents get everything together the night before. You will need your pump, a cooler for transporting and perhaps storing breast milk, and a lunch or snacks to help keep your energy up. You may also want to wear breast pads and pack a clean blouse or blazer in case of milk leakage or spills. \n If your employer does not provide a lactation room, \n work with them to identify a space for expressing milk. If possible, visit during your maternity leave to check on the space and to finalize any arrangements. This will ease your mind on that busy first day back. \n When you begin your first pumping sessions at work, try to relax and keep your mind off the people waiting for you outside the room. Any stress could delay your letdown reflex or reduce your milk supply, delaying your return even more. \nTrying to work at your desk or making calls while pumping is generally not effective. Thinking about your baby—how comforted they will be as they drink your breast milk and how good for them your milk is—may help you relax and start your milk flow. Some parents find that looking at a photograph of their baby or even listening to a tape of their hunger cry works like a charm.\n Explore ways to integrate your pumping schedule into your day. This will become easier as your co-workers grow used to your brief absences one to three times per day and see that you can still be productive in spite of them. \nYou will learn how to slip discreetly out of a meeting that has run long and is interfering with your pumping schedule—just as another co-worker might excuse themself to visit the restroom. You may even find how easy it can be to recover from or laugh at any snafus—a milk stain on a blouse or an interrupted pumping session—with the help of supportive and empathetic friends. \n As you continue to express breast milk at work, monitor how much you are producing. Diminished milk supply is a common problem for employed parents and is most often the result of skipped pumping sessions or not pumping long enough. Also, pumping may not express as much milk as a baby can get from a breastfeeding session if they are an effective nurser.\nTo increase your breast milk supply, pump more frequently for at least 10 minutes per session, even if your milk stops flowing before then. When at home with your baby, offer them the breast at least every two or three hours. If they sleep through the night, consider waking them at your bedtime for an additional feeding. \nOn weekends, breastfeed exclusively and nurse whenever they show an interest. Once your milk production increases again, maintain your supply by drinking an adequate amount of liquids, getting enough rest relaxing as much as possible during pumping sessions.\nFind more information about breast milk storage in this episode of the Healthy Children Podcast:\n Article Body\n Last Updated\n 7/7/2025\n Source\n New Mother's Guide to Breastfeeding, 3rd Edition (Copyright © 2017 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "社交情绪",
+      "en": "After having a baby, readjusting to your previous work routine can be challenging",
+      "zh": "生完宝宝后，重新适应以前的工作节奏可能很有挑战。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 2,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Here are some helpful tips that can help make your transition as smooth as possible: Start back to work in the middle of the work week if possible",
+      "zh": "以下是一些有助于顺利过渡的建议：如果可能，在工作周中间开始回去上班。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "This will make it easier for everyone to adjust to the change, since this will provide you with a 2- or 3-day trial period before you take on a full workweek",
+      "zh": "这会让每个人都更容易适应变化，因为在完整工作周之前，你有2到3天试运行期。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Plan ahead to take certain items to work with you each day",
+      "zh": "提前计划每天带哪些东西去上班。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Many parents get everything together the night before",
+      "zh": "许多家长会在前一晚把东西都准备好。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "You will need your pump, a cooler for transporting and perhaps storing breast milk, and a lunch or snacks to help keep your energy up",
+      "zh": "你需要吸奶器、用来运输或储存母乳的保温箱，以及帮助保持能量的午餐或零食。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "You may also want to wear breast pads and pack a clean blouse or blazer in case of milk leakage or spills",
+      "zh": "你可能还想戴防溢乳垫，并带一件干净的上衣或外套，以防漏奶或洒出。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If your employer does not provide a lactation room, work with them to identify a space for expressing milk",
+      "zh": "如果雇主没有提供哺乳室，和他们一起找一个可以用来挤奶的空间。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "健康",
+      "en": "If possible, visit during your maternity leave to check on the space and to finalize any arrangements",
+      "zh": "如果可能，在产假期间去看看这个空间，敲定所有安排。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "社交情绪",
+      "en": "This will ease your mind on that busy first day back",
+      "zh": "这会让你在忙碌的复工第一天更安心。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "When you begin your first pumping sessions at work, try to relax and keep your mind off the people waiting for you outside the room",
+      "zh": "刚开始在工作场所吸奶时，试着放松，不去想门外等着你的人。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Any stress could delay your letdown reflex or reduce your milk supply, delaying your return even more",
+      "zh": "任何压力都可能延迟排乳反射或减少奶量，让恢复更加困难。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Trying to work at your desk or making calls while pumping is generally not effective",
+      "zh": "吸奶时试图在办公桌工作或打电话，通常效果不好。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Thinking about your baby—how comforted they will be as they drink your breast milk and how good for them your milk is—may help you relax and start your milk flow",
+      "zh": "想想宝宝——他们喝你的母乳时会多么安心，你的乳汁对他们多么有益——可能帮助你放松并开始乳汁流动。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 15,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Some parents find that looking at a photograph of their baby or even listening to a tape of their hunger cry works like a charm",
+      "zh": "有些家长发现，看宝宝的照片，甚至听一段他们饥饿哭声的录音，效果特别好。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 16,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Explore ways to integrate your pumping schedule into your day",
+      "zh": "探索把吸奶安排融入一天的方法。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 17,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "社交情绪",
+      "en": "This will become easier as your co-workers grow used to your brief absences one to three times per day and see that you can still be productive in spite of them",
+      "zh": "随着同事习惯你每天短暂离开一到三次，并看到你即使这样仍能高效工作，这会变得更容易。",
+      "kind": "发展描述"
+    },
+    {
+      "n": 18,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "社交情绪",
+      "en": "You will learn how to slip discreetly out of a meeting that has run long and is interfering with your pumping schedule—just as another co-worker might excuse themself to visit the restroom",
+      "zh": "你会学会如何悄悄离开一场拖长、影响吸奶计划的会议——就像其他同事借故去洗手间一样。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 19,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "社交情绪",
+      "en": "You may even find how easy it can be to recover from or laugh at any snafus—a milk stain on a blouse or an interrupted pumping session—with the help of supportive and empathetic friends",
+      "zh": "在支持、体谅的朋友帮助下，你甚至会发现，小意外（上衣上的奶渍或被打断的吸奶）很容易补救，或一笑了之。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 20,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "As you continue to express breast milk at work, monitor how much you are producing",
+      "zh": "在工作场所继续挤奶时，监测自己的产奶量。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 21,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Diminished milk supply is a common problem for employed parents and is most often the result of skipped pumping sessions or not pumping long enough",
+      "zh": "奶量下降是上班族家长常见的问题，最常见原因是漏掉吸奶次数或吸奶时间不够长。",
+      "kind": "警示信号"
+    },
+    {
+      "n": 22,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Also, pumping may not express as much milk as a baby can get from a breastfeeding session if they are an effective nurser",
+      "zh": "另外，如果宝宝吃奶很有效，吸奶器吸出的奶可能不如宝宝直接吃到的多。",
+      "kind": "事实澄清"
+    },
+    {
+      "n": 23,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "To increase your breast milk supply, pump more frequently for at least 10 minutes per session, even if your milk stops flowing before then",
+      "zh": "要增加母乳量，增加吸奶频率，每次至少10分钟，即使乳汁在此之前已经停止流出。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 24,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "When at home with your baby, offer them the breast at least every two or three hours",
+      "zh": "和宝宝在家时，至少每两到三小时让他们吃一次母乳。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 25,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "If they sleep through the night, consider waking them at your bedtime for an additional feeding",
+      "zh": "如果他们整夜睡觉，可以在你睡觉时叫醒他们额外喂一次。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 26,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "On weekends, breastfeed exclusively and nurse whenever they show an interest",
+      "zh": "周末只喂母乳，宝宝一有意愿就喂。",
+      "kind": "行动建议"
+    },
+    {
+      "n": 27,
+      "age_months": [
+        0,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "Once your milk production increases again, maintain your supply by drinking an adequate amount of liquids, getting enough rest relaxing as much as possible during pumping sessions",
+      "zh": "奶量重新增加后，通过摄入足够液体、充分休息，并在吸奶时尽量放松来维持奶量。",
+      "kind": "行动建议"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}

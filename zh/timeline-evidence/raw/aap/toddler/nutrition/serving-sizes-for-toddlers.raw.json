@@ -1,0 +1,100 @@
+{
+  "id": "aap-toddler-serving-sizes-for-toddlers",
+  "stage": "toddler",
+  "module": "nutrition",
+  "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/serving-sizes-for-toddlers.aspx",
+  "title_en": "Serving Sizes for Toddlers",
+  "updated": "2024-01-02",
+  "body_en": "A toddler's daily energy requirements are not very large. After tripling their birth weight by their first birthdays, a child's growth slows down. So, the amount they eat does not need to be huge.\nA general guide for feeding your toddler\nEach day, a child between ages 1 and 3 years needs about 40 calories for every inch of height. This means that a toddler who measures 32 inches in height, for example, should be taking in an average of about 1,300 calories a day. However, the amount varies with each child's build and activity level.\nThe child's serving size should be approximately one-quarter of an adult's.\nExample of an average toddler-sized meal\nOne ounce of meat, or 2 to 3 tablespoons of beans\nOne to 2 tablespoons of vegetables\nOne to 2 tablespoons of fruit\nOne-quarter slice of bread\nYour toddler will get enough calories along with all the protein, vitamins, and minerals they need from an average daily intake similar to the chart below. \nAverage Daily Intake for a Toddler\nFood Group\nServings Per Day\nNumber of Calories Per Day\nOne Serving Equals\nGrains\n6\n250\nBread - 1/4 to 1/2 slice\nCereal, rice, pasta (cooked) - 4 tbsps\nCereal (dry) - 1/4 cup\nCrackers - 1 to 2\nVegetables\n2 to 3\n75\nVegetables (cooked) - 1 tbsp. for each year of age\nFruits\n2 to 3\n75\nFruit (cooked or canned) - 1/4 cup\nFruit (fresh) - 1/2 piece\nJuice - 1/4 to 1/2 cup (2-4 oz.)\nDairy\n2 to 3\n300-450\nMilk - 1/2 cup\nCheese - 1/2 oz. (1-inch cube)\nYogurt - 1/3 cup\nProtein (meat, fish, poultry, tofu)\n2\n200\n1 oz. (equal to two 1-inch cubes of solid meat or 2 tbsps. of ground meat)\nEgg - 1/2 any size, yolk and white\nLegumes\n2\n200\nSoaked and cooked - 2 tbsps. (1/8 cup)\nPeanut butter (smooth only)\n95\nSpread thin on bread toast or cracker - 1 tbsp.\nMore information\n Sample Menu for a Two-Year-Old\n Selecting Snacks for Toddlers\nBuilding Balanced Snacks to Feed Toddlers\n How to Get Your Child to Eat More Fruits and Veggies\nFeeding & Nutrition Tips: Your 2-Year-Old\nAsk the Pediatrician: How do I help my choosy eater try more healthy foods?\n Article Body\n Last Updated\n 1/2/2024\n Source\n Committee on Nutrition (Copyright © 2016 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 2,
+      "age_months": [
+        12,
+        24
+      ],
+      "domain": "进食与营养",
+      "en": "After tripling their birth weight by their first birthdays, a child's growth slows down",
+      "zh": "孩子满 1 岁时体重已长到出生三倍，之后生长放慢",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "So, the amount they eat does not need to be huge",
+      "zh": "所以他们不需要吃很多",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "A general guide for feeding your toddler Each day, a child between ages 1 and 3 years needs about 40 calories for every inch of height",
+      "zh": "一般参考：1 到 3 岁孩子每天每英寸身高约需 40 卡路里",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "This means that a toddler who measures 32 inches in height, for example, should be taking in an average of about 1,300 calories a day",
+      "zh": "例如身高 32 英寸的幼儿，平均每天约需 1300 卡路里",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "However, the amount varies with each child's build and activity level",
+      "zh": "但具体量因孩子的体格和活动水平而异",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "The child's serving size should be approximately one-quarter of an adult's",
+      "zh": "孩子的份量大约是成人的四分之一",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        12,
+        36
+      ],
+      "domain": "进食与营养",
+      "en": "Example of an average toddler-sized meal One ounce of meat, or 2 to 3 tablespoons of beans One to 2 tablespoons of vegetables One to 2 tablespoons of fruit One-quarter slice of bread Your toddler will get enough calories along with all the protein, vitamins, and minerals they need from an average daily intake similar to the chart below",
+      "zh": "幼儿一餐的举例：1 盎司肉或 2-3 汤匙豆类、1-2 汤匙蔬菜、1-2 汤匙水果、四分之一片面包",
+      "kind": "事实澄清",
+      "value": "核心"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对（Toddler 前置必要性标注）"
+}

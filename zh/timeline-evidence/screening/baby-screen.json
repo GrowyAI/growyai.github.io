@@ -1,0 +1,1222 @@
+{
+  "_note": "Baby 段筛选决策（严格清理后）。原 204 篇中 52 篇专业医疗/低频文章已按规则完全删除：raw JSON、标注缓存、筛选表条目均不保留。现仅存 152 篇 keep/core。",
+  "rules": "规则1 专业医疗只留话题+链接 → 本轮按更严标准执行：直接删除，不保留条目也不保留话题链接；规则2 低频内容只收核心（决策点筛选法，条目级精简留到卡片阶段前）",
+  "articles": {
+    "bathing-skin-care/baby-sunburn-prevention": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Baby Sunburn Prevention Tips",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Baby-Sunburn-Prevention.aspx",
+      "module": "bathing-skin-care",
+      "original_items": 30
+    },
+    "bathing-skin-care/bathing-your-newborn": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Bathing Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Bathing-Your-Newborn.aspx",
+      "module": "bathing-skin-care",
+      "original_items": 83
+    },
+    "bathing-skin-care/cradle-cap": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "What is Cradle Cap?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Cradle-Cap.aspx",
+      "module": "bathing-skin-care",
+      "original_items": 39
+    },
+    "bathing-skin-care/heat-rash": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Heat Rash (Prickly Heat) in Babies & Young Children",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Heat-Rash.aspx",
+      "module": "bathing-skin-care",
+      "original_items": 25
+    },
+    "bathing-skin-care/nail-care-fingers-and-toes": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "How to Cut Your Baby’s Nails Safely: Fingernail & Toenail Care",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Nail-Care-Fingers-and-Toes.aspx",
+      "module": "bathing-skin-care",
+      "original_items": 16
+    },
+    "bathing-skin-care/umbilical-cord-care": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Umbilical Cord Care in Newborns",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Umbilical-Cord-Care.aspx",
+      "module": "bathing-skin-care",
+      "original_items": 20
+    },
+    "bathing-skin-care/your-newborns-skin-birthmarks-and-rashes": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Baby Birthmarks & Rashes",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Your-Newborns-Skin-Birthmarks-and-Rashes.aspx",
+      "module": "bathing-skin-care",
+      "original_items": 112
+    },
+    "behavior/active-baby": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "How Active is Your Baby? Tips to Get Infants Learning, Moving & Thriving",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/how-active-is-your-baby.aspx",
+      "module": "behavior",
+      "original_items": 49
+    },
+    "behavior/bonding": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "3 Ways You Can Bond With Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/ways-you-can-bond-with-your-baby.aspx",
+      "module": "behavior",
+      "original_items": 51
+    },
+    "behavior/massage": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "The Benefits of Baby Massage",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/the-benefits-of-baby-massage.aspx",
+      "module": "behavior",
+      "original_items": 53
+    },
+    "behavior/temperament": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Your Baby's Temperament & Personality",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-Temperament.aspx",
+      "module": "behavior",
+      "original_items": 41
+    },
+    "behavior/transitional-objects": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Transitional Objects: Security Blankets & Beyond",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Transitional-Objects.aspx",
+      "module": "behavior",
+      "original_items": 25
+    },
+    "breastfeeding/alcohol-breast-milk": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Alcohol & Breast Milk: Is It Safe to Drink While Breastfeeding?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Alcohol-Breast-Milk.aspx",
+      "module": "breastfeeding",
+      "original_items": 29
+    },
+    "breastfeeding/birth-control-and-breastfeeding": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Birth Control While Breastfeeding",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/birth-control-and-breastfeeding.aspx",
+      "module": "breastfeeding",
+      "original_items": 9
+    },
+    "breastfeeding/breastfeeding-after-cesarean-delivery": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Breastfeeding After Cesarean (C-Section) Delivery",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-After-Cesarean-Delivery.aspx",
+      "module": "breastfeeding",
+      "original_items": 28
+    },
+    "breastfeeding/breastfeeding-benefits-your-babys-immune-system": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Breastfeeding Benefits Your Baby’s Immune System",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-Benefits-Your-Babys-Immune-System.aspx",
+      "module": "breastfeeding",
+      "original_items": 23
+    },
+    "breastfeeding/breastfeeding-mealtime-milestones": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Breastfeeding Mealtime Milestones",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-Mealtime-Milestones.aspx",
+      "module": "breastfeeding",
+      "original_items": 13
+    },
+    "breastfeeding/breastmilk-and-your-diet": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Breast Milk and Your Diet: What Nursing Parents Need to Know",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastmilk-And-Your-Diet.aspx",
+      "module": "breastfeeding",
+      "original_items": 19
+    },
+    "breastfeeding/clogged-milk-ducts": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Clogged Milk Ducts",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Clogged-Milk-Ducts.aspx",
+      "module": "breastfeeding",
+      "original_items": 14
+    },
+    "breastfeeding/colostrum-your-babys-first-meal": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Colostrum: Your Baby's First Meal",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Colostrum-Your-Babys-First-Meal.aspx",
+      "module": "breastfeeding",
+      "original_items": 23
+    },
+    "breastfeeding/continuing-breastfeeding-beyond-the-first-year": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Breastfeeding Beyond the First Year",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Continuing-Breastfeeding-Beyond-the-First-Year.aspx",
+      "module": "breastfeeding",
+      "original_items": 37
+    },
+    "breastfeeding/discomfort-when-breastfeeding": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Discomfort When Breastfeeding",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Discomfort-When-Breastfeeding.aspx",
+      "module": "breastfeeding",
+      "original_items": 10
+    },
+    "breastfeeding/engorgement": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Engorgement While Breastfeeding: Prevention & Relief",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Engorgement.aspx",
+      "module": "breastfeeding",
+      "original_items": 18
+    },
+    "breastfeeding/ensuring-proper-latch-on": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Ensuring Proper Latch On While Breastfeeding",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/ensuring-proper-latch-on.aspx",
+      "module": "breastfeeding",
+      "original_items": 52
+    },
+    "breastfeeding/establishing-a-breastfeeding-routine": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Establishing a Breastfeeding Routine",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Establishing-a-Breastfeeding-Routine.aspx",
+      "module": "breastfeeding",
+      "original_items": 21
+    },
+    "breastfeeding/expressing-breastmilk-on-the-job": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Expressing Breast Milk at Work: Tips for Nursing Parents",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx",
+      "module": "breastfeeding",
+      "original_items": 27
+    },
+    "breastfeeding/hand-expressing-milk": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Hand Expressing Your Breast Milk",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/hand-expressing-milk.aspx",
+      "module": "breastfeeding",
+      "original_items": 17
+    },
+    "breastfeeding/how-often-to-breastfeed": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "How Often To Breastfeed",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-Often-to-Breastfeed.aspx",
+      "module": "breastfeeding",
+      "original_items": 16
+    },
+    "breastfeeding/how-to-clean-your-breast-pump": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "How to Clean Your Breast Pump: Tips to Keep it Germ-Free",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Clean-Your-Breast-Pump.aspx",
+      "module": "breastfeeding",
+      "original_items": 90
+    },
+    "breastfeeding/how-to-tell-if-baby-is-getting-enough-milk": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "How to Tell if Your Breastfed Baby is Getting Enough Milk",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
+      "module": "breastfeeding",
+      "original_items": 14
+    },
+    "breastfeeding/infant-allergies-and-food-sensitivities": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Infant Allergies and Food Sensitivities",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Infant-Allergies-and-Food-Sensitivities.aspx",
+      "module": "breastfeeding",
+      "original_items": 18
+    },
+    "breastfeeding/introducing-the-bottle": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Introducing the Bottle",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Introducing-the-Bottle.aspx",
+      "module": "breastfeeding",
+      "original_items": 17
+    },
+    "breastfeeding/low-breast-milk-supply": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Low Breast Milk Supply: 5 Steps That Can Help",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
+      "module": "breastfeeding",
+      "original_items": 47
+    },
+    "breastfeeding/mastitis": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Mastitis: What Breastfeeding Parents Need to Know",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Mastitis.aspx",
+      "module": "breastfeeding",
+      "original_items": 24
+    },
+    "breastfeeding/medications-and-breastfeeding": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Medication Safety Tips for Breastfeeding Parents",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Medications-and-Breastfeeding.aspx",
+      "module": "breastfeeding",
+      "original_items": 29
+    },
+    "breastfeeding/positioning-your-baby-for-breastfeeding": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Positions For Breastfeeding",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Positioning-Your-Baby-For-Breastfeeding.aspx",
+      "module": "breastfeeding",
+      "original_items": 57
+    },
+    "breastfeeding/postpartum-depression-breastfeeding": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Postpartum Depression & Breastfeeding",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/postpartum-depression-breastfeeding.aspx",
+      "module": "breastfeeding",
+      "original_items": 28
+    },
+    "breastfeeding/settling-in-the-first-few-weeks-of-breastfeeding": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Settling In: The First Few Weeks of Breastfeeding",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Settling-In-The-First-Few-Weeks-of-Breastfeeding.aspx",
+      "module": "breastfeeding",
+      "original_items": 15
+    },
+    "breastfeeding/stick-with-breastfeeding-its-worth-it": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Stick with Breastfeeding – It’s Worth It!",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Stick-with-Breastfeeding-Its-Worth-It.aspx",
+      "module": "breastfeeding",
+      "original_items": 0
+    },
+    "breastfeeding/storing-and-preparing-expressed-breast-milk": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Tips for Freezing & Refrigerating Breast Milk",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Storing-and-Preparing-Expressed-Breast-Milk.aspx",
+      "module": "breastfeeding",
+      "original_items": 43
+    },
+    "breastfeeding/the-first-feeding": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "The First Feeding",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/The-First-Feeding.aspx",
+      "module": "breastfeeding",
+      "original_items": 35
+    },
+    "breastfeeding/warning-signs-of-breastfeeding-problems": {
+      "decision": "keep",
+      "reason": "家长高频「正不正常/要不要就医」判断",
+      "title_en": "Warning Signs of Breastfeeding Problems",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+      "module": "breastfeeding",
+      "original_items": 50
+    },
+    "breastfeeding/weaning-your-baby": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Weaning Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Weaning-Your-Baby.aspx",
+      "module": "breastfeeding",
+      "original_items": 50
+    },
+    "breastfeeding/when-not-to-wean": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "3 Times to Delay Weaning Your Baby​",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/When-Not-to-Wean.aspx",
+      "module": "breastfeeding",
+      "original_items": 17
+    },
+    "breastfeeding/when-your-baby-gets-teeth": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Breastfeeding After Your Baby Gets Teeth",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/When-Your-Baby-Gets-Teeth.aspx",
+      "module": "breastfeeding",
+      "original_items": 27
+    },
+    "breastfeeding/why-breastfeed": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Breastfeeding Benefits for You & Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Why-Breastfeed.aspx",
+      "module": "breastfeeding",
+      "original_items": 56
+    },
+    "breastfeeding/working-together-breastfeeding-and-solid-foods": {
+      "decision": "core",
+      "reason": "哺乳高频操作，只收衔乳/奶量/堵奶/储存等决策点",
+      "title_en": "Breastfeeding & Solid Foods: Working Together",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Working-Together-Breastfeeding-and-Solid-Foods.aspx",
+      "module": "breastfeeding",
+      "original_items": 44
+    },
+    "crying-colic/calming-a-fussy-baby": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "How to Calm a Fussy Baby: Tips for Parents & Caregivers",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Calming-A-Fussy-Baby.aspx",
+      "module": "crying-colic",
+      "original_items": 60
+    },
+    "crying-colic/colic": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Colic Relief Tips for Parents",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Colic.aspx",
+      "module": "crying-colic",
+      "original_items": 45
+    },
+    "crying-colic/pacifiers-and-thumb-sucking": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Baby Pacifiers & Thumb Sucking: What Parents Need to Know",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx",
+      "module": "crying-colic",
+      "original_items": 56
+    },
+    "crying-colic/responding-to-your-babys-cries": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Responding To Your Baby's Cries",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Responding-to-Your-Babys-Cries.aspx",
+      "module": "crying-colic",
+      "original_items": 54
+    },
+    "crying-colic/self-soothing-helping-your-baby-learn-this-life-skill": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Self-Soothing: Help Your Baby Learn This Life Skill",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Self-Soothing-Helping-Your-Baby-Learn-This-Life-Skill.aspx",
+      "module": "crying-colic",
+      "original_items": 52
+    },
+    "development/cognitive-4-7m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Cognitive Development in Infants: 4 to 7 Months",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Cognitive-Development-4-to-7-Months.aspx",
+      "module": "development",
+      "original_items": 18
+    },
+    "development/cognitive-8-12m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Cognitive Development in Infants: 8 to 12 Months",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Cognitive-Development-8-to-12-Months.aspx",
+      "module": "development",
+      "original_items": 59
+    },
+    "development/crawling-styles": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Crawling Styles",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Crawling-Styles.aspx",
+      "module": "development",
+      "original_items": 17
+    },
+    "development/early-literacy": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Developmental Milestones of Early Literacy",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-of-Early-Literacy.aspx",
+      "module": "development",
+      "original_items": 22
+    },
+    "development/emotional-0-3m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Emotional & Social Development in Babies: Birth Through 3 Months",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Emotional-and-Social-Development-Birth-to-3-Months.aspx",
+      "module": "development",
+      "original_items": 48
+    },
+    "development/emotional-4-7m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Emotional and Social Development: 4 to 7 Months Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Emotional-and-Social-Development-4-7-Months.aspx",
+      "module": "development",
+      "original_items": 39
+    },
+    "development/emotional-8-12m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Social and Emotional Development: 9 Months Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Emotional-and-Social-Development-8-12-Months.aspx",
+      "module": "development",
+      "original_items": 74
+    },
+    "development/hands-talking": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Baby Sign Language: These Hands Were Made for Talking",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/These-Hands-Were-Made-for-Talking.aspx",
+      "module": "development",
+      "original_items": 32
+    },
+    "development/hearing-sounds": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Hearing & Making Sounds: Your Baby's Milestones",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Hearing-and-Making-Sounds.aspx",
+      "module": "development",
+      "original_items": 22
+    },
+    "development/how-infants-learn": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "How Do Infants Learn?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/how-do-infants-learn.aspx",
+      "module": "development",
+      "original_items": 36
+    },
+    "development/language-4-7m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Baby Language Development at 4 to 7 Months",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Language-Development-4-to-7-Months.aspx",
+      "module": "development",
+      "original_items": 28
+    },
+    "development/language-8-12m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Baby Language Development at 8 to 12 Months",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Language-Development-8-to-12-Months.aspx",
+      "module": "development",
+      "original_items": 48
+    },
+    "development/milestones-1m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Developmental Milestones At 1 Month Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-1-Month.aspx",
+      "module": "development",
+      "original_items": 17
+    },
+    "development/milestones-3m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Developmental Milestones: 1-4 Months Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-3-Months.aspx",
+      "module": "development",
+      "original_items": 47
+    },
+    "development/milestones-7m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Developmental Milestones: 7 Months",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-7-Months.aspx",
+      "module": "development",
+      "original_items": 49
+    },
+    "development/movement-0-3m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Movement Milestones: Birth to 3 Months",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Movement-Birth-to-Three-Months.aspx",
+      "module": "development",
+      "original_items": 52
+    },
+    "development/movement-4-7m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Baby Movement Milestones at 4 to 7 Months",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Movement-4-to-7-Months.aspx",
+      "module": "development",
+      "original_items": 32
+    },
+    "development/movement-8-12m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Movement Milestones in Babies 8 to 12 Months Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Movement-8-to-12-Months.aspx",
+      "module": "development",
+      "original_items": 67
+    },
+    "development/smarter-baby": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "5 Secrets to a Smarter Baby: School Readiness Can Start Now",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Secret-to-a-Smarter-Baby.aspx",
+      "module": "development",
+      "original_items": 29
+    },
+    "development/vision": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Infant Vision Development: What Can Babies See?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-Vision-Development.aspx",
+      "module": "development",
+      "original_items": 23
+    },
+    "diapers-clothing/a-word-on-wipes": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "A Word on Wipes",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/A-Word-on-Wipes.aspx",
+      "module": "diapers-clothing",
+      "original_items": 10
+    },
+    "diapers-clothing/breaking-up-gas": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Gas Relief for Babies",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Breaking-Up-Gas.aspx",
+      "module": "diapers-clothing",
+      "original_items": 28
+    },
+    "diapers-clothing/buying-diapers": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Buying Diapers",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Buying-Diapers.aspx",
+      "module": "diapers-clothing",
+      "original_items": 21
+    },
+    "diapers-clothing/changing-diapers": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Changing Diapers",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Changing-Diapers.aspx",
+      "module": "diapers-clothing",
+      "original_items": 29
+    },
+    "diapers-clothing/diaper-rash": {
+      "decision": "keep",
+      "reason": "家长高频「正不正常/要不要就医」判断",
+      "title_en": "Common Diaper Rashes & Treatments",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Diaper-Rash.aspx",
+      "module": "diapers-clothing",
+      "original_items": 63
+    },
+    "diapers-clothing/diapers-disposable-or-cloth": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Diapers: Disposable or Cloth?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Diapers-Disposable-or-Cloth.aspx",
+      "module": "diapers-clothing",
+      "original_items": 27
+    },
+    "diapers-clothing/diarrhea-in-babies": {
+      "decision": "keep",
+      "reason": "家长高频「正不正常/要不要就医」判断",
+      "title_en": "Diarrhea in Babies",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Diarrhea-in-Babies.aspx",
+      "module": "diapers-clothing",
+      "original_items": 21
+    },
+    "diapers-clothing/dressing-your-newborn": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Tips for Dressing Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Dressing-Your-Newborn.aspx",
+      "module": "diapers-clothing",
+      "original_items": 21
+    },
+    "diapers-clothing/infant-constipation": {
+      "decision": "keep",
+      "reason": "家长高频「正不正常/要不要就医」判断",
+      "title_en": "How Can I Tell If My Baby is Constipated?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Infant-Constipation.aspx",
+      "module": "diapers-clothing",
+      "original_items": 19
+    },
+    "diapers-clothing/swaddling-is-it-safe": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Swaddling: Is it Safe for Your Baby?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Swaddling-Is-it-Safe.aspx",
+      "module": "diapers-clothing",
+      "original_items": 48
+    },
+    "family/fathers": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "New Dads & Partners: How Your Involvement Matters",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/A-Special-Message-to-Fathers.aspx",
+      "module": "family",
+      "original_items": 32
+    },
+    "family/fourth-trimester": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "The 4th Trimester: Navigating Your First Few Months With a New Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-4th-Trimester-Navigating-Your-First-Few-Months-With-a-New-Baby-.aspx",
+      "module": "family",
+      "original_items": 41
+    },
+    "feeding-nutrition/baby-bottles-and-bisphenol-a-bpa": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Are Plastic Baby Bottles Safe? BPA, Phthalates & How to Reduce Exposure",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Baby-Bottles-And-Bisphenol-A-BPA.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 19
+    },
+    "feeding-nutrition/baby-burping-hiccups-and-spit-up": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Baby Burping, Hiccups & Spit-Up",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 30
+    },
+    "feeding-nutrition/baby-led-weaning-is-it-safe": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Baby-Led Weaning: Is It Safe?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-led-weaning-is-it-safe.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 69
+    },
+    "feeding-nutrition/bottle-feeding-how-its-done": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Bottle Feeding Basics",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Bottle-Feeding-How-Its-Done.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 30
+    },
+    "feeding-nutrition/cereal-in-a-bottle-solid-food-shortcuts-to-avoid": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Cereal in a Bottle: Solid Food Shortcuts to Avoid",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Cereal-in-a-Bottle-Solid-Food-Shortcuts-to-Avoid.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 13
+    },
+    "feeding-nutrition/discontinuing-the-bottle": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "From Bottle to Cup: Helping Your Child Make a Healthy Transition",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Discontinuing-the-Bottle.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 73
+    },
+    "feeding-nutrition/fluoride-supplements": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Where We Stand: Fluoride Supplements",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Fluoride-Supplements.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 10
+    },
+    "feeding-nutrition/how-often-and-how-much-should-your-baby-eat": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "How Often and How Much Should Your Baby Eat?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/how-often-and-how-much-should-your-baby-eat.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 46
+    },
+    "feeding-nutrition/is-your-baby-hungry-or-full-responsive-feeding-explained": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Is Your Baby Hungry or Full? Responsive Feeding Explained",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Is-Your-Baby-Hungry-or-Full-Responsive-Feeding-Explained.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 0
+    },
+    "feeding-nutrition/metals-in-baby-food": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Heavy Metals in Baby Food: Reducing Risk of Exposure",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Metals-in-Baby-Food.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 63
+    },
+    "feeding-nutrition/reduce-arsenic": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "5 Ways to Reduce Arsenic in Your Child’s Diet",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/reduce-arsenic.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 24
+    },
+    "feeding-nutrition/signs-of-feeding-difficulties": {
+      "decision": "keep",
+      "reason": "家长高频「正不正常/要不要就医」判断",
+      "title_en": "Signs of Feeding Difficulties in a 1 Month Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Signs-of-Feeding-Difficulties.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 11
+    },
+    "feeding-nutrition/starting-solid-foods": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "When Can Babies Start Solid Foods? Readiness & Feeding Tips",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/starting-solid-foods.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 90
+    },
+    "feeding-nutrition/the-first-month-feeding-and-nutrition": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Baby's First Month: Feeding and Nutrition",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/The-First-Month-Feeding-and-Nutrition.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 42
+    },
+    "feeding-nutrition/tips-for-introducing-solid-foods": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Tips for Introducing Solid Foods",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/tips-for-introducing-solid-foods.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 0
+    },
+    "feeding-nutrition/vitamin-iron-supplements": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Where We Stand: Vitamin D & Iron Supplements for Babies",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 16
+    },
+    "feeding-nutrition/why-babies-spit-up": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Why Babies Spit Up",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Why-Babies-Spit-Up.aspx",
+      "module": "feeding-nutrition",
+      "original_items": 55
+    },
+    "formula-feeding/amount-and-schedule-of-formula-feedings": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Amount and Schedule of Baby Formula Feedings",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/amount-and-schedule-of-formula-feedings.aspx",
+      "module": "formula-feeding",
+      "original_items": 25
+    },
+    "formula-feeding/choosing-an-infant-formula": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Choosing a Baby Formula",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/choosing-an-infant-formula.aspx",
+      "module": "formula-feeding",
+      "original_items": 57
+    },
+    "formula-feeding/forms-of-baby-formula": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Forms of Baby Formula: Powder, Concentrate & Ready-to-Feed",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Forms-of-Baby-Formula.aspx",
+      "module": "formula-feeding",
+      "original_items": 23
+    },
+    "formula-feeding/how-to-safely-prepare-formula-with-water": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "How to Safely Prepare Baby Formula With Water",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/how-to-safely-prepare-formula-with-water.aspx",
+      "module": "formula-feeding",
+      "original_items": 40
+    },
+    "formula-feeding/how-to-sterilize-and-warm-baby-bottles-safely": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "How to Sterilize and Warm Baby Bottles Safely",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/How-to-Sterilize-and-Warm-Baby-Bottles-Safely.aspx",
+      "module": "formula-feeding",
+      "original_items": 18
+    },
+    "formula-feeding/is-homemade-baby-formula-safe": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Is Homemade Baby Formula Safe?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Is-Homemade-Baby-Formula-Safe.aspx",
+      "module": "formula-feeding",
+      "original_items": 75
+    },
+    "formula-feeding/why-formula-instead-of-cows-milk": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Why Do Infants Need Baby Formula Instead of Cow's Milk?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Why-Formula-Instead-of-Cows-Milk.aspx",
+      "module": "formula-feeding",
+      "original_items": 18
+    },
+    "growth/appearance-0-1m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Your Baby's First Month: Growth & Physical Appearance",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/First-Month-Physical-Appearance-and-Growth.aspx",
+      "module": "growth",
+      "original_items": 43
+    },
+    "growth/appearance-1-3m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Your Baby's Growth & Physical Development: 1 to 4 Months Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Physical-Appearance-and-Growth-1-To-3-Months.aspx",
+      "module": "growth",
+      "original_items": 14
+    },
+    "growth/appearance-8-12m": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Your Baby's Growth & Physical Development: 8 to 12 Months Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Physical-Appearance-and-Growth-8-to-12-Months.aspx",
+      "module": "growth",
+      "original_items": 21
+    },
+    "growth/babys-head": {
+      "decision": "keep",
+      "reason": "发展里程碑/能力描述，时间线核心",
+      "title_en": "Your Baby's Head",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Your-Babys-Head.aspx",
+      "module": "growth",
+      "original_items": 22
+    },
+    "health/habits-0-2y": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Healthy Habits to Master in Your Baby’s First Two Years",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Healthy-Habits-to-Master-in-Your-Babys-First-Two-Years.aspx",
+      "module": "health",
+      "original_items": 0
+    },
+    "health/jaundice": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Jaundice in Newborns",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/jaundice.aspx",
+      "module": "health",
+      "original_items": 48
+    },
+    "health/poop-colors": {
+      "decision": "keep",
+      "reason": "家长高频「正不正常/要不要就医」判断",
+      "title_en": "The Many Colors of Baby Poop",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
+      "module": "health",
+      "original_items": 16
+    },
+    "health/pooping-numbers": {
+      "decision": "keep",
+      "reason": "家长高频「正不正常/要不要就医」判断",
+      "title_en": "Pooping By the Numbers: What's Normal for Infants?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Pooping-By-the-Numbers.aspx",
+      "module": "health",
+      "original_items": 15
+    },
+    "health/rsv": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "RSV and Your Baby: 8 Questions New and Expectant Parents Should Ask",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/RSV-protection-for-babies-questions-new-and-expectant-parents-should-ask.aspx",
+      "module": "health",
+      "original_items": 50
+    },
+    "newborn/common-conditions": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "11 Common Conditions in Newborns",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Common-Conditions-in-Newborns.aspx",
+      "module": "newborn",
+      "original_items": 71
+    },
+    "newborn/consciousness": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Your Baby's Environment, States of Consciousness & Brain Development",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/States-of-Consciousness-in-Newborns.aspx",
+      "module": "newborn",
+      "original_items": 21
+    },
+    "newborn/first-bowel": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Baby's First Days: Bowel Movements & Urination",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/babys-first-days-bowel-movements-and-urination.aspx",
+      "module": "newborn",
+      "original_items": 45
+    },
+    "newborn/newborn-behavior": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Newborn Behavior: Your Baby's Posture, Sounds & Senses",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/How-Your-Newborn-Behaves.aspx",
+      "module": "newborn",
+      "original_items": 27
+    },
+    "newborn/newborn-looks": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "How Your Newborn Looks",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/How-Your-Newborn-Looks.aspx",
+      "module": "newborn",
+      "original_items": 83
+    },
+    "newborn/reflexes": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Newborn Reflexes",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/newborn-reflexes.aspx",
+      "module": "newborn",
+      "original_items": 37
+    },
+    "policy/first-1000-days": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Infant Nutrition & Brain Development: AAP Policy Explained",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-1000-Days-AAP-Policy-Explained.aspx",
+      "module": "policy",
+      "original_items": 21
+    },
+    "preemie/about-skin-to-skin-care": {
+      "decision": "core",
+      "reason": "家长可参与/观察的少数事项，精简",
+      "title_en": "Skin-to-Skin Contact: How Kangaroo Care Benefits Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/About-Skin-to-Skin-Care.aspx",
+      "module": "preemie",
+      "original_items": 19
+    },
+    "preemie/baby-wearing": {
+      "decision": "core",
+      "reason": "家长可参与/观察的少数事项，精简",
+      "title_en": "Baby-Wearing",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Baby-Wearing.aspx",
+      "module": "preemie",
+      "original_items": 13
+    },
+    "preemie/corrected-age-for-preemies": {
+      "decision": "keep",
+      "reason": "早产儿家长需掌握的概念（矫正月龄/里程碑）",
+      "title_en": "Corrected Age For Preemies",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx",
+      "module": "preemie",
+      "original_items": 14
+    },
+    "preemie/preemie-milestones": {
+      "decision": "keep",
+      "reason": "早产儿家长需掌握的概念（矫正月龄/里程碑）",
+      "title_en": "Your Preemie's Growth & Developmental Milestones",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Preemie-Milestones.aspx",
+      "module": "preemie",
+      "original_items": 44
+    },
+    "preemie/preemie-sleep-patterns": {
+      "decision": "core",
+      "reason": "家长可参与/观察的少数事项，精简",
+      "title_en": "Preemie Sleep Patterns",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Preemie-Sleep-Patterns.aspx",
+      "module": "preemie",
+      "original_items": 15
+    },
+    "preemie/watching-for-complications": {
+      "decision": "core",
+      "reason": "家长可参与/观察的少数事项，精简",
+      "title_en": "Watching for Complications",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Watching-for-Complications.aspx",
+      "module": "preemie",
+      "original_items": 78
+    },
+    "sleep/a-parents-guide-to-safe-sleep": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "How to Keep Your Sleeping Baby Safe: AAP Policy Explained",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
+      "module": "sleep",
+      "original_items": 113
+    },
+    "sleep/back-to-sleep-tummy-to-play": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "Back to Sleep, Tummy to Play: Give Your Baby a Safe, Strong Start",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/back-to-sleep-tummy-to-play.aspx",
+      "module": "sleep",
+      "original_items": 42
+    },
+    "sleep/getting-your-baby-to-sleep": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Getting Your Baby to Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/getting-your-baby-to-sleep.aspx",
+      "module": "sleep",
+      "original_items": 18
+    },
+    "sleep/good-night-sleep-tight": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Good Night, Sleep Tight: How to Swaddle Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/good-night-sleep-tight.aspx",
+      "module": "sleep",
+      "original_items": 24
+    },
+    "sleep/inclined-sleepers-and-other-baby-registry-items-to-avoid": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "Baby Products to Avoid: Unsafe Registry Picks & Secondhand Gear",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Inclined-Sleepers-and-Other-Baby-Registry-Items-to-Avoid.aspx",
+      "module": "sleep",
+      "original_items": 85
+    },
+    "sleep/phases-of-sleep": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "Stages of Newborn Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/phases-of-sleep.aspx",
+      "module": "sleep",
+      "original_items": 10
+    },
+    "sleep/preventing-sids": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "Safe Sleep: 9 Ways to Reduce a Baby's Risk of SIDS & Suffocation",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Preventing-SIDS.aspx",
+      "module": "sleep",
+      "original_items": 67
+    },
+    "sleep/putting-back-sleeping-concerns-to-rest": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Putting Back-Sleeping Concerns to Rest",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/putting-back-sleeping-concerns-to-rest.aspx",
+      "module": "sleep",
+      "original_items": 26
+    },
+    "sleep/reversing-day-night-reversal": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Reversing Day-Night Reversal",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Reversing-Day-Night-Reversal.aspx",
+      "module": "sleep",
+      "original_items": 13
+    },
+    "sleep/safe-sleep-tips-for-sleep-deprived-parents": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Safe Sleep Tips for Sleep-Deprived New Parents",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/safe-sleep-tips-for-sleep-deprived-parents.aspx",
+      "module": "sleep",
+      "original_items": 46
+    },
+    "sleep/sleep-position-why-back-is-best": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "Sudden Infant Death Syndrome (SIDS): Common Questions & Concerns",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Sleep-Position-Why-Back-is-Best.aspx",
+      "module": "sleep",
+      "original_items": 54
+    },
+    "sleep/sleeping-through-the-night": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "Sleeping Through the Night",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Sleeping-Through-the-Night.aspx",
+      "module": "sleep",
+      "original_items": 23
+    },
+    "sleep/suitable-sleeping-sites": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "Suitable Sleeping Sites: Safe at Night & Naptime",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/suitable-sleeping-sites.aspx",
+      "module": "sleep",
+      "original_items": 34
+    },
+    "sleep/the-importance-of-tummy-time": {
+      "decision": "keep",
+      "reason": "安全睡眠政策/警示，家长必知",
+      "title_en": "3 Tummy Time Activities to Try With Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/The-Importance-of-Tummy-Time.aspx",
+      "module": "sleep",
+      "original_items": 17
+    },
+    "sleep/waking-up-is-sometimes-hard-to-do": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Waking Up Is (Sometimes) Hard to Do",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Waking-Up-Is-Sometimes-Hard-to-Do.aspx",
+      "module": "sleep",
+      "original_items": 18
+    },
+    "teething-tooth-care/amber-teething-necklaces": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Teething Necklaces and Beads: A Caution for Parents",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Amber-Teething-Necklaces.aspx",
+      "module": "teething-tooth-care",
+      "original_items": 32
+    },
+    "teething-tooth-care/babys-first-tooth-facts-parents-should-know": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Baby’s First Tooth: 7 Facts Parents Should Know",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Babys-First-Tooth-Facts-Parents-Should-Know.aspx",
+      "module": "teething-tooth-care",
+      "original_items": 46
+    },
+    "teething-tooth-care/drooling-and-your-baby": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Drooling Baby? Here’s Why Spit Happens",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Drooling-and-Your-Baby.aspx",
+      "module": "teething-tooth-care",
+      "original_items": 38
+    },
+    "teething-tooth-care/how-to-help-teething-symptoms-without-medications": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "How to Help Teething Symptoms without Medications",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/How-to-Help-Teething-Symptoms-without-Medications.aspx",
+      "module": "teething-tooth-care",
+      "original_items": 10
+    },
+    "teething-tooth-care/how-to-prevent-tooth-decay-in-your-baby": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "Why It’s Important to Take Care of Baby Teeth",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/How-to-Prevent-Tooth-Decay-in-Your-Baby.aspx",
+      "module": "teething-tooth-care",
+      "original_items": 65
+    },
+    "teething-tooth-care/teething-4-to-7-months": {
+      "decision": "keep",
+      "reason": "家长高频决策点，全文保留",
+      "title_en": "When Does Teething Start?",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Teething-4-to-7-Months.aspx",
+      "module": "teething-tooth-care",
+      "original_items": 21
+    },
+    "teething-tooth-care/teething-pain": {
+      "decision": "core",
+      "reason": "高频护理操作，按决策点精简",
+      "title_en": "Teething Pain Relief: How to Soothe Your Baby's Discomfort",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Teething-Pain.aspx",
+      "module": "teething-tooth-care",
+      "original_items": 64
+    }
+  }
+}

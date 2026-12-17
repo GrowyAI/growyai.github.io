@@ -1,0 +1,172 @@
+{
+  "id": "aap-preschool-your-preschoolers-physical-appearance-and-growth",
+  "stage": "preschool",
+  "module": "development",
+  "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Your-Preschoolers-Physical-Appearance-and-Growth.aspx",
+  "title_en": "Your Preschooler's Physical Appearance and Growth",
+  "updated": "2012-02-29",
+  "body_en": "Your child’s body should continue to lose baby fat and gain muscle during this time, giving her a stronger and more mature appearance. Her arms and legs will become more slender and her upper body more narrow and tapered. \nIn some children, gains in height occur so much more quickly than gains in weight and muscle that they may begin to look quite skinny and fragile. But this doesn’t mean they are unhealthy or that anything is wrong; such children fill out gradually as their muscles develop.\nIn general, a preschooler’s growth gradually will begin to slow this year and in the subsequent ones—from about a 5-pound (2.3-kg) gain and about a 3 1⁄2 inch (8.9 cm) increase in height during the third year, and then decreasing to about 4 1⁄2 pounds or 2 kg, and 2 1⁄2 inches or 6.4 cm during the fifth. \nHowever, after age two, children of the same age can vary noticeably in size and weight, so try not to spend too much time comparing your child’s measurements with those of her playmates. As long as she’s maintaining her own individual rate of growth, there’s no reason to worry.\nMeasure your child twice a year and record her measurements on her growth chart. If her weight seems to be rising faster than her height, she may become overweight, or if her height does not increase at all in six months, she may have a growth problem. In either case, discuss this with your pediatrician.\nYour child’s face also will mature during these years. The length of her skull will increase slightly, and the lower jaw will become more pronounced. At the same time, the upper jaw will widen to make room for her permanent teeth. As a result, her face actually will become larger and her features more distinct.\n Article Body\n Last Updated\n 2/29/2012\n Source\n Caring for Your Baby and Young Child: Birth to Age 5 (Copyright © 2009 American Academy of Pediatrics)\n The information contained on this Web site should not be used as a substitute for the medical care and advice of your pediatrician. There may be variations in treatment that your pediatrician may recommend based on individual facts and circumstances.",
+  "source_note": "",
+  "rights": "B",
+  "verification": "full_text",
+  "items": [
+    {
+      "n": 1,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "Your child’s body should continue to lose baby fat and gain muscle during this time, giving her a stronger and more mature appearance",
+      "zh": "这段时间孩子继续褪去婴儿肥、长肌肉，外观更强壮成熟",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 3,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "In some children, gains in height occur so much more quickly than gains in weight and muscle that they may begin to look quite skinny and fragile",
+      "zh": "有些孩子身高增长远快于体重肌肉，可能显得清瘦脆弱",
+      "kind": "事实澄清",
+      "value": "辅助"
+    },
+    {
+      "n": 4,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "But this doesn’t mean they are unhealthy or that anything is wrong; such children fill out gradually as their muscles develop",
+      "zh": "但这不代表不健康或有问题；随着肌肉发育，这类孩子会逐渐丰满起来",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 5,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "In general, a preschooler’s growth gradually will begin to slow this year and in the subsequent ones—from about a 5-pound (2.3-kg) gain and about a 3 1⁄2 inch (8.9 cm) increase in height during the third year, and then decreasing to about 4 1⁄2 pounds or 2 kg, and 2 1⁄2 inches or 6.4 cm during the fifth",
+      "zh": "学龄前生长逐渐放慢：第3年约长5磅（2.3kg）、3.5英寸（8.9cm），第5年降到约4.5磅（2kg）、2.5英寸（6.4cm）",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 6,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "However, after age two, children of the same age can vary noticeably in size and weight, so try not to spend too much time comparing your child’s measurements with those of her playmates",
+      "zh": "2岁后同龄孩子体型体重差异明显，别老拿孩子的测量值和玩伴比",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 7,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "As long as she’s maintaining her own individual rate of growth, there’s no reason to worry",
+      "zh": "只要孩子保持自己的生长速度，就不用担心",
+      "kind": "事实澄清",
+      "value": "核心"
+    },
+    {
+      "n": 8,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "Measure your child twice a year and record her measurements on her growth chart",
+      "zh": "每年给孩子量两次身高体重，记录在生长曲线上",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 9,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "If her weight seems to be rising faster than her height, she may become overweight, or if her height does not increase at all in six months, she may have a growth problem",
+      "zh": "若体重上升明显快于身高，可能超重；若身高6个月完全没长，可能有生长问题",
+      "kind": "警示信号",
+      "value": "核心"
+    },
+    {
+      "n": 10,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "就医",
+      "en": "In either case, discuss this with your pediatrician",
+      "zh": "出现上述任一情况，和儿科医生讨论",
+      "kind": "行动建议",
+      "value": "核心"
+    },
+    {
+      "n": 11,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "Your child’s face also will mature during these years",
+      "zh": "这几年孩子的脸也会变得成熟",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 12,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "The length of her skull will increase slightly, and the lower jaw will become more pronounced",
+      "zh": "头骨长度略增，下颌更突出",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 13,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "At the same time, the upper jaw will widen to make room for her permanent teeth",
+      "zh": "同时上颌变宽，为恒牙腾出空间",
+      "kind": "发展描述",
+      "value": "辅助"
+    },
+    {
+      "n": 14,
+      "age_months": [
+        36,
+        60
+      ],
+      "domain": "健康",
+      "en": "As a result, her face actually will become larger and her features more distinct.",
+      "zh": "结果脸部变大，五官更清晰",
+      "kind": "发展描述",
+      "value": "辅助"
+    }
+  ],
+  "_note": "本地原始素材，仅供核对。不发布，不导入卡片数据。",
+  "verified_by": "curl 正文抓取 + 句子编号逐句核对"
+}
