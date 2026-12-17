@@ -148,7 +148,7 @@ a { color: inherit; }
   background: #000;
 }
 
-/* 播放页底部：诗词原文与解说（默认收起，非页面重点，字号偏小） */
+/* 播放页底部：诗词原文与解说（默认收起，非页面重点；字号对齐 poetry-recite 解说面板） */
 .text-panel {
   max-width: 780px;
   margin: 22px 0 0;
@@ -166,25 +166,25 @@ a { color: inherit; }
   border: 0;
   background: transparent;
   font-family: inherit;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--muted);
   cursor: pointer;
   text-align: left;
 }
 .text-toggle:hover { background: var(--accent-soft); }
-.text-arrow { display: inline-block; font-size: 12px; transition: transform .15s; }
+.text-arrow { display: inline-block; font-size: 13px; transition: transform .15s; }
 .text-panel.open .text-arrow { transform: rotate(90deg); }
 .text-body {
   display: none;
   padding: 2px 14px 10px;
   border-top: 1px solid var(--line);
-  font-size: 13px;
-  line-height: 1.5;
+  font-size: 15px;
+  line-height: 1.45;
   color: var(--muted);
 }
 .text-panel.open .text-body { display: block; }
 .text-section { margin-top: 9px; }
-.text-heading { font-size: 13px; font-weight: 600; color: var(--accent); margin-bottom: 2px; }
+.text-heading { font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 2px; }
 .text-lines div { margin-bottom: 2px; }
 .text-vern { color: var(--text); }
 
