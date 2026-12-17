@@ -9,13 +9,22 @@
     {
       "n": 1,
       "domain": "进食与营养",
-      "en": "Parents of preschoolers should not aim for low-fat meals",
-      "zh": "学龄前孩子的家长不必以低脂餐为目标。",
+      "en": "Parents of preschoolers should not aim for low-fat meals. In fact, research has shown that low-fat diets may actually promote unhealthy weight gain—especially if dietary fats are replaced with added sugars",
+      "zh": "学龄前孩子的家长不必以低脂餐为目标。事实上，研究表明低脂饮食反而可能带来不健康的体重增长——尤其在用添加糖取代膳食脂肪时。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "学龄前孩子的家长不应以低脂餐为目标。"
+      "zh_round1": "学龄前孩子的家长不应以低脂餐为目标。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "学龄前孩子的家长不必以低脂餐为目标。事实上，研究表明低脂饮食反而可能带来不健康的体重增长——尤其在用添加糖取代膳食脂肪时。",
+        "事实上，研究表明低脂饮食反而可能带来不健康的体重增长——尤其在用添加糖取代膳食脂肪时。"
+      ],
+      "merged_from": [
+        "reducing-dietary-fat-for-preschoolers/2"
+      ]
     },
     {
       "n": 2,
@@ -26,7 +35,9 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "事实上，研究表明低脂饮食反而可能促进不健康的体重增长——尤其是在用添加糖取代膳食脂肪的情况下。"
+      "zh_round1": "事实上，研究表明低脂饮食反而可能促进不健康的体重增长——尤其是在用添加糖取代膳食脂肪的情况下。",
+      "merged_into": "reducing-dietary-fat-for-preschoolers/1",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 3,
@@ -42,13 +53,22 @@
     {
       "n": 4,
       "domain": "进食与营养",
-      "en": "Keep Brain-Booster Fats on the Menu & Cut the Trans Fat Fat is an essential part of a well-balanced diet and critical for your child's growth and brain development",
-      "zh": "让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子的成长和大脑发育都很关键。",
+      "en": "Keep Brain-Booster Fats on the Menu & Cut the Trans Fat Fat is an essential part of a well-balanced diet and critical for your child's growth and brain development. So, instead of trying to cut out fat from your child's diet, focus on replacing unhealthy fats with healthy fats",
+      "zh": "让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子的成长和大脑发育都很关键。所以别想着把脂肪从孩子饮食里去掉，重点应是用健康脂肪替换不健康的脂肪。",
       "kind": "事实澄清",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子成长和大脑发育至关重要。"
+      "zh_round1": "让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子成长和大脑发育至关重要。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子的成长和大脑发育都很关键。所以别想着把脂肪从孩子饮食里去掉，重点应是用健康脂肪替换不健康的脂肪。",
+        "所以别想着把脂肪从孩子饮食里去掉，重点应是用健康脂肪替换不健康的脂肪。"
+      ],
+      "merged_from": [
+        "reducing-dietary-fat-for-preschoolers/5"
+      ]
     },
     {
       "n": 5,
@@ -59,18 +79,29 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "所以，不要试图把脂肪从孩子饮食中剔除，而应专注于用健康脂肪替代不健康脂肪。"
+      "zh_round1": "所以，不要试图把脂肪从孩子饮食中剔除，而应专注于用健康脂肪替代不健康脂肪。",
+      "merged_into": "reducing-dietary-fat-for-preschoolers/4",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 7,
       "domain": "进食与营养",
-      "en": "It is a good idea to routinely include oily fish (i.e., sardines and wild caught salmon) on the family menu",
-      "zh": "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。",
+      "en": "It is a good idea to routinely include oily fish (i.e., sardines and wild caught salmon) on the family menu. The omega 3 fats in these delicious fish are critical for brain development and are extremely heart healthy",
+      "zh": "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。",
       "kind": "行动建议",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "在日常家庭菜单中定期加入多脂鱼（如沙丁鱼和野生三文鱼）是个好主意。"
+      "zh_round1": "在日常家庭菜单中定期加入多脂鱼（如沙丁鱼和野生三文鱼）是个好主意。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。",
+        "这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。"
+      ],
+      "merged_from": [
+        "reducing-dietary-fat-for-preschoolers/8"
+      ]
     },
     {
       "n": 8,
@@ -81,7 +112,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "这些美味鱼类中的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也非常有益。"
+      "zh_round1": "这些美味鱼类中的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也非常有益。",
+      "merged_into": "reducing-dietary-fat-for-preschoolers/7",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 9,
@@ -152,13 +185,22 @@
     {
       "n": 21,
       "domain": "进食与营养",
-      "en": "\"Can I Have a Snack?\" Planning mid-day snacks after preschool or child care can help prevent overeating at meal time",
-      "zh": "「我能吃点心吗？」放学或托儿结束后安排点下午点心，能防止孩子正餐时吃过量。",
+      "en": "\"Can I Have a Snack?\" Planning mid-day snacks after preschool or child care can help prevent overeating at meal time. Steer clear of heavily processed, carbs such as pretzels, cereals, and flavored fish-shaped crackers—these do nothing to satisfy your child's hunger",
+      "zh": "「我能吃点心吗？」放学或托儿结束后安排点下午点心，能防止孩子正餐时吃过量。别给深度加工的碳水化合物，比如椒盐卷饼、麦片、调味鱼形饼干——这些根本不解饿。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "「我能吃点心吗？」在学龄前或托儿结束后安排中间的点心，有助于防止正餐时吃得过多。"
+      "zh_round1": "「我能吃点心吗？」在学龄前或托儿结束后安排中间的点心，有助于防止正餐时吃得过多。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "「我能吃点心吗？」放学或托儿结束后安排点下午点心，能防止孩子正餐时吃过量。别给深度加工的碳水化合物，比如椒盐卷饼、麦片、调味鱼形饼干——这些根本不解饿。",
+        "别给深度加工的碳水化合物，比如椒盐卷饼、麦片、调味鱼形饼干——这些根本不解饿。"
+      ],
+      "merged_from": [
+        "reducing-dietary-fat-for-preschoolers/22"
+      ]
     },
     {
       "n": 22,
@@ -169,7 +211,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "避开深度加工的碳水化合物，如椒盐卷饼、麦片和调味鱼形饼干——这些对满足孩子的饥饿感毫无帮助。"
+      "zh_round1": "避开深度加工的碳水化合物，如椒盐卷饼、麦片和调味鱼形饼干——这些对满足孩子的饥饿感毫无帮助。",
+      "merged_into": "reducing-dietary-fat-for-preschoolers/21",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 23,

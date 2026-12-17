@@ -9,8 +9,8 @@
     {
       "n": 1,
       "domain": "综合",
-      "en": "No longer a toddler, your 3-year-old can do more things on their own.",
-      "zh": "三岁孩子不再是幼儿，能自己做的事更多了。",
+      "en": "No longer a toddler, your 3-year-old can do more things on their own. They're also starting to interact more with other children. This is a perfect age to introduce them to school or an organized play group. This can let them stretch their skills while learning to socialize.",
+      "zh": "三岁孩子不再是幼儿，能自己做的事更多了。他们也开始更多地和其他孩子互动。这正是送他们上幼儿园或参加有组织的游戏小组的好时机，能让他们在学社交的同时锻炼能力。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "3-year-old",
@@ -18,7 +18,18 @@
         3,
         3
       ],
-      "zh_round1": "三岁孩子不再是幼儿了，能自己做更多事情。"
+      "zh_round1": "三岁孩子不再是幼儿了，能自己做更多事情。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "三岁孩子不再是幼儿，能自己做的事更多了。他们也开始更多地和其他孩子互动。这正是送他们上幼儿园或参加有组织的游戏小组的好时机，能让他们在学社交的同时锻炼能力。",
+        "他们也开始更多地和其他孩子互动。",
+        "这正是送他们上幼儿园或参加有组织的游戏小组的好时机，能让他们在学社交的同时锻炼能力。"
+      ],
+      "merged_from": [
+        "developmental-milestones-3-to-4-year-olds/2",
+        "developmental-milestones-3-to-4-year-olds/3"
+      ]
     },
     {
       "n": 2,
@@ -32,7 +43,9 @@
         3,
         4
       ],
-      "zh_round1": "他们也开始更多地与其他孩子互动。"
+      "zh_round1": "他们也开始更多地与其他孩子互动。",
+      "merged_into": "developmental-milestones-3-to-4-year-olds/1",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 3,
@@ -46,7 +59,9 @@
         3,
         4
       ],
-      "zh_round1": "这是带他们接触学校或有组织的游戏小组的好时机。这能让他们在学习社交的同时伸展自己的能力。"
+      "zh_round1": "这是带他们接触学校或有组织的游戏小组的好时机。这能让他们在学习社交的同时伸展自己的能力。",
+      "merged_into": "developmental-milestones-3-to-4-year-olds/1",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 4,

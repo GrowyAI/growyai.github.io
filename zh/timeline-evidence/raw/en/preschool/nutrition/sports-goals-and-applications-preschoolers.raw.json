@@ -111,13 +111,24 @@
     {
       "n": 13,
       "domain": "运动",
-      "en": "Basic ground-level activities for children such as walking, running, swimming, tumbling activities in beginner dance and gymnastics, basic soccer, basic martial arts, and skating are suggested appropriate activities",
-      "zh": "适合孩子的基础地面活动有：走、跑、游泳，入门舞蹈和体操中的翻滚，基础足球、基础武术和滑冰。",
+      "en": "Basic ground-level activities for children such as walking, running, swimming, tumbling activities in beginner dance and gymnastics, basic soccer, basic martial arts, and skating are suggested appropriate activities. In addition, walking, running, and swimming are activities that also develop fundamental skills that are important for safety throughout life. These activities can form sturdy foundations for exercise and sports participation on which future skills can be building blocks for the Great Wall of Sports. A few words of caution, however—just because these activities can be started early in life does not mean that these sports should be aggressively pursued early in life",
+      "zh": "适合孩子的基础地面活动有：走、跑、游泳，入门舞蹈和体操中的翻滚，基础足球、基础武术和滑冰。另外，走路、跑步和游泳还能培养一生安全所需的基本技能，为以后的运动打下扎实基础。不过提醒一句：这些活动虽然可以很早开始，并不代表就该在很小的时候拼命练。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "适合孩子的基础地面活动包括：走路、跑步、游泳、入门舞蹈和体操中的翻滚、基础足球、基础武术和滑冰，这些都建议作为合适的活动。"
+      "zh_round1": "适合孩子的基础地面活动包括：走路、跑步、游泳、入门舞蹈和体操中的翻滚、基础足球、基础武术和滑冰，这些都建议作为合适的活动。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "适合孩子的基础地面活动有：走、跑、游泳，入门舞蹈和体操中的翻滚，基础足球、基础武术和滑冰。另外，走路、跑步和游泳还能培养一生安全所需的基本技能，为以后的运动打下扎实基础。不过提醒一句：这些活动虽然可以很早开始，并不代表就该在很小的时候拼命练。",
+        "另外，走路、跑步和游泳还能培养一生安全所需的基本技能。",
+        "不过提醒一句：这些活动虽然可以很早开始，并不代表就该在很小的时候拼命练。"
+      ],
+      "merged_from": [
+        "sports-goals-and-applications-preschoolers/14",
+        "sports-goals-and-applications-preschoolers/16"
+      ]
     },
     {
       "n": 14,
@@ -128,7 +139,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "此外，走路、跑步和游泳等活动，还能培养一生安全所需的基础技能。"
+      "zh_round1": "此外，走路、跑步和游泳等活动，还能培养一生安全所需的基础技能。",
+      "merged_into": "sports-goals-and-applications-preschoolers/13",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 16,
@@ -139,18 +152,22 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "不过要提醒几句——这些活动虽然可以很早开始，并不意味着就应该在很小的时候拼命追求这些运动。"
+      "zh_round1": "不过要提醒几句——这些活动虽然可以很早开始，并不意味着就应该在很小的时候拼命追求这些运动。",
+      "merged_into": "sports-goals-and-applications-preschoolers/13",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 20,
       "domain": "运动",
-      "en": "Those youth later became Olympians because of many more factors than an early start date, and research from the US Olympic Committee shows that most Olympians distinctly point out that they had support from their parents, were not pressured, and stayed in their sport because of the love of the sport and because they had fun",
-      "zh": "那些后来成了奥运选手的人，原因远不止「起步早」。美国奥委会的研究显示，大多数奥运选手都明确指出：他们有父母支持、没被施压，是因为热爱这项运动、玩得开心才坚持下来。",
+      "en": "We have all seen Olympic moments showing the rise of sports stars who started their sport at age 3. But that does not mean they started training substantially or competing heavily at 3 years of age. These situations are often misinterpreted by other parents and young athletes because we don’t always know the rest of the story. Those youth later became Olympians because of many more factors than an early start date, and research from the US Olympic Committee shows that most Olympians distinctly point out that they had support from their parents, were not pressured, and stayed in their sport because of the love of the sport and because they had fun",
+      "zh": "看到 3 岁就开始某项运动的奥运明星，别误以为他们那时就接受了高强度训练或比赛。后来成为奥运选手的人，原因远不止「起步早」。美国奥委会的研究显示，大多数奥运选手都明确指出：他们有父母支持、没被施压，是因为热爱这项运动、玩得开心才坚持下来。",
       "kind": "事实澄清",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "那些后来成为奥运选手的人，原因远不止「起步早」；美国奥委会的研究显示，大多数奥运选手都明确指出：他们得到父母支持、没有受到压力，并且因为热爱这项运动、因为玩得开心而坚持下来。"
+      "zh_round1": "那些后来成为奥运选手的人，原因远不止「起步早」；美国奥委会的研究显示，大多数奥运选手都明确指出：他们得到父母支持、没有受到压力，并且因为热爱这项运动、因为玩得开心而坚持下来。",
+      "en_source": "",
+      "en_patch": "原 en 的 those youth 指前一句奥运明星，单独读不懂；扩到先行句并补中文"
     },
     {
       "n": 21,
@@ -166,13 +183,22 @@
     {
       "n": 22,
       "domain": "运动",
-      "en": "The benefits of general exercise and sampling many sports along the way are critical for your child to have the most potentially successful outcome possible",
-      "zh": "全面锻炼、一路多试几种运动，对孩子将来取得尽可能好的结果至关重要。",
+      "en": "The benefits of general exercise and sampling many sports along the way are critical for your child to have the most potentially successful outcome possible. However, some children decide (or their parents decide for them) to specialize in one certain sport at a very early age. This practice is actually not supported by the AAP Council on Sports Medicine and Fitness because of the potential risks from premature sports specialization",
+      "zh": "全面锻炼、一路多试几种运动，对孩子将来取得尽可能好的结果至关重要。不过有些孩子（或家长替他们）很小就决定专攻某一项运动。AAP 运动医学与健身理事会其实不支持这种做法，因为过早专项化有潜在风险。",
       "kind": "事实澄清",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "全面锻炼，以及一路尝试多种运动的好处，对孩子取得尽可能好的结果至关重要。"
+      "zh_round1": "全面锻炼，以及一路尝试多种运动的好处，对孩子取得尽可能好的结果至关重要。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "全面锻炼、一路多试几种运动，对孩子将来取得尽可能好的结果至关重要。不过有些孩子（或家长替他们）很小就决定专攻某一项运动。AAP 运动医学与健身理事会其实不支持这种做法，因为过早专项化有潜在风险。",
+        "不过有些孩子（或家长替他们）很小就决定专攻某一项运动。AAP 运动医学与健身理事会其实不支持这种做法，因为过早专项化有潜在风险。"
+      ],
+      "merged_from": [
+        "sports-goals-and-applications-preschoolers/24"
+      ]
     },
     {
       "n": 24,
@@ -183,7 +209,9 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "不过，有些孩子决定（或父母替他们决定）在很小的时候就专攻某一项运动。AAP 运动医学与健身理事会实际上并不支持这种做法，因为过早专项化存在潜在风险。"
+      "zh_round1": "不过，有些孩子决定（或父母替他们决定）在很小的时候就专攻某一项运动。AAP 运动医学与健身理事会实际上并不支持这种做法，因为过早专项化存在潜在风险。",
+      "merged_into": "sports-goals-and-applications-preschoolers/22",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 25,

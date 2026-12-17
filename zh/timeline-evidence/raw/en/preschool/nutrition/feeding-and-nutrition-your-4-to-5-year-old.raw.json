@@ -76,8 +76,8 @@
     {
       "n": 7,
       "domain": "进食与营养",
-      "en": "Don't expect children to \"clean their plates.\" Serve appropriate portion sizes, but do not expect your child to always eat everything served",
-      "zh": "别指望孩子「光盘」。按合适的量盛，但别期待他每次都吃光。",
+      "en": "Don't expect children to \"clean their plates.\" Serve appropriate portion sizes, but do not expect your child to always eat everything served. Even better, let your children choose their own portion sizes. It is okay if children do not eat everything on their plates. At this age, they should learn to know when they are full",
+      "zh": "别指望孩子「光盘」。按合适的量盛，但别期待他每次都吃光。这个年龄，他该学会感觉到自己吃饱了。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "4-to 5-Year-Olds",
@@ -85,7 +85,16 @@
         4,
         5
       ],
-      "zh_round1": "别指望孩子「把盘子吃光」。按合适的份量盛饭，但不要期待孩子总把端上来的都吃完。"
+      "zh_round1": "别指望孩子「把盘子吃光」。按合适的份量盛饭，但不要期待孩子总把端上来的都吃完。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "别指望孩子「光盘」。按合适的量盛，但别期待他每次都吃光。这个年龄，他该学会感觉到自己吃饱了。",
+        "这个年龄，他该学会感觉到自己吃饱了。"
+      ],
+      "merged_from": [
+        "feeding-and-nutrition-your-4-to-5-year-old/10"
+      ]
     },
     {
       "n": 8,
@@ -115,7 +124,9 @@
         4,
         5
       ],
-      "zh_round1": "这个年龄，他们应该学会知道自己什么时候吃饱了。"
+      "zh_round1": "这个年龄，他们应该学会知道自己什么时候吃饱了。",
+      "merged_into": "feeding-and-nutrition-your-4-to-5-year-old/7",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 12,
@@ -148,8 +159,8 @@
     {
       "n": 14,
       "domain": "进食与营养",
-      "en": "Serve foods at regular meal and snack times",
-      "zh": "正餐和加餐都按固定时间提供。",
+      "en": "Serve foods at regular meal and snack times. Try to be careful to not offer foods between these eating times",
+      "zh": "正餐和加餐都按固定时间提供。尽量别在这些吃饭时间之外再给食物。",
       "kind": "行动建议",
       "value": "辅助",
       "age_label": "4-to 5-Year-Olds",
@@ -157,7 +168,16 @@
         4,
         5
       ],
-      "zh_round1": "在固定的正餐和加餐时间提供食物。"
+      "zh_round1": "在固定的正餐和加餐时间提供食物。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "正餐和加餐都按固定时间提供。尽量别在这些吃饭时间之外再给食物。",
+        "尽量别在这些吃饭时间之外再给食物。"
+      ],
+      "merged_from": [
+        "feeding-and-nutrition-your-4-to-5-year-old/15"
+      ]
     },
     {
       "n": 15,
@@ -171,7 +191,9 @@
         4,
         5
       ],
-      "zh_round1": "尽量注意不要在这些吃饭时间之外给食物。"
+      "zh_round1": "尽量注意不要在这些吃饭时间之外给食物。",
+      "merged_into": "feeding-and-nutrition-your-4-to-5-year-old/14",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 16,
@@ -416,8 +438,8 @@
     {
       "n": 42,
       "domain": "综合",
-      "en": "By age four, he or she will no longer grip the fork or spoon in his or her fist and be able to hold them like an adult",
-      "zh": "到四岁，他不再攥着叉子或勺子，能像大人一样拿。",
+      "en": "By age four, he or she will no longer grip the fork or spoon in his or her fist and be able to hold them like an adult. With your help, he or she can begin learning the proper use of a table knife. You can also teach other table manners, such as not talking with a full mouth, using a napkin, and not reaching across another person's plate. While it's necessary to explain these rules, it's much more important to model them",
+      "zh": "到四岁，他不再攥着叉子或勺子，能像大人一样拿。还可以教其他礼仪，比如嘴里有东西别说话、用餐巾、别伸手越过别人的盘子。讲解这些规则固然要，但自己以身作则更重要。",
       "kind": "里程碑",
       "value": "辅助",
       "age_label": "4-to 5-Year-Olds",
@@ -425,7 +447,16 @@
         4,
         5
       ],
-      "zh_round1": "到四岁时，他或她不再用拳头握叉子或勺子，能像成人一样拿。"
+      "zh_round1": "到四岁时，他或她不再用拳头握叉子或勺子，能像成人一样拿。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "到四岁，他不再攥着叉子或勺子，能像大人一样拿。还可以教其他礼仪，比如嘴里有东西别说话、用餐巾、别伸手越过别人的盘子。讲解这些规则固然要，但自己以身作则更重要。",
+        "还可以教其他礼仪，比如嘴里有东西别说话、用餐巾、别伸手越过别人的盘子。讲解这些规则固然要，但自己以身作则更重要。"
+      ],
+      "merged_from": [
+        "feeding-and-nutrition-your-4-to-5-year-old/44"
+      ]
     },
     {
       "n": 44,
@@ -439,7 +470,9 @@
         4,
         5
       ],
-      "zh_round1": "你还可以教其他餐桌礼仪，比如嘴里有食物时不要说话、使用餐巾、不要伸手越过别人的盘子。虽然解释这些规则是必要的，但以身作则重要得多。"
+      "zh_round1": "你还可以教其他餐桌礼仪，比如嘴里有食物时不要说话、使用餐巾、不要伸手越过别人的盘子。虽然解释这些规则是必要的，但以身作则重要得多。",
+      "merged_into": "feeding-and-nutrition-your-4-to-5-year-old/42",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 47,

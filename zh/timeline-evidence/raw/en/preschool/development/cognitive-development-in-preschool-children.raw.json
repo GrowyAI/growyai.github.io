@@ -9,13 +9,24 @@
     {
       "n": 1,
       "domain": "语言",
-      "en": "Your three-year-old will spend most of her waking hours questioning everything that happens around her",
-      "zh": "三岁孩子醒着时，大部分时间都在追问身边发生的一切。",
+      "en": "Your three-year-old will spend most of her waking hours questioning everything that happens around her. She loves to ask “Why do I have to . . . ?” and she’ll pay close attention to your answers as long as they’re simple and to the point. Don’t feel that you have to explain your rules fully; she can’t yet understand such reasoning and isn’t interested in it anyway",
+      "zh": "三岁孩子醒着时，大部分时间都在追问身边发生的一切。她爱问「为什么我必须……？」只要回答简单、说到点上，她就会认真听。不必把规则解释得面面俱到；她还理解不了这些道理，本来也不感兴趣。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "你的三岁孩子大部分清醒时间都会用来追问周围发生的一切。"
+      "zh_round1": "你的三岁孩子大部分清醒时间都会用来追问周围发生的一切。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "三岁孩子醒着时，大部分时间都在追问身边发生的一切。她爱问「为什么我必须……？」只要回答简单、说到点上，她就会认真听。不必把规则解释得面面俱到；她还理解不了这些道理，本来也不感兴趣。",
+        "她爱问「为什么我必须……？」只要回答简单、说到点上，她就会认真听。",
+        "不必把规则解释得面面俱到；她还理解不了这些道理，本来也不感兴趣。"
+      ],
+      "merged_from": [
+        "cognitive-development-in-preschool-children/2",
+        "cognitive-development-in-preschool-children/3"
+      ]
     },
     {
       "n": 2,
@@ -26,7 +37,9 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "她喜欢问「为什么我必须……？」只要你的回答简单、切中要点，她就会认真听。"
+      "zh_round1": "她喜欢问「为什么我必须……？」只要你的回答简单、切中要点，她就会认真听。",
+      "merged_into": "cognitive-development-in-preschool-children/1",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 3,
@@ -37,7 +50,9 @@
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "不必觉得必须把规则解释得面面俱到；她还理解不了这样的推理，反正也不感兴趣。"
+      "zh_round1": "不必觉得必须把规则解释得面面俱到；她还理解不了这样的推理，反正也不感兴趣。",
+      "merged_into": "cognitive-development-in-preschool-children/1",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 5,
@@ -53,13 +68,22 @@
     {
       "n": 6,
       "domain": "认知",
-      "en": "Your child’s more abstract “why” questions may be more difficult, partly because there may be hundreds of them each day and also because some of them have no answers—or none that you know",
-      "zh": "更抽象的「为什么」问题更难回答：一是每天可能有成百上千个，二是有些根本没答案，至少你不知道。",
+      "en": "Your child’s more abstract “why” questions may be more difficult, partly because there may be hundreds of them each day and also because some of them have no answers—or none that you know. If the question is “Why does the sun shine?” or “Why can’t the dog talk to me?” you can answer that you don’t know, or invite her to look into the question further by finding a book about the sun or about dogs",
+      "zh": "更抽象的「为什么」问题更难回答：一是每天可能有成百上千个，二是有些根本没答案，至少你不知道。比如「太阳为什么会发光？」「狗为什么不能跟我说话？」，你可以说不知道，也可以找本相关的书，和她一起找答案。",
       "kind": "发展描述",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "孩子更抽象的「为什么」问题可能更难回答——部分原因是每天可能有成百上千个，还有些根本没有答案，或者至少你不知道答案。"
+      "zh_round1": "孩子更抽象的「为什么」问题可能更难回答——部分原因是每天可能有成百上千个，还有些根本没有答案，或者至少你不知道答案。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "更抽象的「为什么」问题更难回答：一是每天可能有成百上千个，二是有些根本没答案，至少你不知道。比如「太阳为什么会发光？」「狗为什么不能跟我说话？」，你可以说不知道，也可以找本相关的书，和她一起找答案。",
+        "比如「太阳为什么会发光？」「狗为什么不能跟我说话？」，你可以说不知道，也可以找本相关的书，和她一起找答案。"
+      ],
+      "merged_from": [
+        "cognitive-development-in-preschool-children/7"
+      ]
     },
     {
       "n": 7,
@@ -70,7 +94,9 @@
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "如果问题是「太阳为什么会发光？」或「狗为什么不能跟我说话？」你可以说你不知道，或者找一本关于太阳或狗的书，邀请她一起探究。"
+      "zh_round1": "如果问题是「太阳为什么会发光？」或「狗为什么不能跟我说话？」你可以说你不知道，或者找一本关于太阳或狗的书，邀请她一起探究。",
+      "merged_into": "cognitive-development-in-preschool-children/6",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 8,
@@ -108,13 +134,22 @@
     {
       "n": 16,
       "domain": "认知",
-      "en": "At about three years of age, your child’s sense of time will become much clearer. Now she’ll know her own daily routine and will try hard to figure out the routines of others",
-      "zh": "大约三岁，孩子的时间概念清楚多了。她知道自己的日常作息，也会努力弄清别人的作息。",
+      "en": "At about three years of age, your child’s sense of time will become much clearer. Now she’ll know her own daily routine and will try hard to figure out the routines of others. For example, she may eagerly watch for the mail carrier who arrives every day, but be perplexed that trash is picked up only one day out of seven. She’ll understand that certain special events, such as holidays and birthdays, occur every once in a while, but even if she can tell you how old she is, she’ll have no real sense of the length of a year",
+      "zh": "大约三岁，孩子的时间概念清楚多了。她知道自己的日常作息，也会努力弄清别人的作息。她知道节日、生日这类特别的事会时不时发生；但就算能告诉你自己几岁，她对「一年有多长」仍没有真正概念。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "大约三岁时，孩子的时间概念会清晰很多。她现在知道自己的日常作息，也会努力去弄清楚别人的作息。"
+      "zh_round1": "大约三岁时，孩子的时间概念会清晰很多。她现在知道自己的日常作息，也会努力去弄清楚别人的作息。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "大约三岁，孩子的时间概念清楚多了。她知道自己的日常作息，也会努力弄清别人的作息。她知道节日、生日这类特别的事会时不时发生；但就算能告诉你自己几岁，她对「一年有多长」仍没有真正概念。",
+        "她知道节日、生日这类特别的事会时不时发生；但就算能告诉你自己几岁，她对「一年有多长」仍没有真正概念。"
+      ],
+      "merged_from": [
+        "cognitive-development-in-preschool-children/19"
+      ]
     },
     {
       "n": 19,
@@ -125,7 +160,9 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "她明白某些特殊事件（如节日和生日）会时不时发生，但即使她能告诉你自己几岁，对「一年有多长」仍没有真正的概念。"
+      "zh_round1": "她明白某些特殊事件（如节日和生日）会时不时发生，但即使她能告诉你自己几岁，对「一年有多长」仍没有真正的概念。",
+      "merged_into": "cognitive-development-in-preschool-children/16",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 20,
@@ -141,13 +178,22 @@
     {
       "n": 22,
       "domain": "认知",
-      "en": "By age four, your child is beginning to explore many basic concepts that will be taught in greater detail in school",
-      "zh": "到四岁，孩子开始接触许多基础概念，这些以后在学校会学得更细。",
+      "en": "By age four, your child is beginning to explore many basic concepts that will be taught in greater detail in school. For example, he now understands that the day is divided into morning, afternoon, and night, and that there are different seasons",
+      "zh": "到四岁，孩子开始接触许多基础概念，这些以后在学校会学得更细。比如，他知道一天分上午、下午和晚上，也知道有不同的季节。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "到四岁时，孩子开始探索许多基础概念，这些概念以后在学校会被更详细地教到。"
+      "zh_round1": "到四岁时，孩子开始探索许多基础概念，这些概念以后在学校会被更详细地教到。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "到四岁，孩子开始接触许多基础概念，这些以后在学校会学得更细。比如，他知道一天分上午、下午和晚上，也知道有不同的季节。",
+        "比如，他知道一天分上午、下午和晚上，也知道有不同的季节。"
+      ],
+      "merged_from": [
+        "cognitive-development-in-preschool-children/23"
+      ]
     },
     {
       "n": 23,
@@ -158,18 +204,31 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "例如，他现在明白一天分为上午、下午和晚上，也明白有不同的季节。"
+      "zh_round1": "例如，他现在明白一天分为上午、下午和晚上，也明白有不同的季节。",
+      "merged_into": "cognitive-development-in-preschool-children/22",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 24,
       "domain": "认知",
-      "en": "By the time he’s five and entering kindergarten, he may know some days of the week and that each day is measured in hours and minutes",
-      "zh": "到五岁上幼儿园前，他可能知道一周有哪几天，也知道一天由小时和分钟计算。",
+      "en": "By the time he’s five and entering kindergarten, he may know some days of the week and that each day is measured in hours and minutes. He also may comprehend the essential ideas of counting, the alphabet, size relationships (big versus small), and the names of geometric shapes. There are many good children’s books that illustrate these concepts, but don’t feel compelled to rush things. There’s no advantage to him learning them this early, and if he feels pressured to perform now, he actually may resist learning when he gets to school",
+      "zh": "到五岁上幼儿园前，他可能知道一周有哪几天，也知道一天由小时和分钟计算。他也可能懂一些基本概念：数数、字母表、大小关系（大和小）、几何图形的名称。有很多好童书能讲这些概念，但不必急着教。这么早学会没好处；现在逼他表现，到学校反而可能抗拒学习。",
       "kind": "里程碑",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "kindergarten",
       "age_years": [],
-      "zh_round1": "到五岁即将上幼儿园时，他可能知道一周中的几天，也明白每天由小时和分钟计量。"
+      "zh_round1": "到五岁即将上幼儿园时，他可能知道一周中的几天，也明白每天由小时和分钟计量。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "到五岁上幼儿园前，他可能知道一周有哪几天，也知道一天由小时和分钟计算。他也可能懂一些基本概念：数数、字母表、大小关系（大和小）、几何图形的名称。有很多好童书能讲这些概念，但不必急着教。这么早学会没好处；现在逼他表现，到学校反而可能抗拒学习。",
+        "他也可能懂一些基本概念：数数、字母表、大小关系（大和小）、几何图形的名称。",
+        "有很多好童书能讲这些概念，但不必急着教。这么早学会没好处；现在逼他表现，到学校反而可能抗拒学习。"
+      ],
+      "merged_from": [
+        "cognitive-development-in-preschool-children/25",
+        "cognitive-development-in-preschool-children/26"
+      ]
     },
     {
       "n": 25,
@@ -180,7 +239,9 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "他也可能理解计数、字母表、大小关系（大与小）以及几何图形名称的基本概念。"
+      "zh_round1": "他也可能理解计数、字母表、大小关系（大与小）以及几何图形名称的基本概念。",
+      "merged_into": "cognitive-development-in-preschool-children/24",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 26,
@@ -191,18 +252,29 @@
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "有很多优秀的儿童图书能讲解这些概念，但不必急着推进。让他这么早学会并没有好处；如果现在逼他表现，他到了学校反而可能抗拒学习。"
+      "zh_round1": "有很多优秀的儿童图书能讲解这些概念，但不必急着推进。让他这么早学会并没有好处；如果现在逼他表现，他到了学校反而可能抗拒学习。",
+      "merged_into": "cognitive-development-in-preschool-children/24",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 28,
       "domain": "认知",
-      "en": "The best approach is to offer your child a wide range of learning opportunities",
-      "zh": "最好的办法是给孩子丰富多样的学习机会。",
+      "en": "The best approach is to offer your child a wide range of learning opportunities. For instance, this is the perfect age to introduce him to zoos and museums, if you haven’t done so already. Many museums have special sections designed for children, where he can actively experience the learning process",
+      "zh": "最好的办法是给孩子丰富多样的学习机会。比如这个年龄正适合带他去动物园和博物馆（如果还没去过）。很多博物馆有儿童专区，他能在那里亲身体验学习过程。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "最好的做法是给孩子提供丰富多样的学习机会。"
+      "zh_round1": "最好的做法是给孩子提供丰富多样的学习机会。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "最好的办法是给孩子丰富多样的学习机会。比如这个年龄正适合带他去动物园和博物馆（如果还没去过）。很多博物馆有儿童专区，他能在那里亲身体验学习过程。",
+        "比如这个年龄正适合带他去动物园和博物馆（如果还没去过）。很多博物馆有儿童专区，他能在那里亲身体验学习过程。"
+      ],
+      "merged_from": [
+        "cognitive-development-in-preschool-children/29"
+      ]
     },
     {
       "n": 29,
@@ -213,18 +285,31 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "比如，如果还没做过，这个年龄正适合带他去动物园和博物馆。许多博物馆设有专为儿童设计的区域，他能在那里亲身体验学习过程。"
+      "zh_round1": "比如，如果还没做过，这个年龄正适合带他去动物园和博物馆。许多博物馆设有专为儿童设计的区域，他能在那里亲身体验学习过程。",
+      "merged_into": "cognitive-development-in-preschool-children/28",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 31,
       "domain": "认知",
-      "en": "At the same time, you should respect his special interests and talents",
-      "zh": "同时，要尊重他特别的兴趣和天赋。",
+      "en": "At the same time, you should respect his special interests and talents. If your child seems very artistic, take him to art museums and galleries, or let him try a preschool art class. Also, if you know an artist, take him for a visit so he can see what a studio is like. If he’s most interested in machines and dinosaurs, take him to the natural history museum, help him learn to build models, and provide him with construction kits that allow him to create his own machines",
+      "zh": "同时，要尊重他特别的兴趣和天赋。孩子如果有艺术天赋，带他去艺术博物馆、画廊，或让他试试学龄前美术课。如果他最喜欢机器和恐龙，带他去自然历史博物馆，帮他学做模型，给他能动手拼出自己机器的拼装套件。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "同时，你应该尊重他特别的兴趣和天赋。"
+      "zh_round1": "同时，你应该尊重他特别的兴趣和天赋。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "同时，要尊重他特别的兴趣和天赋。孩子如果有艺术天赋，带他去艺术博物馆、画廊，或让他试试学龄前美术课。如果他最喜欢机器和恐龙，带他去自然历史博物馆，帮他学做模型，给他能动手拼出自己机器的拼装套件。",
+        "孩子如果有艺术天赋，带他去艺术博物馆、画廊，或让他试试学龄前美术课。",
+        "如果他最喜欢机器和恐龙，带他去自然历史博物馆，帮他学做模型，给他能动手拼出自己机器的拼装套件。"
+      ],
+      "merged_from": [
+        "cognitive-development-in-preschool-children/32",
+        "cognitive-development-in-preschool-children/34"
+      ]
     },
     {
       "n": 32,
@@ -235,7 +320,9 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "如果孩子很有艺术天赋，带他去艺术博物馆和画廊，或者让他试试学龄前美术课。"
+      "zh_round1": "如果孩子很有艺术天赋，带他去艺术博物馆和画廊，或者让他试试学龄前美术课。",
+      "merged_into": "cognitive-development-in-preschool-children/31",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 34,
@@ -246,7 +333,9 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "如果他对机器和恐龙最感兴趣，带他去自然历史博物馆，帮他学做模型，并给他能提供动手创造自己机器的拼装套件。"
+      "zh_round1": "如果他对机器和恐龙最感兴趣，带他去自然历史博物馆，帮他学做模型，并给他能提供动手创造自己机器的拼装套件。",
+      "merged_into": "cognitive-development-in-preschool-children/31",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 35,
@@ -273,13 +362,24 @@
     {
       "n": 37,
       "domain": "认知",
-      "en": "You’ll also find that, in addition to exploring practical ideas, your four-year-old probably will ask many “universal” questions about subjects such as the origin of the world, death and dying, and the composition of the sun and the sky",
-      "zh": "除了探索实际概念，你还会发现四岁孩子大概会问很多「大问题」：世界从哪来、死亡是怎么回事、太阳和天空由什么构成。",
+      "en": "You’ll also find that, in addition to exploring practical ideas, your four-year-old probably will ask many “universal” questions about subjects such as the origin of the world, death and dying, and the composition of the sun and the sky. Now, for example, is when you’ll hear the classic question “Why is the sky blue?” Like so many other parents, you may have trouble answering these questions, particularly in simple language your child will understand. As you grapple with these issues, don’t make up answers; rely instead on children’s books that deal with them. Your local library should be able to recommend age-appropriate books to help you",
+      "zh": "除了探索实际概念，你还会发现四岁孩子大概会问很多「大问题」：世界从哪来、死亡是怎么回事、太阳和天空由什么构成。遇到这类问题别编答案，改用讲这些主题的儿童读物。当地图书馆应该能推荐适合年龄的书来帮你。",
       "kind": "发展描述",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "你还会发现，除了探索实际概念，四岁孩子大概会问很多「终极」问题，比如世界从何而来、死亡是怎么回事、太阳和天空由什么构成。"
+      "zh_round1": "你还会发现，除了探索实际概念，四岁孩子大概会问很多「终极」问题，比如世界从何而来、死亡是怎么回事、太阳和天空由什么构成。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "除了探索实际概念，你还会发现四岁孩子大概会问很多「大问题」：世界从哪来、死亡是怎么回事、太阳和天空由什么构成。遇到这类问题别编答案，改用讲这些主题的儿童读物。当地图书馆应该能推荐适合年龄的书来帮你。",
+        "遇到这类问题别编答案，改用讲这些主题的儿童读物。",
+        "当地图书馆应该能推荐适合年龄的书来帮你。"
+      ],
+      "merged_from": [
+        "cognitive-development-in-preschool-children/39",
+        "cognitive-development-in-preschool-children/40"
+      ]
     },
     {
       "n": 39,
@@ -290,7 +390,9 @@
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "面对这些问题时，不要编造答案；改用涉及这些主题的儿童读物。"
+      "zh_round1": "面对这些问题时，不要编造答案；改用涉及这些主题的儿童读物。",
+      "merged_into": "cognitive-development-in-preschool-children/37",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 40,
@@ -301,7 +403,9 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "当地图书馆应该能推荐适合年龄的书籍来帮你。"
+      "zh_round1": "当地图书馆应该能推荐适合年龄的书籍来帮你。",
+      "merged_into": "cognitive-development-in-preschool-children/37",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     }
   ]
 }

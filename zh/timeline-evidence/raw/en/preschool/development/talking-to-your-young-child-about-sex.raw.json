@@ -113,13 +113,22 @@
     {
       "n": 29,
       "domain": "安全",
-      "en": "At this age, children are starting to learn about their body and how it works. Teach your child the proper names for body parts. Making up names for body parts may give the idea that there is something bad or secret about those parts. Also, teach your child which body parts are private and shouldn't be looked at or touched without their permission. This includes parts that are covered by their swim suit, for example, as well as their mouth",
-      "zh": "这个年龄，孩子开始认识自己的身体和它的运作。教他身体部位的正确名称。乱编名字会让人觉得那些部位见不得人、是秘密。另外，教他哪些部位是私密的、未经允许不能被看或碰——比如泳衣遮住的地方，还有嘴巴。",
+      "en": "At this age, children are starting to learn about their body and how it works. Teach your child the proper names for body parts. Making up names for body parts may give the idea that there is something bad or secret about those parts. Also, teach your child which body parts are private and shouldn't be looked at or touched without their permission. This includes parts that are covered by their swim suit, for example, as well as their mouth. Likewise, teach your child that they must ask others and receive a verbal \"yes\" before touching them. You can start talking about body autonomy—that they should not be forced into physical contact with anyone, regardless of their relationship",
+      "zh": "这个年龄，孩子开始认识自己的身体和它的运作。教他身体部位的正确名称。乱编名字会让人觉得那些部位见不得人、是秘密。另外，教他哪些部位是私密的、未经允许不能被看或碰——比如泳衣遮住的地方，还有嘴巴。同样，教孩子碰别人之前要先问、并得到对方口头说「可以」。可以开始谈身体自主权——无论什么关系，都不该被迫和任何人有身体接触。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "young child",
       "age_years": [],
-      "zh_round1": "这个年龄，孩子开始认识自己的身体及其运作方式。教孩子身体部位的正确名称。给身体部位编造名字，可能让人觉得那些部位有什么不好或秘密。另外，教孩子哪些身体部位是私密的、未经允许不应被看或触摸。这包括例如泳衣遮住的部位，以及嘴巴。"
+      "zh_round1": "这个年龄，孩子开始认识自己的身体及其运作方式。教孩子身体部位的正确名称。给身体部位编造名字，可能让人觉得那些部位有什么不好或秘密。另外，教孩子哪些身体部位是私密的、未经允许不应被看或触摸。这包括例如泳衣遮住的部位，以及嘴巴。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "这个年龄，孩子开始认识自己的身体和它的运作。教他身体部位的正确名称。乱编名字会让人觉得那些部位见不得人、是秘密。另外，教他哪些部位是私密的、未经允许不能被看或碰——比如泳衣遮住的地方，还有嘴巴。同样，教孩子碰别人之前要先问、并得到对方口头说「可以」。可以开始谈身体自主权——无论什么关系，都不该被迫和任何人有身体接触。",
+        "同样，教孩子碰别人之前要先问、并得到对方口头说「可以」。可以开始谈身体自主权——无论什么关系，都不该被迫和任何人有身体接触。"
+      ],
+      "merged_from": [
+        "talking-to-your-young-child-about-sex/34"
+      ]
     },
     {
       "n": 34,
@@ -130,7 +139,9 @@
       "value": "核心",
       "age_label": "young child",
       "age_years": [],
-      "zh_round1": "同样，教孩子在触碰别人前必须征得对方同意并得到口头「可以」。你可以开始谈身体自主权——无论关系如何，他们都不应被迫与任何人发生身体接触。"
+      "zh_round1": "同样，教孩子在触碰别人前必须征得对方同意并得到口头「可以」。你可以开始谈身体自主权——无论关系如何，他们都不应被迫与任何人发生身体接触。",
+      "merged_into": "talking-to-your-young-child-about-sex/29",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 37,
@@ -181,13 +192,22 @@
     {
       "n": 53,
       "domain": "社交情绪",
-      "en": "It is important to help your child understand sexuality in a healthy way. Lessons and values they learn at this age will stay with them as an adult",
-      "zh": "帮孩子以健康的方式理解性，很重要。这个年龄他学到的观念和价值观，会一直陪着他长大。",
+      "en": "It is important to help your child understand sexuality in a healthy way. Lessons and values they learn at this age will stay with them as an adult. It will encourage meaningful adult relationships later. 8 to 9 years of age. Your child probably already has developed a sense of right and wrong. They are able to understand that sex is something that happens between two consenting people",
+      "zh": "帮孩子以健康的方式理解性，很重要。这个年龄他学到的观念和价值观，会一直陪着他长大。他们能理解，性是两个自愿的人之间的事。",
       "kind": "行动建议",
       "value": "辅助",
       "age_label": "young child",
       "age_years": [],
-      "zh_round1": "帮助孩子以健康的方式理解性，很重要。他们这个年龄学到的课程和价值观，会伴随他们一生。"
+      "zh_round1": "帮助孩子以健康的方式理解性，很重要。他们这个年龄学到的课程和价值观，会伴随他们一生。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "帮孩子以健康的方式理解性，很重要。这个年龄他学到的观念和价值观，会一直陪着他长大。他们能理解，性是两个自愿的人之间的事。",
+        "他们能理解，性是两个自愿的人之间的事。"
+      ],
+      "merged_from": [
+        "talking-to-your-young-child-about-sex/57"
+      ]
     },
     {
       "n": 57,
@@ -198,7 +218,9 @@
       "value": "辅助",
       "age_label": "young child",
       "age_years": [],
-      "zh_round1": "他们能够理解，性是两个自愿的人之间的事。"
+      "zh_round1": "他们能够理解，性是两个自愿的人之间的事。",
+      "merged_into": "talking-to-your-young-child-about-sex/53",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 61,
@@ -225,13 +247,15 @@
     {
       "n": 70,
       "domain": "社交情绪",
-      "en": "For example, talking about body parts during bath time will be much more effective than talking about body parts during dinner",
-      "zh": "比如，洗澡时聊身体部位，效果比吃饭时聊好得多。",
+      "en": "Using teachable moments Everyday events will give you plenty of chances to teach your child about topics related to sex. These are called teachable moments. For example, talking about body parts during bath time will be much more effective than talking about body parts during dinner",
+      "zh": "日常琐事里有很多机会聊与性有关的话题，这就是「可教时刻」。比如，洗澡时聊身体部位，效果比吃饭时聊好得多。",
       "kind": "行动建议",
       "value": "辅助",
       "age_label": "young child",
       "age_years": [],
-      "zh_round1": "例如，在洗澡时谈身体部位，会比在晚餐时谈有效得多。"
+      "zh_round1": "例如，在洗澡时谈身体部位，会比在晚餐时谈有效得多。",
+      "en_source": "",
+      "en_patch": "原 en 的 For example 指未收录的「可教时刻」小标题，单独读不懂；扩到先行句并补中文"
     },
     {
       "n": 73,

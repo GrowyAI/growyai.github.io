@@ -130,13 +130,22 @@
     {
       "n": 13,
       "domain": "综合",
-      "en": "The AAP believes kindergarten testing or screening should be used a tool to guide curriculum and instruction and support diverse groups of children rather than a gatekeeping test for children to enter school",
-      "zh": "AAP 认为，幼儿园的考试或筛查应该用来引导课程和教学、支持不同类型的孩子，而不是当成入学门槛。",
+      "en": "The AAP believes kindergarten testing or screening should be used a tool to guide curriculum and instruction and support diverse groups of children rather than a gatekeeping test for children to enter school. So, if the test or screening identifies some areas where your child seems to lag behind, use the information to help you and the school plan for the special attention they may need in the year of kindergarten ahead",
+      "zh": "AAP 认为，幼儿园的考试或筛查应该用来引导课程和教学、支持不同类型的孩子，而不是当成入学门槛。所以，如果测试或筛查发现孩子某些方面似乎落后，就利用这些信息，和学校一起计划好：即将到来的一学年里，他可能需要哪些特别关照。",
       "kind": "事实澄清",
       "value": "核心",
       "age_label": "kindergarten",
       "age_years": [],
-      "zh_round1": "AAP 认为，幼儿园的考试或筛查应作为引导课程与教学、支持不同群体孩子的工具，而不是把孩子挡在学校门外的门槛测试。"
+      "zh_round1": "AAP 认为，幼儿园的考试或筛查应作为引导课程与教学、支持不同群体孩子的工具，而不是把孩子挡在学校门外的门槛测试。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "AAP 认为，幼儿园的考试或筛查应该用来引导课程和教学、支持不同类型的孩子，而不是当成入学门槛。所以，如果测试或筛查发现孩子某些方面似乎落后，就利用这些信息，和学校一起计划好：即将到来的一学年里，他可能需要哪些特别关照。",
+        "所以，如果测试或筛查发现孩子某些方面似乎落后，就利用这些信息，和学校一起计划好：即将到来的一学年里，他可能需要哪些特别关照。"
+      ],
+      "merged_from": [
+        "is-your-child-ready-for-school/14"
+      ]
     },
     {
       "n": 14,
@@ -147,7 +156,9 @@
       "value": "辅助",
       "age_label": "kindergarten",
       "age_years": [],
-      "zh_round1": "所以，如果测试或筛查发现孩子某些方面似乎落后，就利用这些信息，帮助你和学校为孩子在即将到来的一学年里可能需要的特别关注做好计划。"
+      "zh_round1": "所以，如果测试或筛查发现孩子某些方面似乎落后，就利用这些信息，帮助你和学校为孩子在即将到来的一学年里可能需要的特别关注做好计划。",
+      "merged_into": "is-your-child-ready-for-school/13",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 15,
@@ -196,13 +207,24 @@
     {
       "n": 19,
       "domain": "综合",
-      "en": "According to the AAP, labeling children as \"not ready\" for kindergarten and delaying the start of school can prevent them from being in the best learning environment",
-      "zh": "按 AAP 的说法，给孩子贴上「没准备好上幼儿园」的标签、推迟入学，反而可能让他错过最合适的学习环境。",
+      "en": "According to the AAP, labeling children as \"not ready\" for kindergarten and delaying the start of school can prevent them from being in the best learning environment. Although there is some evidence that being among the youngest in a class may cause some academic problems, most of these seem to disappear by the third or fourth grade. On the other hand, other research suggests that children who are old for their grade are at considerably greater risk of behavior problems when they reach adolescence",
+      "zh": "按 AAP 的说法，给孩子贴上「没准备好上幼儿园」的标签、推迟入学，反而可能让他错过最合适的学习环境。虽有证据显示，班里年龄最小的孩子可能有些学业困难，但这些问题多半到三、四年级就消失了。另一方面，也有研究表明，在年级里偏大的孩子，到青春期出现行为问题的风险明显更高。",
       "kind": "事实澄清",
       "value": "核心",
       "age_label": "kindergarten",
       "age_years": [],
-      "zh_round1": "按照 AAP 的说法，给孩子贴上「没准备好上幼儿园」的标签并推迟入学，反而可能使他们无法处在最佳的学习环境中。"
+      "zh_round1": "按照 AAP 的说法，给孩子贴上「没准备好上幼儿园」的标签并推迟入学，反而可能使他们无法处在最佳的学习环境中。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "按 AAP 的说法，给孩子贴上「没准备好上幼儿园」的标签、推迟入学，反而可能让他错过最合适的学习环境。虽有证据显示，班里年龄最小的孩子可能有些学业困难，但这些问题多半到三、四年级就消失了。另一方面，也有研究表明，在年级里偏大的孩子，到青春期出现行为问题的风险明显更高。",
+        "虽有证据显示，班里年龄最小的孩子可能有些学业困难，但这些问题多半到三、四年级就消失了。",
+        "另一方面，也有研究表明，在年级里偏大的孩子，到青春期出现行为问题的风险明显更高。"
+      ],
+      "merged_from": [
+        "is-your-child-ready-for-school/20",
+        "is-your-child-ready-for-school/21"
+      ]
     },
     {
       "n": 20,
@@ -213,7 +235,9 @@
       "value": "辅助",
       "age_label": "kindergarten",
       "age_years": [],
-      "zh_round1": "尽管有一些证据表明，身为班里年龄最小的孩子可能带来某些学业问题，但这些问题大多到三四年级时似乎就消失了。"
+      "zh_round1": "尽管有一些证据表明，身为班里年龄最小的孩子可能带来某些学业问题，但这些问题大多到三四年级时似乎就消失了。",
+      "merged_into": "is-your-child-ready-for-school/19",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 21,
@@ -224,7 +248,9 @@
       "value": "辅助",
       "age_label": "kindergarten",
       "age_years": [],
-      "zh_round1": "另一方面，其他研究表明，比同年级同学年龄大的孩子，到青春期时出现行为问题的风险明显更高。"
+      "zh_round1": "另一方面，其他研究表明，比同年级同学年龄大的孩子，到青春期时出现行为问题的风险明显更高。",
+      "merged_into": "is-your-child-ready-for-school/19",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 22,

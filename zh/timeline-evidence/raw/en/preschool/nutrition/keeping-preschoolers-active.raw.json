@@ -37,7 +37,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "幸运的是，你现在就可以采取一些步骤，降低孩子发胖的可能性，让他们保持在健康生活的轨道上。"
+      "zh_round1": "幸运的是，你现在就可以采取一些步骤，降低孩子发胖的可能性，让他们保持在健康生活的轨道上。",
+      "drop_reason": "纯引导句「好在你现在就能做些事」，具体内容在后续条目，单独读不懂"
     },
     {
       "n": 9,
@@ -55,13 +56,22 @@
     {
       "n": 10,
       "domain": "运动",
-      "en": "It’s important for kids this age to be active for at least 3 hours a day",
-      "zh": "这个年龄的孩子，每天至少活动 3 小时，很重要。",
+      "en": "It’s important for kids this age to be active for at least 3 hours a day. Although some of this activity does happen at school, much still needs to happen while at home",
+      "zh": "这个年龄的孩子，每天至少活动 3 小时，很重要。虽然有些活动在学校完成，但更多还得在家里进行。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "这个年龄的孩子每天至少活动 3 小时，很重要。"
+      "zh_round1": "这个年龄的孩子每天至少活动 3 小时，很重要。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "这个年龄的孩子，每天至少活动 3 小时，很重要。虽然有些活动在学校完成，但更多还得在家里进行。",
+        "虽然有些活动在学校完成，但更多还得在家里进行。"
+      ],
+      "merged_from": [
+        "keeping-preschoolers-active/11"
+      ]
     },
     {
       "n": 11,
@@ -72,7 +82,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "虽然其中一部分活动确实发生在学校，但很多仍需要在家里完成。"
+      "zh_round1": "虽然其中一部分活动确实发生在学校，但很多仍需要在家里完成。",
+      "merged_into": "keeping-preschoolers-active/10",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 12,
@@ -99,13 +111,22 @@
     {
       "n": 14,
       "domain": "玩具与活动",
-      "en": "Make sure that they have access to age-appropriate play equipment, such as balls and plastic bats that will make exercise fun and something they look forward to doing",
-      "zh": "给他适龄的玩具器材，比如球和塑料球棒——这样锻炼才有趣，他才会盼着去玩。",
+      "en": "Make sure that they have access to age-appropriate play equipment, such as balls and plastic bats that will make exercise fun and something they look forward to doing. Join in. Of course, these play periods must be supervised; keep them away from dangerous situations like running into the street to chase a ball",
+      "zh": "给他适龄的玩具器材，比如球和塑料球棒——这样锻炼才有趣，他才会盼着去玩。当然，玩的时候得有人看着；别让他跑到街上追球这类危险地方。",
       "kind": "玩具建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "确保他们能接触到适龄的游戏器材，比如球和塑料球棒——这会让锻炼变得有趣，成为他们期待做的事。"
+      "zh_round1": "确保他们能接触到适龄的游戏器材，比如球和塑料球棒——这会让锻炼变得有趣，成为他们期待做的事。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "给他适龄的玩具器材，比如球和塑料球棒——这样锻炼才有趣，他才会盼着去玩。当然，玩的时候得有人看着；别让他跑到街上追球这类危险地方。",
+        "当然，玩的时候得有人看着；别让他跑到街上追球这类危险地方。"
+      ],
+      "merged_from": [
+        "keeping-preschoolers-active/16"
+      ]
     },
     {
       "n": 16,
@@ -116,7 +137,9 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "当然，这些游戏时间必须有大人看护；让他们远离危险情境，比如跑到街上追球。"
+      "zh_round1": "当然，这些游戏时间必须有大人看护；让他们远离危险情境，比如跑到街上追球。",
+      "merged_into": "keeping-preschoolers-active/14",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 17,

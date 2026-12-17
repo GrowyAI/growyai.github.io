@@ -125,13 +125,24 @@
     {
       "n": 26,
       "domain": "安全",
-      "en": "You can start to teach your child about body boundaries and safety as soon as they can talk.",
-      "zh": "孩子一能说话，你就可以开始教他身体界限和安全。",
+      "en": "You can start to teach your child about body boundaries and safety as soon as they can talk. Here are some tips that can help: Use appropriate language. Teach children proper names for all body parts, including their genitals: penis, vagina, breasts and buttocks. Making up names for body parts may give the impression that they are bad or a secret and cannot be talked about. Also, teach your child which parts are \"private,\" those usually covered by a swim suit, and should not be looked at or touched without their permission. Evaluate your family's respect for modesty. Modesty isn't a concept most young children can fully grasp. But you can still lay a foundation for future discussions and model good social boundaries. If you have kids of various ages, for example, teach your younger children to give older siblings their privacy if they request it.",
+      "zh": "孩子一能说话，你就可以开始教他身体界限和安全。给孩子身体部位编造名字，可能让人觉得这些部位不好、是秘密、不能谈。比如家里有几个不同年龄的孩子，就教年幼的在哥哥姐姐要求时尊重他们的隐私。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "孩子一能说话，你就可以开始教他们身体界限和安全。"
+      "zh_round1": "孩子一能说话，你就可以开始教他们身体界限和安全。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "孩子一能说话，你就可以开始教他身体界限和安全。给孩子身体部位编造名字，可能让人觉得这些部位不好、是秘密、不能谈。比如家里有几个不同年龄的孩子，就教年幼的在哥哥姐姐要求时尊重他们的隐私。",
+        "给孩子身体部位编造名字，可能让人觉得这些部位不好、是秘密、不能谈。",
+        "比如家里有几个不同年龄的孩子，就教年幼的在哥哥姐姐要求时尊重他们的隐私。"
+      ],
+      "merged_from": [
+        "sexual-behaviors-young-children/28",
+        "sexual-behaviors-young-children/32"
+      ]
     },
     {
       "n": 27,
@@ -155,7 +166,9 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "给身体部位编造名字，可能让人觉得这些部位不好或是秘密、不能谈论。"
+      "zh_round1": "给身体部位编造名字，可能让人觉得这些部位不好或是秘密、不能谈论。",
+      "merged_into": "sexual-behaviors-young-children/26",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 29,
@@ -179,7 +192,9 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "例如，如果你有几个不同年龄的孩子，教年幼的孩子在年长的兄弟姐妹要求时尊重他们的隐私。"
+      "zh_round1": "例如，如果你有几个不同年龄的孩子，教年幼的孩子在年长的兄弟姐妹要求时尊重他们的隐私。",
+      "merged_into": "sexual-behaviors-young-children/26",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 34,

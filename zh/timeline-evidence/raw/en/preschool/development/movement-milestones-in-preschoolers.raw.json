@@ -20,13 +20,22 @@
     {
       "n": 2,
       "domain": "运动",
-      "en": "Her movements are now quite agile, whether she’s going forward, backward, or up and down stairs",
-      "zh": "不管向前、向后还是上下楼梯，他的动作都已经相当灵活。",
+      "en": "Her movements are now quite agile, whether she’s going forward, backward, or up and down stairs. While walking she stands erect, shoulders pulled back and belly held in by firm abdominal muscles. She uses a regular heel-toe motion, taking steps of the same length, width, and speed. She also can ride a tricycle with great ease",
+      "zh": "不管向前、向后还是上下楼梯，他的动作都已经相当灵活。他还能很轻松地骑三轮车。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "他们的动作现在已经相当灵活，无论是向前、向后，还是上下楼梯。"
+      "zh_round1": "他们的动作现在已经相当灵活，无论是向前、向后，还是上下楼梯。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "不管向前、向后还是上下楼梯，他的动作都已经相当灵活。他还能很轻松地骑三轮车。",
+        "他还能很轻松地骑三轮车。"
+      ],
+      "merged_from": [
+        "movement-milestones-in-preschoolers/5"
+      ]
     },
     {
       "n": 5,
@@ -37,18 +46,29 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "他们还能非常轻松地骑三轮车。"
+      "zh_round1": "他们还能非常轻松地骑三轮车。",
+      "merged_into": "movement-milestones-in-preschoolers/2",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 7,
       "domain": "运动",
-      "en": "Your child still may need to make a conscious effort while standing on tiptoes or on one foot, while getting up from a squatting position, or while catching a ball",
-      "zh": "但踮脚或单脚站、从蹲着起身、接球时，他可能还是得刻意使劲。",
+      "en": "Your child still may need to make a conscious effort while standing on tiptoes or on one foot, while getting up from a squatting position, or while catching a ball. But if she keeps her arms extended and stiffly forward, she can catch a large ball as well as throw a smaller one overhand quite smoothly",
+      "zh": "但踮脚或单脚站、从蹲着起身、接球时，他可能还是得刻意使劲。不过，只要他把胳膊直直往前伸，就能接住大球，也能相当流畅地过肩投出小球。",
       "kind": "发展描述",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "孩子踮脚或单脚站立、从蹲姿起身、接球时，可能仍需要有意识地用力。"
+      "zh_round1": "孩子踮脚或单脚站立、从蹲姿起身、接球时，可能仍需要有意识地用力。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "但踮脚或单脚站、从蹲着起身、接球时，他可能还是得刻意使劲。不过，只要他把胳膊直直往前伸，就能接住大球，也能相当流畅地过肩投出小球。",
+        "不过，只要他把胳膊直直往前伸，就能接住大球，也能相当流畅地过肩投出小球。"
+      ],
+      "merged_from": [
+        "movement-milestones-in-preschoolers/8"
+      ]
     },
     {
       "n": 8,
@@ -59,18 +79,31 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "但如果她把胳膊伸直、僵僵地朝前伸，就能接住一个大球，也能相当流畅地过肩投出一个较小的球。"
+      "zh_round1": "但如果她把胳膊伸直、僵僵地朝前伸，就能接住一个大球，也能相当流畅地过肩投出一个较小的球。",
+      "merged_into": "movement-milestones-in-preschoolers/7",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 9,
       "domain": "运动",
-      "en": "Your three-year-old still may be as active as she was at two, but she’ll probably be more interested in structured games at this age",
-      "zh": "三岁孩子可能和两岁时一样好动，但这个年龄他大概更喜欢有组织的游戏。",
+      "en": "Your three-year-old still may be as active as she was at two, but she’ll probably be more interested in structured games at this age. Instead of running aimlessly or flitting from one activity to another, she’ll probably ride her tricycle or play in the sandbox for long periods at a time. She also may enjoy active games such as tag, catch, or playing ball with other children",
+      "zh": "三岁孩子可能和两岁时一样好动，但这个年龄他大概更喜欢有组织的游戏。他不再漫无目的地跑、从一项活动换到另一项，而可能一次玩三轮车或在沙坑里玩很久；也可能喜欢捉人、接球，或和其他孩子一起玩球。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "三岁孩子可能和两岁时一样好动，但这个年龄她大概会更喜欢有组织的游戏。"
+      "zh_round1": "三岁孩子可能和两岁时一样好动，但这个年龄她大概会更喜欢有组织的游戏。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "三岁孩子可能和两岁时一样好动，但这个年龄他大概更喜欢有组织的游戏。他不再漫无目的地跑、从一项活动换到另一项，而可能一次玩三轮车或在沙坑里玩很久；也可能喜欢捉人、接球，或和其他孩子一起玩球。",
+        "他不再漫无目的地跑、从一项活动换到另一项，而可能一次玩三轮车或在沙坑里玩很久。",
+        "他也可能喜欢捉人、接球，或和其他孩子一起玩球。"
+      ],
+      "merged_from": [
+        "movement-milestones-in-preschoolers/10",
+        "movement-milestones-in-preschoolers/11"
+      ]
     },
     {
       "n": 10,
@@ -81,7 +114,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "她不再漫无目的地跑，或从一项活动飘到另一项活动，而可能一次玩三轮车或在沙坑里玩很长时间。"
+      "zh_round1": "她不再漫无目的地跑，或从一项活动飘到另一项活动，而可能一次玩三轮车或在沙坑里玩很长时间。",
+      "merged_into": "movement-milestones-in-preschoolers/9",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 11,
@@ -92,7 +127,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "她也可能喜欢捉人游戏、接球游戏，或和其他孩子一起玩球。"
+      "zh_round1": "她也可能喜欢捉人游戏、接球游戏，或和其他孩子一起玩球。",
+      "merged_into": "movement-milestones-in-preschoolers/9",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 13,
@@ -174,13 +211,22 @@
     {
       "n": 23,
       "domain": "安全",
-      "en": "Other children may tease or tempt her to do things that are dangerous, while machines, equipment, and traffic defy her ability to predict their actions or speed",
-      "zh": "别的孩子可能会怂恿他做危险的事；而机器、设备和车流，他没法预判它们怎么动、有多快。",
+      "en": "Other children may tease or tempt her to do things that are dangerous, while machines, equipment, and traffic defy her ability to predict their actions or speed. And she still cannot anticipate the consequences of actions such as chasing a ball into traffic or sticking her hand into the spokes of her tricycle, so you’ll have to protect her in these situations",
+      "zh": "别的孩子可能会怂恿他做危险的事；而机器、设备和车流，他没法预判它们怎么动、有多快。他也想不出追球追到马路上、把手伸进三轮车轮辐里会有什么后果，所以这些时候你得护着他。",
       "kind": "安全提示",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "其他孩子可能会戏弄她、怂恿她做危险的事；而机器、设备和车流，则超出她预判其动作或速度的能力。"
+      "zh_round1": "其他孩子可能会戏弄她、怂恿她做危险的事；而机器、设备和车流，则超出她预判其动作或速度的能力。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "别的孩子可能会怂恿他做危险的事；而机器、设备和车流，他没法预判它们怎么动、有多快。他也想不出追球追到马路上、把手伸进三轮车轮辐里会有什么后果，所以这些时候你得护着他。",
+        "他也想不出追球追到马路上、把手伸进三轮车轮辐里会有什么后果，所以这些时候你得护着他。"
+      ],
+      "merged_from": [
+        "movement-milestones-in-preschoolers/24"
+      ]
     },
     {
       "n": 24,
@@ -191,7 +237,9 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "她仍然无法预见某些行为的后果，比如追球追到车流里，或把手伸进三轮车轮辐里，所以在这些情况下你必须保护她。"
+      "zh_round1": "她仍然无法预见某些行为的后果，比如追球追到车流里，或把手伸进三轮车轮辐里，所以在这些情况下你必须保护她。",
+      "merged_into": "movement-milestones-in-preschoolers/23",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 25,
@@ -207,13 +255,22 @@
     {
       "n": 26,
       "domain": "运动",
-      "en": "Watch him walk and run with long, swinging, confident strides, go up and down stairs without holding the handrail, stand on his tiptoes, whirl himself in a circle, and pump himself on a swing",
-      "zh": "看他迈着又长又稳、充满自信的步子走路跑步，不用扶栏杆上下楼梯，踮脚站、原地转圈，还能自己把秋千荡起来。",
+      "en": "Watch him walk and run with long, swinging, confident strides, go up and down stairs without holding the handrail, stand on his tiptoes, whirl himself in a circle, and pump himself on a swing. He also has the muscular strength to perform challenging activities such as turning somersaults and doing a standing broad jump",
+      "zh": "看他迈着又长又稳、充满自信的步子走路跑步，不用扶栏杆上下楼梯，踮脚站、原地转圈，还能自己把秋千荡起来。他的肌肉力量也够做翻跟头、立定跳远这类有难度的动作。",
       "kind": "里程碑",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "看他迈着长而有力、自信的步伐走路跑步，不用扶栏杆上下楼梯，踮起脚尖站着，原地转圈，还能自己把秋千荡起来。"
+      "zh_round1": "看他迈着长而有力、自信的步伐走路跑步，不用扶栏杆上下楼梯，踮起脚尖站着，原地转圈，还能自己把秋千荡起来。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "看他迈着又长又稳、充满自信的步子走路跑步，不用扶栏杆上下楼梯，踮脚站、原地转圈，还能自己把秋千荡起来。他的肌肉力量也够做翻跟头、立定跳远这类有难度的动作。",
+        "他的肌肉力量也够做翻跟头、立定跳远这类有难度的动作。"
+      ],
+      "merged_from": [
+        "movement-milestones-in-preschoolers/27"
+      ]
     },
     {
       "n": 27,
@@ -224,7 +281,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "他也有足够的肌肉力量，完成翻滚、立定跳远等有难度的活动。"
+      "zh_round1": "他也有足够的肌肉力量，完成翻滚、立定跳远等有难度的活动。",
+      "merged_into": "movement-milestones-in-preschoolers/26",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 29,
@@ -273,13 +332,22 @@
     {
       "n": 33,
       "domain": "安全",
-      "en": "And should he accidentally go under, he may become frightened and forget how to keep himself afloat",
-      "zh": "万一不小心沉到水下，他可能一慌，忘了怎么让自己浮起来。",
+      "en": "And should he accidentally go under, he may become frightened and forget how to keep himself afloat. So never leave him alone in a pool or in the water at the beach",
+      "zh": "万一不小心沉到水下，他可能一慌，忘了怎么让自己浮起来。所以绝别把他单独留在泳池或海边的水里。",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "万一不小心沉到水下，他可能慌了神，忘了怎么让自己浮起来。"
+      "zh_round1": "万一不小心沉到水下，他可能慌了神，忘了怎么让自己浮起来。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "万一不小心沉到水下，他可能一慌，忘了怎么让自己浮起来。所以绝别把他单独留在泳池或海边的水里。",
+        "所以绝别把他单独留在泳池或海边的水里。"
+      ],
+      "merged_from": [
+        "movement-milestones-in-preschoolers/34"
+      ]
     },
     {
       "n": 34,
@@ -290,7 +358,9 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "所以绝不要把他单独留在泳池里，或海边的水中。"
+      "zh_round1": "所以绝不要把他单独留在泳池里，或海边的水中。",
+      "merged_into": "movement-milestones-in-preschoolers/33",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     }
   ]
 }

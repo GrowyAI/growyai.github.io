@@ -33,3 +33,77 @@
 - 重复 n：0
 - 保留补丁：2（rides 补 a bike；It → Simon Says）
 - 第二轮翻译：尚未开始
+
+---
+
+## 第二轮合并（post-processing，2026-12-17）
+
+用户指出条目过细，部分条目单独读不懂。人工通读后做 52 组显式合并（63 条并入相邻条目）、2 条纯引导句删除、3 条补出未收录先行句。脚本 `scripts/merge_preschool_items.py`（幂等，只落盘+校验）。原文条目不删，只标记。
+
+| 篇 | 目标 n | 并入 n |
+|---|---:|---|
+| cognitive-development-in-preschool-children | 1 | 2, 3 |
+| cognitive-development-in-preschool-children | 6 | 7 |
+| cognitive-development-in-preschool-children | 16 | 19 |
+| cognitive-development-in-preschool-children | 22 | 23 |
+| cognitive-development-in-preschool-children | 24 | 25, 26 |
+| cognitive-development-in-preschool-children | 28 | 29 |
+| cognitive-development-in-preschool-children | 31 | 32, 34 |
+| cognitive-development-in-preschool-children | 37 | 39, 40 |
+| developmental-milestones-3-to-4-year-olds | 1 | 2, 3 |
+| developmental-milestones-4-to-5-year-olds | 1 | 2 |
+| developmental-milestones-4-to-5-year-olds | 11 | 12 |
+| emotional-development-in-preschoolers | 1 | 5 |
+| emotional-development-in-preschoolers | 13 | 16 |
+| emotional-development-in-preschoolers | 21 | 24 |
+| emotional-development-in-preschoolers | 39 | 41 |
+| growing-independence-tips-for-parents-of-young-children | 11 | 12 |
+| growing-independence-tips-for-parents-of-young-children | 24 | 26 |
+| growing-independence-tips-for-parents-of-young-children | 43 | 44, 46 |
+| growing-independence-tips-for-parents-of-young-children | 48 | 50 |
+| hand-and-finger-skills-of-your-preschooler | 9 | 10 |
+| hand-and-finger-skills-of-your-preschooler | 17 | 18 |
+| hand-and-finger-skills-of-your-preschooler | 22 | 23 |
+| hand-and-finger-skills-of-your-preschooler | 26 | 27 |
+| hand-and-finger-skills-of-your-preschooler | 29 | 30 |
+| is-your-child-ready-for-school | 13 | 14 |
+| is-your-child-ready-for-school | 19 | 20, 21 |
+| is-your-child-ready-to-read | 22 | 24 |
+| movement-milestones-in-preschoolers | 2 | 5 |
+| movement-milestones-in-preschoolers | 7 | 8 |
+| movement-milestones-in-preschoolers | 9 | 10, 11 |
+| movement-milestones-in-preschoolers | 23 | 24 |
+| movement-milestones-in-preschoolers | 26 | 27 |
+| movement-milestones-in-preschoolers | 33 | 34 |
+| nightmares-and-night-terrors | 25 | 27 |
+| sexual-behaviors-young-children | 26 | 28, 32 |
+| social-development-in-preschoolers | 5 | 7, 8 |
+| social-development-in-preschoolers | 13 | 15 |
+| social-development-in-preschoolers | 30 | 32 |
+| talking-to-your-young-child-about-sex | 29 | 34 |
+| talking-to-your-young-child-about-sex | 53 | 57 |
+| eating-out-without-reservations | 84 | 85 |
+| feeding-and-nutrition-your-4-to-5-year-old | 7 | 10 |
+| feeding-and-nutrition-your-4-to-5-year-old | 14 | 15 |
+| feeding-and-nutrition-your-4-to-5-year-old | 42 | 44 |
+| keeping-preschoolers-active | 10 | 11 |
+| keeping-preschoolers-active | 14 | 16 |
+| reducing-dietary-fat-for-preschoolers | 1 | 2 |
+| reducing-dietary-fat-for-preschoolers | 4 | 5 |
+| reducing-dietary-fat-for-preschoolers | 7 | 8 |
+| reducing-dietary-fat-for-preschoolers | 21 | 22 |
+| sports-goals-and-applications-preschoolers | 13 | 14, 16 |
+| sports-goals-and-applications-preschoolers | 22 | 24 |
+
+删除（纯引导句）：
+
+- `keeping-preschoolers-active/6` — 纯引导句「好在你现在就能做些事」，具体内容在后续条目，单独读不懂
+- `motor-activity-and-self-play/10` — 纯引导句「下面这些活动」，后续逐条列游戏
+
+补出先行句（en 扩到正文连续子串，zh 补译）：
+
+- `safety-for-your-child-5-years/35` — 原 en 的 these injuries 指前一句车祸，单独读不懂；扩到先行句并补中文
+- `sports-goals-and-applications-preschoolers/20` — 原 en 的 those youth 指前一句奥运明星，单独读不懂；扩到先行句并补中文
+- `talking-to-your-young-child-about-sex/70` — 原 en 的 For example 指未收录的「可教时刻」小标题，单独读不懂；扩到先行句并补中文
+
+净变化：468 − 16（重复）− 63（并入）− 2（删除）= **387 条**（核心 239 / 辅助 148）。

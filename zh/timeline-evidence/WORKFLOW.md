@@ -189,8 +189,9 @@
   - 筛选改为下拉：领域、类型；年龄按整岁筛选（默认 4 岁，滑杆/输入 3–5 岁，步长 1；输入 3.5 归入 3 岁档，因 AAP `3-year-old` = 满 3 岁至未满 4 岁）。通用条目恒显示，标注年龄段含所选整岁才显示；可切「不限年龄」。Baby/Toddler 段将来按月龄，分别按各自数据源颗粒度做。
   - 默认只显示核心要点；辅助内容需手动开「显示辅助内容」（用户 2026-12-17 倾向：只展示对家长有意义的内容）。
   - 人工判定 16 条重复表述，raw 加 `dup_of`/`dup_reason` 不删原文，MVP 打包跳过；清单 `raw/aap/PRESCHOOL_DUPES.md`，脚本 `scripts/mark_preschool_dupes.py`。
-  - 数据脚本 `scripts/build_mvp_data.py`：468 − 16 = 452 条 / 25 篇，核心 255 / 辅助 197，12 领域 / 7 类型。
-  - 浏览器冒烟测试：0 pageerror；默认 236 卡；3 岁 216 / 4 岁 236 / 5 岁 240 卡；输入 3.5 归入 3 岁；不限年龄后搜「头盔」只剩 1 条（已去重）；下拉筛选与辅助切换正常。
+  - post-processing 合并（2026-12-17，用户指出条目过细）：52 组 / 63 条并入相邻条目，2 条纯引导句删除，3 条补出未收录先行句；脚本 `scripts/merge_preschool_items.py`（幂等），明细 `raw/aap/PRESCHOOL_MERGE_LOG.md`。原文不删，只标记 `merged_into` / `drop_reason`。
+  - 数据脚本 `scripts/build_mvp_data.py`：468 − 16 重复 − 63 合并 − 2 删除 = 387 条 / 25 篇，核心 239 / 辅助 148，12 领域 / 7 类型。
+  - 浏览器冒烟测试：0 pageerror；默认 220 卡；3 岁 / 4 岁 / 5 岁筛选、下拉、年龄整岁、辅助切换正常；搜「头盔」2 条（安全提示 + 界限后果示例，非重复）。
   - 入口：2026-12-17 已在 `zh/timeline.html` 时间线页头部加「AAP 育儿要点速查（MVP）→」链接，指向 `timeline-evidence/mvp/index.html`；点击回退走 MVP 的「← 返回」history.back()。
   - School/Teen 段 zh 仍空，未纳入本轮 MVP；方向确认后再补。
 - [ ] **Baby/Toddler 条目层重做**（方向确认后执行，方案见上节；正文复用不重抓）。

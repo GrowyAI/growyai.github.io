@@ -218,13 +218,22 @@
     {
       "n": 84,
       "domain": "进食与营养",
-      "en": "Avoid the natural temptation to teach your child that he needs to clean his plate just because you paid for it",
-      "zh": "要忍住一种本能：别教孩子「钱都付了，就得把盘子吃光」。",
+      "en": "Avoid the natural temptation to teach your child that he needs to clean his plate just because you paid for it. Especially with the oversized portions typically served in restaurants, take the approach of encouraging your child to eat only as much as he’s hungry for, and then take the rest home to serve at a later date",
+      "zh": "要忍住一种本能：别教孩子「钱都付了，就得把盘子吃光」。尤其餐厅份量通常超大，更好的做法是让孩子吃到不饿就停，剩下的打包回家以后吃。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "要避免一种自然的诱惑：别教孩子「因为付了钱，就必须把盘子吃光」。"
+      "zh_round1": "要避免一种自然的诱惑：别教孩子「因为付了钱，就必须把盘子吃光」。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "要忍住一种本能：别教孩子「钱都付了，就得把盘子吃光」。尤其餐厅份量通常超大，更好的做法是让孩子吃到不饿就停，剩下的打包回家以后吃。",
+        "尤其餐厅份量通常超大，更好的做法是让孩子吃到不饿就停，剩下的打包回家以后吃。"
+      ],
+      "merged_from": [
+        "eating-out-without-reservations/85"
+      ]
     },
     {
       "n": 85,
@@ -235,7 +244,9 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "尤其是餐厅通常份量超大，更好的做法是鼓励孩子只吃到不饿为止，然后把剩下的带回家以后吃。"
+      "zh_round1": "尤其是餐厅通常份量超大，更好的做法是鼓励孩子只吃到不饿为止，然后把剩下的带回家以后吃。",
+      "merged_into": "eating-out-without-reservations/84",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     }
   ]
 }

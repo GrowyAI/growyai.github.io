@@ -121,13 +121,22 @@
     {
       "n": 25,
       "domain": "安全",
-      "en": "Make sure your child cannot hurt themself. If they try to get out of bed, gently restrain them",
-      "zh": "确保孩子不会伤到自己。如果他想下床，轻轻拦住他。",
+      "en": "Make sure your child cannot hurt themself. If they try to get out of bed, gently restrain them. Remember, after a short time your child will probably relax and sleep quietly again",
+      "zh": "确保孩子不会伤到自己。如果他想下床，轻轻拦住他。记住，过一小会儿，孩子多半就会放松下来，重新安静地睡去。",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "确保孩子不会伤到自己。如果他们想起床，轻轻地把他们按住。"
+      "zh_round1": "确保孩子不会伤到自己。如果他们想起床，轻轻地把他们按住。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "确保孩子不会伤到自己。如果他想下床，轻轻拦住他。记住，过一小会儿，孩子多半就会放松下来，重新安静地睡去。",
+        "记住，过一小会儿，孩子多半就会放松下来，重新安静地睡去。"
+      ],
+      "merged_from": [
+        "nightmares-and-night-terrors/27"
+      ]
     },
     {
       "n": 27,
@@ -138,7 +147,9 @@
       "value": "辅助",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "记住，过一小会儿，孩子很可能就会放松下来，重新安静地睡去。"
+      "zh_round1": "记住，过一小会儿，孩子很可能就会放松下来，重新安静地睡去。",
+      "merged_into": "nightmares-and-night-terrors/25",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 28,

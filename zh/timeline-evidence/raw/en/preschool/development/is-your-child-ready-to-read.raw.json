@@ -135,13 +135,22 @@
     {
       "n": 22,
       "domain": "语言",
-      "en": "But don't expect them to do the job alone. You need to be involved, too",
-      "zh": "但别指望他独自完成这件事，你自己也要参与进来。",
+      "en": "But don't expect them to do the job alone. You need to be involved, too. If they're watching an educational TV show, for example, sit with them and talk about the concepts shown",
+      "zh": "但别指望他独自完成这件事，你自己也要参与进来。比如他在看教育类电视节目时，坐下来和他一起聊聊节目里的概念。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "但别指望他们独自完成这件事。你自己也需要参与进来。"
+      "zh_round1": "但别指望他们独自完成这件事。你自己也需要参与进来。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "但别指望他独自完成这件事，你自己也要参与进来。比如他在看教育类电视节目时，坐下来和他一起聊聊节目里的概念。",
+        "比如他在看教育类电视节目时，坐下来和他一起聊聊节目里的概念。"
+      ],
+      "merged_from": [
+        "is-your-child-ready-to-read/24"
+      ]
     },
     {
       "n": 24,
@@ -152,7 +161,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "例如，如果他们在看教育类电视节目，就坐下来和他们一起聊聊节目里讲的概念。"
+      "zh_round1": "例如，如果他们在看教育类电视节目，就坐下来和他们一起聊聊节目里讲的概念。",
+      "merged_into": "is-your-child-ready-to-read/22",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     }
   ]
 }

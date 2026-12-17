@@ -56,13 +56,22 @@
     {
       "n": 9,
       "domain": "运动",
-      "en": "Because their spatial awareness is better developed, they're more sensitive to the relationships among objects. They'll position their toys with care during play and control the way they hold utensils and tools to perform specific tasks. This increased sensitivity and control will allow them to build a tower of nine or more cubes, pour water from a pitcher into a cup (using two hands), unbutton clothes, possibly put large buttons into buttonholes and use a fork and feed themself independently, spilling only occasionally",
-      "zh": "空间感更好了，他对物体之间的关系也更敏感。玩的时候会仔细摆玩具，用餐具和工具时也会控制手势来完成任务。这种敏感度与控制力，让他能搭九块以上的积木塔、双手把水从水壶倒进杯子、解开衣扣、可能把大扣子扣进扣眼，还能自己用叉子吃饭，只是偶尔洒出来。",
+      "en": "Because their spatial awareness is better developed, they're more sensitive to the relationships among objects. They'll position their toys with care during play and control the way they hold utensils and tools to perform specific tasks. This increased sensitivity and control will allow them to build a tower of nine or more cubes, pour water from a pitcher into a cup (using two hands), unbutton clothes, possibly put large buttons into buttonholes and use a fork and feed themself independently, spilling only occasionally. At this age, your child is also extremely interested in discovering what they can do with tools such as scissors and with materials such as clay, paint, paper and crayons",
+      "zh": "空间感更好了，他对物体之间的关系也更敏感。玩的时候会仔细摆玩具，用餐具和工具时也会控制手势来完成任务。这种敏感度与控制力，让他能搭九块以上的积木塔、双手把水从水壶倒进杯子、解开衣扣、可能把大扣子扣进扣眼，还能自己用叉子吃饭，只是偶尔洒出来。这个年龄，他也很想知道剪刀这类工具、黏土/颜料/纸/蜡笔这些材料都能玩出什么。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "因为空间意识更发达，他们对物体之间的关系更敏感。玩耍时会仔细摆放玩具，也会控制拿餐具和工具的方式来完成任务。这种更高的敏感度与控制力，让他们能搭起九块或更多积木的塔、双手把水从水壶倒进杯子、解开衣服扣子、可能把大扣子扣进扣眼，并能独立用叉子吃饭，只是偶尔洒出来。"
+      "zh_round1": "因为空间意识更发达，他们对物体之间的关系更敏感。玩耍时会仔细摆放玩具，也会控制拿餐具和工具的方式来完成任务。这种更高的敏感度与控制力，让他们能搭起九块或更多积木的塔、双手把水从水壶倒进杯子、解开衣服扣子、可能把大扣子扣进扣眼，并能独立用叉子吃饭，只是偶尔洒出来。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "空间感更好了，他对物体之间的关系也更敏感。玩的时候会仔细摆玩具，用餐具和工具时也会控制手势来完成任务。这种敏感度与控制力，让他能搭九块以上的积木塔、双手把水从水壶倒进杯子、解开衣扣、可能把大扣子扣进扣眼，还能自己用叉子吃饭，只是偶尔洒出来。这个年龄，他也很想知道剪刀这类工具、黏土/颜料/纸/蜡笔这些材料都能玩出什么。",
+        "这个年龄，他也很想知道剪刀这类工具、黏土/颜料/纸/蜡笔这些材料都能玩出什么。"
+      ],
+      "merged_from": [
+        "hand-and-finger-skills-of-your-preschooler/10"
+      ]
     },
     {
       "n": 10,
@@ -73,7 +82,9 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "这个年龄，孩子也对用剪刀这类工具、黏土/颜料/纸/蜡笔这类材料能做出什么，非常感兴趣。"
+      "zh_round1": "这个年龄，孩子也对用剪刀这类工具、黏土/颜料/纸/蜡笔这类材料能做出什么，非常感兴趣。",
+      "merged_into": "hand-and-finger-skills-of-your-preschooler/9",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 14,
@@ -103,13 +114,22 @@
     {
       "n": 17,
       "domain": "安全",
-      "en": "They'll be thrilled to progress to a real screwdriver, a lightweight hammer, an eggbeater or gardening tools",
-      "zh": "再往上，他们会很高兴地用上真正的螺丝刀、轻便锤子、打蛋器或园艺工具。",
+      "en": "They'll be thrilled to progress to a real screwdriver, a lightweight hammer, an eggbeater or gardening tools. You'll need to supervise closely, of course, but if you let them help as you work, you may be surprised by how much of the job they can do themself",
+      "zh": "再往上，他们会很高兴地用上真正的螺丝刀、轻便锤子、打蛋器或园艺工具。当然你得在旁边看紧，但让他帮你干活时，你可能会惊讶于他自己能做这么多。",
       "kind": "行动建议",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "他们会兴奋地进阶到用真正的螺丝刀、轻便的锤子、打蛋器或园艺工具。"
+      "zh_round1": "他们会兴奋地进阶到用真正的螺丝刀、轻便的锤子、打蛋器或园艺工具。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "再往上，他们会很高兴地用上真正的螺丝刀、轻便锤子、打蛋器或园艺工具。当然你得在旁边看紧，但让他帮你干活时，你可能会惊讶于他自己能做这么多。",
+        "当然你得在旁边看紧，但让他帮你干活时，你可能会惊讶于他自己能做这么多。"
+      ],
+      "merged_from": [
+        "hand-and-finger-skills-of-your-preschooler/18"
+      ]
     },
     {
       "n": 18,
@@ -120,7 +140,9 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "当然你需要密切看护，但如果让他们帮忙干活，你可能会惊讶于他们自己能完成多少。"
+      "zh_round1": "当然你需要密切看护，但如果让他们帮忙干活，你可能会惊讶于他们自己能完成多少。",
+      "merged_into": "hand-and-finger-skills-of-your-preschooler/17",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 19,
@@ -150,13 +172,22 @@
     {
       "n": 22,
       "domain": "运动",
-      "en": "Notice how they use their hands with far more care and attention when drawing",
-      "zh": "留意一下他画画时用手的细心和专注。",
+      "en": "Notice how they use their hands with far more care and attention when drawing. They'll decide in advance what they want to create and then create it",
+      "zh": "留意一下他画画时用手的细心和专注。他会先想好要做什么，然后做出来。",
       "kind": "发展描述",
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "注意他们画画时用手的细致和专注程度。"
+      "zh_round1": "注意他们画画时用手的细致和专注程度。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "留意一下他画画时用手的细心和专注。他会先想好要做什么，然后做出来。",
+        "他会先想好要做什么，然后做出来。"
+      ],
+      "merged_from": [
+        "hand-and-finger-skills-of-your-preschooler/23"
+      ]
     },
     {
       "n": 23,
@@ -167,18 +198,29 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "他们会事先决定好要创作什么，然后把它做出来。"
+      "zh_round1": "他们会事先决定好要创作什么，然后把它做出来。",
+      "merged_into": "hand-and-finger-skills-of-your-preschooler/22",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 26,
       "domain": "玩具与活动",
-      "en": "At this age, some of their favorite activities may include: Writing and drawing, holding the paper with one hand and the pencil or crayon with the other Tracing and copying geometric patterns, such as stars or diamonds Card and board games Painting with a brush and finger painting Clay modeling Cutting (using safety scissors) and pasting Building complex structures with many blocks",
-      "zh": "这个年龄，他最喜欢的活动可能有：一手扶纸、一手拿笔写字画画；描摹、临摹星星、菱形这类图案；玩纸牌和桌游；用画笔和手指画画；捏黏土；用安全剪刀剪贴；用很多积木搭复杂结构。",
+      "en": "At this age, some of their favorite activities may include: Writing and drawing, holding the paper with one hand and the pencil or crayon with the other Tracing and copying geometric patterns, such as stars or diamonds Card and board games Painting with a brush and finger painting Clay modeling Cutting (using safety scissors) and pasting Building complex structures with many blocks These kinds of activities will let your child use and improve many of their emerging skills, and they'll also discover the fun of creating. In addition, because of their success with these activities, their self-esteem will grow",
+      "zh": "这个年龄，他最喜欢的活动可能有：一手扶纸、一手拿笔写字画画；描摹、临摹星星、菱形这类图案；玩纸牌和桌游；用画笔和手指画画；捏黏土；用安全剪刀剪贴；用很多积木搭复杂结构。再加上这些活动做得成功，他的自尊心也会增强。",
       "kind": "玩具建议",
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "在这个年龄，他们最喜欢的一些活动可能包括：一手扶纸、一手拿铅笔或蜡笔写字画画；描摹和临摹星形、菱形等几何图案；玩纸牌和桌游；用画刷画画和手指画；捏黏土；用安全剪刀剪贴；用许多积木搭建复杂结构。"
+      "zh_round1": "在这个年龄，他们最喜欢的一些活动可能包括：一手扶纸、一手拿铅笔或蜡笔写字画画；描摹和临摹星形、菱形等几何图案；玩纸牌和桌游；用画刷画画和手指画；捏黏土；用安全剪刀剪贴；用许多积木搭建复杂结构。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "这个年龄，他最喜欢的活动可能有：一手扶纸、一手拿笔写字画画；描摹、临摹星星、菱形这类图案；玩纸牌和桌游；用画笔和手指画画；捏黏土；用安全剪刀剪贴；用很多积木搭复杂结构。再加上这些活动做得成功，他的自尊心也会增强。",
+        "再加上这些活动做得成功，他的自尊心也会增强。"
+      ],
+      "merged_from": [
+        "hand-and-finger-skills-of-your-preschooler/27"
+      ]
     },
     {
       "n": 27,
@@ -189,7 +231,9 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "此外，因为这些活动的成功体验，他们的自尊心会增强。"
+      "zh_round1": "此外，因为这些活动的成功体验，他们的自尊心会增强。",
+      "merged_into": "hand-and-finger-skills-of-your-preschooler/26",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 28,
@@ -205,13 +249,22 @@
     {
       "n": 29,
       "domain": "玩具与活动",
-      "en": "Provide a broad range of opportunities to exercise all their abilities",
-      "zh": "多给他各种机会，把各方面能力都练一练。",
+      "en": "Provide a broad range of opportunities to exercise all their abilities. They'll take the direction they enjoy most",
+      "zh": "多给他各种机会，把各方面能力都练一练。他自己会挑最喜欢的方向。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "要提供广泛的机会，让他们锻炼全部能力。"
+      "zh_round1": "要提供广泛的机会，让他们锻炼全部能力。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "多给他各种机会，把各方面能力都练一练。他自己会挑最喜欢的方向。",
+        "他自己会挑最喜欢的方向。"
+      ],
+      "merged_from": [
+        "hand-and-finger-skills-of-your-preschooler/30"
+      ]
     },
     {
       "n": 30,
@@ -222,7 +275,9 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "他们会自己选择最喜欢的方向。"
+      "zh_round1": "他们会自己选择最喜欢的方向。",
+      "merged_into": "hand-and-finger-skills-of-your-preschooler/29",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     }
   ]
 }

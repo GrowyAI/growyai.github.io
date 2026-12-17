@@ -9,13 +9,22 @@
     {
       "n": 1,
       "domain": "社交情绪",
-      "en": "Your three-year-old’s vivid fantasy life will help her explore and come to terms with a wide range of emotions, from love and dependency to anger, protest, and fear",
-      "zh": "三岁孩子丰富的幻想，能帮她体会并接受各种情绪——从爱与依赖，到愤怒、抗议和恐惧。",
+      "en": "Your three-year-old’s vivid fantasy life will help her explore and come to terms with a wide range of emotions, from love and dependency to anger, protest, and fear. She’ll not only take on various identities herself, but also she’ll often assign living qualities and emotions to inanimate objects, such as a tree, a clock, a truck, or the moon. Ask her why the moon comes out at night, for example, and she might reply, “To say hello to me.” From time to time, expect your preschooler to introduce you to one of her imaginary friends. Some children have a single make-believe companion for as long as six months; some change pretend playmates every day, while still others never have one at all or prefer imaginary animals instead. Don’t be concerned that these phantom friends may signal loneliness or emotional upset; they’re actually a very creative way for your child to sample different activities, lines of conversation, behavior, and emotions",
+      "zh": "三岁孩子丰富的幻想，能帮她体会并接受各种情绪——从爱与依赖，到愤怒、抗议和恐惧。别担心这些想象中的朋友意味着孤单或情绪低落；其实这是孩子很富创造力的方式，用来尝试不同的活动、对话、行为和情绪。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "三岁孩子丰富的幻想生活，会帮助她探索并接纳从爱与依赖，到愤怒、抗议和恐惧等各种情绪。"
+      "zh_round1": "三岁孩子丰富的幻想生活，会帮助她探索并接纳从爱与依赖，到愤怒、抗议和恐惧等各种情绪。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "三岁孩子丰富的幻想，能帮她体会并接受各种情绪——从爱与依赖，到愤怒、抗议和恐惧。别担心这些想象中的朋友意味着孤单或情绪低落；其实这是孩子很富创造力的方式，用来尝试不同的活动、对话、行为和情绪。",
+        "别担心这些想象中的朋友意味着孤单或情绪低落；其实这是孩子很富创造力的方式，用来尝试不同的活动、对话、行为和情绪。"
+      ],
+      "merged_from": [
+        "emotional-development-in-preschoolers/5"
+      ]
     },
     {
       "n": 5,
@@ -26,7 +35,9 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "别担心这些想象中的朋友意味着孤单或情绪低落；实际上，这是孩子尝试不同活动、对话方式、行为和情绪的一种很有创造力的方式。"
+      "zh_round1": "别担心这些想象中的朋友意味着孤单或情绪低落；实际上，这是孩子尝试不同活动、对话方式、行为和情绪的一种很有创造力的方式。",
+      "merged_into": "emotional-development-in-preschoolers/1",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 6,
@@ -64,13 +75,22 @@
     {
       "n": 13,
       "domain": "社交情绪",
-      "en": "From time to time, try to join your child in her fantasy play. By doing so, you can help her find new ways to express her emotions and even work through some problems",
-      "zh": "时不时试着加入孩子的幻想游戏，能帮她找到表达情绪的新方式，甚至化解一些问题。",
+      "en": "From time to time, try to join your child in her fantasy play. By doing so, you can help her find new ways to express her emotions and even work through some problems. For example, you might suggest “sending her doll to school” to see how she feels about going to preschool. Don’t insist on participating in these fantasies, however. Part of the joy of fantasy for her is being able to control these imaginary dramas, so if you plant an idea for make- believe, stand back and let her make of it what she will",
+      "zh": "时不时试着加入孩子的幻想游戏，能帮她找到表达情绪的新方式，甚至化解一些问题。不过别非要参与。幻想的乐趣之一，就是她能掌控这些想象中的剧情；所以你若给了个假装游戏的点子，就退一步，让她随便发挥。",
       "kind": "行动建议",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "时不时试着加入孩子的幻想游戏。这样做能帮她找到表达情绪的新方式，甚至化解一些问题。"
+      "zh_round1": "时不时试着加入孩子的幻想游戏。这样做能帮她找到表达情绪的新方式，甚至化解一些问题。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "时不时试着加入孩子的幻想游戏，能帮她找到表达情绪的新方式，甚至化解一些问题。不过别非要参与。幻想的乐趣之一，就是她能掌控这些想象中的剧情；所以你若给了个假装游戏的点子，就退一步，让她随便发挥。",
+        "不过别非要参与。幻想的乐趣之一，就是她能掌控这些想象中的剧情；所以你若给了个假装游戏的点子，就退一步，让她随便发挥。"
+      ],
+      "merged_from": [
+        "emotional-development-in-preschoolers/16"
+      ]
     },
     {
       "n": 16,
@@ -81,18 +101,29 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "不过别坚持要参与。幻想的一部分乐趣在于她能掌控这些想象中的剧情，所以如果你给一个假装游戏的点子，就退后一步，让她随心所欲地发挥。"
+      "zh_round1": "不过别坚持要参与。幻想的一部分乐趣在于她能掌控这些想象中的剧情，所以如果你给一个假装游戏的点子，就退后一步，让她随心所欲地发挥。",
+      "merged_into": "emotional-development-in-preschoolers/13",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 21,
       "domain": "社交情绪",
-      "en": "Talk with her, listen to what she says, and show her that her opinions matter. Give her choices whenever possible—in the foods she eats, the clothes she wears, and the games you play together. Doing this will give her a sense of importance and help her learn to make decisions",
-      "zh": "多和她说话、听她说、让她知道自己的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么。这会让她觉得自己重要，也学会做决定。",
+      "en": "Talk with her, listen to what she says, and show her that her opinions matter. Give her choices whenever possible—in the foods she eats, the clothes she wears, and the games you play together. Doing this will give her a sense of importance and help her learn to make decisions. Keep her options simple, however. When you go to a restaurant, for example, narrow her choices down to two or three items",
+      "zh": "多和她说话、听她说、让她知道自己的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么。这会让她觉得自己重要，也学会做决定。不过选项要简单。比如去餐厅时，把她的选择缩到两三样。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "和她说话、听她说、让她知道她的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么游戏。这样做会给她重要感，并帮她学会做决定。"
+      "zh_round1": "和她说话、听她说、让她知道她的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么游戏。这样做会给她重要感，并帮她学会做决定。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "多和她说话、听她说、让她知道自己的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么。这会让她觉得自己重要，也学会做决定。不过选项要简单。比如去餐厅时，把她的选择缩到两三样。",
+        "不过选项要简单。比如去餐厅时，把她的选择缩到两三样。"
+      ],
+      "merged_from": [
+        "emotional-development-in-preschoolers/24"
+      ]
     },
     {
       "n": 24,
@@ -103,7 +134,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "不过要把选项保持在简单范围。比如去餐厅时，把她的选择缩小到两三样。"
+      "zh_round1": "不过要把选项保持在简单范围。比如去餐厅时，把她的选择缩小到两三样。",
+      "merged_into": "emotional-development-in-preschoolers/21",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 27,
@@ -174,13 +207,22 @@
     {
       "n": 39,
       "domain": "社交情绪",
-      "en": "If you want a gauge of your child’s developing self-confidence, listen to the way he talks to adults. Instead of hanging back, as he may have done at two or three, he now probably is friendly, talkative, and curious",
-      "zh": "想知道孩子自信心发展得怎样，听他怎么跟大人说话就知道。他现在多半不再像两三岁时那样退缩，而是友好、健谈、好奇。",
+      "en": "If you want a gauge of your child’s developing self-confidence, listen to the way he talks to adults. Instead of hanging back, as he may have done at two or three, he now probably is friendly, talkative, and curious. He also is likely to be especially sensitive to the feelings of others—adults and children alike—and to enjoy making people happy. When he sees they’re hurt or sad, he’ll show sympathy and concern",
+      "zh": "想知道孩子自信心发展得怎样，听他怎么跟大人说话就知道。他现在多半不再像两三岁时那样退缩，而是友好、健谈、好奇。他多半还很在意别人的感受——大人小孩都一样——也喜欢让别人开心。看到别人受伤或难过，他会流露出同情和关心。",
       "kind": "发展描述",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "想知道孩子自信心发展得如何，可以听他怎么跟成年人说话。他现在很可能不再像两三岁时那样退缩，而是友好、健谈、好奇。"
+      "zh_round1": "想知道孩子自信心发展得如何，可以听他怎么跟成年人说话。他现在很可能不再像两三岁时那样退缩，而是友好、健谈、好奇。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "想知道孩子自信心发展得怎样，听他怎么跟大人说话就知道。他现在多半不再像两三岁时那样退缩，而是友好、健谈、好奇。他多半还很在意别人的感受——大人小孩都一样——也喜欢让别人开心。看到别人受伤或难过，他会流露出同情和关心。",
+        "他多半还很在意别人的感受——大人小孩都一样——也喜欢让别人开心。看到别人受伤或难过，他会流露出同情和关心。"
+      ],
+      "merged_from": [
+        "emotional-development-in-preschoolers/41"
+      ]
     },
     {
       "n": 41,
@@ -191,7 +233,9 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "他也很可能对他人的感受特别敏感——无论成人还是孩子——并且喜欢让别人开心。当看到别人受伤或难过时，他会表现出同情和关心。"
+      "zh_round1": "他也很可能对他人的感受特别敏感——无论成人还是孩子——并且喜欢让别人开心。当看到别人受伤或难过时，他会表现出同情和关心。",
+      "merged_into": "emotional-development-in-preschoolers/39",
+      "merged_reason": "单独读不懂，已合并进同篇相邻条目"
     },
     {
       "n": 44,

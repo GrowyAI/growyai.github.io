@@ -84,7 +84,7 @@
   </div>
 </header>
 <main>
-  <div class="notice">默认只显示对家长有判断价值的核心要点，并已合并重复表述。年龄按整岁：AAP 的「3-year-old」指满 3 岁到未满 4 岁。辅助内容、重复条目不默认展示；英文为正文精确子串，仅作核对。</div>
+  <div class="notice">默认只显示对家长有判断价值的核心要点；重复条目与单独读不懂的破碎条目已合并或去除。年龄按整岁：AAP 的「3-year-old」指满 3 岁到未满 4 岁。辅助内容不默认展示；英文为正文精确子串，仅作核对。</div>
   <div class="meta-row"><span id="count"></span><span class="reset" id="reset">重置筛选</span></div>
   <div id="list"></div>
 </main>
@@ -110,7 +110,8 @@
   document.getElementById("sub").textContent =
     "Preschool（3–5 岁）· " + META.item_count + " 条 · " + META.article_count +
     " 篇 AAP HealthyChildren 原文" +
-    (META.dup_count ? " · 已合并 " + META.dup_count + " 条重复" : "");
+    (META.dup_count ? " · 去重 " + META.dup_count + " 条" : "") +
+    (META.merged_count ? " · 合并 " + META.merged_count + " 条" : "");
 
   function ageSet(age){ return [Math.floor(age)]; } // AAP 按整岁分档：3-year-old = 满 3 岁至未满 4 岁
   function ageMatch(it){

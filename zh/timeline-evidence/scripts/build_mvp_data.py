@@ -20,11 +20,19 @@ def title_from_slug(slug):
 def main():
     items = []
     dup_count = 0
+    merged_count = 0
+    dropped_count = 0
     for p in sorted(SRC.glob("**/*.raw.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
         for it in d["items"]:
             if it.get("dup_of"):
                 dup_count += 1
+                continue
+            if it.get("merged_into"):
+                merged_count += 1
+                continue
+            if it.get("drop_reason"):
+                dropped_count += 1
                 continue
             items.append({
                 "id": f"{d['module']}/{d['slug']}/{it['n']}",
@@ -52,6 +60,8 @@ def main():
             "article_count": len({i["slug"] for i in items}),
             "item_count": len(items),
             "dup_count": dup_count,
+            "merged_count": merged_count,
+            "dropped_count": dropped_count,
             "core_count": sum(1 for i in items if i["value"] == "核心"),
             "aux_count": sum(1 for i in items if i["value"] == "辅助"),
             "note": "来源：AAP HealthyChildren。事实转述 + 原文链接；英文节选为正文精确子串。",
@@ -63,7 +73,7 @@ def main():
         "window.MVP_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8",
     )
-    print(f"OK {len(items)} items ({dup_count} dups skipped) / {payload['meta']['article_count']} articles -> {OUT.relative_to(ROOT)}")
+    print(f"OK {len(items)} items ({dup_count} dup / {merged_count} merged / {dropped_count} dropped skipped) / {payload['meta']['article_count']} articles -> {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

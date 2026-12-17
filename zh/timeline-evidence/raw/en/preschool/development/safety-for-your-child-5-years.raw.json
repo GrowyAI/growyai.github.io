@@ -167,8 +167,8 @@
     {
       "n": 35,
       "domain": "安全",
-      "en": "To prevent these injuries, correctly USE a car safety seat or booster seat and seat belt EVERY TIME your child is in the car",
-      "zh": "要防住这些伤害，孩子每次坐车都必须正确使用儿童安全座椅、增高座椅和安全带。",
+      "en": "Car crashes are the greatest danger to your child's life and health. The crushing forces to your child's brain and body in a collision or sudden stop, even at low speeds, can cause injuries or death. To prevent these injuries, correctly USE a car safety seat or booster seat and seat belt EVERY TIME your child is in the car",
+      "zh": "车祸是孩子生命和健康最大的危险。坐车时，每次都必须正确使用儿童安全座椅、增高座椅和安全带。",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "5 Years",
@@ -176,7 +176,9 @@
         5,
         5
       ],
-      "zh_round1": "要预防这些伤害，孩子每次坐车时都要正确使用儿童安全座椅、增高座椅和安全带。"
+      "zh_round1": "要预防这些伤害，孩子每次坐车时都要正确使用儿童安全座椅、增高座椅和安全带。",
+      "en_source": "",
+      "en_patch": "原 en 的 these injuries 指前一句车祸，单独读不懂；扩到先行句并补中文"
     },
     {
       "n": 36,
