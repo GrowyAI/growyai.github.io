@@ -148,7 +148,7 @@ a { color: inherit; }
   background: #000;
 }
 
-/* 播放页底部：诗词原文与解说（默认收起，非页面重点；字号对齐 poetry-recite 解说面板） */
+/* 播放页底部：原文与解说（默认收起，非页面重点；字号对齐 poetry-recite 解说面板） */
 .text-panel {
   max-width: 780px;
   margin: 22px 0 0;
@@ -263,6 +263,22 @@ a { color: inherit; }
 }
 .term-nav:hover { background: rgba(120, 108, 90, .18); color: var(--text); }
 .term-nav:active { transform: scale(.94); }
+
+/* 平板：视频在左（跨两行），右侧上方四个按钮、紧贴其下方是原文与解说面板。
+   用 display:contents 让 .detail 的子元素参与 #detailView 的网格；不改 DOM，桌面/手机布局不受影响。 */
+@media (min-width: 761px) and (max-width: 1024px) {
+  #detailView {
+    display: grid;
+    grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 32px;
+    align-items: start;
+  }
+  #detailView .detail { display: contents; }
+  #detailView .video-wrap { grid-column: 1; grid-row: 1 / span 2; }
+  #detailView .detail-side { grid-column: 2; grid-row: 1; }
+  #detailView .text-panel { grid-column: 2; grid-row: 2; margin-top: 14px; }
+}
 
 @media (max-width: 760px) {
   .detail {
