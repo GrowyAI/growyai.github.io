@@ -94,7 +94,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "forbidden-city",
@@ -199,7 +200,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "temple-of-heaven",
@@ -294,7 +296,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "summer-palace",
@@ -381,7 +384,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "west-lake",
@@ -476,7 +480,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "terracotta-army",
@@ -581,7 +586,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "giant-wild-goose-pagoda",
@@ -676,7 +682,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "leshan-buddha",
@@ -771,7 +778,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "humble-administrators-garden",
@@ -866,7 +874,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "potala-palace",
@@ -962,7 +971,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "fujian-tulou",
@@ -1059,7 +1069,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "lijiang-old-town",
@@ -1164,7 +1175,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "admonitions-scroll",
@@ -1267,7 +1279,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "nymph-luo-river",
@@ -1368,7 +1381,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "bunian-tu",
@@ -1472,7 +1486,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "night-revels-han-xizai",
@@ -1575,7 +1590,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "court-ladies-flowered-headdresses",
@@ -1677,7 +1693,8 @@
           "s1"
         ]
       }
-    ]
+    ],
+    "level": 2
   },
   {
     "id": "spring-outing",
@@ -1779,7 +1796,8 @@
         ],
         "note": "部分资料称「最早」，无悔改来源，取稳妥表述"
       }
-    ]
+    ],
+    "level": 2
   },
   {
     "id": "travelers-mountains-streams",
@@ -1888,7 +1906,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 2
   },
   {
     "id": "early-spring",
@@ -1988,7 +2007,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 2
   },
   {
     "id": "thousand-li-rivers-mountains",
@@ -2090,7 +2110,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "fuchun-mountains",
@@ -2202,7 +2223,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "qingming-festival",
@@ -2305,7 +2327,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "five-oxen",
@@ -2416,7 +2439,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 1
   },
   {
     "id": "golden-pheasant-cotton-rose",
@@ -2518,7 +2542,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 2
   },
   {
     "id": "old-tree-strange-rock",
@@ -2612,7 +2637,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 2
   },
   {
     "id": "ink-grapes",
@@ -2712,7 +2738,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 2
   },
   {
     "id": "lotus-and-ducks",
@@ -2806,7 +2833,8 @@
           "s2"
         ]
       }
-    ]
+    ],
+    "level": 2
   },
   {
     "id": "qi-baishi-shrimp",
@@ -2906,6 +2934,634 @@
         "source_page": "https://commons.wikimedia.org/wiki/File:%E5%A2%A8%E8%9D%A6%E5%9C%96.jpg",
         "commons_license_id": "pd"
       }
-    }
+    },
+    "level": 1
+  },
+  {
+    "id": "tiger-gorge",
+    "order": 30,
+    "category": "landscape",
+    "level": 1,
+    "name_zh": "虎跳峡",
+    "name_en": "Tiger Leaping Gorge",
+    "location_zh": "云南丽江以北",
+    "location_en": "North of Lijiang, Yunnan",
+    "era_zh": "金沙江峡谷 · 最深处约 3790 米",
+    "era_en": "Jinsha River gorge · up to ~3,790 m deep",
+    "intro_zh": "金沙江在玉龙雪山和哈巴雪山之间切出一道深谷，江面收窄成急流。从江面到山顶落差近 3790 米，是世界最深的峡谷之一。",
+    "intro_en": "The Jinsha River cuts a deep gorge between the Jade Dragon and Haba snow mountains, narrowing into rapids. From river to peak the drop is nearly 3,790 metres, one of the deepest canyons in the world.",
+    "image": {
+      "thumb": "images/tiger-gorge.webp",
+      "alt_zh": "虎跳峡的高山峡谷与激流",
+      "alt_en": "Steep gorge and rapids at Tiger Leaping Gorge",
+      "commons_file": "56774-Tiger-Leaping-Gorge (27942332583).jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:56774-Tiger-Leaping-Gorge_(27942332583).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/56774-Tiger-Leaping-Gorge_(27942332583).jpg",
+      "verified_on": "2026-12-17",
+      "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3，完整图长边 2600px（q78）",
+      "rights": {
+        "status": "attribution",
+        "basis": "CC BY 2.0",
+        "attribution_required": true,
+        "share_alike": false,
+        "commercial_ok": true,
+        "verified_on": "2026-12-17",
+        "note": "CC BY 2.0：可商用，须署名作者。",
+        "source_page": "https://commons.wikimedia.org/wiki/File:56774-Tiger-Leaping-Gorge_(27942332583).jpg",
+        "commons_license_id": ""
+      },
+      "full": "images/tiger-gorge-full.webp",
+      "full_ratio": 1.4977533699450825
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "label_zh": "维基百科",
+        "label_en": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tiger_Leaping_Gorge",
+        "accessed_on": "2026-12-17"
+      }
+    ],
+    "facts": [
+      {
+        "key": "river",
+        "zh": "金沙江（长江上游）",
+        "en": "Jinsha River (upper Yangtze)",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "place",
+        "zh": "云南丽江以北",
+        "en": "North of Lijiang, Yunnan",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "depth",
+        "zh": "从江面到山顶近 3790 米，世界最深峡谷之一",
+        "en": "Nearly 3,790 m from river to peak; among the world's deepest",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "world",
+        "zh": "属「三江并流」世界遗产地",
+        "en": "Part of the Three Parallel Rivers World Heritage Site",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yellow-river-hukou",
+    "order": 31,
+    "category": "landscape",
+    "level": 1,
+    "name_zh": "黄河壶口瀑布",
+    "name_en": "Hukou Waterfall",
+    "location_zh": "山西与陕西交界",
+    "location_en": "Border of Shanxi and Shaanxi",
+    "era_zh": "黄河干流 · 落差约 20 米",
+    "era_en": "On the Yellow River · about 20 m high",
+    "intro_zh": "黄河在这里被两岸山体挤窄，河水从陡崖跌落，像从一把大茶壶口倒出，激起黄色水雾。它是黄河上最大的瀑布。",
+    "intro_en": "Here the Yellow River is squeezed between the banks and plunges over a cliff, like water poured from a giant teapot, throwing up yellow spray. It is the largest waterfall on the Yellow River.",
+    "image": {
+      "thumb": "images/yellow-river-hukou.webp",
+      "alt_zh": "壶口瀑布奔涌的黄色水流",
+      "alt_en": "Surging yellow water at Hukou Waterfall",
+      "commons_file": "HukouWaterfall4.jpg",
+      "author": "Taken by Fanghong",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/",
+      "page_url": "https://commons.wikimedia.org/wiki/File:HukouWaterfall4.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/HukouWaterfall4.jpg",
+      "verified_on": "2026-12-17",
+      "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3，完整图长边 2600px（q78）",
+      "rights": {
+        "status": "attribution",
+        "basis": "CC BY 2.5",
+        "attribution_required": true,
+        "share_alike": false,
+        "commercial_ok": true,
+        "verified_on": "2026-12-17",
+        "note": "CC BY 2.5：可商用，须署名作者。",
+        "source_page": "https://commons.wikimedia.org/wiki/File:HukouWaterfall4.jpg",
+        "commons_license_id": ""
+      },
+      "full": "images/yellow-river-hukou-full.webp",
+      "full_ratio": 1.595046439628483
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "label_zh": "维基百科",
+        "label_en": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hukou_Waterfall",
+        "accessed_on": "2026-12-17"
+      }
+    ],
+    "facts": [
+      {
+        "key": "river",
+        "zh": "位于黄河干流",
+        "en": "On the Yellow River",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "place",
+        "zh": "山西与陕西两省交界",
+        "en": "On the Shanxi–Shaanxi border",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "scale",
+        "zh": "黄河上最大的瀑布，落差约 20 米",
+        "en": "Largest waterfall on the Yellow River, about 20 m high",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "color",
+        "zh": "因河水夹带黄土高原泥沙而呈黄色",
+        "en": "Yellow from silt carried from the Loess Plateau",
+        "source_ids": [
+          "s1"
+        ],
+        "note": "维基原文只称世界最大黄色瀑布、位于黄土高原腹地；泥沙成因是通行解释，出书前请补权威水文本"
+      }
+    ]
+  },
+  {
+    "id": "mount-everest",
+    "order": 32,
+    "category": "landscape",
+    "level": 1,
+    "name_zh": "珠穆朗玛峰",
+    "name_en": "Mount Everest",
+    "location_zh": "中国与尼泊尔边界",
+    "location_en": "China–Nepal border",
+    "era_zh": "世界最高峰 · 海拔 8848.86 米",
+    "era_en": "World's highest peak · 8,848.86 m",
+    "intro_zh": "珠穆朗玛峰是世界最高的山峰，峰顶终年积雪。2020 年中国和尼泊尔共同宣布它的最新高度为 8848.86 米，山峰正位于两国边界上。",
+    "intro_en": "Mount Everest is the world's highest mountain, its summit capped with snow year-round. In 2020 China and Nepal jointly announced its height as 8,848.86 metres; the peak lies on their shared border.",
+    "image": {
+      "thumb": "images/mount-everest.webp",
+      "alt_zh": "日照金山的珠穆朗玛峰",
+      "alt_en": "Mount Everest in alpenglow",
+      "commons_file": "Alpenglow on Everest.jpg",
+      "author": "NASA Goddard Space Flight Center",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Alpenglow_on_Everest.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Alpenglow_on_Everest.jpg",
+      "verified_on": "2026-12-17",
+      "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3，完整图长边 2600px（q78）",
+      "rights": {
+        "status": "attribution",
+        "basis": "CC BY 2.0",
+        "attribution_required": true,
+        "share_alike": false,
+        "commercial_ok": true,
+        "verified_on": "2026-12-17",
+        "note": "CC BY 2.0：可商用，须署名作者。",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alpenglow_on_Everest.jpg",
+        "commons_license_id": ""
+      },
+      "full": "images/mount-everest-full.webp",
+      "full_ratio": 1.3333333333333333
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "label_zh": "维基百科",
+        "label_en": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "accessed_on": "2026-12-17"
+      }
+    ],
+    "facts": [
+      {
+        "key": "highest",
+        "zh": "世界最高峰",
+        "en": "World's highest mountain",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "height",
+        "zh": "海拔 8848.86 米（2020 年中尼共同公布）",
+        "en": "8,848.86 m (jointly announced by China and Nepal in 2020)",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "place",
+        "zh": "峰顶位于中国与尼泊尔边界",
+        "en": "Summit on the China–Nepal border",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mount-tai",
+    "order": 33,
+    "category": "landscape",
+    "level": 1,
+    "name_zh": "泰山",
+    "name_en": "Mount Tai",
+    "location_zh": "山东泰安",
+    "location_en": "Tai'an, Shandong",
+    "era_zh": "五岳之首 · 玉皇顶海拔 1532.7 米",
+    "era_en": "Foremost of the Five Great Mountains · Jade Emperor Peak 1,532.7 m",
+    "intro_zh": "泰山耸立在泰安城北，是五岳之首，最高处是玉皇顶。1987 年泰山被列入世界遗产名录，是中国第一个文化与自然双重遗产。",
+    "intro_en": "Rising north of Tai'an, Mount Tai is the foremost of China's Five Great Mountains; its highest point is the Jade Emperor Peak. Inscribed in 1987, it was China's first mixed cultural and natural World Heritage Site.",
+    "image": {
+      "thumb": "images/mount-tai.webp",
+      "alt_zh": "泰山玉皇顶建筑群",
+      "alt_en": "Jade Emperor Peak summit buildings on Mount Tai",
+      "commons_file": "Jade Emperor Peak of Mount Tai 泰山玉皇顶 2007 075.jpg",
+      "author": "╬ಠ益ಠ)",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jade_Emperor_Peak_of_Mount_Tai_%E6%B3%B0%E5%B1%B1%E7%8E%89%E7%9A%87%E9%A1%B6_2007_075.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jade_Emperor_Peak_of_Mount_Tai_%E6%B3%B0%E5%B1%B1%E7%8E%89%E7%9A%87%E9%A1%B6_2007_075.jpg",
+      "verified_on": "2026-12-17",
+      "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3，完整图长边 2600px（q78）",
+      "rights": {
+        "status": "clear",
+        "basis": "CC0 1.0",
+        "attribution_required": false,
+        "share_alike": false,
+        "commercial_ok": true,
+        "verified_on": "2026-12-17",
+        "note": "CC0 公有领域贡献，可商用、无需署名（署名仍建议保留）。"
+      },
+      "full": "images/mount-tai-full.webp",
+      "full_ratio": 1.5
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "label_zh": "维基百科",
+        "label_en": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Tai",
+        "accessed_on": "2026-12-17"
+      },
+      {
+        "id": "s2",
+        "label_zh": "UNESCO 世界遗产中心",
+        "label_en": "UNESCO World Heritage",
+        "url": "https://whc.unesco.org/en/list/437/",
+        "accessed_on": "2026-12-17"
+      }
+    ],
+    "facts": [
+      {
+        "key": "place",
+        "zh": "山东泰安城北",
+        "en": "North of Tai'an, Shandong",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "status",
+        "zh": "五岳之首",
+        "en": "Foremost of the Five Great Mountains",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "peak",
+        "zh": "最高点玉皇顶，海拔 1532.7 米",
+        "en": "Highest point Jade Emperor Peak, 1,532.7 m",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "world",
+        "zh": "1987 年列入世界遗产，文化与自然双重遗产",
+        "en": "World Heritage since 1987, cultural and natural",
+        "source_ids": [
+          "s1",
+          "s2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guilin-li-river",
+    "order": 34,
+    "category": "landscape",
+    "level": 1,
+    "name_zh": "桂林漓江",
+    "name_en": "Li River at Guilin",
+    "location_zh": "广西桂林",
+    "location_en": "Guilin, Guangxi",
+    "era_zh": "喀斯特峰林 · 全长约 164 公里",
+    "era_en": "Karst peaks · about 164 km long",
+    "intro_zh": "漓江两岸立着一座座陡峭的石灰岩山峰，山峰倒映在江面上。这种被水溶蚀形成的地貌叫喀斯特地貌，桂林一带最为典型。",
+    "intro_en": "Steep limestone peaks rise along the Li River and reflect in its water. This landscape, shaped by water dissolving the rock, is called karst, and the Guilin area is its classic example.",
+    "image": {
+      "thumb": "images/guilin-li-river.webp",
+      "alt_zh": "漓江上的喀斯特峰林与倒影",
+      "alt_en": "Karst peaks and reflections on the Li River",
+      "commons_file": "87408-Li-River (45535023841).jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:87408-Li-River_(45535023841).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/87408-Li-River_(45535023841).jpg",
+      "verified_on": "2026-12-17",
+      "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3，完整图长边 2600px（q78）",
+      "rights": {
+        "status": "attribution",
+        "basis": "CC BY 2.0",
+        "attribution_required": true,
+        "share_alike": false,
+        "commercial_ok": true,
+        "verified_on": "2026-12-17",
+        "note": "CC BY 2.0：可商用，须署名作者。",
+        "source_page": "https://commons.wikimedia.org/wiki/File:87408-Li-River_(45535023841).jpg",
+        "commons_license_id": ""
+      },
+      "full": "images/guilin-li-river-full.webp",
+      "full_ratio": 1.7123287671232876
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "label_zh": "维基百科",
+        "label_en": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Li_River",
+        "accessed_on": "2026-12-17"
+      }
+    ],
+    "facts": [
+      {
+        "key": "place",
+        "zh": "广西桂林",
+        "en": "Guilin, Guangxi",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "length",
+        "zh": "全长约 164 公里",
+        "en": "About 164 km long",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "karst",
+        "zh": "以喀斯特（石灰岩溶蚀）峰林景观闻名",
+        "en": "Famous for karst (dissolved limestone) peak forests",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inner-mongolia",
+    "order": 35,
+    "category": "landscape",
+    "level": 1,
+    "name_zh": "内蒙古草原",
+    "name_en": "Inner Mongolia Grassland",
+    "location_zh": "中国北部",
+    "location_en": "Northern China",
+    "era_zh": "温带草原 · 传统牧区",
+    "era_en": "Temperate grassland · traditional herding land",
+    "intro_zh": "内蒙古南部是广阔的温带草原，牧草覆盖着起伏的地面。当地人世代以放牧为生，羊群和蒙古包是草原上常见的景象。",
+    "intro_en": "The south of Inner Mongolia is a vast temperate grassland, with rolling ground covered in pasture. Local people have herded here for generations; sheep and yurts are common sights.",
+    "image": {
+      "thumb": "images/inner-mongolia.webp",
+      "alt_zh": "夕阳下的内蒙古草原",
+      "alt_en": "Inner Mongolia grassland at sunset",
+      "commons_file": "Sunset on the Inner Mongolia Grassland.jpg",
+      "author": "Camelliora",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_Inner_Mongolia_Grassland.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sunset_on_the_Inner_Mongolia_Grassland.jpg",
+      "verified_on": "2026-12-17",
+      "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3，完整图长边 2600px（q78）",
+      "rights": {
+        "status": "attribution",
+        "basis": "CC BY 4.0",
+        "attribution_required": true,
+        "share_alike": false,
+        "commercial_ok": true,
+        "verified_on": "2026-12-17",
+        "note": "CC BY 4.0：可商用，须署名作者 Camelliora。已补齐 Commons 原图页与授权元数据。"
+      },
+      "full": "images/inner-mongolia-full.webp",
+      "full_ratio": 1.3333333333333333
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "label_zh": "维基百科",
+        "label_en": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Inner_Mongolia",
+        "accessed_on": "2026-12-17"
+      }
+    ],
+    "facts": [
+      {
+        "key": "place",
+        "zh": "中国北部",
+        "en": "Northern China",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "grass",
+        "zh": "南部为温带草原",
+        "en": "Temperate grassland in the south",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "herd",
+        "zh": "放牧是当地传统生计",
+        "en": "Herding is a traditional way of life here",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harbin-ice",
+    "order": 36,
+    "category": "landscape",
+    "level": 1,
+    "name_zh": "哈尔滨冰雪节",
+    "name_en": "Harbin Ice and Snow Festival",
+    "location_zh": "黑龙江哈尔滨",
+    "location_en": "Harbin, Heilongjiang",
+    "era_zh": "每年冬季 · 大型冰雕",
+    "era_en": "Every winter · large ice sculptures",
+    "intro_zh": "每到冬天，哈尔滨就会用冰砌出城堡、建筑和雕塑，到了夜晚，冰雕被灯光照成五颜六色，像一座冰雪做成的乐园。",
+    "intro_en": "Every winter, Harbin builds castles, buildings and sculptures out of ice. At night the sculptures are lit in bright colours, turning the place into a frozen wonderland.",
+    "image": {
+      "thumb": "images/harbin-ice.webp",
+      "alt_zh": "夜晚灯光下的哈尔滨冰雕建筑群",
+      "alt_en": "Illuminated ice sculptures at the Harbin festival",
+      "commons_file": "Harbin Ice & Snow Festival 2026.jpg",
+      "author": "Garosio33",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Harbin_Ice_%26_Snow_Festival_2026.jpg",
+      "original_url": "",
+      "verified_on": "2026-12-17",
+      "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3，完整图长边 2600px（q78）",
+      "rights": {
+        "status": "clear",
+        "basis": "CC0 1.0",
+        "attribution_required": false,
+        "share_alike": false,
+        "commercial_ok": true,
+        "verified_on": "2026-12-17",
+        "note": "CC0 公有领域贡献，可商用、无需署名（署名仍建议保留）。已补齐 Commons 原图页与授权元数据。"
+      },
+      "full": "images/harbin-ice-full.webp",
+      "full_ratio": 1.3333333333333333
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "label_zh": "Wikimedia Commons 文件页",
+        "label_en": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Harbin_Ice_%26_Snow_Festival_2026.jpg",
+        "accessed_on": "2026-12-17"
+      }
+    ],
+    "facts": [
+      {
+        "key": "place",
+        "zh": "黑龙江哈尔滨",
+        "en": "Harbin, Heilongjiang",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "season",
+        "zh": "每年冬季举办",
+        "en": "Held every winter",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "feature",
+        "zh": "以大型冰雕和灯光著称",
+        "en": "Known for large ice sculptures and lighting",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sanya",
+    "order": 37,
+    "category": "landscape",
+    "level": 1,
+    "name_zh": "海南三亚",
+    "name_en": "Sanya, Hainan",
+    "location_zh": "海南岛最南端",
+    "location_en": "Southern tip of Hainan Island",
+    "era_zh": "热带海滨 · 全年温暖",
+    "era_en": "Tropical coast · warm year-round",
+    "intro_zh": "三亚在海南岛的最南端，是一座热带海滨城市。这里全年温暖，海水清澈，沙滩上长着椰树，是中国有名的度假胜地。",
+    "intro_en": "Sanya sits at the southern tip of Hainan Island, a tropical coastal city. Warm all year, with clear water and palm-lined beaches, it is one of China's best-known holiday destinations.",
+    "image": {
+      "thumb": "images/sanya.webp",
+      "alt_zh": "三亚的沙滩、椰树与海",
+      "alt_en": "Beach, palm trees and sea in Sanya",
+      "commons_file": "Beach of Sanya.jpg",
+      "author": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Beach_of_Sanya.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Beach_of_Sanya.jpg",
+      "verified_on": "2026-12-17",
+      "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3，完整图长边 2600px（q78）",
+      "rights": {
+        "status": "attribution",
+        "basis": "CC BY-SA 4.0",
+        "attribution_required": true,
+        "share_alike": true,
+        "commercial_ok": true,
+        "verified_on": "2026-12-17",
+        "note": "CC BY-SA 4.0：可商用，须署名；相同方式共享条款对整书改编的影响需出版前复核。",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Beach_of_Sanya.jpg",
+        "commons_license_id": ""
+      },
+      "full": "images/sanya-full.webp",
+      "full_ratio": 1.3333333333333333
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "label_zh": "维基百科",
+        "label_en": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sanya",
+        "accessed_on": "2026-12-17"
+      }
+    ],
+    "facts": [
+      {
+        "key": "place",
+        "zh": "海南岛最南端",
+        "en": "Southern tip of Hainan Island",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "climate",
+        "zh": "热带气候，全年温暖",
+        "en": "Tropical climate, warm all year",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "key": "tour",
+        "zh": "著名热带海滨度假城市",
+        "en": "Well-known tropical seaside resort city",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    ]
   }
 ]

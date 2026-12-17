@@ -15,7 +15,7 @@ OUTPUT = HERE / "data" / "landmarks-inline.js"
 RIGHTS_CSV = HERE / "data" / "commercial-rights.csv"
 
 REQUIRED = (
-    "id", "order", "category", "name_zh", "name_en",
+    "id", "order", "category", "level", "name_zh", "name_en",
     "location_zh", "location_en", "era_zh", "era_en",
     "intro_zh", "intro_en", "sources", "facts", "image",
 )
@@ -45,6 +45,10 @@ def main():
         missing = [key for key in REQUIRED if key not in item]
         if missing:
             raise RuntimeError(f"{item.get('id')}: missing {missing}")
+        # Level 1 is the public-facing core; level 2 items stay in the data
+        # (and in the rights ledger) but are hidden from lists and search.
+        if item["level"] not in (1, 2):
+            raise RuntimeError(f"{item['id']}: level must be 1 or 2")
         missing_image = [key for key in IMAGE_REQUIRED if key not in item["image"]]
         if missing_image:
             raise RuntimeError(f"{item['id']}: image missing {missing_image}")
@@ -129,7 +133,7 @@ def main():
     with RIGHTS_CSV.open("w", newline="", encoding="utf-8-sig") as handle:
         writer = csv.writer(handle)
         writer.writerow([
-            "id", "name_zh", "name_en", "category", "status", "basis",
+            "id", "name_zh", "name_en", "category", "level", "status", "basis",
             "commercial_ok", "attribution_required", "share_alike",
             "licence_url", "page_url", "verified_on", "note",
         ])
@@ -137,6 +141,7 @@ def main():
             image, rights = item["image"], item["image"]["rights"]
             writer.writerow([
                 item["id"], item["name_zh"], item["name_en"], item["category"],
+                item["level"],
                 rights["status"], rights["basis"],
                 "yes" if rights["commercial_ok"] else "no",
                 "yes" if rights["attribution_required"] else "no",

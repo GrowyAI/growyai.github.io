@@ -15,9 +15,12 @@
   // Human-readable names for category identifiers. Add here when a new
   // category is introduced; unknown ids fall back to the raw value.
   var CATEGORY_LABELS = {
-    zh: { architecture: '建筑', painting: '绘画' },
-    en: { architecture: 'Architecture', painting: 'Painting' }
+    zh: { landscape: '山河', architecture: '建筑', painting: '绘画' },
+    en: { landscape: 'Landscapes', architecture: 'Architecture', painting: 'Painting' }
   };
+  // Fixed display order for the top-level tabs. Categories present in the
+  // data but absent here are appended at the end, in data order.
+  var CATEGORY_ORDER = ['landscape', 'architecture', 'painting'];
 
   var I18N = {
     zh: {
@@ -76,9 +79,15 @@
   }
   if (['zh', 'en', 'both'].indexOf(initialLang) < 0) initialLang = 'both';
 
-  var categories = (DATA.categories && DATA.categories.length)
+  var rawCategories = (DATA.categories && DATA.categories.length)
     ? DATA.categories.slice()
     : ['architecture'];
+  // Order by the fixed display sequence, keep any unknown category last.
+  var categories = CATEGORY_ORDER.filter(function (id) {
+    return rawCategories.indexOf(id) >= 0;
+  }).concat(rawCategories.filter(function (id) {
+    return CATEGORY_ORDER.indexOf(id) < 0;
+  }));
   var state = { lang: initialLang, query: '', category: categories[0] };
 
   function uiLang() { return state.lang === 'en' ? 'en' : 'zh'; }
@@ -297,6 +306,9 @@
     detailView.hidden = true;
     var query = state.query.trim().toLowerCase();
     var list = items.filter(function (item) {
+      // Level 2 entries stay in the data and in the credits, but the
+      // public-facing grid only shows the Level 1 core collection.
+      if (item.level !== 1) return false;
       if (item.category !== state.category) return false;
       return !query || item.search.indexOf(query) >= 0;
     });
