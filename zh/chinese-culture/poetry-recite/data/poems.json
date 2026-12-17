@@ -2,7 +2,7 @@
  {
   "id": "g1上_0",
   "title": "江南",
-  "dynasty": "两汉",
+  "dynasty": "",
   "author": "汉乐府",
   "stage": "一年级上",
   "grade": 1,
@@ -76,10 +76,7 @@
    "jiāng",
    "nán"
   ],
-  "dynastyPinyin": [
-   "liǎng",
-   "hàn"
-  ],
+  "dynastyPinyin": [],
   "authorPinyin": [
    "hàn",
    "yuè",
