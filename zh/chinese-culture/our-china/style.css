@@ -409,6 +409,17 @@ a { color: inherit; }
 .attr-table td.name { font-weight: 700; white-space: nowrap; }
 .attr-table td small { display: block; color: var(--faint); font-weight: 400; }
 .attr-note { margin-top: 20px; font-size: 12px; color: var(--faint); }
+.rights-tag {
+  display: inline-block;
+  margin-top: 3px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+  background: var(--accent-soft);
+}
+.rights-tag.rights-review { color: #a33; background: #fbeaea; }
 
 @media (max-width: 640px) {
   .topbar { padding-inline: 14px; }

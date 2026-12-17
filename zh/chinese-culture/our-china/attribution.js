@@ -53,6 +53,20 @@
 
     var license = cell('');
     license.appendChild(link(item.image.license_url, item.image.license));
+    var rights = item.image.rights;
+    if (rights && rights.status === 'attribution') {
+      var tagA = document.createElement('small');
+      tagA.className = 'rights-tag rights-attribution';
+      tagA.textContent = '商用需署名';
+      license.appendChild(document.createElement('br'));
+      license.appendChild(tagA);
+    } else if (rights && rights.status === 'review') {
+      var tagR = document.createElement('small');
+      tagR.className = 'rights-tag rights-review';
+      tagR.textContent = '商用前须复核';
+      license.appendChild(document.createElement('br'));
+      license.appendChild(tagR);
+    }
     tr.appendChild(license);
 
     var changes = cell(item.image.modified);

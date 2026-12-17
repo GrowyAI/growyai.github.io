@@ -239,8 +239,10 @@ d = json.load(urllib.request.urlopen(r, timeout=40))
 - **朝代 / 地点行分行 + 朗读（同日迭代）**：用户反馈该行中英文挤在一行（`metaZh + ' / ' + metaEn`）且无点读。改为中英各一行（`.meta-line`，both 两行、单语一行），每行一个独立 🔊，按各自语言朗读「名称 + 该行」；沿用 `speak()`，按钮缩小到 26px 适配 13px 文字。
 - **补条目：齐白石《墨虾图》（同日）**：用户质疑齐白石虾知名度高于部分入选作品，核查后补入（`order` 29）。图片 `墨蝦圖.jpg` 为 Commons 明确 Public domain（约 1947、576×1699）；事实用中英维基双源（「似与不似之间」「晚年观察虾」均双源可查）。**诚实处理**：Commons 的 credit 链接已 404、无法核实收藏地，`location` 写「藏地不详 / Collection unknown」而非猜「浙江省博物馆」；CC BY-SA 的 `QiBaishiGarnelen.jpg` 不采用。工笔类本轮按用户决定暂缓。补条目同样走：下载原图 → 提亮 → 缩略图 4:3 中心裁 + full 图 → 构造 `facts`/`sources`/`intro`（三步法）→ 重建 → headless 验证详情与署名页 29 行。
 - **限流兜底**：Commons 原图接口连续下载会 429；若某件的缩略图本身就是完整画面（`modified` 不含「截取」），可直接复用提亮后的缩略图作 `full`，不必再抓原图。
+- **商用授权证据（同日，战略转向「可能商用」）**：用户要求从一开始就按将来出收费 printable 书准备。每张图新增 `image.rights` 对象：`status`（`clear` / `attribution` / `review`）、`basis`（具体依据如 `PD-old-100-expired` / `CC BY-SA 4.0`）、`commercial_ok`、`attribution_required`、`share_alike`、`verified_on`、`note`。核验走 Commons `imageinfo` 的 `extmetadata`（`License`/`LicenseShortName`/`AttributionRequired`/`Copyrighted` + `Categories` 里的 PD 模板），带 2s 间隔 + 429 退避重试。分级结果：21 clear（CC0 / PD-old-100 / PD-self）、7 attribution（CC BY / CC BY-SA，必须署名，SA 还触发相同方式共享）、1 review（齐白石墨虾图：`PD China` + 标注 `Works copyrighted in the U.S.`，付费/跨境前须复核或换图）。`build_data.py` 强制每张图有合法 rights、review 不得标 commercial_ok，并在每次构建时生成 `data/commercial-rights.csv`（当前 28/29 可商用）；署名页对非 clear 条目显示标记。**关键教训**：`license: "Public domain"` 太粗，必须落到具体 PD 模板——PD-old-100（全球）与 PD China（仅中国、美国可能仍有版权）商用结论完全不同。
+- **分类体系依据（同日，两轮）**：用户问章目录按什么分、有什么依据，希望参照统编教材。第一轮查证教育部《中华优秀传统文化进中小学课程教材指南》(2021) 的「三大主题」与「六种载体形式」，曾建议用载体形式做一级分类；用户否决——嫌「其他文化遗产 / 艺术与特色技能」抽象、不接地气，真正想给孩子看的是长江、黄河、珠峰、草原、刺绣、瓷器这类具体事物，并肯定「绘画 / 建筑」这种名字本身就好。第二轮补查官方对具体题材的说法（《神州谣》「黄河奔，长江涌，长城长，珠峰耸」、语文课标 2022、地理课标 2022 主题五「认识中国」、指南的刺绣/剪纸/古建筑等），结论：**借官方的内容落点，不借它的分类名**。最终方案见 `CLASSIFICATION.md`——一级目录用「山河 / 建筑 / 绘画 / 工艺」（孩子能指认的名词，直接对应 `category`），官方六类载体退到二级只作出处标注，三大主题作可选交叉标签。附「候选条目池」：山河补长江三峡/黄河壶口/珠峰/内蒙古草原，工艺补瓷器/刺绣/剪纸/书法，每项给 1–2 件代表；后备池（青铜器/四大发明/服饰等）与暂不列入项（故事文本类）单列。教训：面向孩子的目录用具体名词，课程语言留在幕后当背书。
 
-流程中写的 `_research*.py` / `_meta.py` / `_wiki.py` / `_paintings.py` / `_reprocess*.py` 等为临时脚本，验收后删除，不入库；未来加分类可临时重建同类脚本，但**事实源始终是 `landmarks.json`**。
+流程中写的 `_research*.py` / `_meta.py` / `_wiki.py` / `_paintings.py` / `_reprocess*.py` / `_rights_scan.py` / `_rights_merge.py` 等为临时脚本，验收后删除，不入库；未来加分类可临时重建同类脚本，但**事实源始终是 `landmarks.json`**。
 
 ### 6.6 明确不做的扩展
 
@@ -263,6 +265,8 @@ d = json.load(urllib.request.urlopen(r, timeout=40))
 - [ ] 返回按钮文案为「← 返回 / ← Back」，行为是返回上一级，无具体目的地字样
 - [ ] 资料来源链接正确（尤其 UNESCO 编号；已修兵马俑 334 → 441）
 - [ ] 署名页逐图作者 / 许可 / 许可链接 / 改动声明齐全，许可页可达
+- [ ] 每张图有 `image.rights` 且 `status` ∈ {clear, attribution, review}；`review` 不得 `commercial_ok`；`data/commercial-rights.csv` 随构建刷新且可商用统计正确
+- [ ] 署名页对 `attribution`（商用需署名）/ `review`（商用前须复核）条目显示对应标记
 - [ ] 无来源内容、绝对化表述、比喻、单语多出信息零残留
 - [ ] `node --check app.js && node --check attribution.js` 通过
 - [ ] 只提交本模块文件与必要入口；不碰工作区里其他模块的改动；不改 `BACKLOG.md`

@@ -30,7 +30,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Great_Wall_of_China_July_2006.JPG",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "clear",
+          "basis": "CC0 1.0",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "CC0 公有领域贡献，可商用、无需署名（署名仍建议保留）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+          "commons_license_id": "cc0"
+        }
       },
       "sources": [
         {
@@ -117,7 +128,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "attribution",
+          "basis": "CC BY-SA 3.0",
+          "attribution_required": true,
+          "share_alike": true,
+          "commercial_ok": true,
+          "note": "可商用但须署名，且衍生作品需按 CC BY-SA 相同方式共享；若整书不想被 SA 约束，商用前宜替换为 CC0/公有领域图。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+          "commons_license_id": "cc-by-sa-3.0"
+        }
       },
       "sources": [
         {
@@ -212,7 +234,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Beijing_-_Hall_of_Prayer_for_Good_Harvests_at_the_Temple_of_Heaven.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Beijing_-_Hall_of_Prayer_for_Good_Harvests_at_the_Temple_of_Heaven.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "attribution",
+          "basis": "CC BY-SA 4.0",
+          "attribution_required": true,
+          "share_alike": true,
+          "commercial_ok": true,
+          "note": "可商用但须署名，且衍生作品需按 CC BY-SA 相同方式共享；若整书不想被 SA 约束，商用前宜替换为 CC0/公有领域图。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Beijing_-_Hall_of_Prayer_for_Good_Harvests_at_the_Temple_of_Heaven.jpg",
+          "commons_license_id": "cc-by-sa-4.0"
+        }
       },
       "sources": [
         {
@@ -297,7 +330,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Longevity_Hill_of_the_Summer_Palace.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Longevity_Hill_of_the_Summer_Palace.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "attribution",
+          "basis": "CC BY 2.0",
+          "attribution_required": true,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "可商用，须按署名页保留作者与许可链接。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Longevity_Hill_of_the_Summer_Palace.jpg",
+          "commons_license_id": "cc-by-2.0"
+        }
       },
       "sources": [
         {
@@ -374,7 +418,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:West_Lake.JPG",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/West_Lake.JPG",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "clear",
+          "basis": "PD-self",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "摄影者本人放弃版权（PD-self），可商用、无需署名。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:West_Lake.JPG",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -459,7 +514,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Terracotta_Army_-_Pit_1_20240806_04.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Terracotta_Army_-_Pit_1_20240806_04.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "clear",
+          "basis": "CC0 1.0",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "CC0 公有领域贡献，可商用、无需署名（署名仍建议保留）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Terracotta_Army_-_Pit_1_20240806_04.jpg",
+          "commons_license_id": "cc0"
+        }
       },
       "sources": [
         {
@@ -554,7 +620,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda_20240806_14.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Giant_Wild_Goose_Pagoda_20240806_14.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "clear",
+          "basis": "CC0 1.0",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "CC0 公有领域贡献，可商用、无需署名（署名仍建议保留）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda_20240806_14.jpg",
+          "commons_license_id": "cc0"
+        }
       },
       "sources": [
         {
@@ -639,7 +716,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Leshan_giant_Buddha.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Leshan_giant_Buddha.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "clear",
+          "basis": "CC0 1.0",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "CC0 公有领域贡献，可商用、无需署名（署名仍建议保留）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Leshan_giant_Buddha.jpg",
+          "commons_license_id": "cc0"
+        }
       },
       "sources": [
         {
@@ -724,7 +812,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:The_Humble_Administrator%27s_Garden,_Suzhou,_China_(37825378061).jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Humble_Administrator%27s_Garden%2C_Suzhou%2C_China_%2837825378061%29.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "attribution",
+          "basis": "CC BY 2.0",
+          "attribution_required": true,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "可商用，须按署名页保留作者与许可链接。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:The_Humble_Administrator%27s_Garden,_Suzhou,_China_(37825378061).jpg",
+          "commons_license_id": "cc-by-2.0"
+        }
       },
       "sources": [
         {
@@ -809,7 +908,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Potala.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "attribution",
+          "basis": "CC BY 2.5",
+          "attribution_required": true,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "可商用，须按署名页保留作者与许可链接。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Potala.jpg",
+          "commons_license_id": "cc-by-2.5"
+        }
       },
       "sources": [
         {
@@ -895,7 +1005,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Tulou_from_Fujian_-_Aug_2022.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tulou_from_Fujian_-_Aug_2022.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "attribution",
+          "basis": "CC BY-SA 4.0",
+          "attribution_required": true,
+          "share_alike": true,
+          "commercial_ok": true,
+          "note": "可商用但须署名，且衍生作品需按 CC BY-SA 相同方式共享；若整书不想被 SA 约束，商用前宜替换为 CC0/公有领域图。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Tulou_from_Fujian_-_Aug_2022.jpg",
+          "commons_license_id": "cc-by-sa-4.0"
+        }
       },
       "sources": [
         {
@@ -982,7 +1103,18 @@ window.OUR_CHINA_DATA = {
         "page_url": "https://commons.wikimedia.org/wiki/File:Lijiang_Old_Town.jpg",
         "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Lijiang_Old_Town.jpg",
         "verified_on": "2026-12-17",
-        "modified": "已缩放至 640px 并转为 WebP（q80）"
+        "modified": "已缩放至 640px 并转为 WebP（q80）",
+        "rights": {
+          "status": "attribution",
+          "basis": "CC BY 2.0",
+          "attribution_required": true,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "可商用，须按署名页保留作者与许可链接。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Lijiang_Old_Town.jpg",
+          "commons_license_id": "cc-by-2.0"
+        }
       },
       "sources": [
         {
@@ -1080,7 +1212,18 @@ window.OUR_CHINA_DATA = {
         "modified": "从原图截取中段并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/admonitions-scroll-full.webp",
-        "full_ratio": 13.769
+        "full_ratio": 13.769,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Gu_Kaizhi_001.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1173,7 +1316,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/nymph-luo-river-full.webp",
-        "full_ratio": 1.472
+        "full_ratio": 1.472,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Gu_Kaizhi_river_Lo.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1264,7 +1418,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/bunian-tu-full.webp",
-        "full_ratio": 2.0
+        "full_ratio": 2.0,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Emperor_Taizong_Receiving_the_Tibetan_Envoy(Bunian_Tu).jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1358,7 +1523,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/night-revels-han-xizai-full.webp",
-        "full_ratio": 1.84
+        "full_ratio": 1.84,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Han_Xizai_Night_Party_(part).jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1451,7 +1627,18 @@ window.OUR_CHINA_DATA = {
         "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/court-ladies-flowered-headdresses-full.webp",
-        "full_ratio": 4.684
+        "full_ratio": 4.684,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Zhou_Fang._Court_Ladies_Wearing_Flowered_Headdresses._(46x180)_Liaoning_Provincial_Museum,_Shenyang..jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1543,7 +1730,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/spring-outing-full.webp",
-        "full_ratio": 1.947
+        "full_ratio": 1.947,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Stroll_About_InSpring.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1635,7 +1833,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放至 1200px 高并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
         "orientation": "portrait",
         "full": "images/travelers-mountains-streams-full.webp",
-        "full_ratio": 0.496
+        "full_ratio": 0.496,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Travelers_Among_Mountains_and_Streams.png",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1734,7 +1943,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放至 1200px 高并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
         "orientation": "portrait",
         "full": "images/early-spring-full.webp",
-        "full_ratio": 0.688
+        "full_ratio": 0.688,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Guo_Xi_-_Early_Spring_(large).jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1824,7 +2044,18 @@ window.OUR_CHINA_DATA = {
         "modified": "从原图截取中段并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/thousand-li-rivers-mountains-full.webp",
-        "full_ratio": 25.0
+        "full_ratio": 25.0,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng._A_Thousand_Li_of_Rivers_and_Mountains._(Complete,_51,3x1191,5_cm)._1113._Palace_museum,_Beijing.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -1916,7 +2147,18 @@ window.OUR_CHINA_DATA = {
         "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/fuchun-mountains-full.webp",
-        "full_ratio": 28.986
+        "full_ratio": 28.986,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E6%98%A5%E5%B1%B1%E5%B1%85%E5%9C%96(%E7%84%A1%E7%94%A8%E5%B8%AB%E5%8D%B7).jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -2018,7 +2260,18 @@ window.OUR_CHINA_DATA = {
         "modified": "从原图截取虹桥一段并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/qingming-festival-full.webp",
-        "full_ratio": 21.333
+        "full_ratio": 21.333,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Alongtheriver_QingMing.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -2111,7 +2364,18 @@ window.OUR_CHINA_DATA = {
         "modified": "从原图截取局部并缩放至 800px，转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/five-oxen-full.webp",
-        "full_ratio": 25.078
+        "full_ratio": 25.078,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Five_Oxen.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -2212,7 +2476,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
         "orientation": "portrait",
         "full": "images/golden-pheasant-cotton-rose-full.webp",
-        "full_ratio": 0.672
+        "full_ratio": 0.672,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Songhuizong4.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -2304,7 +2579,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮",
         "orientation": "landscape",
         "full": "images/old-tree-strange-rock-full.webp",
-        "full_ratio": 1.966
+        "full_ratio": 1.966,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Su_Shi-Vieil_arbre_et_rocher_%C3%A9trange.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -2388,7 +2674,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放至 1200px 高并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
         "orientation": "portrait",
         "full": "images/ink-grapes-full.webp",
-        "full_ratio": 0.38
+        "full_ratio": 0.38,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Xu_Wei_Grapes.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -2478,7 +2775,18 @@ window.OUR_CHINA_DATA = {
         "modified": "缩放至 1200px 高并转为 WebP（q80）；整体适度提亮以提升可读性；另存完整画面大图供详情页滚动查看；完整大图长边降至8000px以内并再次适度提亮；缩略图改为4:3中心裁剪以统一卡片比例（完整画面见大图）",
         "orientation": "portrait",
         "full": "images/lotus-and-ducks-full.webp",
-        "full_ratio": 0.546
+        "full_ratio": 0.546,
+        "rights": {
+          "status": "clear",
+          "basis": "PD-old-100-expired",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": true,
+          "note": "作者逝世逾百年，全球通行的公有领域古画；数字扫描件本身不产生新版权（PD-Art）。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Bada_Shanren_-_Lotus_and_Ducks_-_Google_Art_Project.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "sources": [
         {
@@ -2622,7 +2930,18 @@ window.OUR_CHINA_DATA = {
         "modified": "整体适度提亮以提升可读性；缩略图4:3中心裁剪；另存完整画面大图供详情页滚动查看",
         "orientation": "portrait",
         "full": "images/qi-baishi-shrimp-full.webp",
-        "full_ratio": 0.339
+        "full_ratio": 0.339,
+        "rights": {
+          "status": "review",
+          "basis": "PD China + US rights claimed",
+          "attribution_required": false,
+          "share_alike": false,
+          "commercial_ok": false,
+          "note": "中国按作者终生+50年已公版，但 Commons 标注美国仍有版权主张；付费出版/跨境销售前须复核，或改用无争议的等效图像。",
+          "verified_on": "2026-12-17",
+          "source_page": "https://commons.wikimedia.org/wiki/File:%E5%A2%A8%E8%9D%A6%E5%9C%96.jpg",
+          "commons_license_id": "pd"
+        }
       },
       "search": "qi-baishi-shrimp painting 墨虾图 shrimp 藏地不详 collection unknown 约 1947 年 c. 1947 齐白石强调作画「妙在似与不似之间」，晚年仍细心观察虾的姿态。这幅《墨虾图》以水墨画虾，正体现了他对形似的把握与取舍。 qi baishi held that painting should sit 'between likeness and unlikeness', and continued observing shrimp closely late in life. this ink painting of shrimp reflects that balance between faithful form and artistic restraint. qi baishi (齐白石) public domain"
     }

@@ -5,12 +5,14 @@ landmarks.json is the single source of truth. The generated inline JS keeps
 the page usable from file:// without fetch(), and adds a lowercase search blob.
 Do not edit the generated file by hand.
 """
+import csv
 import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE / "data" / "landmarks.json"
 OUTPUT = HERE / "data" / "landmarks-inline.js"
+RIGHTS_CSV = HERE / "data" / "commercial-rights.csv"
 
 REQUIRED = (
     "id", "order", "category", "name_zh", "name_en",
@@ -46,6 +48,23 @@ def main():
         missing_image = [key for key in IMAGE_REQUIRED if key not in item["image"]]
         if missing_image:
             raise RuntimeError(f"{item['id']}: image missing {missing_image}")
+        # Commercial-readiness evidence. Every image must carry a rights
+        # record with a valid status, so adding an item without checking its
+        # licence is impossible to do silently.
+        rights = item["image"].get("rights")
+        if not isinstance(rights, dict):
+            raise RuntimeError(f"{item['id']}: image.rights missing")
+        rights_required = (
+            "status", "basis", "attribution_required", "share_alike",
+            "commercial_ok", "verified_on", "note",
+        )
+        missing_rights = [key for key in rights_required if key not in rights]
+        if missing_rights:
+            raise RuntimeError(f"{item['id']}: rights missing {missing_rights}")
+        if rights["status"] not in ("clear", "attribution", "review"):
+            raise RuntimeError(f"{item['id']}: bad rights.status {rights['status']}")
+        if rights["status"] == "review" and rights["commercial_ok"]:
+            raise RuntimeError(f"{item['id']}: review item must not be commercial_ok")
         if not (HERE / item["image"]["thumb"]).is_file():
             raise RuntimeError(f"{item['id']}: missing thumbnail {item['image']['thumb']}")
         # Optional full-view image (used by the scrollable detail view for
@@ -105,7 +124,29 @@ def main():
         + ";\n",
         encoding="utf-8",
     )
+    # Commercial-readiness ledger, regenerated on every build so a future
+    # printable edition can filter to cleared items in one place.
+    with RIGHTS_CSV.open("w", newline="", encoding="utf-8-sig") as handle:
+        writer = csv.writer(handle)
+        writer.writerow([
+            "id", "name_zh", "name_en", "category", "status", "basis",
+            "commercial_ok", "attribution_required", "share_alike",
+            "licence_url", "page_url", "verified_on", "note",
+        ])
+        for item in out:
+            image, rights = item["image"], item["image"]["rights"]
+            writer.writerow([
+                item["id"], item["name_zh"], item["name_en"], item["category"],
+                rights["status"], rights["basis"],
+                "yes" if rights["commercial_ok"] else "no",
+                "yes" if rights["attribution_required"] else "no",
+                "yes" if rights["share_alike"] else "no",
+                image.get("license_url", ""), image.get("page_url", ""),
+                rights["verified_on"], rights["note"],
+            ])
+    usable = sum(1 for item in out if item["image"]["rights"]["commercial_ok"])
     print(f"wrote {OUTPUT} ({len(out)} items, categories: {', '.join(categories)})")
+    print(f"wrote {RIGHTS_CSV} ({usable}/{len(out)} commercially usable)")
 
 
 if __name__ == "__main__":
