@@ -81,7 +81,9 @@ a { color: inherit; }
   gap: 16px;
 }
 .card {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
   width: 100%;
   padding: 0;
   border: 1px solid var(--line);
@@ -103,12 +105,17 @@ a { color: inherit; }
   object-position: center;
   background: #eee8e0;
 }
-.card-body { padding: 6px 8px 0; text-align: center; }
+/* block：span 内嵌块级子元素会产生匿名行盒、把文字区撑高约 36px */
+.card-body { display: block; padding: 6px 8px 0; text-align: center; }
 .card-title {
   display: block;
   font-size: 17px;
   font-weight: 700;
   line-height: 1.25;
+  /* 统一单行：放不下末尾截断加省略号，避免长标题折行导致卡片文字区高度不一 */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .card-meta {
   display: block;
@@ -132,14 +139,54 @@ a { color: inherit; }
   overflow: hidden;
   background: #1c1a18;
 }
-/* cover：让圆角框裁掉 718×960 源片在 3:4 容器里 contain 时露出的 1px 黑边 */
+/* 源片均已裁到严格 3:4（720x960），contain 即可铺满且内容完整不裁切 */
 .video-wrap video {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   background: #000;
 }
+
+/* 播放页底部：诗词原文与解说（默认收起，非页面重点，字号偏小） */
+.text-panel {
+  max-width: 780px;
+  margin: 22px 0 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.text-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: pointer;
+  text-align: left;
+}
+.text-toggle:hover { background: var(--accent-soft); }
+.text-arrow { display: inline-block; font-size: 12px; transition: transform .15s; }
+.text-panel.open .text-arrow { transform: rotate(90deg); }
+.text-body {
+  display: none;
+  padding: 2px 14px 10px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.text-panel.open .text-body { display: block; }
+.text-section { margin-top: 9px; }
+.text-heading { font-size: 13px; font-weight: 600; color: var(--accent); margin-bottom: 2px; }
+.text-lines div { margin-bottom: 2px; }
+.text-vern { color: var(--text); }
 
 /* 字幕：白底 50%，单行高度，常驻底部，当前句黑字 */
 .poem-overlay {

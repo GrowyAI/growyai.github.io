@@ -15,6 +15,11 @@
   var modeBBtn = document.getElementById('modeB');
   var prevBtn = document.getElementById('prevBtn');
   var nextBtn = document.getElementById('nextBtn');
+  var textPanel = document.getElementById('textPanel');
+  var textToggle = document.getElementById('textToggle');
+  var textLines = document.getElementById('textLines');
+  var textVern = document.getElementById('textVern');
+  var texts = window.POEM_TEXTS || {};
   var vernAudio = new Audio();
   vernAudio.preload = 'auto';
 
@@ -55,7 +60,8 @@
       t.textContent = p.title;
       var m = document.createElement('span');
       m.className = 'card-meta';
-      m.textContent = [p.dynasty, p.author].filter(Boolean).join(' · ');
+      // 作者/朝代为空时用不换行空格占位，保持所有卡片标题与文字区等高、图片贴顶
+      m.textContent = [p.dynasty, p.author].filter(Boolean).join(' · ') || '\u00a0';
       body.appendChild(t);
       body.appendChild(m);
       card.appendChild(img);
@@ -122,6 +128,21 @@
       span.dataset.end = line.end;
       overlay.appendChild(span);
     });
+    renderTexts(p);
+  }
+
+  function renderTexts(p) {
+    // 切篇默认收起，避免展开态带着上一篇内容
+    textPanel.classList.remove('open');
+    textToggle.setAttribute('aria-expanded', 'false');
+    var t = texts[p.id] || {};
+    textLines.innerHTML = '';
+    (t.lines || []).forEach(function (line) {
+      var div = document.createElement('div');
+      div.textContent = line;
+      textLines.appendChild(div);
+    });
+    textVern.textContent = t.vernacular || '暂无';
   }
 
   function updateHighlight(t) {
@@ -217,6 +238,10 @@
   modeBBtn.addEventListener('click', startModeB);
   prevBtn.addEventListener('click', function () { step(-1); });
   nextBtn.addEventListener('click', function () { step(1); });
+  textToggle.addEventListener('click', function () {
+    var open = textPanel.classList.toggle('open');
+    textToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
   video.addEventListener('click', function () {
     if (mode === 'A') {
       if (video.paused) {
