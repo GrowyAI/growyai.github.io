@@ -227,20 +227,39 @@ a { color: inherit; }
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   padding: 22px 22px 26px;
+  overflow: hidden;
 }
 .detail-title { margin: 0 0 4px; font-size: clamp(22px, 4vw, 30px); line-height: 1.25; }
 .detail-meta { margin: 0 0 16px; color: var(--muted); font-size: 13px; }
+.detail-meta .meta-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1.5;
+}
+.detail-meta .meta-line + .meta-line { margin-top: 2px; }
+.detail-meta .speak-btn {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 26px;
+  font-size: 13px;
+}
 
-.detail-figure { margin: 0 0 18px; }
+/* Pull the image out to the card edges; the card/screen margin stays.
+   The credit line is pushed back inside with its own padding. */
+.detail-figure { margin: 0 -22px 18px; }
 .detail-image-scroll { width: 100%; }
 .detail-figure img {
   display: block;
   width: 100%;
   max-height: 460px;
-  border-radius: 12px;
+  border-radius: 0;
   object-fit: cover;
   background: #efeae2;
 }
+.detail-figure .credit-line,
+.detail-figure .scroll-hint { margin-inline: 22px; }
+.detail-figure .scroll-hint { margin-top: 8px; }
 /* Medium-ratio full images: show the whole picture, no crop. */
 .detail-figure.portrait .detail-image-scroll {
   display: flex;
@@ -397,6 +416,9 @@ a { color: inherit; }
   .lang-switch button { padding: 5px 8px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
   .detail-card { padding: 18px 16px 22px; }
+  .detail-figure { margin-inline: -16px; }
+  .detail-figure .credit-line,
+  .detail-figure .scroll-hint { margin-inline: 16px; }
   .detail-figure img { max-height: 340px; }
   .detail-figure.portrait img { max-height: 400px; }
   .detail-figure.pan-x img { height: 240px; }

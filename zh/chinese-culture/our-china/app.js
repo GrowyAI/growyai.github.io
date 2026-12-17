@@ -356,12 +356,27 @@
     var card = el('article', 'detail-card');
     card.appendChild(el('h2', 'detail-title', detailName(item)));
 
-    var meta = el('p', 'detail-meta');
+    var meta = el('div', 'detail-meta');
     var metaZh = item.location_zh + ' · ' + item.era_zh;
     var metaEn = item.location_en + ' · ' + item.era_en;
-    meta.textContent = state.lang === 'both'
-      ? metaZh + ' / ' + metaEn
-      : (state.lang === 'en' ? metaEn : metaZh);
+    ['zh', 'en'].forEach(function (lang) {
+      if (state.lang !== 'both' && state.lang !== lang) return;
+      var line = el('div', 'meta-line ' + lang);
+      line.appendChild(el('span', 'meta-text', lang === 'zh' ? metaZh : metaEn));
+      if (speechSupported) {
+        var btn = el('button', 'speak-btn meta-speak', '🔊');
+        btn.type = 'button';
+        btn.title = lang === 'zh' ? t('listenZh') : t('listenEn');
+        btn.setAttribute('aria-label', btn.title);
+        btn.addEventListener('click', function () {
+          var label = lang === 'zh' ? item.name_zh : item.name_en;
+          var metaText = lang === 'zh' ? metaZh : metaEn;
+          speak(label + '。' + metaText, lang, btn);
+        });
+        line.appendChild(btn);
+      }
+      meta.appendChild(line);
+    });
     card.appendChild(meta);
 
     card.appendChild(imageNode(item, true));
