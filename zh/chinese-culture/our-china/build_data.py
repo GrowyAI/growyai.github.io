@@ -29,8 +29,8 @@ IMAGE_REQUIRED = (
 def main():
     items = json.loads(SOURCE.read_text(encoding="utf-8"))
 
-    if len(items) != 12:
-        raise RuntimeError(f"Expected 12 landmarks, got {len(items)}")
+    if len(items) < 1:
+        raise RuntimeError("No items in dataset")
     ids = [item["id"] for item in items]
     orders = [item["order"] for item in items]
     if len(set(ids)) != len(ids):
@@ -63,22 +63,34 @@ def main():
             if not fact["source_ids"] or not set(fact["source_ids"]) <= source_ids:
                 raise RuntimeError(f"{item['id']}: fact has invalid source_ids")
 
-        search_blob = " ".join(
-            str(value)
-            for value in (
-                item["id"], item["name_zh"], item["name_en"],
-                item["location_zh"], item["location_en"],
-                item["era_zh"], item["era_en"],
-                item["intro_zh"], item["intro_en"],
-                item["image"]["author"], item["image"]["license"],
-            )
-        ).lower()
+        # Optional per-category fields are included in search when present.
+        optional_fields = (
+            "dynasty_zh", "dynasty_en", "artist_zh", "artist_en",
+            "medium_zh", "medium_en", "collection_zh", "collection_en",
+        )
+        values = [
+            item["id"], item["category"], item["name_zh"], item["name_en"],
+            item["location_zh"], item["location_en"],
+            item["era_zh"], item["era_en"],
+            item["intro_zh"], item["intro_en"],
+            item["image"]["author"], item["image"]["license"],
+        ]
+        values.extend(str(item[field]) for field in optional_fields if field in item)
+        search_blob = " ".join(str(value) for value in values).lower()
 
         out.append({**item, "search": search_blob})
+
+    # Categories are derived from data, in first-appearance order, so the UI
+    # can render tabs without hard-coding them.
+    categories = []
+    for item in out:
+        if item["category"] not in categories:
+            categories.append(item["category"])
 
     payload = {
         "generatedFrom": "data/landmarks.json",
         "itemCount": len(out),
+        "categories": categories,
         "items": out,
     }
     OUTPUT.write_text(
@@ -88,7 +100,7 @@ def main():
         + ";\n",
         encoding="utf-8",
     )
-    print(f"wrote {OUTPUT} ({len(out)} landmarks)")
+    print(f"wrote {OUTPUT} ({len(out)} items, categories: {', '.join(categories)})")
 
 
 if __name__ == "__main__":

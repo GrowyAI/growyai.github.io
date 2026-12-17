@@ -12,10 +12,17 @@
   var byId = {};
   items.forEach(function (item) { byId[item.id] = item; });
 
+  // Human-readable names for category identifiers. Add here when a new
+  // category is introduced; unknown ids fall back to the raw value.
+  var CATEGORY_LABELS = {
+    zh: { architecture: '建筑', painting: '绘画' },
+    en: { architecture: 'Architecture', painting: 'Painting' }
+  };
+
   var I18N = {
     zh: {
       back: '← 返回',
-      title: '我们的中国 · 建筑',
+      title: '我们的中国',
       attribution: '图片来源与授权 →',
       searchPlaceholder: '搜索…',
       sources: '资料来源',
@@ -31,7 +38,7 @@
     },
     en: {
       back: '← Back',
-      title: 'Our China · Architecture',
+      title: 'Our China',
       attribution: 'Image credits →',
       searchPlaceholder: 'Search…',
       sources: 'Sources',
@@ -65,11 +72,18 @@
   }
   if (['zh', 'en', 'both'].indexOf(initialLang) < 0) initialLang = 'both';
 
-  var state = { lang: initialLang, query: '' };
+  var categories = (DATA.categories && DATA.categories.length)
+    ? DATA.categories.slice()
+    : ['architecture'];
+  var state = { lang: initialLang, query: '', category: categories[0] };
 
   function uiLang() { return state.lang === 'en' ? 'en' : 'zh'; }
   function t(key) {
     return (I18N[uiLang()] || I18N.zh)[key] || key;
+  }
+  function categoryLabel(id) {
+    var labels = CATEGORY_LABELS[uiLang()] || CATEGORY_LABELS.zh;
+    return labels[id] || id;
   }
 
   function el(tag, className, text) {
@@ -142,6 +156,7 @@
   var resultLine = document.getElementById('resultLine');
   var backTop = document.getElementById('backTop');
   var backBtn = document.getElementById('backBtn');
+  var categoryTabs = document.getElementById('categoryTabs');
 
   function goBack() {
     stopSpeaking();
@@ -168,6 +183,31 @@
     document.querySelectorAll('[data-lang]').forEach(function (node) {
       node.classList.toggle('active', node.getAttribute('data-lang') === state.lang);
     });
+    renderCategoryTabs();
+  }
+
+  function renderCategoryTabs() {
+    if (!categoryTabs) return;
+    categoryTabs.innerHTML = '';
+    if (categories.length < 2) return;
+    categories.forEach(function (id) {
+      var btn = el('button', 'category-tab', categoryLabel(id));
+      btn.type = 'button';
+      btn.setAttribute('role', 'tab');
+      btn.setAttribute('data-category', id);
+      if (id === state.category) btn.classList.add('active');
+      btn.addEventListener('click', function () {
+        if (state.category === id) return;
+        stopSpeaking();
+        state.category = id;
+        if ((window.location.hash || '').indexOf('#/landmark/') === 0) {
+          window.location.hash = '';
+        }
+        applyI18n();
+        renderGrid();
+      });
+      categoryTabs.appendChild(btn);
+    });
   }
 
   // Cards always show both names so the grid stays comparable across modes.
@@ -187,11 +227,15 @@
 
     if (!large) {
       var box = el('div', 'card-img');
+      // Portrait works (scrolls, hanging scrolls) use a taller frame so the
+      // whole subject stays visible; landscapes keep the wide 4:3 frame.
+      if (item.image.orientation === 'portrait') box.classList.add('portrait');
       box.appendChild(img);
       return box;
     }
 
     var figure = el('figure', 'detail-figure');
+    if (item.image.orientation === 'portrait') figure.classList.add('portrait');
     figure.appendChild(img);
     var caption = el('figcaption', 'credit-line');
     caption.appendChild(el('span', '', item.image.author + ' · ' + item.image.license));
@@ -229,6 +273,7 @@
     detailView.hidden = true;
     var query = state.query.trim().toLowerCase();
     var list = items.filter(function (item) {
+      if (item.category !== state.category) return false;
       return !query || item.search.indexOf(query) >= 0;
     });
     resultLine.textContent = t('resultCount').replace('{n}', list.length);

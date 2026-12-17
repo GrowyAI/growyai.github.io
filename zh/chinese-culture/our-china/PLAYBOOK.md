@@ -2,6 +2,8 @@
 
 状态：2026-12-17。本文复盘最终版本每个细节「是按什么要求、经什么流程达成的」，并给出两条未来扩展路径的标准操作：**给现有分类增加条目**、**新增一个分类**。
 
+> 2026-12-17 更新：`painting` 分类已按本文 §6 落地——16 件中国绘画名作，共用同一份 `landmarks.json`（建筑 1–12、绘画 13–28），搜索框上方加分类 tab，标题泛化为「我们的中国」/ `Our China`。§6.6 记录了这次新增分类的实际处理与两处诚实修正，可作为下一次加分类的范例。
+
 ---
 
 ## 0. 四份文档的分工
@@ -97,7 +99,7 @@
 |---|---|
 | `id` | 唯一英文短名，同时是 hash 路由与图片文件名，如 `great-wall` |
 | `order` | 正整数，**必须连续覆盖 1..N** |
-| `category` | 分类标识，当前全为 `architecture`；新增分类用新值 |
+| `category` | 分类标识：现用 `architecture`（1–12）与 `painting`（13–28）；新增分类用新值 |
 | `name_zh` / `name_en` | 中英名称 |
 | `location_zh` / `location_en` | 所在地（顶部 meta 用） |
 | `era_zh` / `era_en` | 年代（顶部 meta 用）；与简介不重复 |
@@ -117,10 +119,14 @@
 | `form` | 形制 / 规模 | 方形砖塔七层 | 立轴 / 通高 |
 | `feature` | 看点 | 回音壁 | 皴法 |
 | `status` | 地位 | 世界遗产 | 馆藏 / 一级文物 |
-| `discovery` | 发现 / 沿革 | 1974 年发现 | 出土 / 著录 |
+| `discovery` | 发现 / 沿革 | 1974 年发现 | 1650 年火焚为两段 |
 | `location` | 位置 | 杭州城西 | 出土地 |
+| `collection` | 收藏机构 | — | 北京故宫博物院 / 大英博物馆 |
+| `medium` | 材料 / 技法 | — | 绢本设色 / 纸本水墨 / 青绿设色 |
 
-`note` 记录来源分歧与取舍理由，**只在 JSON 里，不进页面**。
+`note` 记录来源分歧与取舍理由，**只在 JSON 里，不进页面**。`dynasty_zh/en`、`artist_zh/en`、`medium_zh/en`、`collection_zh/en` 是可选的身份层字段，出现时会被加进搜索索引。
+
+绘画分类的惯例：作者有争议时（如《女史箴图》《芙蓉锦鸡图》）写「传 / 旧传」并在 `note` 记分歧；图片主体与通行作品名不符时，**以图片实际内容命名**（见 §6.6），不硬套名作。
 
 ### 3.3 来源层 `sources[]`
 
@@ -132,7 +138,7 @@
 
 ### 3.5 构建脚本会校验什么
 
-`python build_data.py` 会检查：**条目数恰好 12 条**（见 §6 的扩展坑）、`id` 唯一、`order` 连续、所有必填字段齐全、缩略图文件真实存在、`facts` 非空、`source_ids` 无悬空引用；通过后生成带小写 `search` 字段的 inline JS。任何校验失败都会抛错，不要绕过。
+`python build_data.py` 会检查：条目数 ≥ 1、`id` 唯一、`order` 连续覆盖 1..N、所有必填字段齐全、缩略图文件真实存在、`facts` 非空、`source_ids` 无悬空引用；通过后生成带小写 `search` 字段与 `categories` 列表的 inline JS。任何校验失败都会抛错，不要绕过。
 
 ---
 
@@ -187,24 +193,24 @@ d = json.load(urllib.request.urlopen(r, timeout=40))
 
 | 位置 | 现状 | 扩展时要做什么 |
 |---|---|---|
-| `build_data.py` | `if len(items) != 12` | 改成新总数，或改为 `len(items) < 1` 这类通用约束 |
-| `build_data.py` `search_blob` | 字段列表写死（id/name/location/era/intro/author/license） | 若新分类加了新字段（如 `artist`、`dynasty`），要同步加进搜索字段，否则搜不到 |
-| `app.js` `I18N` | `title: '我们的中国 · 建筑'` / `Our China · Architecture` | 改为「我们的中国」/ `Our China`，或按当前 tab 动态显示 |
-| `index.html` `controls` | 只有搜索框 | 在搜索框下方插入 tab 容器；tab 的激活态与筛选逻辑写进 `app.js` |
+| `build_data.py` | `if len(items) != 12` | ✅ 已改为 `len(items) < 1` 通用约束 |
+| `build_data.py` `search_blob` | 字段列表写死（id/name/location/era/intro/author/license） | ✅ 已加入可选身份字段（dynasty/artist/medium/collection），并把 `category` 纳入索引 |
+| `app.js` `I18N` | `title: '我们的中国 · 建筑'` / `Our China · Architecture` | ✅ 已改为「我们的中国」/ `Our China` |
+| `index.html` `controls` | 只有搜索框 | ✅ 已加 `#categoryTabs`；tab 激活态与筛选写进 `app.js`，分类由数据 `DATA.categories` 派生 |
 
 ### 6.2 数据层
 
 - 方案 A（推荐起步）：**共用一个 JSON**，用 `category` 区分，列表按 `category` 过滤渲染。改动最小，署名页 `attribution.js` 遍历 `DATA.items` 会自动包含新分类，无需改。
 - 方案 B：按分类拆多个 JSON + 多次构建。只在条目量大、需要独立发布时再考虑。
 - 新分类的 `facts[].key` 优先复用 §3.2 词表；确实需要新 key（如 `medium`、`collection`）时先补进词表再使用。
-- 图片来源路线随分类变：艺术类优先走 **The Met Open Access（CC0）**，不走非开放馆藏图（见 `MVP.md` §12）。
+- 图片来源路线随分类变：艺术类优先走开放许可馆藏图。本次 16 件绘画全部取自 **Wikimedia Commons 的 Public domain 扫描件**（逐张用 API 核对作者 / 许可 / URL），未用非开放馆藏图。
 
 ### 6.3 UI 层
 
 1. `index.html`：搜索框下方加 tab；每个 tab 一个稳定标识（对应 `category` 值）。
 2. `app.js`：新增状态 `state.category`（默认第一个分类）；`renderGrid()` 先按 `category` 再按 `query` 过滤；给 tab 绑点击，更新状态并重渲染；切换 tab 时 `stopSpeaking()`。
-3. 标题 / 副标题按 §6.1 处理；检查所有 `I18N` 文案是否还有「建筑」字样。
-4. 卡片比例：绘画 / 书法多为竖向，若统一横向会裁掉主体，**需要先定分类级比例策略**（沿用 4:3 还是允许 `portrait` 类用 3:4），不要直接套用。
+3. 标题 / 副标题按 §6.1 处理；检查所有 `I18N` 文案是否还有「建筑」字样（分类 tab 里的「建筑」是合法的 tab 名，保留）。
+4. 卡片比例：✅ 已落地分类级策略——在 `image` 上加 `orientation: portrait | landscape`：横幅用 4:3（cover 中心裁剪），立轴用 3:4（contain 完整显示）。见 §6.6。
 
 ### 6.4 验收增量
 
@@ -213,7 +219,20 @@ d = json.load(urllib.request.urlopen(r, timeout=40))
 - 署名页自动包含新分类条目且许可链接正确。
 - 分类级图片比例策略生效，同类卡片高度一致。
 
-### 6.5 明确不做的扩展
+### 6.5 实施记录：2026-12-17 新增「绘画」分类
+
+按本文流程完整落地了 16 件绘画，全程产物可复用到下一次加分类：
+
+- **选目**：按「最有名、影响力最大」挑 16 件，不限朝代体裁；人物 / 山水 / 风俗 / 花鸟 / 文人画兼顾。每条先在 Commons 搜到明确 Public domain 的图才入选，凑不出合规图的宁可换作品。
+- **核查**：16 件图片元数据用 Commons API（带 User-Agent）逐张核对标题 / 作者 / 许可 / URL；事实用中英维基双源交叉。几个易错点：Landscape 类英文搜索常命中画家或同名影视剧，需按中文条目回查；`Songhuizong4.jpg` 描述为 "Golden pheasant and cotton rose"，即《芙蓉锦鸡图》。
+- **两处诚实修正（重要示范）**：① 选作《荷石水禽图》的 Commons 图实际描述为 "Lotus and Ducks"，遂按图片实际内容命名为《荷塘双鸭图》，不硬套名作；② 传苏轼的《枯木怪石图》所配图片是「册页、纸本水墨、藏地不详」（来自学术图录），与 2018 年拍卖的《木石图》手卷不是同一件，故按图录据实写「传苏轼 / 册页 / 藏地不详」，不写拍卖、不写真伪结论。作者字段里有的是上传者或缩写，展示名以权威作者名覆盖（文件页链接仍保留）。
+- **图片**：超长手卷（清明上河图、千里江山图等宽高比 >10:1）从**原图**裁一段 4:3 局部再缩放，否则等比缩成一条细线看不清；立轴完整保留、按 3:4 显示。`image.orientation` 驱动卡片与详情的比例，`modified` 声明改动。16 张 WebP 约 1.3MB。
+- **争议处理**：《女史箴图》《步辇图》《韩熙载夜宴图》写「传」；《芙蓉锦鸡图》据中文维基「御题画……尚无定论」写「旧传」并说明学界分歧——全部进 `note`，页面只保留稳妥表述。
+- **验收**：headless Chrome 逐项确认——建筑 tab 12 条 / 绘画 tab 16 条不串、计数正确、5 张立轴走 3:4、三档语言下 🔊 数量 1/1/2、详情双语 meta、署名页 28 行、搜索仅在当分类内过滤、返回按钮「← 返回」。
+
+流程中写的 `_research*.py` / `_meta.py` / `_wiki.py` / `_paintings.py` 等为临时脚本，验收后删除，不入库；未来加分类可临时重建同类脚本，但**事实源始终是 `landmarks.json`**。
+
+### 6.6 明确不做的扩展
 
 - **交互地图 / 自绘国界省界**：用户已定调——只用经纬度决定卡片相对位置的**排版**才是本模块要做的事；那不是地图，不纳入地图合规讨论。若未来真的要做带边界的地图，必须另行评估合规（详见 `MVP.md` §11），本手册不授权此类改动。
 - 英文站入口、Etsy 素材包、小挑战 / 测验、拼音、逐字点读、语速控件、MP3。
