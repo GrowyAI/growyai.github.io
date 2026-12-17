@@ -10,12 +10,30 @@
       "n": 5,
       "domain": "语言",
       "en": "Is your child interested in learning the names of letters? Do they look through books and magazines on their own? Do they like to \"write\" with a pencil or pen? Do they listen attentively during story time? If the answer is yes, they may be ready to learn some of the basics of reading. If not, they are like most preschoolers. They'll will likely take another year or two to develop the language skills, visual perception and memory needed to begin formal reading",
-      "zh": "孩子有兴趣学字母名称吗？会自己翻看图书和杂志吗？喜欢用铅笔或钢笔「写字」吗？听故事时专心吗？如果都符合，他也许已准备好学点阅读基础。如果不符合，那他和大多数学龄前孩子一样——多半还要一两年，才能发展出正式阅读所需的语言技能、视觉感知和记忆力。",
+      "zh": "孩子有兴趣学字母名称吗？会自己翻看图书和杂志吗？喜欢用铅笔或钢笔「写字」吗？听故事时专心吗？如果都符合，他也许已准备好学点阅读基础。如果不符合，那他和大多数学龄前孩子一样——多半还要一两年，才能发展出正式阅读所需的语言技能、视觉感知和记忆力。\n\n少数四岁孩子确实很想学认字，也开始认出一些熟悉的词，但不必逼孩子。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "你的孩子有兴趣学习字母的名称吗？他们会自己翻看书籍和杂志吗？喜欢用铅笔或钢笔「写字」吗？听故事时专心吗？如果答案是肯定的，他们可能已经准备好学习一些阅读基础。如果不是，他们和大多数学龄前孩子一样，很可能还需要一两年，才能发展出开始正式阅读所需的语言技能、视觉感知和记忆力。"
+      "zh_round1": "你的孩子有兴趣学习字母的名称吗？他们会自己翻看书籍和杂志吗？喜欢用铅笔或钢笔「写字」吗？听故事时专心吗？如果答案是肯定的，他们可能已经准备好学习一些阅读基础。如果不是，他们和大多数学龄前孩子一样，很可能还需要一两年，才能发展出开始正式阅读所需的语言技能、视觉感知和记忆力。",
+      "en_parts": [
+        "Is your child interested in learning the names of letters? Do they look through books and magazines on their own? Do they like to \"write\" with a pencil or pen? Do they listen attentively during story time? If the answer is yes, they may be ready to learn some of the basics of reading. If not, they are like most preschoolers. They'll will likely take another year or two to develop the language skills, visual perception and memory needed to begin formal reading",
+        "Although a few 4-year-olds really want to learn to read and will begin to recognize certain familiar words, there's no need to push your child"
+      ],
+      "zh_parts": [
+        "孩子有兴趣学字母名称吗？会自己翻看图书和杂志吗？喜欢用铅笔或钢笔「写字」吗？听故事时专心吗？如果都符合，他也许已准备好学点阅读基础。如果不符合，那他和大多数学龄前孩子一样——多半还要一两年，才能发展出正式阅读所需的语言技能、视觉感知和记忆力。",
+        "少数四岁孩子确实很想学认字，也开始认出一些熟悉的词，但不必逼孩子。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子有兴趣学字母名称吗？会自己翻看图书和杂志吗？喜欢用铅笔或钢笔「写字」吗？听故事时专心吗？如果都符合，他也许已准备好学点阅读基础。如果不符合，那他和大多数学龄前孩子一样——多半还要一两年，才能发展出正式阅读所需的语言技能、视觉感知和记忆力。\n\n少数四岁孩子确实很想学认字，也开始认出一些熟悉的词，但不必逼孩子。",
+        "少数四岁孩子确实很想学认字，也开始认出一些熟悉的词，但不必逼孩子。"
+      ],
+      "topic_from": [
+        "is-your-child-ready-to-read/5",
+        "is-your-child-ready-to-read/9"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 9,
@@ -29,18 +47,37 @@
         4,
         4
       ],
-      "zh_round1": "虽然有少数四岁孩子真的很想学读书，并开始认出某些熟悉的词，但没必要逼孩子。"
+      "zh_round1": "虽然有少数四岁孩子真的很想学读书，并开始认出某些熟悉的词，但没必要逼孩子。",
+      "topic_merged_into": "is-your-child-ready-to-read/5"
     },
     {
       "n": 10,
       "domain": "语言",
       "en": "Even if you succeed in giving them a head start, it may or may not help them much once school begins",
-      "zh": "就算你让他领先了一步，上学后这点优势也未必帮得上多少。",
+      "zh": "就算你让他领先了一步，上学后这点优势也未必帮得上多少。\n\n有些早学会认字的孩子，到二三年级、其他同学也掌握同样的基础技能时，优势就没了。",
       "kind": "事实澄清",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "即使你成功让他们领先一步，等上学后这也未必对他们帮助多大。"
+      "zh_round1": "即使你成功让他们领先一步，等上学后这也未必对他们帮助多大。",
+      "en_parts": [
+        "Even if you succeed in giving them a head start, it may or may not help them much once school begins",
+        "Some early readers lose their advantage over other children during the second or third grade, when the other students gain the same basic skills"
+      ],
+      "zh_parts": [
+        "就算你让他领先了一步，上学后这点优势也未必帮得上多少。",
+        "有些早学会认字的孩子，到二三年级、其他同学也掌握同样的基础技能时，优势就没了。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "就算你让他领先了一步，上学后这点优势也未必帮得上多少。\n\n有些早学会认字的孩子，到二三年级、其他同学也掌握同样的基础技能时，优势就没了。",
+        "有些早学会认字的孩子，到二三年级、其他同学也掌握同样的基础技能时，优势就没了。"
+      ],
+      "topic_from": [
+        "is-your-child-ready-to-read/10",
+        "is-your-child-ready-to-read/11"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 11,
@@ -51,7 +88,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "有些早慧的读者，到二三年级、其他学生掌握同样的基础技能时，就失去了相对其他孩子的优势。"
+      "zh_round1": "有些早慧的读者，到二三年级、其他学生掌握同样的基础技能时，就失去了相对其他孩子的优势。",
+      "topic_merged_into": "is-your-child-ready-to-read/10"
     },
     {
       "n": 12,
@@ -70,12 +108,38 @@
       "n": 14,
       "domain": "语言",
       "en": "Encouraging your child's enthusiasm in learning is more important than the age at which a child actually learns to read",
-      "zh": "保护孩子的学习热情，比他几岁学会认字更重要。",
+      "zh": "保护孩子的学习热情，比他几岁学会认字更重要。\n\n让孩子按自己的节奏来，享受这个过程。\n\n别反复训练他字母、数字、颜色、形状或单词。\n\n要鼓励他的好奇心、让他自己去探索。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "鼓励孩子的学习热情，比孩子实际学会阅读的年龄更重要。"
+      "zh_round1": "鼓励孩子的学习热情，比孩子实际学会阅读的年龄更重要。",
+      "en_parts": [
+        "Encouraging your child's enthusiasm in learning is more important than the age at which a child actually learns to read",
+        "Let your child set their own pace and enjoy the journey",
+        "Don't drill them on letters, numbers, colors, shapes or words",
+        "Instead, encourage their curiosity and desire to explore on their own"
+      ],
+      "zh_parts": [
+        "保护孩子的学习热情，比他几岁学会认字更重要。",
+        "让孩子按自己的节奏来，享受这个过程。",
+        "别反复训练他字母、数字、颜色、形状或单词。",
+        "要鼓励他的好奇心、让他自己去探索。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "保护孩子的学习热情，比他几岁学会认字更重要。\n\n让孩子按自己的节奏来，享受这个过程。\n\n别反复训练他字母、数字、颜色、形状或单词。\n\n要鼓励他的好奇心、让他自己去探索。",
+        "让孩子按自己的节奏来，享受这个过程。",
+        "别反复训练他字母、数字、颜色、形状或单词。",
+        "要鼓励他的好奇心、让他自己去探索。"
+      ],
+      "topic_from": [
+        "is-your-child-ready-to-read/14",
+        "is-your-child-ready-to-read/16",
+        "is-your-child-ready-to-read/17",
+        "is-your-child-ready-to-read/18"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 16,
@@ -86,7 +150,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "让孩子按自己的节奏来，享受这个过程。"
+      "zh_round1": "让孩子按自己的节奏来，享受这个过程。",
+      "topic_merged_into": "is-your-child-ready-to-read/14"
     },
     {
       "n": 17,
@@ -97,7 +162,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "不要反复训练他们字母、数字、颜色、形状或单词。"
+      "zh_round1": "不要反复训练他们字母、数字、颜色、形状或单词。",
+      "topic_merged_into": "is-your-child-ready-to-read/14"
     },
     {
       "n": 18,
@@ -108,18 +174,41 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "相反，要鼓励他们的好奇心和自主探索的愿望。"
+      "zh_round1": "相反，要鼓励他们的好奇心和自主探索的愿望。",
+      "topic_merged_into": "is-your-child-ready-to-read/14"
     },
     {
       "n": 19,
       "domain": "语言",
       "en": "Read them books they enjoy, but don't push them to learn the words",
-      "zh": "给他读喜欢的书，但别逼他认字。",
+      "zh": "给他读喜欢的书，但别逼他认字。\n\n给他有教育意义的体验，但也要有趣。\n\n但别指望他独自完成这件事，你自己也要参与进来。比如他在看教育类电视节目时，坐下来和他一起聊聊节目里的概念。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "给他们读喜欢的书，但不要逼他们认字。"
+      "zh_round1": "给他们读喜欢的书，但不要逼他们认字。",
+      "en_parts": [
+        "Read them books they enjoy, but don't push them to learn the words",
+        "Provide them with educational experiences, but make sure they're also entertaining",
+        "But don't expect them to do the job alone. You need to be involved, too. If they're watching an educational TV show, for example, sit with them and talk about the concepts shown"
+      ],
+      "zh_parts": [
+        "给他读喜欢的书，但别逼他认字。",
+        "给他有教育意义的体验，但也要有趣。",
+        "但别指望他独自完成这件事，你自己也要参与进来。比如他在看教育类电视节目时，坐下来和他一起聊聊节目里的概念。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "给他读喜欢的书，但别逼他认字。\n\n给他有教育意义的体验，但也要有趣。\n\n但别指望他独自完成这件事，你自己也要参与进来。比如他在看教育类电视节目时，坐下来和他一起聊聊节目里的概念。",
+        "给他有教育意义的体验，但也要有趣。",
+        "但别指望他独自完成这件事，你自己也要参与进来。比如他在看教育类电视节目时，坐下来和他一起聊聊节目里的概念。"
+      ],
+      "topic_from": [
+        "is-your-child-ready-to-read/19",
+        "is-your-child-ready-to-read/20",
+        "is-your-child-ready-to-read/22"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 20,
@@ -130,7 +219,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "提供有教育意义的体验，但也要确保它们有趣。"
+      "zh_round1": "提供有教育意义的体验，但也要确保它们有趣。",
+      "topic_merged_into": "is-your-child-ready-to-read/19"
     },
     {
       "n": 22,
@@ -150,7 +240,8 @@
       ],
       "merged_from": [
         "is-your-child-ready-to-read/24"
-      ]
+      ],
+      "topic_merged_into": "is-your-child-ready-to-read/19"
     },
     {
       "n": 24,

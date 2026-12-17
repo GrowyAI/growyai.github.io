@@ -10,12 +10,34 @@
       "n": 1,
       "domain": "健康",
       "en": "Your child’s body should continue to lose baby fat and gain muscle during this time, giving her a stronger and more mature appearance",
-      "zh": "这段时间，孩子的身体应继续褪去婴儿肥、长出肌肉，看起来更强壮、更成熟。",
+      "zh": "这段时间，孩子的身体应继续褪去婴儿肥、长出肌肉，看起来更强壮、更成熟。\n\n有些孩子身高长得比体重、肌肉快得多，可能显得又瘦又单薄。但这不代表他不健康或有问题；随着肌肉发育，这类孩子会慢慢长结实。\n\n一般来说，学龄前孩子的生长速度从今年起会逐渐放缓：第三年约长 5 磅（2.3 公斤）、身高增约 3.5 英寸（8.9 厘米），到第五年降到约 4.5 磅（2 公斤）、2.5 英寸（6.4 厘米）。",
       "kind": "发展描述",
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "这段时间，孩子的身体应该继续褪去婴儿肥、长出肌肉，看起来更强壮、更成熟。"
+      "zh_round1": "这段时间，孩子的身体应该继续褪去婴儿肥、长出肌肉，看起来更强壮、更成熟。",
+      "en_parts": [
+        "Your child’s body should continue to lose baby fat and gain muscle during this time, giving her a stronger and more mature appearance",
+        "In some children, gains in height occur so much more quickly than gains in weight and muscle that they may begin to look quite skinny and fragile. But this doesn’t mean they are unhealthy or that anything is wrong; such children fill out gradually as their muscles develop",
+        "In general, a preschooler’s growth gradually will begin to slow this year and in the subsequent ones—from about a 5-pound (2.3-kg) gain and about a 3 1⁄2 inch (8.9 cm) increase in height during the third year, and then decreasing to about 4 1⁄2 pounds or 2 kg, and 2 1⁄2 inches or 6.4 cm during the fifth"
+      ],
+      "zh_parts": [
+        "这段时间，孩子的身体应继续褪去婴儿肥、长出肌肉，看起来更强壮、更成熟。",
+        "有些孩子身高长得比体重、肌肉快得多，可能显得又瘦又单薄。但这不代表他不健康或有问题；随着肌肉发育，这类孩子会慢慢长结实。",
+        "一般来说，学龄前孩子的生长速度从今年起会逐渐放缓：第三年约长 5 磅（2.3 公斤）、身高增约 3.5 英寸（8.9 厘米），到第五年降到约 4.5 磅（2 公斤）、2.5 英寸（6.4 厘米）。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "这段时间，孩子的身体应继续褪去婴儿肥、长出肌肉，看起来更强壮、更成熟。\n\n有些孩子身高长得比体重、肌肉快得多，可能显得又瘦又单薄。但这不代表他不健康或有问题；随着肌肉发育，这类孩子会慢慢长结实。\n\n一般来说，学龄前孩子的生长速度从今年起会逐渐放缓：第三年约长 5 磅（2.3 公斤）、身高增约 3.5 英寸（8.9 厘米），到第五年降到约 4.5 磅（2 公斤）、2.5 英寸（6.4 厘米）。",
+        "有些孩子身高长得比体重、肌肉快得多，可能显得又瘦又单薄。但这不代表他不健康或有问题；随着肌肉发育，这类孩子会慢慢长结实。",
+        "一般来说，学龄前孩子的生长速度从今年起会逐渐放缓：第三年约长 5 磅（2.3 公斤）、身高增约 3.5 英寸（8.9 厘米），到第五年降到约 4.5 磅（2 公斤）、2.5 英寸（6.4 厘米）。"
+      ],
+      "topic_from": [
+        "your-preschoolers-physical-appearance-and-growth/1",
+        "your-preschoolers-physical-appearance-and-growth/3",
+        "your-preschoolers-physical-appearance-and-growth/5"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 3,
@@ -26,7 +48,8 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "有些孩子身高增长远快于体重和肌肉增长，可能开始显得很瘦、很单薄。但这不代表他们不健康或出了问题；随着肌肉发育，这类孩子会逐渐丰满起来。"
+      "zh_round1": "有些孩子身高增长远快于体重和肌肉增长，可能开始显得很瘦、很单薄。但这不代表他们不健康或出了问题；随着肌肉发育，这类孩子会逐渐丰满起来。",
+      "topic_merged_into": "your-preschoolers-physical-appearance-and-growth/1"
     },
     {
       "n": 5,
@@ -37,18 +60,41 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "一般来说，学龄前孩子的生长速度今年及之后几年会逐渐放缓——第三年大约长 5 磅（2.3 公斤）、身高增加约 3.5 英寸（8.9 厘米），到第五年则降到约 4.5 磅（2 公斤）和 2.5 英寸（6.4 厘米）。"
+      "zh_round1": "一般来说，学龄前孩子的生长速度今年及之后几年会逐渐放缓——第三年大约长 5 磅（2.3 公斤）、身高增加约 3.5 英寸（8.9 厘米），到第五年则降到约 4.5 磅（2 公斤）和 2.5 英寸（6.4 厘米）。",
+      "topic_merged_into": "your-preschoolers-physical-appearance-and-growth/1"
     },
     {
       "n": 6,
       "domain": "健康",
       "en": "However, after age two, children of the same age can vary noticeably in size and weight, so try not to spend too much time comparing your child’s measurements with those of her playmates",
-      "zh": "不过两岁以后，同龄孩子在体型和体重上差别很明显，所以别老拿孩子的身高体重跟小伙伴比。",
+      "zh": "不过两岁以后，同龄孩子在体型和体重上差别很明显，所以别老拿孩子的身高体重跟小伙伴比。\n\n只要他保持自己的生长节奏，就不用过分担心。\n\n每年给孩子量两次身高体重，记在生长曲线图上。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "不过两岁以后，同龄孩子在体型和体重上可能差别明显，所以尽量不要花太多时间把自己孩子的测量数据和小伙伴比较。"
+      "zh_round1": "不过两岁以后，同龄孩子在体型和体重上可能差别明显，所以尽量不要花太多时间把自己孩子的测量数据和小伙伴比较。",
+      "en_parts": [
+        "However, after age two, children of the same age can vary noticeably in size and weight, so try not to spend too much time comparing your child’s measurements with those of her playmates",
+        "As long as she’s maintaining her own individual rate of growth, there’s no reason to worry",
+        "Measure your child twice a year and record her measurements on her growth chart"
+      ],
+      "zh_parts": [
+        "不过两岁以后，同龄孩子在体型和体重上差别很明显，所以别老拿孩子的身高体重跟小伙伴比。",
+        "只要他保持自己的生长节奏，就不用过分担心。",
+        "每年给孩子量两次身高体重，记在生长曲线图上。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "不过两岁以后，同龄孩子在体型和体重上差别很明显，所以别老拿孩子的身高体重跟小伙伴比。\n\n只要他保持自己的生长节奏，就不用过分担心。\n\n每年给孩子量两次身高体重，记在生长曲线图上。",
+        "只要他保持自己的生长节奏，就不用过分担心。",
+        "每年给孩子量两次身高体重，记在生长曲线图上。"
+      ],
+      "topic_from": [
+        "your-preschoolers-physical-appearance-and-growth/6",
+        "your-preschoolers-physical-appearance-and-growth/7",
+        "your-preschoolers-physical-appearance-and-growth/8"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 7,
@@ -59,7 +105,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "只要她保持自己的生长速度，就没有理由担心。"
+      "zh_round1": "只要她保持自己的生长速度，就没有理由担心。",
+      "topic_merged_into": "your-preschoolers-physical-appearance-and-growth/6"
     },
     {
       "n": 8,
@@ -70,7 +117,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "每年给孩子测量两次身高体重，并把数据记录在生长曲线图上。"
+      "zh_round1": "每年给孩子测量两次身高体重，并把数据记录在生长曲线图上。",
+      "topic_merged_into": "your-preschoolers-physical-appearance-and-growth/6"
     },
     {
       "n": 9,

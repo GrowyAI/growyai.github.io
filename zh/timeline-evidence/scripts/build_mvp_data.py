@@ -21,6 +21,7 @@ def main():
     items = []
     dup_count = 0
     merged_count = 0
+    topic_merged_count = 0
     dropped_count = 0
     for p in sorted(SRC.glob("**/*.raw.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
@@ -30,6 +31,9 @@ def main():
                 continue
             if it.get("merged_into"):
                 merged_count += 1
+                continue
+            if it.get("topic_merged_into"):
+                topic_merged_count += 1
                 continue
             if it.get("drop_reason"):
                 dropped_count += 1
@@ -47,11 +51,12 @@ def main():
                 "value": it["value"],
                 "age_label": it.get("age_label", ""),
                 "age_years": it.get("age_years", []),
-                "zh": it["zh"],
+                "zh": it["zh"].replace("\n\n", "\n"),
                 "zh_round1": it.get("zh_round1", it["zh"]),
                 "en": it["en"],
                 "en_source": it.get("en_source", ""),
                 "en_patch": it.get("en_patch", ""),
+                "en_parts": it.get("en_parts", []),
             })
 
     payload = {
@@ -61,6 +66,7 @@ def main():
             "item_count": len(items),
             "dup_count": dup_count,
             "merged_count": merged_count,
+            "topic_merged_count": topic_merged_count,
             "dropped_count": dropped_count,
             "core_count": sum(1 for i in items if i["value"] == "核心"),
             "aux_count": sum(1 for i in items if i["value"] == "辅助"),
@@ -73,7 +79,7 @@ def main():
         "window.MVP_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8",
     )
-    print(f"OK {len(items)} items ({dup_count} dup / {merged_count} merged / {dropped_count} dropped skipped) / {payload['meta']['article_count']} articles -> {OUT.relative_to(ROOT)}")
+    print(f"OK {len(items)} items ({dup_count} dup / {merged_count} merged / {topic_merged_count} topic-merged / {dropped_count} dropped skipped) / {payload['meta']['article_count']} articles -> {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

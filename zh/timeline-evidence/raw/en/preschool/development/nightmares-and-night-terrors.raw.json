@@ -10,12 +10,34 @@
       "n": 4,
       "domain": "睡眠",
       "en": "Nightmares Nightmares are scary dreams that often happen during the second half of the night when dreaming is most intense",
-      "zh": "噩梦：噩梦是可怕的梦，常出现在后半夜做梦最强烈的时候。",
+      "zh": "噩梦：噩梦是可怕的梦，常出现在后半夜做梦最强烈的时候。\n\n孩子可能早在 6 个月大就开始做噩梦，3 到 12 岁之间往往最多。\n\n孩子可能哭着醒来或感到害怕，难以重新入睡。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "噩梦：噩梦是可怕的梦，常发生在后半夜做梦最强烈的时候。"
+      "zh_round1": "噩梦：噩梦是可怕的梦，常发生在后半夜做梦最强烈的时候。",
+      "en_parts": [
+        "Nightmares Nightmares are scary dreams that often happen during the second half of the night when dreaming is most intense",
+        "Children may start having nightmares as young as 6 months of age. They tend to peak between 3 and 12 years old",
+        "Children may wake up crying or feeling afraid and may have trouble falling back to sleep"
+      ],
+      "zh_parts": [
+        "噩梦：噩梦是可怕的梦，常出现在后半夜做梦最强烈的时候。",
+        "孩子可能早在 6 个月大就开始做噩梦，3 到 12 岁之间往往最多。",
+        "孩子可能哭着醒来或感到害怕，难以重新入睡。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "噩梦：噩梦是可怕的梦，常出现在后半夜做梦最强烈的时候。\n\n孩子可能早在 6 个月大就开始做噩梦，3 到 12 岁之间往往最多。\n\n孩子可能哭着醒来或感到害怕，难以重新入睡。",
+        "孩子可能早在 6 个月大就开始做噩梦，3 到 12 岁之间往往最多。",
+        "孩子可能哭着醒来或感到害怕，难以重新入睡。"
+      ],
+      "topic_from": [
+        "nightmares-and-night-terrors/4",
+        "nightmares-and-night-terrors/5",
+        "nightmares-and-night-terrors/7"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 5,
@@ -26,7 +48,8 @@
       "value": "辅助",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "孩子可能早在 6 个月大时就开始做噩梦，在 3 到 12 岁之间往往达到高峰。"
+      "zh_round1": "孩子可能早在 6 个月大时就开始做噩梦，在 3 到 12 岁之间往往达到高峰。",
+      "topic_merged_into": "nightmares-and-night-terrors/4"
     },
     {
       "n": 7,
@@ -37,7 +60,8 @@
       "value": "辅助",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "孩子可能哭着醒来或感到害怕，并且难以重新入睡。"
+      "zh_round1": "孩子可能哭着醒来或感到害怕，并且难以重新入睡。",
+      "topic_merged_into": "nightmares-and-night-terrors/4"
     },
     {
       "n": 8,
@@ -56,12 +80,30 @@
       "n": 9,
       "domain": "睡眠",
       "en": "What you can do Go to your child as quickly as you can. Assure them that you are there and will not let anything harm them. Encourage them to tell you what happened in the dream. Remind them that dreams are not real. Allow them to keep a light on if it makes them feel better. Once your child is ready, encourage them to go back to sleep",
-      "zh": "你可以做的：尽快到孩子身边。让他知道你在、不会让任何东西伤害他。鼓励他说说梦里发生了什么。提醒他梦不是真的。如果开灯让他安心，就开着。等他准备好了，鼓励他重新睡去。",
+      "zh": "你可以做的：尽快到孩子身边。让他知道你在、不会让任何东西伤害他。鼓励他说说梦里发生了什么。提醒他梦不是真的。如果开灯让他安心，就开着。等他准备好了，鼓励他重新睡去。\n\n看看有没有什么东西在吓孩子，比如影子。有就把它去掉。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "你可以做的：尽快赶到孩子身边。向他们保证你在、不会让任何东西伤害他们。鼓励他们告诉你梦里发生了什么。提醒他们梦不是真的。如果开灯能让他们安心，就允许开着灯。等孩子准备好后，鼓励他们重新入睡。"
+      "zh_round1": "你可以做的：尽快赶到孩子身边。向他们保证你在、不会让任何东西伤害他们。鼓励他们告诉你梦里发生了什么。提醒他们梦不是真的。如果开灯能让他们安心，就允许开着灯。等孩子准备好后，鼓励他们重新入睡。",
+      "en_parts": [
+        "What you can do Go to your child as quickly as you can. Assure them that you are there and will not let anything harm them. Encourage them to tell you what happened in the dream. Remind them that dreams are not real. Allow them to keep a light on if it makes them feel better. Once your child is ready, encourage them to go back to sleep",
+        "See if there is something that is scaring your child, like shadows. If so, make sure they are gone"
+      ],
+      "zh_parts": [
+        "你可以做的：尽快到孩子身边。让他知道你在、不会让任何东西伤害他。鼓励他说说梦里发生了什么。提醒他梦不是真的。如果开灯让他安心，就开着。等他准备好了，鼓励他重新睡去。",
+        "看看有没有什么东西在吓孩子，比如影子。有就把它去掉。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你可以做的：尽快到孩子身边。让他知道你在、不会让任何东西伤害他。鼓励他说说梦里发生了什么。提醒他梦不是真的。如果开灯让他安心，就开着。等他准备好了，鼓励他重新睡去。\n\n看看有没有什么东西在吓孩子，比如影子。有就把它去掉。",
+        "看看有没有什么东西在吓孩子，比如影子。有就把它去掉。"
+      ],
+      "topic_from": [
+        "nightmares-and-night-terrors/9",
+        "nightmares-and-night-terrors/15"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 15,
@@ -72,18 +114,45 @@
       "value": "辅助",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "看看有没有什么东西在吓孩子，比如影子。如果有，就把它消除。"
+      "zh_round1": "看看有没有什么东西在吓孩子，比如影子。如果有，就把它消除。",
+      "topic_merged_into": "nightmares-and-night-terrors/9"
     },
     {
       "n": 17,
       "domain": "睡眠",
       "en": "Night terrors Night terrors occur most often in toddlers and preschoolers. They take place during the deepest stages of sleep. Deepest sleep is usually early in the night, often before parents' bedtime",
-      "zh": "夜惊：夜惊最常见于幼儿和学龄前儿童，发生在最深的睡眠阶段。最深的睡眠通常在夜里较早时，往往在父母上床之前。",
+      "zh": "夜惊：夜惊最常见于幼儿和学龄前儿童，发生在最深的睡眠阶段。最深的睡眠通常在夜里较早时，往往在父母上床之前。\n\n夜惊发作时，孩子可能：控制不住地哭；出汗、发抖或呼吸急促；露出惊恐、迷茫或呆滞的眼神；乱扭、尖叫、踢腿或直瞪着；认不出你，或没意识到你在；想把你推开，尤其在你抱他时。夜惊可能长达 45 分钟，但多数短得多。\n\n大多数孩子夜惊后立刻又睡着了，因为他们其实并没有真正醒。\n\n和噩梦不同，孩子不会记得夜惊。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "toddlers and preschoolers",
       "age_years": [],
-      "zh_round1": "夜惊：夜惊最常发生在幼儿和学龄前儿童身上，出现在最深度的睡眠阶段。最深的睡眠通常在夜间较早时，往往在父母上床之前。"
+      "zh_round1": "夜惊：夜惊最常发生在幼儿和学龄前儿童身上，出现在最深度的睡眠阶段。最深的睡眠通常在夜间较早时，往往在父母上床之前。",
+      "en_parts": [
+        "Night terrors Night terrors occur most often in toddlers and preschoolers. They take place during the deepest stages of sleep. Deepest sleep is usually early in the night, often before parents' bedtime",
+        "During a night terror, your child might: Cry uncontrollably Sweat, shake or breathe fast Have a terrified, confused or glassy-eyed look Thrash around, scream, kick or stare Not recognize you or realize you are there Try to push you away, especially if you try to hold them While night terrors can last as long as 45 minutes, most are much shorter",
+        "Most children fall right back to sleep after a night terror because they actually have not been awake",
+        "Unlike a nightmare, a child will not remember a night terror"
+      ],
+      "zh_parts": [
+        "夜惊：夜惊最常见于幼儿和学龄前儿童，发生在最深的睡眠阶段。最深的睡眠通常在夜里较早时，往往在父母上床之前。",
+        "夜惊发作时，孩子可能：控制不住地哭；出汗、发抖或呼吸急促；露出惊恐、迷茫或呆滞的眼神；乱扭、尖叫、踢腿或直瞪着；认不出你，或没意识到你在；想把你推开，尤其在你抱他时。夜惊可能长达 45 分钟，但多数短得多。",
+        "大多数孩子夜惊后立刻又睡着了，因为他们其实并没有真正醒。",
+        "和噩梦不同，孩子不会记得夜惊。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "夜惊：夜惊最常见于幼儿和学龄前儿童，发生在最深的睡眠阶段。最深的睡眠通常在夜里较早时，往往在父母上床之前。\n\n夜惊发作时，孩子可能：控制不住地哭；出汗、发抖或呼吸急促；露出惊恐、迷茫或呆滞的眼神；乱扭、尖叫、踢腿或直瞪着；认不出你，或没意识到你在；想把你推开，尤其在你抱他时。夜惊可能长达 45 分钟，但多数短得多。\n\n大多数孩子夜惊后立刻又睡着了，因为他们其实并没有真正醒。\n\n和噩梦不同，孩子不会记得夜惊。",
+        "夜惊发作时，孩子可能：控制不住地哭；出汗、发抖或呼吸急促；露出惊恐、迷茫或呆滞的眼神；乱扭、尖叫、踢腿或直瞪着；认不出你，或没意识到你在；想把你推开，尤其在你抱他时。夜惊可能长达 45 分钟，但多数短得多。",
+        "大多数孩子夜惊后立刻又睡着了，因为他们其实并没有真正醒。",
+        "和噩梦不同，孩子不会记得夜惊。"
+      ],
+      "topic_from": [
+        "nightmares-and-night-terrors/17",
+        "nightmares-and-night-terrors/20",
+        "nightmares-and-night-terrors/21",
+        "nightmares-and-night-terrors/22"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 20,
@@ -94,7 +163,8 @@
       "value": "辅助",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "夜惊发作时，孩子可能：控制不住地哭；出汗、发抖或呼吸急促；露出惊恐、迷茫或呆滞的眼神；乱扭、尖叫、踢腿或瞪着看；认不出你，或没意识到你在场；试图把你推开，尤其是你想抱住他们时。夜惊虽然可能长达 45 分钟，但大多数要短得多。"
+      "zh_round1": "夜惊发作时，孩子可能：控制不住地哭；出汗、发抖或呼吸急促；露出惊恐、迷茫或呆滞的眼神；乱扭、尖叫、踢腿或瞪着看；认不出你，或没意识到你在场；试图把你推开，尤其是你想抱住他们时。夜惊虽然可能长达 45 分钟，但大多数要短得多。",
+      "topic_merged_into": "nightmares-and-night-terrors/17"
     },
     {
       "n": 21,
@@ -105,7 +175,8 @@
       "value": "核心",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "大多数孩子在夜惊后马上又睡着了，因为他们其实并没有真正醒过来。"
+      "zh_round1": "大多数孩子在夜惊后马上又睡着了，因为他们其实并没有真正醒过来。",
+      "topic_merged_into": "nightmares-and-night-terrors/17"
     },
     {
       "n": 22,
@@ -116,13 +187,14 @@
       "value": "核心",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "和噩梦不同，孩子不会记得夜惊。"
+      "zh_round1": "和噩梦不同，孩子不会记得夜惊。",
+      "topic_merged_into": "nightmares-and-night-terrors/17"
     },
     {
       "n": 25,
       "domain": "安全",
       "en": "Make sure your child cannot hurt themself. If they try to get out of bed, gently restrain them. Remember, after a short time your child will probably relax and sleep quietly again",
-      "zh": "确保孩子不会伤到自己。如果他想下床，轻轻拦住他。记住，过一小会儿，孩子多半就会放松下来，重新安静地睡去。",
+      "zh": "确保孩子不会伤到自己。如果他想下床，轻轻拦住他。记住，过一小会儿，孩子多半就会放松下来，重新安静地睡去。\n\n孩子有夜惊，一定要告诉临时照看的人这是什么、该怎么办。\n\n夜惊反复发生，就和孩子的医生谈谈。",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "children",
@@ -136,7 +208,28 @@
       ],
       "merged_from": [
         "nightmares-and-night-terrors/27"
-      ]
+      ],
+      "en_parts": [
+        "Make sure your child cannot hurt themself. If they try to get out of bed, gently restrain them. Remember, after a short time your child will probably relax and sleep quietly again",
+        "If your child has night terrors, be sure to tell babysitters what they are and what to do",
+        "If night terrors keep happening, talk with your child's doctor"
+      ],
+      "zh_parts": [
+        "确保孩子不会伤到自己。如果他想下床，轻轻拦住他。记住，过一小会儿，孩子多半就会放松下来，重新安静地睡去。",
+        "孩子有夜惊，一定要告诉临时照看的人这是什么、该怎么办。",
+        "夜惊反复发生，就和孩子的医生谈谈。"
+      ],
+      "zh_pre_topic": [
+        "确保孩子不会伤到自己。如果他想下床，轻轻拦住他。记住，过一小会儿，孩子多半就会放松下来，重新安静地睡去。\n\n孩子有夜惊，一定要告诉临时照看的人这是什么、该怎么办。\n\n夜惊反复发生，就和孩子的医生谈谈。",
+        "孩子有夜惊，一定要告诉临时照看的人这是什么、该怎么办。",
+        "夜惊反复发生，就和孩子的医生谈谈。"
+      ],
+      "topic_from": [
+        "nightmares-and-night-terrors/25",
+        "nightmares-and-night-terrors/28",
+        "nightmares-and-night-terrors/29"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 27,
@@ -160,7 +253,8 @@
       "value": "辅助",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "如果孩子有夜惊，一定要告诉临时照看的人这是什么、该怎么处理。"
+      "zh_round1": "如果孩子有夜惊，一定要告诉临时照看的人这是什么、该怎么处理。",
+      "topic_merged_into": "nightmares-and-night-terrors/25"
     },
     {
       "n": 29,
@@ -171,18 +265,37 @@
       "value": "核心",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "如果夜惊反复发生，和孩子的医生谈谈。"
+      "zh_round1": "如果夜惊反复发生，和孩子的医生谈谈。",
+      "topic_merged_into": "nightmares-and-night-terrors/25"
     },
     {
       "n": 30,
       "domain": "睡眠",
       "en": "Sleepwalking & sleep talking Like night terrors, sleepwalking and sleep talking happen when children are in a deep sleep",
-      "zh": "梦游和梦话：和夜惊一样，梦游、梦话也发生在孩子深睡时。",
+      "zh": "梦游和梦话：和夜惊一样，梦游、梦话也发生在孩子深睡时。\n\n大多数梦游的孩子会自己回床上，也不记得自己下过床。",
       "kind": "发展描述",
       "value": "辅助",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "梦游和梦话：和夜惊一样，梦游和梦话发生在孩子处于深度睡眠时。"
+      "zh_round1": "梦游和梦话：和夜惊一样，梦游和梦话发生在孩子处于深度睡眠时。",
+      "en_parts": [
+        "Sleepwalking & sleep talking Like night terrors, sleepwalking and sleep talking happen when children are in a deep sleep",
+        "Most sleepwalkers return to bed on their own and do not remember getting out of bed"
+      ],
+      "zh_parts": [
+        "梦游和梦话：和夜惊一样，梦游、梦话也发生在孩子深睡时。",
+        "大多数梦游的孩子会自己回床上，也不记得自己下过床。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "梦游和梦话：和夜惊一样，梦游、梦话也发生在孩子深睡时。\n\n大多数梦游的孩子会自己回床上，也不记得自己下过床。",
+        "大多数梦游的孩子会自己回床上，也不记得自己下过床。"
+      ],
+      "topic_from": [
+        "nightmares-and-night-terrors/30",
+        "nightmares-and-night-terrors/33"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 33,
@@ -193,7 +306,8 @@
       "value": "辅助",
       "age_label": "children",
       "age_years": [],
-      "zh_round1": "大多数梦游者会自己回到床上，而且不记得自己下过床。"
+      "zh_round1": "大多数梦游者会自己回到床上，而且不记得自己下过床。",
+      "topic_merged_into": "nightmares-and-night-terrors/30"
     },
     {
       "n": 36,

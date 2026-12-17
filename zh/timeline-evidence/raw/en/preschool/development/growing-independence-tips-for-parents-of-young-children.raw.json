@@ -10,23 +10,67 @@
       "n": 2,
       "domain": "综合",
       "en": "Open and honest communication will create a lifelong closeness with your child",
-      "zh": "坦诚、开放的沟通，会让你和孩子一辈子都亲近。",
+      "zh": "坦诚、开放的沟通，会让你和孩子一辈子都亲近。\n\n花时间聊聊、听听：大人愿意花时间和孩子说话，孩子会觉得自己重要。\n\n经常聊、什么都聊，能帮他们建立自信。\n\n问问他的朋友，还有他喜欢玩什么。问问孩子：「今天最开心的是什么？」「今天最难的是什么？」让他知道，有负面情绪、把这些说出来，都没关系。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "坦诚、开放的沟通，会让你和孩子建立一生的亲密关系。"
+      "zh_round1": "坦诚、开放的沟通，会让你和孩子建立一生的亲密关系。",
+      "en_parts": [
+        "Open and honest communication will create a lifelong closeness with your child",
+        "Take Time to Talk and Listen Children feel important when adults take the time to talk with them",
+        "Talking often, and about many things, helps them gain self-confidence",
+        "Ask about friendships and the activities that your child enjoys. Talk about your own best and worst experiences. Ask your child: “What was the best part of today?” “What was the hardest part of today?” Let your child know that it’s OK to have and talk about negative feelings"
+      ],
+      "zh_parts": [
+        "坦诚、开放的沟通，会让你和孩子一辈子都亲近。",
+        "花时间聊聊、听听：大人愿意花时间和孩子说话，孩子会觉得自己重要。",
+        "经常聊、什么都聊，能帮他们建立自信。",
+        "问问他的朋友，还有他喜欢玩什么。问问孩子：「今天最开心的是什么？」「今天最难的是什么？」让他知道，有负面情绪、把这些说出来，都没关系。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "坦诚、开放的沟通，会让你和孩子一辈子都亲近。\n\n花时间聊聊、听听：大人愿意花时间和孩子说话，孩子会觉得自己重要。\n\n经常聊、什么都聊，能帮他们建立自信。\n\n问问他的朋友，还有他喜欢玩什么。问问孩子：「今天最开心的是什么？」「今天最难的是什么？」让他知道，有负面情绪、把这些说出来，都没关系。",
+        "花时间聊聊、听听：大人愿意花时间和孩子说话，孩子会觉得自己重要。",
+        "经常聊、什么都聊，能帮他们建立自信。",
+        "问问他的朋友，还有他喜欢玩什么。问问孩子：「今天最开心的是什么？」「今天最难的是什么？」让他知道，有负面情绪、把这些说出来，都没关系。"
+      ],
+      "topic_from": [
+        "growing-independence-tips-for-parents-of-young-children/2",
+        "growing-independence-tips-for-parents-of-young-children/22",
+        "growing-independence-tips-for-parents-of-young-children/23",
+        "growing-independence-tips-for-parents-of-young-children/24"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 3,
       "domain": "综合",
       "en": "Routines and responsibilities will let your child know what to expect",
-      "zh": "有规律、有责任，孩子就知道接下来会发生什么。",
+      "zh": "有规律、有责任，孩子就知道接下来会发生什么。\n\n建立并保持日常规律：用每天固定的作息来教规则。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "日常规律和责任，会让孩子知道可以期待什么。"
+      "zh_round1": "日常规律和责任，会让孩子知道可以期待什么。",
+      "en_parts": [
+        "Routines and responsibilities will let your child know what to expect",
+        "Create and Keep Routines Teach about rules by setting up daily routines"
+      ],
+      "zh_parts": [
+        "有规律、有责任，孩子就知道接下来会发生什么。",
+        "建立并保持日常规律：用每天固定的作息来教规则。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "有规律、有责任，孩子就知道接下来会发生什么。\n\n建立并保持日常规律：用每天固定的作息来教规则。",
+        "建立并保持日常规律：用每天固定的作息来教规则。"
+      ],
+      "topic_from": [
+        "growing-independence-tips-for-parents-of-young-children/3",
+        "growing-independence-tips-for-parents-of-young-children/14"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 4,
@@ -57,7 +101,7 @@
       "n": 11,
       "domain": "综合",
       "en": "Set Limits When children do something against the rules, explain simply and in a few words: That what they did was wrong What will happen if the behavior continues Consequences need to be logical, meaningful, and simple. For example: If your child rides a bike without a helmet, the bike is off limits for a day or two",
-      "zh": "设定界限：孩子违反规则时，用几句话简单讲清——他做错了什么、再这样会有什么后果。后果要合理、有意义、简单。比如：孩子不戴头盔骑车，那一两天就不许骑车。",
+      "zh": "设定界限：孩子违反规则时，用几句话简单讲清——他做错了什么、再这样会有什么后果。后果要合理、有意义、简单。比如：孩子不戴头盔骑车，那一两天就不许骑车。\n\n孩子不肯分享玩具，那个玩具当天就收起来。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "young children",
@@ -71,7 +115,24 @@
       ],
       "merged_from": [
         "growing-independence-tips-for-parents-of-young-children/12"
-      ]
+      ],
+      "en_parts": [
+        "Set Limits When children do something against the rules, explain simply and in a few words: That what they did was wrong What will happen if the behavior continues Consequences need to be logical, meaningful, and simple. For example: If your child rides a bike without a helmet, the bike is off limits for a day or two",
+        "When your child won’t share a toy, that toy can’t be used for the rest of the day"
+      ],
+      "zh_parts": [
+        "设定界限：孩子违反规则时，用几句话简单讲清——他做错了什么、再这样会有什么后果。后果要合理、有意义、简单。比如：孩子不戴头盔骑车，那一两天就不许骑车。",
+        "孩子不肯分享玩具，那个玩具当天就收起来。"
+      ],
+      "zh_pre_topic": [
+        "设定界限：孩子违反规则时，用几句话简单讲清——他做错了什么、再这样会有什么后果。后果要合理、有意义、简单。比如：孩子不戴头盔骑车，那一两天就不许骑车。\n\n孩子不肯分享玩具，那个玩具当天就收起来。",
+        "孩子不肯分享玩具，那个玩具当天就收起来。"
+      ],
+      "topic_from": [
+        "growing-independence-tips-for-parents-of-young-children/11",
+        "growing-independence-tips-for-parents-of-young-children/13"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 12,
@@ -95,7 +156,8 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "如果孩子不愿分享玩具，那个玩具当天就不能再玩。"
+      "zh_round1": "如果孩子不愿分享玩具，那个玩具当天就不能再玩。",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/11"
     },
     {
       "n": 14,
@@ -106,7 +168,8 @@
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "建立并坚持日常规律：通过设立每日作息来教规则。"
+      "zh_round1": "建立并坚持日常规律：通过设立每日作息来教规则。",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/3"
     },
     {
       "n": 15,
@@ -152,7 +215,8 @@
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "花时间交谈和倾听：大人愿意花时间和孩子说话，孩子会感到自己很重要。"
+      "zh_round1": "花时间交谈和倾听：大人愿意花时间和孩子说话，孩子会感到自己很重要。",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/2"
     },
     {
       "n": 23,
@@ -163,7 +227,8 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "经常聊、聊各种事情，有助于他们建立自信。"
+      "zh_round1": "经常聊、聊各种事情，有助于他们建立自信。",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/2"
     },
     {
       "n": 24,
@@ -183,7 +248,8 @@
       ],
       "merged_from": [
         "growing-independence-tips-for-parents-of-young-children/26"
-      ]
+      ],
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/2"
     },
     {
       "n": 26,
@@ -202,12 +268,42 @@
       "n": 29,
       "domain": "综合",
       "en": "Assign Responsibility When young children copy everyday household tasks, they are really learning how to contribute",
-      "zh": "分配责任：孩子模仿日常家务，其实是在学习怎么为家里做贡献。",
+      "zh": "分配责任：孩子模仿日常家务，其实是在学习怎么为家里做贡献。\n\n再大一点，他们就能承担真正的责任，比如：摆碗筷、收好玩具、喂宠物、把脏衣服放进洗衣篮。给他帮忙的机会，看着他的自信心长起来。\n\n鼓励他自己洗澡穿衣：一开始可能比你帮他更费时间，但这时间花得值。\n\n独立来自练习，也来自你的引导。\n\n夸孩子的努力和成果：「你今天自己准备好上学，真棒！」",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "分配责任：当幼儿模仿日常家务时，他们其实是在学习如何作出贡献。"
+      "zh_round1": "分配责任：当幼儿模仿日常家务时，他们其实是在学习如何作出贡献。",
+      "en_parts": [
+        "Assign Responsibility When young children copy everyday household tasks, they are really learning how to contribute",
+        "As children grow older, they can begin to take on real responsibilities, such as: Setting the table Putting away their toys Feeding the pets Placing dirty clothes in a basket Watch your child’s self-esteem grow when given the chance to help out",
+        "Encourage Independence in Bathing and Dressing At first, this may take a little more time than helping your child get dressed or take a bath, but it is time well spent",
+        "Independence comes with practice, and with your guidance",
+        "Praise your child’s efforts and successes: “You did a great job getting yourself ready for school today!”"
+      ],
+      "zh_parts": [
+        "分配责任：孩子模仿日常家务，其实是在学习怎么为家里做贡献。",
+        "再大一点，他们就能承担真正的责任，比如：摆碗筷、收好玩具、喂宠物、把脏衣服放进洗衣篮。给他帮忙的机会，看着他的自信心长起来。",
+        "鼓励他自己洗澡穿衣：一开始可能比你帮他更费时间，但这时间花得值。",
+        "独立来自练习，也来自你的引导。",
+        "夸孩子的努力和成果：「你今天自己准备好上学，真棒！」"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "分配责任：孩子模仿日常家务，其实是在学习怎么为家里做贡献。\n\n再大一点，他们就能承担真正的责任，比如：摆碗筷、收好玩具、喂宠物、把脏衣服放进洗衣篮。给他帮忙的机会，看着他的自信心长起来。\n\n鼓励他自己洗澡穿衣：一开始可能比你帮他更费时间，但这时间花得值。\n\n独立来自练习，也来自你的引导。\n\n夸孩子的努力和成果：「你今天自己准备好上学，真棒！」",
+        "再大一点，他们就能承担真正的责任，比如：摆碗筷、收好玩具、喂宠物、把脏衣服放进洗衣篮。给他帮忙的机会，看着他的自信心长起来。",
+        "鼓励他自己洗澡穿衣：一开始可能比你帮他更费时间，但这时间花得值。",
+        "独立来自练习，也来自你的引导。",
+        "夸孩子的努力和成果：「你今天自己准备好上学，真棒！」"
+      ],
+      "topic_from": [
+        "growing-independence-tips-for-parents-of-young-children/29",
+        "growing-independence-tips-for-parents-of-young-children/31",
+        "growing-independence-tips-for-parents-of-young-children/32",
+        "growing-independence-tips-for-parents-of-young-children/33",
+        "growing-independence-tips-for-parents-of-young-children/36"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 31,
@@ -218,7 +314,8 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "随着年龄增长，他们可以开始承担真正的责任，比如：摆餐桌；收好玩具；喂宠物；把脏衣服放进篮子。当有机会帮忙时，看着孩子的自尊心成长吧。"
+      "zh_round1": "随着年龄增长，他们可以开始承担真正的责任，比如：摆餐桌；收好玩具；喂宠物；把脏衣服放进篮子。当有机会帮忙时，看着孩子的自尊心成长吧。",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/29"
     },
     {
       "n": 32,
@@ -229,7 +326,8 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "鼓励孩子独立洗澡穿衣：一开始，这可能比帮孩子穿衣或洗澡多花点时间，但这是值得的。"
+      "zh_round1": "鼓励孩子独立洗澡穿衣：一开始，这可能比帮孩子穿衣或洗澡多花点时间，但这是值得的。",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/29"
     },
     {
       "n": 33,
@@ -240,7 +338,8 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "独立来自练习，也来自你的引导。"
+      "zh_round1": "独立来自练习，也来自你的引导。",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/29"
     },
     {
       "n": 36,
@@ -251,18 +350,49 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "表扬孩子的努力和成功：「你今天自己准备好上学，做得真棒！」"
+      "zh_round1": "表扬孩子的努力和成功：「你今天自己准备好上学，做得真棒！」",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/29"
     },
     {
       "n": 37,
       "domain": "安全",
       "en": "You want your child to respect and trust others, but you also need to teach your child to be careful",
-      "zh": "你希望孩子尊重和信任别人，但也要教他留个心眼。",
+      "zh": "你希望孩子尊重和信任别人，但也要教他留个心眼。\n\n「拿不准就来问我。」「如果有大人让你做你不确定能不能做的事，一定先问我。你问我，我不会生气。」\n\n「不许有秘密。」「谁都不该让你瞒着我——尤其是那种被发现会让我生气的秘密。大人绝不该要求你这么做。」\n\n「身上有些部位是私密的。」「除了父母、医生和护士，任何大人都不能碰你平时穿泳衣遮住的地方。」\n\n「如果我们走散了，去找保安或警察。」",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "你希望孩子尊重和信任他人，但也需要教孩子小心谨慎。"
+      "zh_round1": "你希望孩子尊重和信任他人，但也需要教孩子小心谨慎。",
+      "en_parts": [
+        "You want your child to respect and trust others, but you also need to teach your child to be careful",
+        "“If you’re not sure, ask me.” “If an adult asks you to do something that you’re not sure is OK, always ask me first. I won’t get mad at you for asking.”",
+        "“No secrets.” “No one should ever tell you to keep a secret from me—one that might make me mad if I found out. Adults should never expect you to do this.”",
+        "“Certain body parts are private.” “No adults (except parents, doctors, and nurses) should touch you where you normally wear a bathing suit.”",
+        "“If we get separated, find a security guard or police officer.”"
+      ],
+      "zh_parts": [
+        "你希望孩子尊重和信任别人，但也要教他留个心眼。",
+        "「拿不准就来问我。」「如果有大人让你做你不确定能不能做的事，一定先问我。你问我，我不会生气。」",
+        "「不许有秘密。」「谁都不该让你瞒着我——尤其是那种被发现会让我生气的秘密。大人绝不该要求你这么做。」",
+        "「身上有些部位是私密的。」「除了父母、医生和护士，任何大人都不能碰你平时穿泳衣遮住的地方。」",
+        "「如果我们走散了，去找保安或警察。」"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你希望孩子尊重和信任别人，但也要教他留个心眼。\n\n「拿不准就来问我。」「如果有大人让你做你不确定能不能做的事，一定先问我。你问我，我不会生气。」\n\n「不许有秘密。」「谁都不该让你瞒着我——尤其是那种被发现会让我生气的秘密。大人绝不该要求你这么做。」\n\n「身上有些部位是私密的。」「除了父母、医生和护士，任何大人都不能碰你平时穿泳衣遮住的地方。」\n\n「如果我们走散了，去找保安或警察。」",
+        "「拿不准就来问我。」「如果有大人让你做你不确定能不能做的事，一定先问我。你问我，我不会生气。」",
+        "「不许有秘密。」「谁都不该让你瞒着我——尤其是那种被发现会让我生气的秘密。大人绝不该要求你这么做。」",
+        "「身上有些部位是私密的。」「除了父母、医生和护士，任何大人都不能碰你平时穿泳衣遮住的地方。」",
+        "「如果我们走散了，去找保安或警察。」"
+      ],
+      "topic_from": [
+        "growing-independence-tips-for-parents-of-young-children/37",
+        "growing-independence-tips-for-parents-of-young-children/38",
+        "growing-independence-tips-for-parents-of-young-children/39",
+        "growing-independence-tips-for-parents-of-young-children/40",
+        "growing-independence-tips-for-parents-of-young-children/41"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 38,
@@ -273,7 +403,8 @@
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "「不确定时，问问我。」「如果有大人让你做你不确定是否可以做的事，一定先问我。问问我，我不会生你的气。」"
+      "zh_round1": "「不确定时，问问我。」「如果有大人让你做你不确定是否可以做的事，一定先问我。问问我，我不会生你的气。」",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/37"
     },
     {
       "n": 39,
@@ -284,7 +415,8 @@
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "「没有秘密。」「任何人都不会让你对我隐瞒一个如果我发现了可能会生气的秘密。大人绝不该要求你这么做。」"
+      "zh_round1": "「没有秘密。」「任何人都不会让你对我隐瞒一个如果我发现了可能会生气的秘密。大人绝不该要求你这么做。」",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/37"
     },
     {
       "n": 40,
@@ -295,7 +427,8 @@
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "「身体的某些部位是私密的。」「除了父母、医生和护士，任何大人都不能碰你平时穿泳衣遮住的部位。」"
+      "zh_round1": "「身体的某些部位是私密的。」「除了父母、医生和护士，任何大人都不能碰你平时穿泳衣遮住的部位。」",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/37"
     },
     {
       "n": 41,
@@ -306,13 +439,14 @@
       "value": "辅助",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "「如果我们走散了，去找保安或警察。」"
+      "zh_round1": "「如果我们走散了，去找保安或警察。」",
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/37"
     },
     {
       "n": 43,
       "domain": "社交情绪",
       "en": "Help Your Child Become a Good Friend Four- to six-year-olds are learning what it means to be a friend. They will have fun times as well as arguments and hurt feelings. It can be tempting for parents to try to solve these problems themselves or by talking with the other child’s parent. Instead, guide your child to solve problems",
-      "zh": "帮孩子成为好朋友：四到六岁的孩子正在学做朋友是怎么回事。他们会有玩得开心的时候，也会有吵架、受伤的时候。这时候要引导孩子自己去解决问题。",
+      "zh": "帮孩子成为好朋友：四到六岁的孩子正在学做朋友是怎么回事。他们会有玩得开心的时候，也会有吵架、受伤的时候。这时候要引导孩子自己去解决问题。\n\n帮孩子理解另一个小朋友的想法：「我想苏西也想轮流玩。」教他这样做：保持冷静；不打、不抢、不推；用话说出来——「你这么跟我说话我会难过」「你不跟我玩我很难过」「你抢我的球我很生气」。然后站在旁边看着，让他们自己解决。这样他们就慢慢学会有信心、有办法，诚实、冷静、有礼貌地跟别人沟通。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "young children",
@@ -328,7 +462,24 @@
       "merged_from": [
         "growing-independence-tips-for-parents-of-young-children/44",
         "growing-independence-tips-for-parents-of-young-children/46"
-      ]
+      ],
+      "en_parts": [
+        "Help Your Child Become a Good Friend Four- to six-year-olds are learning what it means to be a friend. They will have fun times as well as arguments and hurt feelings. It can be tempting for parents to try to solve these problems themselves or by talking with the other child’s parent. Instead, guide your child to solve problems",
+        "Help your child understand the other child’s point of view. “I guess Suzie wants a turn too.” Teach your child the following: Stay calm Do not hit, grab, or shove Use words: “I get upset when you talk to me like that.” “I’m sad you don’t want to play with me.” “I’m angry you took the ball from me.” Stand close by and watch as the children solve their problem. Being close by puts the children on their best behavior. This is how they begin to develop the confidence and skills to communicate honestly, calmly, and politely with others"
+      ],
+      "zh_parts": [
+        "帮孩子成为好朋友：四到六岁的孩子正在学做朋友是怎么回事。他们会有玩得开心的时候，也会有吵架、受伤的时候。这时候要引导孩子自己去解决问题。",
+        "帮孩子理解另一个小朋友的想法：「我想苏西也想轮流玩。」教他这样做：保持冷静；不打、不抢、不推；用话说出来——「你这么跟我说话我会难过」「你不跟我玩我很难过」「你抢我的球我很生气」。然后站在旁边看着，让他们自己解决。这样他们就慢慢学会有信心、有办法，诚实、冷静、有礼貌地跟别人沟通。"
+      ],
+      "zh_pre_topic": [
+        "帮孩子成为好朋友：四到六岁的孩子正在学做朋友是怎么回事。他们会有玩得开心的时候，也会有吵架、受伤的时候。这时候要引导孩子自己去解决问题。\n\n帮孩子理解另一个小朋友的想法：「我想苏西也想轮流玩。」教他这样做：保持冷静；不打、不抢、不推；用话说出来——「你这么跟我说话我会难过」「你不跟我玩我很难过」「你抢我的球我很生气」。然后站在旁边看着，让他们自己解决。这样他们就慢慢学会有信心、有办法，诚实、冷静、有礼貌地跟别人沟通。",
+        "帮孩子理解另一个小朋友的想法：「我想苏西也想轮流玩。」教他这样做：保持冷静；不打、不抢、不推；用话说出来——「你这么跟我说话我会难过」「你不跟我玩我很难过」「你抢我的球我很生气」。然后站在旁边看着，让他们自己解决。这样他们就慢慢学会有信心、有办法，诚实、冷静、有礼貌地跟别人沟通。"
+      ],
+      "topic_from": [
+        "growing-independence-tips-for-parents-of-young-children/43",
+        "growing-independence-tips-for-parents-of-young-children/48"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 44,
@@ -374,7 +525,8 @@
       ],
       "merged_from": [
         "growing-independence-tips-for-parents-of-young-children/50"
-      ]
+      ],
+      "topic_merged_into": "growing-independence-tips-for-parents-of-young-children/43"
     },
     {
       "n": 50,

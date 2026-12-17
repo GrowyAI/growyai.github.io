@@ -10,12 +10,30 @@
       "n": 1,
       "domain": "运动",
       "en": "During their preschool-age years, your child is now better able to control small muscles and movements in their hands and fingers",
-      "zh": "学龄前这几年，孩子对双手和手指的小肌肉、小动作控制得更好了。",
+      "zh": "学龄前这几年，孩子对双手和手指的小肌肉、小动作控制得更好了。\n\n你的三岁孩子：三岁时，他正在发展肌肉控制和专注力，好掌握各种精细的手指、手部动作。",
       "kind": "发展描述",
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "在学龄前这几年，孩子能更好地控制手和手指的小肌肉与动作。"
+      "zh_round1": "在学龄前这几年，孩子能更好地控制手和手指的小肌肉与动作。",
+      "en_parts": [
+        "During their preschool-age years, your child is now better able to control small muscles and movements in their hands and fingers",
+        "Your 3-year-old child At 3 years old, your child is developing both the muscular control and the concentration they need to master many precision finger and hand movements"
+      ],
+      "zh_parts": [
+        "学龄前这几年，孩子对双手和手指的小肌肉、小动作控制得更好了。",
+        "你的三岁孩子：三岁时，他正在发展肌肉控制和专注力，好掌握各种精细的手指、手部动作。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "学龄前这几年，孩子对双手和手指的小肌肉、小动作控制得更好了。\n\n你的三岁孩子：三岁时，他正在发展肌肉控制和专注力，好掌握各种精细的手指、手部动作。",
+        "你的三岁孩子：三岁时，他正在发展肌肉控制和专注力，好掌握各种精细的手指、手部动作。"
+      ],
+      "topic_from": [
+        "hand-and-finger-skills-of-your-preschooler/1",
+        "hand-and-finger-skills-of-your-preschooler/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 3,
@@ -29,18 +47,37 @@
         3,
         3
       ],
-      "zh_round1": "你的三岁孩子：三岁时，孩子正在发展掌握许多精细手指和手部动作所需的肌肉控制力与专注力。"
+      "zh_round1": "你的三岁孩子：三岁时，孩子正在发展掌握许多精细手指和手部动作所需的肌肉控制力与专注力。",
+      "topic_merged_into": "hand-and-finger-skills-of-your-preschooler/1"
     },
     {
       "n": 5,
       "domain": "运动",
       "en": "You'll notice that now they can move each of her fingers independently or together. This means that instead of grasping their crayon in their fist they can hold it like an adult, with thumb on one side and fingers on the other",
-      "zh": "你会发现，现在他能让每根手指单独动，也能一起动。这意味着他不再像攥拳头那样抓蜡笔，而能像大人一样拿——拇指在一侧，其他手指在另一侧。",
+      "zh": "你会发现，现在他能让每根手指单独动，也能一起动。这意味着他不再像攥拳头那样抓蜡笔，而能像大人一样拿——拇指在一侧，其他手指在另一侧。\n\n现在他能描方形、画圆，也能自由涂画。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "你会发现现在他们能独立或一起活动每根手指。这意味着他们不再像握拳头一样抓蜡笔，而能像成人那样拿笔——拇指在一侧，手指在另一侧。"
+      "zh_round1": "你会发现现在他们能独立或一起活动每根手指。这意味着他们不再像握拳头一样抓蜡笔，而能像成人那样拿笔——拇指在一侧，手指在另一侧。",
+      "en_parts": [
+        "You'll notice that now they can move each of her fingers independently or together. This means that instead of grasping their crayon in their fist they can hold it like an adult, with thumb on one side and fingers on the other",
+        "Now they will be able to trace a square, copy a circle or scribble freely"
+      ],
+      "zh_parts": [
+        "你会发现，现在他能让每根手指单独动，也能一起动。这意味着他不再像攥拳头那样抓蜡笔，而能像大人一样拿——拇指在一侧，其他手指在另一侧。",
+        "现在他能描方形、画圆，也能自由涂画。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你会发现，现在他能让每根手指单独动，也能一起动。这意味着他不再像攥拳头那样抓蜡笔，而能像大人一样拿——拇指在一侧，其他手指在另一侧。\n\n现在他能描方形、画圆，也能自由涂画。",
+        "现在他能描方形、画圆，也能自由涂画。"
+      ],
+      "topic_from": [
+        "hand-and-finger-skills-of-your-preschooler/5",
+        "hand-and-finger-skills-of-your-preschooler/6"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 6,
@@ -51,13 +88,14 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "现在他们能描摹方形、临摹圆形，或自由涂画。"
+      "zh_round1": "现在他们能描摹方形、临摹圆形，或自由涂画。",
+      "topic_merged_into": "hand-and-finger-skills-of-your-preschooler/5"
     },
     {
       "n": 9,
       "domain": "运动",
       "en": "Because their spatial awareness is better developed, they're more sensitive to the relationships among objects. They'll position their toys with care during play and control the way they hold utensils and tools to perform specific tasks. This increased sensitivity and control will allow them to build a tower of nine or more cubes, pour water from a pitcher into a cup (using two hands), unbutton clothes, possibly put large buttons into buttonholes and use a fork and feed themself independently, spilling only occasionally. At this age, your child is also extremely interested in discovering what they can do with tools such as scissors and with materials such as clay, paint, paper and crayons",
-      "zh": "空间感更好了，他对物体之间的关系也更敏感。玩的时候会仔细摆玩具，用餐具和工具时也会控制手势来完成任务。这种敏感度与控制力，让他能搭九块以上的积木塔、双手把水从水壶倒进杯子、解开衣扣、可能把大扣子扣进扣眼，还能自己用叉子吃饭，只是偶尔洒出来。这个年龄，他也很想知道剪刀这类工具、黏土/颜料/纸/蜡笔这些材料都能玩出什么。",
+      "zh": "空间感更好了，他对物体之间的关系也更敏感。玩的时候会仔细摆玩具，用餐具和工具时也会控制手势来完成任务。这种敏感度与控制力，让他能搭九块以上的积木塔、双手把水从水壶倒进杯子、解开衣扣、可能把大扣子扣进扣眼，还能自己用叉子吃饭，只是偶尔洒出来。这个年龄，他也很想知道剪刀这类工具、黏土/颜料/纸/蜡笔这些材料都能玩出什么。\n\n一开始，他会随手摆弄手工材料，说不定做完了才认出那是什么。看着自己的涂鸦，他可能说像只狗。但很快就不一样了——他会在动手前先想好要做什么。这个转变会促使他把手的动作练得更精准。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschooler",
@@ -71,7 +109,24 @@
       ],
       "merged_from": [
         "hand-and-finger-skills-of-your-preschooler/10"
-      ]
+      ],
+      "en_parts": [
+        "Because their spatial awareness is better developed, they're more sensitive to the relationships among objects. They'll position their toys with care during play and control the way they hold utensils and tools to perform specific tasks. This increased sensitivity and control will allow them to build a tower of nine or more cubes, pour water from a pitcher into a cup (using two hands), unbutton clothes, possibly put large buttons into buttonholes and use a fork and feed themself independently, spilling only occasionally. At this age, your child is also extremely interested in discovering what they can do with tools such as scissors and with materials such as clay, paint, paper and crayons",
+        "At first, they'll play randomly with craft materials, perhaps identifying the end product only after it's completed. Looking at their scribbles, they might decide they look like a dog. But soon this will change, and they'll decide what they want to make before starting to work on it. This change in approach will motivate them to develop even more precision in moving and using their hands"
+      ],
+      "zh_parts": [
+        "空间感更好了，他对物体之间的关系也更敏感。玩的时候会仔细摆玩具，用餐具和工具时也会控制手势来完成任务。这种敏感度与控制力，让他能搭九块以上的积木塔、双手把水从水壶倒进杯子、解开衣扣、可能把大扣子扣进扣眼，还能自己用叉子吃饭，只是偶尔洒出来。这个年龄，他也很想知道剪刀这类工具、黏土/颜料/纸/蜡笔这些材料都能玩出什么。",
+        "一开始，他会随手摆弄手工材料，说不定做完了才认出那是什么。看着自己的涂鸦，他可能说像只狗。但很快就不一样了——他会在动手前先想好要做什么。这个转变会促使他把手的动作练得更精准。"
+      ],
+      "zh_pre_topic": [
+        "空间感更好了，他对物体之间的关系也更敏感。玩的时候会仔细摆玩具，用餐具和工具时也会控制手势来完成任务。这种敏感度与控制力，让他能搭九块以上的积木塔、双手把水从水壶倒进杯子、解开衣扣、可能把大扣子扣进扣眼，还能自己用叉子吃饭，只是偶尔洒出来。这个年龄，他也很想知道剪刀这类工具、黏土/颜料/纸/蜡笔这些材料都能玩出什么。\n\n一开始，他会随手摆弄手工材料，说不定做完了才认出那是什么。看着自己的涂鸦，他可能说像只狗。但很快就不一样了——他会在动手前先想好要做什么。这个转变会促使他把手的动作练得更精准。",
+        "一开始，他会随手摆弄手工材料，说不定做完了才认出那是什么。看着自己的涂鸦，他可能说像只狗。但很快就不一样了——他会在动手前先想好要做什么。这个转变会促使他把手的动作练得更精准。"
+      ],
+      "topic_from": [
+        "hand-and-finger-skills-of-your-preschooler/9",
+        "hand-and-finger-skills-of-your-preschooler/14"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 10,
@@ -95,13 +150,14 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "一开始，他们会随意摆弄手工材料，也许做完后才认出成品是什么。看着自己的涂鸦，他们可能觉得像只狗。但很快会改变——他们会在动手前就决定要做什么。这种方式的转变，会促使他们把手部动作练得更精准。"
+      "zh_round1": "一开始，他们会随意摆弄手工材料，也许做完后才认出成品是什么。看着自己的涂鸦，他们可能觉得像只狗。但很快会改变——他们会在动手前就决定要做什么。这种方式的转变，会促使他们把手部动作练得更精准。",
+      "topic_merged_into": "hand-and-finger-skills-of-your-preschooler/9"
     },
     {
       "n": 16,
       "domain": "玩具与活动",
       "en": "Some quiet-time activities that can help improve your 3-year-old child's hand abilities: Building with blocks Solving simple jigsaw puzzles (four or five large pieces) Playing with pegboards Stringing large wooden beads Coloring with crayons or chalk Building sandcastles Pouring water into containers of various sizes Dressing and undressing dolls in clothing with large zippers, snaps and laces",
-      "zh": "这些安静时玩的活动能帮三岁孩子练手部能力：搭积木；拼简单的拼图（四五块大块）；玩钉板；串大木珠；用蜡笔或粉笔涂色；堆沙堡；往大小不同的容器里倒水；给娃娃穿脱带大拉链、按扣和鞋带的衣服。",
+      "zh": "这些安静时玩的活动能帮三岁孩子练手部能力：搭积木；拼简单的拼图（四五块大块）；玩钉板；串大木珠；用蜡笔或粉笔涂色；堆沙堡；往大小不同的容器里倒水；给娃娃穿脱带大拉链、按扣和鞋带的衣服。\n\n再往上，他们会很高兴地用上真正的螺丝刀、轻便锤子、打蛋器或园艺工具。当然你得在旁边看紧，但让他帮你干活时，你可能会惊讶于他自己能做这么多。",
       "kind": "玩具建议",
       "value": "核心",
       "age_label": "3-year-old",
@@ -109,7 +165,25 @@
         3,
         3
       ],
-      "zh_round1": "以下这些安静时的活动，能帮助提升三岁孩子的手部能力：搭积木；拼简单的拼图（四五块大块）；玩钉板；串大木珠；用蜡笔或粉笔涂色；堆沙堡；往不同大小的容器里倒水；给娃娃穿脱带大拉链、按扣和鞋带的衣服。"
+      "zh_round1": "以下这些安静时的活动，能帮助提升三岁孩子的手部能力：搭积木；拼简单的拼图（四五块大块）；玩钉板；串大木珠；用蜡笔或粉笔涂色；堆沙堡；往不同大小的容器里倒水；给娃娃穿脱带大拉链、按扣和鞋带的衣服。",
+      "en_parts": [
+        "Some quiet-time activities that can help improve your 3-year-old child's hand abilities: Building with blocks Solving simple jigsaw puzzles (four or five large pieces) Playing with pegboards Stringing large wooden beads Coloring with crayons or chalk Building sandcastles Pouring water into containers of various sizes Dressing and undressing dolls in clothing with large zippers, snaps and laces",
+        "They'll be thrilled to progress to a real screwdriver, a lightweight hammer, an eggbeater or gardening tools. You'll need to supervise closely, of course, but if you let them help as you work, you may be surprised by how much of the job they can do themself"
+      ],
+      "zh_parts": [
+        "这些安静时玩的活动能帮三岁孩子练手部能力：搭积木；拼简单的拼图（四五块大块）；玩钉板；串大木珠；用蜡笔或粉笔涂色；堆沙堡；往大小不同的容器里倒水；给娃娃穿脱带大拉链、按扣和鞋带的衣服。",
+        "再往上，他们会很高兴地用上真正的螺丝刀、轻便锤子、打蛋器或园艺工具。当然你得在旁边看紧，但让他帮你干活时，你可能会惊讶于他自己能做这么多。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "这些安静时玩的活动能帮三岁孩子练手部能力：搭积木；拼简单的拼图（四五块大块）；玩钉板；串大木珠；用蜡笔或粉笔涂色；堆沙堡；往大小不同的容器里倒水；给娃娃穿脱带大拉链、按扣和鞋带的衣服。\n\n再往上，他们会很高兴地用上真正的螺丝刀、轻便锤子、打蛋器或园艺工具。当然你得在旁边看紧，但让他帮你干活时，你可能会惊讶于他自己能做这么多。",
+        "再往上，他们会很高兴地用上真正的螺丝刀、轻便锤子、打蛋器或园艺工具。当然你得在旁边看紧，但让他帮你干活时，你可能会惊讶于他自己能做这么多。"
+      ],
+      "topic_from": [
+        "hand-and-finger-skills-of-your-preschooler/16",
+        "hand-and-finger-skills-of-your-preschooler/17"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 17,
@@ -129,7 +203,8 @@
       ],
       "merged_from": [
         "hand-and-finger-skills-of-your-preschooler/18"
-      ]
+      ],
+      "topic_merged_into": "hand-and-finger-skills-of-your-preschooler/16"
     },
     {
       "n": 18,
@@ -148,15 +223,37 @@
       "n": 19,
       "domain": "运动",
       "en": "Your 4 to 5-year-old child Your 4-year-old's coordination and ability with their hands is almost fully developed",
-      "zh": "你的四到五岁孩子：四岁时，孩子的手部协调和动手能力几乎发育完全了。",
+      "zh": "你的四到五岁孩子：四岁时，孩子的手部协调和动手能力几乎发育完全了。\n\n现在他能刷牙（还得你帮忙收尾），几乎不用协助就能穿好衣服，甚至可能自己系鞋带。\n\n留意一下他画画时用手的细心和专注。他会先想好要做什么，然后做出来。",
       "kind": "里程碑",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "4-year-old",
       "age_years": [
         4,
         4
       ],
-      "zh_round1": "你的四到五岁孩子：四岁孩子的手部协调能力和运用能力几乎已完全发育。"
+      "zh_round1": "你的四到五岁孩子：四岁孩子的手部协调能力和运用能力几乎已完全发育。",
+      "en_parts": [
+        "Your 4 to 5-year-old child Your 4-year-old's coordination and ability with their hands is almost fully developed",
+        "They now can brush their teeth (still with your help) and get dressed with little assistance, and he may even be able to tie their shoes",
+        "Notice how they use their hands with far more care and attention when drawing. They'll decide in advance what they want to create and then create it"
+      ],
+      "zh_parts": [
+        "你的四到五岁孩子：四岁时，孩子的手部协调和动手能力几乎发育完全了。",
+        "现在他能刷牙（还得你帮忙收尾），几乎不用协助就能穿好衣服，甚至可能自己系鞋带。",
+        "留意一下他画画时用手的细心和专注。他会先想好要做什么，然后做出来。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你的四到五岁孩子：四岁时，孩子的手部协调和动手能力几乎发育完全了。\n\n现在他能刷牙（还得你帮忙收尾），几乎不用协助就能穿好衣服，甚至可能自己系鞋带。\n\n留意一下他画画时用手的细心和专注。他会先想好要做什么，然后做出来。",
+        "现在他能刷牙（还得你帮忙收尾），几乎不用协助就能穿好衣服，甚至可能自己系鞋带。",
+        "留意一下他画画时用手的细心和专注。他会先想好要做什么，然后做出来。"
+      ],
+      "topic_from": [
+        "hand-and-finger-skills-of-your-preschooler/19",
+        "hand-and-finger-skills-of-your-preschooler/21",
+        "hand-and-finger-skills-of-your-preschooler/22"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 21,
@@ -167,7 +264,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "现在他们能刷牙（仍需要你帮忙），几乎不用协助就能穿好衣服，他甚至可能会系鞋带。"
+      "zh_round1": "现在他们能刷牙（仍需要你帮忙），几乎不用协助就能穿好衣服，他甚至可能会系鞋带。",
+      "topic_merged_into": "hand-and-finger-skills-of-your-preschooler/19"
     },
     {
       "n": 22,
@@ -187,7 +285,8 @@
       ],
       "merged_from": [
         "hand-and-finger-skills-of-your-preschooler/23"
-      ]
+      ],
+      "topic_merged_into": "hand-and-finger-skills-of-your-preschooler/19"
     },
     {
       "n": 23,
@@ -206,7 +305,7 @@
       "n": 26,
       "domain": "玩具与活动",
       "en": "At this age, some of their favorite activities may include: Writing and drawing, holding the paper with one hand and the pencil or crayon with the other Tracing and copying geometric patterns, such as stars or diamonds Card and board games Painting with a brush and finger painting Clay modeling Cutting (using safety scissors) and pasting Building complex structures with many blocks These kinds of activities will let your child use and improve many of their emerging skills, and they'll also discover the fun of creating. In addition, because of their success with these activities, their self-esteem will grow",
-      "zh": "这个年龄，他最喜欢的活动可能有：一手扶纸、一手拿笔写字画画；描摹、临摹星星、菱形这类图案；玩纸牌和桌游；用画笔和手指画画；捏黏土；用安全剪刀剪贴；用很多积木搭复杂结构。再加上这些活动做得成功，他的自尊心也会增强。",
+      "zh": "这个年龄，他最喜欢的活动可能有：一手扶纸、一手拿笔写字画画；描摹、临摹星星、菱形这类图案；玩纸牌和桌游；用画笔和手指画画；捏黏土；用安全剪刀剪贴；用很多积木搭复杂结构。再加上这些活动做得成功，他的自尊心也会增强。\n\n你也许会发现些初露的天赋，但这个年龄不宜把孩子往某一个方向推。\n\n多给他各种机会，把各方面能力都练一练。他自己会挑最喜欢的方向。",
       "kind": "玩具建议",
       "value": "核心",
       "age_label": "preschooler",
@@ -220,7 +319,28 @@
       ],
       "merged_from": [
         "hand-and-finger-skills-of-your-preschooler/27"
-      ]
+      ],
+      "en_parts": [
+        "At this age, some of their favorite activities may include: Writing and drawing, holding the paper with one hand and the pencil or crayon with the other Tracing and copying geometric patterns, such as stars or diamonds Card and board games Painting with a brush and finger painting Clay modeling Cutting (using safety scissors) and pasting Building complex structures with many blocks These kinds of activities will let your child use and improve many of their emerging skills, and they'll also discover the fun of creating. In addition, because of their success with these activities, their self-esteem will grow",
+        "You may even notice budding talents, but at this age it's not advisable to push your child in any one direction",
+        "Provide a broad range of opportunities to exercise all their abilities. They'll take the direction they enjoy most"
+      ],
+      "zh_parts": [
+        "这个年龄，他最喜欢的活动可能有：一手扶纸、一手拿笔写字画画；描摹、临摹星星、菱形这类图案；玩纸牌和桌游；用画笔和手指画画；捏黏土；用安全剪刀剪贴；用很多积木搭复杂结构。再加上这些活动做得成功，他的自尊心也会增强。",
+        "你也许会发现些初露的天赋，但这个年龄不宜把孩子往某一个方向推。",
+        "多给他各种机会，把各方面能力都练一练。他自己会挑最喜欢的方向。"
+      ],
+      "zh_pre_topic": [
+        "这个年龄，他最喜欢的活动可能有：一手扶纸、一手拿笔写字画画；描摹、临摹星星、菱形这类图案；玩纸牌和桌游；用画笔和手指画画；捏黏土；用安全剪刀剪贴；用很多积木搭复杂结构。再加上这些活动做得成功，他的自尊心也会增强。\n\n你也许会发现些初露的天赋，但这个年龄不宜把孩子往某一个方向推。\n\n多给他各种机会，把各方面能力都练一练。他自己会挑最喜欢的方向。",
+        "你也许会发现些初露的天赋，但这个年龄不宜把孩子往某一个方向推。",
+        "多给他各种机会，把各方面能力都练一练。他自己会挑最喜欢的方向。"
+      ],
+      "topic_from": [
+        "hand-and-finger-skills-of-your-preschooler/26",
+        "hand-and-finger-skills-of-your-preschooler/28",
+        "hand-and-finger-skills-of-your-preschooler/29"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 27,
@@ -244,7 +364,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "你甚至可能发现初露的天赋，但这个年龄不宜把孩子往任何单一方向推。"
+      "zh_round1": "你甚至可能发现初露的天赋，但这个年龄不宜把孩子往任何单一方向推。",
+      "topic_merged_into": "hand-and-finger-skills-of-your-preschooler/26"
     },
     {
       "n": 29,
@@ -264,7 +385,8 @@
       ],
       "merged_from": [
         "hand-and-finger-skills-of-your-preschooler/30"
-      ]
+      ],
+      "topic_merged_into": "hand-and-finger-skills-of-your-preschooler/26"
     },
     {
       "n": 30,

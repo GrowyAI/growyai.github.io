@@ -10,7 +10,7 @@
       "n": 1,
       "domain": "安全",
       "en": "Did you know that injuries are the greatest threat to the life and health of your child?",
-      "zh": "你知道吗？意外伤害是孩子生命和健康最大的威胁。",
+      "zh": "你知道吗？意外伤害是孩子生命和健康最大的威胁。\n\n五岁时，孩子正学做很多可能导致重伤的事，比如骑车、过马路。虽然孩子学得快，但还是判断不了什么才安全。你必须保护他。做好几个简单步骤，就能防住常见的重大伤害。",
       "kind": "事实澄清",
       "value": "核心",
       "age_label": "5 Years",
@@ -18,7 +18,25 @@
         5,
         5
       ],
-      "zh_round1": "你知道吗？伤害是对孩子生命和健康最大的威胁。"
+      "zh_round1": "你知道吗？伤害是对孩子生命和健康最大的威胁。",
+      "en_parts": [
+        "Did you know that injuries are the greatest threat to the life and health of your child?",
+        "At age 5, your child is learning to do many things that can cause serious injury, such as riding a bicycle or crossing a street. Although children learn fast, they still cannot judge what is safe. You must protect your child. You can prevent common major injuries by taking a few simple steps"
+      ],
+      "zh_parts": [
+        "你知道吗？意外伤害是孩子生命和健康最大的威胁。",
+        "五岁时，孩子正学做很多可能导致重伤的事，比如骑车、过马路。虽然孩子学得快，但还是判断不了什么才安全。你必须保护他。做好几个简单步骤，就能防住常见的重大伤害。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你知道吗？意外伤害是孩子生命和健康最大的威胁。\n\n五岁时，孩子正学做很多可能导致重伤的事，比如骑车、过马路。虽然孩子学得快，但还是判断不了什么才安全。你必须保护他。做好几个简单步骤，就能防住常见的重大伤害。",
+        "五岁时，孩子正学做很多可能导致重伤的事，比如骑车、过马路。虽然孩子学得快，但还是判断不了什么才安全。你必须保护他。做好几个简单步骤，就能防住常见的重大伤害。"
+      ],
+      "topic_from": [
+        "safety-for-your-child-5-years/1",
+        "safety-for-your-child-5-years/4"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 4,
@@ -32,7 +50,8 @@
         5,
         5
       ],
-      "zh_round1": "五岁时，孩子正在学做很多可能导致严重伤害的事，比如骑自行车或过马路。虽然孩子学得快，但他们仍然无法判断什么才安全。你必须保护孩子。只要采取几个简单步骤，就能预防常见的重大伤害。"
+      "zh_round1": "五岁时，孩子正在学做很多可能导致严重伤害的事，比如骑自行车或过马路。虽然孩子学得快，但他们仍然无法判断什么才安全。你必须保护孩子。只要采取几个简单步骤，就能预防常见的重大伤害。",
+      "topic_merged_into": "safety-for-your-child-5-years/1"
     },
     {
       "n": 8,
@@ -53,18 +72,39 @@
     {
       "n": 10,
       "domain": "安全",
-      "en": "Make sure your child wears a helmet every time he or she rides a bike",
-      "zh": "孩子每次骑车都要戴头盔。",
+      "en": "Make sure your child wears a helmet every time he or she rides",
+      "zh": "孩子每次骑车都要戴头盔。\n\n绝不要让孩子在马路上骑车。他还太小，没法安全地在马路上骑。\n\n车的大小要合适：孩子坐在车座上、双手扶车把时，两脚脚掌必须都能踩到地。第一辆车应该用倒闸（脚刹），五岁孩子常不会正确使用手刹。",
       "kind": "安全提示",
       "value": "核心",
-      "en_source": "Make sure your child wears a helmet every time he or she rides",
+      "en_source": "",
       "en_patch": "补 rides 宾语 a bike，使单条独立可读",
       "age_label": "5 Years",
       "age_years": [
         5,
         5
       ],
-      "zh_round1": "确保孩子每次骑自行车都戴头盔。"
+      "zh_round1": "确保孩子每次骑自行车都戴头盔。",
+      "en_parts": [
+        "Make sure your child wears a helmet every time he or she rides",
+        "Never let your child ride a bike in the street. Your child is too young to ride in the street safely",
+        "Be sure that the bike your child rides is the right size. Your child must be able to place the balls of both feet on the ground when sitting on the seat with hands on the handlebars. Your child's first bicycle should have coaster brakes. Five-year-olds are often unable to use hand brakes correctly"
+      ],
+      "zh_parts": [
+        "孩子每次骑车都要戴头盔。",
+        "绝不要让孩子在马路上骑车。他还太小，没法安全地在马路上骑。",
+        "车的大小要合适：孩子坐在车座上、双手扶车把时，两脚脚掌必须都能踩到地。第一辆车应该用倒闸（脚刹），五岁孩子常不会正确使用手刹。"
+      ],
+      "zh_pre_topic": [
+        "孩子每次骑车都要戴头盔。\n\n绝不要让孩子在马路上骑车。他还太小，没法安全地在马路上骑。\n\n车的大小要合适：孩子坐在车座上、双手扶车把时，两脚脚掌必须都能踩到地。第一辆车应该用倒闸（脚刹），五岁孩子常不会正确使用手刹。",
+        "绝不要让孩子在马路上骑车。他还太小，没法安全地在马路上骑。",
+        "车的大小要合适：孩子坐在车座上、双手扶车把时，两脚脚掌必须都能踩到地。第一辆车应该用倒闸（脚刹），五岁孩子常不会正确使用手刹。"
+      ],
+      "topic_from": [
+        "safety-for-your-child-5-years/10",
+        "safety-for-your-child-5-years/12",
+        "safety-for-your-child-5-years/14"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 12,
@@ -78,7 +118,8 @@
         5,
         5
       ],
-      "zh_round1": "绝不要让孩子在马路上骑车。孩子还太小，无法安全地在马路上骑行。"
+      "zh_round1": "绝不要让孩子在马路上骑车。孩子还太小，无法安全地在马路上骑行。",
+      "topic_merged_into": "safety-for-your-child-5-years/10"
     },
     {
       "n": 14,
@@ -92,13 +133,14 @@
         5,
         5
       ],
-      "zh_round1": "确保孩子骑的车尺寸合适。孩子坐在车座上、双手扶车把时，两脚的脚掌必须都能平放在地上。孩子的第一辆自行车应该有倒闸（脚刹）。五岁孩子常常无法正确使用手刹。"
+      "zh_round1": "确保孩子骑的车尺寸合适。孩子坐在车座上、双手扶车把时，两脚的脚掌必须都能平放在地上。孩子的第一辆自行车应该有倒闸（脚刹）。五岁孩子常常无法正确使用手刹。",
+      "topic_merged_into": "safety-for-your-child-5-years/10"
     },
     {
       "n": 18,
       "domain": "安全",
       "en": "Street Safety Your child is in danger of being hit by a car if he or she darts out into the street while playing",
-      "zh": "街道安全：孩子玩耍时突然冲到马路上，就有被车撞的危险。",
+      "zh": "街道安全：孩子玩耍时突然冲到马路上，就有被车撞的危险。\n\n指给孩子看路缘石，教他总在路边停下来，没有大人陪绝不横穿马路。",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "5 Years",
@@ -106,7 +148,25 @@
         5,
         5
       ],
-      "zh_round1": "街道安全：如果孩子玩耍时突然冲到街上，就有被车撞的危险。"
+      "zh_round1": "街道安全：如果孩子玩耍时突然冲到街上，就有被车撞的危险。",
+      "en_parts": [
+        "Street Safety Your child is in danger of being hit by a car if he or she darts out into the street while playing",
+        "Show your child the curb and teach him or her to always stop at the curb and never cross the street without a grown-up"
+      ],
+      "zh_parts": [
+        "街道安全：孩子玩耍时突然冲到马路上，就有被车撞的危险。",
+        "指给孩子看路缘石，教他总在路边停下来，没有大人陪绝不横穿马路。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "街道安全：孩子玩耍时突然冲到马路上，就有被车撞的危险。\n\n指给孩子看路缘石，教他总在路边停下来，没有大人陪绝不横穿马路。",
+        "指给孩子看路缘石，教他总在路边停下来，没有大人陪绝不横穿马路。"
+      ],
+      "topic_from": [
+        "safety-for-your-child-5-years/18",
+        "safety-for-your-child-5-years/20"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 20,
@@ -120,7 +180,8 @@
         5,
         5
       ],
-      "zh_round1": "指给孩子看路缘石，教他们总是在路边停下，没有大人陪同绝不横穿马路。"
+      "zh_round1": "指给孩子看路缘石，教他们总是在路边停下，没有大人陪同绝不横穿马路。",
+      "topic_merged_into": "safety-for-your-child-5-years/18"
     },
     {
       "n": 21,
@@ -140,7 +201,7 @@
       "n": 28,
       "domain": "安全",
       "en": "Fire Safety Household fires are a threat to your child's life, as well as your own. Install smoke alarms in your house, and test the batteries every month to make sure they work. Change the batteries once a year",
-      "zh": "消防安全：家庭火灾既威胁孩子的命，也威胁你的。家里装上烟雾报警器，每月测一次电池确保能用，每年换一次电池。",
+      "zh": "消防安全：家庭火灾既威胁孩子的命，也威胁你的。家里装上烟雾报警器，每月测一次电池确保能用，每年换一次电池。\n\n教孩子别玩火柴、打火机，并把它们放在他够不到的地方。",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "5 Years",
@@ -148,7 +209,25 @@
         5,
         5
       ],
-      "zh_round1": "消防安全：家庭火灾既威胁孩子的生命，也威胁你自己的。在家中安装烟雾报警器，每月测试电池确保正常工作，每年更换一次电池。"
+      "zh_round1": "消防安全：家庭火灾既威胁孩子的生命，也威胁你自己的。在家中安装烟雾报警器，每月测试电池确保正常工作，每年更换一次电池。",
+      "en_parts": [
+        "Fire Safety Household fires are a threat to your child's life, as well as your own. Install smoke alarms in your house, and test the batteries every month to make sure they work. Change the batteries once a year",
+        "Teach your child not to play with matches or lighters, and keep matches and lighters out of your child's reach"
+      ],
+      "zh_parts": [
+        "消防安全：家庭火灾既威胁孩子的命，也威胁你的。家里装上烟雾报警器，每月测一次电池确保能用，每年换一次电池。",
+        "教孩子别玩火柴、打火机，并把它们放在他够不到的地方。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "消防安全：家庭火灾既威胁孩子的命，也威胁你的。家里装上烟雾报警器，每月测一次电池确保能用，每年换一次电池。\n\n教孩子别玩火柴、打火机，并把它们放在他够不到的地方。",
+        "教孩子别玩火柴、打火机，并把它们放在他够不到的地方。"
+      ],
+      "topic_from": [
+        "safety-for-your-child-5-years/28",
+        "safety-for-your-child-5-years/30"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 30,
@@ -162,13 +241,14 @@
         5,
         5
       ],
-      "zh_round1": "教孩子不要玩火柴或打火机，并把它们放在孩子够不到的地方。"
+      "zh_round1": "教孩子不要玩火柴或打火机，并把它们放在孩子够不到的地方。",
+      "topic_merged_into": "safety-for-your-child-5-years/28"
     },
     {
       "n": 35,
       "domain": "安全",
       "en": "Car crashes are the greatest danger to your child's life and health. The crushing forces to your child's brain and body in a collision or sudden stop, even at low speeds, can cause injuries or death. To prevent these injuries, correctly USE a car safety seat or booster seat and seat belt EVERY TIME your child is in the car",
-      "zh": "车祸是孩子生命和健康最大的危险。坐车时，每次都必须正确使用儿童安全座椅、增高座椅和安全带。",
+      "zh": "车祸是孩子生命和健康最大的危险。坐车时，每次都必须正确使用儿童安全座椅、增高座椅和安全带。\n\n孩子应一直用安全座椅或增高座椅，直到腰带能低平地贴住髋部、肩带能跨过肩膀而不是勒到脸或脖子（通常约 80 磅、4 英尺 9 英寸高时）。\n\n所有孩子乘车最安全的位置都是后排。以身作则——你自己和其他大人也都要系好安全带！",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "5 Years",
@@ -178,7 +258,28 @@
       ],
       "zh_round1": "要预防这些伤害，孩子每次坐车时都要正确使用儿童安全座椅、增高座椅和安全带。",
       "en_source": "",
-      "en_patch": "原 en 的 these injuries 指前一句车祸，单独读不懂；扩到先行句并补中文"
+      "en_patch": "原 en 的 these injuries 指前一句车祸，单独读不懂；扩到先行句并补中文",
+      "en_parts": [
+        "Car crashes are the greatest danger to your child's life and health. The crushing forces to your child's brain and body in a collision or sudden stop, even at low speeds, can cause injuries or death. To prevent these injuries, correctly USE a car safety seat or booster seat and seat belt EVERY TIME your child is in the car",
+        "Your child should use a car safety seat or a booster seat until the lap belt can be worn low and flat on the hips and the shoulder belt can be worn across the shoulder rather than the face or neck (usually at about 80 pounds and 4 feet 9 inches tall)",
+        "The safest place for all children to ride is the back seat. Set a good example. Make sure you and other adults buckle up, too!"
+      ],
+      "zh_parts": [
+        "车祸是孩子生命和健康最大的危险。坐车时，每次都必须正确使用儿童安全座椅、增高座椅和安全带。",
+        "孩子应一直用安全座椅或增高座椅，直到腰带能低平地贴住髋部、肩带能跨过肩膀而不是勒到脸或脖子（通常约 80 磅、4 英尺 9 英寸高时）。",
+        "所有孩子乘车最安全的位置都是后排。以身作则——你自己和其他大人也都要系好安全带！"
+      ],
+      "zh_pre_topic": [
+        "车祸是孩子生命和健康最大的危险。坐车时，每次都必须正确使用儿童安全座椅、增高座椅和安全带。\n\n孩子应一直用安全座椅或增高座椅，直到腰带能低平地贴住髋部、肩带能跨过肩膀而不是勒到脸或脖子（通常约 80 磅、4 英尺 9 英寸高时）。\n\n所有孩子乘车最安全的位置都是后排。以身作则——你自己和其他大人也都要系好安全带！",
+        "孩子应一直用安全座椅或增高座椅，直到腰带能低平地贴住髋部、肩带能跨过肩膀而不是勒到脸或脖子（通常约 80 磅、4 英尺 9 英寸高时）。",
+        "所有孩子乘车最安全的位置都是后排。以身作则——你自己和其他大人也都要系好安全带！"
+      ],
+      "topic_from": [
+        "safety-for-your-child-5-years/35",
+        "safety-for-your-child-5-years/36",
+        "safety-for-your-child-5-years/37"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 36,
@@ -192,7 +293,8 @@
         5,
         5
       ],
-      "zh_round1": "孩子应一直使用儿童安全座椅或增高座椅，直到腰带能低平地贴在大腿上、肩带能跨过肩膀而不是脸或脖子为止（通常体重大约 80 磅、身高约 4 英尺 9 英寸时）。"
+      "zh_round1": "孩子应一直使用儿童安全座椅或增高座椅，直到腰带能低平地贴在大腿上、肩带能跨过肩膀而不是脸或脖子为止（通常体重大约 80 磅、身高约 4 英尺 9 英寸时）。",
+      "topic_merged_into": "safety-for-your-child-5-years/35"
     },
     {
       "n": 37,
@@ -206,13 +308,14 @@
         5,
         5
       ],
-      "zh_round1": "所有孩子乘车最安全的位置是后排座位。以身作则！确保你自己和其他大人也都系好安全带！"
+      "zh_round1": "所有孩子乘车最安全的位置是后排座位。以身作则！确保你自己和其他大人也都系好安全带！",
+      "topic_merged_into": "safety-for-your-child-5-years/35"
     },
     {
       "n": 40,
       "domain": "安全",
       "en": "Firearm Hazards Children in homes where guns are present are in more danger of being shot by themselves, their friends, or family members than of being injured by an intruder",
-      "zh": "枪支危险：家中有枪的孩子，被自己、朋友或家人射伤的风险，大于被入侵者伤害的风险。",
+      "zh": "枪支危险：家中有枪的孩子，被自己、朋友或家人射伤的风险，大于被入侵者伤害的风险。\n\n最好把所有枪都移出家门。如果一定要留，就空枪存放，和弹药分开上锁。也要问问孩子常去或被照看的人家有没有枪、怎么存放。",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "5 Years",
@@ -220,7 +323,25 @@
         5,
         5
       ],
-      "zh_round1": "枪支危险：家中有枪的孩子，被自己、朋友或家人射伤的危险，要大于被入侵者伤害的危险。"
+      "zh_round1": "枪支危险：家中有枪的孩子，被自己、朋友或家人射伤的危险，要大于被入侵者伤害的危险。",
+      "en_parts": [
+        "Firearm Hazards Children in homes where guns are present are in more danger of being shot by themselves, their friends, or family members than of being injured by an intruder",
+        "It is best to keep all guns out of the home. If you choose to keep a gun, it should be kept unloaded and in a locked place separate from the ammunition. Ask if the homes where your child visits or is cared for have guns and how they are stored"
+      ],
+      "zh_parts": [
+        "枪支危险：家中有枪的孩子，被自己、朋友或家人射伤的风险，大于被入侵者伤害的风险。",
+        "最好把所有枪都移出家门。如果一定要留，就空枪存放，和弹药分开上锁。也要问问孩子常去或被照看的人家有没有枪、怎么存放。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "枪支危险：家中有枪的孩子，被自己、朋友或家人射伤的风险，大于被入侵者伤害的风险。\n\n最好把所有枪都移出家门。如果一定要留，就空枪存放，和弹药分开上锁。也要问问孩子常去或被照看的人家有没有枪、怎么存放。",
+        "最好把所有枪都移出家门。如果一定要留，就空枪存放，和弹药分开上锁。也要问问孩子常去或被照看的人家有没有枪、怎么存放。"
+      ],
+      "topic_from": [
+        "safety-for-your-child-5-years/40",
+        "safety-for-your-child-5-years/42"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 42,
@@ -234,7 +355,8 @@
         5,
         5
       ],
-      "zh_round1": "最好把所有枪支都移出家门。如果选择保留枪支，应使其保持未装填状态，并与弹药分开锁在安全的地方。询问孩子拜访或托管他们的家庭是否有枪、如何存放。"
+      "zh_round1": "最好把所有枪支都移出家门。如果选择保留枪支，应使其保持未装填状态，并与弹药分开锁在安全的地方。询问孩子拜访或托管他们的家庭是否有枪、如何存放。",
+      "topic_merged_into": "safety-for-your-child-5-years/40"
     },
     {
       "n": 46,

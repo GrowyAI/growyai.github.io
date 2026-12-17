@@ -10,12 +10,30 @@
       "n": 1,
       "domain": "运动",
       "en": "Your child’s preschool years are a good time to adopt a healthy, active lifestyle for the entire family",
-      "zh": "学龄前这几年，正是全家养成健康、好动生活方式的好时机。",
+      "zh": "学龄前这几年，正是全家养成健康、好动生活方式的好时机。\n\n孩子四五岁养成的习惯，会影响他今后多年的健康选择。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "孩子的学龄前几年，是让全家养成健康、活跃生活方式的好时机。"
+      "zh_round1": "孩子的学龄前几年，是让全家养成健康、活跃生活方式的好时机。",
+      "en_parts": [
+        "Your child’s preschool years are a good time to adopt a healthy, active lifestyle for the entire family",
+        "The habits your child learns at ages 4 and 5 can shape their health choices for years to come"
+      ],
+      "zh_parts": [
+        "学龄前这几年，正是全家养成健康、好动生活方式的好时机。",
+        "孩子四五岁养成的习惯，会影响他今后多年的健康选择。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "学龄前这几年，正是全家养成健康、好动生活方式的好时机。\n\n孩子四五岁养成的习惯，会影响他今后多年的健康选择。",
+        "孩子四五岁养成的习惯，会影响他今后多年的健康选择。"
+      ],
+      "topic_from": [
+        "keeping-preschoolers-active/1",
+        "keeping-preschoolers-active/2"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 2,
@@ -26,7 +44,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "孩子在四五岁时学会的习惯，会影响他们未来多年的健康选择。"
+      "zh_round1": "孩子在四五岁时学会的习惯，会影响他们未来多年的健康选择。",
+      "topic_merged_into": "keeping-preschoolers-active/1"
     },
     {
       "n": 6,
@@ -57,7 +76,7 @@
       "n": 10,
       "domain": "运动",
       "en": "It’s important for kids this age to be active for at least 3 hours a day. Although some of this activity does happen at school, much still needs to happen while at home",
-      "zh": "这个年龄的孩子，每天至少活动 3 小时，很重要。虽然有些活动在学校完成，但更多还得在家里进行。",
+      "zh": "这个年龄的孩子，每天至少活动 3 小时，很重要。虽然有些活动在学校完成，但更多还得在家里进行。\n\n只要有机会，就鼓励孩子尽情地玩、多动。\n\n学龄前这几年，孩子该练动作技能、提高协调性，把游戏和运动玩得更好。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
@@ -71,7 +90,28 @@
       ],
       "merged_from": [
         "keeping-preschoolers-active/11"
-      ]
+      ],
+      "en_parts": [
+        "It’s important for kids this age to be active for at least 3 hours a day. Although some of this activity does happen at school, much still needs to happen while at home",
+        "Encourage active play whenever possible",
+        "These preschool years are a time when they should be developing their motor skills, improving their coordination and playing games and sports with greater skill"
+      ],
+      "zh_parts": [
+        "这个年龄的孩子，每天至少活动 3 小时，很重要。虽然有些活动在学校完成，但更多还得在家里进行。",
+        "只要有机会，就鼓励孩子尽情地玩、多动。",
+        "学龄前这几年，孩子该练动作技能、提高协调性，把游戏和运动玩得更好。"
+      ],
+      "zh_pre_topic": [
+        "这个年龄的孩子，每天至少活动 3 小时，很重要。虽然有些活动在学校完成，但更多还得在家里进行。\n\n只要有机会，就鼓励孩子尽情地玩、多动。\n\n学龄前这几年，孩子该练动作技能、提高协调性，把游戏和运动玩得更好。",
+        "只要有机会，就鼓励孩子尽情地玩、多动。",
+        "学龄前这几年，孩子该练动作技能、提高协调性，把游戏和运动玩得更好。"
+      ],
+      "topic_from": [
+        "keeping-preschoolers-active/10",
+        "keeping-preschoolers-active/12",
+        "keeping-preschoolers-active/13"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 11,
@@ -95,7 +135,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "只要有可能，就鼓励积极的游戏。"
+      "zh_round1": "只要有可能，就鼓励积极的游戏。",
+      "topic_merged_into": "keeping-preschoolers-active/10"
     },
     {
       "n": 13,
@@ -106,13 +147,14 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "学龄前这几年，是他们应该发展动作技能、改善协调性，并更有技巧地玩游戏和运动的时期。"
+      "zh_round1": "学龄前这几年，是他们应该发展动作技能、改善协调性，并更有技巧地玩游戏和运动的时期。",
+      "topic_merged_into": "keeping-preschoolers-active/10"
     },
     {
       "n": 14,
       "domain": "玩具与活动",
       "en": "Make sure that they have access to age-appropriate play equipment, such as balls and plastic bats that will make exercise fun and something they look forward to doing. Join in. Of course, these play periods must be supervised; keep them away from dangerous situations like running into the street to chase a ball",
-      "zh": "给他适龄的玩具器材，比如球和塑料球棒——这样锻炼才有趣，他才会盼着去玩。当然，玩的时候得有人看着；别让他跑到街上追球这类危险地方。",
+      "zh": "给他适龄的玩具器材，比如球和塑料球棒——这样锻炼才有趣，他才会盼着去玩。当然，玩的时候得有人看着；别让他跑到街上追球这类危险地方。\n\n你自己多运动、多玩起来，就能当他的玩伴和榜样。\n\n尽量让家庭活动也动起来。",
       "kind": "玩具建议",
       "value": "核心",
       "age_label": "preschoolers",
@@ -126,7 +168,28 @@
       ],
       "merged_from": [
         "keeping-preschoolers-active/16"
-      ]
+      ],
+      "en_parts": [
+        "Make sure that they have access to age-appropriate play equipment, such as balls and plastic bats that will make exercise fun and something they look forward to doing. Join in. Of course, these play periods must be supervised; keep them away from dangerous situations like running into the street to chase a ball",
+        "You can serve as a playmate and role model by practicing exercise and active play yourself",
+        "Make an effort to have family time be physically active"
+      ],
+      "zh_parts": [
+        "给他适龄的玩具器材，比如球和塑料球棒——这样锻炼才有趣，他才会盼着去玩。当然，玩的时候得有人看着；别让他跑到街上追球这类危险地方。",
+        "你自己多运动、多玩起来，就能当他的玩伴和榜样。",
+        "尽量让家庭活动也动起来。"
+      ],
+      "zh_pre_topic": [
+        "给他适龄的玩具器材，比如球和塑料球棒——这样锻炼才有趣，他才会盼着去玩。当然，玩的时候得有人看着；别让他跑到街上追球这类危险地方。\n\n你自己多运动、多玩起来，就能当他的玩伴和榜样。\n\n尽量让家庭活动也动起来。",
+        "你自己多运动、多玩起来，就能当他的玩伴和榜样。",
+        "尽量让家庭活动也动起来。"
+      ],
+      "topic_from": [
+        "keeping-preschoolers-active/14",
+        "keeping-preschoolers-active/17",
+        "keeping-preschoolers-active/18"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 16,
@@ -150,7 +213,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "你可以自己锻炼、做积极的游戏，来充当玩伴和榜样。"
+      "zh_round1": "你可以自己锻炼、做积极的游戏，来充当玩伴和榜样。",
+      "topic_merged_into": "keeping-preschoolers-active/14"
     },
     {
       "n": 18,
@@ -161,18 +225,37 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "努力让家庭时光包含身体活动。"
+      "zh_round1": "努力让家庭时光包含身体活动。",
+      "topic_merged_into": "keeping-preschoolers-active/14"
     },
     {
       "n": 21,
       "domain": "运动",
       "en": "Whenever possible, spend time outdoors with your family",
-      "zh": "只要可以，就和家人一起到户外待待。",
+      "zh": "只要可以，就和家人一起到户外待待。\n\n研究表明，置身大自然能延长注意力、改善记忆、促进大脑发育，还能减轻焦虑。",
       "kind": "行动建议",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "只要有可能，就和家人一起待在户外。"
+      "zh_round1": "只要有可能，就和家人一起待在户外。",
+      "en_parts": [
+        "Whenever possible, spend time outdoors with your family",
+        "Research shows that spending time in nature can help to improve attention span, memory, and brain growth, while lessening anxiety"
+      ],
+      "zh_parts": [
+        "只要可以，就和家人一起到户外待待。",
+        "研究表明，置身大自然能延长注意力、改善记忆、促进大脑发育，还能减轻焦虑。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "只要可以，就和家人一起到户外待待。\n\n研究表明，置身大自然能延长注意力、改善记忆、促进大脑发育，还能减轻焦虑。",
+        "研究表明，置身大自然能延长注意力、改善记忆、促进大脑发育，还能减轻焦虑。"
+      ],
+      "topic_from": [
+        "keeping-preschoolers-active/21",
+        "keeping-preschoolers-active/22"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 22,
@@ -183,18 +266,45 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "研究表明，置身大自然能改善注意力持续时间、记忆力和大脑发育，同时减轻焦虑。"
+      "zh_round1": "研究表明，置身大自然能改善注意力持续时间、记忆力和大脑发育，同时减轻焦虑。",
+      "topic_merged_into": "keeping-preschoolers-active/21"
     },
     {
       "n": 24,
       "domain": "屏幕与媒体",
       "en": "Choose screen time wisely",
-      "zh": "屏幕时间要选得聪明",
+      "zh": "屏幕时间要选得聪明\n\n电视、电脑、电子游戏、平板和手机，都在跟更活动的消遣争抢孩子的注意力和时间。\n\n但要记住：多数屏幕活动会让孩子分心，不再去玩更活跃、更有想象力的游戏。\n\n想定好屏幕时间在孩子生活中的位置，先想清楚你对活动、睡眠和家庭时间的目标，再把剩下的时间留给适龄、有建设性的电子内容。（我们的家庭媒体计划能帮忙。）你的参与，能让孩子从这些节目和应用里收获最多。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "明智地选择屏幕时间"
+      "zh_round1": "明智地选择屏幕时间",
+      "en_parts": [
+        "Choose screen time wisely",
+        "Television, computers, video games, tablets and mobile phones all compete with more active pursuits for your child’s attention and time",
+        "But keep in mind that most screen-based pursuits can distract your child from more active or imaginative play",
+        "To decide the role screen time will play in your child’s life, first think about your goals for activity, sleep and family time, then assign some remaining time to age-appropriate, constructive electronic activities. (Our Family Media Plan can help.) Your participation can help your child get the most from these programs and apps"
+      ],
+      "zh_parts": [
+        "屏幕时间要选得聪明",
+        "电视、电脑、电子游戏、平板和手机，都在跟更活动的消遣争抢孩子的注意力和时间。",
+        "但要记住：多数屏幕活动会让孩子分心，不再去玩更活跃、更有想象力的游戏。",
+        "想定好屏幕时间在孩子生活中的位置，先想清楚你对活动、睡眠和家庭时间的目标，再把剩下的时间留给适龄、有建设性的电子内容。（我们的家庭媒体计划能帮忙。）你的参与，能让孩子从这些节目和应用里收获最多。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "屏幕时间要选得聪明\n\n电视、电脑、电子游戏、平板和手机，都在跟更活动的消遣争抢孩子的注意力和时间。\n\n但要记住：多数屏幕活动会让孩子分心，不再去玩更活跃、更有想象力的游戏。\n\n想定好屏幕时间在孩子生活中的位置，先想清楚你对活动、睡眠和家庭时间的目标，再把剩下的时间留给适龄、有建设性的电子内容。（我们的家庭媒体计划能帮忙。）你的参与，能让孩子从这些节目和应用里收获最多。",
+        "电视、电脑、电子游戏、平板和手机，都在跟更活动的消遣争抢孩子的注意力和时间。",
+        "但要记住：多数屏幕活动会让孩子分心，不再去玩更活跃、更有想象力的游戏。",
+        "想定好屏幕时间在孩子生活中的位置，先想清楚你对活动、睡眠和家庭时间的目标，再把剩下的时间留给适龄、有建设性的电子内容。（我们的家庭媒体计划能帮忙。）你的参与，能让孩子从这些节目和应用里收获最多。"
+      ],
+      "topic_from": [
+        "keeping-preschoolers-active/24",
+        "keeping-preschoolers-active/25",
+        "keeping-preschoolers-active/28",
+        "keeping-preschoolers-active/29"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 25,
@@ -205,7 +315,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "电视、电脑、电子游戏、平板和手机，都在和孩子争夺注意力与时间，而这些时间本可用于更活跃的活动。"
+      "zh_round1": "电视、电脑、电子游戏、平板和手机，都在和孩子争夺注意力与时间，而这些时间本可用于更活跃的活动。",
+      "topic_merged_into": "keeping-preschoolers-active/24"
     },
     {
       "n": 28,
@@ -216,7 +327,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "但请记住，大多数屏幕上的活动会分散孩子对更活跃或更具想象力的游戏的注意力。"
+      "zh_round1": "但请记住，大多数屏幕上的活动会分散孩子对更活跃或更具想象力的游戏的注意力。",
+      "topic_merged_into": "keeping-preschoolers-active/24"
     },
     {
       "n": 29,
@@ -227,7 +339,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "要决定屏幕时间在孩子生活中扮演什么角色，先想好你对活动、睡眠和家庭时间的目标，再把剩余时间分配给适龄、有建设性的电子活动。（我们的家庭媒体计划可以提供帮助。）你的参与，能帮助孩子从这些节目和应用中获益最多。"
+      "zh_round1": "要决定屏幕时间在孩子生活中扮演什么角色，先想好你对活动、睡眠和家庭时间的目标，再把剩余时间分配给适龄、有建设性的电子活动。（我们的家庭媒体计划可以提供帮助。）你的参与，能帮助孩子从这些节目和应用中获益最多。",
+      "topic_merged_into": "keeping-preschoolers-active/24"
     }
   ]
 }

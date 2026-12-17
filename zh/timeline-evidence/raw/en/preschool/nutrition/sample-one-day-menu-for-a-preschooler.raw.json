@@ -10,12 +10,30 @@
       "n": 1,
       "domain": "进食与营养",
       "en": "During the preschool years, your child should be eating the same foods as the rest of the family, with an emphasis on those with nutritional value. This includes fresh vegetables and fruits, nonfat or low-fat dairy products (milk, yogurt, cheeses), lean meats (chicken, turkey, fish, lean hamburger), and whole grain cereals and bread",
-      "zh": "学龄前几年，孩子应该和家人吃一样的食物，多挑有营养的。这包括新鲜蔬果、脱脂或低脂乳制品（牛奶、酸奶、奶酪）、瘦肉（鸡肉、火鸡肉、鱼、瘦汉堡肉），以及全谷物麦片和面包。",
+      "zh": "学龄前几年，孩子应该和家人吃一样的食物，多挑有营养的。这包括新鲜蔬果、脱脂或低脂乳制品（牛奶、酸奶、奶酪）、瘦肉（鸡肉、火鸡肉、鱼、瘦汉堡肉），以及全谷物麦片和面包。\n\n同时，限制或去掉孩子饮食里的垃圾食品，含糖饮料也要戒掉。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "学龄前几年，孩子应该和家人吃同样的食物，并侧重有营养价值的那些。这包括新鲜蔬菜和水果、脱脂或低脂乳制品（牛奶、酸奶、奶酪）、瘦肉（鸡肉、火鸡、鱼、瘦汉堡肉），以及全谷物麦片和面包。"
+      "zh_round1": "学龄前几年，孩子应该和家人吃同样的食物，并侧重有营养价值的那些。这包括新鲜蔬菜和水果、脱脂或低脂乳制品（牛奶、酸奶、奶酪）、瘦肉（鸡肉、火鸡、鱼、瘦汉堡肉），以及全谷物麦片和面包。",
+      "en_parts": [
+        "During the preschool years, your child should be eating the same foods as the rest of the family, with an emphasis on those with nutritional value. This includes fresh vegetables and fruits, nonfat or low-fat dairy products (milk, yogurt, cheeses), lean meats (chicken, turkey, fish, lean hamburger), and whole grain cereals and bread",
+        "At the same time, limit or eliminate the junk food in your child's diet, and get rid of sugared beverages as well"
+      ],
+      "zh_parts": [
+        "学龄前几年，孩子应该和家人吃一样的食物，多挑有营养的。这包括新鲜蔬果、脱脂或低脂乳制品（牛奶、酸奶、奶酪）、瘦肉（鸡肉、火鸡肉、鱼、瘦汉堡肉），以及全谷物麦片和面包。",
+        "同时，限制或去掉孩子饮食里的垃圾食品，含糖饮料也要戒掉。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "学龄前几年，孩子应该和家人吃一样的食物，多挑有营养的。这包括新鲜蔬果、脱脂或低脂乳制品（牛奶、酸奶、奶酪）、瘦肉（鸡肉、火鸡肉、鱼、瘦汉堡肉），以及全谷物麦片和面包。\n\n同时，限制或去掉孩子饮食里的垃圾食品，含糖饮料也要戒掉。",
+        "同时，限制或去掉孩子饮食里的垃圾食品，含糖饮料也要戒掉。"
+      ],
+      "topic_from": [
+        "sample-one-day-menu-for-a-preschooler/1",
+        "sample-one-day-menu-for-a-preschooler/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 3,
@@ -26,7 +44,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "同时，限制或去除孩子饮食中的垃圾食品，并戒掉含糖饮料。"
+      "zh_round1": "同时，限制或去除孩子饮食中的垃圾食品，并戒掉含糖饮料。",
+      "topic_merged_into": "sample-one-day-menu-for-a-preschooler/1"
     }
   ]
 }

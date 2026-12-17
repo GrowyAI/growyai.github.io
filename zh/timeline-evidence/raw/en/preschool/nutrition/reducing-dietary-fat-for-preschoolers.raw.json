@@ -10,7 +10,7 @@
       "n": 1,
       "domain": "进食与营养",
       "en": "Parents of preschoolers should not aim for low-fat meals. In fact, research has shown that low-fat diets may actually promote unhealthy weight gain—especially if dietary fats are replaced with added sugars",
-      "zh": "学龄前孩子的家长不必以低脂餐为目标。事实上，研究表明低脂饮食反而可能带来不健康的体重增长——尤其在用添加糖取代膳食脂肪时。",
+      "zh": "学龄前孩子的家长不必以低脂餐为目标。事实上，研究表明低脂饮食反而可能带来不健康的体重增长——尤其在用添加糖取代膳食脂肪时。\n\n为了遏制儿童肥胖率上升，美国儿科学会（AAP）的政策声明《零食、含糖饮料、添加糖与学校》建议：家长看营养要着眼整体，考虑孩子总的饮食模式，而不只是盯住单个食物里的糖、脂肪或某种营养素的含量。\n\n让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子的成长和大脑发育都很关键。所以别想着把脂肪从孩子饮食里去掉，重点应是用健康脂肪替换不健康的脂肪。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
@@ -24,7 +24,28 @@
       ],
       "merged_from": [
         "reducing-dietary-fat-for-preschoolers/2"
-      ]
+      ],
+      "en_parts": [
+        "Parents of preschoolers should not aim for low-fat meals. In fact, research has shown that low-fat diets may actually promote unhealthy weight gain—especially if dietary fats are replaced with added sugars",
+        "In an effort to halt the rising rates of childhood obesity, the American Academy of Pediatrics (AAP) policy statement, Snacks, Sweetened Beverages, Added Sugars, and Schools, recommends families take a broader approach to nutrition, considering children's whole diet pattern—rather than simply the amount of sugar, fat, or specific nutrients in individual foods",
+        "Keep Brain-Booster Fats on the Menu & Cut the Trans Fat Fat is an essential part of a well-balanced diet and critical for your child's growth and brain development. So, instead of trying to cut out fat from your child's diet, focus on replacing unhealthy fats with healthy fats"
+      ],
+      "zh_parts": [
+        "学龄前孩子的家长不必以低脂餐为目标。事实上，研究表明低脂饮食反而可能带来不健康的体重增长——尤其在用添加糖取代膳食脂肪时。",
+        "为了遏制儿童肥胖率上升，美国儿科学会（AAP）的政策声明《零食、含糖饮料、添加糖与学校》建议：家长看营养要着眼整体，考虑孩子总的饮食模式，而不只是盯住单个食物里的糖、脂肪或某种营养素的含量。",
+        "让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子的成长和大脑发育都很关键。所以别想着把脂肪从孩子饮食里去掉，重点应是用健康脂肪替换不健康的脂肪。"
+      ],
+      "zh_pre_topic": [
+        "学龄前孩子的家长不必以低脂餐为目标。事实上，研究表明低脂饮食反而可能带来不健康的体重增长——尤其在用添加糖取代膳食脂肪时。\n\n为了遏制儿童肥胖率上升，美国儿科学会（AAP）的政策声明《零食、含糖饮料、添加糖与学校》建议：家长看营养要着眼整体，考虑孩子总的饮食模式，而不只是盯住单个食物里的糖、脂肪或某种营养素的含量。\n\n让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子的成长和大脑发育都很关键。所以别想着把脂肪从孩子饮食里去掉，重点应是用健康脂肪替换不健康的脂肪。",
+        "为了遏制儿童肥胖率上升，美国儿科学会（AAP）的政策声明《零食、含糖饮料、添加糖与学校》建议：家长看营养要着眼整体，考虑孩子总的饮食模式，而不只是盯住单个食物里的糖、脂肪或某种营养素的含量。",
+        "让「健脑脂肪」留在菜单上，避开反式脂肪：脂肪是均衡饮食的重要部分，对孩子的成长和大脑发育都很关键。所以别想着把脂肪从孩子饮食里去掉，重点应是用健康脂肪替换不健康的脂肪。"
+      ],
+      "topic_from": [
+        "reducing-dietary-fat-for-preschoolers/1",
+        "reducing-dietary-fat-for-preschoolers/3",
+        "reducing-dietary-fat-for-preschoolers/4"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 2,
@@ -48,7 +69,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "为了遏制儿童肥胖率上升，美国儿科学会（AAP）的政策声明《零食、含糖饮料、添加糖与学校》建议家庭采取更宏观的营养视角，考虑孩子的整体饮食模式——而不只是看单个食物中的糖、脂肪或某种特定营养素的含量。"
+      "zh_round1": "为了遏制儿童肥胖率上升，美国儿科学会（AAP）的政策声明《零食、含糖饮料、添加糖与学校》建议家庭采取更宏观的营养视角，考虑孩子的整体饮食模式——而不只是看单个食物中的糖、脂肪或某种特定营养素的含量。",
+      "topic_merged_into": "reducing-dietary-fat-for-preschoolers/1"
     },
     {
       "n": 4,
@@ -68,7 +90,8 @@
       ],
       "merged_from": [
         "reducing-dietary-fat-for-preschoolers/5"
-      ]
+      ],
+      "topic_merged_into": "reducing-dietary-fat-for-preschoolers/1"
     },
     {
       "n": 5,
@@ -87,7 +110,7 @@
       "n": 7,
       "domain": "进食与营养",
       "en": "It is a good idea to routinely include oily fish (i.e., sardines and wild caught salmon) on the family menu. The omega 3 fats in these delicious fish are critical for brain development and are extremely heart healthy",
-      "zh": "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。",
+      "zh": "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。\n\n加些橄榄油、椰子油、牛油果和真正的黄油这类健康脂肪，饭菜会更香、更顶饱。",
       "kind": "行动建议",
       "value": "辅助",
       "age_label": "preschoolers",
@@ -101,7 +124,24 @@
       ],
       "merged_from": [
         "reducing-dietary-fat-for-preschoolers/8"
-      ]
+      ],
+      "en_parts": [
+        "It is a good idea to routinely include oily fish (i.e., sardines and wild caught salmon) on the family menu. The omega 3 fats in these delicious fish are critical for brain development and are extremely heart healthy",
+        "The addition of healthy fats such as olive oil, coconut oil, avocado, and real butter results in meals that are more delicious and satisfying"
+      ],
+      "zh_parts": [
+        "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。",
+        "加些橄榄油、椰子油、牛油果和真正的黄油这类健康脂肪，饭菜会更香、更顶饱。"
+      ],
+      "zh_pre_topic": [
+        "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。\n\n加些橄榄油、椰子油、牛油果和真正的黄油这类健康脂肪，饭菜会更香、更顶饱。",
+        "加些橄榄油、椰子油、牛油果和真正的黄油这类健康脂肪，饭菜会更香、更顶饱。"
+      ],
+      "topic_from": [
+        "reducing-dietary-fat-for-preschoolers/7",
+        "reducing-dietary-fat-for-preschoolers/17"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 8,
@@ -131,12 +171,30 @@
       "n": 11,
       "domain": "进食与营养",
       "en": "Trans fat, however, is one type of fat to try to avoid completely",
-      "zh": "不过有一种脂肪要尽量完全避开，那就是反式脂肪。",
+      "zh": "不过有一种脂肪要尽量完全避开，那就是反式脂肪。\n\n看营养成分标签上的配料表，凡是标有「部分氢化油」或「植物起酥油」的产品，都别买回家。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "不过，反式脂肪是一种应尽量完全避免的脂肪。"
+      "zh_round1": "不过，反式脂肪是一种应尽量完全避免的脂肪。",
+      "en_parts": [
+        "Trans fat, however, is one type of fat to try to avoid completely",
+        "Check the nutrition facts label for the list of ingredients and avoid bringing any products that list \"partially hydrogenated oils\" or \"vegetable shortening\" into your home"
+      ],
+      "zh_parts": [
+        "不过有一种脂肪要尽量完全避开，那就是反式脂肪。",
+        "看营养成分标签上的配料表，凡是标有「部分氢化油」或「植物起酥油」的产品，都别买回家。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "不过有一种脂肪要尽量完全避开，那就是反式脂肪。\n\n看营养成分标签上的配料表，凡是标有「部分氢化油」或「植物起酥油」的产品，都别买回家。",
+        "看营养成分标签上的配料表，凡是标有「部分氢化油」或「植物起酥油」的产品，都别买回家。"
+      ],
+      "topic_from": [
+        "reducing-dietary-fat-for-preschoolers/11",
+        "reducing-dietary-fat-for-preschoolers/13"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 13,
@@ -147,18 +205,37 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "查看营养成分标签上的配料表，不要购买任何标有「部分氢化油」或「植物起酥油」的产品回家。"
+      "zh_round1": "查看营养成分标签上的配料表，不要购买任何标有「部分氢化油」或「植物起酥油」的产品回家。",
+      "topic_merged_into": "reducing-dietary-fat-for-preschoolers/11"
     },
     {
       "n": 14,
       "domain": "进食与营养",
       "en": "Simple Meal Ideas for Preschoolers A balanced meal for your child should consist of a protein source, a generous serving of non-starchy vegetables, and a bit of whole grain or a starchy vegetable",
-      "zh": "学龄前孩子的简单配餐：一顿均衡饭应有蛋白质来源、一大份非淀粉类蔬菜，再加少量全谷物或淀粉类蔬菜。",
+      "zh": "学龄前孩子的简单配餐：一顿均衡饭应有蛋白质来源、一大份非淀粉类蔬菜，再加少量全谷物或淀粉类蔬菜。\n\n饭后来一小份当季水果当甜点，能让这顿饭更完整。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "学龄前儿童的简单餐食搭配：孩子的一顿均衡餐，应包括一份蛋白质来源、一大份非淀粉类蔬菜，以及少量全谷物或淀粉类蔬菜。"
+      "zh_round1": "学龄前儿童的简单餐食搭配：孩子的一顿均衡餐，应包括一份蛋白质来源、一大份非淀粉类蔬菜，以及少量全谷物或淀粉类蔬菜。",
+      "en_parts": [
+        "Simple Meal Ideas for Preschoolers A balanced meal for your child should consist of a protein source, a generous serving of non-starchy vegetables, and a bit of whole grain or a starchy vegetable",
+        "A small serving of seasonal fruit for dessert helps to round out the meal"
+      ],
+      "zh_parts": [
+        "学龄前孩子的简单配餐：一顿均衡饭应有蛋白质来源、一大份非淀粉类蔬菜，再加少量全谷物或淀粉类蔬菜。",
+        "饭后来一小份当季水果当甜点，能让这顿饭更完整。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "学龄前孩子的简单配餐：一顿均衡饭应有蛋白质来源、一大份非淀粉类蔬菜，再加少量全谷物或淀粉类蔬菜。\n\n饭后来一小份当季水果当甜点，能让这顿饭更完整。",
+        "饭后来一小份当季水果当甜点，能让这顿饭更完整。"
+      ],
+      "topic_from": [
+        "reducing-dietary-fat-for-preschoolers/14",
+        "reducing-dietary-fat-for-preschoolers/15"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 15,
@@ -169,7 +246,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "餐后吃一小份当季水果作甜点，能让这顿饭更完整。"
+      "zh_round1": "餐后吃一小份当季水果作甜点，能让这顿饭更完整。",
+      "topic_merged_into": "reducing-dietary-fat-for-preschoolers/14"
     },
     {
       "n": 17,
@@ -180,13 +258,14 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "加入橄榄油、椰子油、牛油果和真正的黄油等健康脂肪，会让饭菜更美味、更有满足感。"
+      "zh_round1": "加入橄榄油、椰子油、牛油果和真正的黄油等健康脂肪，会让饭菜更美味、更有满足感。",
+      "topic_merged_into": "reducing-dietary-fat-for-preschoolers/7"
     },
     {
       "n": 21,
       "domain": "进食与营养",
       "en": "\"Can I Have a Snack?\" Planning mid-day snacks after preschool or child care can help prevent overeating at meal time. Steer clear of heavily processed, carbs such as pretzels, cereals, and flavored fish-shaped crackers—these do nothing to satisfy your child's hunger",
-      "zh": "「我能吃点心吗？」放学或托儿结束后安排点下午点心，能防止孩子正餐时吃过量。别给深度加工的碳水化合物，比如椒盐卷饼、麦片、调味鱼形饼干——这些根本不解饿。",
+      "zh": "「我能吃点心吗？」放学或托儿结束后安排点下午点心，能防止孩子正餐时吃过量。别给深度加工的碳水化合物，比如椒盐卷饼、麦片、调味鱼形饼干——这些根本不解饿。\n\n不妨换成以蛋白质为主、含所需脂肪的食物，让孩子撑到下一餐。\n\n让孩子有满足感的点心：苹果片配花生酱、葵花籽酱或杏仁酱；希腊酸奶（全脂或 2% 牛奶）配水果，或原味配切碎、捣碎的水果；水煮蛋单吃或配点新鲜水果；小块生蔬菜配鹰嘴豆泥；小奶酪块配两到三块全谷物饼干。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
@@ -200,7 +279,28 @@
       ],
       "merged_from": [
         "reducing-dietary-fat-for-preschoolers/22"
-      ]
+      ],
+      "en_parts": [
+        "\"Can I Have a Snack?\" Planning mid-day snacks after preschool or child care can help prevent overeating at meal time. Steer clear of heavily processed, carbs such as pretzels, cereals, and flavored fish-shaped crackers—these do nothing to satisfy your child's hunger",
+        "Instead, try serving protein-based foods that offer the needed fats hold your preschooler over until the next meal",
+        "Satisfying snacks for preschoolers: A few apple slices with peanut butter, sunflower seed butter, almond butter, etc. Whole or 2% milk Greek yogurt with fruit (or plain with sliced or mashed fruit) Boiled egg served alone or with a bit of fresh fruit Small bite sized pieces of raw veggies served with hummus Small cheese cubes with 2 to 3 whole grain crackers"
+      ],
+      "zh_parts": [
+        "「我能吃点心吗？」放学或托儿结束后安排点下午点心，能防止孩子正餐时吃过量。别给深度加工的碳水化合物，比如椒盐卷饼、麦片、调味鱼形饼干——这些根本不解饿。",
+        "不妨换成以蛋白质为主、含所需脂肪的食物，让孩子撑到下一餐。",
+        "让孩子有满足感的点心：苹果片配花生酱、葵花籽酱或杏仁酱；希腊酸奶（全脂或 2% 牛奶）配水果，或原味配切碎、捣碎的水果；水煮蛋单吃或配点新鲜水果；小块生蔬菜配鹰嘴豆泥；小奶酪块配两到三块全谷物饼干。"
+      ],
+      "zh_pre_topic": [
+        "「我能吃点心吗？」放学或托儿结束后安排点下午点心，能防止孩子正餐时吃过量。别给深度加工的碳水化合物，比如椒盐卷饼、麦片、调味鱼形饼干——这些根本不解饿。\n\n不妨换成以蛋白质为主、含所需脂肪的食物，让孩子撑到下一餐。\n\n让孩子有满足感的点心：苹果片配花生酱、葵花籽酱或杏仁酱；希腊酸奶（全脂或 2% 牛奶）配水果，或原味配切碎、捣碎的水果；水煮蛋单吃或配点新鲜水果；小块生蔬菜配鹰嘴豆泥；小奶酪块配两到三块全谷物饼干。",
+        "不妨换成以蛋白质为主、含所需脂肪的食物，让孩子撑到下一餐。",
+        "让孩子有满足感的点心：苹果片配花生酱、葵花籽酱或杏仁酱；希腊酸奶（全脂或 2% 牛奶）配水果，或原味配切碎、捣碎的水果；水煮蛋单吃或配点新鲜水果；小块生蔬菜配鹰嘴豆泥；小奶酪块配两到三块全谷物饼干。"
+      ],
+      "topic_from": [
+        "reducing-dietary-fat-for-preschoolers/21",
+        "reducing-dietary-fat-for-preschoolers/23",
+        "reducing-dietary-fat-for-preschoolers/24"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 22,
@@ -224,7 +324,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "相反，试着提供以蛋白质为基础、含所需脂肪的食物，让孩子撑到下一餐。"
+      "zh_round1": "相反，试着提供以蛋白质为基础、含所需脂肪的食物，让孩子撑到下一餐。",
+      "topic_merged_into": "reducing-dietary-fat-for-preschoolers/21"
     },
     {
       "n": 24,
@@ -235,18 +336,37 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "适合学龄前孩子的、有满足感的点心：苹果片配花生酱、葵花籽酱或杏仁酱等；全脂或 2% 牛奶的希腊酸奶配水果（或原味配切片/捣碎水果）；水煮蛋单独吃或配一点新鲜水果；小块的生蔬菜配鹰嘴豆泥；小奶酪块配两到三块全谷物饼干。"
+      "zh_round1": "适合学龄前孩子的、有满足感的点心：苹果片配花生酱、葵花籽酱或杏仁酱等；全脂或 2% 牛奶的希腊酸奶配水果（或原味配切片/捣碎水果）；水煮蛋单独吃或配一点新鲜水果；小块的生蔬菜配鹰嘴豆泥；小奶酪块配两到三块全谷物饼干。",
+      "topic_merged_into": "reducing-dietary-fat-for-preschoolers/21"
     },
     {
       "n": 25,
       "domain": "进食与营养",
       "en": "As your child establishes food preferences, be sure to pave the way for good habits by being a good role model",
-      "zh": "孩子正在形成食物偏好，这时你当好榜样，就是给好习惯铺路。",
+      "zh": "孩子正在形成食物偏好，这时你当好榜样，就是给好习惯铺路。\n\n多提供有营养的食物，少让孩子接触低营养食物，能帮他学会欣赏并作出好的食物选择。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "在孩子形成食物偏好的过程中，一定要以身作则，为良好习惯铺路。"
+      "zh_round1": "在孩子形成食物偏好的过程中，一定要以身作则，为良好习惯铺路。",
+      "en_parts": [
+        "As your child establishes food preferences, be sure to pave the way for good habits by being a good role model",
+        "Offering a variety of nutritious foods and limiting your child's access to low-nutrient foods can help him or her learn to appreciate and make good food choices"
+      ],
+      "zh_parts": [
+        "孩子正在形成食物偏好，这时你当好榜样，就是给好习惯铺路。",
+        "多提供有营养的食物，少让孩子接触低营养食物，能帮他学会欣赏并作出好的食物选择。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子正在形成食物偏好，这时你当好榜样，就是给好习惯铺路。\n\n多提供有营养的食物，少让孩子接触低营养食物，能帮他学会欣赏并作出好的食物选择。",
+        "多提供有营养的食物，少让孩子接触低营养食物，能帮他学会欣赏并作出好的食物选择。"
+      ],
+      "topic_from": [
+        "reducing-dietary-fat-for-preschoolers/25",
+        "reducing-dietary-fat-for-preschoolers/26"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 26,
@@ -257,7 +377,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "提供多种营养食物，并限制孩子接触低营养食物，能帮助他们学会欣赏并作出好的食物选择。"
+      "zh_round1": "提供多种营养食物，并限制孩子接触低营养食物，能帮助他们学会欣赏并作出好的食物选择。",
+      "topic_merged_into": "reducing-dietary-fat-for-preschoolers/25"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "n": 1,
       "domain": "语言",
       "en": "Your three-year-old will spend most of her waking hours questioning everything that happens around her. She loves to ask “Why do I have to . . . ?” and she’ll pay close attention to your answers as long as they’re simple and to the point. Don’t feel that you have to explain your rules fully; she can’t yet understand such reasoning and isn’t interested in it anyway",
-      "zh": "三岁孩子醒着时，大部分时间都在追问身边发生的一切。她爱问「为什么我必须……？」只要回答简单、说到点上，她就会认真听。不必把规则解释得面面俱到；她还理解不了这些道理，本来也不感兴趣。",
+      "zh": "三岁孩子醒着时，大部分时间都在追问身边发生的一切。她爱问「为什么我必须……？」只要回答简单、说到点上，她就会认真听。不必把规则解释得面面俱到；她还理解不了这些道理，本来也不感兴趣。\n\n告诉她「这对你好」「这样你不会受伤」，比详细解释更容易让她明白。\n\n更抽象的「为什么」问题更难回答：一是每天可能有成百上千个，二是有些根本没答案，至少你不知道。比如「太阳为什么会发光？」「狗为什么不能跟我说话？」，你可以说不知道，也可以找本相关的书，和她一起找答案。\n\n认真对待这些问题，能帮孩子长知识、满足好奇心，还能让她学会更清楚地思考。\n\n除了探索实际概念，你还会发现四岁孩子大概会问很多「大问题」：世界从哪来、死亡是怎么回事、太阳和天空由什么构成。遇到这类问题别编答案，改用讲这些主题的儿童读物。当地图书馆应该能推荐适合年龄的书来帮你。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "preschool children",
@@ -26,7 +26,36 @@
       "merged_from": [
         "cognitive-development-in-preschool-children/2",
         "cognitive-development-in-preschool-children/3"
-      ]
+      ],
+      "en_parts": [
+        "Your three-year-old will spend most of her waking hours questioning everything that happens around her. She loves to ask “Why do I have to . . . ?” and she’ll pay close attention to your answers as long as they’re simple and to the point. Don’t feel that you have to explain your rules fully; she can’t yet understand such reasoning and isn’t interested in it anyway",
+        "Instead, telling her to do something “because it’s good for you” or “so you don’t get hurt” will make more sense to her than a detailed explanation",
+        "Your child’s more abstract “why” questions may be more difficult, partly because there may be hundreds of them each day and also because some of them have no answers—or none that you know. If the question is “Why does the sun shine?” or “Why can’t the dog talk to me?” you can answer that you don’t know, or invite her to look into the question further by finding a book about the sun or about dogs",
+        "Be sure to take these questions seriously. As you do, you help broaden your child’s knowledge, feed her curiosity, and teach her to think more clearly",
+        "You’ll also find that, in addition to exploring practical ideas, your four-year-old probably will ask many “universal” questions about subjects such as the origin of the world, death and dying, and the composition of the sun and the sky. Now, for example, is when you’ll hear the classic question “Why is the sky blue?” Like so many other parents, you may have trouble answering these questions, particularly in simple language your child will understand. As you grapple with these issues, don’t make up answers; rely instead on children’s books that deal with them. Your local library should be able to recommend age-appropriate books to help you"
+      ],
+      "zh_parts": [
+        "三岁孩子醒着时，大部分时间都在追问身边发生的一切。她爱问「为什么我必须……？」只要回答简单、说到点上，她就会认真听。不必把规则解释得面面俱到；她还理解不了这些道理，本来也不感兴趣。",
+        "告诉她「这对你好」「这样你不会受伤」，比详细解释更容易让她明白。",
+        "更抽象的「为什么」问题更难回答：一是每天可能有成百上千个，二是有些根本没答案，至少你不知道。比如「太阳为什么会发光？」「狗为什么不能跟我说话？」，你可以说不知道，也可以找本相关的书，和她一起找答案。",
+        "认真对待这些问题，能帮孩子长知识、满足好奇心，还能让她学会更清楚地思考。",
+        "除了探索实际概念，你还会发现四岁孩子大概会问很多「大问题」：世界从哪来、死亡是怎么回事、太阳和天空由什么构成。遇到这类问题别编答案，改用讲这些主题的儿童读物。当地图书馆应该能推荐适合年龄的书来帮你。"
+      ],
+      "zh_pre_topic": [
+        "三岁孩子醒着时，大部分时间都在追问身边发生的一切。她爱问「为什么我必须……？」只要回答简单、说到点上，她就会认真听。不必把规则解释得面面俱到；她还理解不了这些道理，本来也不感兴趣。\n\n告诉她「这对你好」「这样你不会受伤」，比详细解释更容易让她明白。\n\n更抽象的「为什么」问题更难回答：一是每天可能有成百上千个，二是有些根本没答案，至少你不知道。比如「太阳为什么会发光？」「狗为什么不能跟我说话？」，你可以说不知道，也可以找本相关的书，和她一起找答案。\n\n认真对待这些问题，能帮孩子长知识、满足好奇心，还能让她学会更清楚地思考。\n\n除了探索实际概念，你还会发现四岁孩子大概会问很多「大问题」：世界从哪来、死亡是怎么回事、太阳和天空由什么构成。遇到这类问题别编答案，改用讲这些主题的儿童读物。当地图书馆应该能推荐适合年龄的书来帮你。",
+        "告诉她「这对你好」「这样你不会受伤」，比详细解释更容易让她明白。",
+        "更抽象的「为什么」问题更难回答：一是每天可能有成百上千个，二是有些根本没答案，至少你不知道。比如「太阳为什么会发光？」「狗为什么不能跟我说话？」，你可以说不知道，也可以找本相关的书，和她一起找答案。",
+        "认真对待这些问题，能帮孩子长知识、满足好奇心，还能让她学会更清楚地思考。",
+        "除了探索实际概念，你还会发现四岁孩子大概会问很多「大问题」：世界从哪来、死亡是怎么回事、太阳和天空由什么构成。遇到这类问题别编答案，改用讲这些主题的儿童读物。当地图书馆应该能推荐适合年龄的书来帮你。"
+      ],
+      "topic_from": [
+        "cognitive-development-in-preschool-children/1",
+        "cognitive-development-in-preschool-children/5",
+        "cognitive-development-in-preschool-children/6",
+        "cognitive-development-in-preschool-children/8",
+        "cognitive-development-in-preschool-children/37"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 2,
@@ -63,7 +92,8 @@
       "value": "辅助",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "比起详细的解释，告诉她「因为这对你好」或「这样你就不会受伤」，她反而更容易明白。"
+      "zh_round1": "比起详细的解释，告诉她「因为这对你好」或「这样你就不会受伤」，她反而更容易明白。",
+      "topic_merged_into": "cognitive-development-in-preschool-children/1"
     },
     {
       "n": 6,
@@ -83,7 +113,8 @@
       ],
       "merged_from": [
         "cognitive-development-in-preschool-children/7"
-      ]
+      ],
+      "topic_merged_into": "cognitive-development-in-preschool-children/1"
     },
     {
       "n": 7,
@@ -107,18 +138,41 @@
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "一定要认真对待这些问题。这样做能帮孩子拓宽知识面、满足好奇心，并学会更清晰地思考。"
+      "zh_round1": "一定要认真对待这些问题。这样做能帮孩子拓宽知识面、满足好奇心，并学会更清晰地思考。",
+      "topic_merged_into": "cognitive-development-in-preschool-children/1"
     },
     {
       "n": 10,
       "domain": "认知",
       "en": "When your three-year-old is faced with specific learning challenges, you’ll find her reasoning still rather one-sided. She can’t yet see an issue from two angles, nor can she solve problems that require her to look at more than one factor at the same time",
-      "zh": "面对具体的学习任务，三岁孩子的推理还很单一：她不会从两个角度看问题，也解决不了要同时考虑多个因素的问题。",
+      "zh": "面对具体的学习任务，三岁孩子的推理还很单一：她不会从两个角度看问题，也解决不了要同时考虑多个因素的问题。\n\n大约七岁，孩子才明白：下结论前要从多个方面看问题。\n\n大约三岁，孩子的时间概念清楚多了。她知道自己的日常作息，也会努力弄清别人的作息。她知道节日、生日这类特别的事会时不时发生；但就算能告诉你自己几岁，她对「一年有多长」仍没有真正概念。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "当三岁孩子面对具体学习任务时，你会发现她的推理仍相当单方面：她还无法从两个角度看问题，也解决不了需要同时考虑多个因素的问题。"
+      "zh_round1": "当三岁孩子面对具体学习任务时，你会发现她的推理仍相当单方面：她还无法从两个角度看问题，也解决不了需要同时考虑多个因素的问题。",
+      "en_parts": [
+        "When your three-year-old is faced with specific learning challenges, you’ll find her reasoning still rather one-sided. She can’t yet see an issue from two angles, nor can she solve problems that require her to look at more than one factor at the same time",
+        "At around age seven, children finally understand that they have to look at multiple aspects of a problem before arriving at an answer",
+        "At about three years of age, your child’s sense of time will become much clearer. Now she’ll know her own daily routine and will try hard to figure out the routines of others. For example, she may eagerly watch for the mail carrier who arrives every day, but be perplexed that trash is picked up only one day out of seven. She’ll understand that certain special events, such as holidays and birthdays, occur every once in a while, but even if she can tell you how old she is, she’ll have no real sense of the length of a year"
+      ],
+      "zh_parts": [
+        "面对具体的学习任务，三岁孩子的推理还很单一：她不会从两个角度看问题，也解决不了要同时考虑多个因素的问题。",
+        "大约七岁，孩子才明白：下结论前要从多个方面看问题。",
+        "大约三岁，孩子的时间概念清楚多了。她知道自己的日常作息，也会努力弄清别人的作息。她知道节日、生日这类特别的事会时不时发生；但就算能告诉你自己几岁，她对「一年有多长」仍没有真正概念。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "面对具体的学习任务，三岁孩子的推理还很单一：她不会从两个角度看问题，也解决不了要同时考虑多个因素的问题。\n\n大约七岁，孩子才明白：下结论前要从多个方面看问题。\n\n大约三岁，孩子的时间概念清楚多了。她知道自己的日常作息，也会努力弄清别人的作息。她知道节日、生日这类特别的事会时不时发生；但就算能告诉你自己几岁，她对「一年有多长」仍没有真正概念。",
+        "大约七岁，孩子才明白：下结论前要从多个方面看问题。",
+        "大约三岁，孩子的时间概念清楚多了。她知道自己的日常作息，也会努力弄清别人的作息。她知道节日、生日这类特别的事会时不时发生；但就算能告诉你自己几岁，她对「一年有多长」仍没有真正概念。"
+      ],
+      "topic_from": [
+        "cognitive-development-in-preschool-children/10",
+        "cognitive-development-in-preschool-children/15",
+        "cognitive-development-in-preschool-children/16"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 15,
@@ -129,7 +183,8 @@
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "大约七岁时，孩子终于明白，得出结论前需要从多个方面审视问题。"
+      "zh_round1": "大约七岁时，孩子终于明白，得出结论前需要从多个方面审视问题。",
+      "topic_merged_into": "cognitive-development-in-preschool-children/10"
     },
     {
       "n": 16,
@@ -149,7 +204,8 @@
       ],
       "merged_from": [
         "cognitive-development-in-preschool-children/19"
-      ]
+      ],
+      "topic_merged_into": "cognitive-development-in-preschool-children/10"
     },
     {
       "n": 19,
@@ -179,7 +235,7 @@
       "n": 22,
       "domain": "认知",
       "en": "By age four, your child is beginning to explore many basic concepts that will be taught in greater detail in school. For example, he now understands that the day is divided into morning, afternoon, and night, and that there are different seasons",
-      "zh": "到四岁，孩子开始接触许多基础概念，这些以后在学校会学得更细。比如，他知道一天分上午、下午和晚上，也知道有不同的季节。",
+      "zh": "到四岁，孩子开始接触许多基础概念，这些以后在学校会学得更细。比如，他知道一天分上午、下午和晚上，也知道有不同的季节。\n\n到五岁上幼儿园前，他可能知道一周有哪几天，也知道一天由小时和分钟计算。他也可能懂一些基本概念：数数、字母表、大小关系（大和小）、几何图形的名称。有很多好童书能讲这些概念，但不必急着教。这么早学会没好处；现在逼他表现，到学校反而可能抗拒学习。\n\n所以这个年龄要让孩子发现学习的乐趣，这样开始正式教育时，他才有内在动力。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschool children",
@@ -193,7 +249,28 @@
       ],
       "merged_from": [
         "cognitive-development-in-preschool-children/23"
-      ]
+      ],
+      "en_parts": [
+        "By age four, your child is beginning to explore many basic concepts that will be taught in greater detail in school. For example, he now understands that the day is divided into morning, afternoon, and night, and that there are different seasons",
+        "By the time he’s five and entering kindergarten, he may know some days of the week and that each day is measured in hours and minutes. He also may comprehend the essential ideas of counting, the alphabet, size relationships (big versus small), and the names of geometric shapes. There are many good children’s books that illustrate these concepts, but don’t feel compelled to rush things. There’s no advantage to him learning them this early, and if he feels pressured to perform now, he actually may resist learning when he gets to school",
+        "At this age, then, your child should be discovering the joy of learning so that he will be self- motivated when his formal education begins"
+      ],
+      "zh_parts": [
+        "到四岁，孩子开始接触许多基础概念，这些以后在学校会学得更细。比如，他知道一天分上午、下午和晚上，也知道有不同的季节。",
+        "到五岁上幼儿园前，他可能知道一周有哪几天，也知道一天由小时和分钟计算。他也可能懂一些基本概念：数数、字母表、大小关系（大和小）、几何图形的名称。有很多好童书能讲这些概念，但不必急着教。这么早学会没好处；现在逼他表现，到学校反而可能抗拒学习。",
+        "所以这个年龄要让孩子发现学习的乐趣，这样开始正式教育时，他才有内在动力。"
+      ],
+      "zh_pre_topic": [
+        "到四岁，孩子开始接触许多基础概念，这些以后在学校会学得更细。比如，他知道一天分上午、下午和晚上，也知道有不同的季节。\n\n到五岁上幼儿园前，他可能知道一周有哪几天，也知道一天由小时和分钟计算。他也可能懂一些基本概念：数数、字母表、大小关系（大和小）、几何图形的名称。有很多好童书能讲这些概念，但不必急着教。这么早学会没好处；现在逼他表现，到学校反而可能抗拒学习。\n\n所以这个年龄要让孩子发现学习的乐趣，这样开始正式教育时，他才有内在动力。",
+        "到五岁上幼儿园前，他可能知道一周有哪几天，也知道一天由小时和分钟计算。他也可能懂一些基本概念：数数、字母表、大小关系（大和小）、几何图形的名称。有很多好童书能讲这些概念，但不必急着教。这么早学会没好处；现在逼他表现，到学校反而可能抗拒学习。",
+        "所以这个年龄要让孩子发现学习的乐趣，这样开始正式教育时，他才有内在动力。"
+      ],
+      "topic_from": [
+        "cognitive-development-in-preschool-children/22",
+        "cognitive-development-in-preschool-children/24",
+        "cognitive-development-in-preschool-children/36"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 23,
@@ -228,7 +305,8 @@
       "merged_from": [
         "cognitive-development-in-preschool-children/25",
         "cognitive-development-in-preschool-children/26"
-      ]
+      ],
+      "topic_merged_into": "cognitive-development-in-preschool-children/22"
     },
     {
       "n": 25,
@@ -260,7 +338,7 @@
       "n": 28,
       "domain": "认知",
       "en": "The best approach is to offer your child a wide range of learning opportunities. For instance, this is the perfect age to introduce him to zoos and museums, if you haven’t done so already. Many museums have special sections designed for children, where he can actively experience the learning process",
-      "zh": "最好的办法是给孩子丰富多样的学习机会。比如这个年龄正适合带他去动物园和博物馆（如果还没去过）。很多博物馆有儿童专区，他能在那里亲身体验学习过程。",
+      "zh": "最好的办法是给孩子丰富多样的学习机会。比如这个年龄正适合带他去动物园和博物馆（如果还没去过）。很多博物馆有儿童专区，他能在那里亲身体验学习过程。\n\n同时，要尊重他特别的兴趣和天赋。孩子如果有艺术天赋，带他去艺术博物馆、画廊，或让他试试学龄前美术课。如果他最喜欢机器和恐龙，带他去自然历史博物馆，帮他学做模型，给他能动手拼出自己机器的拼装套件。\n\n不管他有什么兴趣，都可以用书帮他找答案、进一步开阔眼界。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschool children",
@@ -274,7 +352,28 @@
       ],
       "merged_from": [
         "cognitive-development-in-preschool-children/29"
-      ]
+      ],
+      "en_parts": [
+        "The best approach is to offer your child a wide range of learning opportunities. For instance, this is the perfect age to introduce him to zoos and museums, if you haven’t done so already. Many museums have special sections designed for children, where he can actively experience the learning process",
+        "At the same time, you should respect his special interests and talents. If your child seems very artistic, take him to art museums and galleries, or let him try a preschool art class. Also, if you know an artist, take him for a visit so he can see what a studio is like. If he’s most interested in machines and dinosaurs, take him to the natural history museum, help him learn to build models, and provide him with construction kits that allow him to create his own machines",
+        "Whatever his interests, you can use books to help answer his questions and open his horizons even further"
+      ],
+      "zh_parts": [
+        "最好的办法是给孩子丰富多样的学习机会。比如这个年龄正适合带他去动物园和博物馆（如果还没去过）。很多博物馆有儿童专区，他能在那里亲身体验学习过程。",
+        "同时，要尊重他特别的兴趣和天赋。孩子如果有艺术天赋，带他去艺术博物馆、画廊，或让他试试学龄前美术课。如果他最喜欢机器和恐龙，带他去自然历史博物馆，帮他学做模型，给他能动手拼出自己机器的拼装套件。",
+        "不管他有什么兴趣，都可以用书帮他找答案、进一步开阔眼界。"
+      ],
+      "zh_pre_topic": [
+        "最好的办法是给孩子丰富多样的学习机会。比如这个年龄正适合带他去动物园和博物馆（如果还没去过）。很多博物馆有儿童专区，他能在那里亲身体验学习过程。\n\n同时，要尊重他特别的兴趣和天赋。孩子如果有艺术天赋，带他去艺术博物馆、画廊，或让他试试学龄前美术课。如果他最喜欢机器和恐龙，带他去自然历史博物馆，帮他学做模型，给他能动手拼出自己机器的拼装套件。\n\n不管他有什么兴趣，都可以用书帮他找答案、进一步开阔眼界。",
+        "同时，要尊重他特别的兴趣和天赋。孩子如果有艺术天赋，带他去艺术博物馆、画廊，或让他试试学龄前美术课。如果他最喜欢机器和恐龙，带他去自然历史博物馆，帮他学做模型，给他能动手拼出自己机器的拼装套件。",
+        "不管他有什么兴趣，都可以用书帮他找答案、进一步开阔眼界。"
+      ],
+      "topic_from": [
+        "cognitive-development-in-preschool-children/28",
+        "cognitive-development-in-preschool-children/31",
+        "cognitive-development-in-preschool-children/35"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 29,
@@ -309,7 +408,8 @@
       "merged_from": [
         "cognitive-development-in-preschool-children/32",
         "cognitive-development-in-preschool-children/34"
-      ]
+      ],
+      "topic_merged_into": "cognitive-development-in-preschool-children/28"
     },
     {
       "n": 32,
@@ -346,7 +446,8 @@
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "无论他兴趣何在，你都可以借助书籍帮他回答问题，进一步开阔眼界。"
+      "zh_round1": "无论他兴趣何在，你都可以借助书籍帮他回答问题，进一步开阔眼界。",
+      "topic_merged_into": "cognitive-development-in-preschool-children/28"
     },
     {
       "n": 36,
@@ -357,7 +458,8 @@
       "value": "核心",
       "age_label": "preschool children",
       "age_years": [],
-      "zh_round1": "因此在这个年龄，孩子应该发现学习的乐趣，这样正式教育开始时他才会有内在动力。"
+      "zh_round1": "因此在这个年龄，孩子应该发现学习的乐趣，这样正式教育开始时他才会有内在动力。",
+      "topic_merged_into": "cognitive-development-in-preschool-children/22"
     },
     {
       "n": 37,
@@ -379,7 +481,8 @@
       "merged_from": [
         "cognitive-development-in-preschool-children/39",
         "cognitive-development-in-preschool-children/40"
-      ]
+      ],
+      "topic_merged_into": "cognitive-development-in-preschool-children/1"
     },
     {
       "n": 39,

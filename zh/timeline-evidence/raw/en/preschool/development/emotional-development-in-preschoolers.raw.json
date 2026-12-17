@@ -10,7 +10,7 @@
       "n": 1,
       "domain": "社交情绪",
       "en": "Your three-year-old’s vivid fantasy life will help her explore and come to terms with a wide range of emotions, from love and dependency to anger, protest, and fear. She’ll not only take on various identities herself, but also she’ll often assign living qualities and emotions to inanimate objects, such as a tree, a clock, a truck, or the moon. Ask her why the moon comes out at night, for example, and she might reply, “To say hello to me.” From time to time, expect your preschooler to introduce you to one of her imaginary friends. Some children have a single make-believe companion for as long as six months; some change pretend playmates every day, while still others never have one at all or prefer imaginary animals instead. Don’t be concerned that these phantom friends may signal loneliness or emotional upset; they’re actually a very creative way for your child to sample different activities, lines of conversation, behavior, and emotions",
-      "zh": "三岁孩子丰富的幻想，能帮她体会并接受各种情绪——从爱与依赖，到愤怒、抗议和恐惧。别担心这些想象中的朋友意味着孤单或情绪低落；其实这是孩子很富创造力的方式，用来尝试不同的活动、对话、行为和情绪。",
+      "zh": "三岁孩子丰富的幻想，能帮她体会并接受各种情绪——从爱与依赖，到愤怒、抗议和恐惧。别担心这些想象中的朋友意味着孤单或情绪低落；其实这是孩子很富创造力的方式，用来尝试不同的活动、对话、行为和情绪。\n\n你还会发现，学龄前孩子一天里会在幻想和现实之间自由来回。有时她太投入想象世界，分不清哪里是幻想的尽头、哪里是现实的开始。\n\n时不时试着加入孩子的幻想游戏，能帮她找到表达情绪的新方式，甚至化解一些问题。不过别非要参与。幻想的乐趣之一，就是她能掌控这些想象中的剧情；所以你若给了个假装游戏的点子，就退一步，让她随便发挥。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "preschoolers",
@@ -24,7 +24,28 @@
       ],
       "merged_from": [
         "emotional-development-in-preschoolers/5"
-      ]
+      ],
+      "en_parts": [
+        "Your three-year-old’s vivid fantasy life will help her explore and come to terms with a wide range of emotions, from love and dependency to anger, protest, and fear. She’ll not only take on various identities herself, but also she’ll often assign living qualities and emotions to inanimate objects, such as a tree, a clock, a truck, or the moon. Ask her why the moon comes out at night, for example, and she might reply, “To say hello to me.” From time to time, expect your preschooler to introduce you to one of her imaginary friends. Some children have a single make-believe companion for as long as six months; some change pretend playmates every day, while still others never have one at all or prefer imaginary animals instead. Don’t be concerned that these phantom friends may signal loneliness or emotional upset; they’re actually a very creative way for your child to sample different activities, lines of conversation, behavior, and emotions",
+        "You’ll also notice that, throughout the day, your preschooler will move back and forth freely between fantasy and reality. At times she may become so involved in her make-believe world that she can’t tell where it ends and reality begins",
+        "From time to time, try to join your child in her fantasy play. By doing so, you can help her find new ways to express her emotions and even work through some problems. For example, you might suggest “sending her doll to school” to see how she feels about going to preschool. Don’t insist on participating in these fantasies, however. Part of the joy of fantasy for her is being able to control these imaginary dramas, so if you plant an idea for make- believe, stand back and let her make of it what she will"
+      ],
+      "zh_parts": [
+        "三岁孩子丰富的幻想，能帮她体会并接受各种情绪——从爱与依赖，到愤怒、抗议和恐惧。别担心这些想象中的朋友意味着孤单或情绪低落；其实这是孩子很富创造力的方式，用来尝试不同的活动、对话、行为和情绪。",
+        "你还会发现，学龄前孩子一天里会在幻想和现实之间自由来回。有时她太投入想象世界，分不清哪里是幻想的尽头、哪里是现实的开始。",
+        "时不时试着加入孩子的幻想游戏，能帮她找到表达情绪的新方式，甚至化解一些问题。不过别非要参与。幻想的乐趣之一，就是她能掌控这些想象中的剧情；所以你若给了个假装游戏的点子，就退一步，让她随便发挥。"
+      ],
+      "zh_pre_topic": [
+        "三岁孩子丰富的幻想，能帮她体会并接受各种情绪——从爱与依赖，到愤怒、抗议和恐惧。别担心这些想象中的朋友意味着孤单或情绪低落；其实这是孩子很富创造力的方式，用来尝试不同的活动、对话、行为和情绪。\n\n你还会发现，学龄前孩子一天里会在幻想和现实之间自由来回。有时她太投入想象世界，分不清哪里是幻想的尽头、哪里是现实的开始。\n\n时不时试着加入孩子的幻想游戏，能帮她找到表达情绪的新方式，甚至化解一些问题。不过别非要参与。幻想的乐趣之一，就是她能掌控这些想象中的剧情；所以你若给了个假装游戏的点子，就退一步，让她随便发挥。",
+        "你还会发现，学龄前孩子一天里会在幻想和现实之间自由来回。有时她太投入想象世界，分不清哪里是幻想的尽头、哪里是现实的开始。",
+        "时不时试着加入孩子的幻想游戏，能帮她找到表达情绪的新方式，甚至化解一些问题。不过别非要参与。幻想的乐趣之一，就是她能掌控这些想象中的剧情；所以你若给了个假装游戏的点子，就退一步，让她随便发挥。"
+      ],
+      "topic_from": [
+        "emotional-development-in-preschoolers/1",
+        "emotional-development-in-preschoolers/6",
+        "emotional-development-in-preschoolers/13"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 5,
@@ -48,18 +69,37 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "你还会发现，一天当中，学龄前孩子在幻想与现实之间自由来回切换。有时她太投入自己的想象世界，以至于分不清哪里是幻想的尽头、哪里是现实的开始。"
+      "zh_round1": "你还会发现，一天当中，学龄前孩子在幻想与现实之间自由来回切换。有时她太投入自己的想象世界，以至于分不清哪里是幻想的尽头、哪里是现实的开始。",
+      "topic_merged_into": "emotional-development-in-preschoolers/1"
     },
     {
       "n": 10,
       "domain": "社交情绪",
       "en": "While it’s important to reassure your child when she’s frightened or upset by an imaginary incident, be careful not to belittle or make fun of her. This stage in emotional development is normal and necessary and should not be discouraged",
-      "zh": "孩子被想象中的事吓到或心烦时，安抚她很重要，但别贬低或取笑她。情绪发展的这个阶段正常且必要，不该被阻止。",
+      "zh": "孩子被想象中的事吓到或心烦时，安抚她很重要，但别贬低或取笑她。情绪发展的这个阶段正常且必要，不该被阻止。\n\n最重要的是，绝不要跟她开「不好好吃饭就把你关起来」「不快点就把你丢下」这类玩笑。她很可能当真，接下来一整天甚至更久都吓得要命。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "当孩子被想象中的事情吓到或心烦 时，安抚她很重要，但注意不要贬低或取笑她。情绪发展的这个阶段正常且必要，不该被阻止。"
+      "zh_round1": "当孩子被想象中的事情吓到或心烦 时，安抚她很重要，但注意不要贬低或取笑她。情绪发展的这个阶段正常且必要，不该被阻止。",
+      "en_parts": [
+        "While it’s important to reassure your child when she’s frightened or upset by an imaginary incident, be careful not to belittle or make fun of her. This stage in emotional development is normal and necessary and should not be discouraged",
+        "Above all, never joke with her about “locking her up if she doesn’t eat her dinner” or “leaving her behind if she doesn’t hurry up.” She’s liable to believe you and feel terrified the rest of the day—or longer"
+      ],
+      "zh_parts": [
+        "孩子被想象中的事吓到或心烦时，安抚她很重要，但别贬低或取笑她。情绪发展的这个阶段正常且必要，不该被阻止。",
+        "最重要的是，绝不要跟她开「不好好吃饭就把你关起来」「不快点就把你丢下」这类玩笑。她很可能当真，接下来一整天甚至更久都吓得要命。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子被想象中的事吓到或心烦时，安抚她很重要，但别贬低或取笑她。情绪发展的这个阶段正常且必要，不该被阻止。\n\n最重要的是，绝不要跟她开「不好好吃饭就把你关起来」「不快点就把你丢下」这类玩笑。她很可能当真，接下来一整天甚至更久都吓得要命。",
+        "最重要的是，绝不要跟她开「不好好吃饭就把你关起来」「不快点就把你丢下」这类玩笑。她很可能当真，接下来一整天甚至更久都吓得要命。"
+      ],
+      "topic_from": [
+        "emotional-development-in-preschoolers/10",
+        "emotional-development-in-preschoolers/12"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 12,
@@ -70,7 +110,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "最重要的是，绝不要跟她开「不好好吃饭就把你关起来」或「不快点就把你丢下」这类玩笑。她很可能信以为真，接下来一整天甚至更久都吓得要命。"
+      "zh_round1": "最重要的是，绝不要跟她开「不好好吃饭就把你关起来」或「不快点就把你丢下」这类玩笑。她很可能信以为真，接下来一整天甚至更久都吓得要命。",
+      "topic_merged_into": "emotional-development-in-preschoolers/10"
     },
     {
       "n": 13,
@@ -90,7 +131,8 @@
       ],
       "merged_from": [
         "emotional-development-in-preschoolers/16"
-      ]
+      ],
+      "topic_merged_into": "emotional-development-in-preschoolers/1"
     },
     {
       "n": 16,
@@ -109,7 +151,7 @@
       "n": 21,
       "domain": "社交情绪",
       "en": "Talk with her, listen to what she says, and show her that her opinions matter. Give her choices whenever possible—in the foods she eats, the clothes she wears, and the games you play together. Doing this will give her a sense of importance and help her learn to make decisions. Keep her options simple, however. When you go to a restaurant, for example, narrow her choices down to two or three items",
-      "zh": "多和她说话、听她说、让她知道自己的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么。这会让她觉得自己重要，也学会做决定。不过选项要简单。比如去餐厅时，把她的选择缩到两三样。",
+      "zh": "多和她说话、听她说、让她知道自己的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么。这会让她觉得自己重要，也学会做决定。不过选项要简单。比如去餐厅时，把她的选择缩到两三样。\n\n尽管前面这么说，培养她独立性的最好办法之一，仍是对她生活的各方面把稳方向，同时给她一些自由。让她知道你还是当家的，也不指望她做重大决定。\n\n等她克服了许多早期焦虑、做决定也更有责任感时，你自然会给她更多自主权。\n\n与此同时，让她有安全感很重要。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
@@ -123,7 +165,32 @@
       ],
       "merged_from": [
         "emotional-development-in-preschoolers/24"
-      ]
+      ],
+      "en_parts": [
+        "Talk with her, listen to what she says, and show her that her opinions matter. Give her choices whenever possible—in the foods she eats, the clothes she wears, and the games you play together. Doing this will give her a sense of importance and help her learn to make decisions. Keep her options simple, however. When you go to a restaurant, for example, narrow her choices down to two or three items",
+        "Despite what we’ve already said, one of the best ways to nurture her independence is to maintain fairly firm control over all parts of her life, while at the same time giving her some freedom. Let her know that you’re still in charge and that you don’t expect her to make the big decisions",
+        "As she conquers many of her early anxieties and becomes more responsible in making her own decisions, you’ll naturally give her more control",
+        "In the meantime, it’s important that she feels safe and secure"
+      ],
+      "zh_parts": [
+        "多和她说话、听她说、让她知道自己的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么。这会让她觉得自己重要，也学会做决定。不过选项要简单。比如去餐厅时，把她的选择缩到两三样。",
+        "尽管前面这么说，培养她独立性的最好办法之一，仍是对她生活的各方面把稳方向，同时给她一些自由。让她知道你还是当家的，也不指望她做重大决定。",
+        "等她克服了许多早期焦虑、做决定也更有责任感时，你自然会给她更多自主权。",
+        "与此同时，让她有安全感很重要。"
+      ],
+      "zh_pre_topic": [
+        "多和她说话、听她说、让她知道自己的意见很重要。只要有可能就给她选择——吃什么、穿什么、一起玩什么。这会让她觉得自己重要，也学会做决定。不过选项要简单。比如去餐厅时，把她的选择缩到两三样。\n\n尽管前面这么说，培养她独立性的最好办法之一，仍是对她生活的各方面把稳方向，同时给她一些自由。让她知道你还是当家的，也不指望她做重大决定。\n\n等她克服了许多早期焦虑、做决定也更有责任感时，你自然会给她更多自主权。\n\n与此同时，让她有安全感很重要。",
+        "尽管前面这么说，培养她独立性的最好办法之一，仍是对她生活的各方面把稳方向，同时给她一些自由。让她知道你还是当家的，也不指望她做重大决定。",
+        "等她克服了许多早期焦虑、做决定也更有责任感时，你自然会给她更多自主权。",
+        "与此同时，让她有安全感很重要。"
+      ],
+      "topic_from": [
+        "emotional-development-in-preschoolers/21",
+        "emotional-development-in-preschoolers/27",
+        "emotional-development-in-preschoolers/30",
+        "emotional-development-in-preschoolers/31"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 24,
@@ -147,7 +214,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "尽管前面说过这些，培养她独立性的最好方法之一，是对她生活的各方面保持相当坚定的掌控，同时给她一些自由。让她知道你仍然当家作主，也不指望她做重大决定。"
+      "zh_round1": "尽管前面说过这些，培养她独立性的最好方法之一，是对她生活的各方面保持相当坚定的掌控，同时给她一些自由。让她知道你仍然当家作主，也不指望她做重大决定。",
+      "topic_merged_into": "emotional-development-in-preschoolers/21"
     },
     {
       "n": 30,
@@ -158,7 +226,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "当她克服了许多早期焦虑、在做自己的决定上更有责任感时，你自然会给她更多掌控权。"
+      "zh_round1": "当她克服了许多早期焦虑、在做自己的决定上更有责任感时，你自然会给她更多掌控权。",
+      "topic_merged_into": "emotional-development-in-preschoolers/21"
     },
     {
       "n": 31,
@@ -169,18 +238,41 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "与此同时，让她感到安全有保障很重要。"
+      "zh_round1": "与此同时，让她感到安全有保障很重要。",
+      "topic_merged_into": "emotional-development-in-preschoolers/21"
     },
     {
       "n": 32,
       "domain": "社交情绪",
       "en": "Just as it was when he was three, your four-year-old’s fantasy life will remain very active. However, he’s now learning to distinguish between reality and make-believe, and he’ll be able to move back and forth between the two without confusing them as much",
-      "zh": "和三岁时一样，四岁孩子的幻想生活依然很活跃。不过他正学着区分现实和假装，能在两者间来回切换，也不再那么容易混淆。",
+      "zh": "和三岁时一样，四岁孩子的幻想生活依然很活跃。不过他正学着区分现实和假装，能在两者间来回切换，也不再那么容易混淆。\n\n假装游戏变得更复杂后，孩子玩带点暴力内容的想象游戏，别惊讶。\n\n有些家长不让孩子玩买来的玩具枪，却发现孩子自己剪贴做了纸板枪，或干脆用手指一指、喊「砰砰」。家长不必为此恐慌。这不能说明孩子「暴力」——他根本不懂杀戮或死亡是怎么回事。",
       "kind": "里程碑",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "就像三岁时一样，四岁孩子的幻想生活依然非常活跃。不过他现在正学着区分现实与虚构，能在两者间来回切换，不再那么容易混淆。"
+      "zh_round1": "就像三岁时一样，四岁孩子的幻想生活依然非常活跃。不过他现在正学着区分现实与虚构，能在两者间来回切换，不再那么容易混淆。",
+      "en_parts": [
+        "Just as it was when he was three, your four-year-old’s fantasy life will remain very active. However, he’s now learning to distinguish between reality and make-believe, and he’ll be able to move back and forth between the two without confusing them as much",
+        "As games of pretend become more advanced, don’t be surprised if children experiment with make-believe games involving some form of violence",
+        "Some parents forbid their children to play with store-bought toy guns, only to find them cutting, pasting, and creating cardboard guns or simply pointing a finger and shouting “bang, bang.” Parents shouldn’t panic over these activities. This is no evidence that these children are “violent.” A child has no idea what it is to kill or die"
+      ],
+      "zh_parts": [
+        "和三岁时一样，四岁孩子的幻想生活依然很活跃。不过他正学着区分现实和假装，能在两者间来回切换，也不再那么容易混淆。",
+        "假装游戏变得更复杂后，孩子玩带点暴力内容的想象游戏，别惊讶。",
+        "有些家长不让孩子玩买来的玩具枪，却发现孩子自己剪贴做了纸板枪，或干脆用手指一指、喊「砰砰」。家长不必为此恐慌。这不能说明孩子「暴力」——他根本不懂杀戮或死亡是怎么回事。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "和三岁时一样，四岁孩子的幻想生活依然很活跃。不过他正学着区分现实和假装，能在两者间来回切换，也不再那么容易混淆。\n\n假装游戏变得更复杂后，孩子玩带点暴力内容的想象游戏，别惊讶。\n\n有些家长不让孩子玩买来的玩具枪，却发现孩子自己剪贴做了纸板枪，或干脆用手指一指、喊「砰砰」。家长不必为此恐慌。这不能说明孩子「暴力」——他根本不懂杀戮或死亡是怎么回事。",
+        "假装游戏变得更复杂后，孩子玩带点暴力内容的想象游戏，别惊讶。",
+        "有些家长不让孩子玩买来的玩具枪，却发现孩子自己剪贴做了纸板枪，或干脆用手指一指、喊「砰砰」。家长不必为此恐慌。这不能说明孩子「暴力」——他根本不懂杀戮或死亡是怎么回事。"
+      ],
+      "topic_from": [
+        "emotional-development-in-preschoolers/32",
+        "emotional-development-in-preschoolers/34",
+        "emotional-development-in-preschoolers/36"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 34,
@@ -191,7 +283,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "随着假装游戏变得更复杂，如果孩子尝试带有某种暴力内容的想象游戏，别惊讶。"
+      "zh_round1": "随着假装游戏变得更复杂，如果孩子尝试带有某种暴力内容的想象游戏，别惊讶。",
+      "topic_merged_into": "emotional-development-in-preschoolers/32"
     },
     {
       "n": 36,
@@ -202,7 +295,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "有些家长禁止孩子玩买来的玩具枪，结果却发现孩子剪剪贴贴做了纸板枪，或者干脆用手指一指、喊「砰砰」。家长不该为这些举动恐慌。这并不能证明这些孩子「暴力」。孩子根本不懂杀戮或死亡是怎么回事。"
+      "zh_round1": "有些家长禁止孩子玩买来的玩具枪，结果却发现孩子剪剪贴贴做了纸板枪，或者干脆用手指一指、喊「砰砰」。家长不该为这些举动恐慌。这并不能证明这些孩子「暴力」。孩子根本不懂杀戮或死亡是怎么回事。",
+      "topic_merged_into": "emotional-development-in-preschoolers/32"
     },
     {
       "n": 39,
@@ -254,12 +348,30 @@
       "n": 47,
       "domain": "社交情绪",
       "en": "When confronted with these kinds of questions, answer in simple but correct terminology. A four-year-old, for example, doesn’t need to know the details about intercourse, but he should feel free to ask questions, knowing he’ll receive direct and accurate answers",
-      "zh": "面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。",
+      "zh": "面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。\n\n不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "面对这类问题，用简单但正确的术语回答。例如四岁孩子不需要知道性行为的细节，但他应该能放心提问，并且知道自己会得到直接、准确的答案。"
+      "zh_round1": "面对这类问题，用简单但正确的术语回答。例如四岁孩子不需要知道性行为的细节，但他应该能放心提问，并且知道自己会得到直接、准确的答案。",
+      "en_parts": [
+        "When confronted with these kinds of questions, answer in simple but correct terminology. A four-year-old, for example, doesn’t need to know the details about intercourse, but he should feel free to ask questions, knowing he’ll receive direct and accurate answers",
+        "However, children need to learn what’s socially appropriate and what’s not. So, for example, you may decide to tell your child: Interest in genital organs is healthy and natural. Nudity and sexual play in public are not acceptable"
+      ],
+      "zh_parts": [
+        "面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。",
+        "不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。\n\n不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。",
+        "不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。"
+      ],
+      "topic_from": [
+        "emotional-development-in-preschoolers/47",
+        "emotional-development-in-preschoolers/54"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 49,
@@ -283,7 +395,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "不过孩子需要学会什么是社交上合适的、什么不是。比如你可以告诉孩子：对生殖器官的兴趣是健康、自然的；在公开场合裸露和进行性游戏是不可接受的。"
+      "zh_round1": "不过孩子需要学会什么是社交上合适的、什么不是。比如你可以告诉孩子：对生殖器官的兴趣是健康、自然的；在公开场合裸露和进行性游戏是不可接受的。",
+      "topic_merged_into": "emotional-development-in-preschoolers/47"
     },
     {
       "n": 57,

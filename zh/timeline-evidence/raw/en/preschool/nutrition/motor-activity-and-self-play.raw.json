@@ -10,12 +10,38 @@
       "n": 4,
       "domain": "玩具与活动",
       "en": "The American Academy of Pediatrics (AAP) report on the importance of play explains that inexpensive toys such as blocks, balls, jump ropes and buckets are more effective in allowing children to be imaginative and creative than more expensive toys that may be out of reach for many parents. So, why not take that cardboard box and play with them?",
-      "zh": "美国儿科学会（AAP）关于游戏重要性的报告指出：积木、球、跳绳、小桶这些便宜玩具，比许多家长买不起的昂贵玩具更能激发孩子的想象力和创造力。那么，何不拿起家里的纸箱，和他一起玩？",
+      "zh": "美国儿科学会（AAP）关于游戏重要性的报告指出：积木、球、跳绳、小桶这些便宜玩具，比许多家长买不起的昂贵玩具更能激发孩子的想象力和创造力。那么，何不拿起家里的纸箱，和他一起玩？\n\n胜过任何物质礼物的是——你，就是孩子能收到的最好的玩具！\n\n不只是孩子的事：要放松下来投入地玩也许不容易，但把和孩子在一起的这段时光当成一场冒险吧。\n\n你不只是在收获游戏的各种好处，还在更了解孩子、拉近亲子关系。",
       "kind": "玩具建议",
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "美国儿科学会（AAP）关于游戏重要性的报告指出，积木、球、跳绳和桶等便宜玩具，比许多家长买不起的昂贵玩具，更能让孩子发挥想象力和创造力。那么，为什么不拿起那个纸箱和他们一起玩呢？"
+      "zh_round1": "美国儿科学会（AAP）关于游戏重要性的报告指出，积木、球、跳绳和桶等便宜玩具，比许多家长买不起的昂贵玩具，更能让孩子发挥想象力和创造力。那么，为什么不拿起那个纸箱和他们一起玩呢？",
+      "en_parts": [
+        "The American Academy of Pediatrics (AAP) report on the importance of play explains that inexpensive toys such as blocks, balls, jump ropes and buckets are more effective in allowing children to be imaginative and creative than more expensive toys that may be out of reach for many parents. So, why not take that cardboard box and play with them?",
+        "More than any material gift, YOU are the best toy your child will ever receive!",
+        "Not Just Kids' Stuff While it may be hard to relax and give yourself over to play, view this time with your child as an adventure",
+        "You are not only promoting the many benefits of play, but also getting to know your child better and strengthening the parent-child bond"
+      ],
+      "zh_parts": [
+        "美国儿科学会（AAP）关于游戏重要性的报告指出：积木、球、跳绳、小桶这些便宜玩具，比许多家长买不起的昂贵玩具更能激发孩子的想象力和创造力。那么，何不拿起家里的纸箱，和他一起玩？",
+        "胜过任何物质礼物的是——你，就是孩子能收到的最好的玩具！",
+        "不只是孩子的事：要放松下来投入地玩也许不容易，但把和孩子在一起的这段时光当成一场冒险吧。",
+        "你不只是在收获游戏的各种好处，还在更了解孩子、拉近亲子关系。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "美国儿科学会（AAP）关于游戏重要性的报告指出：积木、球、跳绳、小桶这些便宜玩具，比许多家长买不起的昂贵玩具更能激发孩子的想象力和创造力。那么，何不拿起家里的纸箱，和他一起玩？\n\n胜过任何物质礼物的是——你，就是孩子能收到的最好的玩具！\n\n不只是孩子的事：要放松下来投入地玩也许不容易，但把和孩子在一起的这段时光当成一场冒险吧。\n\n你不只是在收获游戏的各种好处，还在更了解孩子、拉近亲子关系。",
+        "胜过任何物质礼物的是——你，就是孩子能收到的最好的玩具！",
+        "不只是孩子的事：要放松下来投入地玩也许不容易，但把和孩子在一起的这段时光当成一场冒险吧。",
+        "你不只是在收获游戏的各种好处，还在更了解孩子、拉近亲子关系。"
+      ],
+      "topic_from": [
+        "motor-activity-and-self-play/4",
+        "motor-activity-and-self-play/5",
+        "motor-activity-and-self-play/6",
+        "motor-activity-and-self-play/7"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 5,
@@ -26,7 +52,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "胜过任何物质礼物的，是——你本身就是孩子能收到的最好的玩具！"
+      "zh_round1": "胜过任何物质礼物的，是——你本身就是孩子能收到的最好的玩具！",
+      "topic_merged_into": "motor-activity-and-self-play/4"
     },
     {
       "n": 6,
@@ -37,7 +64,8 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "不只是孩子的事：虽然很难放松下来、全身心投入游戏，但把这段和孩子在一起的时光当作一场冒险吧。"
+      "zh_round1": "不只是孩子的事：虽然很难放松下来、全身心投入游戏，但把这段和孩子在一起的时光当作一场冒险吧。",
+      "topic_merged_into": "motor-activity-and-self-play/4"
     },
     {
       "n": 7,
@@ -48,7 +76,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "你不只是在促进游戏的诸多益处，还在更深入地了解孩子，并加强亲子纽带。"
+      "zh_round1": "你不只是在促进游戏的诸多益处，还在更深入地了解孩子，并加强亲子纽带。",
+      "topic_merged_into": "motor-activity-and-self-play/4"
     },
     {
       "n": 10,
@@ -66,12 +95,30 @@
       "n": 30,
       "domain": "玩具与活动",
       "en": "Simon Says: This is one of the most popular games for young children to play",
-      "zh": "「西蒙说」（Simon Says）：这是幼儿最爱玩的游戏之一。",
+      "zh": "「西蒙说」（Simon Says）：这是幼儿最爱玩的游戏之一。\n\n「西蒙说」能培养孩子的倾听能力和专注力。",
       "kind": "玩具建议",
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "「Simon Says」（西蒙说）：这是最受欢迎的幼儿游戏之一。"
+      "zh_round1": "「Simon Says」（西蒙说）：这是最受欢迎的幼儿游戏之一。",
+      "en_parts": [
+        "Simon Says: This is one of the most popular games for young children to play",
+        "It encourages good listening skills and focus"
+      ],
+      "zh_parts": [
+        "「西蒙说」（Simon Says）：这是幼儿最爱玩的游戏之一。",
+        "「西蒙说」能培养孩子的倾听能力和专注力。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "「西蒙说」（Simon Says）：这是幼儿最爱玩的游戏之一。\n\n「西蒙说」能培养孩子的倾听能力和专注力。",
+        "「西蒙说」能培养孩子的倾听能力和专注力。"
+      ],
+      "topic_from": [
+        "motor-activity-and-self-play/30",
+        "motor-activity-and-self-play/31"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 31,
@@ -84,7 +131,8 @@
       "en_patch": "补 It=Simon Says",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "「Simon Says」能培养良好的倾听能力和专注力。"
+      "zh_round1": "「Simon Says」能培养良好的倾听能力和专注力。",
+      "topic_merged_into": "motor-activity-and-self-play/30"
     },
     {
       "n": 39,
@@ -123,12 +171,34 @@
       "n": 53,
       "domain": "玩具与活动",
       "en": "Remember… While you may find many opportunities to capitalize on \"teachable moments\" during these activities, the key is to do what comes naturally to you as a parent",
-      "zh": "记住……这些活动里也许有不少「可教时刻」可以利用，但关键是顺着你当父母的自然方式来。",
+      "zh": "记住……这些活动里也许有不少「可教时刻」可以利用，但关键是顺着你当父母的自然方式来。\n\n一起玩不该变成一件苦差事，或让你有压力的事。\n\n享受和孩子在一起的时光。",
       "kind": "玩具建议",
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "记住……虽然在这些活动中你可能找到很多利用「可教时刻」的机会，但关键是做作为父母的你自然而然会做的事。"
+      "zh_round1": "记住……虽然在这些活动中你可能找到很多利用「可教时刻」的机会，但关键是做作为父母的你自然而然会做的事。",
+      "en_parts": [
+        "Remember… While you may find many opportunities to capitalize on \"teachable moments\" during these activities, the key is to do what comes naturally to you as a parent",
+        "Playing together shouldn't be a chore or something you feel pressure to do",
+        "Enjoy the time you spend with your child"
+      ],
+      "zh_parts": [
+        "记住……这些活动里也许有不少「可教时刻」可以利用，但关键是顺着你当父母的自然方式来。",
+        "一起玩不该变成一件苦差事，或让你有压力的事。",
+        "享受和孩子在一起的时光。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "记住……这些活动里也许有不少「可教时刻」可以利用，但关键是顺着你当父母的自然方式来。\n\n一起玩不该变成一件苦差事，或让你有压力的事。\n\n享受和孩子在一起的时光。",
+        "一起玩不该变成一件苦差事，或让你有压力的事。",
+        "享受和孩子在一起的时光。"
+      ],
+      "topic_from": [
+        "motor-activity-and-self-play/53",
+        "motor-activity-and-self-play/54",
+        "motor-activity-and-self-play/55"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 54,
@@ -139,7 +209,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "一起玩不该成为一件苦差事，或让你感到有压力的事。"
+      "zh_round1": "一起玩不该成为一件苦差事，或让你感到有压力的事。",
+      "topic_merged_into": "motor-activity-and-self-play/53"
     },
     {
       "n": 55,
@@ -150,7 +221,8 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "享受和孩子共度的时光。"
+      "zh_round1": "享受和孩子共度的时光。",
+      "topic_merged_into": "motor-activity-and-self-play/53"
     }
   ]
 }

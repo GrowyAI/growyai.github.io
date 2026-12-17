@@ -107,3 +107,40 @@
 - `talking-to-your-young-child-about-sex/70` — 原 en 的 For example 指未收录的「可教时刻」小标题，单独读不懂；扩到先行句并补中文
 
 净变化：468 − 16（重复）− 63（并入）− 2（删除）= **387 条**（核心 239 / 辅助 148）。
+
+---
+
+## 第三轮合并：话题级（post-processing，2026-12-17）
+
+用户指出按残句合并仍不够，要求按话题/观点聚合（如「不记分 + 竞争无益」「在家多动的多个建议」）。
+人工通读后定 106 个话题组，23 篇，232 条并入目标条目。脚本 `scripts/merge_preschool_topics.py`（幂等，人工清单，不改 en/zh 内容）。
+
+目标条目新增 `en_parts` / `zh_parts`，按正文顺序逐段对齐：每段 en 是正文精确子串（归一化软连字符口径），每段 zh 直接复用第二轮译文，不改写、不发明。原文不相邻的句子不拼成一段，页面里中英各自逐行换行（行高 en 1.3 / zh 1.4）。
+
+| 篇 | 话题组 |
+|---|---:|
+| cognitive-development-in-preschool-children | 4 |
+| developmental-milestones-3-to-4-year-olds | 1 |
+| emotional-development-in-preschoolers | 5 |
+| growing-independence-tips-for-parents-of-young-children | 6 |
+| hand-and-finger-skills-of-your-preschooler | 6 |
+| is-your-child-ready-for-school | 6 |
+| is-your-child-ready-to-read | 4 |
+| movement-milestones-in-preschoolers | 5 |
+| nightmares-and-night-terrors | 5 |
+| preventing-preschool-expulsions-aap-policy-explained | 6 |
+| safety-for-your-child-5-years | 6 |
+| sexual-behaviors-young-children | 7 |
+| social-development-in-preschoolers | 5 |
+| talking-to-your-young-child-about-sex | 5 |
+| your-preschoolers-physical-appearance-and-growth | 2 |
+| a-vitamin-a-day | 2 |
+| eating-out-without-reservations | 5 |
+| feeding-and-nutrition-your-4-to-5-year-old | 7 |
+| motor-activity-and-self-play | 3 |
+| reducing-dietary-fat-for-preschoolers | 6 |
+| sample-one-day-menu-for-a-preschooler | 1 |
+| keeping-preschoolers-active | 5 |
+| sports-goals-and-applications-preschoolers | 4 |
+
+有效池：387 − 232 = **155 条**（核心 124 / 辅助 31）。校验：106 组 en/zh 逐段数一致、所有 en 段为正文子串、`zh_round1` 未改、无空译；浏览器 0 报错。

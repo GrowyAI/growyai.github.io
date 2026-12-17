@@ -10,12 +10,34 @@
       "n": 1,
       "domain": "运动",
       "en": "Your Child at Three Years At age three, your preschooler no longer has to concentrate on the mechanics of standing, running, jumping, or walking",
-      "zh": "你的三岁孩子：三岁时，学龄前孩子不用再把心思放在站、跑、跳、走这些动作本身上。",
+      "zh": "你的三岁孩子：三岁时，学龄前孩子不用再把心思放在站、跑、跳、走这些动作本身上。\n\n不管向前、向后还是上下楼梯，他的动作都已经相当灵活。他还能很轻松地骑三轮车。\n\n但踮脚或单脚站、从蹲着起身、接球时，他可能还是得刻意使劲。不过，只要他把胳膊直直往前伸，就能接住大球，也能相当流畅地过肩投出小球。",
       "kind": "里程碑",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "你的三岁孩子：三岁时，学龄前孩子不再需要把注意力集中在站立、跑、跳或走这些动作本身上。"
+      "zh_round1": "你的三岁孩子：三岁时，学龄前孩子不再需要把注意力集中在站立、跑、跳或走这些动作本身上。",
+      "en_parts": [
+        "Your Child at Three Years At age three, your preschooler no longer has to concentrate on the mechanics of standing, running, jumping, or walking",
+        "Her movements are now quite agile, whether she’s going forward, backward, or up and down stairs. While walking she stands erect, shoulders pulled back and belly held in by firm abdominal muscles. She uses a regular heel-toe motion, taking steps of the same length, width, and speed. She also can ride a tricycle with great ease",
+        "Your child still may need to make a conscious effort while standing on tiptoes or on one foot, while getting up from a squatting position, or while catching a ball. But if she keeps her arms extended and stiffly forward, she can catch a large ball as well as throw a smaller one overhand quite smoothly"
+      ],
+      "zh_parts": [
+        "你的三岁孩子：三岁时，学龄前孩子不用再把心思放在站、跑、跳、走这些动作本身上。",
+        "不管向前、向后还是上下楼梯，他的动作都已经相当灵活。他还能很轻松地骑三轮车。",
+        "但踮脚或单脚站、从蹲着起身、接球时，他可能还是得刻意使劲。不过，只要他把胳膊直直往前伸，就能接住大球，也能相当流畅地过肩投出小球。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你的三岁孩子：三岁时，学龄前孩子不用再把心思放在站、跑、跳、走这些动作本身上。\n\n不管向前、向后还是上下楼梯，他的动作都已经相当灵活。他还能很轻松地骑三轮车。\n\n但踮脚或单脚站、从蹲着起身、接球时，他可能还是得刻意使劲。不过，只要他把胳膊直直往前伸，就能接住大球，也能相当流畅地过肩投出小球。",
+        "不管向前、向后还是上下楼梯，他的动作都已经相当灵活。他还能很轻松地骑三轮车。",
+        "但踮脚或单脚站、从蹲着起身、接球时，他可能还是得刻意使劲。不过，只要他把胳膊直直往前伸，就能接住大球，也能相当流畅地过肩投出小球。"
+      ],
+      "topic_from": [
+        "movement-milestones-in-preschoolers/1",
+        "movement-milestones-in-preschoolers/2",
+        "movement-milestones-in-preschoolers/7"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 2,
@@ -35,7 +57,8 @@
       ],
       "merged_from": [
         "movement-milestones-in-preschoolers/5"
-      ]
+      ],
+      "topic_merged_into": "movement-milestones-in-preschoolers/1"
     },
     {
       "n": 5,
@@ -68,7 +91,8 @@
       ],
       "merged_from": [
         "movement-milestones-in-preschoolers/8"
-      ]
+      ],
+      "topic_merged_into": "movement-milestones-in-preschoolers/1"
     },
     {
       "n": 8,
@@ -87,7 +111,7 @@
       "n": 9,
       "domain": "运动",
       "en": "Your three-year-old still may be as active as she was at two, but she’ll probably be more interested in structured games at this age. Instead of running aimlessly or flitting from one activity to another, she’ll probably ride her tricycle or play in the sandbox for long periods at a time. She also may enjoy active games such as tag, catch, or playing ball with other children",
-      "zh": "三岁孩子可能和两岁时一样好动，但这个年龄他大概更喜欢有组织的游戏。他不再漫无目的地跑、从一项活动换到另一项，而可能一次玩三轮车或在沙坑里玩很久；也可能喜欢捉人、接球，或和其他孩子一起玩球。",
+      "zh": "三岁孩子可能和两岁时一样好动，但这个年龄他大概更喜欢有组织的游戏。他不再漫无目的地跑、从一项活动换到另一项，而可能一次玩三轮车或在沙坑里玩很久；也可能喜欢捉人、接球，或和其他孩子一起玩球。\n\n学龄前孩子可能大部分时间都在动个不停。这是因为他还说不清心里的想法和情绪，就用身体来表达。\n\n动一动身体，也帮他更好地理解对他来说陌生的词和概念。\n\n有时这种好动会让你心烦、分神，但这是他学习和玩乐中必不可少的一部分。",
       "kind": "发展描述",
       "value": "核心",
       "age_label": "preschoolers",
@@ -103,7 +127,32 @@
       "merged_from": [
         "movement-milestones-in-preschoolers/10",
         "movement-milestones-in-preschoolers/11"
-      ]
+      ],
+      "en_parts": [
+        "Your three-year-old still may be as active as she was at two, but she’ll probably be more interested in structured games at this age. Instead of running aimlessly or flitting from one activity to another, she’ll probably ride her tricycle or play in the sandbox for long periods at a time. She also may enjoy active games such as tag, catch, or playing ball with other children",
+        "Your preschooler may seem to be in constant motion much of the time. This is because she uses her body to convey thoughts and emotions that she still can’t describe through language",
+        "Moving her body also helps her better understand many words and concepts that are new to her",
+        "While at times this level of activity may be annoying and distracting for you, it’s a necessary part of her learning process and her fun"
+      ],
+      "zh_parts": [
+        "三岁孩子可能和两岁时一样好动，但这个年龄他大概更喜欢有组织的游戏。他不再漫无目的地跑、从一项活动换到另一项，而可能一次玩三轮车或在沙坑里玩很久；也可能喜欢捉人、接球，或和其他孩子一起玩球。",
+        "学龄前孩子可能大部分时间都在动个不停。这是因为他还说不清心里的想法和情绪，就用身体来表达。",
+        "动一动身体，也帮他更好地理解对他来说陌生的词和概念。",
+        "有时这种好动会让你心烦、分神，但这是他学习和玩乐中必不可少的一部分。"
+      ],
+      "zh_pre_topic": [
+        "三岁孩子可能和两岁时一样好动，但这个年龄他大概更喜欢有组织的游戏。他不再漫无目的地跑、从一项活动换到另一项，而可能一次玩三轮车或在沙坑里玩很久；也可能喜欢捉人、接球，或和其他孩子一起玩球。\n\n学龄前孩子可能大部分时间都在动个不停。这是因为他还说不清心里的想法和情绪，就用身体来表达。\n\n动一动身体，也帮他更好地理解对他来说陌生的词和概念。\n\n有时这种好动会让你心烦、分神，但这是他学习和玩乐中必不可少的一部分。",
+        "学龄前孩子可能大部分时间都在动个不停。这是因为他还说不清心里的想法和情绪，就用身体来表达。",
+        "动一动身体，也帮他更好地理解对他来说陌生的词和概念。",
+        "有时这种好动会让你心烦、分神，但这是他学习和玩乐中必不可少的一部分。"
+      ],
+      "topic_from": [
+        "movement-milestones-in-preschoolers/9",
+        "movement-milestones-in-preschoolers/13",
+        "movement-milestones-in-preschoolers/14",
+        "movement-milestones-in-preschoolers/16"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 10,
@@ -140,7 +189,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "学龄前孩子可能大部分时间看起来都在不停地动。这是因为她用身体来表达那些还无法用语言描述的思想和情绪。"
+      "zh_round1": "学龄前孩子可能大部分时间看起来都在不停地动。这是因为她用身体来表达那些还无法用语言描述的思想和情绪。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/9"
     },
     {
       "n": 14,
@@ -151,7 +201,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "活动身体也帮助她更好地理解许多对她来说陌生的词语和概念。"
+      "zh_round1": "活动身体也帮助她更好地理解许多对她来说陌生的词语和概念。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/9"
     },
     {
       "n": 16,
@@ -162,18 +213,49 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "虽然有时这种活动量会让你觉得烦、分心，但这是她学习过程和学习乐趣中必要的一部分。"
+      "zh_round1": "虽然有时这种活动量会让你觉得烦、分心，但这是她学习过程和学习乐趣中必要的一部分。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/9"
     },
     {
       "n": 17,
       "domain": "安全",
       "en": "Because your child’s self-control, judgment, and coordination are still developing, adult supervision remains essential to prevent injuries",
-      "zh": "孩子的自控力、判断力和协调性还在发展，所以防止受伤，大人的看护依然必不可少。",
+      "zh": "孩子的自控力、判断力和协调性还在发展，所以防止受伤，大人的看护依然必不可少。\n\n小磕碰、小淤青不可避免，甚至有好处——能帮他摸清自己身体活动的边界。\n\n一般来说，他自己在房间里玩时，你可以不去打扰。\n\n该多留心的，是和其他孩子一起时、在危险的器材或机器旁，尤其是有车流的地方。\n\n别的孩子可能会怂恿他做危险的事；而机器、设备和车流，他没法预判它们怎么动、有多快。他也想不出追球追到马路上、把手伸进三轮车轮辐里会有什么后果，所以这些时候你得护着他。",
       "kind": "安全提示",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "因为孩子的自控力、判断力和协调性仍在发展，为防止受伤，成人的看护依然必不可少。"
+      "zh_round1": "因为孩子的自控力、判断力和协调性仍在发展，为防止受伤，成人的看护依然必不可少。",
+      "en_parts": [
+        "Because your child’s self-control, judgment, and coordination are still developing, adult supervision remains essential to prevent injuries",
+        "A few bumps and bruises are inevitable and even necessary to help her discover her limits in physical activity",
+        "As a general rule, usually you can leave her alone when she’s playing by herself in her room",
+        "Your concern and attention should be reserved for situations when she’s around other children, hazardous equipment or machinery, and especially traffic",
+        "Other children may tease or tempt her to do things that are dangerous, while machines, equipment, and traffic defy her ability to predict their actions or speed. And she still cannot anticipate the consequences of actions such as chasing a ball into traffic or sticking her hand into the spokes of her tricycle, so you’ll have to protect her in these situations"
+      ],
+      "zh_parts": [
+        "孩子的自控力、判断力和协调性还在发展，所以防止受伤，大人的看护依然必不可少。",
+        "小磕碰、小淤青不可避免，甚至有好处——能帮他摸清自己身体活动的边界。",
+        "一般来说，他自己在房间里玩时，你可以不去打扰。",
+        "该多留心的，是和其他孩子一起时、在危险的器材或机器旁，尤其是有车流的地方。",
+        "别的孩子可能会怂恿他做危险的事；而机器、设备和车流，他没法预判它们怎么动、有多快。他也想不出追球追到马路上、把手伸进三轮车轮辐里会有什么后果，所以这些时候你得护着他。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子的自控力、判断力和协调性还在发展，所以防止受伤，大人的看护依然必不可少。\n\n小磕碰、小淤青不可避免，甚至有好处——能帮他摸清自己身体活动的边界。\n\n一般来说，他自己在房间里玩时，你可以不去打扰。\n\n该多留心的，是和其他孩子一起时、在危险的器材或机器旁，尤其是有车流的地方。\n\n别的孩子可能会怂恿他做危险的事；而机器、设备和车流，他没法预判它们怎么动、有多快。他也想不出追球追到马路上、把手伸进三轮车轮辐里会有什么后果，所以这些时候你得护着他。",
+        "小磕碰、小淤青不可避免，甚至有好处——能帮他摸清自己身体活动的边界。",
+        "一般来说，他自己在房间里玩时，你可以不去打扰。",
+        "该多留心的，是和其他孩子一起时、在危险的器材或机器旁，尤其是有车流的地方。",
+        "别的孩子可能会怂恿他做危险的事；而机器、设备和车流，他没法预判它们怎么动、有多快。他也想不出追球追到马路上、把手伸进三轮车轮辐里会有什么后果，所以这些时候你得护着他。"
+      ],
+      "topic_from": [
+        "movement-milestones-in-preschoolers/17",
+        "movement-milestones-in-preschoolers/19",
+        "movement-milestones-in-preschoolers/20",
+        "movement-milestones-in-preschoolers/22",
+        "movement-milestones-in-preschoolers/23"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 19,
@@ -184,7 +266,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "一些小磕碰和淤青不可避免，甚至有必要——这能帮她发现自己在身体活动中的极限。"
+      "zh_round1": "一些小磕碰和淤青不可避免，甚至有必要——这能帮她发现自己在身体活动中的极限。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/17"
     },
     {
       "n": 20,
@@ -195,7 +278,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "一般来说，当她自己在房间里玩时，通常你可以不去打扰。"
+      "zh_round1": "一般来说，当她自己在房间里玩时，通常你可以不去打扰。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/17"
     },
     {
       "n": 22,
@@ -206,7 +290,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "你的关心和注意力，应该留给她和其他孩子在一起、在有危险的器材或机器附近，尤其是在有车流的地方时。"
+      "zh_round1": "你的关心和注意力，应该留给她和其他孩子在一起、在有危险的器材或机器附近，尤其是在有车流的地方时。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/17"
     },
     {
       "n": 23,
@@ -226,7 +311,8 @@
       ],
       "merged_from": [
         "movement-milestones-in-preschoolers/24"
-      ]
+      ],
+      "topic_merged_into": "movement-milestones-in-preschoolers/17"
     },
     {
       "n": 24,
@@ -245,12 +331,30 @@
       "n": 25,
       "domain": "运动",
       "en": "Your Four to Five Year Old Child Your preschooler now has the coordination and balance of an adult",
-      "zh": "你的四到五岁孩子：现在学龄前孩子已经有接近成人的协调性和平衡感。",
+      "zh": "你的四到五岁孩子：现在学龄前孩子已经有接近成人的协调性和平衡感。\n\n看他迈着又长又稳、充满自信的步子走路跑步，不用扶栏杆上下楼梯，踮脚站、原地转圈，还能自己把秋千荡起来。他的肌肉力量也够做翻跟头、立定跳远这类有难度的动作。",
       "kind": "里程碑",
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "你的四到五岁孩子：现在学龄前孩子已经拥有成人般的协调性和平衡能力。"
+      "zh_round1": "你的四到五岁孩子：现在学龄前孩子已经拥有成人般的协调性和平衡能力。",
+      "en_parts": [
+        "Your Four to Five Year Old Child Your preschooler now has the coordination and balance of an adult",
+        "Watch him walk and run with long, swinging, confident strides, go up and down stairs without holding the handrail, stand on his tiptoes, whirl himself in a circle, and pump himself on a swing. He also has the muscular strength to perform challenging activities such as turning somersaults and doing a standing broad jump"
+      ],
+      "zh_parts": [
+        "你的四到五岁孩子：现在学龄前孩子已经有接近成人的协调性和平衡感。",
+        "看他迈着又长又稳、充满自信的步子走路跑步，不用扶栏杆上下楼梯，踮脚站、原地转圈，还能自己把秋千荡起来。他的肌肉力量也够做翻跟头、立定跳远这类有难度的动作。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你的四到五岁孩子：现在学龄前孩子已经有接近成人的协调性和平衡感。\n\n看他迈着又长又稳、充满自信的步子走路跑步，不用扶栏杆上下楼梯，踮脚站、原地转圈，还能自己把秋千荡起来。他的肌肉力量也够做翻跟头、立定跳远这类有难度的动作。",
+        "看他迈着又长又稳、充满自信的步子走路跑步，不用扶栏杆上下楼梯，踮脚站、原地转圈，还能自己把秋千荡起来。他的肌肉力量也够做翻跟头、立定跳远这类有难度的动作。"
+      ],
+      "topic_from": [
+        "movement-milestones-in-preschoolers/25",
+        "movement-milestones-in-preschoolers/26"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 26,
@@ -270,7 +374,8 @@
       ],
       "merged_from": [
         "movement-milestones-in-preschoolers/27"
-      ]
+      ],
+      "topic_merged_into": "movement-milestones-in-preschoolers/25"
     },
     {
       "n": 27,
@@ -289,12 +394,42 @@
       "n": 29,
       "domain": "安全",
       "en": "In your child’s eagerness to prove just how capable and independent he is, he’ll often run ahead of you when out on a walk",
-      "zh": "急着证明自己多能干、多独立，出去散步时他常会跑到你前面去。",
+      "zh": "急着证明自己多能干、多独立，出去散步时他常会跑到你前面去。\n\n但他的动作技能仍远远走在判断力前面，所以过马路时你得反复提醒他停下来、牵住你的手。\n\n在任何靠近水的地方，同样要盯紧。\n\n就算他会游泳，多半也游得不好、不稳定。\n\n万一不小心沉到水下，他可能一慌，忘了怎么让自己浮起来。所以绝别把他单独留在泳池或海边的水里。",
       "kind": "安全提示",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "因为急于证明自己多么能干、多么独立，外出散步时他常常会跑到你前面去。"
+      "zh_round1": "因为急于证明自己多么能干、多么独立，外出散步时他常常会跑到你前面去。",
+      "en_parts": [
+        "In your child’s eagerness to prove just how capable and independent he is, he’ll often run ahead of you when out on a walk",
+        "His motor skills are still way ahead of his judgment, however, so you’ll need to remind him frequently to wait and hold your hand when crossing the street",
+        "The need for vigilance is just as important when he is anywhere near water",
+        "Even if he can swim, he probably can’t swim well or consistently",
+        "And should he accidentally go under, he may become frightened and forget how to keep himself afloat. So never leave him alone in a pool or in the water at the beach"
+      ],
+      "zh_parts": [
+        "急着证明自己多能干、多独立，出去散步时他常会跑到你前面去。",
+        "但他的动作技能仍远远走在判断力前面，所以过马路时你得反复提醒他停下来、牵住你的手。",
+        "在任何靠近水的地方，同样要盯紧。",
+        "就算他会游泳，多半也游得不好、不稳定。",
+        "万一不小心沉到水下，他可能一慌，忘了怎么让自己浮起来。所以绝别把他单独留在泳池或海边的水里。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "急着证明自己多能干、多独立，出去散步时他常会跑到你前面去。\n\n但他的动作技能仍远远走在判断力前面，所以过马路时你得反复提醒他停下来、牵住你的手。\n\n在任何靠近水的地方，同样要盯紧。\n\n就算他会游泳，多半也游得不好、不稳定。\n\n万一不小心沉到水下，他可能一慌，忘了怎么让自己浮起来。所以绝别把他单独留在泳池或海边的水里。",
+        "但他的动作技能仍远远走在判断力前面，所以过马路时你得反复提醒他停下来、牵住你的手。",
+        "在任何靠近水的地方，同样要盯紧。",
+        "就算他会游泳，多半也游得不好、不稳定。",
+        "万一不小心沉到水下，他可能一慌，忘了怎么让自己浮起来。所以绝别把他单独留在泳池或海边的水里。"
+      ],
+      "topic_from": [
+        "movement-milestones-in-preschoolers/29",
+        "movement-milestones-in-preschoolers/30",
+        "movement-milestones-in-preschoolers/31",
+        "movement-milestones-in-preschoolers/32",
+        "movement-milestones-in-preschoolers/33"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 30,
@@ -305,7 +440,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "不过他的动作技能仍远远领先于判断力，所以过马路时你需要频繁提醒他等着、牵住你的手。"
+      "zh_round1": "不过他的动作技能仍远远领先于判断力，所以过马路时你需要频繁提醒他等着、牵住你的手。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/29"
     },
     {
       "n": 31,
@@ -316,7 +452,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "在任何靠近水的地方，同样需要保持警惕。"
+      "zh_round1": "在任何靠近水的地方，同样需要保持警惕。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/29"
     },
     {
       "n": 32,
@@ -327,7 +464,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "即使他会游泳，多半也游得不好或不稳定。"
+      "zh_round1": "即使他会游泳，多半也游得不好或不稳定。",
+      "topic_merged_into": "movement-milestones-in-preschoolers/29"
     },
     {
       "n": 33,
@@ -347,7 +485,8 @@
       ],
       "merged_from": [
         "movement-milestones-in-preschoolers/34"
-      ]
+      ],
+      "topic_merged_into": "movement-milestones-in-preschoolers/29"
     },
     {
       "n": 34,

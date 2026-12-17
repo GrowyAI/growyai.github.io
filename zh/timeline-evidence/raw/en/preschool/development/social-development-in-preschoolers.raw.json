@@ -10,12 +10,34 @@
       "n": 2,
       "domain": "社交情绪",
       "en": "Once they reach age 3, your child will be much less selfish than they were before. They'll be less dependent on you",
-      "zh": "满三岁后，孩子会比以前不那么自私，也没那么依赖你。",
+      "zh": "满三岁后，孩子会比以前不那么自私，也没那么依赖你。\n\n交朋友：现在他们会真正和其他孩子一起玩、有互动，而不只是各玩各的。这过程中，他们会发现不是所有人都跟自己想得一样。他们现在能理解，每个玩伴都有自己的特点，有的比有的更好相处。这个年龄，你还会发现孩子渐渐偏爱某些孩子，开始和他们建立友谊。\n\n在交朋友的过程中，孩子也发现自己同样有讨人喜欢的地方。这大大提升了自尊。",
       "kind": "发展描述",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "到了三岁，孩子会比以前不那么自私，也不那么依赖你。"
+      "zh_round1": "到了三岁，孩子会比以前不那么自私，也不那么依赖你。",
+      "en_parts": [
+        "Once they reach age 3, your child will be much less selfish than they were before. They'll be less dependent on you",
+        "Making friends Now they'll actually play with other children, interacting instead of just playing side by side. In the process, they'll recognize that not everyone thinks exactly as they do. They can now understand that each of their playmates has many unique qualities, and that some are easier to get along with than others. At this age, you'll also find your child drifting toward certain kids and starting to develop friendships with them",
+        "As they create these friendships, children discover that they, too, each have special qualities that make them likable. This gives a vital boost to self-esteem"
+      ],
+      "zh_parts": [
+        "满三岁后，孩子会比以前不那么自私，也没那么依赖你。",
+        "交朋友：现在他们会真正和其他孩子一起玩、有互动，而不只是各玩各的。这过程中，他们会发现不是所有人都跟自己想得一样。他们现在能理解，每个玩伴都有自己的特点，有的比有的更好相处。这个年龄，你还会发现孩子渐渐偏爱某些孩子，开始和他们建立友谊。",
+        "在交朋友的过程中，孩子也发现自己同样有讨人喜欢的地方。这大大提升了自尊。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "满三岁后，孩子会比以前不那么自私，也没那么依赖你。\n\n交朋友：现在他们会真正和其他孩子一起玩、有互动，而不只是各玩各的。这过程中，他们会发现不是所有人都跟自己想得一样。他们现在能理解，每个玩伴都有自己的特点，有的比有的更好相处。这个年龄，你还会发现孩子渐渐偏爱某些孩子，开始和他们建立友谊。\n\n在交朋友的过程中，孩子也发现自己同样有讨人喜欢的地方。这大大提升了自尊。",
+        "交朋友：现在他们会真正和其他孩子一起玩、有互动，而不只是各玩各的。这过程中，他们会发现不是所有人都跟自己想得一样。他们现在能理解，每个玩伴都有自己的特点，有的比有的更好相处。这个年龄，你还会发现孩子渐渐偏爱某些孩子，开始和他们建立友谊。",
+        "在交朋友的过程中，孩子也发现自己同样有讨人喜欢的地方。这大大提升了自尊。"
+      ],
+      "topic_from": [
+        "social-development-in-preschoolers/2",
+        "social-development-in-preschoolers/5",
+        "social-development-in-preschoolers/9"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 5,
@@ -37,7 +59,8 @@
       "merged_from": [
         "social-development-in-preschoolers/7",
         "social-development-in-preschoolers/8"
-      ]
+      ],
+      "topic_merged_into": "social-development-in-preschoolers/2"
     },
     {
       "n": 7,
@@ -74,18 +97,41 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "在建立这些友谊的过程中，孩子们发现自己也各有让人喜欢的特质。这极大地提升了自尊。"
+      "zh_round1": "在建立这些友谊的过程中，孩子们发现自己也各有让人喜欢的特质。这极大地提升了自尊。",
+      "topic_merged_into": "social-development-in-preschoolers/2"
     },
     {
       "n": 11,
       "domain": "社交情绪",
       "en": "Sharing & taking turns There's more good news about your child's development at this age: they become more aware of and sensitive to the feelings and actions of others. As this happens, they'll gradually stop competing as much and cooperate more when playing with friends",
-      "zh": "分享与轮流：孩子在这个年龄还有新进步——他们更能察觉、体谅别人的感受和行为。于是和朋友玩时，慢慢少些争抢、多些合作。",
+      "zh": "分享与轮流：孩子在这个年龄还有新进步——他们更能察觉、体谅别人的感受和行为。于是和朋友玩时，慢慢少些争抢、多些合作。\n\n孩子会学会在小群体里轮流、分享玩具。他们不再靠抢、哭闹或尖叫来要东西，很多时候反而会礼貌地开口。\n\n三岁孩子能通过轮流或交换玩具，想出解决争执的办法。",
       "kind": "里程碑",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "分享与轮流：孩子在这个年龄的发展还有更多好消息：他们更能察觉并体谅他人的感受和行为。随着这种变化，他们和朋友玩时会逐渐少些竞争、多些合作。"
+      "zh_round1": "分享与轮流：孩子在这个年龄的发展还有更多好消息：他们更能察觉并体谅他人的感受和行为。随着这种变化，他们和朋友玩时会逐渐少些竞争、多些合作。",
+      "en_parts": [
+        "Sharing & taking turns There's more good news about your child's development at this age: they become more aware of and sensitive to the feelings and actions of others. As this happens, they'll gradually stop competing as much and cooperate more when playing with friends",
+        "Your child will learn to take turns and share toys in small groups. Of course, sometimes they won't. But instead of grabbing, whining, or screaming for something, they'll actually ask politely much of the time",
+        "Three-year-olds are able to work out solutions to disputes by taking turns or trading toys"
+      ],
+      "zh_parts": [
+        "分享与轮流：孩子在这个年龄还有新进步——他们更能察觉、体谅别人的感受和行为。于是和朋友玩时，慢慢少些争抢、多些合作。",
+        "孩子会学会在小群体里轮流、分享玩具。他们不再靠抢、哭闹或尖叫来要东西，很多时候反而会礼貌地开口。",
+        "三岁孩子能通过轮流或交换玩具，想出解决争执的办法。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "分享与轮流：孩子在这个年龄还有新进步——他们更能察觉、体谅别人的感受和行为。于是和朋友玩时，慢慢少些争抢、多些合作。\n\n孩子会学会在小群体里轮流、分享玩具。他们不再靠抢、哭闹或尖叫来要东西，很多时候反而会礼貌地开口。\n\n三岁孩子能通过轮流或交换玩具，想出解决争执的办法。",
+        "孩子会学会在小群体里轮流、分享玩具。他们不再靠抢、哭闹或尖叫来要东西，很多时候反而会礼貌地开口。",
+        "三岁孩子能通过轮流或交换玩具，想出解决争执的办法。"
+      ],
+      "topic_from": [
+        "social-development-in-preschoolers/11",
+        "social-development-in-preschoolers/13",
+        "social-development-in-preschoolers/17"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 13,
@@ -105,7 +151,8 @@
       ],
       "merged_from": [
         "social-development-in-preschoolers/15"
-      ]
+      ],
+      "topic_merged_into": "social-development-in-preschoolers/11"
     },
     {
       "n": 15,
@@ -129,18 +176,45 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "三岁孩子能通过轮流或交换玩具，想出解决争执的办法。"
+      "zh_round1": "三岁孩子能通过轮流或交换玩具，想出解决争执的办法。",
+      "topic_merged_into": "social-development-in-preschoolers/11"
     },
     {
       "n": 18,
       "domain": "社交情绪",
       "en": "Say to your child \"use your words\" to deal with problems instead of acting out",
-      "zh": "教孩子「用说话解决」，而不是闹情绪。",
+      "zh": "教孩子「用说话解决」，而不是闹情绪。\n\n提醒他们：两个孩子共用一个玩具时，每人玩的时间要均等。\n\n孩子和别人想要同一个玩具时，帮他出个简单的主意：比如抽签决定谁先玩，或者另找玩具、换个活动。\n\n帮孩子找到合适的词，说出自己的感受和想望，这样他就不会那么挫败。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "对孩子说「用语言表达」，来解决问题，而不是直接闹情绪。"
+      "zh_round1": "对孩子说「用语言表达」，来解决问题，而不是直接闹情绪。",
+      "en_parts": [
+        "Say to your child \"use your words\" to deal with problems instead of acting out",
+        "Remind them that when two children are sharing a toy, each gets an equal turn",
+        "Suggest ways to reach a simple solution when your child and another child want the same toy. They might draw for the first turn, for example, or find another toy or activity",
+        "Help your child with the appropriate words to describe their feelings and desires so that they don't feel frustrated"
+      ],
+      "zh_parts": [
+        "教孩子「用说话解决」，而不是闹情绪。",
+        "提醒他们：两个孩子共用一个玩具时，每人玩的时间要均等。",
+        "孩子和别人想要同一个玩具时，帮他出个简单的主意：比如抽签决定谁先玩，或者另找玩具、换个活动。",
+        "帮孩子找到合适的词，说出自己的感受和想望，这样他就不会那么挫败。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "教孩子「用说话解决」，而不是闹情绪。\n\n提醒他们：两个孩子共用一个玩具时，每人玩的时间要均等。\n\n孩子和别人想要同一个玩具时，帮他出个简单的主意：比如抽签决定谁先玩，或者另找玩具、换个活动。\n\n帮孩子找到合适的词，说出自己的感受和想望，这样他就不会那么挫败。",
+        "提醒他们：两个孩子共用一个玩具时，每人玩的时间要均等。",
+        "孩子和别人想要同一个玩具时，帮他出个简单的主意：比如抽签决定谁先玩，或者另找玩具、换个活动。",
+        "帮孩子找到合适的词，说出自己的感受和想望，这样他就不会那么挫败。"
+      ],
+      "topic_from": [
+        "social-development-in-preschoolers/18",
+        "social-development-in-preschoolers/19",
+        "social-development-in-preschoolers/20",
+        "social-development-in-preschoolers/23"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 19,
@@ -151,7 +225,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "提醒他们，两个孩子共用一个玩具时，每人有均等的轮流机会。"
+      "zh_round1": "提醒他们，两个孩子共用一个玩具时，每人有均等的轮流机会。",
+      "topic_merged_into": "social-development-in-preschoolers/18"
     },
     {
       "n": 20,
@@ -162,7 +237,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "当孩子和另一个孩子想要同一个玩具时，建议简单的解决办法。比如可以抽签决定谁先玩，或者另找玩具、换个活动。"
+      "zh_round1": "当孩子和另一个孩子想要同一个玩具时，建议简单的解决办法。比如可以抽签决定谁先玩，或者另找玩具、换个活动。",
+      "topic_merged_into": "social-development-in-preschoolers/18"
     },
     {
       "n": 23,
@@ -173,18 +249,41 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "帮孩子找到合适的词来描述自己的感受和愿望，这样他们就不会感到挫败。"
+      "zh_round1": "帮孩子找到合适的词来描述自己的感受和愿望，这样他们就不会感到挫败。",
+      "topic_merged_into": "social-development-in-preschoolers/18"
     },
     {
       "n": 24,
       "domain": "社交情绪",
       "en": "Above all, show by your own example how to cope peacefully with conflicts. If you have a temper, try to tone down your reactions around your child. Otherwise, they'll mimic your behavior whenever they're under stress",
-      "zh": "最重要的是，你自己做个榜样，示范怎样平和地处理冲突。如果你脾气急，在孩子面前尽量把反应放缓。否则他一有压力就会学你的样子。",
+      "zh": "最重要的是，你自己做个榜样，示范怎样平和地处理冲突。如果你脾气急，在孩子面前尽量把反应放缓。否则他一有压力就会学你的样子。\n\n如果孩子要打人，拦住他别让他伤到别人。要是他一时平静不下来，就把他带离其他孩子。\n\n和孩子聊聊他的感受，试着弄清他为什么这么烦。让他知道你理解、也接受他的情绪。但要讲清楚，打人或动手攻击别的孩子，不是表达这些情绪的好办法。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "最重要的是，以身作则展示如何和平处理冲突。如果你脾气急，在孩子面前尽量缓和反应。否则，他们一有压力就会模仿你的行为。"
+      "zh_round1": "最重要的是，以身作则展示如何和平处理冲突。如果你脾气急，在孩子面前尽量缓和反应。否则，他们一有压力就会模仿你的行为。",
+      "en_parts": [
+        "Above all, show by your own example how to cope peacefully with conflicts. If you have a temper, try to tone down your reactions around your child. Otherwise, they'll mimic your behavior whenever they're under stress",
+        "When that happens, restrain them from hurting others. If they don't calm down quickly, move them away from the other children",
+        "Talk to your child about their feelings and try to figure out why they're so upset. Let them know you understand and accept their feelings. But make it clear that hitting or physically attacking another child is not a good way to express these emotions"
+      ],
+      "zh_parts": [
+        "最重要的是，你自己做个榜样，示范怎样平和地处理冲突。如果你脾气急，在孩子面前尽量把反应放缓。否则他一有压力就会学你的样子。",
+        "如果孩子要打人，拦住他别让他伤到别人。要是他一时平静不下来，就把他带离其他孩子。",
+        "和孩子聊聊他的感受，试着弄清他为什么这么烦。让他知道你理解、也接受他的情绪。但要讲清楚，打人或动手攻击别的孩子，不是表达这些情绪的好办法。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "最重要的是，你自己做个榜样，示范怎样平和地处理冲突。如果你脾气急，在孩子面前尽量把反应放缓。否则他一有压力就会学你的样子。\n\n如果孩子要打人，拦住他别让他伤到别人。要是他一时平静不下来，就把他带离其他孩子。\n\n和孩子聊聊他的感受，试着弄清他为什么这么烦。让他知道你理解、也接受他的情绪。但要讲清楚，打人或动手攻击别的孩子，不是表达这些情绪的好办法。",
+        "如果孩子要打人，拦住他别让他伤到别人。要是他一时平静不下来，就把他带离其他孩子。",
+        "和孩子聊聊他的感受，试着弄清他为什么这么烦。让他知道你理解、也接受他的情绪。但要讲清楚，打人或动手攻击别的孩子，不是表达这些情绪的好办法。"
+      ],
+      "topic_from": [
+        "social-development-in-preschoolers/24",
+        "social-development-in-preschoolers/28",
+        "social-development-in-preschoolers/30"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 28,
@@ -195,7 +294,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "当那种情况发生时，制止他们伤害别人。如果他们不能很快平静下来，就把他们带离其他孩子。"
+      "zh_round1": "当那种情况发生时，制止他们伤害别人。如果他们不能很快平静下来，就把他们带离其他孩子。",
+      "topic_merged_into": "social-development-in-preschoolers/24"
     },
     {
       "n": 30,
@@ -215,7 +315,8 @@
       ],
       "merged_from": [
         "social-development-in-preschoolers/32"
-      ]
+      ],
+      "topic_merged_into": "social-development-in-preschoolers/24"
     },
     {
       "n": 32,
@@ -234,12 +335,38 @@
       "n": 33,
       "domain": "社交情绪",
       "en": "Help your child see the situation from the other child's point of view by reminding them of a time when someone hit or screamed at them",
-      "zh": "提醒孩子曾被别人打、被人大声吼的经历，帮他从对方的角度看这件事。",
+      "zh": "提醒孩子曾被别人打、被人大声吼的经历，帮他从对方的角度看这件事。\n\n然后，建议更平和的解决办法。\n\n等他明白自己做错了——而不是在此之前——再让他向对方道歉。\n\n要记住，光说「对不起」未必能帮孩子改正；他还需要明白自己为什么道歉。",
       "kind": "行动建议",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "提醒孩子曾经被人打或被人吼的经历，帮他们从对方的角度看问题。"
+      "zh_round1": "提醒孩子曾经被人打或被人吼的经历，帮他们从对方的角度看问题。",
+      "en_parts": [
+        "Help your child see the situation from the other child's point of view by reminding them of a time when someone hit or screamed at them",
+        "Then, suggest more peaceful ways to resolve their conflicts",
+        "Once they understand what they've done wrong—but not before—ask them to apologize to the other child",
+        "Keep in mind that simply saying \"I'm sorry\" may not help your child correct their behavior; they also need to know why they're apologizing"
+      ],
+      "zh_parts": [
+        "提醒孩子曾被别人打、被人大声吼的经历，帮他从对方的角度看这件事。",
+        "然后，建议更平和的解决办法。",
+        "等他明白自己做错了——而不是在此之前——再让他向对方道歉。",
+        "要记住，光说「对不起」未必能帮孩子改正；他还需要明白自己为什么道歉。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "提醒孩子曾被别人打、被人大声吼的经历，帮他从对方的角度看这件事。\n\n然后，建议更平和的解决办法。\n\n等他明白自己做错了——而不是在此之前——再让他向对方道歉。\n\n要记住，光说「对不起」未必能帮孩子改正；他还需要明白自己为什么道歉。",
+        "然后，建议更平和的解决办法。",
+        "等他明白自己做错了——而不是在此之前——再让他向对方道歉。",
+        "要记住，光说「对不起」未必能帮孩子改正；他还需要明白自己为什么道歉。"
+      ],
+      "topic_from": [
+        "social-development-in-preschoolers/33",
+        "social-development-in-preschoolers/34",
+        "social-development-in-preschoolers/35",
+        "social-development-in-preschoolers/36"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 34,
@@ -250,7 +377,8 @@
       "value": "辅助",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "然后，建议更和平的解决冲突的方式。"
+      "zh_round1": "然后，建议更和平的解决冲突的方式。",
+      "topic_merged_into": "social-development-in-preschoolers/33"
     },
     {
       "n": 35,
@@ -261,7 +389,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "等他们明白自己做错了——而不是之前——再让他们向对方道歉。"
+      "zh_round1": "等他们明白自己做错了——而不是之前——再让他们向对方道歉。",
+      "topic_merged_into": "social-development-in-preschoolers/33"
     },
     {
       "n": 36,
@@ -272,7 +401,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "要记住，光说「对不起」未必能帮孩子纠正行为；他们还需要明白自己为什么道歉。"
+      "zh_round1": "要记住，光说「对不起」未必能帮孩子纠正行为；他们还需要明白自己为什么道歉。",
+      "topic_merged_into": "social-development-in-preschoolers/33"
     }
   ]
 }

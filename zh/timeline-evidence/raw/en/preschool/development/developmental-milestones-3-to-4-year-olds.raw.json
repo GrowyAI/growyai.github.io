@@ -151,7 +151,7 @@
       "n": 10,
       "domain": "综合",
       "en": "Because each child develops in their own manner, it's impossible to tell exactly when or how they'll perfect a given skill.",
-      "zh": "每个孩子的发展节奏不同，很难准确判断他什么时候、怎样掌握某项技能。",
+      "zh": "每个孩子的发展节奏不同，很难准确判断他什么时候、怎样掌握某项技能。\n\n不过，孩子的发展道路稍有不同，也不必慌张。",
       "kind": "事实澄清",
       "value": "核心",
       "age_label": "3 to 4 Year Olds",
@@ -159,7 +159,25 @@
         3,
         4
       ],
-      "zh_round1": "因为每个孩子的发展方式各不相同，无法准确判断他们何时、如何掌握某项技能。"
+      "zh_round1": "因为每个孩子的发展方式各不相同，无法准确判断他们何时、如何掌握某项技能。",
+      "en_parts": [
+        "Because each child develops in their own manner, it's impossible to tell exactly when or how they'll perfect a given skill.",
+        "However, don't be alarmed if their development takes a slightly different course."
+      ],
+      "zh_parts": [
+        "每个孩子的发展节奏不同，很难准确判断他什么时候、怎样掌握某项技能。",
+        "不过，孩子的发展道路稍有不同，也不必慌张。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "每个孩子的发展节奏不同，很难准确判断他什么时候、怎样掌握某项技能。\n\n不过，孩子的发展道路稍有不同，也不必慌张。",
+        "不过，孩子的发展道路稍有不同，也不必慌张。"
+      ],
+      "topic_from": [
+        "developmental-milestones-3-to-4-year-olds/10",
+        "developmental-milestones-3-to-4-year-olds/12"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
     },
     {
       "n": 11,
@@ -187,7 +205,8 @@
         3,
         4
       ],
-      "zh_round1": "不过，如果孩子的发展道路略有不同，不必惊慌。"
+      "zh_round1": "不过，如果孩子的发展道路略有不同，不必惊慌。",
+      "topic_merged_into": "developmental-milestones-3-to-4-year-olds/10"
     },
     {
       "n": 13,
