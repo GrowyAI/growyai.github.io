@@ -1,0 +1,28 @@
+# 我们的中国 · 建筑双语点读（MVP）
+
+12 处中国代表性建筑 / 文化遗址，中英双语简介，图片与逐图署名。
+
+## 运行
+
+双击 `index.html` 即可（数据为 inline JS，不需要本地服务器）。
+如需 HTTP 预览：`python -m http.server` 后访问 `/zh/chinese-culture/our-china/`。
+
+## 重建数据
+
+```
+python build_data.py
+```
+
+`data/landmarks.json` 是唯一事实源；不要手改生成的 `data/landmarks-inline.js`。
+
+## 交互
+
+- 顶部「中文 / EN / 双语」单一开关：同时决定界面文案与详情内容；卡片固定显示中英双名。
+- 卡片进详情；详情里每个简介旁有 🔊，点一下用浏览器自带朗读读「名称 + 简介」。
+- 无朗读按钮、无逐字点读、无高亮、无语速控件、无 MP3；不支持 `SpeechSynthesis` 的浏览器会隐藏 🔊。
+- 图片为本地 WebP 缩略图，原图只留外链；本地图片缺失时降级为文字 + Commons 链接。
+- 完整署名见 `attribution.html`。
+
+## 许可
+
+页面代码沿用仓库 CC BY-NC 4.0；图片按 Commons 文件各自许可单独标注，不并入站点许可。

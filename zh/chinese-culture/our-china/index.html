@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我们的中国 · 建筑双语点读</title>
+  <meta name="description" content="12 处中国代表性建筑与文化遗址，中英双语简介，浏览器朗读。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <button type="button" class="back" id="backTop" data-i18n="back">返回</button>
+    <div class="lang-switch" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh">中文</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="both" class="active">双语</button>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <header class="page-head">
+      <h1 data-i18n="title">我们的中国 · 建筑</h1>
+      <a class="attribution-link" href="attribution.html" data-i18n="attribution">图片版权与署名 →</a>
+    </header>
+
+    <section id="homeView">
+      <div class="controls">
+        <label class="search-row">
+          <input id="searchInput" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="搜索名称…" autocomplete="off">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+        </label>
+      </div>
+      <p id="resultLine" class="result-line" aria-live="polite"></p>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="detailView" hidden>
+      <button id="backBtn" class="back-btn" type="button" data-i18n="back">返回</button>
+      <div id="detail"></div>
+    </section>
+  </main>
+
+  <script src="data/landmarks-inline.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
