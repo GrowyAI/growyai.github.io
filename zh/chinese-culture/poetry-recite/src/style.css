@@ -284,6 +284,14 @@ body {
   .main { padding: 20px 16px 40px; }
   .ch { font-size: 24px; }
   .poem-images.count-many img { height: 96px; }
+  /* 手机上 4/5 张换行，避免每张被挤得过小 */
+  .poem-images.count-4,
+  .poem-images.count-5 { flex-wrap: wrap; overflow-x: visible; }
+  .poem-images.count-4 img { flex: 0 0 calc((100% - 8px) / 2); width: calc((100% - 8px) / 2); }
+  .poem-images.count-5 img { flex: 0 0 calc((100% - 8px) / 2); width: calc((100% - 8px) / 2); }
+  .poem-images.count-5 img:nth-child(-n+3) {
+    flex-basis: calc((100% - 16px) / 3); width: calc((100% - 16px) / 3);
+  }
   .long-text .ch { font-size: 16px; }
   .long-text .ch.punct { font-size: 14px; }
 }

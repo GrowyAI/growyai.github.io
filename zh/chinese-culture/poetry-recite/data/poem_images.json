@@ -3,22 +3,22 @@
   {
    "src": "images/p001.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "咏鹅_f04.jpg"
+   "h": 1080,
+   "from": "咏鹅_f04.jpg@square_center"
   },
   {
    "src": "images/p002.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "咏鹅_f08.jpg"
+   "h": 1080,
+   "from": "咏鹅_f08.jpg@square_center"
   }
  ],
  "g1上_4": [
   {
    "src": "images/p003.jpg",
-   "w": 1080,
-   "h": 1440,
-   "from": "悯农_f04.jpg"
+   "w": 648,
+   "h": 864,
+   "from": "悯农_f04.jpg@top_right_60"
   },
   {
    "src": "images/p004.jpg",
@@ -51,14 +51,14 @@
   {
    "src": "images/p008.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "春晓_f03.jpg"
+   "h": 1080,
+   "from": "春晓_f03.jpg@square_center"
   },
   {
    "src": "images/p009.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "春晓_f06.jpg"
+   "h": 1080,
+   "from": "春晓_f06.jpg@square_center"
   }
  ],
  "g2下_25": [
@@ -80,7 +80,7 @@
    "src": "images/p012.jpg",
    "w": 640,
    "h": 480,
-   "from": "小池_f06_top.jpg"
+   "from": "小池_f06_top.jpg@landscape_top_43"
   },
   {
    "src": "images/p013.jpg",
@@ -167,46 +167,46 @@
   {
    "src": "images/p025.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "风_f03.jpg"
+   "h": 1080,
+   "from": "风_f03.jpg@square_top"
   },
   {
    "src": "images/p026.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "风_f04.jpg"
+   "h": 1080,
+   "from": "风_f04.jpg@square_top"
   },
   {
    "src": "images/p027.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "风_f06.jpg"
+   "h": 1080,
+   "from": "风_f06.jpg@square_top"
   },
   {
    "src": "images/p028.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "风_f08.jpg"
+   "h": 1080,
+   "from": "风_f08.jpg@square_top"
   }
  ],
  "g2上_20": [
   {
    "src": "images/p029.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "梅花_f03.jpg"
+   "h": 1080,
+   "from": "梅花_f03.jpg@square_center"
   },
   {
    "src": "images/p030.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "梅花_f34.jpg"
+   "h": 1080,
+   "from": "梅花_f34.jpg@square_center"
   },
   {
    "src": "images/p031.jpg",
    "w": 1080,
-   "h": 1440,
-   "from": "梅花_f07.jpg"
+   "h": 1080,
+   "from": "梅花_f07.jpg@square_center"
   }
  ],
  "g1下_14": [
@@ -333,14 +333,14 @@
   {
    "src": "images/p050.jpg",
    "w": 1080,
-   "h": 1446,
-   "from": "敕勒歌_f01.jpg"
+   "h": 1080,
+   "from": "敕勒歌_f01.jpg@square_center"
   },
   {
    "src": "images/p051.jpg",
    "w": 1080,
-   "h": 1446,
-   "from": "敕勒歌_f08.jpg"
+   "h": 1080,
+   "from": "敕勒歌_f08.jpg@square_center"
   }
  ],
  "g1上_5": [
@@ -375,14 +375,14 @@
   {
    "src": "images/p056.jpg",
    "w": 720,
-   "h": 960,
-   "from": "山行_f01.jpg"
+   "h": 720,
+   "from": "山行_f01.jpg@square_top"
   },
   {
    "src": "images/p057.jpg",
    "w": 720,
-   "h": 960,
-   "from": "山行_f08.jpg"
+   "h": 720,
+   "from": "山行_f08.jpg@square_bottom"
   }
  ],
  "g6下_121": [
