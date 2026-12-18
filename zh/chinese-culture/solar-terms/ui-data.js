@@ -3546,7 +3546,7 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Winter"
       },
       "emoji": "🌨️🌬️",
-      "image": "../../../images/solar-terms/19.png",
+      "image": "../../../images/solar-terms/43.png",
       "illustrations": [
         {
           "src": "../../../images/solar-terms/19.png",

@@ -20,7 +20,8 @@ CAPTIONS = HERE / "image-captions.json"
 
 # Home cards and rhyme cards use this image instead of the default P1 (order).
 # 秋分 P1 is 竖鸡蛋, identical to 春分; use its 放风筝 illustration instead.
-REPRESENTATIVE_IMAGE = {"qiufen": 40}
+# 立冬 P1 is 一盘饺子, identical to 冬至; use its 池塘薄冰 illustration instead.
+REPRESENTATIVE_IMAGE = {"qiufen": 40, "lidong": 43}
 
 PINYIN = {
     "lichun": "lì chūn", "yushui": "yǔ shuǐ", "jingzhe": "jīng zhé",
