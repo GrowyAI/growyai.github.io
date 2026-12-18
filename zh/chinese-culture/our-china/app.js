@@ -251,10 +251,11 @@
 
     var figure = el('figure', 'detail-figure');
     var ratio = item.image.full_ratio;
-    // Decide scroll direction from the full image's true aspect ratio.
+    // Only scroll when aspect ratio exceeds 2:1 (landscape) or 1:2 (portrait).
+    // Everything in between shows the whole picture with no cropping or scrolling.
     if (item.image.full) {
-      if (ratio && ratio >= 1.5) figure.classList.add('pan-x');
-      else if (ratio && ratio <= 0.75) figure.classList.add('pan-y');
+      if (ratio && ratio > 2) figure.classList.add('pan-x');
+      else if (ratio && ratio < 0.5) figure.classList.add('pan-y');
       else figure.classList.add('portrait');
     } else if (item.image.orientation === 'portrait') {
       figure.classList.add('portrait');
