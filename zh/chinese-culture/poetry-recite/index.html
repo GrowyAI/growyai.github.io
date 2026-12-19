@@ -295,10 +295,9 @@ body {
   .poem-images.count-4,
   .poem-images.count-5 { flex-wrap: wrap; overflow-x: visible; }
   .poem-images.count-4 img { flex: 0 0 calc((100% - 8px) / 2); width: calc((100% - 8px) / 2); }
-  .poem-images.count-5 img { flex: 0 0 calc((100% - 8px) / 2); width: calc((100% - 8px) / 2); }
-  .poem-images.count-5 img:nth-child(-n+3) {
-    flex-basis: calc((100% - 16px) / 3); width: calc((100% - 16px) / 3);
-  }
+  /* 5 张：前 2 张一行（各 1/2），后 3 张一行（各 1/3） */
+  .poem-images.count-5 img:nth-child(-n+2) { flex: 0 0 calc((100% - 8px) / 2); width: calc((100% - 8px) / 2); }
+  .poem-images.count-5 img:nth-child(n+3) { flex: 0 0 calc((100% - 16px) / 3); width: calc((100% - 16px) / 3); }
   .long-text .ch { font-size: 16px; }
   .long-text .ch.punct { font-size: 14px; }
 }
@@ -196543,53 +196542,53 @@ window.POEM_IMAGES = {
  "g1上_3": [
   {
    "src": "images/p021.jpg",
-   "w": 1080,
-   "h": 1440,
-   "from": "画_f03.jpg"
+   "w": 756,
+   "h": 1008,
+   "from": "画_f03.jpg@crop70_bl"
   },
   {
    "src": "images/p022.jpg",
-   "w": 1080,
-   "h": 1440,
-   "from": "画_f04.jpg"
+   "w": 756,
+   "h": 1008,
+   "from": "画_f04.jpg@crop70_bl"
   },
   {
    "src": "images/p023.jpg",
-   "w": 1080,
-   "h": 1440,
-   "from": "画_f06.jpg"
+   "w": 756,
+   "h": 1008,
+   "from": "画_f06.jpg@crop70_br"
   },
   {
    "src": "images/p024.jpg",
-   "w": 1080,
-   "h": 1440,
-   "from": "画_f07.jpg"
+   "w": 756,
+   "h": 1008,
+   "from": "画_f07.jpg@crop70_br"
   }
  ],
  "g1上_6": [
   {
    "src": "images/p025.jpg",
    "w": 1080,
-   "h": 1080,
-   "from": "风_f03.jpg@square_top"
+   "h": 1296,
+   "from": "风_f03.jpg@top_1.2"
   },
   {
    "src": "images/p026.jpg",
    "w": 1080,
-   "h": 1080,
-   "from": "风_f04.jpg@square_top"
+   "h": 1296,
+   "from": "风_f04.jpg@top_1.2"
   },
   {
    "src": "images/p027.jpg",
    "w": 1080,
-   "h": 1080,
-   "from": "风_f06.jpg@square_top"
+   "h": 1296,
+   "from": "风_f06.jpg@top_1.2"
   },
   {
    "src": "images/p028.jpg",
    "w": 1080,
-   "h": 1080,
-   "from": "风_f08.jpg@square_top"
+   "h": 1296,
+   "from": "风_f08.jpg@top_1.2"
   }
  ],
  "g2上_20": [
@@ -196684,20 +196683,20 @@ window.POEM_IMAGES = {
   {
    "src": "images/p042.jpg",
    "w": 720,
-   "h": 964,
-   "from": "对韵歌_f01.jpg"
+   "h": 864,
+   "from": "对韵歌_f01.jpg@mid_1.2"
   },
   {
    "src": "images/p043.jpg",
    "w": 720,
-   "h": 964,
-   "from": "对韵歌_f02.jpg"
+   "h": 864,
+   "from": "对韵歌_f02.jpg@mid_1.2"
   },
   {
    "src": "images/p044.jpg",
    "w": 1080,
-   "h": 1446,
-   "from": "对韵歌_f08.jpg"
+   "h": 1296,
+   "from": "对韵歌_f08.jpg@mid_1.2"
   }
  ],
  "g1上_0": [
@@ -196717,7 +196716,7 @@ window.POEM_IMAGES = {
    "src": "images/p047.jpg",
    "w": 1080,
    "h": 1446,
-   "from": "江南_f09.jpg"
+   "from": "江南_f09.jpg@16.4s"
   },
   {
    "src": "images/p048.jpg",
@@ -196763,15 +196762,15 @@ window.POEM_IMAGES = {
  "g2下_24": [
   {
    "src": "images/p054.jpg",
-   "w": 720,
-   "h": 960,
-   "from": "村居_f03.jpg"
+   "w": 504,
+   "h": 672,
+   "from": "村居_f03.jpg@left_mid_70"
   },
   {
    "src": "images/p055.jpg",
-   "w": 720,
-   "h": 960,
-   "from": "村居_f06.jpg"
+   "w": 504,
+   "h": 672,
+   "from": "村居_f06.jpg@right_mid_70"
   }
  ],
  "g3上_31": [
@@ -196791,15 +196790,15 @@ window.POEM_IMAGES = {
  "g6下_121": [
   {
    "src": "images/p058.jpg",
-   "w": 720,
-   "h": 960,
-   "from": "游园不值_f04.jpg"
+   "w": 504,
+   "h": 672,
+   "from": "游园不值_f04.jpg@bottom_right_70"
   },
   {
    "src": "images/p059.jpg",
-   "w": 720,
-   "h": 960,
-   "from": "游园不值_f08.jpg"
+   "w": 504,
+   "h": 672,
+   "from": "游园不值_f08.jpg@top_right_70"
   }
  ],
  "g3下_45": [
