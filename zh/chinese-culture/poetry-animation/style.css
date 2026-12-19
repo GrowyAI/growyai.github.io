@@ -100,13 +100,13 @@ a { color: inherit; }
 .card img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center;
   background: #eee8e0;
 }
 /* block：span 内嵌块级子元素会产生匿名行盒、把文字区撑高约 36px */
-.card-body { display: block; padding: 6px 8px 0; text-align: center; }
+.card-body { display: block; padding: 6px 8px 6px; text-align: center; }
 .card-title {
   display: block;
   font-size: 17px;
@@ -135,7 +135,7 @@ a { color: inherit; }
   position: relative;
   width: 100%;
   aspect-ratio: 3 / 4;
-  border-radius: var(--radius);
+  border-radius: 12px;
   overflow: hidden;
   background: #1c1a18;
 }
@@ -148,7 +148,7 @@ a { color: inherit; }
   background: #000;
 }
 
-/* 播放页底部：原文与解说（默认收起，非页面重点；字号对齐 poetry-recite 解说面板） */
+/* 播放页底部：原文与解说（默认展开，可手动折叠；字号对齐 poetry-recite 解说面板） */
 .text-panel {
   max-width: 780px;
   margin: 22px 0 0;
@@ -187,6 +187,7 @@ a { color: inherit; }
 .text-heading { font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 2px; }
 .text-lines div { margin-bottom: 2px; }
 .text-vern { color: var(--text); }
+.text-vern-en { color: var(--muted); line-height: 1.5; }
 
 /* 字幕：白底 50%，单行高度，常驻底部，当前句黑字 */
 .poem-overlay {
@@ -281,12 +282,13 @@ a { color: inherit; }
 }
 
 @media (max-width: 760px) {
+  /* 仅播放页收窄左右边距到 10px，让手机端视频尽可能大；列表页边距不变 */
+  .detail-view { padding-left: 10px; padding-right: 10px; }
   .detail {
     grid-template-columns: 1fr;
     gap: 20px;
   }
   .video-wrap {
-    max-width: 420px;
     margin: 0 auto;
   }
   .brand h1 { font-size: 22px; }

@@ -29,38 +29,6 @@
       "intro_estimate": 4.545,
       "intro_match_len": 8
     },
-    "悯农": {
-      "id": "g1上_4",
-      "video_duration": 15.278,
-      "raw": "[0:0.000,0:5.290,0]  悯农唐李绅锄禾日当午，\n[0:5.690,0:7.870,0]  汗滴禾下土，\n[0:8.450,0:13.160,0]  谁知盘中餐粒粒皆辛苦。",
-      "segments": [
-        {
-          "start": 0.0,
-          "end": 5.29,
-          "text": "悯农唐李绅锄禾日当午，"
-        },
-        {
-          "start": 5.69,
-          "end": 7.87,
-          "text": "汗滴禾下土，"
-        },
-        {
-          "start": 8.45,
-          "end": 13.16,
-          "text": "谁知盘中餐粒粒皆辛苦。"
-        }
-      ],
-      "intro_end": 3.401,
-      "intro_gap": [
-        2.68,
-        3.401,
-        0.722
-      ],
-      "vern_duration": 19.833,
-      "recommended_playback_rate": 0.599,
-      "intro_estimate": 3.174,
-      "intro_match_len": 8
-    },
     "静夜思": {
       "id": "g1下_7",
       "video_duration": 14.953,
@@ -575,28 +543,6 @@
       "intro_estimate": 4.101,
       "intro_match_len": 8
     },
-    "古朗月行": {
-      "id": "g1上_5",
-      "video_duration": 14.953,
-      "raw": "[0:0.160,0:14.380,0]  古朗月行唐李白小时不识月呼作白玉盘又疑瑶台镜飞在青云端。",
-      "segments": [
-        {
-          "start": 0.16,
-          "end": 14.38,
-          "text": "古朗月行唐李白小时不识月呼作白玉盘又疑瑶台镜飞在青云端。"
-        }
-      ],
-      "intro_end": 4.387,
-      "intro_gap": [
-        3.501,
-        4.387,
-        0.886
-      ],
-      "vern_duration": 13.993,
-      "recommended_playback_rate": 0.755,
-      "intro_estimate": 4.373,
-      "intro_match_len": 8
-    },
     "村居": {
       "id": "g2下_24",
       "video_duration": 16.7,
@@ -698,6 +644,60 @@
       "vern_duration": 20.96,
       "recommended_playback_rate": 0.666,
       "intro_estimate": 3.785,
+      "intro_match_len": 8
+    },
+    "悯农（其二）": {
+      "id": "g1上_4",
+      "video_duration": 15.278,
+      "raw": "[0:0.000,0:5.290,0]  悯农唐李绅锄禾日当午，\n[0:5.690,0:7.870,0]  汗滴禾下土，\n[0:8.450,0:13.160,0]  谁知盘中餐粒粒皆辛苦。",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.29,
+          "text": "悯农唐李绅锄禾日当午，"
+        },
+        {
+          "start": 5.69,
+          "end": 7.87,
+          "text": "汗滴禾下土，"
+        },
+        {
+          "start": 8.45,
+          "end": 13.16,
+          "text": "谁知盘中餐粒粒皆辛苦。"
+        }
+      ],
+      "intro_end": 3.401,
+      "intro_gap": [
+        2.68,
+        3.401,
+        0.722
+      ],
+      "vern_duration": 19.833,
+      "recommended_playback_rate": 0.599,
+      "intro_estimate": 3.174,
+      "intro_match_len": 8
+    },
+    "古朗月行（节选）": {
+      "id": "g1上_5",
+      "video_duration": 14.953,
+      "raw": "[0:0.160,0:14.380,0]  古朗月行唐李白小时不识月呼作白玉盘又疑瑶台镜飞在青云端。",
+      "segments": [
+        {
+          "start": 0.16,
+          "end": 14.38,
+          "text": "古朗月行唐李白小时不识月呼作白玉盘又疑瑶台镜飞在青云端。"
+        }
+      ],
+      "intro_end": 4.387,
+      "intro_gap": [
+        3.501,
+        4.387,
+        0.886
+      ],
+      "vern_duration": 13.993,
+      "recommended_playback_rate": 0.755,
+      "intro_estimate": 4.373,
       "intro_match_len": 8
     }
   }

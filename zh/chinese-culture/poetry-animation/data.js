@@ -26,7 +26,7 @@ window.POEMS = [
   },
   {
     "id": "g1上_4",
-    "title": "悯农",
+    "title": "悯农（其二）",
     "dynasty": "唐",
     "author": "李绅",
     "duration": 15.278,
@@ -497,7 +497,7 @@ window.POEMS = [
   },
   {
     "id": "g1上_5",
-    "title": "古朗月行",
+    "title": "古朗月行（节选）",
     "dynasty": "唐",
     "author": "李白",
     "duration": 14.953,

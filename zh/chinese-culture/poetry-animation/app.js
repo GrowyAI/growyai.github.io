@@ -19,6 +19,7 @@
   var textToggle = document.getElementById('textToggle');
   var textLines = document.getElementById('textLines');
   var textVern = document.getElementById('textVern');
+  var textVernEn = document.getElementById('textVernEn');
   var texts = window.POEM_TEXTS || {};
   var vernAudio = new Audio();
   vernAudio.preload = 'auto';
@@ -132,9 +133,7 @@
   }
 
   function renderTexts(p) {
-    // 切篇默认收起，避免展开态带着上一篇内容
-    textPanel.classList.remove('open');
-    textToggle.setAttribute('aria-expanded', 'false');
+    // 面板默认展开，切篇保持展开（内容原地替换，无需收起）
     var t = texts[p.id] || {};
     textLines.innerHTML = '';
     (t.lines || []).forEach(function (line) {
@@ -143,6 +142,7 @@
       textLines.appendChild(div);
     });
     textVern.textContent = t.vernacular || '暂无';
+    textVernEn.textContent = t.vernacularEn || '';
   }
 
   function updateHighlight(t) {
