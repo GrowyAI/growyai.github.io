@@ -86,13 +86,13 @@
  {
   "id": "g1上_1",
   "title": "对韵歌",
-  "dynasty": "清代",
-  "author": "车万育、李渔",
+  "dynasty": "",
+  "author": "佚名",
   "stage": "一年级上",
   "grade": 1,
   "term": "上",
   "source": "课文",
-  "url": "https://www.guwendao.net/shiwenv_a2b4157395ca.aspx",
+  "url": "https://www.pep.com.cn/xw/zt/hd/ywsd/sfsd/1s/201901/t20190103_1934817.shtml",
   "lines": [
    {
     "text": "云对雨，雪对风。",
@@ -153,17 +153,10 @@
    "yùn",
    "gē"
   ],
-  "dynastyPinyin": [
-   "qīng",
-   "dài"
-  ],
+  "dynastyPinyin": [],
   "authorPinyin": [
-   "chē",
-   "wàn",
-   "yù",
-   null,
-   "lǐ",
-   "yú"
+   "yì",
+   "míng"
   ]
  },
  {
@@ -392,7 +385,7 @@
  },
  {
   "id": "g1上_5",
-  "title": "古朗月行(节选)",
+  "title": "古朗月行（节选）",
   "dynasty": "唐代",
   "author": "李白",
   "stage": "一年级上",
