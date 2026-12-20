@@ -9,192 +9,497 @@
     {
       "n": 1,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Temperament is a term that describes a child's emotional style and how easily they adapt to situations.",
-      "zh": "",
+      "zh": "气质指孩子的情绪风格，以及他们适应环境的快慢。\n\n气质大多是天生的。\n\n后天经历和与人的互动会在一定程度上改变它。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "气质是描述孩子情绪风格、以及他们适应环境快慢的词。",
+      "en_parts": [
+        "Temperament is a term that describes a child's emotional style and how easily they adapt to situations.",
+        "For the most part, temperament is a innate quality they are born with.",
+        "It is modified some by their experiences and interactions with other people."
+      ],
+      "zh_parts": [
+        "气质指孩子的情绪风格，以及他们适应环境的快慢。",
+        "气质大多是天生的。",
+        "后天经历和与人的互动会在一定程度上改变它。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "气质指孩子的情绪风格，以及他们适应环境的快慢。\n\n气质大多是天生的。\n\n后天经历和与人的互动会在一定程度上改变它。",
+        "气质大多是天生的。",
+        "后天经历和与人的互动会在一定程度上改变它。"
+      ],
+      "topic_from": [
+        "how-to-understand-your-childs-temperament/1",
+        "how-to-understand-your-childs-temperament/2",
+        "how-to-understand-your-childs-temperament/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "For the most part, temperament is a innate quality they are born with.",
-      "zh": "",
+      "zh": "气质大多是天生的。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "气质大多是与生俱来的天性。",
+      "topic_merged_into": "how-to-understand-your-childs-temperament/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "It is modified some by their experiences and interactions with other people.",
-      "zh": "",
+      "zh": "后天经历和与人的互动会在一定程度上改变它。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "后天经历和与他人的互动会在一定程度上改变它。",
+      "topic_merged_into": "how-to-understand-your-childs-temperament/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "By being aware of some of the characteristics of temperament, you can better understand your child and appreciate their uniqueness.",
-      "zh": "",
+      "zh": "了解气质的特点，能帮你更懂孩子、欣赏他们的独特。\n\n也有助于处理气质「不合拍」的问题，避免误解和冲突。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "了解气质的一些特点，能帮你更懂孩子、欣赏他们的独特之处。",
+      "en_parts": [
+        "By being aware of some of the characteristics of temperament, you can better understand your child and appreciate their uniqueness.",
+        "It can also help deal with a different temperament \"fit\" and avoid misunderstandings and conflicts."
+      ],
+      "zh_parts": [
+        "了解气质的特点，能帮你更懂孩子、欣赏他们的独特。",
+        "也有助于处理气质「不合拍」的问题，避免误解和冲突。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "了解气质的特点，能帮你更懂孩子、欣赏他们的独特。\n\n也有助于处理气质「不合拍」的问题，避免误解和冲突。",
+        "也有助于处理气质「不合拍」的问题，避免误解和冲突。"
+      ],
+      "topic_from": [
+        "how-to-understand-your-childs-temperament/4",
+        "how-to-understand-your-childs-temperament/5"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "It can also help deal with a different temperament \"fit\" and avoid misunderstandings and conflicts.",
-      "zh": "",
+      "zh": "也有助于处理气质「不合拍」的问题，避免误解和冲突。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "这也有助于处理气质「不合拍」的问题，避免误解和冲突。",
+      "topic_merged_into": "how-to-understand-your-childs-temperament/4",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Activity level: the level of physical activity, motion, restlessness or fidgety behavior that a child shows in daily activities (and which also may affect sleep).",
-      "zh": "",
+      "zh": "活动量：孩子日常活动中好动、坐不住或烦躁的程度（也可能影响睡眠）。\n\n适应力：孩子适应变化或新环境的快慢，以及调整反应的能力。\n\n注意力时长：不管有没有干扰，孩子专心做事、坚持完成任务的能力。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "活动量：孩子日常活动中表现出的身体活动、好动、坐不住或烦躁的程度（也可能影响睡眠）。",
+      "en_parts": [
+        "Activity level: the level of physical activity, motion, restlessness or fidgety behavior that a child shows in daily activities (and which also may affect sleep).",
+        "Adaptability: how easily a child adjusts to change or a new situation, and how well they can modify their reaction.",
+        "Attention span: the ability to concentrate or stay with a task, with or without distraction."
+      ],
+      "zh_parts": [
+        "活动量：孩子日常活动中好动、坐不住或烦躁的程度（也可能影响睡眠）。",
+        "适应力：孩子适应变化或新环境的快慢，以及调整反应的能力。",
+        "注意力时长：不管有没有干扰，孩子专心做事、坚持完成任务的能力。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "活动量：孩子日常活动中好动、坐不住或烦躁的程度（也可能影响睡眠）。\n\n适应力：孩子适应变化或新环境的快慢，以及调整反应的能力。\n\n注意力时长：不管有没有干扰，孩子专心做事、坚持完成任务的能力。",
+        "适应力：孩子适应变化或新环境的快慢，以及调整反应的能力。",
+        "注意力时长：不管有没有干扰，孩子专心做事、坚持完成任务的能力。"
+      ],
+      "topic_from": [
+        "how-to-understand-your-childs-temperament/6",
+        "how-to-understand-your-childs-temperament/7",
+        "how-to-understand-your-childs-temperament/8"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Adaptability: how easily a child adjusts to change or a new situation, and how well they can modify their reaction.",
-      "zh": "",
+      "zh": "适应力：孩子适应变化或新环境的快慢，以及调整反应的能力。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "适应力：孩子适应变化或新环境的难易程度，以及他们调整自己反应的能力。",
+      "topic_merged_into": "how-to-understand-your-childs-temperament/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Attention span: the ability to concentrate or stay with a task, with or without distraction.",
-      "zh": "",
+      "zh": "注意力时长：不管有没有干扰，孩子专心做事、坚持完成任务的能力。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "注意力时长：无论有没有干扰，孩子专心做事、坚持完成任务的能力。",
+      "topic_merged_into": "how-to-understand-your-childs-temperament/6",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "High activity level Energetic. Explores their environment. Active even in boring situations. Restless.",
-      "zh": "",
+      "zh": "活动量高：精力充沛，爱探索，即使无聊时也闲不住，坐立不安。\n\n和其他孩子一样，提供一个安全的环境；用转移注意力的办法；给孩子时间通过运动把精力「消耗」掉。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "活动量高：精力充沛，爱探索周围环境，即使在无聊的场合也闲不住，显得坐立不安。",
+      "en_parts": [
+        "High activity level Energetic. Explores their environment. Active even in boring situations. Restless.",
+        "As with all children, provide a safe environment. Use distraction techniques. Provide time to \"burn off\" energy with physical activity."
+      ],
+      "zh_parts": [
+        "活动量高：精力充沛，爱探索，即使无聊时也闲不住，坐立不安。",
+        "和其他孩子一样，提供一个安全的环境；用转移注意力的办法；给孩子时间通过运动把精力「消耗」掉。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "活动量高：精力充沛，爱探索，即使无聊时也闲不住，坐立不安。\n\n和其他孩子一样，提供一个安全的环境；用转移注意力的办法；给孩子时间通过运动把精力「消耗」掉。",
+        "和其他孩子一样，提供一个安全的环境；用转移注意力的办法；给孩子时间通过运动把精力「消耗」掉。"
+      ],
+      "topic_from": [
+        "how-to-understand-your-childs-temperament/9",
+        "how-to-understand-your-childs-temperament/10"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "As with all children, provide a safe environment. Use distraction techniques. Provide time to \"burn off\" energy with physical activity.",
-      "zh": "",
+      "zh": "和其他孩子一样，提供一个安全的环境；用转移注意力的办法；给孩子时间通过运动把精力「消耗」掉。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "和其他孩子一样，提供一个安全的环境；用转移注意力的办法；给孩子时间通过运动把精力「消耗」掉。",
+      "topic_merged_into": "how-to-understand-your-childs-temperament/9",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Introduce new things gradually. Talk about change beforehand. Let the child go at their own pace.",
-      "zh": "",
+      "zh": "循序渐进地引入新事物；事先和孩子说清变化；让他们按自己的节奏来。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "循序渐进地引入新事物；事先和孩子谈论变化；让孩子按自己的节奏来。",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Set consistent, predictable daily routines. Prepare child for change in advance. Try multiple brief exposures.",
-      "zh": "",
+      "zh": "建立稳定、可预期的作息；提前帮孩子为变化做好准备；尝试多次、短暂的接触。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "建立稳定、可预期的日常作息；提前让孩子为变化做好准备；尝试多次、短暂的接触。",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Give short, simple instructions. Address child by name, use eye contact. Repeat, clarify and review. Redirect without anger or shame. Give breaks, reminders and praise for completing tasks.",
-      "zh": "",
+      "zh": "指令要简短清楚；叫孩子的名字、看着他的眼睛；重复、说明和回顾；引导时不要发火或让他难堪；安排休息、给提醒，完成后给予表扬。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "指令要简短清楚；叫孩子的名字、看着他的眼睛；重复、说明和回顾；引导转移时不要发火或让他难堪；安排休息、给提醒，完成任务后给予表扬。",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Reduce stimulation levels. Anticipate problems and prepare child. Respect their preferences when possible.",
-      "zh": "",
+      "zh": "减少环境刺激；预判问题、让孩子提前准备；可能的话尊重他们的偏好。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "降低环境中的刺激；预判问题并让孩子提前准备；在可能的情况下尊重他们的偏好。",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "These loose labels are a useful shorthand, but none offers a complete picture of a child.",
-      "zh": "",
+      "zh": "这些宽泛的标签是方便的简写，但都不能完整描绘一个孩子。\n\n要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "这些宽泛的标签是有用的简写，但没有一个能完整描绘一个孩子。",
+      "en_parts": [
+        "These loose labels are a useful shorthand, but none offers a complete picture of a child.",
+        "It helps to realize that your child's behavior is, to some extent, an innate pattern beyond their control. This can make it easier to become more patient and lower the stress and strain your child feels. Regardless of your child's individual temperament or \"thermostat,\" you can help foster healthy behavioral development."
+      ],
+      "zh_parts": [
+        "这些宽泛的标签是方便的简写，但都不能完整描绘一个孩子。",
+        "要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "这些宽泛的标签是方便的简写，但都不能完整描绘一个孩子。\n\n要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。",
+        "要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。"
+      ],
+      "topic_from": [
+        "how-to-understand-your-childs-temperament/15",
+        "how-to-understand-your-childs-temperament/16"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 16,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
-      "en": "It helps to realize that your child's behavior is, to some extent, an innate pattern beyond their control.",
-      "zh": "",
+      "en": "It helps to realize that your child's behavior is, to some extent, an innate pattern beyond their control. This can make it easier to become more patient and lower the stress and strain your child feels. Regardless of your child's individual temperament or \"thermostat,\" you can help foster healthy behavioral development.",
+      "zh": "要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。",
+        "这样你就能帮助孩子形成健康的行为。"
+      ],
+      "merged_from": [
+        "how-to-understand-your-childs-temperament/17"
+      ],
+      "topic_merged_into": "how-to-understand-your-childs-temperament/15",
+      "age_source": "article-default"
     },
     {
       "n": 17,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "you can help foster healthy behavioral development.",
-      "zh": "",
+      "zh": "这样你就能帮助孩子形成健康的行为。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "这样你就能帮助促进孩子健康的行为发展。",
+      "merged_into": "how-to-understand-your-childs-temperament/16",
+      "age_source": "article-default"
     },
     {
       "n": 18,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Use teachable moments and model appropriate behavior in difficult or unexpected situations.",
-      "zh": "",
+      "zh": "在困难或突发情境里，抓住可教的时机，自己示范恰当的行为。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "在困难或突发的情况里，抓住可教的时机，自己示范恰当的行为。",
+      "age_source": "article-default"
     },
     {
       "n": 19,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Remember that children learn from what we do as much as from what we say.",
-      "zh": "",
+      "zh": "记住，孩子从我们的行为中学到的，和从我们的话中学到的一样多。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "记住，孩子从我们的行为中学到的，和从我们的话中学到的一样多。",
+      "age_source": "article-default"
     }
   ]
 }

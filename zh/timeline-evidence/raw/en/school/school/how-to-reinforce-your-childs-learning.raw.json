@@ -9,162 +9,442 @@
     {
       "n": 1,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "If a child finds pleasure in reading, it will become a lifelong habit.",
-      "zh": "",
+      "zh": "孩子如果从阅读中找到乐趣，阅读就会成为终身习惯。\n\n孩子常看到你读书，很可能就会跟着你，自己坐下拿起一本书。\n\n留点时间，和他们聊聊各自在读什么。\n\n带孩子去当地图书馆，给他们每人办一张借书证。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子如果从阅读中找到乐趣，阅读就会成为终身习惯。",
+      "en_parts": [
+        "If a child finds pleasure in reading, it will become a lifelong habit.",
+        "If your children see you reading regularly, there is a good chance that they will follow your lead and sit down with a book themselves.",
+        "Set aside some time to talk with them about what each of you is reading.",
+        "Take your children to your local library and get each of them a library card."
+      ],
+      "zh_parts": [
+        "孩子如果从阅读中找到乐趣，阅读就会成为终身习惯。",
+        "孩子常看到你读书，很可能就会跟着你，自己坐下拿起一本书。",
+        "留点时间，和他们聊聊各自在读什么。",
+        "带孩子去当地图书馆，给他们每人办一张借书证。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子如果从阅读中找到乐趣，阅读就会成为终身习惯。\n\n孩子常看到你读书，很可能就会跟着你，自己坐下拿起一本书。\n\n留点时间，和他们聊聊各自在读什么。\n\n带孩子去当地图书馆，给他们每人办一张借书证。",
+        "孩子常看到你读书，很可能就会跟着你，自己坐下拿起一本书。",
+        "留点时间，和他们聊聊各自在读什么。",
+        "带孩子去当地图书馆，给他们每人办一张借书证。"
+      ],
+      "topic_from": [
+        "how-to-reinforce-your-childs-learning/1",
+        "how-to-reinforce-your-childs-learning/2",
+        "how-to-reinforce-your-childs-learning/3",
+        "how-to-reinforce-your-childs-learning/14"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "If your children see you reading regularly, there is a good chance that they will follow your lead and sit down with a book themselves.",
-      "zh": "",
+      "zh": "孩子常看到你读书，很可能就会跟着你，自己坐下拿起一本书。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子常看到你读书，就很可能会跟着你，自己坐下来拿起一本书。",
+      "topic_merged_into": "how-to-reinforce-your-childs-learning/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Set aside some time to talk with them about what each of you is reading.",
-      "zh": "",
+      "zh": "留点时间，和他们聊聊各自在读什么。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "留点时间，和他们聊聊各自在读什么。",
+      "topic_merged_into": "how-to-reinforce-your-childs-learning/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "亲子沟通",
-      "en": "Find time to talk with your children about your respective days—including what they did at school.",
-      "zh": "",
+      "en": "Find time to talk with your children about your respective days—including what they did at school. Even on a night when you are particularly busy, you should still be able to find a time and place to talk. This gives your children a chance to re-teach you what they learned that day.",
+      "zh": "找时间和孩子聊聊各自这一天——包括他们在学校做了什么。\n这让孩子有机会把当天学到的东西再讲给你听一遍。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "找时间和孩子聊聊各自这一天——包括他们在学校做了什么。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "找时间和孩子聊聊各自这一天——包括他们在学校做了什么。",
+        "这让孩子有机会把当天学到的东西再讲给你听一遍。"
+      ],
+      "merged_from": [
+        "how-to-reinforce-your-childs-learning/5"
+      ],
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "亲子沟通",
       "en": "This gives your children a chance to re-teach you what they learned that day.",
-      "zh": "",
+      "zh": "这让孩子有机会把当天学到的东西再讲给你听一遍。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "这让孩子有机会把当天学到的东西再讲给你听一遍。",
+      "merged_into": "how-to-reinforce-your-childs-learning/4",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "艺术",
       "en": "It is great for children to write and/or draw without any educational purpose in mind other than to express themselves.",
-      "zh": "",
+      "zh": "孩子写作或画画、纯粹为了表达自己而没有任何学习目的，是很好的事。\n\n把纸、铅笔、蜡笔、马克笔和胶带放在方便拿的地方，孩子就能随手坐下使用。\n\n研究表明，写作能提高孩子的阅读能力，反之亦然。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子写作或画画、纯粹为了表达自己而没有任何学习目的，是很好的事。",
+      "en_parts": [
+        "It is great for children to write and/or draw without any educational purpose in mind other than to express themselves.",
+        "Keep paper, pencils, crayons, markers, and tape in a convenient location so your children can sit down and use them easily.",
+        "Research has shown that writing improves a child's reading skills—and vice versa."
+      ],
+      "zh_parts": [
+        "孩子写作或画画、纯粹为了表达自己而没有任何学习目的，是很好的事。",
+        "把纸、铅笔、蜡笔、马克笔和胶带放在方便拿的地方，孩子就能随手坐下使用。",
+        "研究表明，写作能提高孩子的阅读能力，反之亦然。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子写作或画画、纯粹为了表达自己而没有任何学习目的，是很好的事。\n\n把纸、铅笔、蜡笔、马克笔和胶带放在方便拿的地方，孩子就能随手坐下使用。\n\n研究表明，写作能提高孩子的阅读能力，反之亦然。",
+        "把纸、铅笔、蜡笔、马克笔和胶带放在方便拿的地方，孩子就能随手坐下使用。",
+        "研究表明，写作能提高孩子的阅读能力，反之亦然。"
+      ],
+      "topic_from": [
+        "how-to-reinforce-your-childs-learning/6",
+        "how-to-reinforce-your-childs-learning/7",
+        "how-to-reinforce-your-childs-learning/8"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "艺术",
       "en": "Keep paper, pencils, crayons, markers, and tape in a convenient location so your children can sit down and use them easily.",
-      "zh": "",
+      "zh": "把纸、铅笔、蜡笔、马克笔和胶带放在方便拿的地方，孩子就能随手坐下使用。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "把纸、铅笔、蜡笔、马克笔和胶带放在方便拿的地方，孩子就能随手坐下使用。",
+      "topic_merged_into": "how-to-reinforce-your-childs-learning/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "艺术",
       "en": "Research has shown that writing improves a child's reading skills—and vice versa.",
-      "zh": "",
+      "zh": "研究表明，写作能提高孩子的阅读能力，反之亦然。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "研究表明，写作能提高孩子的阅读能力，反之亦然。",
+      "topic_merged_into": "how-to-reinforce-your-childs-learning/6",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "亲子沟通",
       "en": "Plan some activities that you can do with your child—such as an art project.",
-      "zh": "",
+      "zh": "安排一些你能和孩子一起做的活动，比如手工项目。\n\n在这段特别的时间里，尽量少接电话、少用媒体。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "安排一些你能和孩子一起做的活动，比如手工项目。",
+      "en_parts": [
+        "Plan some activities that you can do with your child—such as an art project.",
+        "Keep phone call interruptions and media use to a minimum during this special time."
+      ],
+      "zh_parts": [
+        "安排一些你能和孩子一起做的活动，比如手工项目。",
+        "在这段特别的时间里，尽量少接电话、少用媒体。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "安排一些你能和孩子一起做的活动，比如手工项目。\n\n在这段特别的时间里，尽量少接电话、少用媒体。",
+        "在这段特别的时间里，尽量少接电话、少用媒体。"
+      ],
+      "topic_from": [
+        "how-to-reinforce-your-childs-learning/9",
+        "how-to-reinforce-your-childs-learning/10"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "亲子沟通",
       "en": "Keep phone call interruptions and media use to a minimum during this special time.",
-      "zh": "",
+      "zh": "在这段特别的时间里，尽量少接电话、少用媒体。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "在这段特别的时间里，尽量少接电话、少用媒体。",
+      "topic_merged_into": "how-to-reinforce-your-childs-learning/9",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "媒介",
       "en": "Even though tablets, computer games, and apps are advertised as \"educational,\" the truth is most of them have not been tested to show that children actually learn from them.",
-      "zh": "",
+      "zh": "尽管平板、电脑游戏和应用都打着「教育」旗号，但事实是多数并未经过测试，无法证明孩子真能从中学习。\n\n孩子通过创造性玩耍学得更好——那时是大脑在主导，而不是应用或电脑游戏。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "尽管平板、电脑游戏和应用都打着「教育」的旗号，但事实是，它们中的大多数并未经过测试，无法证明孩子真的能从中学习。",
+      "en_parts": [
+        "Even though tablets, computer games, and apps are advertised as \"educational,\" the truth is most of them have not been tested to show that children actually learn from them.",
+        "Children learn better through creative playtime—where their brain takes the lead, not the app or computer game."
+      ],
+      "zh_parts": [
+        "尽管平板、电脑游戏和应用都打着「教育」旗号，但事实是多数并未经过测试，无法证明孩子真能从中学习。",
+        "孩子通过创造性玩耍学得更好——那时是大脑在主导，而不是应用或电脑游戏。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "尽管平板、电脑游戏和应用都打着「教育」旗号，但事实是多数并未经过测试，无法证明孩子真能从中学习。\n\n孩子通过创造性玩耍学得更好——那时是大脑在主导，而不是应用或电脑游戏。",
+        "孩子通过创造性玩耍学得更好——那时是大脑在主导，而不是应用或电脑游戏。"
+      ],
+      "topic_from": [
+        "how-to-reinforce-your-childs-learning/11",
+        "how-to-reinforce-your-childs-learning/12"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "媒介",
       "en": "Children learn better through creative playtime—where their brain takes the lead, not the app or computer game.",
-      "zh": "",
+      "zh": "孩子通过创造性玩耍学得更好——那时是大脑在主导，而不是应用或电脑游戏。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子通过创造性玩耍学得更好——那时是大脑在主导，而不是应用或电脑游戏。",
+      "topic_merged_into": "how-to-reinforce-your-childs-learning/11",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "Have a family calendar where you can teach your child to plan ahead and stay organized.",
-      "zh": "",
+      "zh": "准备一个家庭日历，教孩子提前规划、有条理。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "准备一个家庭日历，教孩子提前规划、有条理。",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Take your children to your local library and get each of them a library card.",
-      "zh": "",
+      "zh": "带孩子去当地图书馆，给他们每人办一张借书证。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "带孩子去当地图书馆，给他们每人办一张借书证。",
+      "topic_merged_into": "how-to-reinforce-your-childs-learning/1",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "No matter what is taught in the classroom and served in the school cafeteria, your children will be influenced more by watching your own food selections.",
-      "zh": "",
+      "zh": "不管课堂上学什么、食堂供应什么，孩子受你自己饮食选择的影响更大。\n\n研究现在表明，孩子运动越多，专注力越好！",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "不管课堂上学什么、食堂供应什么，孩子受你自己饮食选择的影响更大。",
+      "en_parts": [
+        "No matter what is taught in the classroom and served in the school cafeteria, your children will be influenced more by watching your own food selections.",
+        "Studies now show that the more children exercise, the better they focus!"
+      ],
+      "zh_parts": [
+        "不管课堂上学什么、食堂供应什么，孩子受你自己饮食选择的影响更大。",
+        "研究现在表明，孩子运动越多，专注力越好！"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "不管课堂上学什么、食堂供应什么，孩子受你自己饮食选择的影响更大。\n\n研究现在表明，孩子运动越多，专注力越好！",
+        "研究现在表明，孩子运动越多，专注力越好！"
+      ],
+      "topic_from": [
+        "how-to-reinforce-your-childs-learning/15",
+        "how-to-reinforce-your-childs-learning/16"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 16,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "运动",
       "en": "Studies now show that the more children exercise, the better they focus!",
-      "zh": "",
+      "zh": "研究现在表明，孩子运动越多，专注力越好！",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "研究现在表明，孩子运动越多，专注力越好！",
+      "topic_merged_into": "how-to-reinforce-your-childs-learning/15",
+      "age_source": "article-default"
     }
   ]
 }

@@ -70,7 +70,11 @@
   </div>
   <div class="sub" id="sub"></div>
   <div class="filters">
+    <label class="field">阶段 <select class="sel" id="stage"></select></label>
+    <label class="field" id="gradeField" hidden>年级 <select class="sel" id="grade"></select></label>
     <input class="search" id="q" type="search" placeholder="搜中文、年龄表述或原文" autocomplete="off">
+  </div>
+  <div class="filters">
     <label class="field" id="ageField">孩子年龄
       <input type="range" id="ageRange" min="3" max="5" step="1" value="4">
       <input class="num" id="ageNum" type="number" min="3" max="5" step="1" value="4">岁
@@ -84,7 +88,7 @@
   </div>
 </header>
 <main>
-  <div class="notice">默认只显示对家长有判断价值的核心要点；重复条目与单独读不懂的破碎条目已合并或去除。年龄按整岁：AAP 的「3-year-old」指满 3 岁到未满 4 岁。辅助内容不默认展示；英文为正文精确子串，仅作核对。</div>
+  <div class="notice" id="notice">默认只显示对家长有判断价值的核心要点；重复条目与单独读不懂的破碎条目已合并或去除。年龄按整岁：AAP 的「3-year-old」指满 3 岁到未满 4 岁。辅助内容不默认展示；英文为正文精确子串，仅作核对。</div>
   <div class="meta-row"><span id="count"></span><span class="reset" id="reset">重置筛选</span></div>
   <div id="list"></div>
 </main>
@@ -100,18 +104,47 @@
 
   var ALL = DATA.items;
   var META = DATA.meta || {};
-  var DEFAULT_AGE = 4;
-  var state = { q:"", domain:"", kind:"", age:DEFAULT_AGE, anyAge:false, showAux:false };
+  var STAGES = META.stages || ["Preschool"];
+  var STAGE_META = META.stage_meta || {};
+  // K≈5-6，G1≈6-7，依此类推；School/Teen 分界≈12 岁。
+  var GRADES = [{v:"K",age:5,label:"K（5–6 岁）"},{v:"G1",age:6,label:"G1（6–7 岁）"},
+    {v:"G2",age:7,label:"G2（7–8 岁）"},{v:"G3",age:8,label:"G3（8–9 岁）"},
+    {v:"G4",age:9,label:"G4（9–10 岁）"},{v:"G5",age:10,label:"G5（10–11 岁）"}];
+  var AGE_BOUNDS = { Preschool:[3,5,4], School:[5,12,8] };
+  var params = new URLSearchParams(location.search);
+  var defaultStage = params.get("stage");
+  if(STAGES.indexOf(defaultStage) < 0) defaultStage = STAGES.indexOf("Preschool") >= 0 ? "Preschool" : STAGES[0];
+  var DEFAULT_AGE = AGE_BOUNDS[defaultStage][2];
+  var initialGrade = params.get("grade");
+  var g0 = GRADES.filter(function(x){ return x.v === initialGrade; })[0];
+  if(g0) DEFAULT_AGE = g0.age;
+  var state = { stage:defaultStage, grade:g0 ? g0.v : "", q:"", domain:"", kind:"", age:DEFAULT_AGE, anyAge:false, showAux:false };
 
   function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
   }); }
 
-  document.getElementById("sub").textContent =
-    "Preschool（3–5 岁）· " + META.item_count + " 条 · " + META.article_count +
-    " 篇 AAP HealthyChildren 原文" +
-    (META.dup_count ? " · 去重 " + META.dup_count + " 条" : "") +
-    (META.merged_count ? " · 合并 " + META.merged_count + " 条" : "");
+  function stageItems(){ return ALL.filter(function(it){ return it.stage === state.stage; }); }
+  function updateChrome(){
+    var m = STAGE_META[state.stage] || META;
+    var range = AGE_BOUNDS[state.stage] || [3, 5, 4];
+    var sub = state.stage === "Preschool" ? "Preschool（3–5 岁）" : "School（K–G5，约 5–12 岁）";
+    document.getElementById("sub").textContent =
+      sub + " · " + m.item_count + " 条 · " + m.article_count +
+      " 篇 AAP HealthyChildren 原文" +
+      (m.dup_count ? " · 去重 " + m.dup_count + " 条" : "") +
+      (m.merged_count ? " · 残句合并 " + m.merged_count + " 条" : "") +
+      (m.topic_merged_count ? " · 话题合并 " + m.topic_merged_count + " 条" : "");
+    document.getElementById("notice").textContent = state.stage === "Preschool"
+      ? "默认只显示核心要点。年龄按整岁：AAP 的「3-year-old」指满 3 岁到未满 4 岁；通用表述不限年龄。"
+      : "默认只显示核心要点。School 文章按主题给默认年龄区间；选年级会把年龄设到对应起点（K≈5，G1≈6）。通用表述不限年龄。";
+    var lo = range[0], hi = range[1];
+    ["ageRange", "ageNum"].forEach(function(id){
+      var el = document.getElementById(id);
+      el.min = lo; el.max = hi; el.step = 1;
+    });
+    document.getElementById("gradeField").hidden = state.stage !== "School";
+  }
 
   function ageSet(age){ return [Math.floor(age)]; } // AAP 按整岁分档：3-year-old = 满 3 岁至未满 4 岁
   function ageMatch(it){
@@ -122,6 +155,7 @@
     return years.some(function(y){ return ys.indexOf(y) >= 0; });
   }
   function match(it){
+    if(it.stage !== state.stage) return false;
     if(state.domain && it.domain !== state.domain) return false;
     if(state.kind && it.kind !== state.kind) return false;
     if(!state.showAux && it.value !== "核心") return false;
@@ -135,7 +169,7 @@
   }
   function except(key, value){
     var s = state[key]; state[key] = value;
-    var r = ALL.filter(match); state[key] = s;
+    var r = stageItems().filter(match); state[key] = s;
     return r;
   }
   function fillSelect(id, key, label){
@@ -162,7 +196,22 @@
     return '<div class="card"><div class="card-head">'+age+kind+val+'</div>'+
       '<div class="zh">'+esc(it.zh)+'</div>'+src+en+'</div>';
   }
+  function fillStage(){
+    var el = document.getElementById("stage");
+    el.innerHTML = STAGES.map(function(s){
+      return '<option value="'+esc(s)+'"'+(state.stage === s ? ' selected' : '')+'>'+esc(s)+'</option>';
+    }).join("");
+  }
+  function fillGrade(){
+    var el = document.getElementById("grade");
+    el.innerHTML = '<option value="">全部年级</option>' + GRADES.map(function(g){
+      return '<option value="'+esc(g.v)+'"'+(state.grade === g.v ? ' selected' : '')+'>'+esc(g.label)+'</option>';
+    }).join("");
+  }
   function render(){
+    updateChrome();
+    fillStage();
+    fillGrade();
     fillSelect("domain", "domain", "全部领域");
     fillSelect("kind", "kind", "全部类型");
     document.getElementById("showAux").classList.toggle("active", state.showAux);
@@ -171,11 +220,11 @@
     document.getElementById("ageRange").disabled = state.anyAge;
     document.getElementById("ageNum").disabled = state.anyAge;
 
-    var hits = ALL.filter(match);
+    var hits = stageItems().filter(match);
     var ageText = state.anyAge ? "不限年龄" : state.age + " 岁";
     var scopeText = state.showAux ? "核心+辅助" : "仅核心";
     document.getElementById("count").textContent =
-      "命中 " + hits.length + " / " + ALL.length + " 条 · " + scopeText + " · " + ageText;
+      "命中 " + hits.length + " / " + stageItems().length + " 条 · " + scopeText + " · " + ageText;
     var box = document.getElementById("list");
     if(!hits.length){ box.innerHTML='<div class="empty">没有匹配的内容</div>'; return; }
     var groups = {};
@@ -188,14 +237,31 @@
     box.innerHTML = html;
   }
   function setAge(v){
-    var n = Math.min(5, Math.max(3, Math.floor(Number(v)))); // 3 岁档 = [3, 4)
-    if(!isFinite(n)) n = DEFAULT_AGE;
+    var b = AGE_BOUNDS[state.stage] || [3, 5, 4];
+    var n = Math.min(b[1], Math.max(b[0], Math.floor(Number(v)))); // 3 岁档 = [3, 4)
+    if(!isFinite(n)) n = b[2];
     state.age = n;
     document.getElementById("ageRange").value = n;
     document.getElementById("ageNum").value = n;
     render();
   }
+  function setStage(v){
+    if(STAGES.indexOf(v) < 0) return;
+    state.stage = v;
+    state.grade = "";
+    state.domain = "";
+    state.kind = "";
+    setAge((AGE_BOUNDS[v] || [3, 5, 4])[2]); // 会调用 render
+  }
+  function setGrade(v){
+    state.grade = v;
+    var g = GRADES.filter(function(x){ return x.v === v; })[0];
+    if(g) setAge(g.age);
+    else render();
+  }
 
+  document.getElementById("stage").addEventListener("change", function(e){ setStage(e.target.value); });
+  document.getElementById("grade").addEventListener("change", function(e){ setGrade(e.target.value); });
   document.getElementById("q").addEventListener("input", function(e){ state.q = e.target.value.trim(); render(); });
   document.getElementById("domain").addEventListener("change", function(e){ state.domain = e.target.value; render(); });
   document.getElementById("kind").addEventListener("change", function(e){ state.kind = e.target.value; render(); });
@@ -204,8 +270,9 @@
   document.getElementById("anyAge").onclick = function(){ state.anyAge = !state.anyAge; render(); };
   document.getElementById("showAux").onclick = function(){ state.showAux = !state.showAux; render(); };
   document.getElementById("reset").onclick = function(){
-    state = { q:"", domain:"", kind:"", age:DEFAULT_AGE, anyAge:false, showAux:false };
+    state = { stage:defaultStage, grade:"", q:"", domain:"", kind:"", age:DEFAULT_AGE, anyAge:false, showAux:false };
     document.getElementById("q").value = "";
+    document.getElementById("grade").value = "";
     document.getElementById("ageRange").value = DEFAULT_AGE;
     document.getElementById("ageNum").value = DEFAULT_AGE;
     render();

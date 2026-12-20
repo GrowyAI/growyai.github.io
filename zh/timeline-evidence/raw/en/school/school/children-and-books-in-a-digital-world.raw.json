@@ -9,172 +9,467 @@
     {
       "n": 1,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Their vocabulary, imagination and curiosity expand as they learn to read.",
-      "zh": "",
+      "zh": "学着阅读时，孩子的词汇、想象力和好奇心都会扩展。\n\n读书能建立对语言、社交技能和情绪健康至关重要的大脑连接。\n\n而一起阅读，能加固亲子之间的纽带。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "学着阅读时，孩子的词汇、想象力和好奇心都会扩展。",
+      "en_parts": [
+        "Their vocabulary, imagination and curiosity expand as they learn to read.",
+        "Reading books fosters brain connections essential for the development of language, social skills and emotional well-being.",
+        "And by reading together, you strengthen your parent-child bonds."
+      ],
+      "zh_parts": [
+        "学着阅读时，孩子的词汇、想象力和好奇心都会扩展。",
+        "读书能建立对语言、社交技能和情绪健康至关重要的大脑连接。",
+        "而一起阅读，能加固亲子之间的纽带。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "学着阅读时，孩子的词汇、想象力和好奇心都会扩展。\n\n读书能建立对语言、社交技能和情绪健康至关重要的大脑连接。\n\n而一起阅读，能加固亲子之间的纽带。",
+        "读书能建立对语言、社交技能和情绪健康至关重要的大脑连接。",
+        "而一起阅读，能加固亲子之间的纽带。"
+      ],
+      "topic_from": [
+        "children-and-books-in-a-digital-world/1",
+        "children-and-books-in-a-digital-world/2",
+        "children-and-books-in-a-digital-world/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Reading books fosters brain connections essential for the development of language, social skills and emotional well-being.",
-      "zh": "",
+      "zh": "读书能建立对语言、社交技能和情绪健康至关重要的大脑连接。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "读书能建立对语言、社交技能和情绪健康至关重要的大脑连接。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "And by reading together, you strengthen your parent-child bonds.",
-      "zh": "",
+      "zh": "而一起阅读，能加固亲子之间的纽带。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "而一起阅读，能加固亲子之间的纽带。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Children absorb more information and can better recall a story plot when reading a book that involves all their senses.",
-      "zh": "",
+      "zh": "读一本调动所有感官的书时，孩子吸收的信息更多，也更能记住情节。\n\n翻页的乐趣、夹书签、摸纸张、闻书香，都让孩子更感兴趣。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "读一本调动所有感官的书时，孩子吸收的信息更多，也更能记住故事情节。",
+      "en_parts": [
+        "Children absorb more information and can better recall a story plot when reading a book that involves all their senses.",
+        "The joy of flipping through pages, keeping bookmarks, feeling the paper or smelling the book adds further interest to the child."
+      ],
+      "zh_parts": [
+        "读一本调动所有感官的书时，孩子吸收的信息更多，也更能记住情节。",
+        "翻页的乐趣、夹书签、摸纸张、闻书香，都让孩子更感兴趣。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "读一本调动所有感官的书时，孩子吸收的信息更多，也更能记住情节。\n\n翻页的乐趣、夹书签、摸纸张、闻书香，都让孩子更感兴趣。",
+        "翻页的乐趣、夹书签、摸纸张、闻书香，都让孩子更感兴趣。"
+      ],
+      "topic_from": [
+        "children-and-books-in-a-digital-world/4",
+        "children-and-books-in-a-digital-world/5"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "The joy of flipping through pages, keeping bookmarks, feeling the paper or smelling the book adds further interest to the child.",
-      "zh": "",
+      "zh": "翻页的乐趣、夹书签、摸纸张、闻书香，都让孩子更感兴趣。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "翻页的乐趣、夹书签、摸纸张、闻书香，都让孩子更感兴趣。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/4",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Print books are less distracting than e-books because the child is less likely to have their attention diverted by hyperlinks, for example.",
-      "zh": "",
+      "zh": "纸质书比电子书更少分心，因为孩子不太会被超链接之类转移注意力。\n\n阅读时干扰更少，有利于亲子对话，把故事和孩子自己的经历联系起来。\n\n多项研究表明，孩子从纸质书中学到的比电子书多。\n\n纸质书更显眼、更容易拿到，孩子更可能再拿起来重读喜欢的故事。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "纸质书比电子书更少分心，因为孩子不太容易被超链接之类的东西转移注意力。",
+      "en_parts": [
+        "Print books are less distracting than e-books because the child is less likely to have their attention diverted by hyperlinks, for example.",
+        "Having fewer distractions while reading is conducive to having parent-child conversations that connect the story to the child's own experiences.",
+        "Several studies suggest that children learn more from a print book than an e-book.",
+        "Children are more likely to pick them up and reread previously enjoyed stories because they are more visible and easier to access."
+      ],
+      "zh_parts": [
+        "纸质书比电子书更少分心，因为孩子不太会被超链接之类转移注意力。",
+        "阅读时干扰更少，有利于亲子对话，把故事和孩子自己的经历联系起来。",
+        "多项研究表明，孩子从纸质书中学到的比电子书多。",
+        "纸质书更显眼、更容易拿到，孩子更可能再拿起来重读喜欢的故事。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "纸质书比电子书更少分心，因为孩子不太会被超链接之类转移注意力。\n\n阅读时干扰更少，有利于亲子对话，把故事和孩子自己的经历联系起来。\n\n多项研究表明，孩子从纸质书中学到的比电子书多。\n\n纸质书更显眼、更容易拿到，孩子更可能再拿起来重读喜欢的故事。",
+        "阅读时干扰更少，有利于亲子对话，把故事和孩子自己的经历联系起来。",
+        "多项研究表明，孩子从纸质书中学到的比电子书多。",
+        "纸质书更显眼、更容易拿到，孩子更可能再拿起来重读喜欢的故事。"
+      ],
+      "topic_from": [
+        "children-and-books-in-a-digital-world/6",
+        "children-and-books-in-a-digital-world/7",
+        "children-and-books-in-a-digital-world/8",
+        "children-and-books-in-a-digital-world/9"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Having fewer distractions while reading is conducive to having parent-child conversations that connect the story to the child's own experiences.",
-      "zh": "",
+      "zh": "阅读时干扰更少，有利于亲子对话，把故事和孩子自己的经历联系起来。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "阅读时干扰更少，有利于亲子对话，把故事和孩子自己的经历联系起来。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Several studies suggest that children learn more from a print book than an e-book.",
-      "zh": "",
+      "zh": "多项研究表明，孩子从纸质书中学到的比电子书多。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "多项研究表明，孩子从纸质书中学到的比电子书多。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/6",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Children are more likely to pick them up and reread previously enjoyed stories because they are more visible and easier to access.",
-      "zh": "",
+      "zh": "纸质书更显眼、更容易拿到，孩子更可能再拿起来重读喜欢的故事。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "纸质书更显眼、更容易拿到，孩子更可能再拿起来重读喜欢的故事。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/6",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Encourage your child's love of reading by letting them pick a book to read.",
-      "zh": "",
+      "zh": "让孩子自己选书来读，能培养他们对阅读的热爱。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "让孩子自己选书来读，能培养他们对阅读的热爱。",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Local libraries may offer free online access to select e-books.",
-      "zh": "",
+      "zh": "当地图书馆可能提供部分电子书的免费在线借阅。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "当地图书馆可能提供部分电子书的免费在线借阅。",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Adding too many enhancements, though, can distract children from the story and make it hard to remember the details.",
-      "zh": "",
+      "zh": "不过加太多互动效果反而会让孩子从故事分心，难以记住细节。\n\n说到和孩子的互动，研究显示父母共读电子书时的投入往往不如共读纸质书。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "不过加太多互动效果反而会让孩子从故事分心，难以记住细节。",
+      "en_parts": [
+        "Adding too many enhancements, though, can distract children from the story and make it hard to remember the details.",
+        "When it comes to engaging with the child, studies show that parents tend to engage less when sharing an e-book than with a print book."
+      ],
+      "zh_parts": [
+        "不过加太多互动效果反而会让孩子从故事分心，难以记住细节。",
+        "说到和孩子的互动，研究显示父母共读电子书时的投入往往不如共读纸质书。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "不过加太多互动效果反而会让孩子从故事分心，难以记住细节。\n\n说到和孩子的互动，研究显示父母共读电子书时的投入往往不如共读纸质书。",
+        "说到和孩子的互动，研究显示父母共读电子书时的投入往往不如共读纸质书。"
+      ],
+      "topic_from": [
+        "children-and-books-in-a-digital-world/12",
+        "children-and-books-in-a-digital-world/13"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "When it comes to engaging with the child, studies show that parents tend to engage less when sharing an e-book than with a print book.",
-      "zh": "",
+      "zh": "说到和孩子的互动，研究显示父母共读电子书时的投入往往不如共读纸质书。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "说到和孩子的互动，研究显示父母共读电子书时的投入程度往往不如共读纸质书。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/12",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
-      "en": "There are no clear answers to this question.",
-      "zh": "",
+      "en": "When it comes to engaging with the child, studies show that parents tend to engage less when sharing an e-book than with a print book. Empty heading Are printed books or e-books better for kids? So, is it better to flip or swipe the page when it comes to story time? Choosing between a print book and an e-reader is a topic of debate among parents, educators and children. Can e-readers help or hurt a child's development as a reader or their love of reading? There are no clear answers to this question.",
+      "zh": "说到和孩子的互动，研究显示父母共读电子书时的投入往往不如共读纸质书。\n这个问题没有明确答案。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "这个问题没有明确答案。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "说到和孩子的互动，研究显示父母共读电子书时的投入往往不如共读纸质书。",
+        "这个问题没有明确答案。"
+      ],
+      "merged_from": [
+        "children-and-books-in-a-digital-world/14"
+      ],
+      "merged_into": "children-and-books-in-a-digital-world/14",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "reading in any format is good for kids.",
-      "zh": "",
+      "zh": "任何形式的阅读对孩子都有好处。\n\n不妨两种都试试，选最适合你孩子的那种。\n\n无论纸质书还是电子书，一起阅读都能帮孩子集中注意、培养好奇心与社交技能、扩展想象力。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "任何形式的阅读对孩子都有好处。",
+      "en_parts": [
+        "reading in any format is good for kids.",
+        "Consider experimenting with both formats and choose the one that works best for your child.",
+        "whether it's a print or e-book , reading together helps your child focus, develop curiosity and social skills and expand their imagination."
+      ],
+      "zh_parts": [
+        "任何形式的阅读对孩子都有好处。",
+        "不妨两种都试试，选最适合你孩子的那种。",
+        "无论纸质书还是电子书，一起阅读都能帮孩子集中注意、培养好奇心与社交技能、扩展想象力。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "任何形式的阅读对孩子都有好处。\n\n不妨两种都试试，选最适合你孩子的那种。\n\n无论纸质书还是电子书，一起阅读都能帮孩子集中注意、培养好奇心与社交技能、扩展想象力。",
+        "不妨两种都试试，选最适合你孩子的那种。",
+        "无论纸质书还是电子书，一起阅读都能帮孩子集中注意、培养好奇心与社交技能、扩展想象力。"
+      ],
+      "topic_from": [
+        "children-and-books-in-a-digital-world/15",
+        "children-and-books-in-a-digital-world/16",
+        "children-and-books-in-a-digital-world/17"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 16,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Consider experimenting with both formats and choose the one that works best for your child.",
-      "zh": "",
+      "zh": "不妨两种都试试，选最适合你孩子的那种。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "不妨两种都试试，选最适合你孩子的那种。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/15",
+      "age_source": "article-default"
     },
     {
       "n": 17,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "whether it's a print or e-book , reading together helps your child focus, develop curiosity and social skills and expand their imagination.",
-      "zh": "",
+      "zh": "无论纸质书还是电子书，一起阅读都能帮孩子集中注意、培养好奇心与社交技能、扩展想象力。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "无论是纸质书还是电子书，一起阅读都能帮孩子集中注意力、培养好奇心与社交技能、扩展想象力。",
+      "topic_merged_into": "children-and-books-in-a-digital-world/15",
+      "age_source": "article-default"
     }
   ]
 }

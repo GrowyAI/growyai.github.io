@@ -9,62 +9,191 @@
     {
       "n": 1,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "one breast usually begins to develop before the other.",
-      "zh": "",
+      "zh": "通常一侧乳房会先于另一侧开始发育。\n\n女孩第一次注意到乳头下的小硬块，可能担心是癌症；要让她安心，这只是一侧乳房先开始发育。若疑虑未消，就咨询医生。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "通常一侧乳房会先于另一侧开始发育。",
+      "en_parts": [
+        "one breast usually begins to develop before the other.",
+        "Also, when a girl first notices the lump beneath one nipple, she may worry that this is cancer; reassure her that one breast is beginning to develop before the other, but if questions persist, consult your daughter's doctor."
+      ],
+      "zh_parts": [
+        "通常一侧乳房会先于另一侧开始发育。",
+        "女孩第一次注意到乳头下的小硬块，可能担心是癌症；要让她安心，这只是一侧乳房先开始发育。若疑虑未消，就咨询医生。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "通常一侧乳房会先于另一侧开始发育。\n\n女孩第一次注意到乳头下的小硬块，可能担心是癌症；要让她安心，这只是一侧乳房先开始发育。若疑虑未消，就咨询医生。",
+        "女孩第一次注意到乳头下的小硬块，可能担心是癌症；要让她安心，这只是一侧乳房先开始发育。若疑虑未消，就咨询医生。"
+      ],
+      "topic_from": [
+        "concerns-girls-have-about-puberty/1",
+        "concerns-girls-have-about-puberty/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Explain to your daughter that as her breasts develop, it is quite normal for one to be somewhat larger than the other. Breast size is seldom symmetrical.",
-      "zh": "",
+      "zh": "向女儿解释：乳房发育时，一侧比另一侧稍大是很正常的，乳房大小很少完全对称。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "向女儿解释：乳房发育时，一侧比另一侧稍大是很正常的，乳房大小很少完全对称。",
+      "dup_of": "physical-development-girls-what-to-expect/2",
+      "dup_reason": "同义：一侧乳房稍大正常、很少对称；保留发育篇 n=2",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Also, when a girl first notices the lump beneath one nipple, she may worry that this is cancer; reassure her that one breast is beginning to develop before the other, but if questions persist, consult your daughter's doctor.",
-      "zh": "",
+      "zh": "女孩第一次注意到乳头下的小硬块，可能担心是癌症；要让她安心，这只是一侧乳房先开始发育。若疑虑未消，就咨询医生。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "另外，女孩第一次注意到一侧乳头下的小硬块时，可能担心是癌症；要让她安心，这只是一侧乳房开始先发育。如果疑虑仍未消除，就咨询女儿的医生。",
+      "topic_merged_into": "concerns-girls-have-about-puberty/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Spend time helping your daughter prepare for her first period. There is no reason for a girl to be surprised by her first menstrual cycle, not knowing what is happening or why.",
-      "zh": "",
+      "zh": "花时间帮女儿准备第一次月经。女孩不该对此感到意外、不知道发生了什么、为什么。\n\n记住，月经可能比你预想得更早到来。\n\n一旦女儿的乳房开始发育，你们就该把这个话题充分聊开。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "花时间帮女儿为第一次月经做好准备。女孩不该对自己的第一次月经感到意外，不知道发生了什么、为什么。",
+      "en_parts": [
+        "Spend time helping your daughter prepare for her first period. There is no reason for a girl to be surprised by her first menstrual cycle, not knowing what is happening or why.",
+        "Remember, menstruation may begin sooner than you expect.",
+        "once your daughter's breast development has started, the two of you should fully discuss this topic."
+      ],
+      "zh_parts": [
+        "花时间帮女儿准备第一次月经。女孩不该对此感到意外、不知道发生了什么、为什么。",
+        "记住，月经可能比你预想得更早到来。",
+        "一旦女儿的乳房开始发育，你们就该把这个话题充分聊开。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "花时间帮女儿准备第一次月经。女孩不该对此感到意外、不知道发生了什么、为什么。\n\n记住，月经可能比你预想得更早到来。\n\n一旦女儿的乳房开始发育，你们就该把这个话题充分聊开。",
+        "记住，月经可能比你预想得更早到来。",
+        "一旦女儿的乳房开始发育，你们就该把这个话题充分聊开。"
+      ],
+      "topic_from": [
+        "concerns-girls-have-about-puberty/4",
+        "concerns-girls-have-about-puberty/5",
+        "concerns-girls-have-about-puberty/6"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Remember, menstruation may begin sooner than you expect.",
-      "zh": "",
+      "zh": "记住，月经可能比你预想得更早到来。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "记住，月经可能比你预想得更早到来。",
+      "topic_merged_into": "concerns-girls-have-about-puberty/4",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "once your daughter's breast development has started, the two of you should fully discuss this topic.",
-      "zh": "",
+      "zh": "一旦女儿的乳房开始发育，你们就该把这个话题充分聊开。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "一旦女儿的乳房开始发育，你们就该把这个话题充分聊开。",
+      "topic_merged_into": "concerns-girls-have-about-puberty/4",
+      "age_source": "article-default"
     }
   ]
 }

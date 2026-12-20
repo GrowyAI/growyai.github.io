@@ -9,312 +9,819 @@
     {
       "n": 1,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Understand the importance of romantic attachments in a teenager’s life and the intensely strong feelings that they generate, even if your definition and perspective of love differ from your child’s.",
-      "zh": "",
+      "zh": "要理解恋爱情感在青少年生活中的重要性，以及它带来的强烈感受，即使你对爱的定义和看法和孩子不同。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "要理解恋爱情感在青少年生活中的重要性，以及它带来的强烈感受，即使你对爱的定义和看法和孩子不同。",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Don’t abstain from educating your own children. If you don’t educate them, someone else will.",
-      "zh": "",
+      "zh": "别回避给自己的孩子做性教育。你不教，别人会教。\n\n早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "别回避给自己的孩子做性教育。你不教，别人就会教。",
+      "en_parts": [
+        "Don’t abstain from educating your own children. If you don’t educate them, someone else will.",
+        "Talk about sex early and often. They don’t always hear you. They may not always believe you. They often don’t remember, especially if they weren’t ready to hear you. (But they are often listening when they are pretending not to be."
+      ],
+      "zh_parts": [
+        "别回避给自己的孩子做性教育。你不教，别人会教。",
+        "早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "别回避给自己的孩子做性教育。你不教，别人会教。\n\n早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）",
+        "早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）"
+      ],
+      "topic_from": [
+        "talking-to-your-child-about-sex/2",
+        "talking-to-your-child-about-sex/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Talk about sex early and often. They don’t always hear you. They may not always believe you. They often don’t remember, especially if they weren’t ready to hear you. (But they are often listening when they are pretending not to be.",
-      "zh": "",
+      "zh": "早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "早点谈、经常谈。他们不总能听进去，也未必总相信你，而且常常记不住——尤其是当时还没准备好听的时候。（但他们假装没在听时，往往其实在听。）",
+      "topic_merged_into": "talking-to-your-child-about-sex/2",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Avoid sexuality conversations that are all “don’ts.” Parents often recount that they speak to their teens often about sex. Yet generally those conversations are all about the “don’ts.” Don’t have sex. Don’t get pregnant. Don’t get a disease. It’s don’t, don’t, don’t. But what gets left out are the “do’s.” What can they do to be sexually healthy with a partner that they care about? How can they decide whether a partner is interested in them as a person or just as a potential sex partner? What ways can they address peer or partner pressure to be sexual when they don’t feel they are ready? These topics need to be part and parcel of any discussion of healthy sexuality.",
-      "zh": "",
+      "zh": "避免把关于性的对话全变成「不许做」。家长常说自己和青少年谈了很多次性，但那些谈话往往全是禁令：不许发生性行为、不许怀孕、不许得病。全是不许、不许、不许。被漏掉的是「可以做什么」：他们可以怎样和自己关心的人拥有健康的性生活？怎样判断对方是喜欢他这个人，还是只想找个性伴侣？当自己还没准备好、却面临同伴或伴侣的性压力时，可以怎么应对？这些话题都应该是健康性教育讨论的一部分。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "避免把关于性的对话全变成「不许做」。家长常说自己和青少年谈了很多次性，但那些谈话往往全是禁令：不许发生性行为、不许怀孕、不许得病。全是不许、不许、不许。被漏掉的是「可以做什么」：他们可以怎样和自己关心的人拥有健康的性生活？怎样判断对方是喜欢他这个人，还是只想找个性伴侣？当自己还没准备好、却面临同伴或伴侣的性压力时，可以怎么应对？这些话题都应该是健康性教育讨论的一部分。",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Give them some things they can do! Right time, right place.",
-      "zh": "",
+      "zh": "给他们一些能做的事！合适的时机、合适的地点。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "给他们一些能做的事！合适的时机、合适的地点。",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Provide accurate information in developmental context. Meet them where they are. A young child asking, “What does sex mean?” may wonder what the teacher meant when she said, “line up by sex” for recess. Find out exactly what the question is, then try to give an honest answer that meets that need.",
-      "zh": "",
+      "zh": "结合发育阶段提供准确信息，从孩子所在的位置出发。幼儿问「性是什么意思」，可能只是好奇老师说课间「按性别排队」是什么意思。先弄清问题到底是什么，再尽量给出一个满足这个需要的诚实回答。\n\n破除迷思和传言，提供准确信息。用简单的语言，但尊重他们的智力和好奇心。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "结合发育阶段提供准确信息，从孩子所在的位置出发。幼儿问「性是什么意思」，可能只是好奇老师说课间「按性别排队」是什么意思。先弄清问题到底是什么，再尽量给出一个满足这个需要的诚实回答。",
+      "en_parts": [
+        "Provide accurate information in developmental context. Meet them where they are. A young child asking, “What does sex mean?” may wonder what the teacher meant when she said, “line up by sex” for recess. Find out exactly what the question is, then try to give an honest answer that meets that need.",
+        "Dispel myths and rumors. Provide accurate information. Use simple language, but respect their intelligence and curiosity."
+      ],
+      "zh_parts": [
+        "结合发育阶段提供准确信息，从孩子所在的位置出发。幼儿问「性是什么意思」，可能只是好奇老师说课间「按性别排队」是什么意思。先弄清问题到底是什么，再尽量给出一个满足这个需要的诚实回答。",
+        "破除迷思和传言，提供准确信息。用简单的语言，但尊重他们的智力和好奇心。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "结合发育阶段提供准确信息，从孩子所在的位置出发。幼儿问「性是什么意思」，可能只是好奇老师说课间「按性别排队」是什么意思。先弄清问题到底是什么，再尽量给出一个满足这个需要的诚实回答。\n\n破除迷思和传言，提供准确信息。用简单的语言，但尊重他们的智力和好奇心。",
+        "破除迷思和传言，提供准确信息。用简单的语言，但尊重他们的智力和好奇心。"
+      ],
+      "topic_from": [
+        "talking-to-your-child-about-sex/6",
+        "talking-to-your-child-about-sex/7"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Dispel myths and rumors. Provide accurate information. Use simple language, but respect their intelligence and curiosity.",
-      "zh": "",
+      "zh": "破除迷思和传言，提供准确信息。用简单的语言，但尊重他们的智力和好奇心。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "破除迷思和传言，提供准确信息。用简单的语言，但尊重他们的智力和好奇心。",
+      "topic_merged_into": "talking-to-your-child-about-sex/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Above all, avoid talking down to children and teens about sex.",
-      "zh": "",
+      "zh": "最重要的是，别用居高临下的口吻和孩子谈性。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "最重要的是，不要用居高临下的口吻和孩子、青少年谈性。",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Empower your children. Let them know they deserve to feel honored in their relationships, to have their own space, to keep their friends, to include their family, and to feel good about who they are.",
-      "zh": "",
+      "zh": "赋予孩子力量。让他们知道，在人际关系中他们理应受到尊重，拥有自己的空间、保住自己的朋友、把家人包含进来，并对自己这个人感觉良好。\n\n设定积极的期待。让孩子知道，他们值得拥有美好的性。讨论性美好的一面，有助于他们建立积极的标准来判断性经历。\n\n帮孩子明白为什么性值得等待，并给出切合实际的指引，让他们知道什么时候才可能值得往前走。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "赋予孩子力量。让他们知道，在人际关系中他们理应受到尊重，拥有自己的空间、保住自己的朋友、把家人包含进来，并对自己这个人感觉良好。",
+      "en_parts": [
+        "Empower your children. Let them know they deserve to feel honored in their relationships, to have their own space, to keep their friends, to include their family, and to feel good about who they are.",
+        "Set positive expectations. Let your children know they deserve to have great sex. Discussing what’s good about sex will help them to have positive standards by which to judge sexual experiences.",
+        "Help your kids know why sex is worth waiting for and give them some realistic guidance about how they will know when it might be worth moving forward."
+      ],
+      "zh_parts": [
+        "赋予孩子力量。让他们知道，在人际关系中他们理应受到尊重，拥有自己的空间、保住自己的朋友、把家人包含进来，并对自己这个人感觉良好。",
+        "设定积极的期待。让孩子知道，他们值得拥有美好的性。讨论性美好的一面，有助于他们建立积极的标准来判断性经历。",
+        "帮孩子明白为什么性值得等待，并给出切合实际的指引，让他们知道什么时候才可能值得往前走。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "赋予孩子力量。让他们知道，在人际关系中他们理应受到尊重，拥有自己的空间、保住自己的朋友、把家人包含进来，并对自己这个人感觉良好。\n\n设定积极的期待。让孩子知道，他们值得拥有美好的性。讨论性美好的一面，有助于他们建立积极的标准来判断性经历。\n\n帮孩子明白为什么性值得等待，并给出切合实际的指引，让他们知道什么时候才可能值得往前走。",
+        "设定积极的期待。让孩子知道，他们值得拥有美好的性。讨论性美好的一面，有助于他们建立积极的标准来判断性经历。",
+        "帮孩子明白为什么性值得等待，并给出切合实际的指引，让他们知道什么时候才可能值得往前走。"
+      ],
+      "topic_from": [
+        "talking-to-your-child-about-sex/9",
+        "talking-to-your-child-about-sex/10",
+        "talking-to-your-child-about-sex/11"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Set positive expectations. Let your children know they deserve to have great sex. Discussing what’s good about sex will help them to have positive standards by which to judge sexual experiences.",
-      "zh": "",
+      "zh": "设定积极的期待。让孩子知道，他们值得拥有美好的性。讨论性美好的一面，有助于他们建立积极的标准来判断性经历。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "设定积极的期待。让孩子知道，他们值得拥有美好的性。讨论性美好的一面，有助于他们建立积极的标准来判断性经历。",
+      "topic_merged_into": "talking-to-your-child-about-sex/9",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Help your kids know why sex is worth waiting for and give them some realistic guidance about how they will know when it might be worth moving forward.",
-      "zh": "",
+      "zh": "帮孩子明白为什么性值得等待，并给出切合实际的指引，让他们知道什么时候才可能值得往前走。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "帮孩子明白为什么性值得等待，并给出切合实际的指引，让他们知道什么时候才可能值得往前走。",
+      "topic_merged_into": "talking-to-your-child-about-sex/9",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Use the media (the good, bad, and the ugly). Use topics presented in daily media sources and popular teen culture as springboards for theoretical conversations about sex and relationships.",
-      "zh": "",
+      "zh": "利用媒体（好的、坏的和丑的）。把日常媒体和流行青少年文化中的话题，当作讨论性与关系的好切入点。\n\n避免下断语和评判，哪怕对象是虚构人物；因为孩子会预期，如果自己遇到同样情形，你也会这样反应。\n\n可以把电视上的情境拿来角色扮演，作为合作式的、不带评判的思考过程；这能让你了解孩子看世界的方式，也有机会提供你的想法供他们参考。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "利用媒体（好的、坏的和丑的）。把日常媒体和流行青少年文化中的话题，当作讨论性与关系的好切入点。",
+      "en_parts": [
+        "Use the media (the good, bad, and the ugly). Use topics presented in daily media sources and popular teen culture as springboards for theoretical conversations about sex and relationships.",
+        "Avoid proclamations and judgments, even about fictional characters; your children will anticipate your reacting to them in the same way should they ever be in that situation.",
+        "Consider role-playing through a situation presented on TV as collaborative, nonjudgmental thought processing; it will provide insight into your child’s view of the world and give you the opportunity to offer your ideas for them to reflect on."
+      ],
+      "zh_parts": [
+        "利用媒体（好的、坏的和丑的）。把日常媒体和流行青少年文化中的话题，当作讨论性与关系的好切入点。",
+        "避免下断语和评判，哪怕对象是虚构人物；因为孩子会预期，如果自己遇到同样情形，你也会这样反应。",
+        "可以把电视上的情境拿来角色扮演，作为合作式的、不带评判的思考过程；这能让你了解孩子看世界的方式，也有机会提供你的想法供他们参考。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "利用媒体（好的、坏的和丑的）。把日常媒体和流行青少年文化中的话题，当作讨论性与关系的好切入点。\n\n避免下断语和评判，哪怕对象是虚构人物；因为孩子会预期，如果自己遇到同样情形，你也会这样反应。\n\n可以把电视上的情境拿来角色扮演，作为合作式的、不带评判的思考过程；这能让你了解孩子看世界的方式，也有机会提供你的想法供他们参考。",
+        "避免下断语和评判，哪怕对象是虚构人物；因为孩子会预期，如果自己遇到同样情形，你也会这样反应。",
+        "可以把电视上的情境拿来角色扮演，作为合作式的、不带评判的思考过程；这能让你了解孩子看世界的方式，也有机会提供你的想法供他们参考。"
+      ],
+      "topic_from": [
+        "talking-to-your-child-about-sex/12",
+        "talking-to-your-child-about-sex/13",
+        "talking-to-your-child-about-sex/14"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Avoid proclamations and judgments, even about fictional characters; your children will anticipate your reacting to them in the same way should they ever be in that situation.",
-      "zh": "",
+      "zh": "避免下断语和评判，哪怕对象是虚构人物；因为孩子会预期，如果自己遇到同样情形，你也会这样反应。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "避免下断语和评判，哪怕对象是虚构人物；因为孩子会预期，如果自己遇到同样情形，你也会这样反应。",
+      "topic_merged_into": "talking-to-your-child-about-sex/12",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Consider role-playing through a situation presented on TV as collaborative, nonjudgmental thought processing; it will provide insight into your child’s view of the world and give you the opportunity to offer your ideas for them to reflect on.",
-      "zh": "",
+      "zh": "可以把电视上的情境拿来角色扮演，作为合作式的、不带评判的思考过程；这能让你了解孩子看世界的方式，也有机会提供你的想法供他们参考。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "可以把电视上的情境拿来角色扮演，作为合作式的、不带评判的思考过程；这能让你了解孩子看世界的方式，也有机会提供你的想法供他们参考。",
+      "topic_merged_into": "talking-to-your-child-about-sex/12",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Live by example. If you have a good relationship, let your children know it. Let them witness you and your partner having a disagreement and working it out; let them see you kiss and make up.",
-      "zh": "",
+      "zh": "以身作则。如果你的感情关系良好，就让孩子知道。让他们看到你和伴侣有分歧又把它解决，看到你们争吵后亲吻和好。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "以身作则。如果你的感情关系良好，就让孩子知道。让他们看到你和伴侣有分歧又把它解决，看到你们争吵后亲吻和好。",
+      "age_source": "article-default"
     },
     {
       "n": 16,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Teaching kids about sex doesn’t mean parenting without values. Acknowledging sexuality is not the same as condoning or giving permission to have sex.",
-      "zh": "",
+      "zh": "教孩子性知识，并不意味着养育孩子没有价值观。承认性的存在，不等于赞同或允许发生性行为。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "教孩子性知识，并不意味着养育孩子没有价值观。承认性的存在，不等于赞同或允许发生性行为。",
+      "age_source": "article-default"
     },
     {
       "n": 17,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "You have 2 ears and 1 mouth. Listen more than you talk.",
-      "zh": "",
+      "zh": "你有两只耳朵、一张嘴。多听少说。\n\n让孩子参与关于性的对话，比说教他们「该」与「不该」做什么，更能培养独立决策能力。\n\n多问，少说。谈他们的人际关系和性经历时，先弄清孩子在想什么。\n\n理解，而不是评判。聊聊她的朋友和人际关系也有帮助。青少年谈朋友往往比谈自己更自在，但听他们讲朋友的行为，能让你洞察女儿自己的感受。\n\n别问太多问题，否则你什么信息都得不到。\n\n保持笼统。愿意用概括的方式说话，能让性这类难以启齿的话题继续谈下去，而不至于让谁太尴尬。\n\n别审问孩子到底做了什么或没做什么；你也不希望他们追问你的恋爱细节。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "你有两只耳朵、一张嘴。多听少说。",
+      "en_parts": [
+        "You have 2 ears and 1 mouth. Listen more than you talk.",
+        "Engaging kids in conversation about sexuality goes much further toward developing independent decision-making than lecturing about what they “should” and “shouldn’t” do.",
+        "Ask, don’t tell. Find out what your child is thinking when talking about their relationships or sexual experiences.",
+        "Understand, don’t judge. It is also helpful to talk about her friends and her relationships. Teens can be more chatty about their friends than about themselves, but listening to what their friends are doing will offer insight into how your teen herself feels.",
+        "Don’t ask too many questions, or you won’t get any information at all.",
+        "Keep it generic. Being willing to speak in generalities allows conversations about difficult subjects like sex to move forward without getting anyone too uncomfortable.",
+        "Avoid interrogating your teen about what exactly they did or didn’t do sexually; you don’t want them to demand details about your love life, either."
+      ],
+      "zh_parts": [
+        "你有两只耳朵、一张嘴。多听少说。",
+        "让孩子参与关于性的对话，比说教他们「该」与「不该」做什么，更能培养独立决策能力。",
+        "多问，少说。谈他们的人际关系和性经历时，先弄清孩子在想什么。",
+        "理解，而不是评判。聊聊她的朋友和人际关系也有帮助。青少年谈朋友往往比谈自己更自在，但听他们讲朋友的行为，能让你洞察女儿自己的感受。",
+        "别问太多问题，否则你什么信息都得不到。",
+        "保持笼统。愿意用概括的方式说话，能让性这类难以启齿的话题继续谈下去，而不至于让谁太尴尬。",
+        "别审问孩子到底做了什么或没做什么；你也不希望他们追问你的恋爱细节。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你有两只耳朵、一张嘴。多听少说。\n\n让孩子参与关于性的对话，比说教他们「该」与「不该」做什么，更能培养独立决策能力。\n\n多问，少说。谈他们的人际关系和性经历时，先弄清孩子在想什么。\n\n理解，而不是评判。聊聊她的朋友和人际关系也有帮助。青少年谈朋友往往比谈自己更自在，但听他们讲朋友的行为，能让你洞察女儿自己的感受。\n\n别问太多问题，否则你什么信息都得不到。\n\n保持笼统。愿意用概括的方式说话，能让性这类难以启齿的话题继续谈下去，而不至于让谁太尴尬。\n\n别审问孩子到底做了什么或没做什么；你也不希望他们追问你的恋爱细节。",
+        "让孩子参与关于性的对话，比说教他们「该」与「不该」做什么，更能培养独立决策能力。",
+        "多问，少说。谈他们的人际关系和性经历时，先弄清孩子在想什么。",
+        "理解，而不是评判。聊聊她的朋友和人际关系也有帮助。青少年谈朋友往往比谈自己更自在，但听他们讲朋友的行为，能让你洞察女儿自己的感受。",
+        "别问太多问题，否则你什么信息都得不到。",
+        "保持笼统。愿意用概括的方式说话，能让性这类难以启齿的话题继续谈下去，而不至于让谁太尴尬。",
+        "别审问孩子到底做了什么或没做什么；你也不希望他们追问你的恋爱细节。"
+      ],
+      "topic_from": [
+        "talking-to-your-child-about-sex/17",
+        "talking-to-your-child-about-sex/18",
+        "talking-to-your-child-about-sex/19",
+        "talking-to-your-child-about-sex/20",
+        "talking-to-your-child-about-sex/21",
+        "talking-to-your-child-about-sex/22",
+        "talking-to-your-child-about-sex/23"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 18,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Engaging kids in conversation about sexuality goes much further toward developing independent decision-making than lecturing about what they “should” and “shouldn’t” do.",
-      "zh": "",
+      "zh": "让孩子参与关于性的对话，比说教他们「该」与「不该」做什么，更能培养独立决策能力。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "让孩子参与关于性的对话，比说教他们「该」与「不该」做什么，更能培养独立决策能力。",
+      "topic_merged_into": "talking-to-your-child-about-sex/17",
+      "age_source": "article-default"
     },
     {
       "n": 19,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Ask, don’t tell. Find out what your child is thinking when talking about their relationships or sexual experiences.",
-      "zh": "",
+      "zh": "多问，少说。谈他们的人际关系和性经历时，先弄清孩子在想什么。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "多问，少说。谈他们的人际关系和性经历时，先弄清孩子在想什么。",
+      "topic_merged_into": "talking-to-your-child-about-sex/17",
+      "age_source": "article-default"
     },
     {
       "n": 20,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Understand, don’t judge. It is also helpful to talk about her friends and her relationships. Teens can be more chatty about their friends than about themselves, but listening to what their friends are doing will offer insight into how your teen herself feels.",
-      "zh": "",
+      "zh": "理解，而不是评判。聊聊她的朋友和人际关系也有帮助。青少年谈朋友往往比谈自己更自在，但听他们讲朋友的行为，能让你洞察女儿自己的感受。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "理解，而不是评判。聊聊她的朋友和人际关系也有帮助。青少年谈朋友往往比谈自己更自在，但听他们讲朋友的行为，能让你洞察女儿自己的感受。",
+      "topic_merged_into": "talking-to-your-child-about-sex/17",
+      "age_source": "article-default"
     },
     {
       "n": 21,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Don’t ask too many questions, or you won’t get any information at all.",
-      "zh": "",
+      "zh": "别问太多问题，否则你什么信息都得不到。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "别问太多问题，否则你什么信息都得不到。",
+      "topic_merged_into": "talking-to-your-child-about-sex/17",
+      "age_source": "article-default"
     },
     {
       "n": 22,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Keep it generic. Being willing to speak in generalities allows conversations about difficult subjects like sex to move forward without getting anyone too uncomfortable.",
-      "zh": "",
+      "zh": "保持笼统。愿意用概括的方式说话，能让性这类难以启齿的话题继续谈下去，而不至于让谁太尴尬。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "保持笼统。愿意用概括的方式说话，能让性这类难以启齿的话题继续谈下去，而不至于让谁太尴尬。",
+      "topic_merged_into": "talking-to-your-child-about-sex/17",
+      "age_source": "article-default"
     },
     {
       "n": 23,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Avoid interrogating your teen about what exactly they did or didn’t do sexually; you don’t want them to demand details about your love life, either.",
-      "zh": "",
+      "zh": "别审问孩子到底做了什么或没做什么；你也不希望他们追问你的恋爱细节。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "别审问孩子到底做了什么或没做什么；你也不希望他们追问你的恋爱细节。",
+      "topic_merged_into": "talking-to-your-child-about-sex/17",
+      "age_source": "article-default"
     },
     {
       "n": 24,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Adolescence is for practice. The teenage years are great for learning about relationships.",
-      "zh": "",
+      "zh": "青春期就是用来练习的。青少年时期是学习人际关系的大好时光。\n\n帮青少年从错误中学习。目标是学会建立和维持健康的人际关系能力。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "青春期就是用来练习的。青少年时期是学习人际关系的大好时光。",
+      "en_parts": [
+        "Adolescence is for practice. The teenage years are great for learning about relationships.",
+        "Help your teen learn from his or her mistakes. The goal is to learn to develop and maintain healthy relationship skills."
+      ],
+      "zh_parts": [
+        "青春期就是用来练习的。青少年时期是学习人际关系的大好时光。",
+        "帮青少年从错误中学习。目标是学会建立和维持健康的人际关系能力。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "青春期就是用来练习的。青少年时期是学习人际关系的大好时光。\n\n帮青少年从错误中学习。目标是学会建立和维持健康的人际关系能力。",
+        "帮青少年从错误中学习。目标是学会建立和维持健康的人际关系能力。"
+      ],
+      "topic_from": [
+        "talking-to-your-child-about-sex/24",
+        "talking-to-your-child-about-sex/25"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 25,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Help your teen learn from his or her mistakes. The goal is to learn to develop and maintain healthy relationship skills.",
-      "zh": "",
+      "zh": "帮青少年从错误中学习。目标是学会建立和维持健康的人际关系能力。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "帮青少年从错误中学习。目标是学会建立和维持健康的人际关系能力。",
+      "topic_merged_into": "talking-to-your-child-about-sex/24",
+      "age_source": "article-default"
     },
     {
       "n": 26,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Beware of the “D” word. Children fear disappointing their parents more than just about anything else in the world. While you should let children know when their behavior is dangerous or wrong, be very clear that there is nothing they could ever do that would make you stop loving them.",
-      "zh": "",
+      "zh": "小心「失望」这个词。孩子最怕的莫过于让父母失望。虽然行为危险或错误时该让他们知道，但也要明确：他们做什么都不会让你不再爱他们。\n\n明确安全没有商量余地。想想对孩子的底线是什么，很可能没什么比他们的安全更重要。要清楚并反复强调：没什么比知道他们会安然无恙更重要。\n\n约定一个暗号，让他们在需要脱离潜在危险或不适情境时，可以用它来引起你的注意并求助。\n\n确保他们知道，一旦出了问题可以来找你帮忙。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "小心那个「失望」的字眼。孩子最怕的几乎莫过于让父母失望。虽然当孩子的行为危险或错误时应该让他们知道，但也要非常明确：他们做什么都不会让你不再爱他们。",
+      "en_parts": [
+        "Beware of the “D” word. Children fear disappointing their parents more than just about anything else in the world. While you should let children know when their behavior is dangerous or wrong, be very clear that there is nothing they could ever do that would make you stop loving them.",
+        "Be clear that safety is nonnegotiable. Think about your bottom-line priorities for your children. Chances are nothing matters more to you than their safety. Be very clear, and repeat often, that nothing matters more than knowing they are going to be okay.",
+        "Establish a code word they can use to get your attention and help when they need to get out of a potentially dangerous or uncomfortable situation.",
+        "Make sure that they know they can come to you for help if something goes wrong."
+      ],
+      "zh_parts": [
+        "小心「失望」这个词。孩子最怕的莫过于让父母失望。虽然行为危险或错误时该让他们知道，但也要明确：他们做什么都不会让你不再爱他们。",
+        "明确安全没有商量余地。想想对孩子的底线是什么，很可能没什么比他们的安全更重要。要清楚并反复强调：没什么比知道他们会安然无恙更重要。",
+        "约定一个暗号，让他们在需要脱离潜在危险或不适情境时，可以用它来引起你的注意并求助。",
+        "确保他们知道，一旦出了问题可以来找你帮忙。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "小心「失望」这个词。孩子最怕的莫过于让父母失望。虽然行为危险或错误时该让他们知道，但也要明确：他们做什么都不会让你不再爱他们。\n\n明确安全没有商量余地。想想对孩子的底线是什么，很可能没什么比他们的安全更重要。要清楚并反复强调：没什么比知道他们会安然无恙更重要。\n\n约定一个暗号，让他们在需要脱离潜在危险或不适情境时，可以用它来引起你的注意并求助。\n\n确保他们知道，一旦出了问题可以来找你帮忙。",
+        "明确安全没有商量余地。想想对孩子的底线是什么，很可能没什么比他们的安全更重要。要清楚并反复强调：没什么比知道他们会安然无恙更重要。",
+        "约定一个暗号，让他们在需要脱离潜在危险或不适情境时，可以用它来引起你的注意并求助。",
+        "确保他们知道，一旦出了问题可以来找你帮忙。"
+      ],
+      "topic_from": [
+        "talking-to-your-child-about-sex/26",
+        "talking-to-your-child-about-sex/27",
+        "talking-to-your-child-about-sex/28",
+        "talking-to-your-child-about-sex/29"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 27,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Be clear that safety is nonnegotiable. Think about your bottom-line priorities for your children. Chances are nothing matters more to you than their safety. Be very clear, and repeat often, that nothing matters more than knowing they are going to be okay.",
-      "zh": "",
+      "zh": "明确安全没有商量余地。想想对孩子的底线是什么，很可能没什么比他们的安全更重要。要清楚并反复强调：没什么比知道他们会安然无恙更重要。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "明确安全没有商量余地。想想你对孩子最核心的底线是什么。很可能没有什么比他们的安全更重要。要非常清楚并反复强调：没有什么比知道他们会安然无恙更重要。",
+      "topic_merged_into": "talking-to-your-child-about-sex/26",
+      "age_source": "article-default"
     },
     {
       "n": 28,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Establish a code word they can use to get your attention and help when they need to get out of a potentially dangerous or uncomfortable situation.",
-      "zh": "",
+      "zh": "约定一个暗号，让他们在需要脱离潜在危险或不适情境时，可以用它来引起你的注意并求助。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "约定一个暗号，让他们在需要脱离潜在危险或不适情境时，可以用它来引起你的注意并求助。",
+      "topic_merged_into": "talking-to-your-child-about-sex/26",
+      "age_source": "article-default"
     },
     {
       "n": 29,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Make sure that they know they can come to you for help if something goes wrong.",
-      "zh": "",
+      "zh": "确保他们知道，一旦出了问题可以来找你帮忙。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "确保他们知道，一旦出了问题可以来找你帮忙。",
+      "topic_merged_into": "talking-to-your-child-about-sex/26",
+      "age_source": "article-default"
     },
     {
       "n": 30,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Find a surrogate. Talking about sex is difficult. When necessary, identify and encourage them to ask for help from other trusted adults; it doesn’t always have to be you.",
-      "zh": "",
+      "zh": "找个替代人选。谈性很难。必要时，找好并鼓励他们向其他可信任的成年人求助；不一定总是你。\n\n建好自己的工具箱。列一份你认为信息可靠、建议稳妥的性教育网络资源清单。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "找个替代人选。谈性很难。必要时，找好并鼓励他们向其他可信任的成年人求助；不一定总是你。",
+      "en_parts": [
+        "Find a surrogate. Talking about sex is difficult. When necessary, identify and encourage them to ask for help from other trusted adults; it doesn’t always have to be you.",
+        "Build your own toolkit. Create a list of Web resources about sexuality that you believe offer sound information and advice."
+      ],
+      "zh_parts": [
+        "找个替代人选。谈性很难。必要时，找好并鼓励他们向其他可信任的成年人求助；不一定总是你。",
+        "建好自己的工具箱。列一份你认为信息可靠、建议稳妥的性教育网络资源清单。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "找个替代人选。谈性很难。必要时，找好并鼓励他们向其他可信任的成年人求助；不一定总是你。\n\n建好自己的工具箱。列一份你认为信息可靠、建议稳妥的性教育网络资源清单。",
+        "建好自己的工具箱。列一份你认为信息可靠、建议稳妥的性教育网络资源清单。"
+      ],
+      "topic_from": [
+        "talking-to-your-child-about-sex/30",
+        "talking-to-your-child-about-sex/31"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 31,
       "age_label": "teens",
-      "age_years": [],
+      "age_years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Build your own toolkit. Create a list of Web resources about sexuality that you believe offer sound information and advice.",
-      "zh": "",
+      "zh": "建好自己的工具箱。列一份你认为信息可靠、建议稳妥的性教育网络资源清单。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "建好自己的工具箱。列一份你认为信息可靠、建议稳妥的性教育网络资源清单。",
+      "topic_merged_into": "talking-to-your-child-about-sex/30",
+      "age_source": "article-default"
     }
   ]
 }

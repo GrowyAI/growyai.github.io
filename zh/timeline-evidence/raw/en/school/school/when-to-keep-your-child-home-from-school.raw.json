@@ -9,82 +9,229 @@
     {
       "n": 1,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "If your child is not feeling well, your pediatrician is the best person to consult about whether they can go to school.",
-      "zh": "",
+      "zh": "如果孩子不舒服，关于他们能否去上学，最好的咨询对象是儿科医生。\n\n常识、对孩子健康的关心，以及传染给同学的可能性，都应纳入决定。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "如果孩子不舒服，关于他们能否去上学，最好的咨询对象是儿科医生。",
+      "en_parts": [
+        "If your child is not feeling well, your pediatrician is the best person to consult about whether they can go to school.",
+        "Common sense, concern for your child's well-being, and the possibility of infecting classmates should all contribute to the decision"
+      ],
+      "zh_parts": [
+        "如果孩子不舒服，关于他们能否去上学，最好的咨询对象是儿科医生。",
+        "常识、对孩子健康的关心，以及传染给同学的可能性，都应纳入决定。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "如果孩子不舒服，关于他们能否去上学，最好的咨询对象是儿科医生。\n\n常识、对孩子健康的关心，以及传染给同学的可能性，都应纳入决定。",
+        "常识、对孩子健康的关心，以及传染给同学的可能性，都应纳入决定。"
+      ],
+      "topic_from": [
+        "when-to-keep-your-child-home-from-school/1",
+        "when-to-keep-your-child-home-from-school/2"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Common sense, concern for your child's well-being, and the possibility of infecting classmates should all contribute to the decision",
-      "zh": "",
+      "zh": "常识、对孩子健康的关心，以及传染给同学的可能性，都应纳入决定。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "常识、对孩子健康的关心，以及传染给同学的可能性，都应纳入决定。",
+      "topic_merged_into": "when-to-keep-your-child-home-from-school/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "keep your child home from school if: They have a fever above 101 degrees Fahrenheit within the past 24 hours They have had episodes of vomiting or diarrhea within the past 24 hours",
-      "zh": "",
+      "zh": "以下情况让孩子留在家里：过去 24 小时内体温超过 101 华氏度；过去 24 小时内出现过呕吐或腹泻。\n\n身体不适到无法上课。孩子感觉好些了但还在流鼻涕怎么办？\n\n如果上述三种情况都不符合，就可以送他们去上学。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "以下情况让孩子留在家里：过去 24 小时内体温超过 101 华氏度；过去 24 小时内出现过呕吐或腹泻。",
+      "en_parts": [
+        "keep your child home from school if: They have a fever above 101 degrees Fahrenheit within the past 24 hours They have had episodes of vomiting or diarrhea within the past 24 hours",
+        "They are not well enough to participate in class What my child is feeling better but still has a runny nose?",
+        "you can send them to school if none of the three conditions above apply."
+      ],
+      "zh_parts": [
+        "以下情况让孩子留在家里：过去 24 小时内体温超过 101 华氏度；过去 24 小时内出现过呕吐或腹泻。",
+        "身体不适到无法上课。孩子感觉好些了但还在流鼻涕怎么办？",
+        "如果上述三种情况都不符合，就可以送他们去上学。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "以下情况让孩子留在家里：过去 24 小时内体温超过 101 华氏度；过去 24 小时内出现过呕吐或腹泻。\n\n身体不适到无法上课。孩子感觉好些了但还在流鼻涕怎么办？\n\n如果上述三种情况都不符合，就可以送他们去上学。",
+        "身体不适到无法上课。孩子感觉好些了但还在流鼻涕怎么办？",
+        "如果上述三种情况都不符合，就可以送他们去上学。"
+      ],
+      "topic_from": [
+        "when-to-keep-your-child-home-from-school/3",
+        "when-to-keep-your-child-home-from-school/4",
+        "when-to-keep-your-child-home-from-school/5"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "They are not well enough to participate in class What my child is feeling better but still has a runny nose?",
-      "zh": "",
+      "zh": "身体不适到无法上课。孩子感觉好些了但还在流鼻涕怎么办？",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "身体不适到无法上课。孩子感觉好些了但还在流鼻涕怎么办？",
+      "topic_merged_into": "when-to-keep-your-child-home-from-school/3",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "you can send them to school if none of the three conditions above apply.",
-      "zh": "",
+      "zh": "如果上述三种情况都不符合，就可以送他们去上学。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "如果上述三种情况都不符合，就可以送他们去上学。",
+      "topic_merged_into": "when-to-keep-your-child-home-from-school/3",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "make sure the school and your child have a phone number where you can be reached during the day if more serious symptoms develop, and they need to return home.",
-      "zh": "",
+      "zh": "确保学校和孩子的手里都有你白天的联系电话，以便症状变严重、需要回家时能联系到你。\n\n家庭应始终遵循当地学校、学区或州关于出勤的规定，各地可能不同。\n\n对什么时候该送孩子上学有任何疑虑，都可以和孩子的儿科医生谈谈。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "确保学校和孩子的手里都有你白天的联系电话，以便出现更严重的症状、需要回家时能联系到你。",
+      "en_parts": [
+        "make sure the school and your child have a phone number where you can be reached during the day if more serious symptoms develop, and they need to return home.",
+        "Families should always follow their local school, district or state guidance on school attendance, which may differ.",
+        "Talk with your child's pediatrician with any concerns you may have about when your child should attend school."
+      ],
+      "zh_parts": [
+        "确保学校和孩子的手里都有你白天的联系电话，以便症状变严重、需要回家时能联系到你。",
+        "家庭应始终遵循当地学校、学区或州关于出勤的规定，各地可能不同。",
+        "对什么时候该送孩子上学有任何疑虑，都可以和孩子的儿科医生谈谈。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "确保学校和孩子的手里都有你白天的联系电话，以便症状变严重、需要回家时能联系到你。\n\n家庭应始终遵循当地学校、学区或州关于出勤的规定，各地可能不同。\n\n对什么时候该送孩子上学有任何疑虑，都可以和孩子的儿科医生谈谈。",
+        "家庭应始终遵循当地学校、学区或州关于出勤的规定，各地可能不同。",
+        "对什么时候该送孩子上学有任何疑虑，都可以和孩子的儿科医生谈谈。"
+      ],
+      "topic_from": [
+        "when-to-keep-your-child-home-from-school/6",
+        "when-to-keep-your-child-home-from-school/7",
+        "when-to-keep-your-child-home-from-school/8"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Families should always follow their local school, district or state guidance on school attendance, which may differ.",
-      "zh": "",
+      "zh": "家庭应始终遵循当地学校、学区或州关于出勤的规定，各地可能不同。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "家庭应始终遵循当地学校、学区或州关于出勤的规定，各地可能不同。",
+      "topic_merged_into": "when-to-keep-your-child-home-from-school/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Talk with your child's pediatrician with any concerns you may have about when your child should attend school.",
-      "zh": "",
+      "zh": "对什么时候该送孩子上学有任何疑虑，都可以和孩子的儿科医生谈谈。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "对什么时候该送孩子上学有任何疑虑，都可以和孩子的儿科医生谈谈。",
+      "topic_merged_into": "when-to-keep-your-child-home-from-school/6",
+      "age_source": "article-default"
     }
   ]
 }

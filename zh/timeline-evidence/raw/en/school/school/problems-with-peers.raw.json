@@ -9,112 +9,304 @@
     {
       "n": 1,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "Once your child starts school, it's normal to face problems with classmates from time to time.",
-      "zh": "",
+      "zh": "孩子上学后，偶尔和同学之间出现问题是很正常的。\n\n最常见的社交挑战之一，是孩子觉得自己被同伴排斥。\n\n大多数孩子都曾和朋友起过冲突，某个时候觉得被冷落。\n\n被同伴排斥，可能是群体对某个他们认为「不一样」的人的反应。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子上学后，偶尔和同学之间出现问题是很正常的。",
+      "en_parts": [
+        "Once your child starts school, it's normal to face problems with classmates from time to time.",
+        "One of the most common social challenges is when a child feels rejected by their peers.",
+        "Most children have conflicts with their friends and end up feeling pushed away at some point.",
+        "Rejection by a child's peers may be a group reaction to someone they see as different."
+      ],
+      "zh_parts": [
+        "孩子上学后，偶尔和同学之间出现问题是很正常的。",
+        "最常见的社交挑战之一，是孩子觉得自己被同伴排斥。",
+        "大多数孩子都曾和朋友起过冲突，某个时候觉得被冷落。",
+        "被同伴排斥，可能是群体对某个他们认为「不一样」的人的反应。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子上学后，偶尔和同学之间出现问题是很正常的。\n\n最常见的社交挑战之一，是孩子觉得自己被同伴排斥。\n\n大多数孩子都曾和朋友起过冲突，某个时候觉得被冷落。\n\n被同伴排斥，可能是群体对某个他们认为「不一样」的人的反应。",
+        "最常见的社交挑战之一，是孩子觉得自己被同伴排斥。",
+        "大多数孩子都曾和朋友起过冲突，某个时候觉得被冷落。",
+        "被同伴排斥，可能是群体对某个他们认为「不一样」的人的反应。"
+      ],
+      "topic_from": [
+        "problems-with-peers/1",
+        "problems-with-peers/2",
+        "problems-with-peers/4",
+        "problems-with-peers/7"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "One of the most common social challenges is when a child feels rejected by their peers.",
-      "zh": "",
+      "zh": "最常见的社交挑战之一，是孩子觉得自己被同伴排斥。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "最常见的社交挑战之一，是孩子觉得自己被同伴排斥。",
+      "topic_merged_into": "problems-with-peers/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "When this happens, your support and intervention can make a big difference to your child.",
-      "zh": "",
+      "zh": "发生这种情况时，你的支持和介入能对孩子产生很大影响。\n\n让孩子知道，你理解这件事对他有多难，并且会帮他想办法让情况变好。\n\n给他明确的信号：你站在他这边，会帮他。\n\n如果排斥似乎成了一种持续模式，就约孩子的老师谈谈。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "发生这种情况时，你的支持和介入能对孩子产生很大影响。",
+      "en_parts": [
+        "When this happens, your support and intervention can make a big difference to your child.",
+        "Let your child know that you are sensitive to how difficult this situation is for them, and that you are going to help them figure out ways to make things better.",
+        "Give them a clear message that you are on their side and are going to help.",
+        "If there seems to be a pattern of rejection, schedule an appointment with your child's teacher."
+      ],
+      "zh_parts": [
+        "发生这种情况时，你的支持和介入能对孩子产生很大影响。",
+        "让孩子知道，你理解这件事对他有多难，并且会帮他想办法让情况变好。",
+        "给他明确的信号：你站在他这边，会帮他。",
+        "如果排斥似乎成了一种持续模式，就约孩子的老师谈谈。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "发生这种情况时，你的支持和介入能对孩子产生很大影响。\n\n让孩子知道，你理解这件事对他有多难，并且会帮他想办法让情况变好。\n\n给他明确的信号：你站在他这边，会帮他。\n\n如果排斥似乎成了一种持续模式，就约孩子的老师谈谈。",
+        "让孩子知道，你理解这件事对他有多难，并且会帮他想办法让情况变好。",
+        "给他明确的信号：你站在他这边，会帮他。",
+        "如果排斥似乎成了一种持续模式，就约孩子的老师谈谈。"
+      ],
+      "topic_from": [
+        "problems-with-peers/3",
+        "problems-with-peers/5",
+        "problems-with-peers/6",
+        "problems-with-peers/11"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "Most children have conflicts with their friends and end up feeling pushed away at some point.",
-      "zh": "",
+      "zh": "大多数孩子都曾和朋友起过冲突，某个时候觉得被冷落。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "大多数孩子都曾和朋友起过冲突，某个时候觉得被冷落。",
+      "topic_merged_into": "problems-with-peers/1",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "Let your child know that you are sensitive to how difficult this situation is for them, and that you are going to help them figure out ways to make things better.",
-      "zh": "",
+      "zh": "让孩子知道，你理解这件事对他有多难，并且会帮他想办法让情况变好。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "让孩子知道，你理解这件事对他有多难，并且会帮他想办法让情况变好。",
+      "topic_merged_into": "problems-with-peers/3",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "Give them a clear message that you are on their side and are going to help.",
-      "zh": "",
+      "zh": "给他明确的信号：你站在他这边，会帮他。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "给他明确的信号：你站在他这边，会帮他。",
+      "topic_merged_into": "problems-with-peers/3",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "Rejection by a child's peers may be a group reaction to someone they see as different.",
-      "zh": "",
+      "zh": "被同伴排斥，可能是群体对某个他们认为「不一样」的人的反应。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "被同伴排斥，可能是群体对某个他们认为「不一样」的人的反应。",
+      "topic_merged_into": "problems-with-peers/1",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "For older students who have internet access or smartphones, social networking can contribute to bullying even outside of school.",
-      "zh": "",
+      "zh": "对于能上网或有智能手机的高年级学生，社交网络会让霸凌延伸到校外。\n\n推迟给孩子买电子设备；从一开始就在任何设备上设定限制和规矩，要容易得多。\n\n制定家庭媒体计划，对孩子使用电子设备设定健康限制；留意他们的应用和社交媒体账号，包括那些专门瞒着家长的。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "对于能上网或有智能手机的高年级学生，社交网络会让霸凌延伸到校外。",
+      "en_parts": [
+        "For older students who have internet access or smartphones, social networking can contribute to bullying even outside of school.",
+        "Delay buying your child an electronic device; it is easier to begin with limits and restrictions on any device",
+        "Create a family media plan and set healthy limits on your child's use of electronic devices; be aware of your child's apps and social media accounts, including those that aim to keep information away from parents."
+      ],
+      "zh_parts": [
+        "对于能上网或有智能手机的高年级学生，社交网络会让霸凌延伸到校外。",
+        "推迟给孩子买电子设备；从一开始就在任何设备上设定限制和规矩，要容易得多。",
+        "制定家庭媒体计划，对孩子使用电子设备设定健康限制；留意他们的应用和社交媒体账号，包括那些专门瞒着家长的。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "对于能上网或有智能手机的高年级学生，社交网络会让霸凌延伸到校外。\n\n推迟给孩子买电子设备；从一开始就在任何设备上设定限制和规矩，要容易得多。\n\n制定家庭媒体计划，对孩子使用电子设备设定健康限制；留意他们的应用和社交媒体账号，包括那些专门瞒着家长的。",
+        "推迟给孩子买电子设备；从一开始就在任何设备上设定限制和规矩，要容易得多。",
+        "制定家庭媒体计划，对孩子使用电子设备设定健康限制；留意他们的应用和社交媒体账号，包括那些专门瞒着家长的。"
+      ],
+      "topic_from": [
+        "problems-with-peers/8",
+        "problems-with-peers/9",
+        "problems-with-peers/10"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "媒介",
       "en": "Delay buying your child an electronic device; it is easier to begin with limits and restrictions on any device",
-      "zh": "",
+      "zh": "推迟给孩子买电子设备；从一开始就在任何设备上设定限制和规矩，要容易得多。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "推迟给孩子买电子设备；从一开始就在任何设备上设定限制和规矩，要容易得多。",
+      "topic_merged_into": "problems-with-peers/8",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "媒介",
       "en": "Create a family media plan and set healthy limits on your child's use of electronic devices; be aware of your child's apps and social media accounts, including those that aim to keep information away from parents.",
-      "zh": "",
+      "zh": "制定家庭媒体计划，对孩子使用电子设备设定健康限制；留意他们的应用和社交媒体账号，包括那些专门瞒着家长的。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "制定家庭媒体计划，对孩子使用电子设备设定健康的限制；留意孩子的应用和社交媒体账号，包括那些专门瞒着家长的。",
+      "topic_merged_into": "problems-with-peers/8",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "社交",
       "en": "If there seems to be a pattern of rejection, schedule an appointment with your child's teacher.",
-      "zh": "",
+      "zh": "如果排斥似乎成了一种持续模式，就约孩子的老师谈谈。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "如果排斥似乎成了一种持续模式，就约孩子的老师谈谈。",
+      "topic_merged_into": "problems-with-peers/3",
+      "age_source": "article-default"
     }
   ]
 }

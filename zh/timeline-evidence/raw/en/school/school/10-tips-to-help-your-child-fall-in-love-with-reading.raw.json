@@ -9,132 +9,339 @@
     {
       "n": 1,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "When books are part of the family routine, kids' language skills grow. Books can also help parents teach important values and understand difficult events in real life.",
-      "zh": "",
+      "zh": "书成为家庭日常的一部分时，孩子的语言能力就会成长。书还能帮家长传递重要价值观，理解现实生活中的难事。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "书成为家庭日常的一部分时，孩子的语言能力就会成长。书还能帮家长传递重要价值观，理解现实生活中的难事。",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Model good reading behavior. If kids see you reading, they will be more likely to pick up a book themselves.",
-      "zh": "",
+      "zh": "自己做出爱读书的样子。孩子看到你在读，就更可能自己拿起书。\n\n睡前一起读书。在一天结束时享受高质量陪伴，朗读能让文字在孩子眼前活起来。\n\n孩子学会自己读书后，仍要继续读给他们听、和他们一起读。坚持共读，会在整个童年带来牢固而持久的联结。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "自己做出爱读书的样子。孩子看到你在读，就更可能自己拿起书。",
+      "en_parts": [
+        "Model good reading behavior. If kids see you reading, they will be more likely to pick up a book themselves.",
+        "Read together before bedtime. Get quality time together at the end of the day. Reading out loud helps kids bring the words to life.",
+        "Keep reading to your child and with your child after they learn how to read. Continuing to read together brings strong, lasting connections throughout their childhood."
+      ],
+      "zh_parts": [
+        "自己做出爱读书的样子。孩子看到你在读，就更可能自己拿起书。",
+        "睡前一起读书。在一天结束时享受高质量陪伴，朗读能让文字在孩子眼前活起来。",
+        "孩子学会自己读书后，仍要继续读给他们听、和他们一起读。坚持共读，会在整个童年带来牢固而持久的联结。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "自己做出爱读书的样子。孩子看到你在读，就更可能自己拿起书。\n\n睡前一起读书。在一天结束时享受高质量陪伴，朗读能让文字在孩子眼前活起来。\n\n孩子学会自己读书后，仍要继续读给他们听、和他们一起读。坚持共读，会在整个童年带来牢固而持久的联结。",
+        "睡前一起读书。在一天结束时享受高质量陪伴，朗读能让文字在孩子眼前活起来。",
+        "孩子学会自己读书后，仍要继续读给他们听、和他们一起读。坚持共读，会在整个童年带来牢固而持久的联结。"
+      ],
+      "topic_from": [
+        "10-tips-to-help-your-child-fall-in-love-with-reading/2",
+        "10-tips-to-help-your-child-fall-in-love-with-reading/3",
+        "10-tips-to-help-your-child-fall-in-love-with-reading/13"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Read together before bedtime. Get quality time together at the end of the day. Reading out loud helps kids bring the words to life.",
-      "zh": "",
+      "zh": "睡前一起读书。在一天结束时享受高质量陪伴，朗读能让文字在孩子眼前活起来。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "睡前一起读书。在一天结束时享受高质量的陪伴时光，朗读能让文字在孩子眼前活起来。",
+      "topic_merged_into": "10-tips-to-help-your-child-fall-in-love-with-reading/2",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Talk about the story together. Ask questions like, \"What do you think will happen next?\" You can switch things up some nights and ask your school-age child to read a book to you!",
-      "zh": "",
+      "zh": "一起聊故事。问「你觉得接下来会发生什么？」有些晚上也能换个花样，让上学的孩子读本书给你听！",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "一起讨论故事。问「你觉得接下来会发生什么？」有些晚上也可以换个花样，让上学的孩子读本书给你听！",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Get a library card. Most communities offer free library access. Some libraries have reading programs with games and prizes to keep kids busy when school is out.",
-      "zh": "",
+      "zh": "办一张借书证。多数社区都有免费图书馆，有些还有带游戏和奖励的阅读活动，让孩子放假时也有事可做。\n\n布置一个阅读角。家里温馨、适合依偎的角落都能变成家庭「阅读区」，只要加上毯子、靠垫、豆袋沙发和一扇窗或一盏灯。\n\n让书随手可得。只要手边总有一本书，孩子就更可能拿起来读，哪怕一次只有几分钟。\n\n出门带上读物。比如坐车、等看医生时带本书。书是平板和手机之外的绝佳选择。\n\n一份源源不断的礼物。亲友可以在生日或节日送书。让送礼人在扉页写句话，这份心意孩子会珍藏多年。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "办一张借书证。多数社区都有免费图书馆，有些还有带游戏和奖励的阅读活动，让孩子放假时也有事可做。",
+      "en_parts": [
+        "Get a library card. Most communities offer free library access. Some libraries have reading programs with games and prizes to keep kids busy when school is out.",
+        "Create a reading nook. A cozy, snuggle-friendly area in your home can be turned into the family \"reading zone.\" Just add blankets, pillows, a bean bag chair, and a window or lamp!",
+        "Keep books around. If there's always a book within reach, kids will be more likely to pick one up and read, even for a few minutes at a time.",
+        "Travel with reading material. Bring books for car rides, for example, or waiting to see a doctor. Books are a great option instead of a tablet or a smartphone.",
+        "A gift that keeps giving. Friends and family can give the gift of books for a birthday or a holiday. Make it personal by asking the gift-giver to write a message inside the book cover. Your child can cherish the book and message from a loved one for years to come."
+      ],
+      "zh_parts": [
+        "办一张借书证。多数社区都有免费图书馆，有些还有带游戏和奖励的阅读活动，让孩子放假时也有事可做。",
+        "布置一个阅读角。家里温馨、适合依偎的角落都能变成家庭「阅读区」，只要加上毯子、靠垫、豆袋沙发和一扇窗或一盏灯。",
+        "让书随手可得。只要手边总有一本书，孩子就更可能拿起来读，哪怕一次只有几分钟。",
+        "出门带上读物。比如坐车、等看医生时带本书。书是平板和手机之外的绝佳选择。",
+        "一份源源不断的礼物。亲友可以在生日或节日送书。让送礼人在扉页写句话，这份心意孩子会珍藏多年。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "办一张借书证。多数社区都有免费图书馆，有些还有带游戏和奖励的阅读活动，让孩子放假时也有事可做。\n\n布置一个阅读角。家里温馨、适合依偎的角落都能变成家庭「阅读区」，只要加上毯子、靠垫、豆袋沙发和一扇窗或一盏灯。\n\n让书随手可得。只要手边总有一本书，孩子就更可能拿起来读，哪怕一次只有几分钟。\n\n出门带上读物。比如坐车、等看医生时带本书。书是平板和手机之外的绝佳选择。\n\n一份源源不断的礼物。亲友可以在生日或节日送书。让送礼人在扉页写句话，这份心意孩子会珍藏多年。",
+        "布置一个阅读角。家里温馨、适合依偎的角落都能变成家庭「阅读区」，只要加上毯子、靠垫、豆袋沙发和一扇窗或一盏灯。",
+        "让书随手可得。只要手边总有一本书，孩子就更可能拿起来读，哪怕一次只有几分钟。",
+        "出门带上读物。比如坐车、等看医生时带本书。书是平板和手机之外的绝佳选择。",
+        "一份源源不断的礼物。亲友可以在生日或节日送书。让送礼人在扉页写句话，这份心意孩子会珍藏多年。"
+      ],
+      "topic_from": [
+        "10-tips-to-help-your-child-fall-in-love-with-reading/5",
+        "10-tips-to-help-your-child-fall-in-love-with-reading/8",
+        "10-tips-to-help-your-child-fall-in-love-with-reading/10",
+        "10-tips-to-help-your-child-fall-in-love-with-reading/11",
+        "10-tips-to-help-your-child-fall-in-love-with-reading/12"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Follow their interests by keeping up with what your kids read. It makes it more fun and gives you something enjoyable to talk about.",
-      "zh": "",
+      "zh": "关注孩子读什么，跟上他们的兴趣。这会让阅读更有趣，也让你们有愉快的聊天话题。\n\n读什么都是好阅读。让孩子知道，不管对什么感兴趣，阅读都很棒：小说、传记、儿童杂志、漫画，甚至在厨房读菜谱都行！",
       "kind": "建议",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "关注孩子读什么，跟上他们的兴趣。这会让阅读更有趣，也让你们有愉快的聊天话题。",
+      "en_parts": [
+        "Follow their interests by keeping up with what your kids read. It makes it more fun and gives you something enjoyable to talk about.",
+        "All reading is good reading. Let kids know that reading is great no matter what they're interested in. Anything goes: fiction, biographies, kids magazines, comic books or even reading a cookbook in the kitchen!"
+      ],
+      "zh_parts": [
+        "关注孩子读什么，跟上他们的兴趣。这会让阅读更有趣，也让你们有愉快的聊天话题。",
+        "读什么都是好阅读。让孩子知道，不管对什么感兴趣，阅读都很棒：小说、传记、儿童杂志、漫画，甚至在厨房读菜谱都行！"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "关注孩子读什么，跟上他们的兴趣。这会让阅读更有趣，也让你们有愉快的聊天话题。\n\n读什么都是好阅读。让孩子知道，不管对什么感兴趣，阅读都很棒：小说、传记、儿童杂志、漫画，甚至在厨房读菜谱都行！",
+        "读什么都是好阅读。让孩子知道，不管对什么感兴趣，阅读都很棒：小说、传记、儿童杂志、漫画，甚至在厨房读菜谱都行！"
+      ],
+      "topic_from": [
+        "10-tips-to-help-your-child-fall-in-love-with-reading/6",
+        "10-tips-to-help-your-child-fall-in-love-with-reading/7"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "All reading is good reading. Let kids know that reading is great no matter what they're interested in. Anything goes: fiction, biographies, kids magazines, comic books or even reading a cookbook in the kitchen!",
-      "zh": "",
+      "zh": "读什么都是好阅读。让孩子知道，不管对什么感兴趣，阅读都很棒：小说、传记、儿童杂志、漫画，甚至在厨房读菜谱都行！",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "读什么都是好阅读。让孩子知道，不管对什么感兴趣，阅读都很棒。什么都行：小说、传记、儿童杂志、漫画书，甚至在厨房读菜谱！",
+      "topic_merged_into": "10-tips-to-help-your-child-fall-in-love-with-reading/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Create a reading nook. A cozy, snuggle-friendly area in your home can be turned into the family \"reading zone.\" Just add blankets, pillows, a bean bag chair, and a window or lamp!",
-      "zh": "",
+      "zh": "布置一个阅读角。家里温馨、适合依偎的角落都能变成家庭「阅读区」，只要加上毯子、靠垫、豆袋沙发和一扇窗或一盏灯。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "布置一个阅读角。家里温馨、适合依偎的角落都能变成家庭「阅读区」，只要加上毯子、靠垫、豆袋沙发和一扇窗或一盏灯。",
+      "topic_merged_into": "10-tips-to-help-your-child-fall-in-love-with-reading/5",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Read with friends. A book club with friends can give kids a way to share and learn about different views. Kids can talk about a book, their favorite characters, or how they think the book could have ended differently.",
-      "zh": "",
+      "zh": "和朋友一起读。和朋友组读书会，能让孩子分享彼此、了解不同观点。他们可以聊一本书、喜欢的角色，或觉得结局可以怎样改写。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "和朋友一起读。和朋友组读书会，能让孩子分享彼此、了解不同观点。他们可以聊一本书、喜欢的角色，或觉得结局可以怎样改写。",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Keep books around. If there's always a book within reach, kids will be more likely to pick one up and read, even for a few minutes at a time.",
-      "zh": "",
+      "zh": "让书随手可得。只要手边总有一本书，孩子就更可能拿起来读，哪怕一次只有几分钟。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "让书随手可得。只要手边总有一本书，孩子就更可能拿起来读，哪怕一次只有几分钟。",
+      "topic_merged_into": "10-tips-to-help-your-child-fall-in-love-with-reading/5",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Travel with reading material. Bring books for car rides, for example, or waiting to see a doctor. Books are a great option instead of a tablet or a smartphone.",
-      "zh": "",
+      "zh": "出门带上读物。比如坐车、等看医生时带本书。书是平板和手机之外的绝佳选择。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "出门带上读物。比如坐车、等看医生时带本书。书是平板和手机之外的绝佳选择。",
+      "topic_merged_into": "10-tips-to-help-your-child-fall-in-love-with-reading/5",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "A gift that keeps giving. Friends and family can give the gift of books for a birthday or a holiday. Make it personal by asking the gift-giver to write a message inside the book cover. Your child can cherish the book and message from a loved one for years to come.",
-      "zh": "",
+      "zh": "一份源源不断的礼物。亲友可以在生日或节日送书。让送礼人在扉页写句话，这份心意孩子会珍藏多年。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "一份源源不断的礼物。亲友可以在生日或节日送书。让送礼人在扉页写句话，这份心意孩子会珍藏多年。",
+      "topic_merged_into": "10-tips-to-help-your-child-fall-in-love-with-reading/5",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Keep reading to your child and with your child after they learn how to read. Continuing to read together brings strong, lasting connections throughout their childhood.",
-      "zh": "",
+      "zh": "孩子学会自己读书后，仍要继续读给他们听、和他们一起读。坚持共读，会在整个童年带来牢固而持久的联结。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子学会自己读书后，仍要继续读给他们听、和他们一起读。坚持共读，会在整个童年带来牢固而持久的联结。",
+      "topic_merged_into": "10-tips-to-help-your-child-fall-in-love-with-reading/2",
+      "age_source": "article-default"
     }
   ]
 }

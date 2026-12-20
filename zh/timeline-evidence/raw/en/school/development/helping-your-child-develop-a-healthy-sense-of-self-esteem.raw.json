@@ -9,152 +9,359 @@
     {
       "n": 1,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Self-esteem is the way we perceive ourselves. It plays a central role in a child's motivation and achievements in school, social relationships and their ability to bounce back from setbacks (resilience). A child's self-esteem is shaped by their own thoughts and feelings about their ability to achieve in ways that are important to them. It is also shaped by the perceptions and expectations of significant people in their life. This includes how they are thought of and treated by parents, teachers and friends. The closer a child's perceived self (how they see themselves) comes to their ideal self (how they would like to be), the higher their self-esteem.",
-      "zh": "",
+      "zh": "自尊就是我们怎么看自己。它对孩子的学习动力和成绩、人际关系，以及从挫折中恢复的能力（韧性）都至关重要。自尊来自两方面：孩子对自己能否做好看重之事的想法和感受，以及生活中重要的人（父母、老师和朋友）怎么看待、怎么对待他们。孩子眼中的自己越接近理想中的自己，自尊越高。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "自尊是我们看待自己的方式。它对孩子在学校的动力和成绩、社交关系，以及从挫折中恢复的能力（韧性）都起着核心作用。孩子的自尊，一方面由他们对自己能否在看重的事情上做好所抱的想法和感受塑造，另一方面也由生活中重要的人的看法和期待塑造——包括父母、老师和朋友怎么看待、怎么对待他们。孩子眼中的自己越接近理想中的自己，自尊越高。",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of security Your child must feel secure about themselves and their future. (\"What will become of me?\") 2. A sense of belonging Your child needs to feel accepted and loved by others.",
-      "zh": "",
+      "zh": "安全感：孩子要对自己和未来有安全感（「我会变成什么样？」）。归属感：孩子要感到被人接纳和关爱。\n\n归属感从家庭开始，再到朋友、同学、运动队、宗教场所甚至社区。缺少接纳和群体认同，孩子可能觉得自己被排斥、孤单、无所适从。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "安全感：孩子必须对自己和未来有安全感（「我会变成什么样？」）。归属感：孩子需要感到被他人接纳和关爱。",
+      "en_parts": [
+        "A sense of security Your child must feel secure about themselves and their future. (\"What will become of me?\") 2. A sense of belonging Your child needs to feel accepted and loved by others.",
+        "This begins with their family and then extends to groups such as friends, schoolmates, sports teams, house of worship and even a neighborhood or community. Without this acceptance or group identity, they may feel rejected, lonely and adrift."
+      ],
+      "zh_parts": [
+        "安全感：孩子要对自己和未来有安全感（「我会变成什么样？」）。归属感：孩子要感到被人接纳和关爱。",
+        "归属感从家庭开始，再到朋友、同学、运动队、宗教场所甚至社区。缺少接纳和群体认同，孩子可能觉得自己被排斥、孤单、无所适从。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "安全感：孩子要对自己和未来有安全感（「我会变成什么样？」）。归属感：孩子要感到被人接纳和关爱。\n\n归属感从家庭开始，再到朋友、同学、运动队、宗教场所甚至社区。缺少接纳和群体认同，孩子可能觉得自己被排斥、孤单、无所适从。",
+        "归属感从家庭开始，再到朋友、同学、运动队、宗教场所甚至社区。缺少接纳和群体认同，孩子可能觉得自己被排斥、孤单、无所适从。"
+      ],
+      "topic_from": [
+        "helping-your-child-develop-a-healthy-sense-of-self-esteem/2",
+        "helping-your-child-develop-a-healthy-sense-of-self-esteem/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "This begins with their family and then extends to groups such as friends, schoolmates, sports teams, house of worship and even a neighborhood or community. Without this acceptance or group identity, they may feel rejected, lonely and adrift.",
-      "zh": "",
+      "zh": "归属感从家庭开始，再到朋友、同学、运动队、宗教场所甚至社区。缺少接纳和群体认同，孩子可能觉得自己被排斥、孤单、无所适从。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "归属感从家庭开始，再扩展到朋友、同学、运动队、宗教场所，甚至邻里社区。缺少这种接纳和群体认同，孩子可能感到被排斥、孤单、无所适从。",
+      "topic_merged_into": "helping-your-child-develop-a-healthy-sense-of-self-esteem/2",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of purpose Your child should have goals that give them purpose and direction. Goal can provide an avenue for channeling their energy toward achievement and self-expression. If they lack a sense of purpose, they may feel bored, aimless, or resent being pushed in certain directions by you or others.",
-      "zh": "",
+      "zh": "目标感：孩子该有目标，让生活有方向。目标能把精力引向成就和自我表达。没有目标，他们可能觉得无聊、没方向，或反感被你和其他人往某个方向推。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "目标感：孩子应该有目标，让生活有方向和目的。目标能把他们的精力引向成就和自我表达。缺少目标感，他们可能觉得无聊、漫无目的，或反感被你或其他人往某个方向推。",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of personal competence and pride Your child should feel confident in their ability to meet challenges in their life. A sense of personal power evolves when your child has successful experiences with: solving problems independently, and being creative and getting results for their efforts. Set appropriate expectations, not too low and not too high, for your child. This helps them develop competence and confidence. If you overprotect them, they are too dependent on you; if expectations are so high they never succeed, they may feel powerless and incapable.",
-      "zh": "",
+      "zh": "能力感与自豪感：孩子要相信自己能应对生活中的挑战。当他们能独立解决问题、发挥创意并看到努力的成果，力量感就会增长。期待要合适——别太低也别太高，这能帮孩子建立能力和自信。过度保护会让他们依赖你；期待高到永远够不着，他们会觉得自己无力又无能。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "个人能力与自豪感：孩子应该相信自己有能力应对生活中的挑战。当孩子能独立解决问题、发挥创造力并看到努力的成果时，力量感就会增长。给孩子设合适的期待——别太低也别太高，这有助于他们建立能力和自信。如果过度保护，他们会过于依赖你；如果期待高到永远够不着，他们可能感到无力、无能。",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of trust Your child needs to feel trust in you and in themself. Toward this goal, you should keep promises, be supportive and give your child opportunities to be trustworthy. This means believing your child and treating them as an honest person.",
-      "zh": "",
+      "zh": "信任感：孩子需要信任你，也信任自己。为此，你要信守承诺、给予支持，并给孩子值得信任的机会——相信孩子，把他们当诚实的人对待。\n\n责任感：给孩子机会展示能力，让他们承担任务而不必时时被检查。这体现了你的信任，是一种带着信心的「放手」。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "信任感：孩子需要信任你，也信任自己。为此，你要信守承诺、给予支持，并给孩子值得信任的机会——也就是相信孩子，把他们当成诚实的人对待。",
+      "en_parts": [
+        "A sense of trust Your child needs to feel trust in you and in themself. Toward this goal, you should keep promises, be supportive and give your child opportunities to be trustworthy. This means believing your child and treating them as an honest person.",
+        "A sense of responsibility Give your child a chance to show what they are capable of doing. Allow them to take on tasks without being checked on all the time. This shows trust on your part, a sort of \"letting go\" with a sense of faith."
+      ],
+      "zh_parts": [
+        "信任感：孩子需要信任你，也信任自己。为此，你要信守承诺、给予支持，并给孩子值得信任的机会——相信孩子，把他们当诚实的人对待。",
+        "责任感：给孩子机会展示能力，让他们承担任务而不必时时被检查。这体现了你的信任，是一种带着信心的「放手」。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "信任感：孩子需要信任你，也信任自己。为此，你要信守承诺、给予支持，并给孩子值得信任的机会——相信孩子，把他们当诚实的人对待。\n\n责任感：给孩子机会展示能力，让他们承担任务而不必时时被检查。这体现了你的信任，是一种带着信心的「放手」。",
+        "责任感：给孩子机会展示能力，让他们承担任务而不必时时被检查。这体现了你的信任，是一种带着信心的「放手」。"
+      ],
+      "topic_from": [
+        "helping-your-child-develop-a-healthy-sense-of-self-esteem/6",
+        "helping-your-child-develop-a-healthy-sense-of-self-esteem/7"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of responsibility Give your child a chance to show what they are capable of doing. Allow them to take on tasks without being checked on all the time. This shows trust on your part, a sort of \"letting go\" with a sense of faith.",
-      "zh": "",
+      "zh": "责任感：给孩子机会展示能力，让他们承担任务而不必时时被检查。这体现了你的信任，是一种带着信心的「放手」。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "责任感：给孩子机会展示自己的能力，让他们承担任务而不必时时被检查。这体现了你的信任，是一种带着信心的「放手」。",
+      "topic_merged_into": "helping-your-child-develop-a-healthy-sense-of-self-esteem/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of contribution Your child needs to develop a sense of importance and commitment. Help them by providing opportunities to participate and contribute in a meaningful way to activities. Let them know that they really count.",
-      "zh": "",
+      "zh": "贡献感：孩子要建立重要感和投入感。给他们参与活动、做出有意义贡献的机会，让他们知道自己真的很重要。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "贡献感：孩子需要建立重要感和投入感。给他们参与活动、做出有意义贡献的机会，让他们知道自己真的很重要。",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of making real choices & decisions Your child will feel more in control of events when they are able to make or influence decisions that they consider important. These choices and decisions need to be appropriate for their age and abilities, and for your family's values.",
-      "zh": "",
+      "zh": "自主选择感：当孩子能自己决定或影响看重的事，就更觉得能掌控局面。这些选择要和他们的年龄、能力以及家庭的价值观相符。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "自主选择与决定的感觉：当孩子能自己决定或影响他们看重的事，会觉得更能掌控局面。这些选择要与他们的年龄、能力以及家庭的价值观相符。",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of self-discipline & self-control As your child strives to gain more independence, they need and want to feel that they can make it on their own. Give them expectations, guidelines and opportunities to test themselves. This lets them reflect, reason, problem-solve. It also lets them consider the consequences of the actions they may choose. This kind of self-awareness is critical for their future growth.",
-      "zh": "",
+      "zh": "自律与自控感：孩子追求独立时，需要也希望感到自己能独当一面。给他们期待、准则和尝试的机会，让他们去反思、推理、解决问题，并考虑行动的后果。这种自我意识对今后成长至关重要。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "自律与自控感：孩子追求独立时，需要也希望感到自己能独当一面。给他们期待、准则和尝试的机会，让他们去反思、推理、解决问题，并考虑自己所选行动会带来什么后果。这种自我意识对今后的成长至关重要。",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of encouragement, support & reward Beyond achieving goals, your child also needs positive feedback and recognition. This send a message that they are doing well, pleasing others and \"making it.\" Encourage and praise your child not only for achieving a set goal, but also for their efforts. Be sure to recognize even small changes and improvement. (\"I like the way you waited for your turn;\" \"Good try—you're working harder;\" \"Good job!\") Give them feedback as soon as possible. This will reinforce their self-esteem and to help them connect your comments to the activity involved.",
-      "zh": "",
+      "zh": "鼓励、支持与肯定：除了达成目标，孩子还需要正面反馈和认可，这传递出「你做得好、让人满意、你成功了」的信息。别只表扬结果，也要为他们的努力叫好。哪怕很小的进步也要看见（「我喜欢你排队等候的样子」「试得不错，你更努力了」「做得好！」）。反馈要尽快，这样能强化自尊，也帮孩子把你的评价和具体行为联系起来。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "鼓励、支持与肯定：除了达成目标，孩子还需要正面反馈和认可，这传递出「你做得好、让别人满意、你成功了」的信息。不要只在孩子达成目标时表扬，也要为他们的努力叫好。哪怕很小的变化和进步也要看见（「我喜欢你排队等候的样子」「试得不错，你更努力了」「做得好！」）。反馈要尽快给出，这样能强化他们的自尊，也帮他们把你的评价和具体行为联系起来。",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of accepting mistakes & failure Your child needs to feel comfortable, not defeated, when they make mistakes or fail. Explain that these setbacks are a normal part of living and learning, and that they can learn from them. Offer supportive, constructive feedback and recognition of their effort. This can help overpower any sense of failure, guilt or shame they might be feeling, giving them renewed motivation and hope.",
-      "zh": "",
+      "zh": "接受错误与失败：孩子犯错或失败时，要让他们坦然，而不是被击垮。告诉他们挫折是生活和学习的常态，可以从中学习。给支持性、建设性的反馈，肯定他们的努力，这能压过失败感、内疚或羞耻，重新带来动力和希望。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "接受错误与失败：孩子犯错或失败时，要让他们感到坦然，而不是被击垮。告诉他们挫折是生活和学习的常态，可以从中学习。给予支持性、建设性的反馈，肯定他们的努力。这能压过他们可能有的失败感、内疚或羞耻，重新带来动力和希望。",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "Use examples from everyday life to model these skills; if you yourself make a mistake, share what happened with your child so they can see you move beyond it.",
-      "zh": "",
+      "zh": "在日常生活中以身作则，示范这些能力；自己犯错时，不妨和孩子说说经过，让他们看到你怎么走出来。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "在日常生活中以身作则，示范这些能力；你自己犯错时，不妨和孩子说说经过，让他们看到你如何走出来。",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "A sense of family self-esteem Your child's self-esteem first develops within the family. So, it is influenced greatly by the feelings and perceptions that a family has of itself. Bear in mind that family pride is essential to self-esteem. It can be nourished in many ways. This includes participating in community activities, tracing a family's heritage and ancestors or caring for extended family members. Families that fare better focus on each member's strengths. They avoid excessive criticism and stick up for each other outside the family setting. They believe in and trust each other, and respect their individual differences.",
-      "zh": "",
+      "zh": "家庭自尊：孩子的自尊最早在家庭中形成，深受家庭如何看待自身的影响。家庭自豪感对自尊至关重要，可以从很多方面培养：参加社区活动、追溯家族历史、照顾大家庭成员。做得好的家庭会关注每个成员的长处，少批评，在外人面前互相维护，彼此信任，尊重各自差异。\n\n他们也会彼此表达关爱、抽时间相处——一起过节、庆祝特别的日子，或单纯一起玩。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "家庭自尊：孩子的自尊最早在家庭中形成，因此深受家庭如何看待自身的影响。记住，家庭自豪感对自尊至关重要，可以从很多方面培养：参加社区活动、追溯家族历史和祖先、照顾大家庭成员。做得更好的家庭会关注每个成员的长处，避免过多批评，在外人面前互相维护，彼此信任，尊重各自的差异。",
+      "en_parts": [
+        "A sense of family self-esteem Your child's self-esteem first develops within the family. So, it is influenced greatly by the feelings and perceptions that a family has of itself. Bear in mind that family pride is essential to self-esteem. It can be nourished in many ways. This includes participating in community activities, tracing a family's heritage and ancestors or caring for extended family members. Families that fare better focus on each member's strengths. They avoid excessive criticism and stick up for each other outside the family setting. They believe in and trust each other, and respect their individual differences.",
+        "And they show their affection for each other and make time for being together, whether to share holidays, special events or just to have fun."
+      ],
+      "zh_parts": [
+        "家庭自尊：孩子的自尊最早在家庭中形成，深受家庭如何看待自身的影响。家庭自豪感对自尊至关重要，可以从很多方面培养：参加社区活动、追溯家族历史、照顾大家庭成员。做得好的家庭会关注每个成员的长处，少批评，在外人面前互相维护，彼此信任，尊重各自差异。",
+        "他们也会彼此表达关爱、抽时间相处——一起过节、庆祝特别的日子，或单纯一起玩。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "家庭自尊：孩子的自尊最早在家庭中形成，深受家庭如何看待自身的影响。家庭自豪感对自尊至关重要，可以从很多方面培养：参加社区活动、追溯家族历史、照顾大家庭成员。做得好的家庭会关注每个成员的长处，少批评，在外人面前互相维护，彼此信任，尊重各自差异。\n\n他们也会彼此表达关爱、抽时间相处——一起过节、庆祝特别的日子，或单纯一起玩。",
+        "他们也会彼此表达关爱、抽时间相处——一起过节、庆祝特别的日子，或单纯一起玩。"
+      ],
+      "topic_from": [
+        "helping-your-child-develop-a-healthy-sense-of-self-esteem/14",
+        "helping-your-child-develop-a-healthy-sense-of-self-esteem/15"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "school-age children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "心理",
       "en": "And they show their affection for each other and make time for being together, whether to share holidays, special events or just to have fun.",
-      "zh": "",
+      "zh": "他们也会彼此表达关爱、抽时间相处——一起过节、庆祝特别的日子，或单纯一起玩。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "他们也会彼此表达关爱，抽时间相处——无论是一起过节、庆祝特别的日子，还是单纯一起玩。",
+      "topic_merged_into": "helping-your-child-develop-a-healthy-sense-of-self-esteem/14",
+      "age_source": "article-default"
     }
   ]
 }

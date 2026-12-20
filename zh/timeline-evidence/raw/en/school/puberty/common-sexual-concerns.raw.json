@@ -9,52 +9,112 @@
     {
       "n": 1,
       "age_label": "adolescence",
-      "age_years": [],
+      "age_years": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Some parents worry that when it comes to sex, all their child is thinking about is sexual intercourse. That belief is erroneous, and it interferes with communication between the generations. As your youngster begins puberty, he or she will be much more interested in looking attractive to the opposite sex, and finding and keeping a boyfriend or girlfriend, than in the act of making love.",
-      "zh": "",
+      "zh": "有些家长担心，一谈性孩子满脑子就只有性行为。这种看法是错的，还会妨碍两代人沟通。孩子进入青春期时，相比性行为本身，他更在意的是如何吸引异性、找到并维持恋爱关系。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "有些家长担心，一到性这个话题，孩子满脑子想的都是性行为。这种看法是错误的，还会妨碍两代人之间的沟通。孩子进入青春期时，相比性行为本身，他或她更在意的是如何吸引异性、找到并维持一段恋爱关系。",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "adolescence",
-      "age_years": [],
+      "age_years": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Another misconception is also quite common among adults: Many parents are convinced that if they teach their child about sex, they will be encouraging him or her to become sexually active at an early age.",
-      "zh": "",
+      "zh": "成年人中还有一个常见的误解：许多家长以为，只要教孩子性知识，就是在鼓励他们过早发生性行为。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "成年人中还有一个常见的误解：许多家长以为，只要教孩子性知识，就是在鼓励他们过早发生性行为。",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "adolescence",
-      "age_years": [],
+      "age_years": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "As children enter and pass through adolescence those who are the best informed about sexuality are the most likely to postpone intercourse.",
-      "zh": "",
+      "zh": "孩子进入并度过青春期时，对性了解得最多的那些人，反而最可能推迟性行为。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子进入并度过青春期时，对性了解得最多的那些人，反而最可能推迟性行为。",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "adolescence",
-      "age_years": [],
+      "age_years": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "By contrast, when children do not get information from their parents, they turn to friends or other sources from whom they are more apt to receive misinformation; that ignorance—and the inability to discuss sexuality with their parents—may lead them to earlier sexual intercourse, and a greater vulnerability to sexually transmitted diseases and unwanted pregnancies.",
-      "zh": "",
+      "zh": "相反，孩子没从父母那里得到信息，就会转向朋友或其它渠道，那里更可能传播错误信息。这种无知、加上无法和父母谈性，可能导致他们更早发生性行为，也更容易感染性病或意外怀孕。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "相反，当孩子没有从父母那里获得信息，就会转向朋友或其他渠道，而那些地方更可能传播错误信息。这种无知、加上无法和父母讨论性，可能导致他们更早发生性行为，也更容易感染性病或意外怀孕。",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "adolescence",
-      "age_years": [],
+      "age_years": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "If you openly explain your beliefs—and the reasons for them—to your child, you may give your youngster the strength to resist peer pressure to have sexual intercourse before he or she is ready.",
-      "zh": "",
+      "zh": "如果你坦诚地向孩子说明自己的信念及理由，可能给他们力量，在还没准备好时抵住同伴压力、不发生性行为。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "如果你坦诚地向孩子说明自己的信念及理由，可能给他们力量，在还没准备好时抵住同伴压力、不发生性行为。",
+      "age_source": "article-default"
     }
   ]
 }

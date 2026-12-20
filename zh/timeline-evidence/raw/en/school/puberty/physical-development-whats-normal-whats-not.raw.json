@@ -9,122 +9,377 @@
     {
       "n": 1,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Two boys or girls exactly the same age can start or end puberty years apart, yet still fall within what is considered \"normal\" growth.",
-      "zh": "",
+      "zh": "两个完全同岁的孩子，开始或结束青春期可能相差数年，却仍在「正常」范围内。\n\n孩子身体发育的时间和速度差异很大，主要由从父母那里遗传的基因决定。\n\n孩子比同龄人稍显发育不足或超前，很少需要担心。\n\n如果孩子和同龄人相比明显不同，家长应该和儿科医生谈谈。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "两个完全同岁的男孩或女孩，开始或结束青春期可能相差数年，却仍属于「正常」的生长范围。",
+      "en_parts": [
+        "Two boys or girls exactly the same age can start or end puberty years apart, yet still fall within what is considered \"normal\" growth.",
+        "The timing and speed of a child's physical development can vary a lot, because it is determined largely by the genes inherited from the parents.",
+        "For a boy or girl to be slightly less developed or more developed than other kids the same age is rarely cause for alarm.",
+        "if a child seems significantly different from others his or her age, parents should speak with their pediatrician"
+      ],
+      "zh_parts": [
+        "两个完全同岁的孩子，开始或结束青春期可能相差数年，却仍在「正常」范围内。",
+        "孩子身体发育的时间和速度差异很大，主要由从父母那里遗传的基因决定。",
+        "孩子比同龄人稍显发育不足或超前，很少需要担心。",
+        "如果孩子和同龄人相比明显不同，家长应该和儿科医生谈谈。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "两个完全同岁的孩子，开始或结束青春期可能相差数年，却仍在「正常」范围内。\n\n孩子身体发育的时间和速度差异很大，主要由从父母那里遗传的基因决定。\n\n孩子比同龄人稍显发育不足或超前，很少需要担心。\n\n如果孩子和同龄人相比明显不同，家长应该和儿科医生谈谈。",
+        "孩子身体发育的时间和速度差异很大，主要由从父母那里遗传的基因决定。",
+        "孩子比同龄人稍显发育不足或超前，很少需要担心。",
+        "如果孩子和同龄人相比明显不同，家长应该和儿科医生谈谈。"
+      ],
+      "topic_from": [
+        "physical-development-whats-normal-whats-not/1",
+        "physical-development-whats-normal-whats-not/2",
+        "physical-development-whats-normal-whats-not/9",
+        "physical-development-whats-normal-whats-not/10"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "The timing and speed of a child's physical development can vary a lot, because it is determined largely by the genes inherited from the parents.",
-      "zh": "",
+      "zh": "孩子身体发育的时间和速度差异很大，主要由从父母那里遗传的基因决定。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子身体发育的时间和速度差异很大，因为这主要由从父母那里遗传的基因决定。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "it is during the pubertal years that your son or daughter grows tall more rapidly than at any other time in a child's life.",
-      "zh": "",
+      "zh": "青春期是孩子一生中个子长得最快的时期。\n\n女孩：平均在 11 岁半左右快速生长，但可能早至 8 岁、晚至 14 岁。\n\n男孩通常晚约两年——这就是为什么 13 岁女孩有时比同龄男孩高出一个头。\n\n手和脚先长，常常让孩子看起来动作笨拙、身体不协调。\n\n不过在青春期，生长速度预计会翻倍。\n\n青春期结束后不久，男孩女孩的生长都会明显放慢。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "青春期是孩子一生中个子长得最快的时期。",
+      "en_parts": [
+        "it is during the pubertal years that your son or daughter grows tall more rapidly than at any other time in a child's life.",
+        "Girls: On average, rapid growth occurs around age eleven and a half, but it can begin as early as eight or as late as fourteen.",
+        "Boys: Usually trail behind by about two years—this is why thirteen-year-old girls can, for a time, be a head taller than thirteen year old boys.",
+        "The hands and feet grow first, frequently causing an awkward body appearance.",
+        "However, while in puberty you can expect that rate to double.",
+        "Growth in both boys and girls slows considerably soon after puberty is complete."
+      ],
+      "zh_parts": [
+        "青春期是孩子一生中个子长得最快的时期。",
+        "女孩：平均在 11 岁半左右快速生长，但可能早至 8 岁、晚至 14 岁。",
+        "男孩通常晚约两年——这就是为什么 13 岁女孩有时比同龄男孩高出一个头。",
+        "手和脚先长，常常让孩子看起来动作笨拙、身体不协调。",
+        "不过在青春期，生长速度预计会翻倍。",
+        "青春期结束后不久，男孩女孩的生长都会明显放慢。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "青春期是孩子一生中个子长得最快的时期。\n\n女孩：平均在 11 岁半左右快速生长，但可能早至 8 岁、晚至 14 岁。\n\n男孩通常晚约两年——这就是为什么 13 岁女孩有时比同龄男孩高出一个头。\n\n手和脚先长，常常让孩子看起来动作笨拙、身体不协调。\n\n不过在青春期，生长速度预计会翻倍。\n\n青春期结束后不久，男孩女孩的生长都会明显放慢。",
+        "女孩：平均在 11 岁半左右快速生长，但可能早至 8 岁、晚至 14 岁。",
+        "男孩通常晚约两年——这就是为什么 13 岁女孩有时比同龄男孩高出一个头。",
+        "手和脚先长，常常让孩子看起来动作笨拙、身体不协调。",
+        "不过在青春期，生长速度预计会翻倍。",
+        "青春期结束后不久，男孩女孩的生长都会明显放慢。"
+      ],
+      "topic_from": [
+        "physical-development-whats-normal-whats-not/3",
+        "physical-development-whats-normal-whats-not/4",
+        "physical-development-whats-normal-whats-not/5",
+        "physical-development-whats-normal-whats-not/6",
+        "physical-development-whats-normal-whats-not/7",
+        "physical-development-whats-normal-whats-not/8"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Girls: On average, rapid growth occurs around age eleven and a half, but it can begin as early as eight or as late as fourteen.",
-      "zh": "",
+      "zh": "女孩：平均在 11 岁半左右快速生长，但可能早至 8 岁、晚至 14 岁。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "女孩：平均在 11 岁半左右快速生长，但可能早至 8 岁、晚至 14 岁。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/3",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Boys: Usually trail behind by about two years—this is why thirteen-year-old girls can, for a time, be a head taller than thirteen year old boys.",
-      "zh": "",
+      "zh": "男孩通常晚约两年——这就是为什么 13 岁女孩有时比同龄男孩高出一个头。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "男孩：通常比女孩晚约两年——这就是为什么 13 岁的女孩有时会比同龄男孩高出一个头。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/3",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "The hands and feet grow first, frequently causing an awkward body appearance.",
-      "zh": "",
+      "zh": "手和脚先长，常常让孩子看起来动作笨拙、身体不协调。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "手和脚先长，常常让孩子看起来动作笨拙、身体不协调。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/3",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "However, while in puberty you can expect that rate to double.",
-      "zh": "",
+      "zh": "不过在青春期，生长速度预计会翻倍。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "不过在青春期，生长速度预计会翻倍。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/3",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Growth in both boys and girls slows considerably soon after puberty is complete.",
-      "zh": "",
+      "zh": "青春期结束后不久，男孩女孩的生长都会明显放慢。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "青春期结束后不久，男孩女孩的生长都会明显放慢。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/3",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "For a boy or girl to be slightly less developed or more developed than other kids the same age is rarely cause for alarm.",
-      "zh": "",
+      "zh": "孩子比同龄人稍显发育不足或超前，很少需要担心。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子比同龄人稍显发育不足或超前，很少需要担心。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/1",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "if a child seems significantly different from others his or her age, parents should speak with their pediatrician",
-      "zh": "",
+      "zh": "如果孩子和同龄人相比明显不同，家长应该和儿科医生谈谈。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "如果孩子和同龄人相比明显不同，家长应该和儿科医生谈谈。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/1",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "sometime between the ages of seven and eleven in girls, and nine and a half to thirteen and a half in boys, the pituitary gland at the base of the brain releases two hormones",
-      "zh": "",
+      "zh": "女孩大约在 7 到 11 岁、男孩大约在 9 岁半到 13 岁半之间的某个时候，大脑底部的脑垂体会释放两种激素。\n\n雌激素和睾酮还促使第二性征发育，带来男女差异，如女性的乳房和圆润臀部，男性的胡须和肌肉。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "女孩大约在 7 到 11 岁、男孩大约在 9 岁半到 13 岁半之间的某个时候，大脑底部的脑垂体会释放两种激素。",
+      "en_parts": [
+        "sometime between the ages of seven and eleven in girls, and nine and a half to thirteen and a half in boys, the pituitary gland at the base of the brain releases two hormones",
+        "Estrogen and testosterone also cause the development of secondary sex characteristics, which lead to male-female differences, such as women's breasts and rounded hips, and men's facial hair and muscle development."
+      ],
+      "zh_parts": [
+        "女孩大约在 7 到 11 岁、男孩大约在 9 岁半到 13 岁半之间的某个时候，大脑底部的脑垂体会释放两种激素。",
+        "雌激素和睾酮还促使第二性征发育，带来男女差异，如女性的乳房和圆润臀部，男性的胡须和肌肉。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "女孩大约在 7 到 11 岁、男孩大约在 9 岁半到 13 岁半之间的某个时候，大脑底部的脑垂体会释放两种激素。\n\n雌激素和睾酮还促使第二性征发育，带来男女差异，如女性的乳房和圆润臀部，男性的胡须和肌肉。",
+        "雌激素和睾酮还促使第二性征发育，带来男女差异，如女性的乳房和圆润臀部，男性的胡须和肌肉。"
+      ],
+      "topic_from": [
+        "physical-development-whats-normal-whats-not/11",
+        "physical-development-whats-normal-whats-not/12"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Estrogen and testosterone also cause the development of secondary sex characteristics, which lead to male-female differences, such as women's breasts and rounded hips, and men's facial hair and muscle development.",
-      "zh": "",
+      "zh": "雌激素和睾酮还促使第二性征发育，带来男女差异，如女性的乳房和圆润臀部，男性的胡须和肌肉。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "雌激素和睾酮还会促使第二性征发育，带来男女差异，如女性的乳房和圆润的臀部，男性的胡须和肌肉发育。",
+      "topic_merged_into": "physical-development-whats-normal-whats-not/11",
+      "age_source": "article-default"
     }
   ]
 }

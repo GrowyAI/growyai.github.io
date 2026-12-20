@@ -9,212 +9,634 @@
     {
       "n": 1,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Every person's individual timetable for puberty is different.",
-      "zh": "",
+      "zh": "每个人的青春期时间表都不一样。\n\n睾丸和阴囊的大小接近翻倍，标志着青春期的到来。\n\n大多数男孩一侧睾丸（通常是左侧）会比另一侧垂得低。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "每个人的青春期时间表都不一样。",
+      "en_parts": [
+        "Every person's individual timetable for puberty is different.",
+        "A near doubling in the size of the testicles and the scrotal sac announces the advent of puberty.",
+        "In most boys, one testicle (usually the left) hangs lower than the other."
+      ],
+      "zh_parts": [
+        "每个人的青春期时间表都不一样。",
+        "睾丸和阴囊的大小接近翻倍，标志着青春期的到来。",
+        "大多数男孩一侧睾丸（通常是左侧）会比另一侧垂得低。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "每个人的青春期时间表都不一样。\n\n睾丸和阴囊的大小接近翻倍，标志着青春期的到来。\n\n大多数男孩一侧睾丸（通常是左侧）会比另一侧垂得低。",
+        "睾丸和阴囊的大小接近翻倍，标志着青春期的到来。",
+        "大多数男孩一侧睾丸（通常是左侧）会比另一侧垂得低。"
+      ],
+      "topic_from": [
+        "physical-development-boys-what-to-expect/1",
+        "physical-development-boys-what-to-expect/2",
+        "physical-development-boys-what-to-expect/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "A near doubling in the size of the testicles and the scrotal sac announces the advent of puberty.",
-      "zh": "",
+      "zh": "睾丸和阴囊的大小接近翻倍，标志着青春期的到来。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "睾丸和阴囊的大小接近翻倍，标志着青春期的到来。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "In most boys, one testicle (usually the left) hangs lower than the other.",
-      "zh": "",
+      "zh": "大多数男孩一侧睾丸（通常是左侧）会比另一侧垂得低。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "大多数男孩一侧睾丸（通常是左侧）会比另一侧垂得低。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Roughly two years after the appearance of pubic hair, sparse hair begins to sprout on a boy's face, legs, arms and underarms, and later the chest.",
-      "zh": "",
+      "zh": "大约阴毛出现两年后，男孩脸上、腿上、手臂和腋下开始稀疏长毛，之后是胸部。\n\n青春期前和刚进入青春期时，男孩往往显得圆胖、瘦长（四肢相对躯干偏长）。\n\n随着青春期推进，他们开始经历生长突增，高峰出现在性成熟的较后阶段。\n\n男孩的生殖器早则 13 岁、晚则 18 岁可能长到成人大小。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "大约在阴毛出现两年后，男孩脸上、腿上、手臂和腋下开始稀疏长毛，之后是胸部。",
+      "en_parts": [
+        "Roughly two years after the appearance of pubic hair, sparse hair begins to sprout on a boy's face, legs, arms and underarms, and later the chest.",
+        "Boys tend to look a little chubby and gangly (long arms and legs compared to the trunk) just prior to and at the onset of puberty.",
+        "They start to experience a growth spurt as they progress further into puberty, with the peak occurring during the later stages of sexual maturation.",
+        "A boy may have adult-size genitals as early as age thirteen or as late as eighteen."
+      ],
+      "zh_parts": [
+        "大约阴毛出现两年后，男孩脸上、腿上、手臂和腋下开始稀疏长毛，之后是胸部。",
+        "青春期前和刚进入青春期时，男孩往往显得圆胖、瘦长（四肢相对躯干偏长）。",
+        "随着青春期推进，他们开始经历生长突增，高峰出现在性成熟的较后阶段。",
+        "男孩的生殖器早则 13 岁、晚则 18 岁可能长到成人大小。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "大约阴毛出现两年后，男孩脸上、腿上、手臂和腋下开始稀疏长毛，之后是胸部。\n\n青春期前和刚进入青春期时，男孩往往显得圆胖、瘦长（四肢相对躯干偏长）。\n\n随着青春期推进，他们开始经历生长突增，高峰出现在性成熟的较后阶段。\n\n男孩的生殖器早则 13 岁、晚则 18 岁可能长到成人大小。",
+        "青春期前和刚进入青春期时，男孩往往显得圆胖、瘦长（四肢相对躯干偏长）。",
+        "随着青春期推进，他们开始经历生长突增，高峰出现在性成熟的较后阶段。",
+        "男孩的生殖器早则 13 岁、晚则 18 岁可能长到成人大小。"
+      ],
+      "topic_from": [
+        "physical-development-boys-what-to-expect/4",
+        "physical-development-boys-what-to-expect/5",
+        "physical-development-boys-what-to-expect/6",
+        "physical-development-boys-what-to-expect/7"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Boys tend to look a little chubby and gangly (long arms and legs compared to the trunk) just prior to and at the onset of puberty.",
-      "zh": "",
+      "zh": "青春期前和刚进入青春期时，男孩往往显得圆胖、瘦长（四肢相对躯干偏长）。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "青春期前和刚进入青春期时，男孩往往显得圆胖、瘦长（四肢相对躯干偏长）。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/4",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "They start to experience a growth spurt as they progress further into puberty, with the peak occurring during the later stages of sexual maturation.",
-      "zh": "",
+      "zh": "随着青春期推进，他们开始经历生长突增，高峰出现在性成熟的较后阶段。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "随着青春期推进，他们开始经历生长突增，高峰出现在性成熟的较后阶段。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/4",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "A boy may have adult-size genitals as early as age thirteen or as late as eighteen.",
-      "zh": "",
+      "zh": "男孩的生殖器早则 13 岁、晚则 18 岁可能长到成人大小。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "男孩的生殖器早则 13 岁、晚则 18 岁可能长到成人大小。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/4",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Most boys don't realize that sexual function is not dependent on penis size or that the dimensions of the flaccid penis don't necessarily indicate how large it is when erect.",
-      "zh": "",
+      "zh": "大多数男孩没意识到性功能不取决于阴茎大小，疲软时的尺寸也不一定说明勃起后有多大。\n\n这个疑问不管孩子说不说都一直存在。家长主动预判这些担忧、别等孩子开口，就能免去他不必要的苦恼。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "大多数男孩没意识到性功能并不取决于阴茎大小，疲软时的尺寸也不一定能说明勃起后有多大。",
+      "en_parts": [
+        "Most boys don't realize that sexual function is not dependent on penis size or that the dimensions of the flaccid penis don't necessarily indicate how large it is when erect.",
+        "Parents can spare their sons needless distress by anticipating these concerns rather than waiting for them to say anything, since that question is always there regardless of whether it is articulated."
+      ],
+      "zh_parts": [
+        "大多数男孩没意识到性功能不取决于阴茎大小，疲软时的尺寸也不一定说明勃起后有多大。",
+        "这个疑问不管孩子说不说都一直存在。家长主动预判这些担忧、别等孩子开口，就能免去他不必要的苦恼。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "大多数男孩没意识到性功能不取决于阴茎大小，疲软时的尺寸也不一定说明勃起后有多大。\n\n这个疑问不管孩子说不说都一直存在。家长主动预判这些担忧、别等孩子开口，就能免去他不必要的苦恼。",
+        "这个疑问不管孩子说不说都一直存在。家长主动预判这些担忧、别等孩子开口，就能免去他不必要的苦恼。"
+      ],
+      "topic_from": [
+        "physical-development-boys-what-to-expect/8",
+        "physical-development-boys-what-to-expect/9"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Parents can spare their sons needless distress by anticipating these concerns rather than waiting for them to say anything, since that question is always there regardless of whether it is articulated.",
-      "zh": "",
+      "zh": "这个疑问不管孩子说不说都一直存在。家长主动预判这些担忧、别等孩子开口，就能免去他不必要的苦恼。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "这个疑问不管孩子说不说出口都一直存在。家长主动预判这些担忧，别等孩子开口，就能免去他不必要的苦恼。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/8",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "You can explain that the procedure is performed due to parents' choice or religious custom.",
-      "zh": "",
+      "zh": "你可以解释，这个手术是出于家长的选择或宗教习俗。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "你可以解释，这个手术是出于家长的选择或宗教习俗。",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Although the tiny bumps are harmless, a teenager may fear he's picked up a form of sexually transmitted disease.",
-      "zh": "",
+      "zh": "这些小突起虽然无害，但青少年可能担心自己染上了某种性病。\n\n恰当的做法是什么都不做。\n\n向儿子解释，这种现象青春期所有男孩都会经历，年纪增长后会停止。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "这些小突起虽然无害，但青少年可能担心自己染上了某种性病。",
+      "en_parts": [
+        "Although the tiny bumps are harmless, a teenager may fear he's picked up a form of sexually transmitted disease.",
+        "The appropriate course of action is none at all.",
+        "Explain to your son that this phenomenon happens to all boys during puberty and that it will stop as he gets older."
+      ],
+      "zh_parts": [
+        "这些小突起虽然无害，但青少年可能担心自己染上了某种性病。",
+        "恰当的做法是什么都不做。",
+        "向儿子解释，这种现象青春期所有男孩都会经历，年纪增长后会停止。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "这些小突起虽然无害，但青少年可能担心自己染上了某种性病。\n\n恰当的做法是什么都不做。\n\n向儿子解释，这种现象青春期所有男孩都会经历，年纪增长后会停止。",
+        "恰当的做法是什么都不做。",
+        "向儿子解释，这种现象青春期所有男孩都会经历，年纪增长后会停止。"
+      ],
+      "topic_from": [
+        "physical-development-boys-what-to-expect/11",
+        "physical-development-boys-what-to-expect/12",
+        "physical-development-boys-what-to-expect/13"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "The appropriate course of action is none at all.",
-      "zh": "",
+      "zh": "恰当的做法是什么都不做。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "恰当的做法是什么都不做。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/11",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Explain to your son that this phenomenon happens to all boys during puberty and that it will stop as he gets older.",
-      "zh": "",
+      "zh": "向儿子解释，这种现象青春期所有男孩都会经历，年纪增长后会停止。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "向儿子解释，这种现象青春期所有男孩都会经历，年纪增长后会停止。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/11",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "亲子沟通",
       "en": "Emphasize that a nocturnal emission is nothing to be ashamed of or embarrassed by.",
-      "zh": "",
+      "zh": "强调遗精没有什么可羞耻或难为情的。\n\n要说明自慰正常且无害，女孩男孩都是，只要是私下进行的。\n\n告诉孩子，对自发勃起他几乎无能为力（那个老办法——专心想最不性感的事——其实没用），而且随着时间次数会减少。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "强调遗精没有什么可羞耻或难为情的。",
+      "en_parts": [
+        "Emphasize that a nocturnal emission is nothing to be ashamed of or embarrassed by.",
+        "Note that masturbation is normal and harmless, for girls as well as boys, as long as it is done privately.",
+        "Tell your teen there's not much he can do to suppress spontaneous erections (the time-honored technique of concentrating on the most unsexy thought imaginable doesn't really work), and that with the passage of time they will become less frequent."
+      ],
+      "zh_parts": [
+        "强调遗精没有什么可羞耻或难为情的。",
+        "要说明自慰正常且无害，女孩男孩都是，只要是私下进行的。",
+        "告诉孩子，对自发勃起他几乎无能为力（那个老办法——专心想最不性感的事——其实没用），而且随着时间次数会减少。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "强调遗精没有什么可羞耻或难为情的。\n\n要说明自慰正常且无害，女孩男孩都是，只要是私下进行的。\n\n告诉孩子，对自发勃起他几乎无能为力（那个老办法——专心想最不性感的事——其实没用），而且随着时间次数会减少。",
+        "要说明自慰正常且无害，女孩男孩都是，只要是私下进行的。",
+        "告诉孩子，对自发勃起他几乎无能为力（那个老办法——专心想最不性感的事——其实没用），而且随着时间次数会减少。"
+      ],
+      "topic_from": [
+        "physical-development-boys-what-to-expect/14",
+        "physical-development-boys-what-to-expect/15",
+        "physical-development-boys-what-to-expect/16"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Note that masturbation is normal and harmless, for girls as well as boys, as long as it is done privately.",
-      "zh": "",
+      "zh": "要说明自慰正常且无害，女孩男孩都是，只要是私下进行的。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "要说明自慰正常且无害，女孩男孩都是，只要是私下进行的。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/14",
+      "age_source": "article-default"
     },
     {
       "n": 16,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Tell your teen there's not much he can do to suppress spontaneous erections (the time-honored technique of concentrating on the most unsexy thought imaginable doesn't really work), and that with the passage of time they will become less frequent.",
-      "zh": "",
+      "zh": "告诉孩子，对自发勃起他几乎无能为力（那个老办法——专心想最不性感的事——其实没用），而且随着时间次数会减少。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "告诉孩子，对自发勃起他几乎无能为力（那个历史悠久的办法——专心想最不性感的事——其实并不管用），而且随着时间推移，次数会减少。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/14",
+      "age_source": "article-default"
     },
     {
       "n": 17,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "For a brief period of time, your son's voice may \"crack\" occasionally as it deepens. Once the larynx reaches adult size, the cracking will stop.",
-      "zh": "",
+      "zh": "有短暂一段时间，儿子的声音变低沉时可能偶尔「破音」。一旦喉部长到成人大小，破音就会停止。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "有短暂一段时间，儿子的声音变低沉时可能偶尔「破音」。一旦喉部长到成人大小，破音就会停止。",
+      "age_source": "article-default"
     },
     {
       "n": 18,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Early in puberty, most boys experience soreness or tenderness around their nipples.",
-      "zh": "",
+      "zh": "青春期早期，大多数男孩乳头周围会酸痛或有触痛。\n\n多数情况下，乳房增大只是在乳头下形成一个直径不超过 2 英寸的硬结。\n\n如果儿子突然对上体育课时换衣服很在意，或不愿被人看到不穿上衣，就可以合理推测他注意到了一侧或双侧乳房的肿胀。\n\n得知男性乳房发育通常在一两年内消退，男孩会大大松一口气。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "青春期早期，大多数男孩乳头周围会酸痛或有触痛。",
+      "en_parts": [
+        "Early in puberty, most boys experience soreness or tenderness around their nipples.",
+        "Most of the time the breast enlargement amounts to a firm breast bud of up to 2 inches in diameter under the nipples.",
+        "If your son suddenly seems self-conscious about changing for gym or refuses to be seen without a shirt, you can reasonably assume that he's noticed some swelling in one or both breasts.",
+        "Boys are greatly relieved to learn that gynecomastia usually resolves in one to two years."
+      ],
+      "zh_parts": [
+        "青春期早期，大多数男孩乳头周围会酸痛或有触痛。",
+        "多数情况下，乳房增大只是在乳头下形成一个直径不超过 2 英寸的硬结。",
+        "如果儿子突然对上体育课时换衣服很在意，或不愿被人看到不穿上衣，就可以合理推测他注意到了一侧或双侧乳房的肿胀。",
+        "得知男性乳房发育通常在一两年内消退，男孩会大大松一口气。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "青春期早期，大多数男孩乳头周围会酸痛或有触痛。\n\n多数情况下，乳房增大只是在乳头下形成一个直径不超过 2 英寸的硬结。\n\n如果儿子突然对上体育课时换衣服很在意，或不愿被人看到不穿上衣，就可以合理推测他注意到了一侧或双侧乳房的肿胀。\n\n得知男性乳房发育通常在一两年内消退，男孩会大大松一口气。",
+        "多数情况下，乳房增大只是在乳头下形成一个直径不超过 2 英寸的硬结。",
+        "如果儿子突然对上体育课时换衣服很在意，或不愿被人看到不穿上衣，就可以合理推测他注意到了一侧或双侧乳房的肿胀。",
+        "得知男性乳房发育通常在一两年内消退，男孩会大大松一口气。"
+      ],
+      "topic_from": [
+        "physical-development-boys-what-to-expect/18",
+        "physical-development-boys-what-to-expect/19",
+        "physical-development-boys-what-to-expect/20",
+        "physical-development-boys-what-to-expect/21"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 19,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Most of the time the breast enlargement amounts to a firm breast bud of up to 2 inches in diameter under the nipples.",
-      "zh": "",
+      "zh": "多数情况下，乳房增大只是在乳头下形成一个直径不超过 2 英寸的硬结。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "多数情况下，乳房增大只是在乳头下形成一个直径不超过 2 英寸的硬结。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/18",
+      "age_source": "article-default"
     },
     {
       "n": 20,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "If your son suddenly seems self-conscious about changing for gym or refuses to be seen without a shirt, you can reasonably assume that he's noticed some swelling in one or both breasts.",
-      "zh": "",
+      "zh": "如果儿子突然对上体育课时换衣服很在意，或不愿被人看到不穿上衣，就可以合理推测他注意到了一侧或双侧乳房的肿胀。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "如果儿子突然对上体育课时换衣服很在意，或不愿被人看到不穿上衣，就可以合理推测他注意到了一侧或双侧乳房的肿胀。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/18",
+      "age_source": "article-default"
     },
     {
       "n": 21,
       "age_label": "puberty",
-      "age_years": [],
+      "age_years": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "生理",
       "en": "Boys are greatly relieved to learn that gynecomastia usually resolves in one to two years.",
-      "zh": "",
+      "zh": "得知男性乳房发育通常在一两年内消退，男孩会大大松一口气。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "得知男性乳房发育通常在一两年内消退，男孩会大大松一口气。",
+      "topic_merged_into": "physical-development-boys-what-to-expect/18",
+      "age_source": "article-default"
     }
   ]
 }

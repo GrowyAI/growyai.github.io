@@ -9,122 +9,338 @@
     {
       "n": 1,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Seeing the doctor at least once a year helps understand and keep track of your child's development.",
-      "zh": "",
+      "zh": "每年至少看一次医生，有助于了解和跟踪孩子的发育情况。\n\n定期检查孩子的视力、听力、平衡、呼吸、心脏功能等，能发现从轻微到危及健康的各类问题。\n\n暑期体检能帮医生发现新出现的健康问题，比如最近的受伤、食物过敏或睡眠困难。\n\n在返校体检时，儿科医生也可以询问心理或情绪方面的问题。\n\n他们能就建立健康习惯和作息提供指导，包括营养、体育活动、睡眠和家庭媒体计划。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "每年至少看一次医生，有助于了解和跟踪孩子的发育情况。",
+      "en_parts": [
+        "Seeing the doctor at least once a year helps understand and keep track of your child's development.",
+        "Regular screenings to check your child's vision, hearing, balance, breathing, heart function and more can identify possible health problems, from mild to life-threatening.",
+        "Summer physicals help your child's doctor spot new health issues such as a recent injury, food allergy or difficulties with sleep.",
+        "at the back-to-school check-up, your pediatrician can also ask about mental or emotional issues.",
+        "They can offer guidance on building healthy habits and routines, including nutrition, physical activity, sleep and a family media plan."
+      ],
+      "zh_parts": [
+        "每年至少看一次医生，有助于了解和跟踪孩子的发育情况。",
+        "定期检查孩子的视力、听力、平衡、呼吸、心脏功能等，能发现从轻微到危及健康的各类问题。",
+        "暑期体检能帮医生发现新出现的健康问题，比如最近的受伤、食物过敏或睡眠困难。",
+        "在返校体检时，儿科医生也可以询问心理或情绪方面的问题。",
+        "他们能就建立健康习惯和作息提供指导，包括营养、体育活动、睡眠和家庭媒体计划。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "每年至少看一次医生，有助于了解和跟踪孩子的发育情况。\n\n定期检查孩子的视力、听力、平衡、呼吸、心脏功能等，能发现从轻微到危及健康的各类问题。\n\n暑期体检能帮医生发现新出现的健康问题，比如最近的受伤、食物过敏或睡眠困难。\n\n在返校体检时，儿科医生也可以询问心理或情绪方面的问题。\n\n他们能就建立健康习惯和作息提供指导，包括营养、体育活动、睡眠和家庭媒体计划。",
+        "定期检查孩子的视力、听力、平衡、呼吸、心脏功能等，能发现从轻微到危及健康的各类问题。",
+        "暑期体检能帮医生发现新出现的健康问题，比如最近的受伤、食物过敏或睡眠困难。",
+        "在返校体检时，儿科医生也可以询问心理或情绪方面的问题。",
+        "他们能就建立健康习惯和作息提供指导，包括营养、体育活动、睡眠和家庭媒体计划。"
+      ],
+      "topic_from": [
+        "back-to-school-back-to-the-doctor/1",
+        "back-to-school-back-to-the-doctor/2",
+        "back-to-school-back-to-the-doctor/3",
+        "back-to-school-back-to-the-doctor/4",
+        "back-to-school-back-to-the-doctor/5"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Regular screenings to check your child's vision, hearing, balance, breathing, heart function and more can identify possible health problems, from mild to life-threatening.",
-      "zh": "",
+      "zh": "定期检查孩子的视力、听力、平衡、呼吸、心脏功能等，能发现从轻微到危及健康的各类问题。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "定期检查孩子的视力、听力、平衡、呼吸、心脏功能等，能发现从轻微到危及生命的健康问题。",
+      "topic_merged_into": "back-to-school-back-to-the-doctor/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Summer physicals help your child's doctor spot new health issues such as a recent injury, food allergy or difficulties with sleep.",
-      "zh": "",
+      "zh": "暑期体检能帮医生发现新出现的健康问题，比如最近的受伤、食物过敏或睡眠困难。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "暑期体检能帮医生发现新出现的健康问题，比如最近的受伤、食物过敏或睡眠困难。",
+      "topic_merged_into": "back-to-school-back-to-the-doctor/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "at the back-to-school check-up, your pediatrician can also ask about mental or emotional issues.",
-      "zh": "",
+      "zh": "在返校体检时，儿科医生也可以询问心理或情绪方面的问题。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "在返校体检时，儿科医生也可以询问心理或情绪方面的问题。",
+      "topic_merged_into": "back-to-school-back-to-the-doctor/1",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "They can offer guidance on building healthy habits and routines, including nutrition, physical activity, sleep and a family media plan.",
-      "zh": "",
+      "zh": "他们能就建立健康习惯和作息提供指导，包括营养、体育活动、睡眠和家庭媒体计划。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "他们能就如何建立健康习惯和作息提供指导，包括营养、体育活动、睡眠和家庭媒体计划。",
+      "topic_merged_into": "back-to-school-back-to-the-doctor/1",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "All 50 states require children and teens to get certain vaccines before starting school.",
-      "zh": "",
+      "zh": "美国全部 50 个州都要求儿童和青少年入学前接种某些疫苗。\n\n疫苗能让孩子的免疫系统抵抗麻疹、百日咳、水痘等严重疾病。\n\n当大多数孩子都接种了疫苗，严重疾病就较难在学校和社区传播。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "美国全部 50 个州都要求儿童和青少年入学前接种某些疫苗。",
+      "en_parts": [
+        "All 50 states require children and teens to get certain vaccines before starting school.",
+        "Vaccines teach kids’ immune systems to resist serious diseases like measles, whooping cough and chickenpox.",
+        "When most children are vaccinated, serious illnesses are less likely to spread through schools and communities."
+      ],
+      "zh_parts": [
+        "美国全部 50 个州都要求儿童和青少年入学前接种某些疫苗。",
+        "疫苗能让孩子的免疫系统抵抗麻疹、百日咳、水痘等严重疾病。",
+        "当大多数孩子都接种了疫苗，严重疾病就较难在学校和社区传播。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "美国全部 50 个州都要求儿童和青少年入学前接种某些疫苗。\n\n疫苗能让孩子的免疫系统抵抗麻疹、百日咳、水痘等严重疾病。\n\n当大多数孩子都接种了疫苗，严重疾病就较难在学校和社区传播。",
+        "疫苗能让孩子的免疫系统抵抗麻疹、百日咳、水痘等严重疾病。",
+        "当大多数孩子都接种了疫苗，严重疾病就较难在学校和社区传播。"
+      ],
+      "topic_from": [
+        "back-to-school-back-to-the-doctor/6",
+        "back-to-school-back-to-the-doctor/7",
+        "back-to-school-back-to-the-doctor/8"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Vaccines teach kids’ immune systems to resist serious diseases like measles, whooping cough and chickenpox.",
-      "zh": "",
+      "zh": "疫苗能让孩子的免疫系统抵抗麻疹、百日咳、水痘等严重疾病。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "疫苗能让孩子的免疫系统抵抗麻疹、百日咳、水痘等严重疾病。",
+      "topic_merged_into": "back-to-school-back-to-the-doctor/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "When most children are vaccinated, serious illnesses are less likely to spread through schools and communities.",
-      "zh": "",
+      "zh": "当大多数孩子都接种了疫苗，严重疾病就较难在学校和社区传播。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "当大多数孩子都接种了疫苗，严重疾病就较难在学校和社区传播。",
+      "topic_merged_into": "back-to-school-back-to-the-doctor/6",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "The AAP recommends sports physicals for all children and teens, even those who don't plan to join a team.",
-      "zh": "",
+      "zh": "美国儿科学会建议所有儿童和青少年做运动体检，即使他们不打算加入运动队。\n\n返校体检的这一部分，能帮医生评估饮食、体能和孩子身体形象等方面的顾虑。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "美国儿科学会建议所有儿童和青少年做运动体检，即使他们不打算加入运动队。",
+      "en_parts": [
+        "The AAP recommends sports physicals for all children and teens, even those who don't plan to join a team.",
+        "This part of your child's back-to-school checkup helps their doctor review concerns like diet, physical fitness and your child's body image."
+      ],
+      "zh_parts": [
+        "美国儿科学会建议所有儿童和青少年做运动体检，即使他们不打算加入运动队。",
+        "返校体检的这一部分，能帮医生评估饮食、体能和孩子身体形象等方面的顾虑。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "美国儿科学会建议所有儿童和青少年做运动体检，即使他们不打算加入运动队。\n\n返校体检的这一部分，能帮医生评估饮食、体能和孩子身体形象等方面的顾虑。",
+        "返校体检的这一部分，能帮医生评估饮食、体能和孩子身体形象等方面的顾虑。"
+      ],
+      "topic_from": [
+        "back-to-school-back-to-the-doctor/9",
+        "back-to-school-back-to-the-doctor/10"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "This part of your child's back-to-school checkup helps their doctor review concerns like diet, physical fitness and your child's body image.",
-      "zh": "",
+      "zh": "返校体检的这一部分，能帮医生评估饮食、体能和孩子身体形象等方面的顾虑。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "返校体检的这一部分，能帮医生评估饮食、体能和孩子身体形象等方面的顾虑。",
+      "topic_merged_into": "back-to-school-back-to-the-doctor/9",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Check with your child's school to make sure you have the right forms before heading to the doctor's office.",
-      "zh": "",
+      "zh": "去医生办公室前，先和孩子所在学校确认，确保带对了表格。\n\n现在就和学校健康团队沟通，能确保全年处理健康紧急情况时你们步调一致。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "去医生办公室前，先和孩子所在学校确认，确保带对了表格。",
+      "en_parts": [
+        "Check with your child's school to make sure you have the right forms before heading to the doctor's office.",
+        "Communicating with the school health team now ensures that you are both on the same page when handling health emergencies all year long."
+      ],
+      "zh_parts": [
+        "去医生办公室前，先和孩子所在学校确认，确保带对了表格。",
+        "现在就和学校健康团队沟通，能确保全年处理健康紧急情况时你们步调一致。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "去医生办公室前，先和孩子所在学校确认，确保带对了表格。\n\n现在就和学校健康团队沟通，能确保全年处理健康紧急情况时你们步调一致。",
+        "现在就和学校健康团队沟通，能确保全年处理健康紧急情况时你们步调一致。"
+      ],
+      "topic_from": [
+        "back-to-school-back-to-the-doctor/11",
+        "back-to-school-back-to-the-doctor/12"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Communicating with the school health team now ensures that you are both on the same page when handling health emergencies all year long.",
-      "zh": "",
+      "zh": "现在就和学校健康团队沟通，能确保全年处理健康紧急情况时你们步调一致。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "现在就和学校健康团队沟通，能确保全年处理健康紧急情况时，你们步调一致。",
+      "topic_merged_into": "back-to-school-back-to-the-doctor/11",
+      "age_source": "article-default"
     }
   ]
 }

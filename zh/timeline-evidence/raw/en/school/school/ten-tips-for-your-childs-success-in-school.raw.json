@@ -9,162 +9,442 @@
     {
       "n": 1,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "Studies have linked poor academic performance to factors such as a lack of sleep, poor nutrition, obesity, and a lack of parental support.",
-      "zh": "",
+      "zh": "研究把学业不佳与睡眠不足、营养不良、肥胖、缺乏家长支持等因素联系起来。\n\n在那些有健康习惯、规律作息和良好沟通的家庭里，学生考试成绩更高。\n\n感觉不舒服时，人是没法表现好的。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "研究把学业不佳与睡眠不足、营养不良、肥胖、缺乏家长支持等因素联系起来。",
+      "en_parts": [
+        "Studies have linked poor academic performance to factors such as a lack of sleep, poor nutrition, obesity, and a lack of parental support.",
+        "higher test scores for students who live in homes where healthy habits, regular routines, and good communication exist.",
+        "You can’t perform well when you don’t feel good."
+      ],
+      "zh_parts": [
+        "研究把学业不佳与睡眠不足、营养不良、肥胖、缺乏家长支持等因素联系起来。",
+        "在那些有健康习惯、规律作息和良好沟通的家庭里，学生考试成绩更高。",
+        "感觉不舒服时，人是没法表现好的。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "研究把学业不佳与睡眠不足、营养不良、肥胖、缺乏家长支持等因素联系起来。\n\n在那些有健康习惯、规律作息和良好沟通的家庭里，学生考试成绩更高。\n\n感觉不舒服时，人是没法表现好的。",
+        "在那些有健康习惯、规律作息和良好沟通的家庭里，学生考试成绩更高。",
+        "感觉不舒服时，人是没法表现好的。"
+      ],
+      "topic_from": [
+        "ten-tips-for-your-childs-success-in-school/1",
+        "ten-tips-for-your-childs-success-in-school/2",
+        "ten-tips-for-your-childs-success-in-school/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "higher test scores for students who live in homes where healthy habits, regular routines, and good communication exist.",
-      "zh": "",
+      "zh": "在那些有健康习惯、规律作息和良好沟通的家庭里，学生考试成绩更高。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "在那些有健康习惯、规律作息和良好沟通的家庭里，学生考试成绩更高。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "You can’t perform well when you don’t feel good.",
-      "zh": "",
+      "zh": "感觉不舒服时，人是没法表现好的。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "感觉不舒服时，人是没法表现好的。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Choose a bedtime that will give your child plenty of sleep, and provide a healthy breakfast each morning.",
-      "zh": "",
+      "zh": "选一个能让孩子睡够的就寝时间，每天早上提供健康早餐。\n\n鼓励锻炼，并限制她看电视、打游戏、听音乐或用电脑的时间。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "选一个能让孩子睡够的就寝时间，每天早上提供健康的早餐。",
+      "en_parts": [
+        "Choose a bedtime that will give your child plenty of sleep, and provide a healthy breakfast each morning.",
+        "Encourage exercise, and limit the amount of time she spends watching TV, playing video games, listening to music, or using the computer."
+      ],
+      "zh_parts": [
+        "选一个能让孩子睡够的就寝时间，每天早上提供健康早餐。",
+        "鼓励锻炼，并限制她看电视、打游戏、听音乐或用电脑的时间。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "选一个能让孩子睡够的就寝时间，每天早上提供健康早餐。\n\n鼓励锻炼，并限制她看电视、打游戏、听音乐或用电脑的时间。",
+        "鼓励锻炼，并限制她看电视、打游戏、听音乐或用电脑的时间。"
+      ],
+      "topic_from": [
+        "ten-tips-for-your-childs-success-in-school/4",
+        "ten-tips-for-your-childs-success-in-school/5"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "健康",
       "en": "Encourage exercise, and limit the amount of time she spends watching TV, playing video games, listening to music, or using the computer.",
-      "zh": "",
+      "zh": "鼓励锻炼，并限制她看电视、打游戏、听音乐或用电脑的时间。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "鼓励锻炼，并限制她看电视、打电子游戏、听音乐或用电脑的时间。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/4",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "Most kids thrive on structure and will respond well to routines that help them organize their days.",
-      "zh": "",
+      "zh": "大多数孩子在规律中茁壮成长，对有助于安排一天的作息反应良好。\n\n关键是每天都一样，让孩子知道会发生什么。\n\n找个地方让孩子存放每天上学需要的东西，帮他保持条理。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "大多数孩子在规律中茁壮成长，对有助于安排一天的作息反应良好。",
+      "en_parts": [
+        "Most kids thrive on structure and will respond well to routines that help them organize their days.",
+        "the key is to make it the same every day so your child knows what to expect.",
+        "find a place where your child can keep the items he needs for school each day and keep him organized."
+      ],
+      "zh_parts": [
+        "大多数孩子在规律中茁壮成长，对有助于安排一天的作息反应良好。",
+        "关键是每天都一样，让孩子知道会发生什么。",
+        "找个地方让孩子存放每天上学需要的东西，帮他保持条理。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "大多数孩子在规律中茁壮成长，对有助于安排一天的作息反应良好。\n\n关键是每天都一样，让孩子知道会发生什么。\n\n找个地方让孩子存放每天上学需要的东西，帮他保持条理。",
+        "关键是每天都一样，让孩子知道会发生什么。",
+        "找个地方让孩子存放每天上学需要的东西，帮他保持条理。"
+      ],
+      "topic_from": [
+        "ten-tips-for-your-childs-success-in-school/6",
+        "ten-tips-for-your-childs-success-in-school/7",
+        "ten-tips-for-your-childs-success-in-school/8"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "the key is to make it the same every day so your child knows what to expect.",
-      "zh": "",
+      "zh": "关键是每天都一样，让孩子知道会发生什么。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "关键是每天都一样，让孩子知道会发生什么。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "find a place where your child can keep the items he needs for school each day and keep him organized.",
-      "zh": "",
+      "zh": "找个地方让孩子存放每天上学需要的东西，帮他保持条理。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "找个地方让孩子存放每天上学需要的东西，帮他保持条理。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/6",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "A designated homework space often makes it easier and more fun for children to complete assignments at home.",
-      "zh": "",
+      "zh": "固定的作业角，往往能让孩子在家完成作业更轻松、更愉快。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "固定的作业角，往往能让孩子在家完成作业更轻松、更愉快。",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "the more you read to your child, the better chance he has of becoming a proficient and eager reader.",
-      "zh": "",
+      "zh": "你给孩子读得越多，他就越有可能成为一个熟练而热爱阅读的人。\n\n尽量每天和孩子坐下来读一点，给他很多读给你听的机会，最重要的是要开心。\n\n陪孩子阅读的重要性再怎么强调都不为过，但它不该成为压力的来源。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "你给孩子读得越多，他就越有可能成为一个熟练而热爱阅读的人。",
+      "en_parts": [
+        "the more you read to your child, the better chance he has of becoming a proficient and eager reader.",
+        "Try to sit down with your child to read a little bit every day, give him plenty of opportunities to read out loud to you, as well, and above all have fun.",
+        "While the importance of reading with your child cannot be stressed enough, it should not be the cause of stress."
+      ],
+      "zh_parts": [
+        "你给孩子读得越多，他就越有可能成为一个熟练而热爱阅读的人。",
+        "尽量每天和孩子坐下来读一点，给他很多读给你听的机会，最重要的是要开心。",
+        "陪孩子阅读的重要性再怎么强调都不为过，但它不该成为压力的来源。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你给孩子读得越多，他就越有可能成为一个熟练而热爱阅读的人。\n\n尽量每天和孩子坐下来读一点，给他很多读给你听的机会，最重要的是要开心。\n\n陪孩子阅读的重要性再怎么强调都不为过，但它不该成为压力的来源。",
+        "尽量每天和孩子坐下来读一点，给他很多读给你听的机会，最重要的是要开心。",
+        "陪孩子阅读的重要性再怎么强调都不为过，但它不该成为压力的来源。"
+      ],
+      "topic_from": [
+        "ten-tips-for-your-childs-success-in-school/10",
+        "ten-tips-for-your-childs-success-in-school/11",
+        "ten-tips-for-your-childs-success-in-school/12"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Try to sit down with your child to read a little bit every day, give him plenty of opportunities to read out loud to you, as well, and above all have fun.",
-      "zh": "",
+      "zh": "尽量每天和孩子坐下来读一点，给他很多读给你听的机会，最重要的是要开心。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "尽量每天和孩子坐下来读一点，给他很多读给你听的机会，最重要的是要开心。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/10",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "While the importance of reading with your child cannot be stressed enough, it should not be the cause of stress.",
-      "zh": "",
+      "zh": "陪孩子阅读的重要性再怎么强调都不为过，但它不该成为压力的来源。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "陪孩子阅读的重要性再怎么强调都不为过，但它不该成为压力的来源。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/10",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "亲子沟通",
       "en": "Children learn by example.",
-      "zh": "",
+      "zh": "孩子通过榜样学习。\n\n和她聊聊她喜欢和不喜欢的学校生活。\n\n认识老师，并通过电话或邮件保持定期联系，这样一有顾虑就能讨论。\n\n也许支持孩子在学校努力的最重要方式，就是期待他成功。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子通过榜样学习。",
+      "en_parts": [
+        "Children learn by example.",
+        "Talk with her about what she likes and doesn’t like at school.",
+        "Meet the teachers and stay in regular contact by phone or e-mail so that you can discuss any concerns as they arise.",
+        "Perhaps the most important way you can support your child’s efforts at school is to expect him to succeed."
+      ],
+      "zh_parts": [
+        "孩子通过榜样学习。",
+        "和她聊聊她喜欢和不喜欢的学校生活。",
+        "认识老师，并通过电话或邮件保持定期联系，这样一有顾虑就能讨论。",
+        "也许支持孩子在学校努力的最重要方式，就是期待他成功。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子通过榜样学习。\n\n和她聊聊她喜欢和不喜欢的学校生活。\n\n认识老师，并通过电话或邮件保持定期联系，这样一有顾虑就能讨论。\n\n也许支持孩子在学校努力的最重要方式，就是期待他成功。",
+        "和她聊聊她喜欢和不喜欢的学校生活。",
+        "认识老师，并通过电话或邮件保持定期联系，这样一有顾虑就能讨论。",
+        "也许支持孩子在学校努力的最重要方式，就是期待他成功。"
+      ],
+      "topic_from": [
+        "ten-tips-for-your-childs-success-in-school/13",
+        "ten-tips-for-your-childs-success-in-school/14",
+        "ten-tips-for-your-childs-success-in-school/15",
+        "ten-tips-for-your-childs-success-in-school/16"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "亲子沟通",
       "en": "Talk with her about what she likes and doesn’t like at school.",
-      "zh": "",
+      "zh": "和她聊聊她喜欢和不喜欢的学校生活。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "和她聊聊她喜欢和不喜欢的学校生活。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/13",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "Meet the teachers and stay in regular contact by phone or e-mail so that you can discuss any concerns as they arise.",
-      "zh": "",
+      "zh": "认识老师，并通过电话或邮件保持定期联系，这样一有顾虑就能讨论。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "认识老师，并通过电话或邮件保持定期联系，这样一有顾虑就能讨论。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/13",
+      "age_source": "article-default"
     },
     {
       "n": 16,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "Perhaps the most important way you can support your child’s efforts at school is to expect him to succeed.",
-      "zh": "",
+      "zh": "也许支持孩子在学校努力的最重要方式，就是期待他成功。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "也许支持孩子在学校努力的最重要方式，就是期待她成功。",
+      "topic_merged_into": "ten-tips-for-your-childs-success-in-school/13",
+      "age_source": "article-default"
     }
   ]
 }

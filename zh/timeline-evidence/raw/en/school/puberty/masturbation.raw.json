@@ -9,122 +9,406 @@
     {
       "n": 1,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "By definition, masturbation is self-stimulation of the genitals. It is done by both boys and girls and is normal behavior.",
-      "zh": "",
+      "zh": "按定义，自慰是对生殖器的自我刺激。男孩女孩都会，是正常行为。\n\n五六岁前，自慰相当常见。幼儿对自己的身体好奇，会觉得自慰愉快而安慰。\n\n从六岁起，公开自慰的情况往往减少，主要是因为孩子的社会意识增强、社会规范变得更重要。\n\n私下自慰仍会在一定程度上继续，这依然正常。\n\n自慰是正常青春期的常见部分。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "按定义，自慰是对生殖器的自我刺激。男孩女孩都会这样做，是正常行为。",
+      "en_parts": [
+        "By definition, masturbation is self-stimulation of the genitals. It is done by both boys and girls and is normal behavior.",
+        "Up to the age of five or six years, masturbation is quite common. Young children are very curious about their bodies and find masturbation pleasurable and comforting.",
+        "From age six on, the incidence of masturbation in public tends to subside, largely because children's social awareness increases and social mores assume greater importance.",
+        "Masturbation in private will continue to some extent and remains normal.",
+        "Masturbation is a regular part of normal adolescence."
+      ],
+      "zh_parts": [
+        "按定义，自慰是对生殖器的自我刺激。男孩女孩都会，是正常行为。",
+        "五六岁前，自慰相当常见。幼儿对自己的身体好奇，会觉得自慰愉快而安慰。",
+        "从六岁起，公开自慰的情况往往减少，主要是因为孩子的社会意识增强、社会规范变得更重要。",
+        "私下自慰仍会在一定程度上继续，这依然正常。",
+        "自慰是正常青春期的常见部分。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "按定义，自慰是对生殖器的自我刺激。男孩女孩都会，是正常行为。\n\n五六岁前，自慰相当常见。幼儿对自己的身体好奇，会觉得自慰愉快而安慰。\n\n从六岁起，公开自慰的情况往往减少，主要是因为孩子的社会意识增强、社会规范变得更重要。\n\n私下自慰仍会在一定程度上继续，这依然正常。\n\n自慰是正常青春期的常见部分。",
+        "五六岁前，自慰相当常见。幼儿对自己的身体好奇，会觉得自慰愉快而安慰。",
+        "从六岁起，公开自慰的情况往往减少，主要是因为孩子的社会意识增强、社会规范变得更重要。",
+        "私下自慰仍会在一定程度上继续，这依然正常。",
+        "自慰是正常青春期的常见部分。"
+      ],
+      "topic_from": [
+        "masturbation/1",
+        "masturbation/2",
+        "masturbation/3",
+        "masturbation/4",
+        "masturbation/5"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Up to the age of five or six years, masturbation is quite common. Young children are very curious about their bodies and find masturbation pleasurable and comforting.",
-      "zh": "",
+      "zh": "五六岁前，自慰相当常见。幼儿对自己的身体好奇，会觉得自慰愉快而安慰。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "五六岁之前，自慰相当常见。幼儿对自己的身体非常好奇，会觉得自慰愉快而安慰。",
+      "topic_merged_into": "masturbation/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "From age six on, the incidence of masturbation in public tends to subside, largely because children's social awareness increases and social mores assume greater importance.",
-      "zh": "",
+      "zh": "从六岁起，公开自慰的情况往往减少，主要是因为孩子的社会意识增强、社会规范变得更重要。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "从六岁起，公开自慰的情况往往减少，主要是因为孩子的社会意识增强、社会规范变得更重要。",
+      "topic_merged_into": "masturbation/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Masturbation in private will continue to some extent and remains normal.",
-      "zh": "",
+      "zh": "私下自慰仍会在一定程度上继续，这依然正常。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "私下自慰仍会在一定程度上继续，这依然正常。",
+      "topic_merged_into": "masturbation/1",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Masturbation is a regular part of normal adolescence.",
-      "zh": "",
+      "zh": "自慰是正常青春期的常见部分。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "自慰是正常青春期的常见部分。",
+      "topic_merged_into": "masturbation/1",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "A child who masturbates is not oversexed, promiscuous, or sexually deviant. Nor will he go blind or insane, grow pimples or warts, or become sterile.",
-      "zh": "",
+      "zh": "自慰的孩子并不过度性化、不乱性，也不是性偏差，更不会因此失明、发疯、长粉刺或疣，或变得不育。\n\n理想情况下，发现孩子自慰正好是一个好机会，可以教他们认识自己的性，以及区分哪些事适合公开、哪些只属于私密。\n\n过度或当众自慰可能提示更严重的心理或个人问题。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "自慰的孩子并不过度性化、不乱性，也不是性偏差。他也不会因此失明、发疯、长粉刺或疣，或变得不育。",
+      "en_parts": [
+        "A child who masturbates is not oversexed, promiscuous, or sexually deviant. Nor will he go blind or insane, grow pimples or warts, or become sterile.",
+        "Ideally, this discovery provides a wonderful opportunity for teaching children about their own sexuality and about the differences between public and private activities.",
+        "Excessive or public masturbation may indicate a more serious psychological or personal problem."
+      ],
+      "zh_parts": [
+        "自慰的孩子并不过度性化、不乱性，也不是性偏差，更不会因此失明、发疯、长粉刺或疣，或变得不育。",
+        "理想情况下，发现孩子自慰正好是一个好机会，可以教他们认识自己的性，以及区分哪些事适合公开、哪些只属于私密。",
+        "过度或当众自慰可能提示更严重的心理或个人问题。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "自慰的孩子并不过度性化、不乱性，也不是性偏差，更不会因此失明、发疯、长粉刺或疣，或变得不育。\n\n理想情况下，发现孩子自慰正好是一个好机会，可以教他们认识自己的性，以及区分哪些事适合公开、哪些只属于私密。\n\n过度或当众自慰可能提示更严重的心理或个人问题。",
+        "理想情况下，发现孩子自慰正好是一个好机会，可以教他们认识自己的性，以及区分哪些事适合公开、哪些只属于私密。",
+        "过度或当众自慰可能提示更严重的心理或个人问题。"
+      ],
+      "topic_from": [
+        "masturbation/6",
+        "masturbation/7",
+        "masturbation/8"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Ideally, this discovery provides a wonderful opportunity for teaching children about their own sexuality and about the differences between public and private activities.",
-      "zh": "",
+      "zh": "理想情况下，发现孩子自慰正好是一个好机会，可以教他们认识自己的性，以及区分哪些事适合公开、哪些只属于私密。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "理想情况下，发现孩子自慰正好是一个好机会，可以教他们认识自己的性，以及区分哪些事适合公开、哪些只属于私密。",
+      "topic_merged_into": "masturbation/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Excessive or public masturbation may indicate a more serious psychological or personal problem.",
-      "zh": "",
+      "zh": "过度或当众自慰可能提示更严重的心理或个人问题。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "过度或当众自慰可能提示更严重的心理或个人问题。",
+      "topic_merged_into": "masturbation/6",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Assuming it is not excessive (not interfering with normal routines, responsibilities, or play), elimination of masturbation may not be desirable.",
-      "zh": "",
+      "zh": "只要不过度（没有干扰日常作息、责任或玩耍），也许不必消除自慰行为。\n\n尽管如此，要让孩子明白：自慰和许多其它事情一样，是私密行为，不是公开行为。\n\n和孩子谈自慰时，不要给它贴上坏、脏、邪恶或有罪的标签。\n那会造成内疚感和神秘感，可能对他的性发育不利。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "只要不算过度（没有干扰日常作息、责任或玩耍），也许不必消除自慰行为。",
+      "en_parts": [
+        "Assuming it is not excessive (not interfering with normal routines, responsibilities, or play), elimination of masturbation may not be desirable.",
+        "Nevertheless, make sure your child understands that masturbation, like many other things, is a private activity, not a public one.",
+        "As you discuss masturbation with your child, do not label it as bad, dirty, evil, or sinful. This will create a sense of guilt and secrecy that may be unhealthy for his sexual development."
+      ],
+      "zh_parts": [
+        "只要不过度（没有干扰日常作息、责任或玩耍），也许不必消除自慰行为。",
+        "尽管如此，要让孩子明白：自慰和许多其它事情一样，是私密行为，不是公开行为。",
+        "和孩子谈自慰时，不要给它贴上坏、脏、邪恶或有罪的标签。\n那会造成内疚感和神秘感，可能对他的性发育不利。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "只要不过度（没有干扰日常作息、责任或玩耍），也许不必消除自慰行为。\n\n尽管如此，要让孩子明白：自慰和许多其它事情一样，是私密行为，不是公开行为。\n\n和孩子谈自慰时，不要给它贴上坏、脏、邪恶或有罪的标签。\n那会造成内疚感和神秘感，可能对他的性发育不利。",
+        "尽管如此，要让孩子明白：自慰和许多其它事情一样，是私密行为，不是公开行为。",
+        "和孩子谈自慰时，不要给它贴上坏、脏、邪恶或有罪的标签。\n那会造成内疚感和神秘感，可能对他的性发育不利。"
+      ],
+      "topic_from": [
+        "masturbation/9",
+        "masturbation/10",
+        "masturbation/11"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "Nevertheless, make sure your child understands that masturbation, like many other things, is a private activity, not a public one.",
-      "zh": "",
+      "zh": "尽管如此，要让孩子明白：自慰和许多其它事情一样，是私密行为，不是公开行为。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "尽管如此，要让孩子明白：自慰和许多其它事情一样，是私密行为，不是公开行为。",
+      "topic_merged_into": "masturbation/9",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
-      "en": "As you discuss masturbation with your child, do not label it as bad, dirty, evil, or sinful.",
-      "zh": "",
+      "en": "As you discuss masturbation with your child, do not label it as bad, dirty, evil, or sinful. This will create a sense of guilt and secrecy that may be unhealthy for his sexual development.",
+      "zh": "和孩子谈自慰时，不要给它贴上坏、脏、邪恶或有罪的标签。\n那会造成内疚感和神秘感，可能对他的性发育不利。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "和孩子谈自慰时，不要给它贴上坏、脏、邪恶或有罪的标签。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "和孩子谈自慰时，不要给它贴上坏、脏、邪恶或有罪的标签。",
+        "那会造成内疚感和神秘感，可能对他的性发育不利。"
+      ],
+      "merged_from": [
+        "masturbation/12"
+      ],
+      "topic_merged_into": "masturbation/9",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age & adolescence",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
       "domain": "心理",
       "en": "This will create a sense of guilt and secrecy that may be unhealthy for his sexual development.",
-      "zh": "",
+      "zh": "那会造成内疚感和神秘感，可能对他的性发育不利。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "那会造成内疚感和神秘感，可能对他的性发育不利。",
+      "merged_into": "masturbation/11",
+      "age_source": "article-default"
     }
   ]
 }

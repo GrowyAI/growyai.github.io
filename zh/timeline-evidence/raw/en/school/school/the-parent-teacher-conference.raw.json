@@ -9,112 +9,304 @@
     {
       "n": 1,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "Once or twice a year you will have a routine scheduled conference with your child's teacher—an opportunity to discuss your youngster's capabilities and progress, and your mutual goals for her for the school year.",
-      "zh": "",
+      "zh": "每年一两次，你会和孩子老师有一次例行会面，讨论孩子的能力和进步，以及你们对她这一学年的共同目标。\n\n你和老师可以制定计划，让孩子的在校经历尽可能积极。\n\n你和老师及其他学校人员是合作关系。\n\n你是孩子和家庭的专家，当然有信息可以分享给老师，帮助改善孩子的课堂体验。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "每年一两次，你会和孩子老师有一次例行会面——讨论孩子的能力和进步，以及你们对她这一学年的共同目标。",
+      "en_parts": [
+        "Once or twice a year you will have a routine scheduled conference with your child's teacher—an opportunity to discuss your youngster's capabilities and progress, and your mutual goals for her for the school year.",
+        "you and the teacher can develop plans to make the school experience as positive as possible.",
+        "You are in a partnership with the teacher and other school personnel.",
+        "You are an expert on your child and family, and certainly have information to share with the teacher that can be helpful in enhancing your youngster's classroom experience."
+      ],
+      "zh_parts": [
+        "每年一两次，你会和孩子老师有一次例行会面，讨论孩子的能力和进步，以及你们对她这一学年的共同目标。",
+        "你和老师可以制定计划，让孩子的在校经历尽可能积极。",
+        "你和老师及其他学校人员是合作关系。",
+        "你是孩子和家庭的专家，当然有信息可以分享给老师，帮助改善孩子的课堂体验。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "每年一两次，你会和孩子老师有一次例行会面，讨论孩子的能力和进步，以及你们对她这一学年的共同目标。\n\n你和老师可以制定计划，让孩子的在校经历尽可能积极。\n\n你和老师及其他学校人员是合作关系。\n\n你是孩子和家庭的专家，当然有信息可以分享给老师，帮助改善孩子的课堂体验。",
+        "你和老师可以制定计划，让孩子的在校经历尽可能积极。",
+        "你和老师及其他学校人员是合作关系。",
+        "你是孩子和家庭的专家，当然有信息可以分享给老师，帮助改善孩子的课堂体验。"
+      ],
+      "topic_from": [
+        "the-parent-teacher-conference/1",
+        "the-parent-teacher-conference/2",
+        "the-parent-teacher-conference/3",
+        "the-parent-teacher-conference/4"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "you and the teacher can develop plans to make the school experience as positive as possible.",
-      "zh": "",
+      "zh": "你和老师可以制定计划，让孩子的在校经历尽可能积极。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "你和老师可以制定计划，让孩子的在校经历尽可能积极。",
+      "topic_merged_into": "the-parent-teacher-conference/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "You are in a partnership with the teacher and other school personnel.",
-      "zh": "",
+      "zh": "你和老师及其他学校人员是合作关系。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "你和老师及其他学校人员是合作关系。",
+      "topic_merged_into": "the-parent-teacher-conference/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "You are an expert on your child and family, and certainly have information to share with the teacher that can be helpful in enhancing your youngster's classroom experience.",
-      "zh": "",
+      "zh": "你是孩子和家庭的专家，当然有信息可以分享给老师，帮助改善孩子的课堂体验。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "你是孩子和家庭方面的专家，当然有信息可以分享给老师，帮助改善孩子的课堂体验。",
+      "topic_merged_into": "the-parent-teacher-conference/1",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "Before each conference think about the questions you have and the issues you want to raise.",
-      "zh": "",
+      "zh": "每次会面前，想好你要问的问题和想提出的事情。\n\n由于会面时间可能很短，你不妨按重要性顺序列一份问题清单。\n\n也问问孩子，她有没有什么想让你在会上提的。\n\n会面要准时到。\n\n如果时间到了你还觉得有话没说完，就约第二次会面或通个电话。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "每次会面前，想好你要问的问题和想提出的事情。",
+      "en_parts": [
+        "Before each conference think about the questions you have and the issues you want to raise.",
+        "Since the time allotted for the conference may be short, you may want to make a list of your questions in their order of importance.",
+        "Ask your child, too, if there is anything she would like you to discuss.",
+        "Arrive on time for the conference.",
+        "if your time is up and you still feel there is more to discuss, schedule a second meeting or a phone call"
+      ],
+      "zh_parts": [
+        "每次会面前，想好你要问的问题和想提出的事情。",
+        "由于会面时间可能很短，你不妨按重要性顺序列一份问题清单。",
+        "也问问孩子，她有没有什么想让你在会上提的。",
+        "会面要准时到。",
+        "如果时间到了你还觉得有话没说完，就约第二次会面或通个电话。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "每次会面前，想好你要问的问题和想提出的事情。\n\n由于会面时间可能很短，你不妨按重要性顺序列一份问题清单。\n\n也问问孩子，她有没有什么想让你在会上提的。\n\n会面要准时到。\n\n如果时间到了你还觉得有话没说完，就约第二次会面或通个电话。",
+        "由于会面时间可能很短，你不妨按重要性顺序列一份问题清单。",
+        "也问问孩子，她有没有什么想让你在会上提的。",
+        "会面要准时到。",
+        "如果时间到了你还觉得有话没说完，就约第二次会面或通个电话。"
+      ],
+      "topic_from": [
+        "the-parent-teacher-conference/5",
+        "the-parent-teacher-conference/6",
+        "the-parent-teacher-conference/7",
+        "the-parent-teacher-conference/9",
+        "the-parent-teacher-conference/10"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "Since the time allotted for the conference may be short, you may want to make a list of your questions in their order of importance.",
-      "zh": "",
+      "zh": "由于会面时间可能很短，你不妨按重要性顺序列一份问题清单。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "由于会面时间可能很短，你不妨按重要性顺序列一份问题清单。",
+      "topic_merged_into": "the-parent-teacher-conference/5",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "Ask your child, too, if there is anything she would like you to discuss.",
-      "zh": "",
+      "zh": "也问问孩子，她有没有什么想让你在会上提的。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "也问问孩子，她有没有什么想让你在会上提的。",
+      "topic_merged_into": "the-parent-teacher-conference/5",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "Reassure your child that the conference is designed to help her do better at school, and for you to better understand her school experience, not to find things about her to criticize.",
-      "zh": "",
+      "zh": "让孩子放心：会面是为了帮她在学校做得更好、让你更了解她的在校经历，不是挑她的毛病。\n\n会面后，和孩子聊聊。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "让孩子放心：会面是为了帮她在学校做得更好、让你更了解她的在校经历，而不是挑她的毛病。",
+      "en_parts": [
+        "Reassure your child that the conference is designed to help her do better at school, and for you to better understand her school experience, not to find things about her to criticize.",
+        "After the conference, discuss it with your child."
+      ],
+      "zh_parts": [
+        "让孩子放心：会面是为了帮她在学校做得更好、让你更了解她的在校经历，不是挑她的毛病。",
+        "会面后，和孩子聊聊。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "让孩子放心：会面是为了帮她在学校做得更好、让你更了解她的在校经历，不是挑她的毛病。\n\n会面后，和孩子聊聊。",
+        "会面后，和孩子聊聊。"
+      ],
+      "topic_from": [
+        "the-parent-teacher-conference/8",
+        "the-parent-teacher-conference/11"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "Arrive on time for the conference.",
-      "zh": "",
+      "zh": "会面要准时到。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "会面要准时到。",
+      "topic_merged_into": "the-parent-teacher-conference/5",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "if your time is up and you still feel there is more to discuss, schedule a second meeting or a phone call",
-      "zh": "",
+      "zh": "如果时间到了你还觉得有话没说完，就约第二次会面或通个电话。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "如果时间到了你还觉得有话没说完，就约第二次会面或通个电话。",
+      "topic_merged_into": "the-parent-teacher-conference/5",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "家校沟通",
       "en": "After the conference, discuss it with your child.",
-      "zh": "",
+      "zh": "会面后，和孩子聊聊。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "会面后，和孩子聊聊。",
+      "topic_merged_into": "the-parent-teacher-conference/8",
+      "age_source": "article-default"
     }
   ]
 }

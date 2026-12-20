@@ -9,172 +9,476 @@
     {
       "n": 1,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Variety Your child should consume a variety of foods from the five major food groups. Each food group supplies important nutrients, including vitamins and minerals.",
-      "zh": "",
+      "zh": "多样化：孩子应该从五大类食物中摄取各种食物。每一类都提供重要的营养，包括维生素和矿物质。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "多样化：孩子应该从五大类食物中摄取各种食物。每一类都提供重要的营养，包括维生素和矿物质。",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Fiber Fiber is a carbohydrate component of plant foods that is usually un-digestible. It is found in foods like fruits, vegetables, whole-grain breads, cereals, brown rice, beans, seeds and nuts.",
-      "zh": "",
+      "zh": "纤维：纤维是植物性食物中通常无法消化的碳水化合物，存在于水果、蔬菜、全麦面包、谷物、糙米、豆类、种子和坚果中。\n\n对孩子来说，纤维唯一被证实的益处是缓解便秘——它增加体积，促进规律排便、软化大便，缩短食物通过肠道的时间。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "纤维：纤维是植物性食物中通常无法被消化的碳水化合物成分，存在于水果、蔬菜、全麦面包、谷物、糙米、豆类、种子和坚果中。",
+      "en_parts": [
+        "Fiber Fiber is a carbohydrate component of plant foods that is usually un-digestible. It is found in foods like fruits, vegetables, whole-grain breads, cereals, brown rice, beans, seeds and nuts.",
+        "In children: Fiber's only proven benefit is its ability to ease constipation—providing bulk that can promote regular bowel movements, soften the stools, and decrease the time it takes food to travel through the intestines."
+      ],
+      "zh_parts": [
+        "纤维：纤维是植物性食物中通常无法消化的碳水化合物，存在于水果、蔬菜、全麦面包、谷物、糙米、豆类、种子和坚果中。",
+        "对孩子来说，纤维唯一被证实的益处是缓解便秘——它增加体积，促进规律排便、软化大便，缩短食物通过肠道的时间。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "纤维：纤维是植物性食物中通常无法消化的碳水化合物，存在于水果、蔬菜、全麦面包、谷物、糙米、豆类、种子和坚果中。\n\n对孩子来说，纤维唯一被证实的益处是缓解便秘——它增加体积，促进规律排便、软化大便，缩短食物通过肠道的时间。",
+        "对孩子来说，纤维唯一被证实的益处是缓解便秘——它增加体积，促进规律排便、软化大便，缩短食物通过肠道的时间。"
+      ],
+      "topic_from": [
+        "making-healthy-food-choices/2",
+        "making-healthy-food-choices/3"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "In children: Fiber's only proven benefit is its ability to ease constipation—providing bulk that can promote regular bowel movements, soften the stools, and decrease the time it takes food to travel through the intestines.",
-      "zh": "",
+      "zh": "对孩子来说，纤维唯一被证实的益处是缓解便秘——它增加体积，促进规律排便、软化大便，缩短食物通过肠道的时间。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "对孩子来说，纤维唯一被证实的益处是缓解便秘——它提供体积，促进规律排便、软化大便，并缩短食物通过肠道的时间。",
+      "topic_merged_into": "making-healthy-food-choices/2",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Protein Your child needs protein so their body can grow and function properly. This includes building new tissues and producing antibodies that help fight infections.",
-      "zh": "",
+      "zh": "蛋白质：孩子需要蛋白质，身体才能正常生长发育，包括构建新组织和产生抵抗感染的抗体。\n\n富含蛋白质的植物——如干豆和豌豆（豆类）、谷物、种子和坚果——也是宝贵的蛋白质来源。\n\n不过要记住，红肉和贝类虽然富含蛋白质、是铁的重要来源，但脂肪和胆固醇含量也可能很高。\n所以孩子只宜适量食用。选择瘦肉，烹调前先剔除脂肪。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "蛋白质：孩子需要蛋白质，身体才能正常生长发育和运作，包括构建新组织和产生帮助抵抗感染的抗体。",
+      "en_parts": [
+        "Protein Your child needs protein so their body can grow and function properly. This includes building new tissues and producing antibodies that help fight infections.",
+        "Protein-rich plants—such as dried beans and peas (legumes), grains, seeds, and nuts—can be used as valuable sources of protein.",
+        "Keep in mind, however, that while red meat and shellfish are rich in protein and an important source of iron, they can also be high in fat and cholesterol as well. So, your child should consume them only in moderate amounts. Select lean cuts of meat and trim the fat before cooking."
+      ],
+      "zh_parts": [
+        "蛋白质：孩子需要蛋白质，身体才能正常生长发育，包括构建新组织和产生抵抗感染的抗体。",
+        "富含蛋白质的植物——如干豆和豌豆（豆类）、谷物、种子和坚果——也是宝贵的蛋白质来源。",
+        "不过要记住，红肉和贝类虽然富含蛋白质、是铁的重要来源，但脂肪和胆固醇含量也可能很高。\n所以孩子只宜适量食用。选择瘦肉，烹调前先剔除脂肪。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "蛋白质：孩子需要蛋白质，身体才能正常生长发育，包括构建新组织和产生抵抗感染的抗体。\n\n富含蛋白质的植物——如干豆和豌豆（豆类）、谷物、种子和坚果——也是宝贵的蛋白质来源。\n\n不过要记住，红肉和贝类虽然富含蛋白质、是铁的重要来源，但脂肪和胆固醇含量也可能很高。\n所以孩子只宜适量食用。选择瘦肉，烹调前先剔除脂肪。",
+        "富含蛋白质的植物——如干豆和豌豆（豆类）、谷物、种子和坚果——也是宝贵的蛋白质来源。",
+        "不过要记住，红肉和贝类虽然富含蛋白质、是铁的重要来源，但脂肪和胆固醇含量也可能很高。\n所以孩子只宜适量食用。选择瘦肉，烹调前先剔除脂肪。"
+      ],
+      "topic_from": [
+        "making-healthy-food-choices/4",
+        "making-healthy-food-choices/5",
+        "making-healthy-food-choices/6"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Protein-rich plants—such as dried beans and peas (legumes), grains, seeds, and nuts—can be used as valuable sources of protein.",
-      "zh": "",
+      "zh": "富含蛋白质的植物——如干豆和豌豆（豆类）、谷物、种子和坚果——也是宝贵的蛋白质来源。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "富含蛋白质的植物——如干豆和豌豆（豆类）、谷物、种子和坚果——也是宝贵的蛋白质来源。",
+      "topic_merged_into": "making-healthy-food-choices/4",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
-      "en": "Keep in mind, however, that while red meat and shellfish are rich in protein and an important source of iron, they can also be high in fat and cholesterol as well.",
-      "zh": "",
+      "en": "Keep in mind, however, that while red meat and shellfish are rich in protein and an important source of iron, they can also be high in fat and cholesterol as well. So, your child should consume them only in moderate amounts. Select lean cuts of meat and trim the fat before cooking.",
+      "zh": "不过要记住，红肉和贝类虽然富含蛋白质、是铁的重要来源，但脂肪和胆固醇含量也可能很高。\n所以孩子只宜适量食用。选择瘦肉，烹调前先剔除脂肪。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "不过要记住，红肉和贝类虽然富含蛋白质、是铁的重要来源，但脂肪和胆固醇含量也可能很高。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "不过要记住，红肉和贝类虽然富含蛋白质、是铁的重要来源，但脂肪和胆固醇含量也可能很高。",
+        "所以孩子只宜适量食用。选择瘦肉，烹调前先剔除脂肪。"
+      ],
+      "merged_from": [
+        "making-healthy-food-choices/7"
+      ],
+      "topic_merged_into": "making-healthy-food-choices/4",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "So, your child should consume them only in moderate amounts. Select lean cuts of meat and trim the fat before cooking.",
-      "zh": "",
+      "zh": "所以孩子只宜适量食用。选择瘦肉，烹调前先剔除脂肪。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "所以孩子只宜适量食用。选择瘦肉，烹调前先剔除脂肪。",
+      "merged_into": "making-healthy-food-choices/6",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Fat Humans cannot live without fats. They are a concentrated source of energy, providing essential fatty acids that are needed for a variety of bodily processes (metabolism, blood clotting, and vitamin absorption).",
-      "zh": "",
+      "zh": "脂肪：人离不开脂肪。它是浓缩的能量来源，提供身体多种运作（新陈代谢、凝血、维生素吸收）所必需的脂肪酸。\n\n两岁以后：孩子的食物应是低脂肪、低饱和脂肪的。\n\n健康饮食意味着更多选择低脂、低胆固醇的食物，如禽肉、鱼和瘦肉（烤、烘或灼，不要油炸）、软人造黄油（代替黄油）、低脂乳制品和低饱和脂肪的植物油，同时限制鸡蛋摄入。\n\n一般指南：脂肪应占孩子饮食热量的 30% 以下。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "脂肪：人离不开脂肪。它是浓缩的能量来源，提供身体多种运作（新陈代谢、凝血、维生素吸收）所必需的脂肪酸。",
+      "en_parts": [
+        "Fat Humans cannot live without fats. They are a concentrated source of energy, providing essential fatty acids that are needed for a variety of bodily processes (metabolism, blood clotting, and vitamin absorption).",
+        "After age two: Children should be served foods that are lower in fat and saturated fats.",
+        "Healthy eating means relying more on low-fat, low-cholesterol foods like poultry, fish and lean meat (broiled, baked, or roasted; not fried), soft margarine (instead of butter), low-fat dairy products and low-saturated-fat oils from vegetables, while limiting egg consumption.",
+        "As a general guideline, fats should make up less than 30% of the calories in your child's diet."
+      ],
+      "zh_parts": [
+        "脂肪：人离不开脂肪。它是浓缩的能量来源，提供身体多种运作（新陈代谢、凝血、维生素吸收）所必需的脂肪酸。",
+        "两岁以后：孩子的食物应是低脂肪、低饱和脂肪的。",
+        "健康饮食意味着更多选择低脂、低胆固醇的食物，如禽肉、鱼和瘦肉（烤、烘或灼，不要油炸）、软人造黄油（代替黄油）、低脂乳制品和低饱和脂肪的植物油，同时限制鸡蛋摄入。",
+        "一般指南：脂肪应占孩子饮食热量的 30% 以下。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "脂肪：人离不开脂肪。它是浓缩的能量来源，提供身体多种运作（新陈代谢、凝血、维生素吸收）所必需的脂肪酸。\n\n两岁以后：孩子的食物应是低脂肪、低饱和脂肪的。\n\n健康饮食意味着更多选择低脂、低胆固醇的食物，如禽肉、鱼和瘦肉（烤、烘或灼，不要油炸）、软人造黄油（代替黄油）、低脂乳制品和低饱和脂肪的植物油，同时限制鸡蛋摄入。\n\n一般指南：脂肪应占孩子饮食热量的 30% 以下。",
+        "两岁以后：孩子的食物应是低脂肪、低饱和脂肪的。",
+        "健康饮食意味着更多选择低脂、低胆固醇的食物，如禽肉、鱼和瘦肉（烤、烘或灼，不要油炸）、软人造黄油（代替黄油）、低脂乳制品和低饱和脂肪的植物油，同时限制鸡蛋摄入。",
+        "一般指南：脂肪应占孩子饮食热量的 30% 以下。"
+      ],
+      "topic_from": [
+        "making-healthy-food-choices/8",
+        "making-healthy-food-choices/9",
+        "making-healthy-food-choices/10",
+        "making-healthy-food-choices/11"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "After age two: Children should be served foods that are lower in fat and saturated fats.",
-      "zh": "",
+      "zh": "两岁以后：孩子的食物应是低脂肪、低饱和脂肪的。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "两岁以后：孩子的食物应是低脂肪、低饱和脂肪的。",
+      "topic_merged_into": "making-healthy-food-choices/8",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Healthy eating means relying more on low-fat, low-cholesterol foods like poultry, fish and lean meat (broiled, baked, or roasted; not fried), soft margarine (instead of butter), low-fat dairy products and low-saturated-fat oils from vegetables, while limiting egg consumption.",
-      "zh": "",
+      "zh": "健康饮食意味着更多选择低脂、低胆固醇的食物，如禽肉、鱼和瘦肉（烤、烘或灼，不要油炸）、软人造黄油（代替黄油）、低脂乳制品和低饱和脂肪的植物油，同时限制鸡蛋摄入。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "健康饮食意味着更多依赖低脂、低胆固醇的食物，如禽肉、鱼和瘦肉（烤、烘或灼，不要油炸）、软人造黄油（代替黄油）、低脂乳制品，以及饱和脂肪含量低的植物油，同时限制鸡蛋摄入量。",
+      "topic_merged_into": "making-healthy-food-choices/8",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "As a general guideline, fats should make up less than 30% of the calories in your child's diet.",
-      "zh": "",
+      "zh": "一般指南：脂肪应占孩子饮食热量的 30% 以下。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "一般指南：脂肪应占孩子饮食热量的 30% 以下。",
+      "topic_merged_into": "making-healthy-food-choices/8",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Sugar Limit the amount of sugar in your child's diet to to moderate levels.",
-      "zh": "",
+      "zh": "糖：把孩子饮食中的糖限制在适量水平。\n\n糖的热量很高，但营养师常称其为「空热量」，因为几乎没有额外营养价值。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "糖：把孩子饮食中的糖限制在适量水平。",
+      "en_parts": [
+        "Sugar Limit the amount of sugar in your child's diet to to moderate levels.",
+        "Sugar has plenty of calories, but dietitians often call them \"empty calories\" because they have very little additional nutritional value."
+      ],
+      "zh_parts": [
+        "糖：把孩子饮食中的糖限制在适量水平。",
+        "糖的热量很高，但营养师常称其为「空热量」，因为几乎没有额外营养价值。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "糖：把孩子饮食中的糖限制在适量水平。\n\n糖的热量很高，但营养师常称其为「空热量」，因为几乎没有额外营养价值。",
+        "糖的热量很高，但营养师常称其为「空热量」，因为几乎没有额外营养价值。"
+      ],
+      "topic_from": [
+        "making-healthy-food-choices/12",
+        "making-healthy-food-choices/13"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Sugar has plenty of calories, but dietitians often call them \"empty calories\" because they have very little additional nutritional value.",
-      "zh": "",
+      "zh": "糖的热量很高，但营养师常称其为「空热量」，因为几乎没有额外营养价值。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "糖的热量很高，但营养师常称其为「空热量」，因为它几乎没有额外的营养价值。",
+      "topic_merged_into": "making-healthy-food-choices/12",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
-      "en": "However, researchers have found a relationship between salt in the diet and high blood pressure in some people.",
-      "zh": "",
+      "en": "However, researchers have found a relationship between salt in the diet and high blood pressure in some people. High blood pressure afflicts about 25% of adult Americans and contributes to heart attacks and strokes. The habit of using extra salt is an learned one. So, as much as possible, serve your child foods low in salt.",
+      "zh": "不过研究者发现，饮食中的盐与某些人的高血压之间存在关联。\n所以尽可能给孩子吃低盐的食物。\n\n在厨房做饭时，尽量少放盐，可以改用香草、香料或柠檬汁。\n\n把盐罐从餐桌上拿走，或至少限制家人使用。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "不过研究者发现，饮食中的盐与某些人的高血压之间存在关联。",
+      "en_source": "",
+      "en_patch": "post-processing 合并相邻语义单元，en 为正文连续子串",
+      "zh_pre_merge": [
+        "不过研究者发现，饮食中的盐与某些人的高血压之间存在关联。",
+        "所以尽可能给孩子吃低盐的食物。"
+      ],
+      "merged_from": [
+        "making-healthy-food-choices/15"
+      ],
+      "en_parts": [
+        "However, researchers have found a relationship between salt in the diet and high blood pressure in some people. High blood pressure afflicts about 25% of adult Americans and contributes to heart attacks and strokes. The habit of using extra salt is an learned one. So, as much as possible, serve your child foods low in salt.",
+        "In the kitchen, minimize the amount of salt you add to food as you prepare it. Try using herbs, spices or lemon juice instead.",
+        "Take the salt shaker off the dinner table, or at least limit its use by your family."
+      ],
+      "zh_parts": [
+        "不过研究者发现，饮食中的盐与某些人的高血压之间存在关联。\n所以尽可能给孩子吃低盐的食物。",
+        "在厨房做饭时，尽量少放盐，可以改用香草、香料或柠檬汁。",
+        "把盐罐从餐桌上拿走，或至少限制家人使用。"
+      ],
+      "zh_pre_topic": [
+        "不过研究者发现，饮食中的盐与某些人的高血压之间存在关联。\n所以尽可能给孩子吃低盐的食物。\n\n在厨房做饭时，尽量少放盐，可以改用香草、香料或柠檬汁。\n\n把盐罐从餐桌上拿走，或至少限制家人使用。",
+        "在厨房做饭时，尽量少放盐，可以改用香草、香料或柠檬汁。",
+        "把盐罐从餐桌上拿走，或至少限制家人使用。"
+      ],
+      "topic_from": [
+        "making-healthy-food-choices/14",
+        "making-healthy-food-choices/16",
+        "making-healthy-food-choices/17"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "So, as much as possible, serve your child foods low in salt.",
-      "zh": "",
+      "zh": "所以尽可能给孩子吃低盐的食物。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "所以尽可能给孩子吃低盐的食物。",
+      "merged_into": "making-healthy-food-choices/14",
+      "age_source": "article-default"
     },
     {
       "n": 16,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "In the kitchen, minimize the amount of salt you add to food as you prepare it. Try using herbs, spices or lemon juice instead.",
-      "zh": "",
+      "zh": "在厨房做饭时，尽量少放盐，可以改用香草、香料或柠檬汁。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "在厨房做饭时，尽量少放盐，可以改用香草、香料或柠檬汁。",
+      "topic_merged_into": "making-healthy-food-choices/14",
+      "age_source": "article-default"
     },
     {
       "n": 17,
       "age_label": "children",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "营养",
       "en": "Take the salt shaker off the dinner table, or at least limit its use by your family.",
-      "zh": "",
+      "zh": "把盐罐从餐桌上拿走，或至少限制家人使用。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "把盐罐从餐桌上拿走，或至少限制家人使用。",
+      "topic_merged_into": "making-healthy-food-choices/14",
+      "age_source": "article-default"
     }
   ]
 }

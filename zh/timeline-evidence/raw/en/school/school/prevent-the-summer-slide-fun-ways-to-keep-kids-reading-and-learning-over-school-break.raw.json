@@ -9,142 +9,397 @@
     {
       "n": 1,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "it can also cause what educators call the summer slide or \"brain drain\"—a learning gap that opens when kids spend long periods away from the classroom.",
-      "zh": "",
+      "zh": "暑假也可能造成教育者说的「暑期滑坡」或「大脑流失」——孩子长时间离开课堂出现的学习退步。\n\n阅读能让孩子在暑假保持技能敏锐。\n\n一个普通暑假，孩子会丢掉约 20% 的阅读进步。\n\n数学技能也会受损，暑假期间最多下降 27%。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "暑假也可能造成教育者所说的「暑期滑坡」或「大脑流失」——孩子长时间离开课堂后出现的学习退步。",
+      "en_parts": [
+        "it can also cause what educators call the summer slide or \"brain drain\"—a learning gap that opens when kids spend long periods away from the classroom.",
+        "Reading can keep your child's skills sharp during summer break.",
+        "In an average summer, kids lose about 20% of the progress they've made in reading.",
+        "Math skills suffer, too, declining as much as 27% over summer break."
+      ],
+      "zh_parts": [
+        "暑假也可能造成教育者说的「暑期滑坡」或「大脑流失」——孩子长时间离开课堂出现的学习退步。",
+        "阅读能让孩子在暑假保持技能敏锐。",
+        "一个普通暑假，孩子会丢掉约 20% 的阅读进步。",
+        "数学技能也会受损，暑假期间最多下降 27%。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "暑假也可能造成教育者说的「暑期滑坡」或「大脑流失」——孩子长时间离开课堂出现的学习退步。\n\n阅读能让孩子在暑假保持技能敏锐。\n\n一个普通暑假，孩子会丢掉约 20% 的阅读进步。\n\n数学技能也会受损，暑假期间最多下降 27%。",
+        "阅读能让孩子在暑假保持技能敏锐。",
+        "一个普通暑假，孩子会丢掉约 20% 的阅读进步。",
+        "数学技能也会受损，暑假期间最多下降 27%。"
+      ],
+      "topic_from": [
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/1",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/2",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/3",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/4"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Reading can keep your child's skills sharp during summer break.",
-      "zh": "",
+      "zh": "阅读能让孩子在暑假保持技能敏锐。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "阅读能让孩子在暑假保持技能敏锐。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "In an average summer, kids lose about 20% of the progress they've made in reading.",
-      "zh": "",
+      "zh": "一个普通暑假，孩子会丢掉约 20% 的阅读进步。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "一个普通暑假，孩子会丢掉约 20% 的阅读进步。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "学习",
       "en": "Math skills suffer, too, declining as much as 27% over summer break.",
-      "zh": "",
+      "zh": "数学技能也会受损，暑假期间最多下降 27%。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "数学技能也会受损，暑假期间最多下降 27%。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/1",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Get kids their own public library card.",
-      "zh": "",
+      "zh": "给孩子办一张自己的公共图书馆借书证。\n\n在家里设一张「图书桌」或专门的放书处，方便还书。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "给孩子办一张自己的公共图书馆借书证。",
+      "en_parts": [
+        "Get kids their own public library card.",
+        "At home, set up a \"library table\" or other designated spot for books to return."
+      ],
+      "zh_parts": [
+        "给孩子办一张自己的公共图书馆借书证。",
+        "在家里设一张「图书桌」或专门的放书处，方便还书。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "给孩子办一张自己的公共图书馆借书证。\n\n在家里设一张「图书桌」或专门的放书处，方便还书。",
+        "在家里设一张「图书桌」或专门的放书处，方便还书。"
+      ],
+      "topic_from": [
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/5",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/6"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "At home, set up a \"library table\" or other designated spot for books to return.",
-      "zh": "",
+      "zh": "在家里设一张「图书桌」或专门的放书处，方便还书。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "在家里设一张「图书桌」或专门的放书处，方便还书。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/5",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Pair books with travel. If your family is heading to another part of the country or world this summer",
-      "zh": "",
+      "zh": "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方\n\n把暑期阅读和真实生活中的冒险联系起来。\n\n大声朗读。分享故事能把漫长的车程变成冒险。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方",
+      "en_parts": [
+        "Pair books with travel. If your family is heading to another part of the country or world this summer",
+        "Connect summer reading to real-life adventures.",
+        "Read out loud. Sharing a story can turn long car trips into adventures."
+      ],
+      "zh_parts": [
+        "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方",
+        "把暑期阅读和真实生活中的冒险联系起来。",
+        "大声朗读。分享故事能把漫长的车程变成冒险。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方\n\n把暑期阅读和真实生活中的冒险联系起来。\n\n大声朗读。分享故事能把漫长的车程变成冒险。",
+        "把暑期阅读和真实生活中的冒险联系起来。",
+        "大声朗读。分享故事能把漫长的车程变成冒险。"
+      ],
+      "topic_from": [
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/7",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/8",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/9"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Connect summer reading to real-life adventures.",
-      "zh": "",
+      "zh": "把暑期阅读和真实生活中的冒险联系起来。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "把暑期阅读和真实生活中的冒险联系起来。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/7",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Read out loud. Sharing a story can turn long car trips into adventures.",
-      "zh": "",
+      "zh": "大声朗读。分享故事能把漫长的车程变成冒险。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "大声朗读。分享故事能把漫长的车程变成冒险。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/7",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Encourage your child to read aloud to you. Or, read them a story that's just beyond their current reading level; this can help them build new vocabulary.",
-      "zh": "",
+      "zh": "鼓励孩子读给你听；或者读一个略高于他们当前阅读水平的故事，这能帮他们积累新词汇。\n\n为了乐趣而阅读时，听有声书不算「作弊」。它提供和纸书一样的词汇、故事结构和理解练习，只是不用费力认字。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "鼓励孩子读给你听；或者读一个略高于他们当前阅读水平的故事，这能帮他们积累新词汇。",
+      "en_parts": [
+        "Encourage your child to read aloud to you. Or, read them a story that's just beyond their current reading level; this can help them build new vocabulary.",
+        "When reading for fun, listening to an audiobook isn't \"cheating.\" It can offer the same vocabulary, story structure and comprehension practice as reading print, but with a break from decoding hard words."
+      ],
+      "zh_parts": [
+        "鼓励孩子读给你听；或者读一个略高于他们当前阅读水平的故事，这能帮他们积累新词汇。",
+        "为了乐趣而阅读时，听有声书不算「作弊」。它提供和纸书一样的词汇、故事结构和理解练习，只是不用费力认字。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "鼓励孩子读给你听；或者读一个略高于他们当前阅读水平的故事，这能帮他们积累新词汇。\n\n为了乐趣而阅读时，听有声书不算「作弊」。它提供和纸书一样的词汇、故事结构和理解练习，只是不用费力认字。",
+        "为了乐趣而阅读时，听有声书不算「作弊」。它提供和纸书一样的词汇、故事结构和理解练习，只是不用费力认字。"
+      ],
+      "topic_from": [
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/10",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/11"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "When reading for fun, listening to an audiobook isn't \"cheating.\" It can offer the same vocabulary, story structure and comprehension practice as reading print, but with a break from decoding hard words.",
-      "zh": "",
+      "zh": "为了乐趣而阅读时，听有声书不算「作弊」。它提供和纸书一样的词汇、故事结构和理解练习，只是不用费力认字。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "为了乐趣而阅读时，听有声书不算「作弊」。它能提供和纸书一样的词汇、故事结构和理解练习，只是不用费力认字。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/10",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Approach summer reading as recreation—not a race.",
-      "zh": "",
+      "zh": "把暑期阅读当作消遣，不是比赛。\n\n夏天就该为了快乐而读书。\n\n任何形式的书都比不读书好，但如果可以，还是选择纸质书而非电子书。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "把暑期阅读当作消遣——不是比赛。",
+      "en_parts": [
+        "Approach summer reading as recreation—not a race.",
+        "Summer should be about reading for pleasure.",
+        "While any format of book is better than no book, stick with print rather than e-books if possible."
+      ],
+      "zh_parts": [
+        "把暑期阅读当作消遣，不是比赛。",
+        "夏天就该为了快乐而读书。",
+        "任何形式的书都比不读书好，但如果可以，还是选择纸质书而非电子书。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "把暑期阅读当作消遣，不是比赛。\n\n夏天就该为了快乐而读书。\n\n任何形式的书都比不读书好，但如果可以，还是选择纸质书而非电子书。",
+        "夏天就该为了快乐而读书。",
+        "任何形式的书都比不读书好，但如果可以，还是选择纸质书而非电子书。"
+      ],
+      "topic_from": [
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/12",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/13",
+        "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/14"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "Summer should be about reading for pleasure.",
-      "zh": "",
+      "zh": "夏天就该为了快乐而读书。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "夏天就该为了快乐而读书。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/12",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "阅读",
       "en": "While any format of book is better than no book, stick with print rather than e-books if possible.",
-      "zh": "",
+      "zh": "任何形式的书都比不读书好，但如果可以，还是选择纸质书而非电子书。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "任何形式的书都比不读书好，但如果可以，还是选择纸质书而非电子书。",
+      "topic_merged_into": "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/12",
+      "age_source": "article-default"
     }
   ]
 }

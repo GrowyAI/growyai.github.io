@@ -9,212 +9,597 @@
     {
       "n": 1,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "It is important for you to familiarize yourself with the schools from which you are choosing.",
-      "zh": "",
+      "zh": "你需要熟悉正在挑选的这些学校，这很重要。\n\n了解各校之间的差异后，你才能做出有依据的决定。\n\n没有哪所学校适合每一个孩子。\n\n了解孩子所在学校很重要：既能帮她为下一年做准备，也让你能与学校合作、为孩子争取，确保她得到尽可能好的教育。\n\n你需要评估哪种环境最适合你的孩子。\n\n别让她待在可能导致挫败、表现不佳、进而讨厌学校和学习的课堂环境里。\n\n如果你灵活一些，比如约在没那么忙的日子访问，学校员工应该愿意配合你的参观。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "你需要熟悉正在挑选的这些学校，这很重要。",
+      "en_parts": [
+        "It is important for you to familiarize yourself with the schools from which you are choosing.",
+        "Once you understand the differences among the schools, you will be better able to make an informed decision.",
+        "No school is a perfect fit for each child.",
+        "Knowledge about your child's school is important both to prepare her for the year ahead and to equip you to work with the school as an advocate for your child to assure that she receives the best education possible.",
+        "You need to assess what environment is best for your child.",
+        "Keep her out of classroom situations that may lead to frustration, poor performance, and a dislike of school and learning.",
+        "If you show some flexibility, such as making an appointment for a day that is less busy than others, the school staff should be willing to accommodate your visit."
+      ],
+      "zh_parts": [
+        "你需要熟悉正在挑选的这些学校，这很重要。",
+        "了解各校之间的差异后，你才能做出有依据的决定。",
+        "没有哪所学校适合每一个孩子。",
+        "了解孩子所在学校很重要：既能帮她为下一年做准备，也让你能与学校合作、为孩子争取，确保她得到尽可能好的教育。",
+        "你需要评估哪种环境最适合你的孩子。",
+        "别让她待在可能导致挫败、表现不佳、进而讨厌学校和学习的课堂环境里。",
+        "如果你灵活一些，比如约在没那么忙的日子访问，学校员工应该愿意配合你的参观。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "你需要熟悉正在挑选的这些学校，这很重要。\n\n了解各校之间的差异后，你才能做出有依据的决定。\n\n没有哪所学校适合每一个孩子。\n\n了解孩子所在学校很重要：既能帮她为下一年做准备，也让你能与学校合作、为孩子争取，确保她得到尽可能好的教育。\n\n你需要评估哪种环境最适合你的孩子。\n\n别让她待在可能导致挫败、表现不佳、进而讨厌学校和学习的课堂环境里。\n\n如果你灵活一些，比如约在没那么忙的日子访问，学校员工应该愿意配合你的参观。",
+        "了解各校之间的差异后，你才能做出有依据的决定。",
+        "没有哪所学校适合每一个孩子。",
+        "了解孩子所在学校很重要：既能帮她为下一年做准备，也让你能与学校合作、为孩子争取，确保她得到尽可能好的教育。",
+        "你需要评估哪种环境最适合你的孩子。",
+        "别让她待在可能导致挫败、表现不佳、进而讨厌学校和学习的课堂环境里。",
+        "如果你灵活一些，比如约在没那么忙的日子访问，学校员工应该愿意配合你的参观。"
+      ],
+      "topic_from": [
+        "choosing-a-school/1",
+        "choosing-a-school/2",
+        "choosing-a-school/3",
+        "choosing-a-school/4",
+        "choosing-a-school/6",
+        "choosing-a-school/7",
+        "choosing-a-school/21"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 2,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Once you understand the differences among the schools, you will be better able to make an informed decision.",
-      "zh": "",
+      "zh": "了解各校之间的差异后，你才能做出有依据的决定。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "了解各校之间的差异后，你才能做出有依据的决定。",
+      "topic_merged_into": "choosing-a-school/1",
+      "age_source": "article-default"
     },
     {
       "n": 3,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "No school is a perfect fit for each child.",
-      "zh": "",
+      "zh": "没有哪所学校适合每一个孩子。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "没有哪所学校适合每一个孩子。",
+      "topic_merged_into": "choosing-a-school/1",
+      "age_source": "article-default"
     },
     {
       "n": 4,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Knowledge about your child's school is important both to prepare her for the year ahead and to equip you to work with the school as an advocate for your child to assure that she receives the best education possible.",
-      "zh": "",
+      "zh": "了解孩子所在学校很重要：既能帮她为下一年做准备，也让你能与学校合作、为孩子争取，确保她得到尽可能好的教育。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "了解孩子所在学校很重要：既能帮她为接下来一年做好准备，也让你有能力与学校合作、为孩子争取，确保她得到尽可能好的教育。",
+      "topic_merged_into": "choosing-a-school/1",
+      "age_source": "article-default"
     },
     {
       "n": 5,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Some children simply do not fare well in a high-pressure, highly organized atmosphere, while others thrive in it.",
-      "zh": "",
+      "zh": "有些孩子在高压、高度组织化的环境里就是表现不好，另一些却如鱼得水。\n\n在某种程度上，孩子能否成功取决于他对结构和自主选择的需求，与老师的教学方式是否匹配。\n\n无论如何，好老师会调整自己的教学风格，让学生更可能学好。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "有些孩子在高压、高度组织化的环境里就是表现不好，另一些却如鱼得水。",
+      "en_parts": [
+        "Some children simply do not fare well in a high-pressure, highly organized atmosphere, while others thrive in it.",
+        "To some degree, your child's success will hinge on the match between his need for structure and choice, and the teacher's own approach to teaching.",
+        "In any event, a high-quality teacher will adapt his or her own teaching style so that students are more likely to learn."
+      ],
+      "zh_parts": [
+        "有些孩子在高压、高度组织化的环境里就是表现不好，另一些却如鱼得水。",
+        "在某种程度上，孩子能否成功取决于他对结构和自主选择的需求，与老师的教学方式是否匹配。",
+        "无论如何，好老师会调整自己的教学风格，让学生更可能学好。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "有些孩子在高压、高度组织化的环境里就是表现不好，另一些却如鱼得水。\n\n在某种程度上，孩子能否成功取决于他对结构和自主选择的需求，与老师的教学方式是否匹配。\n\n无论如何，好老师会调整自己的教学风格，让学生更可能学好。",
+        "在某种程度上，孩子能否成功取决于他对结构和自主选择的需求，与老师的教学方式是否匹配。",
+        "无论如何，好老师会调整自己的教学风格，让学生更可能学好。"
+      ],
+      "topic_from": [
+        "choosing-a-school/5",
+        "choosing-a-school/18",
+        "choosing-a-school/19"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 6,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "You need to assess what environment is best for your child.",
-      "zh": "",
+      "zh": "你需要评估哪种环境最适合你的孩子。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "你需要评估哪种环境最适合你的孩子。",
+      "topic_merged_into": "choosing-a-school/1",
+      "age_source": "article-default"
     },
     {
       "n": 7,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Keep her out of classroom situations that may lead to frustration, poor performance, and a dislike of school and learning.",
-      "zh": "",
+      "zh": "别让她待在可能导致挫败、表现不佳、进而讨厌学校和学习的课堂环境里。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "别让她待在可能导致挫败、表现不佳、进而讨厌学校和学习的课堂环境里。",
+      "topic_merged_into": "choosing-a-school/1",
+      "age_source": "article-default"
     },
     {
       "n": 8,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Are special education services available?",
-      "zh": "",
+      "zh": "有特殊教育服务吗？\n\n学生和老师彼此尊重吗？\n\n孩子们是否不分家庭收入一律平等对待？",
       "kind": "建议",
-      "value": "辅助"
+      "value": "核心",
+      "zh_round1": "有特殊教育服务吗？",
+      "en_parts": [
+        "Are special education services available?",
+        "Do students and teachers treat one another with respect?",
+        "Are children treated equally regardless of their family's income?"
+      ],
+      "zh_parts": [
+        "有特殊教育服务吗？",
+        "学生和老师彼此尊重吗？",
+        "孩子们是否不分家庭收入一律平等对待？"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "有特殊教育服务吗？\n\n学生和老师彼此尊重吗？\n\n孩子们是否不分家庭收入一律平等对待？",
+        "学生和老师彼此尊重吗？",
+        "孩子们是否不分家庭收入一律平等对待？"
+      ],
+      "topic_from": [
+        "choosing-a-school/8",
+        "choosing-a-school/9",
+        "choosing-a-school/11"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 9,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Do students and teachers treat one another with respect?",
-      "zh": "",
+      "zh": "学生和老师彼此尊重吗？",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "学生和老师彼此尊重吗？",
+      "topic_merged_into": "choosing-a-school/8",
+      "age_source": "article-default"
     },
     {
       "n": 10,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "There are many lessons that a child can learn from developing friendships with youngsters of different backgrounds and cultures.",
-      "zh": "",
+      "zh": "孩子和不同背景、不同文化的同龄人交朋友，能学到很多东西。\n\n在有组织的环境里，学生互相帮助能学到很多。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "孩子和不同背景、不同文化的同龄人交朋友，能学到很多东西。",
+      "en_parts": [
+        "There are many lessons that a child can learn from developing friendships with youngsters of different backgrounds and cultures.",
+        "Students can learn a great deal by helping one another within a structured setting."
+      ],
+      "zh_parts": [
+        "孩子和不同背景、不同文化的同龄人交朋友，能学到很多东西。",
+        "在有组织的环境里，学生互相帮助能学到很多。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "孩子和不同背景、不同文化的同龄人交朋友，能学到很多东西。\n\n在有组织的环境里，学生互相帮助能学到很多。",
+        "在有组织的环境里，学生互相帮助能学到很多。"
+      ],
+      "topic_from": [
+        "choosing-a-school/10",
+        "choosing-a-school/15"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 11,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Are children treated equally regardless of their family's income?",
-      "zh": "",
+      "zh": "孩子们是否不分家庭收入一律平等对待？",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "孩子们是否不分家庭收入一律平等对待？",
+      "topic_merged_into": "choosing-a-school/8",
+      "age_source": "article-default"
     },
     {
       "n": 12,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "The principal's leadership is one of the most important factors in contributing to a school's effectiveness and sets the tone and standards for the school.",
-      "zh": "",
+      "zh": "校长的领导是学校办学成效最重要的因素之一，也为学校定下基调和标准。\n\n多数教育者认为，从幼儿园到五年级，师生比 25:1 或更低就比较合适。\n\n师生比超过 30:1 时，教学质量会严重受损。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "校长的领导是一所学校办学成效最重要的因素之一，也为学校定下基调和标准。",
+      "en_parts": [
+        "The principal's leadership is one of the most important factors in contributing to a school's effectiveness and sets the tone and standards for the school.",
+        "Most educators believe that, from kindergarten through the fifth grade, a ratio of twenty-five-to-one or less is adequate.",
+        "When the ratio exceeds thirty-to-one, the ability to teach can be seriously impaired."
+      ],
+      "zh_parts": [
+        "校长的领导是学校办学成效最重要的因素之一，也为学校定下基调和标准。",
+        "多数教育者认为，从幼儿园到五年级，师生比 25:1 或更低就比较合适。",
+        "师生比超过 30:1 时，教学质量会严重受损。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "校长的领导是学校办学成效最重要的因素之一，也为学校定下基调和标准。\n\n多数教育者认为，从幼儿园到五年级，师生比 25:1 或更低就比较合适。\n\n师生比超过 30:1 时，教学质量会严重受损。",
+        "多数教育者认为，从幼儿园到五年级，师生比 25:1 或更低就比较合适。",
+        "师生比超过 30:1 时，教学质量会严重受损。"
+      ],
+      "topic_from": [
+        "choosing-a-school/12",
+        "choosing-a-school/13",
+        "choosing-a-school/14"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 13,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Most educators believe that, from kindergarten through the fifth grade, a ratio of twenty-five-to-one or less is adequate.",
-      "zh": "",
+      "zh": "多数教育者认为，从幼儿园到五年级，师生比 25:1 或更低就比较合适。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "多数教育者认为，从幼儿园到五年级，师生比 25:1 或更低就比较合适。",
+      "topic_merged_into": "choosing-a-school/12",
+      "age_source": "article-default"
     },
     {
       "n": 14,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "When the ratio exceeds thirty-to-one, the ability to teach can be seriously impaired.",
-      "zh": "",
+      "zh": "师生比超过 30:1 时，教学质量会严重受损。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "师生比超过 30:1 时，教学质量会严重受损。",
+      "topic_merged_into": "choosing-a-school/12",
+      "age_source": "article-default"
     },
     {
       "n": 15,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Students can learn a great deal by helping one another within a structured setting.",
-      "zh": "",
+      "zh": "在有组织的环境里，学生互相帮助能学到很多。",
       "kind": "事实",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "在有组织的环境里，学生互相帮助能学到很多。",
+      "topic_merged_into": "choosing-a-school/10",
+      "age_source": "article-default"
     },
     {
       "n": 16,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "If competition is too intense, it can result in injuries or emotional stress.",
-      "zh": "",
+      "zh": "如果竞争过于激烈，可能导致受伤或情绪压力。\n\n教室、操场、食堂和停车场都应以安全为首要考量。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "如果竞争过于激烈，可能导致受伤或情绪压力。",
+      "en_parts": [
+        "If competition is too intense, it can result in injuries or emotional stress.",
+        "Safety should be a paramount concern in the classrooms, the playgrounds, the kitchens, and parking lots."
+      ],
+      "zh_parts": [
+        "如果竞争过于激烈，可能导致受伤或情绪压力。",
+        "教室、操场、食堂和停车场都应以安全为首要考量。"
+      ],
+      "en_source": "",
+      "zh_pre_topic": [
+        "如果竞争过于激烈，可能导致受伤或情绪压力。\n\n教室、操场、食堂和停车场都应以安全为首要考量。",
+        "教室、操场、食堂和停车场都应以安全为首要考量。"
+      ],
+      "topic_from": [
+        "choosing-a-school/16",
+        "choosing-a-school/17"
+      ],
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "age_source": "article-default"
     },
     {
       "n": 17,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "Safety should be a paramount concern in the classrooms, the playgrounds, the kitchens, and parking lots.",
-      "zh": "",
+      "zh": "教室、操场、食堂和停车场都应以安全为首要考量。",
       "kind": "建议",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "教室、操场、食堂和停车场都应以安全为首要考量。",
+      "topic_merged_into": "choosing-a-school/16",
+      "age_source": "article-default"
     },
     {
       "n": 18,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "To some degree, your child's success will hinge on the match between his need for structure and choice, and the teacher's own approach to teaching.",
-      "zh": "",
+      "zh": "在某种程度上，孩子能否成功取决于他对结构和自主选择的需求，与老师的教学方式是否匹配。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "在某种程度上，孩子能否成功取决于他对结构和自主选择的需求，与老师教学方式之间是否匹配。",
+      "topic_merged_into": "choosing-a-school/5",
+      "age_source": "article-default"
     },
     {
       "n": 19,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "In any event, a high-quality teacher will adapt his or her own teaching style so that students are more likely to learn.",
-      "zh": "",
+      "zh": "无论如何，好老师会调整自己的教学风格，让学生更可能学好。",
       "kind": "事实",
-      "value": "核心"
+      "value": "核心",
+      "zh_round1": "无论如何，好老师会调整自己的教学风格，让学生更可能学好。",
+      "topic_merged_into": "choosing-a-school/5",
+      "age_source": "article-default"
     },
     {
       "n": 20,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "If magnet schools are available in your community, consider them as another option.",
-      "zh": "",
+      "zh": "如果你的社区有特色学校（magnet school），也可以考虑作为另一个选项。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "如果你的社区有特色学校（magnet school），也可以考虑作为另一个选项。",
+      "age_source": "article-default"
     },
     {
       "n": 21,
       "age_label": "school-age",
-      "age_years": [],
+      "age_years": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "domain": "择校",
       "en": "If you show some flexibility, such as making an appointment for a day that is less busy than others, the school staff should be willing to accommodate your visit.",
-      "zh": "",
+      "zh": "如果你灵活一些，比如约在没那么忙的日子访问，学校员工应该愿意配合你的参观。",
       "kind": "建议",
-      "value": "辅助"
+      "value": "辅助",
+      "zh_round1": "如果你灵活一些，比如约在没那么忙的日子访问，学校员工应该愿意配合你的参观。",
+      "topic_merged_into": "choosing-a-school/1",
+      "age_source": "article-default"
     }
   ]
 }
