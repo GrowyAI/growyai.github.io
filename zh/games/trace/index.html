@@ -520,9 +520,9 @@
         const CAT_BREATH_AMOUNT = 0.016; // 猫呼吸幅度（1.6%，能察觉但不抢眼）
         const CAT_BREATH_PHASE = 0.7;    // 呼吸与浮动错开相位，避免同时变高又下移的"搏动"感
         const CAT_EASE_TAU = 0.08;       // 呼吸与抓取共用的缓动时间常数（秒），帧率无关
-        const HUNTER_FONT_SIZE = 62;
-        const HUNTER_GRAB_SCALE = 67 / HUNTER_FONT_SIZE; // 抓取放大沿用原本 62→67px 的幅度
-        const PREY_FONT_SIZE = 36;       // 食物图标字号，比猎手小一圈，方向感更明确
+        const HUNTER_FONT_SIZE = 46.5;   // 猎手图标字号，由原本 62 减小 25%
+        const HUNTER_GRAB_SCALE = 67 / 62; // 抓取放大沿用原本 62→67px 的 8% 幅度
+        const PREY_FONT_SIZE = 32.4;     // 被追图标字号，由原本 36 减小 10%，比猎手小一圈
 
         // 字形只在字符变化时栅格化一次（切图案、汉字换笔画号），稳态每帧不再调用 fillText。
         // 2× 超采样让缩放/旋转后的边缘仍然平滑；画布上的 CSS filter 照常作用于整块画布，降饱和不变。
