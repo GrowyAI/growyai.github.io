@@ -249,6 +249,8 @@
         .growy-rest-form input { width:80px; padding:7px 8px; font:inherit; font-size:15px; border:1px solid #dfe3e1; border-radius:8px; text-align:center; }
         .growy-rest-msg { font-size:13px; color:#b07a7a; min-height:18px; margin-top:6px; }
     </style>
+    <link rel="stylesheet" href="../icons/content/icons.css">
+    <script src="../icons/content/icons.js"></script>
 </head>
 <body>
 
@@ -533,12 +535,16 @@
             const box = Math.ceil(fontSize * 1.6);
             const off = document.createElement('canvas');
             off.width = off.height = box * SPRITE_SS;
-            const c = off.getContext('2d');
-            c.scale(SPRITE_SS, SPRITE_SS);
-            c.font = fontSize + 'px sans-serif';
-            c.textAlign = 'center';
-            c.textBaseline = 'middle';
-            c.fillText(text, box / 2, box / 2);
+            if (window.GameIcons && window.GameIcons.lookup(text)) {
+                window.GameIcons.bakeInto(off, text, fontSize, box, SPRITE_SS);
+            } else {
+                const c = off.getContext('2d');
+                c.scale(SPRITE_SS, SPRITE_SS);
+                c.font = fontSize + 'px sans-serif';
+                c.textAlign = 'center';
+                c.textBaseline = 'middle';
+                c.fillText(text, box / 2, box / 2);
+            }
             sprite = { canvas: off, size: box };
             if (spriteCache.size > 40) spriteCache.clear();
             spriteCache.set(key, sprite);
