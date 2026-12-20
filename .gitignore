@@ -32,3 +32,6 @@ zh/chinese-culture/solar-terms/voice-samples-free/_parts/
 
 # AAP evidence prototype: downloaded pages / translation drafts (local only, copyright)
 zh/timeline-evidence/.cache/
+
+# Games: uncompressed icon originals (local only, not deployed)
+zh/games/icons/source/

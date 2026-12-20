@@ -1098,9 +1098,12 @@
         const el = document.createElement('div');
         el.className = 'card';
         el.dataset.idx = String(item.idx);
-        const icon = item.data.shape
-            ? '<span class="card-emoji shape-icon shape-' + item.data.shape + '">' + (item.data.shape.indexOf('tadpole') === 0 ? '<i class="shape-legs"></i>' : '') + '</span>'
-            : '<span class="card-emoji">' + item.data.emoji + '</span>';
+        const shapeSrc = item.data.shape && window.GameIcons && GameIcons.shapeFile(item.data.shape);
+        const icon = shapeSrc
+            ? '<span class="card-emoji"><img class="game-icon" src="' + shapeSrc + '" alt=""></span>'
+            : item.data.shape
+                ? '<span class="card-emoji shape-icon shape-' + item.data.shape + '">' + (item.data.shape.indexOf('tadpole') === 0 ? '<i class="shape-legs"></i>' : '') + '</span>'
+                : '<span class="card-emoji">' + item.data.emoji + '</span>';
         el.innerHTML = icon + '<span class="card-name">' + displayName(item) + '</span>';
         if (sets[currentIndex].letter) {
             el.classList.add('letter');

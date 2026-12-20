@@ -537,9 +537,10 @@ window.SORT_SETS = [
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
             { emoji: '🥚', zh: '鸡蛋', en: 'Egg', why: '先有鸡蛋', whyEn: 'The egg comes first' },
-            { emoji: '🐣', zh: '孵化了', en: 'Hatched', why: '小鸡孵化了', whyEn: 'The chick has hatched' },
-            { emoji: '🐤', zh: '小鸡', en: 'Chick', why: '小鸡慢慢长大', whyEn: 'The chick grows bigger' },
-            { emoji: '🐔', zh: '母鸡', en: 'Hen', why: '小鸡长成母鸡，母鸡会生鸡蛋', whyEn: 'The chick grows into a hen, and the hen lays eggs' }
+            { shape: 'hatching', zh: '破壳', en: 'Hatching', why: '小鸡啄破蛋壳，钻了出来', whyEn: 'The chick pecks out of the egg' },
+            { shape: 'chick', zh: '小鸡', en: 'Chick', why: '刚孵出的小鸡毛茸茸的', whyEn: 'The newly hatched chick is fluffy' },
+            { shape: 'grown-chick', zh: '长大小鸡', en: 'Growing chick', why: '小鸡长大，开始长出羽毛', whyEn: 'The chick grows and begins to grow feathers' },
+            { shape: 'hen', zh: '母鸡', en: 'Hen', why: '小鸡长成母鸡，母鸡会生鸡蛋', whyEn: 'The chick grows into a hen, and the hen lays eggs' }
         ]
     },
     {
@@ -549,9 +550,10 @@ window.SORT_SETS = [
         title: '种子的生命周期', titleEn: 'Seed life cycle',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
-            { emoji: '🌰', zh: '种子', en: 'Seed', why: '先种下种子', whyEn: 'First, plant the seed' },
-            { emoji: '🌱', zh: '幼苗', en: 'Sprout', why: '种子发芽，长出幼苗', whyEn: 'The seed grows into a sprout' },
-            { emoji: '🌳', zh: '大树', en: 'Tree', why: '幼苗长成大树，大树会结种子', whyEn: 'The sprout grows into a tree, and the tree makes seeds' }
+            { shape: 'seed', zh: '种子', en: 'Seed', why: '先种下种子', whyEn: 'First, plant the seed' },
+            { shape: 'sprout', zh: '幼苗', en: 'Sprout', why: '种子发芽，长出幼苗', whyEn: 'The seed grows into a sprout' },
+            { shape: 'young-tree', zh: '幼树', en: 'Young tree', why: '幼苗慢慢长成幼树', whyEn: 'The sprout grows into a young tree' },
+            { shape: 'tree', zh: '大树', en: 'Tree', why: '幼树长成大树，大树会结种子', whyEn: 'The young tree grows into a tree, and the tree makes seeds' }
         ]
     },
     {
@@ -561,8 +563,8 @@ window.SORT_SETS = [
         title: '蝴蝶的生命周期', titleEn: 'Butterfly life cycle',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
-            { emoji: '⚪️', zh: '卵', en: 'Egg', why: '先是卵', whyEn: 'First comes the egg' },
-            { emoji: '🐛', zh: '毛毛虫', en: 'Caterpillar', why: '卵变成毛毛虫', whyEn: 'The egg becomes a caterpillar' },
+            { shape: 'egg-leaf', zh: '卵', en: 'Egg', why: '蝴蝶把卵产在叶子上', whyEn: 'The butterfly lays eggs on a leaf' },
+            { shape: 'caterpillar', zh: '毛毛虫', en: 'Caterpillar', why: '卵变成毛毛虫', whyEn: 'The egg becomes a caterpillar' },
             { shape: 'pupa', zh: '蛹', en: 'Cocoon', why: '毛毛虫变成蛹', whyEn: 'The caterpillar makes a cocoon' },
             { emoji: '🦋', zh: '蝴蝶', en: 'Butterfly', why: '蛹变成蝴蝶，蝴蝶会产卵', whyEn: 'The cocoon becomes a butterfly, and the butterfly lays eggs' }
         ]
@@ -574,11 +576,12 @@ window.SORT_SETS = [
         title: '青蛙的生命周期', titleEn: 'Frog life cycle',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
-            { emoji: '⚪️', zh: '卵', en: 'Egg', why: '先是卵', whyEn: 'First comes the egg' },
+            { shape: 'frog-egg', zh: '卵', en: 'Egg', why: '先是卵', whyEn: 'First comes the egg' },
             { shape: 'tadpole', zh: '蝌蚪', en: 'Tadpole', why: '卵孵出小蝌蚪', whyEn: 'The egg hatches into a tadpole' },
             { shape: 'tadpole-hind', zh: '长出后腿', en: 'Back legs', why: '蝌蚪长出两条后腿', whyEn: 'The tadpole grows two back legs' },
             { shape: 'tadpole-front', zh: '长出前腿', en: 'Front legs', why: '再长出两条前腿', whyEn: 'Then two front legs grow' },
-            { emoji: '🐸', zh: '青蛙', en: 'Frog', why: '尾巴消失变青蛙，青蛙产卵', whyEn: 'The tail disappears and it becomes a frog, then the frog lays eggs' }
+            { shape: 'young-frog', zh: '幼蛙', en: 'Young frog', why: '蝌蚪长大变成幼蛙，尾巴变短', whyEn: 'The tadpole grows into a young frog, and its tail gets shorter' },
+            { shape: 'adult-frog', zh: '青蛙', en: 'Frog', why: '幼蛙长成青蛙，青蛙产卵', whyEn: 'The young frog grows into a frog, and the frog lays eggs' }
         ]
     },
     {
