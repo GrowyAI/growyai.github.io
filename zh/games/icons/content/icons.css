@@ -1,6 +1,6 @@
 .game-icon {
-  /* Icon artwork has built-in padding; scale up 20% to match emoji visual weight. */
-  --game-icon-scale: 1.2;
+  /* Artwork has built-in padding; 1.38 = 1.2 previous boost * 1.15. */
+  --game-icon-scale: 1.38;
   display: inline-block;
   width: calc(1em * var(--game-icon-scale));
   height: calc(1em * var(--game-icon-scale));
@@ -18,4 +18,14 @@
   max-width: none;
   max-height: none;
   border-radius: 0;
+}
+
+/* Custom icons keep their authored colors; emoji-only filters must not touch them. */
+:has(> img.game-icon) {
+  filter: none !important;
+}
+:is(.display-emoji, .card-emoji, .menu-emoji, .box-emoji, .complete-emoji,
+    .settings-icon, .settings-toggle, .option-btn, .optionBtn, .panel h1,
+    #successToast, #uiModeBtn, .growy-rest-mark, .icon-grid span):has(img.game-icon) {
+  filter: none !important;
 }
