@@ -532,21 +532,21 @@ window.SORT_SETS = [
     {
         id: 'order-egg-hen', mode: 'order', cycle: true,
         name: '鸡的生命周期', nameEn: 'Chicken life cycle',
-        icons: ['🥚', '🐔'],
+        icons: ['🥚', 'hen'],
         title: '鸡的生命周期', titleEn: 'Chicken life cycle',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
             { emoji: '🥚', zh: '鸡蛋', en: 'Egg', why: '先有鸡蛋', whyEn: 'The egg comes first' },
-            { shape: 'hatching', zh: '破壳', en: 'Hatching', why: '小鸡啄破蛋壳，钻了出来', whyEn: 'The chick pecks out of the egg' },
-            { shape: 'chick', zh: '小鸡', en: 'Chick', why: '刚孵出的小鸡毛茸茸的', whyEn: 'The newly hatched chick is fluffy' },
-            { shape: 'grown-chick', zh: '长大小鸡', en: 'Growing chick', why: '小鸡长大，开始长出羽毛', whyEn: 'The chick grows and begins to grow feathers' },
+            { shape: 'hatching', zh: '孵化', en: 'Hatch', why: '小鸡从蛋里孵化出来', whyEn: 'The chick hatches from the egg' },
+            { shape: 'chick', zh: '小鸡', en: 'Chick', why: '小鸡是毛茸茸的', whyEn: 'The chick is fluffy' },
+            { shape: 'grown-chick', zh: '长大', en: 'Grow', why: '小鸡长大，长出羽毛', whyEn: 'The chick gets bigger and grows feathers' },
             { shape: 'hen', zh: '母鸡', en: 'Hen', why: '小鸡长成母鸡，母鸡会生鸡蛋', whyEn: 'The chick grows into a hen, and the hen lays eggs' }
         ]
     },
     {
         id: 'order-seed-tree', mode: 'order', cycle: true,
         name: '种子的生命周期', nameEn: 'Seed life cycle',
-        icons: ['🌰', '🌳'],
+        icons: ['seed', 'tree'],
         title: '种子的生命周期', titleEn: 'Seed life cycle',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
@@ -559,7 +559,7 @@ window.SORT_SETS = [
     {
         id: 'order-caterpillar-butterfly', mode: 'order', cycle: true,
         name: '蝴蝶的生命周期', nameEn: 'Butterfly life cycle',
-        icons: ['🐛', '🦋'],
+        icons: ['egg-leaf', '🦋'],
         title: '蝴蝶的生命周期', titleEn: 'Butterfly life cycle',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
@@ -572,16 +572,16 @@ window.SORT_SETS = [
     {
         id: 'cycle-frog', mode: 'order', cycle: true,
         name: '青蛙的生命周期', nameEn: 'Frog life cycle',
-        icons: ['⚪️', '🐸'],
+        icons: ['frog-egg', 'adult-frog'],
         title: '青蛙的生命周期', titleEn: 'Frog life cycle',
         prompt: '接下来是什么？', promptEn: 'What comes next?',
         items: [
-            { shape: 'frog-egg', zh: '卵', en: 'Egg', why: '先是卵', whyEn: 'First comes the egg' },
+            { shape: 'frog-egg', zh: '卵', en: 'Egg', why: '青蛙卵', whyEn: 'Frog eggs' },
             { shape: 'tadpole', zh: '蝌蚪', en: 'Tadpole', why: '卵孵出小蝌蚪', whyEn: 'The egg hatches into a tadpole' },
-            { shape: 'tadpole-hind', zh: '长出后腿', en: 'Back legs', why: '蝌蚪长出两条后腿', whyEn: 'The tadpole grows two back legs' },
-            { shape: 'tadpole-front', zh: '长出前腿', en: 'Front legs', why: '再长出两条前腿', whyEn: 'Then two front legs grow' },
+            { shape: 'tadpole-hind', zh: '长后腿', en: 'Back legs', why: '蝌蚪长出两条后腿', whyEn: 'The tadpole grows back legs' },
+            { shape: 'tadpole-front', zh: '长前腿', en: 'Front legs', why: '再长出两条前腿', whyEn: 'Then front legs grow' },
             { shape: 'young-frog', zh: '幼蛙', en: 'Young frog', why: '蝌蚪长大变成幼蛙，尾巴变短', whyEn: 'The tadpole grows into a young frog, and its tail gets shorter' },
-            { shape: 'adult-frog', zh: '青蛙', en: 'Frog', why: '幼蛙长成青蛙，青蛙产卵', whyEn: 'The young frog grows into a frog, and the frog lays eggs' }
+            { shape: 'adult-frog', zh: '青蛙', en: 'Frog', why: '幼蛙长成青蛙，青蛙产卵', whyEn: 'The young frog grows into an adult frog, and the frog lays eggs' }
         ]
     },
     {

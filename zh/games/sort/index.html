@@ -995,7 +995,21 @@
                     icons.appendChild(span);
                 });
             } else {
-                icons.textContent = (set.icons || []).join(' ');
+                icons.textContent = '';
+                (set.icons || []).forEach((icon, i) => {
+                    const file = window.GameIcons && window.GameIcons.shapeFile(icon);
+                    if (file) {
+                        const img = document.createElement('img');
+                        img.className = 'game-icon';
+                        img.src = file;
+                        img.alt = icon;
+                        img.draggable = false;
+                        icons.appendChild(img);
+                    } else {
+                        if (i) icons.appendChild(document.createTextNode(' '));
+                        icons.appendChild(document.createTextNode(icon));
+                    }
+                });
             }
             btn.appendChild(icons);
             const label = document.createElement('span');
