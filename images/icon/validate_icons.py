@@ -21,6 +21,7 @@ ICONS_JS = HERE / 'icons.js'
 CATEGORIES = {
     'animal', 'food', 'ui', 'people', 'nature', 'home', 'shape', 'fun',
     'transport', 'plant', 'emotion', 'clothing', 'study', 'sport', 'place', 'health',
+    'body', 'direction', 'action', 'time',
 }
 NUM_NAME = re.compile(r'^icon-(\d{4})-([a-z]+)-([a-z0-9-]+)\.png$')
 BEGIN = '/* @generated:begin */'

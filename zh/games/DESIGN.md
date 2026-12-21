@@ -166,16 +166,16 @@
 
 **资源结构**（`images/icon/`）
 
-- `icon-*.png`：340 张 256×256 透明 PNG，压缩后约 **4 MB**（原图约 19 MB）。**统一命名规则**：`icon-{4位n}-{id}.png`，其中 `id` 即 manifest 的语义 id（= `类别-含义`），如 `icon-0021-animal-butterfly.png`；编号固定 4 位补零。压缩用 256 色 FASTOCTREE 量化，视觉几乎无损；未压缩原图留在本机 `images/icon/source/`（已 gitignore，不部署、不入库）。
-- `manifest.json`：**唯一真相源**，342 条记录，字段 `n / emoji? / shape? / name / id / file / count / aliasOf?`。`id` 是语义引用键（如 `animal-cat-face`），一经入库不可改；`emoji` 或 `shape` 至少有一个（可兼有）。2 组图标有意复用同一文件，从属记录用 `aliasOf` 指向主记录 id（毛毛虫 🐛/shape、菱形 🔷/♦️）。
+- `icon-*.png`：372 张 256×256 透明 PNG，压缩后约 **4.4 MB**（原图约 19 MB）。**统一命名规则**：`icon-{4位n}-{id}.png`，其中 `id` 即 manifest 的语义 id（= `类别-含义`），如 `icon-0021-animal-butterfly.png`；编号固定 4 位补零。压缩用 256 色 FASTOCTREE 量化，视觉几乎无损；未压缩原图留在本机 `images/icon/source/`（已 gitignore，不部署、不入库）。
+- `manifest.json`：**唯一真相源**，374 条记录，字段 `n / emoji? / shape? / name / id / file / count / aliasOf?`。`id` 是语义引用键（如 `animal-cat-face`），一经入库不可改；`emoji` 或 `shape` 至少有一个（可兼有）。类别前缀见 `validate_icons.py` 的 `CATEGORIES`。2 组图标有意复用同一文件，从属记录用 `aliasOf` 指向主记录 id（毛毛虫 🐛/shape、菱形 🔷/♦️）。
 
 **编号规则**
 
 - 仍被引用的编号冻结，指向不可变。
 - 确认所有引用方（含其他使用本图标库的 repo）都不再使用时，删除 PNG 与 manifest 条目，该号可回填。
 - 新增图标优先填最小空号，无空号则顺延至最大 n+1。
-- 当前空号：198、231、237、238、318。
-- `icons.js`：**生成产物**，由 `build_icons.py` 从 manifest 生成 `MAP`（emoji/几何字形 → 文件，317 条）与 `SHAPE`（生命周期/几何 shape → 文件，32 条），夹在 `/* @generated:begin/end */` 标记内；其余为运行时逻辑，`SCALE = 1.38`（须与 CSS 同步）。运行时把文本节点里的 emoji 替换为 `<img class="game-icon">`，并 patch `CanvasRenderingContext2D.prototype.fillText` 覆盖 canvas 绘制路径。
+- 当前空号：无。
+- `icons.js`：**生成产物**，由 `build_icons.py` 从 manifest 生成 `MAP`（emoji/几何字形 → 文件，344 条）与 `SHAPE`（生命周期/几何/概念 shape → 文件，37 条），夹在 `/* @generated:begin/end */` 标记内；其余为运行时逻辑，`SCALE = 1.38`（须与 CSS 同步）。运行时把文本节点里的 emoji 替换为 `<img class="game-icon">`，并 patch `CanvasRenderingContext2D.prototype.fillText` 覆盖 canvas 绘制路径。
 - `build_icons.py`：运行 `python images/icon/build_icons.py` 重新生成 `icons.js` 的 MAP/SHAPE；幂等，勿手改生成块。
 - `validate_icons.py`：运行 `python images/icon/validate_icons.py` 做提交前体检——检查字段、唯一 n/id、文件存在、孤儿、重复 file（须声明 aliasOf）、256×256 透明、命名规则、manifest↔icons.js 同步；全绿退出码 0。
 - `icons.css`：`.game-icon` 尺寸与垂直对齐；`--game-icon-scale: 1.38`（1.2 首轮放大 × 1.15 二次放大）；含 `:has(> img.game-icon){filter:none!important}` 保证自制图标不被 emoji 降饱和规则波及。

@@ -1577,6 +1577,14 @@
     "count": 2
   },
   {
+    "n": 198,
+    "name": "石头",
+    "id": "nature-rock",
+    "file": "icon-0198-nature-rock.png",
+    "count": 0,
+    "emoji": "🪨"
+  },
+  {
     "n": 199,
     "emoji": "🍐",
     "name": "梨",
@@ -1833,6 +1841,14 @@
     "count": 1
   },
   {
+    "n": 231,
+    "name": "口",
+    "id": "body-mouth",
+    "file": "icon-0231-body-mouth.png",
+    "count": 0,
+    "emoji": "👄"
+  },
+  {
     "n": 232,
     "emoji": "💊",
     "name": "药",
@@ -1871,6 +1887,22 @@
     "id": "animal-spouting-whale",
     "file": "icon-0236-animal-spouting-whale.png",
     "count": 1
+  },
+  {
+    "n": 237,
+    "name": "眼",
+    "id": "body-eye",
+    "file": "icon-0237-body-eye.png",
+    "count": 0,
+    "emoji": "👁️"
+  },
+  {
+    "n": 238,
+    "name": "耳",
+    "id": "body-ear",
+    "file": "icon-0238-body-ear.png",
+    "count": 0,
+    "emoji": "👂"
   },
   {
     "n": 239,
@@ -2249,14 +2281,6 @@
     "count": 1
   },
   {
-    "n": 287,
-    "shape": "pupa",
-    "name": "蛹",
-    "id": "shape-pupa",
-    "file": "icon-0287-shape-pupa.png",
-    "count": 1
-  },
-  {
     "n": 286,
     "emoji": "♦️",
     "name": "菱形",
@@ -2264,6 +2288,14 @@
     "file": "icon-0167-ui-large-blue-diamond.png",
     "count": 1,
     "aliasOf": "ui-large-blue-diamond"
+  },
+  {
+    "n": 287,
+    "shape": "pupa",
+    "name": "蛹",
+    "id": "shape-pupa",
+    "file": "icon-0287-shape-pupa.png",
+    "count": 1
   },
   {
     "n": 288,
@@ -2506,6 +2538,14 @@
     "count": 1
   },
   {
+    "n": 318,
+    "name": "手",
+    "id": "body-hand",
+    "file": "icon-0318-body-hand.png",
+    "count": 0,
+    "emoji": "✋"
+  },
+  {
     "n": 319,
     "shape": "seed",
     "name": "种子",
@@ -2743,5 +2783,221 @@
     "id": "ui-octagon",
     "file": "icon-0347-ui-octagon.png",
     "count": 0
+  },
+  {
+    "n": 348,
+    "name": "头",
+    "id": "body-head",
+    "file": "icon-0348-body-head.png",
+    "count": 0,
+    "emoji": "🧠"
+  },
+  {
+    "n": 349,
+    "name": "牙",
+    "id": "body-teeth",
+    "file": "icon-0349-body-teeth.png",
+    "count": 0,
+    "emoji": "🦷"
+  },
+  {
+    "n": 350,
+    "name": "舌",
+    "id": "body-tongue",
+    "file": "icon-0350-body-tongue.png",
+    "count": 0,
+    "emoji": "👅"
+  },
+  {
+    "n": 351,
+    "name": "上",
+    "id": "direction-up",
+    "file": "icon-0351-direction-up.png",
+    "count": 0,
+    "emoji": "⬆️"
+  },
+  {
+    "n": 352,
+    "name": "下",
+    "id": "direction-down",
+    "file": "icon-0352-direction-down.png",
+    "count": 0,
+    "emoji": "⬇️"
+  },
+  {
+    "n": 353,
+    "name": "左",
+    "id": "direction-left",
+    "file": "icon-0353-direction-left.png",
+    "count": 0,
+    "emoji": "⬅️"
+  },
+  {
+    "n": 354,
+    "name": "右",
+    "id": "direction-right",
+    "file": "icon-0354-direction-right.png",
+    "count": 0,
+    "emoji": "➡️"
+  },
+  {
+    "n": 355,
+    "name": "前",
+    "id": "direction-forward",
+    "file": "icon-0355-direction-forward.png",
+    "count": 0,
+    "emoji": "⏩"
+  },
+  {
+    "n": 356,
+    "name": "后",
+    "id": "direction-back",
+    "file": "icon-0356-direction-back.png",
+    "count": 0,
+    "emoji": "⏪"
+  },
+  {
+    "n": 357,
+    "name": "我",
+    "id": "people-me",
+    "file": "icon-0357-people-me.png",
+    "count": 0,
+    "emoji": "🙋"
+  },
+  {
+    "n": 358,
+    "name": "你",
+    "id": "people-you",
+    "file": "icon-0358-people-you.png",
+    "count": 0,
+    "emoji": "👉"
+  },
+  {
+    "n": 359,
+    "name": "门",
+    "id": "home-door",
+    "file": "icon-0359-home-door.png",
+    "count": 0,
+    "emoji": "🚪"
+  },
+  {
+    "n": 360,
+    "name": "窗",
+    "id": "home-window",
+    "file": "icon-0360-home-window.png",
+    "count": 0,
+    "emoji": "🪟"
+  },
+  {
+    "n": 361,
+    "name": "灯",
+    "id": "home-lamp",
+    "file": "icon-0361-home-lamp.png",
+    "count": 0,
+    "emoji": "💡"
+  },
+  {
+    "n": 362,
+    "name": "竹",
+    "id": "plant-bamboo",
+    "file": "icon-0362-plant-bamboo.png",
+    "count": 0,
+    "emoji": "🎋"
+  },
+  {
+    "n": 363,
+    "name": "豆",
+    "id": "food-bean",
+    "file": "icon-0363-food-bean.png",
+    "count": 0,
+    "emoji": "🫘"
+  },
+  {
+    "n": 364,
+    "name": "跳",
+    "id": "action-jump",
+    "file": "icon-0364-action-jump.png",
+    "count": 0,
+    "emoji": "🦘"
+  },
+  {
+    "n": 365,
+    "name": "看",
+    "id": "action-look",
+    "file": "icon-0365-action-look.png",
+    "count": 0,
+    "emoji": "👀"
+  },
+  {
+    "n": 366,
+    "name": "说",
+    "id": "action-speak",
+    "file": "icon-0366-action-speak.png",
+    "count": 0,
+    "emoji": "🗣️"
+  },
+  {
+    "n": 367,
+    "name": "听",
+    "id": "action-listen",
+    "file": "icon-0367-action-listen.png",
+    "count": 0,
+    "shape": "listen"
+  },
+  {
+    "n": 368,
+    "name": "飞",
+    "id": "action-fly",
+    "file": "icon-0368-action-fly.png",
+    "count": 0,
+    "emoji": "🦅"
+  },
+  {
+    "n": 369,
+    "name": "今天",
+    "id": "time-today",
+    "file": "icon-0369-time-today.png",
+    "count": 0,
+    "emoji": "📆"
+  },
+  {
+    "n": 370,
+    "name": "早晨",
+    "id": "time-morning",
+    "file": "icon-0370-time-morning.png",
+    "count": 0,
+    "emoji": "🌅"
+  },
+  {
+    "n": 371,
+    "name": "东",
+    "id": "direction-east",
+    "file": "icon-0371-direction-east.png",
+    "count": 0,
+    "shape": "east"
+  },
+  {
+    "n": 372,
+    "name": "西",
+    "id": "direction-west",
+    "file": "icon-0372-direction-west.png",
+    "count": 0,
+    "shape": "west"
+  },
+  {
+    "n": 373,
+    "name": "南",
+    "id": "direction-south",
+    "file": "icon-0373-direction-south.png",
+    "count": 0,
+    "shape": "south"
+  },
+  {
+    "n": 374,
+    "name": "北",
+    "id": "direction-north",
+    "file": "icon-0374-direction-north.png",
+    "count": 0,
+    "shape": "north"
   }
 ]
