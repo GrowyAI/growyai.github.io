@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>Cat Chases Fish - Letter Tracing</title>
+    <link rel="stylesheet" href="../../../images/icon/icons.css">
+    <script src="../../../images/icon/icons.js"></script>
     <style>
         :root {
             /* 共用 token（与 DESIGN.md 同名，本页自带，不依赖其他页面） */
@@ -1452,7 +1454,7 @@
                 if (!cat || cat.items.length === 0) {
                     const tip = document.createElement('span');
                     tip.className = 'item-empty-tip';
-                    tip.textContent = 'Coming soon ✨';
+                    tip.textContent = 'Coming soon';
                     itemsEl.appendChild(tip);
                     return;
                 }

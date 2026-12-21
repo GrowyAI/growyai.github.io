@@ -363,7 +363,7 @@
   Object.keys(MAP).forEach(function (k) { byNorm[norm(k)] = MAP[k]; });
 
   var script = document.currentScript;
-  var base = script && script.src ? new URL('./', script.src).href : '../icons/content/';
+  var base = script && script.src ? new URL('./', script.src).href : '../../images/icon/';
 
   var images = Object.create(null);
   Object.keys(MAP).forEach(function (k) {

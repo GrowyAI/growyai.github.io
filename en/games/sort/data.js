@@ -2662,43 +2662,17 @@ window.SORT_SETS = [
     "cycle": true,
     "name": "Chicken life cycle",
     "nameEn": "Chicken life cycle",
-    "icons": [
-      "🥚",
-      "🐔"
-    ],
+    "icons": ["🥚", "hen"],
     "title": "Chicken life cycle",
     "titleEn": "Chicken life cycle",
     "prompt": "What comes next?",
     "promptEn": "What comes next?",
     "items": [
-      {
-        "emoji": "🥚",
-        "zh": "Egg",
-        "en": "Egg",
-        "why": "The egg comes first",
-        "whyEn": "The egg comes first"
-      },
-      {
-        "emoji": "🐣",
-        "zh": "Hatched",
-        "en": "Hatched",
-        "why": "The chick has hatched",
-        "whyEn": "The chick has hatched"
-      },
-      {
-        "emoji": "🐤",
-        "zh": "Chick",
-        "en": "Chick",
-        "why": "The chick grows bigger",
-        "whyEn": "The chick grows bigger"
-      },
-      {
-        "emoji": "🐔",
-        "zh": "Hen",
-        "en": "Hen",
-        "why": "The chick grows into a hen, and the hen lays eggs",
-        "whyEn": "The chick grows into a hen, and the hen lays eggs"
-      }
+      { "emoji": "🥚", "zh": "Egg", "en": "Egg", "why": "The egg comes first", "whyEn": "The egg comes first" },
+      { "shape": "hatching", "zh": "Hatch", "en": "Hatch", "why": "The chick hatches from the egg", "whyEn": "The chick hatches from the egg" },
+      { "shape": "chick", "zh": "Chick", "en": "Chick", "why": "The chick is fluffy", "whyEn": "The chick is fluffy" },
+      { "shape": "grown-chick", "zh": "Grow", "en": "Grow", "why": "The chick gets bigger and grows feathers", "whyEn": "The chick gets bigger and grows feathers" },
+      { "shape": "hen", "zh": "Hen", "en": "Hen", "why": "The chick grows into a hen, and the hen lays eggs", "whyEn": "The chick grows into a hen, and the hen lays eggs" }
     ]
   },
   {
@@ -2707,36 +2681,16 @@ window.SORT_SETS = [
     "cycle": true,
     "name": "Seed life cycle",
     "nameEn": "Seed life cycle",
-    "icons": [
-      "🌰",
-      "🌳"
-    ],
+    "icons": ["seed", "tree"],
     "title": "Seed life cycle",
     "titleEn": "Seed life cycle",
     "prompt": "What comes next?",
     "promptEn": "What comes next?",
     "items": [
-      {
-        "emoji": "🌰",
-        "zh": "Seed",
-        "en": "Seed",
-        "why": "First, plant the seed",
-        "whyEn": "First, plant the seed"
-      },
-      {
-        "emoji": "🌱",
-        "zh": "Sprout",
-        "en": "Sprout",
-        "why": "The seed grows into a sprout",
-        "whyEn": "The seed grows into a sprout"
-      },
-      {
-        "emoji": "🌳",
-        "zh": "Tree",
-        "en": "Tree",
-        "why": "The sprout grows into a tree, and the tree makes seeds",
-        "whyEn": "The sprout grows into a tree, and the tree makes seeds"
-      }
+      { "shape": "seed", "zh": "Seed", "en": "Seed", "why": "First, plant the seed", "whyEn": "First, plant the seed" },
+      { "shape": "sprout", "zh": "Sprout", "en": "Sprout", "why": "The seed grows into a sprout", "whyEn": "The seed grows into a sprout" },
+      { "shape": "young-tree", "zh": "Young tree", "en": "Young tree", "why": "The sprout grows into a young tree", "whyEn": "The sprout grows into a young tree" },
+      { "shape": "tree", "zh": "Tree", "en": "Tree", "why": "The young tree grows into a tree, and the tree makes seeds", "whyEn": "The young tree grows into a tree, and the tree makes seeds" }
     ]
   },
   {
@@ -2745,43 +2699,16 @@ window.SORT_SETS = [
     "cycle": true,
     "name": "Butterfly life cycle",
     "nameEn": "Butterfly life cycle",
-    "icons": [
-      "🐛",
-      "🦋"
-    ],
+    "icons": ["egg-leaf", "🦋"],
     "title": "Butterfly life cycle",
     "titleEn": "Butterfly life cycle",
     "prompt": "What comes next?",
     "promptEn": "What comes next?",
     "items": [
-      {
-        "emoji": "⚪️",
-        "zh": "Egg",
-        "en": "Egg",
-        "why": "First comes the egg",
-        "whyEn": "First comes the egg"
-      },
-      {
-        "emoji": "🐛",
-        "zh": "Caterpillar",
-        "en": "Caterpillar",
-        "why": "The egg becomes a caterpillar",
-        "whyEn": "The egg becomes a caterpillar"
-      },
-      {
-        "shape": "pupa",
-        "zh": "Cocoon",
-        "en": "Cocoon",
-        "why": "The caterpillar makes a cocoon",
-        "whyEn": "The caterpillar makes a cocoon"
-      },
-      {
-        "emoji": "🦋",
-        "zh": "Butterfly",
-        "en": "Butterfly",
-        "why": "The cocoon becomes a butterfly, and the butterfly lays eggs",
-        "whyEn": "The cocoon becomes a butterfly, and the butterfly lays eggs"
-      }
+      { "shape": "egg-leaf", "zh": "Egg", "en": "Egg", "why": "The butterfly lays eggs on a leaf", "whyEn": "The butterfly lays eggs on a leaf" },
+      { "shape": "caterpillar", "zh": "Caterpillar", "en": "Caterpillar", "why": "The egg becomes a caterpillar", "whyEn": "The egg becomes a caterpillar" },
+      { "shape": "pupa", "zh": "Cocoon", "en": "Cocoon", "why": "The caterpillar makes a cocoon", "whyEn": "The caterpillar makes a cocoon" },
+      { "emoji": "🦋", "zh": "Butterfly", "en": "Butterfly", "why": "The cocoon becomes a butterfly, and the butterfly lays eggs", "whyEn": "The cocoon becomes a butterfly, and the butterfly lays eggs" }
     ]
   },
   {
@@ -2790,50 +2717,18 @@ window.SORT_SETS = [
     "cycle": true,
     "name": "Frog life cycle",
     "nameEn": "Frog life cycle",
-    "icons": [
-      "⚪️",
-      "🐸"
-    ],
+    "icons": ["frog-egg", "adult-frog"],
     "title": "Frog life cycle",
     "titleEn": "Frog life cycle",
     "prompt": "What comes next?",
     "promptEn": "What comes next?",
     "items": [
-      {
-        "emoji": "⚪️",
-        "zh": "Egg",
-        "en": "Egg",
-        "why": "First comes the egg",
-        "whyEn": "First comes the egg"
-      },
-      {
-        "shape": "tadpole",
-        "zh": "Tadpole",
-        "en": "Tadpole",
-        "why": "The egg hatches into a tadpole",
-        "whyEn": "The egg hatches into a tadpole"
-      },
-      {
-        "shape": "tadpole-hind",
-        "zh": "Back legs",
-        "en": "Back legs",
-        "why": "The tadpole grows two back legs",
-        "whyEn": "The tadpole grows two back legs"
-      },
-      {
-        "shape": "tadpole-front",
-        "zh": "Front legs",
-        "en": "Front legs",
-        "why": "Then two front legs grow",
-        "whyEn": "Then two front legs grow"
-      },
-      {
-        "emoji": "🐸",
-        "zh": "Frog",
-        "en": "Frog",
-        "why": "The tail disappears and it becomes a frog, then the frog lays eggs",
-        "whyEn": "The tail disappears and it becomes a frog, then the frog lays eggs"
-      }
+      { "shape": "frog-egg", "zh": "Egg", "en": "Egg", "why": "Frog eggs", "whyEn": "Frog eggs" },
+      { "shape": "tadpole", "zh": "Tadpole", "en": "Tadpole", "why": "The egg hatches into a tadpole", "whyEn": "The egg hatches into a tadpole" },
+      { "shape": "tadpole-hind", "zh": "Back legs", "en": "Back legs", "why": "The tadpole grows back legs", "whyEn": "The tadpole grows back legs" },
+      { "shape": "tadpole-front", "zh": "Front legs", "en": "Front legs", "why": "Then front legs grow", "whyEn": "Then front legs grow" },
+      { "shape": "young-frog", "zh": "Young frog", "en": "Young frog", "why": "The tadpole grows into a young frog, and its tail gets shorter", "whyEn": "The tadpole grows into a young frog, and its tail gets shorter" },
+      { "shape": "adult-frog", "zh": "Frog", "en": "Frog", "why": "The young frog grows into an adult frog, and the frog lays eggs", "whyEn": "The young frog grows into an adult frog, and the frog lays eggs" }
     ]
   },
   {

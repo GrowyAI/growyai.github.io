@@ -634,8 +634,8 @@
         .growy-rest-form input { width:80px; padding:7px 8px; font:inherit; font-size:15px; border:1px solid #dfe3e1; border-radius:8px; text-align:center; }
         .growy-rest-msg { font-size:13px; color:#b07a7a; min-height:18px; margin-top:6px; }
 </style>
-<link rel="stylesheet" href="../icons/content/icons.css">
-<script src="../icons/content/icons.js"></script>
+<link rel="stylesheet" href="../../../images/icon/icons.css">
+<script src="../../../images/icon/icons.js"></script>
 </head>
 <body>
 <div class="app">
@@ -1090,10 +1090,10 @@
             fillOrderTray();
             say(loc(set.prompt, set.promptEn));
         } else {
-            dom.boxLeftIcon.textContent = (set.icons && set.icons[0]) || '';
+            setBoxIcon(dom.boxLeftIcon, set.icons && set.icons[0]);
             dom.boxLeftName.textContent = loc(set.left.name, set.left.nameEn);
             dom.boxLeftHint.textContent = hintText(loc(set.left.hint, set.left.hintEn));
-            dom.boxRightIcon.textContent = (set.icons && set.icons[1]) || '';
+            setBoxIcon(dom.boxRightIcon, set.icons && set.icons[1]);
             dom.boxRightName.textContent = loc(set.right.name, set.right.nameEn);
             dom.boxRightHint.textContent = hintText(loc(set.right.hint, set.right.hintEn));
             dom.boxLeftItems.innerHTML = '';
@@ -1105,6 +1105,15 @@
             roundItems = shuffle(inner.concat(outer)).map((data, idx) => ({ data, idx, placed: false, el: null }));
             roundItems.forEach(item => dom.tray.appendChild(createCard(item)));
             say(lang === 'en' ? set.left.nameEn + ' or ' + set.right.nameEn + '?' : set.left.name + '还是' + set.right.name + '？');
+        }
+    }
+
+    function setBoxIcon(el, icon) {
+        const file = icon && window.GameIcons && window.GameIcons.shapeFile(icon);
+        if (file) {
+            el.innerHTML = '<img class="game-icon" src="' + file + '" alt="">';
+        } else {
+            el.textContent = icon || '';
         }
     }
 

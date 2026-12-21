@@ -16,7 +16,7 @@
 
 **必须保留的产品特征**
 
-- 图标是内容主体，也是这个产品的重点：**游戏内与大厅卡片图标统一使用自制图标**（`icons/content/`），不再使用原生 emoji；数据文件里的 emoji 字符保留作为回退与语义键，由运行时替换。详见 §4.6。
+- 图标是内容主体，也是这个产品的重点：**游戏内与大厅卡片图标统一使用自制图标**（`images/icon/`），不再使用原生 emoji；数据文件里的 emoji 字符保留作为回退与语义键，由运行时替换。详见 §4.6。
 - 4 个游戏各自独立：单文件 `index.html` + 内联 CSS/JS，`file://` 双击可用，可单独搬运或删除。
 - 玩法逻辑、关卡数据、判题规则一律不动。
 
@@ -162,16 +162,17 @@
 
 原生 emoji 的饱和度、字形、跨平台渲染都不可控，因此改用**统一风格的自制图标**。风格为描边 + 低饱和填色，与 §1 的淡雅基调一致。
 
-**资源结构**（`zh/games/icons/content/`）
+**资源结构**（`images/icon/`）
 
-- `icon-*.png`：343 张 256×256 透明 PNG，压缩后约 **4 MB**（原图约 19 MB）。按语义命名，如 `icon-21-animal-butterfly.png`。压缩用 256 色 FASTOCTREE 量化（`compress_icons.py`），视觉几乎无损；未压缩原图留在本机 `zh/games/icons/source/`（已 gitignore，不部署、不入库），需要重新压缩时从那里取。
+- `icon-*.png`：343 张 256×256 透明 PNG，压缩后约 **4 MB**（原图约 19 MB）。按语义命名，如 `icon-21-animal-butterfly.png`。压缩用 256 色 FASTOCTREE 量化（`compress_icons.py`），视觉几乎无损；未压缩原图留在本机 `images/icon/source/`（已 gitignore，不部署、不入库），需要重新压缩时从那里取。
 - `icon-shape-*.png`：生命周期专用图标，树/蝴蝶/鸡/青蛙四组，含卵、蝌蚪、后腿、前腿、幼蛙、成蛙等中间态。
 - `manifest.json`：345 条记录，字段 `n / emoji|shape / name / id / file / count`。一个菱形图标被两条记录复用。`n` 的 231（红发，用户要求留空）、318（旧蝌蚪，被新图覆盖）为历史缺口，**不是缺图**。
 - `icons.css`：`.game-icon` 尺寸与垂直对齐；`--game-icon-scale: 1.38`（1.2 首轮放大 × 1.15 二次放大）；含 `:has(> img.game-icon){filter:none!important}` 保证自制图标不被 emoji 降饱和规则波及。
 - `icons.js`：`MAP`（emoji/几何字形 → 文件）、`SHAPE`（生命周期与几何图形 shape → 文件）、`SCALE = 1.38`（须与 CSS 同步）。运行时把文本节点里的 emoji 替换为 `<img class="game-icon">`，并 patch `CanvasRenderingContext2D.prototype.fillText` 覆盖 canvas 绘制路径。
 - 185 已从「向上指」重做为「点击」。另新增一批 14 张几何图形图标（六/五/八边形、椭圆、长方形、平行四边形、梯形、半圆，以及球体/正方体/长方体/圆柱体/圆锥体/四棱锥）：先入库备用，`trace` 的 ⬡/⬠/⬭/▭/▱/⏢ 已接入 `MAP`；`words` 分类暂不改。
+- 英文页已全量接入同一套图标：`en/games/sort/data.js` 的鸡/树/蝴蝶/青蛙生命周期改用 `shape`，`en/games/sort/index.html` 与中文版一样用 `GameIcons.shapeFile()` 渲染菜单/卡片/筐图标；`en/games/trace` 的 `Coming soon ✨` 去掉 ✨。仅 🦰 红发按原约定留空。
 
-**接入方式**：大厅 + 五个游戏页在 `<head>` 各注入两行相对路径引用（`icons/content/icons.css`、`icons/content/icons.js`）。数据文件里的 emoji 字符**保持原样**，由运行时替换，不改写业务数据。
+**接入方式**：zh/en 大厅 + 五个游戏页在 `<head>` 各注入两行相对路径引用（`images/icon/icons.css`、`images/icon/icons.js`）。数据文件里的 emoji 字符**保持原样**，由运行时替换，不改写业务数据。
 
 **关键约束**
 
