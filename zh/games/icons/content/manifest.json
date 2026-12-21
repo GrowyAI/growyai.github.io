@@ -538,9 +538,9 @@
   {
     "n": 68,
     "emoji": "🐛",
-    "name": "小虫",
+    "name": "毛毛虫",
     "id": "animal-bug",
-    "file": "icon-68-animal-bug.png",
+    "file": "icon-shape-caterpillar.png",
     "count": 4
   },
   {
@@ -1474,9 +1474,9 @@
   {
     "n": 185,
     "emoji": "👆",
-    "name": "向上指",
-    "id": "emotion-backhand-index-pointing-up",
-    "file": "icon-185-emotion-backhand-index-pointing-up.png",
+    "name": "点击",
+    "id": "ui-click",
+    "file": "icon-185-ui-click.png",
     "count": 2
   },
   {
@@ -2646,5 +2646,117 @@
     "id": "shape-tadpole-front",
     "file": "icon-shape-tadpole-front.png",
     "count": 1
+  },
+  {
+    "n": 334,
+    "emoji": "⬡",
+    "name": "六边形",
+    "id": "ui-hexagon",
+    "file": "icon-334-ui-hexagon.png",
+    "count": 1
+  },
+  {
+    "n": 335,
+    "emoji": "⬠",
+    "name": "五边形",
+    "id": "ui-pentagon",
+    "file": "icon-335-ui-pentagon.png",
+    "count": 1
+  },
+  {
+    "n": 336,
+    "emoji": "⬭",
+    "name": "椭圆形",
+    "id": "ui-ellipse",
+    "file": "icon-336-ui-ellipse.png",
+    "count": 1
+  },
+  {
+    "n": 337,
+    "emoji": "▭",
+    "name": "长方形",
+    "id": "ui-rectangle",
+    "file": "icon-337-ui-rectangle.png",
+    "count": 1
+  },
+  {
+    "n": 338,
+    "emoji": "▱",
+    "name": "平行四边形",
+    "id": "ui-parallelogram",
+    "file": "icon-338-ui-parallelogram.png",
+    "count": 0
+  },
+  {
+    "n": 339,
+    "emoji": "⏢",
+    "name": "梯形",
+    "id": "ui-trapezoid",
+    "file": "icon-339-ui-trapezoid.png",
+    "count": 0
+  },
+  {
+    "n": 340,
+    "shape": "sphere",
+    "name": "球体",
+    "id": "shape-sphere",
+    "file": "icon-340-shape-sphere.png",
+    "count": 0
+  },
+  {
+    "n": 341,
+    "shape": "cube",
+    "name": "正方体",
+    "id": "shape-cube",
+    "file": "icon-341-shape-cube.png",
+    "count": 0
+  },
+  {
+    "n": 342,
+    "shape": "cuboid",
+    "name": "长方体",
+    "id": "shape-cuboid",
+    "file": "icon-342-shape-cuboid.png",
+    "count": 0
+  },
+  {
+    "n": 343,
+    "shape": "cylinder",
+    "name": "圆柱体",
+    "id": "shape-cylinder",
+    "file": "icon-343-shape-cylinder.png",
+    "count": 0
+  },
+  {
+    "n": 344,
+    "shape": "cone",
+    "name": "圆锥体",
+    "id": "shape-cone",
+    "file": "icon-344-shape-cone.png",
+    "count": 0
+  },
+  {
+    "n": 345,
+    "shape": "square-pyramid",
+    "name": "四棱锥",
+    "id": "shape-square-pyramid",
+    "file": "icon-345-shape-square-pyramid.png",
+    "count": 0
+  },
+  {
+    "n": 346,
+    "shape": "semicircle",
+    "name": "半圆",
+    "id": "ui-semicircle",
+    "file": "icon-346-ui-semicircle.png",
+    "count": 0
+  },
+  {
+    "n": 347,
+    "shape": "octagon",
+    "name": "八边形",
+    "id": "ui-octagon",
+    "file": "icon-347-ui-octagon.png",
+    "count": 0
   }
 ]

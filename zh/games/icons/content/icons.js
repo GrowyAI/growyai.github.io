@@ -70,7 +70,7 @@
   "🚢": { name: "轮船", file: "icon-65-transport-ship.png" },
   "👶": { name: "婴儿", file: "icon-66-people-baby.png" },
   "🛝": { name: "滑梯", file: "icon-67-sport-playground-slide.png" },
-  "🐛": { name: "小虫", file: "icon-68-animal-bug.png" },
+  "🐛": { name: "毛毛虫", file: "icon-shape-caterpillar.png" },
   "🐼": { name: "熊猫", file: "icon-69-animal-panda.png" },
   "🐷": { name: "猪", file: "icon-70-animal-pig-face.png" },
   "🐴": { name: "马", file: "icon-71-animal-horse-face.png" },
@@ -190,7 +190,7 @@
   "🎨": { name: "调色板", file: "icon-182-fun-artist-palette.png" },
   "🎵": { name: "音符", file: "icon-183-fun-musical-note.png" },
   "🥶": { name: "寒冷", file: "icon-184-emotion-cold-face.png" },
-  "👆": { name: "向上指", file: "icon-185-emotion-backhand-index-pointing-up.png" },
+  "👆": { name: "点击", file: "icon-185-ui-click.png" },
   "😢": { name: "哭泣", file: "icon-186-emotion-crying-face.png" },
   "💗": { name: "粉色圆形", file: "icon-187-emotion-growing-heart.png" },
   "🤗": { name: "拥抱", file: "icon-188-emotion-smiling-face-with-open-hands.png" },
@@ -324,9 +324,20 @@
   "🍆": { name: "茄子", file: "icon-314-food-eggplant.png" },
   "🥦": { name: "西兰花", file: "icon-315-food-broccoli.png" },
   "🥒": { name: "黄瓜", file: "icon-316-food-cucumber.png" },
+  "⬡": { name: "六边形", file: "icon-334-ui-hexagon.png" },
+  "⬠": { name: "五边形", file: "icon-335-ui-pentagon.png" },
+  "⬭": { name: "椭圆形", file: "icon-336-ui-ellipse.png" },
+  "▭": { name: "长方形", file: "icon-337-ui-rectangle.png" },
+  "▱": { name: "平行四边形", file: "icon-338-ui-parallelogram.png" },
+  "⏢": { name: "梯形", file: "icon-339-ui-trapezoid.png" },
 
   };
-  var SHAPE = { pupa: 'icon-shape-pupa.png', 'frog-egg': 'icon-shape-frog-egg.png', 'seed': 'icon-shape-seed.png', 'sprout': 'icon-shape-sprout.png', 'young-tree': 'icon-shape-young-tree.png', 'tree': 'icon-shape-tree.png', 'egg-leaf': 'icon-shape-egg-leaf.png', 'caterpillar': 'icon-shape-caterpillar.png', 'hen': 'icon-shape-hen.png', 'hatching': 'icon-shape-hatching.png', 'chick': 'icon-shape-chick.png', 'grown-chick': 'icon-shape-grown-chick.png', 'tadpole': 'icon-shape-tadpole.png', 'tadpole-hind': 'icon-shape-tadpole-hind.png', 'tadpole-front': 'icon-shape-tadpole-front.png', 'young-frog': 'icon-shape-young-frog.png', 'adult-frog': 'icon-shape-adult-frog.png' };
+  var SHAPE = { pupa: 'icon-shape-pupa.png', 'frog-egg': 'icon-shape-frog-egg.png', 'seed': 'icon-shape-seed.png', 'sprout': 'icon-shape-sprout.png', 'young-tree': 'icon-shape-young-tree.png', 'tree': 'icon-shape-tree.png', 'egg-leaf': 'icon-shape-egg-leaf.png', 'caterpillar': 'icon-shape-caterpillar.png', 'hen': 'icon-shape-hen.png', 'hatching': 'icon-shape-hatching.png', 'chick': 'icon-shape-chick.png', 'grown-chick': 'icon-shape-grown-chick.png', 'tadpole': 'icon-shape-tadpole.png', 'tadpole-hind': 'icon-shape-tadpole-hind.png', 'tadpole-front': 'icon-shape-tadpole-front.png', 'young-frog': 'icon-shape-young-frog.png', 'adult-frog': 'icon-shape-adult-frog.png',
+    'click': 'icon-185-ui-click.png', 'hexagon': 'icon-334-ui-hexagon.png', 'pentagon': 'icon-335-ui-pentagon.png',
+    'ellipse': 'icon-336-ui-ellipse.png', 'rectangle': 'icon-337-ui-rectangle.png', 'parallelogram': 'icon-338-ui-parallelogram.png',
+    'trapezoid': 'icon-339-ui-trapezoid.png', 'sphere': 'icon-340-shape-sphere.png', 'cube': 'icon-341-shape-cube.png',
+    'cuboid': 'icon-342-shape-cuboid.png', 'cylinder': 'icon-343-shape-cylinder.png', 'cone': 'icon-344-shape-cone.png',
+    'square-pyramid': 'icon-345-shape-square-pyramid.png', 'semicircle': 'icon-346-ui-semicircle.png', 'octagon': 'icon-347-ui-octagon.png' };
 
 
   var SCALE = 1.38; // match the CSS visual-size boost for inline icons
