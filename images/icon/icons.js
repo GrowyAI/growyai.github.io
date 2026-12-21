@@ -361,22 +361,6 @@
 
   var SCALE = 1.38; // match the CSS visual-size boost for inline icons
 
-  // Canvas elements in some games carry filter:saturate(.85). Compensate when
-  // painting custom icons so they keep their authored colors.
-  var satBoost = null;
-  function saturationBoost() {
-    if (satBoost !== null) return satBoost;
-    satBoost = 1;
-    var canvas = document.querySelector('canvas');
-    if (!canvas || !window.getComputedStyle) return satBoost;
-    var f = window.getComputedStyle(canvas).filter || '';
-    var m = /saturate\(\s*([\d.]+)\s*\)/.exec(f);
-    if (!m) return satBoost;
-    var v = parseFloat(m[1]);
-    if (v > 0 && v < 1) satBoost = Math.min(2, 1 / v);
-    return satBoost;
-  }
-
   var norm = function (s) { return String(s).replace(/\uFE0F/g, ''); };
   var byNorm = Object.create(null);
   Object.keys(MAP).forEach(function (k) { byNorm[norm(k)] = MAP[k]; });
@@ -461,10 +445,7 @@
     if (!img || !img.complete || !img.naturalWidth) return false;
     var s = size * SCALE;
     ctx.save();
-    var prevFilter = ctx.filter;
-    ctx.filter = 'saturate(' + saturationBoost() + ')';
     ctx.drawImage(img, x - s / 2, y - s / 2, s, s);
-    ctx.filter = prevFilter;
     ctx.restore();
     return true;
   }
@@ -479,10 +460,7 @@
       ctx.scale(scale, scale);
       if (img && img.complete && img.naturalWidth) {
         var s = fontSize * 1.28 * SCALE;
-        var prevFilter = ctx.filter;
-        ctx.filter = 'saturate(' + saturationBoost() + ')';
         ctx.drawImage(img, (box - s) / 2, (box - s) / 2, s, s);
-        ctx.filter = prevFilter;
       } else {
         ctx.font = fontSize + 'px sans-serif';
         ctx.textAlign = 'center';
@@ -506,10 +484,7 @@
     var dx = align === 'center' ? x - size / 2 : (align === 'right' || align === 'end' ? x - size : x);
     var baseline = this.textBaseline || 'alphabetic';
     var dy = baseline === 'middle' ? y - size / 2 : (baseline === 'top' || baseline === 'hanging' ? y : y - size);
-    var prevFilter = this.filter;
-    this.filter = 'saturate(' + saturationBoost() + ')';
     this.drawImage(img, dx, dy, size, size);
-    this.filter = prevFilter;
     return;
   };
 
