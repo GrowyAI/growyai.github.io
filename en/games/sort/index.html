@@ -965,7 +965,12 @@
                 if (next.binary || next.nested || next.order) allowed = next;
             }
         } catch (e) {}
-        sets.filter(set => allowed[set.mode]).forEach((set, index) => {
+        dom.sectionBinary.hidden = dom.menuGrid.hidden = !allowed.binary;
+        dom.sectionNested.hidden = dom.nestedGrid.hidden = !allowed.nested;
+        dom.sectionOrder.hidden = dom.orderGrid.hidden = !allowed.order;
+        sets.forEach((set, index) => {
+            const modeKey = set.mode === 'nested' ? 'nested' : set.mode === 'order' ? 'order' : 'binary';
+            if (!allowed[modeKey]) return;
             const btn = document.createElement('button');
             btn.className = 'menu-btn';
             const icons = document.createElement('span');
