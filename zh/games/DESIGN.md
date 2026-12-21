@@ -4,6 +4,8 @@
 > 本文是**约定文档，不是代码依赖**：页面不引用它，它也不被任何页面加载。
 > 建立于 2026-11-08，第 1 版。
 
+> ⚠️ **字词数据（words / trace / sort 的选字与排序）不在本文范围**，以私有仓库 `GrowyAI/chinese-language-priority` 为唯一数据源。改动字词前先读该仓库的 `AGENTS.md`，来源见 `PROVENANCE.md`，规则见 `RULES.md`，近期改动见 `CHANGELOG.md`。本文只管视觉。
+
 ---
 
 ## 1. 目标与边界
@@ -164,11 +166,18 @@
 
 **资源结构**（`images/icon/`）
 
-- `icon-*.png`：343 张 256×256 透明 PNG，压缩后约 **4 MB**（原图约 19 MB）。按语义命名，如 `icon-21-animal-butterfly.png`。压缩用 256 色 FASTOCTREE 量化（`compress_icons.py`），视觉几乎无损；未压缩原图留在本机 `images/icon/source/`（已 gitignore，不部署、不入库），需要重新压缩时从那里取。
-- `icon-shape-*.png`：生命周期专用图标，树/蝴蝶/鸡/青蛙四组，含卵、蝌蚪、后腿、前腿、幼蛙、成蛙等中间态。
-- `manifest.json`：345 条记录，字段 `n / emoji|shape / name / id / file / count`。一个菱形图标被两条记录复用。`n` 的 231（红发，用户要求留空）、318（旧蝌蚪，被新图覆盖）为历史缺口，**不是缺图**。
+- `icon-*.png`：340 张 256×256 透明 PNG，压缩后约 **4 MB**（原图约 19 MB）。**统一命名规则**：`icon-{4位n}-{id}.png`，其中 `id` 即 manifest 的语义 id（= `类别-含义`），如 `icon-0021-animal-butterfly.png`；编号固定 4 位补零。压缩用 256 色 FASTOCTREE 量化，视觉几乎无损；未压缩原图留在本机 `images/icon/source/`（已 gitignore，不部署、不入库）。
+- `manifest.json`：**唯一真相源**，342 条记录，字段 `n / emoji? / shape? / name / id / file / count / aliasOf?`。`id` 是语义引用键（如 `animal-cat-face`），一经入库不可改；`emoji` 或 `shape` 至少有一个（可兼有）。2 组图标有意复用同一文件，从属记录用 `aliasOf` 指向主记录 id（毛毛虫 🐛/shape、菱形 🔷/♦️）。
+
+**编号稳定性与回填规则**
+
+- **稳定性判据是「是否被引用」，不是「是否曾经存在过」**：已发布、被页面/下游引用的编号，其指向不可变；从未被引用的空号（含生成失误留下的缺口）可以回填给新图标，不影响任何已有引用。
+- **分配顺序**：新增图标优先填最小空号，空号用完再顺延到当前最大 n+1。允许犯错后删图回填，不必永远留缺口。
+- 当前空号：198、231、237、238、318（231 红发留空、318 旧蝌蚪被覆盖、198/237/238 零引用僵尸已清理）。这些号从未进入对外引用，均可回填。
+- `icons.js`：**生成产物**，由 `build_icons.py` 从 manifest 生成 `MAP`（emoji/几何字形 → 文件，317 条）与 `SHAPE`（生命周期/几何 shape → 文件，32 条），夹在 `/* @generated:begin/end */` 标记内；其余为运行时逻辑，`SCALE = 1.38`（须与 CSS 同步）。运行时把文本节点里的 emoji 替换为 `<img class="game-icon">`，并 patch `CanvasRenderingContext2D.prototype.fillText` 覆盖 canvas 绘制路径。
+- `build_icons.py`：运行 `python images/icon/build_icons.py` 重新生成 `icons.js` 的 MAP/SHAPE；幂等，勿手改生成块。
+- `validate_icons.py`：运行 `python images/icon/validate_icons.py` 做提交前体检——检查字段、唯一 n/id、文件存在、孤儿、重复 file（须声明 aliasOf）、256×256 透明、命名规则、manifest↔icons.js 同步；全绿退出码 0。
 - `icons.css`：`.game-icon` 尺寸与垂直对齐；`--game-icon-scale: 1.38`（1.2 首轮放大 × 1.15 二次放大）；含 `:has(> img.game-icon){filter:none!important}` 保证自制图标不被 emoji 降饱和规则波及。
-- `icons.js`：`MAP`（emoji/几何字形 → 文件）、`SHAPE`（生命周期与几何图形 shape → 文件）、`SCALE = 1.38`（须与 CSS 同步）。运行时把文本节点里的 emoji 替换为 `<img class="game-icon">`，并 patch `CanvasRenderingContext2D.prototype.fillText` 覆盖 canvas 绘制路径。
 - 185 已从「向上指」重做为「点击」。另新增一批 14 张几何图形图标（六/五/八边形、椭圆、长方形、平行四边形、梯形、半圆，以及球体/正方体/长方体/圆柱体/圆锥体/四棱锥）：先入库备用，`trace` 的 ⬡/⬠/⬭/▭/▱/⏢ 已接入 `MAP`；`words` 分类暂不改。
 - 英文页已全量接入同一套图标：`en/games/sort/data.js` 的鸡/树/蝴蝶/青蛙生命周期改用 `shape`，`en/games/sort/index.html` 与中文版一样用 `GameIcons.shapeFile()` 渲染菜单/卡片/筐图标；`en/games/trace` 的 `Coming soon ✨` 去掉 ✨。仅 🦰 红发按原约定留空。
 
@@ -179,9 +188,9 @@
 - 缩放比例只有两个值：CSS `--game-icon-scale` 和 JS `SCALE`，改尺寸时两处必须同步。
 - 自制图标保留作者原色，**不套 emoji 的 `saturate(.85)` 降饱和滤镜**；CSS 用 `:has(img.game-icon)` 关闭继承的 filter，canvas 用临时 `ctx.filter = 'saturate(boost)'` 抵消页面级滤镜。
 - 生命周期等非 emoji 阶段用 `shape:` 字段声明；`sort/index.html` 的卡片渲染先查 `GameIcons.shapeFile(shape)`，有图标则输出 `<img>`，否则回退原 CSS 形状。
-- 新增图标只做三件事：加 PNG、`manifest.json` 追加条目、`icons.js` 的 `MAP` 或 `SHAPE` 加映射。不要改页面里的业务数据。
+- **新增图标流程**：取最小空号（无空号则顺延最大 n+1）→ 按 `icon-{4位n}-{类别}-{含义}.png` 加 PNG → 在 `manifest.json` 追加一条记录（唯一 `n`、`id`、`emoji` 或 `shape`、`name`、`file`、`count`）→ 跑 `python images/icon/build_icons.py` → 跑 `python images/icon/validate_icons.py` 全绿 → 提交。不改页面业务数据，不手改 `icons.js`。
 
-**容量**：Cloudflare Pages 免费版上限 20,000 文件 / 单文件 25 MiB；当前 330 张 PNG 共约 **4 MB**（压缩后），单文件最大 25 KB。图标为外部文件按需加载，HTML 不内联，页面本身不变重。原图 19 MB 不入库、不部署。
+**容量**：Cloudflare Pages 免费版上限 20,000 文件 / 单文件 25 MiB；当前 340 张 PNG 共约 **4 MB**（压缩后），单文件最大 25 KB。图标为外部文件按需加载，HTML 不内联，页面本身不变重。原图 19 MB 不入库、不部署。
 
 ---
 
