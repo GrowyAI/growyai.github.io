@@ -590,6 +590,7 @@
         let fishIndex = 0;
         let isDragging = false;
         let isSuccess = false;
+        let successStart = 0;            // 全部写完的时刻，用于驱动柔和发光
         let strokeTransitionLock = false; // 一笔写完后短暂停顿，锁住输入，营造"歇一下再写下一笔"的节奏
 
         const FISH_LEAD_POINTS = 40;
@@ -638,6 +639,17 @@
         const HUNTER_GRAB_SCALE = 67 / 62; // 抓取放大沿用原本 62→67px 的 8% 幅度
         const PREY_FONT_SIZE = 30;        // 被追图标字号，比猎手小一圈
         const HANZI_UI_SCALE = 0.8;       // 汉字笔画密，笔画粗细与追逐图标相对其它分类缩 20%
+        const SUCCESS_GLOW_DUR = 0.9;     // 完成后笔画柔和发光的时长（秒，sin 半波，升到峰值再回落）
+        const SUCCESS_GLOW_LIFT = 0.45;   // 发光峰值向白色提亮的比例
+        const SUCCESS_HOLD = 1.0;         // 发光恢复正常后停留多久再进入下一轮（秒）
+
+        function lightenHex(hex, amt) {
+            const n = parseInt(hex.slice(1), 16);
+            const r = Math.round(((n >> 16) & 255) + (255 - ((n >> 16) & 255)) * amt);
+            const g = Math.round(((n >> 8) & 255) + (255 - ((n >> 8) & 255)) * amt);
+            const b = Math.round((n & 255) + (255 - (n & 255)) * amt);
+            return 'rgb(' + r + ',' + g + ',' + b + ')';
+        }
 
         // 字形只在字符变化时栅格化一次（切图案、汉字换笔画号），稳态每帧不再调用 fillText。
         // 2× 超采样让缩放/旋转后的边缘仍然平滑；画布上的 CSS filter 照常作用于整块画布，降饱和不变。
@@ -659,24 +671,25 @@
             else img.addEventListener('load', paint, { once: true });
         }
         function bakeSprite(text, fontSize) {
+            // 汉字数字模块的带圈数字 ①-⑩：暗红粗体并单独放大 30%
+            const circled = /^[①-⑳]$/.test(text);
+            const drawSize = circled ? fontSize * 1.3 : fontSize;
             const key = text + '@' + fontSize;
             let sprite = spriteCache.get(key);
             if (sprite) return sprite;
-            const box = Math.ceil(fontSize * 1.6);
+            const box = Math.ceil(drawSize * 1.6);
             const off = document.createElement('canvas');
             off.width = off.height = box * SPRITE_SS;
             const shapeSrc = window.GameIcons && window.GameIcons.shapeFile(text);
             const iconFileSrc = /^icon-\d{4}-.*\.png$/.test(text) ? '../../../images/icon/' + text : null;
             if (shapeSrc || iconFileSrc) {
-                bakeShapeInto(off, shapeSrc || iconFileSrc, fontSize, box);
+                bakeShapeInto(off, shapeSrc || iconFileSrc, drawSize, box);
             } else if (window.GameIcons && window.GameIcons.lookup(text)) {
-                window.GameIcons.bakeInto(off, text, fontSize, box, SPRITE_SS);
+                window.GameIcons.bakeInto(off, text, drawSize, box, SPRITE_SS);
             } else {
                 const c = off.getContext('2d');
                 c.scale(SPRITE_SS, SPRITE_SS);
-                // 汉字数字模块的带圈数字 ①-⑩：暗红粗体，孩子一眼对应笔画数
-                const circled = /^[①-⑳]$/.test(text);
-                c.font = (circled ? '700 ' : '') + fontSize + 'px sans-serif';
+                c.font = (circled ? '700 ' : '') + drawSize + 'px sans-serif';
                 c.fillStyle = circled ? '#A63B3B' : '#000';
                 c.textAlign = 'center';
                 c.textBaseline = 'middle';
@@ -1402,11 +1415,12 @@
                                 }
                             }, 500);
                         } else {
-                            // 全部完成
+                            // 全部完成：柔和发光渐升渐落，恢复正常后再停 1 秒进入下一轮
                             isSuccess = true;
+                            successStart = performance.now();
                             setTimeout(() => {
                                 startGame(currentShape);
-                            }, 1500);
+                            }, (SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000);
                         }
                     }
                 }
@@ -1455,6 +1469,9 @@
             catBreath += (catBreathTarget - catBreath) * ease;
             const catGrabTarget = isDragging ? HUNTER_GRAB_SCALE : 1;
             catGrab += (catGrabTarget - catGrab) * ease;
+            // 完成态柔和发光：sin 半波，0→峰值→0，之后保持原色 1 秒
+            const glowT = isSuccess ? (timestamp - successStart) / 1000 : 99;
+            const glow = glowT < SUCCESS_GLOW_DUR ? Math.sin(Math.PI * glowT / SUCCESS_GLOW_DUR) : 0;
 
             // 字形只在字符变化时重新烘焙；命中缓存时这里只是两次查表
             // 汉字形状复杂，笔画粗细与追逐图标统一按 HANZI_UI_SCALE 缩小
@@ -1497,13 +1514,17 @@
                 }
                 ctx.restore();
 
-                // 2. 彩笔涂色轨迹
+                // 2. 彩笔涂色轨迹（完成时亮度渐升渐落，柔和发光）
                 ctx.save();
                 ctx.globalAlpha = 1.0;
-                ctx.strokeStyle = pathColor;
+                ctx.strokeStyle = glow > 0 ? lightenHex(pathColor, glow * SUCCESS_GLOW_LIFT) : pathColor;
                 ctx.lineWidth = INK_WIDTH * uiScale;
                 ctx.lineCap = "round";
                 ctx.lineJoin = "round";
+                if (glow > 0) {
+                    ctx.shadowColor = pathColor;
+                    ctx.shadowBlur = glow * 18;
+                }
 
                 // 已完成笔画
                 for (let s = 0; s < currentStrokeIndex; s++) {
