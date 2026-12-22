@@ -66,10 +66,11 @@
   {
     "n": 9,
     "emoji": "🌿",
-    "name": "草本植物",
-    "id": "plant-herb",
-    "file": "icon-0009-plant-herb.png",
-    "count": 10
+    "name": "小草",
+    "id": "plant-grass",
+    "file": "icon-0009-plant-grass.png",
+    "count": 10,
+    "shape": "grass"
   },
   {
     "n": 10,
@@ -1122,7 +1123,7 @@
   {
     "n": 141,
     "emoji": "🗄️",
-    "name": "文件柜",
+    "name": "柜子",
     "id": "home-file-cabinet",
     "file": "icon-0141-home-file-cabinet.png",
     "count": 2
@@ -2999,5 +3000,165 @@
     "file": "icon-0374-direction-north.png",
     "count": 0,
     "shape": "north"
+  },
+  {
+    "n": 375,
+    "shape": "farmland",
+    "name": "农田",
+    "id": "place-farmland",
+    "file": "icon-0375-place-farmland.png",
+    "count": 0
+  },
+  {
+    "n": 376,
+    "shape": "sit",
+    "name": "坐",
+    "id": "action-sit",
+    "file": "icon-0376-action-sit.png",
+    "count": 0
+  },
+  {
+    "n": 377,
+    "shape": "table",
+    "name": "桌子",
+    "id": "home-table",
+    "file": "icon-0377-home-table.png",
+    "count": 0
+  },
+  {
+    "n": 378,
+    "shape": "eat",
+    "name": "吃",
+    "id": "action-eat",
+    "file": "icon-0378-action-eat.png",
+    "count": 0
+  },
+  {
+    "n": 379,
+    "shape": "put-on-socks",
+    "name": "穿袜子",
+    "id": "action-put-on-socks",
+    "file": "icon-0379-action-put-on-socks.png",
+    "count": 0
+  },
+  {
+    "n": 380,
+    "shape": "wood",
+    "name": "木头",
+    "id": "nature-wood",
+    "file": "icon-0380-nature-wood.png",
+    "count": 0
+  },
+  {
+    "n": 381,
+    "shape": "woods",
+    "name": "树林",
+    "id": "nature-woods",
+    "file": "icon-0381-nature-woods.png",
+    "count": 0
+  },
+  {
+    "n": 382,
+    "shape": "soil",
+    "name": "土",
+    "id": "nature-soil",
+    "file": "icon-0382-nature-soil.png",
+    "count": 0
+  },
+  {
+    "n": 383,
+    "shape": "white-rice",
+    "name": "白米",
+    "id": "food-white-rice",
+    "file": "icon-0383-food-white-rice.png",
+    "count": 0
+  },
+  {
+    "n": 384,
+    "shape": "ground",
+    "name": "地面",
+    "id": "nature-ground",
+    "file": "icon-0384-nature-ground.png",
+    "count": 0
+  },
+  {
+    "n": 385,
+    "shape": "year",
+    "name": "一年",
+    "id": "time-year",
+    "file": "icon-0385-time-year.png",
+    "count": 0
+  },
+  {
+    "n": 386,
+    "shape": "day",
+    "name": "一天",
+    "id": "time-day",
+    "file": "icon-0386-time-day.png",
+    "count": 0
+  },
+  {
+    "n": 387,
+    "shape": "month",
+    "name": "一月",
+    "id": "time-month",
+    "file": "icon-0387-time-month.png",
+    "count": 0
+  },
+  {
+    "n": 389,
+    "shape": "rice-field",
+    "name": "稻田",
+    "id": "place-rice-field",
+    "file": "icon-0389-place-rice-field.png",
+    "count": 0
+  },
+  {
+    "n": 390,
+    "shape": "corn-field",
+    "name": "玉米地",
+    "id": "place-corn-field",
+    "file": "icon-0390-place-corn-field.png",
+    "count": 0
+  },
+  {
+    "n": 391,
+    "shape": "wheat-field",
+    "name": "麦田",
+    "id": "place-wheat-field",
+    "file": "icon-0391-place-wheat-field.png",
+    "count": 0
+  },
+  {
+    "n": 392,
+    "shape": "vegetable-field",
+    "name": "菜地",
+    "id": "place-vegetable-field",
+    "file": "icon-0392-place-vegetable-field.png",
+    "count": 0
+  },
+  {
+    "n": 393,
+    "shape": "centipede",
+    "name": "蜈蚣",
+    "id": "animal-centipede",
+    "file": "icon-0393-animal-centipede.png",
+    "count": 0
+  },
+  {
+    "n": 394,
+    "shape": "spider",
+    "name": "蜘蛛",
+    "id": "animal-spider-realistic",
+    "file": "icon-0394-animal-spider-realistic.png",
+    "count": 0
+  },
+  {
+    "n": 395,
+    "shape": "scorpion",
+    "name": "蝎子",
+    "id": "animal-scorpion",
+    "file": "icon-0395-animal-scorpion.png",
+    "count": 0
   }
 ]

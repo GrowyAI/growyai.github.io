@@ -12,7 +12,7 @@
   "🍎": { name: "苹果", file: "icon-0006-food-red-apple.png" },
   "🍓": { name: "草莓", file: "icon-0007-food-strawberry.png" },
   "🎒": { name: "书包", file: "icon-0008-home-backpack.png" },
-  "🌿": { name: "草本植物", file: "icon-0009-plant-herb.png" },
+  "🌿": { name: "小草", file: "icon-0009-plant-grass.png" },
   "🌳": { name: "落叶树", file: "icon-0010-plant-deciduous-tree.png" },
   "❄️": { name: "雪花", file: "icon-0011-nature-snowflake.png" },
   "🐦": { name: "鸟", file: "icon-0012-animal-bird.png" },
@@ -144,7 +144,7 @@
   "🐉": { name: "龙", file: "icon-0138-animal-dragon.png" },
   "🍴": { name: "刀叉", file: "icon-0139-home-fork-and-knife.png" },
   "🗑️": { name: "垃圾桶", file: "icon-0140-home-wastebasket.png" },
-  "🗄️": { name: "文件柜", file: "icon-0141-home-file-cabinet.png" },
+  "🗄️": { name: "柜子", file: "icon-0141-home-file-cabinet.png" },
   "🛋️": { name: "沙发和灯", file: "icon-0142-home-couch-and-lamp.png" },
   "🥣": { name: "碗勺", file: "icon-0143-home-bowl-with-spoon.png" },
   "🧼": { name: "肥皂", file: "icon-0144-home-soap.png" },
@@ -351,6 +351,7 @@
   };
 
   var SHAPE = {
+  "grass": "icon-0009-plant-grass.png",
   "click": "icon-0185-ui-click.png",
   "pupa": "icon-0287-shape-pupa.png",
   "frog-egg": "icon-0317-shape-frog-egg.png",
@@ -388,6 +389,26 @@
   "west": "icon-0372-direction-west.png",
   "south": "icon-0373-direction-south.png",
   "north": "icon-0374-direction-north.png",
+  "farmland": "icon-0375-place-farmland.png",
+  "sit": "icon-0376-action-sit.png",
+  "table": "icon-0377-home-table.png",
+  "eat": "icon-0378-action-eat.png",
+  "put-on-socks": "icon-0379-action-put-on-socks.png",
+  "wood": "icon-0380-nature-wood.png",
+  "woods": "icon-0381-nature-woods.png",
+  "soil": "icon-0382-nature-soil.png",
+  "white-rice": "icon-0383-food-white-rice.png",
+  "ground": "icon-0384-nature-ground.png",
+  "year": "icon-0385-time-year.png",
+  "day": "icon-0386-time-day.png",
+  "month": "icon-0387-time-month.png",
+  "rice-field": "icon-0389-place-rice-field.png",
+  "corn-field": "icon-0390-place-corn-field.png",
+  "wheat-field": "icon-0391-place-wheat-field.png",
+  "vegetable-field": "icon-0392-place-vegetable-field.png",
+  "centipede": "icon-0393-animal-centipede.png",
+  "spider": "icon-0394-animal-spider-realistic.png",
+  "scorpion": "icon-0395-animal-scorpion.png",
   };
   /* @generated:end */
 
