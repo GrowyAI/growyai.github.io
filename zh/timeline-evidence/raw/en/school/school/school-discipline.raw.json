@@ -19,20 +19,18 @@
         12
       ],
       "domain": "家校沟通",
-      "en": "Most schools have a policy about discipline, and in many cases it is available in writing, often published in the school handbook.",
-      "zh": "多数学校都有纪律政策，很多情况下是书面形式，常刊载在学校手册里。\n\n它其实意味着用正确的方式教导，目的很可取：提供有序、安全的环境来促进学习。",
+      "en": "Most schools have a policy about discipline, and in many cases it is available in writing, often published in the school handbook. Although both students and parents tend to think of discipline as a form of punishment, it actually means to teach in a correct way and has a highly desirable purpose: providing an orderly, safe environment to promote learning.",
+      "zh": "多数学校都有纪律政策，很多情况下是书面形式，常刊载在学校手册里。学生和家长常把纪律当成惩罚，但它其实意味着用正确的方式教导，目的很可取：提供有序、安全的环境来促进学习。",
       "kind": "事实",
       "value": "核心",
       "zh_round1": "多数学校都有纪律政策，很多情况下是书面形式，常刊载在学校手册里。",
       "en_parts": [
-        "Most schools have a policy about discipline, and in many cases it is available in writing, often published in the school handbook.",
-        "it actually means to teach in a correct way and has a highly desirable purpose: providing an orderly, safe environment to promote learning."
+        "Most schools have a policy about discipline, and in many cases it is available in writing, often published in the school handbook. Although both students and parents tend to think of discipline as a form of punishment, it actually means to teach in a correct way and has a highly desirable purpose: providing an orderly, safe environment to promote learning."
       ],
       "zh_parts": [
-        "多数学校都有纪律政策，很多情况下是书面形式，常刊载在学校手册里。",
-        "它其实意味着用正确的方式教导，目的很可取：提供有序、安全的环境来促进学习。"
+        "多数学校都有纪律政策，很多情况下是书面形式，常刊载在学校手册里。学生和家长常把纪律当成惩罚，但它其实意味着用正确的方式教导，目的很可取：提供有序、安全的环境来促进学习。"
       ],
-      "en_source": "",
+      "en_source": "Most schools have a policy about discipline, and in many cases it is available in writing, often published in the school handbook. Although both students and parents tend to think of discipline as a form of punishment, it actually means to teach in a correct way and has a highly desirable purpose: providing an orderly, safe environment to promote learning.",
       "zh_pre_topic": [
         "多数学校都有纪律政策，很多情况下是书面形式，常刊载在学校手册里。\n\n它其实意味着用正确的方式教导，目的很可取：提供有序、安全的环境来促进学习。",
         "它其实意味着用正确的方式教导，目的很可取：提供有序、安全的环境来促进学习。"
@@ -42,7 +40,9 @@
         "school-discipline/11"
       ],
       "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_patch": "多数学校都有纪律政策，很多情况下是书面形式，常刊载在学校手册里。\n\n它其实意味着用正确的方式教导，目的很可取：提供有序、安全的环境来促进学习。",
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 2,

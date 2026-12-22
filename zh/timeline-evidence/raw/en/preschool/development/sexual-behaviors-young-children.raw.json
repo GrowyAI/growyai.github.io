@@ -162,7 +162,7 @@
       "n": 22,
       "domain": "就医",
       "en": "Parents also need to know when a child's sexual behavior may be more than harmless curiosity and should be addressed by a professional. Sexual behavior problems may pose a risk to the safety and well-being of your child and other children.",
-      "zh": "家长还要知道，孩子的性行为什么时候可能不只是无害的好奇、需要专业人士处理。性行为问题可能危及孩子和其他孩子的安全与健康。\n\n幼儿的性行为问题，指任何有下列情形的行为：有干扰性（因此无法专注做事）；只顾做这件事、取代其他活动且无法转移；给自己或他人造成情绪或身体痛苦、伤害；伴随身体攻击；涉及胁迫或强迫；模拟侵入性或成人的性行为。",
+      "zh": "家长还要知道，孩子的性行为什么时候可能不只是无害的好奇、需要专业人士处理。性行为问题可能危及孩子和其他孩子的安全与健康。\n\n幼儿的性行为问题，指任何有下列情形的行为：有干扰性（因此无法专注做事）；只顾做这件事、取代其他活动且无法转移；给自己或他人造成情绪或身体痛苦、伤害；伴随身体攻击；涉及胁迫或强迫；模拟侵入性或成人的性行为。\n\n如果你正遇到这类问题或有更多疑问，别犹豫，和孩子的儿科医生谈谈。他能和你一起分清哪些是符合年龄、正常的「性」相关行为，哪些不符合发展阶段、或预示可能有性行为问题。",
       "kind": "警示信号",
       "value": "核心",
       "age_label": "young children",
@@ -170,11 +170,13 @@
       "zh_round1": "家长还需要知道，孩子的性行为何时可能不只是无害的好奇，而应由专业人士处理。性行为问题可能对你孩子和其他孩子的安全与福祉构成风险。",
       "en_parts": [
         "Parents also need to know when a child's sexual behavior may be more than harmless curiosity and should be addressed by a professional. Sexual behavior problems may pose a risk to the safety and well-being of your child and other children.",
-        "Sexual behavior problems in young children include any act that: Is disruptive (they cannot focus on a task due to the behavior) Occurs to the exclusion of other activities and cannot be redirected Causes emotional or physical pain or injury to themselves or others Is associated with physical aggression Involves coercion or force Simulates penetrative and/or adult sexual acts"
+        "Sexual behavior problems in young children include any act that: Is disruptive (they cannot focus on a task due to the behavior) Occurs to the exclusion of other activities and cannot be redirected Causes emotional or physical pain or injury to themselves or others Is associated with physical aggression Involves coercion or force Simulates penetrative and/or adult sexual acts",
+        "If you are dealing with any of these issues or have more questions, don't hesitate to talk with your child's pediatrician. They can work with you to distinguish age-appropriate \"normal\" \"sexual\" behaviors from behaviors that are developmentally inappropriate or signal potential sexual behavior problems."
       ],
       "zh_parts": [
         "家长还要知道，孩子的性行为什么时候可能不只是无害的好奇、需要专业人士处理。性行为问题可能危及孩子和其他孩子的安全与健康。",
-        "幼儿的性行为问题，指任何有下列情形的行为：有干扰性（因此无法专注做事）；只顾做这件事、取代其他活动且无法转移；给自己或他人造成情绪或身体痛苦、伤害；伴随身体攻击；涉及胁迫或强迫；模拟侵入性或成人的性行为。"
+        "幼儿的性行为问题，指任何有下列情形的行为：有干扰性（因此无法专注做事）；只顾做这件事、取代其他活动且无法转移；给自己或他人造成情绪或身体痛苦、伤害；伴随身体攻击；涉及胁迫或强迫；模拟侵入性或成人的性行为。",
+        "如果你正遇到这类问题或有更多疑问，别犹豫，和孩子的儿科医生谈谈。他能和你一起分清哪些是符合年龄、正常的「性」相关行为，哪些不符合发展阶段、或预示可能有性行为问题。"
       ],
       "en_source": "",
       "zh_pre_topic": [
@@ -185,7 +187,16 @@
         "sexual-behaviors-young-children/22",
         "sexual-behaviors-young-children/24"
       ],
-      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "zh_pre_refine": [
+        "家长还要知道，孩子的性行为什么时候可能不只是无害的好奇、需要专业人士处理。性行为问题可能危及孩子和其他孩子的安全与健康。\n\n幼儿的性行为问题，指任何有下列情形的行为：有干扰性（因此无法专注做事）；只顾做这件事、取代其他活动且无法转移；给自己或他人造成情绪或身体痛苦、伤害；伴随身体攻击；涉及胁迫或强迫；模拟侵入性或成人的性行为。\n\n如果你正遇到这类问题或有更多疑问，别犹豫，和孩子的儿科医生谈谈。他能和你一起分清哪些是符合年龄、正常的「性」相关行为，哪些不符合发展阶段、或预示可能有性行为问题。",
+        "如果你正遇到这类问题或有更多疑问，别犹豫，和孩子的儿科医生谈谈。他能和你一起分清哪些是符合年龄、正常的「性」相关行为，哪些不符合发展阶段、或预示可能有性行为问题。"
+      ],
+      "refine_from": [
+        "preschool/sexual-behaviors-young-children/22",
+        "preschool/sexual-behaviors-young-children/62"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 24,
@@ -546,7 +557,8 @@
       "value": "核心",
       "age_label": "young children",
       "age_years": [],
-      "zh_round1": "如果你正在处理任何这类问题，或有更多疑问，别犹豫，和孩子的儿科医生谈谈。他们能和你一起区分符合年龄的、正常的「性」相关行为，与不符合发展阶段或预示潜在性行为问题的行为。"
+      "zh_round1": "如果你正在处理任何这类问题，或有更多疑问，别犹豫，和孩子的儿科医生谈谈。他们能和你一起区分符合年龄的、正常的「性」相关行为，与不符合发展阶段或预示潜在性行为问题的行为。",
+      "round4_merged_into": "preschool/sexual-behaviors-young-children/22"
     }
   ]
 }

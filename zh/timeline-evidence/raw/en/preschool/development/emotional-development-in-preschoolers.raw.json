@@ -347,22 +347,20 @@
     {
       "n": 47,
       "domain": "社交情绪",
-      "en": "When confronted with these kinds of questions, answer in simple but correct terminology. A four-year-old, for example, doesn’t need to know the details about intercourse, but he should feel free to ask questions, knowing he’ll receive direct and accurate answers",
-      "zh": "面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。\n\n不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。",
+      "en": "At about the age of four and five, your preschooler also may begin to show an avid interest in basic sexuality, both his own and that of the opposite sex. He may ask where babies come from and about the organs involved in reproduction and elimination. He may want to know how boys’ and girls’ bodies are different. When confronted with these kinds of questions, answer in simple but correct terminology. A four-year-old, for example, doesn’t need to know the details about intercourse, but he should feel free to ask questions, knowing he’ll receive direct and accurate answers",
+      "zh": "四五岁孩子可能开始对基本的两性知识产生强烈兴趣，包括自己的和异性的身体。他可能问宝宝从哪来、生殖和排泄器官是怎么回事，也可能想知道男孩和女孩的身体有什么不同。面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
       "zh_round1": "面对这类问题，用简单但正确的术语回答。例如四岁孩子不需要知道性行为的细节，但他应该能放心提问，并且知道自己会得到直接、准确的答案。",
       "en_parts": [
-        "When confronted with these kinds of questions, answer in simple but correct terminology. A four-year-old, for example, doesn’t need to know the details about intercourse, but he should feel free to ask questions, knowing he’ll receive direct and accurate answers",
-        "However, children need to learn what’s socially appropriate and what’s not. So, for example, you may decide to tell your child: Interest in genital organs is healthy and natural. Nudity and sexual play in public are not acceptable"
+        "At about the age of four and five, your preschooler also may begin to show an avid interest in basic sexuality, both his own and that of the opposite sex. He may ask where babies come from and about the organs involved in reproduction and elimination. He may want to know how boys’ and girls’ bodies are different. When confronted with these kinds of questions, answer in simple but correct terminology. A four-year-old, for example, doesn’t need to know the details about intercourse, but he should feel free to ask questions, knowing he’ll receive direct and accurate answers"
       ],
       "zh_parts": [
-        "面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。",
-        "不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。"
+        "四五岁孩子可能开始对基本的两性知识产生强烈兴趣，包括自己的和异性的身体。他可能问宝宝从哪来、生殖和排泄器官是怎么回事，也可能想知道男孩和女孩的身体有什么不同。面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。"
       ],
-      "en_source": "",
+      "en_source": "At about the age of four and five, your preschooler also may begin to show an avid interest in basic sexuality, both his own and that of the opposite sex. He may ask where babies come from and about the organs involved in reproduction and elimination. He may want to know how boys’ and girls’ bodies are different. When confronted with these kinds of questions, answer in simple but correct terminology. A four-year-old, for example, doesn’t need to know the details about intercourse, but he should feel free to ask questions, knowing he’ll receive direct and accurate answers",
       "zh_pre_topic": [
         "面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。\n\n不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。",
         "不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。"
@@ -371,7 +369,9 @@
         "emotional-development-in-preschoolers/47",
         "emotional-development-in-preschoolers/54"
       ],
-      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "zh_pre_patch": "面对这类问题，用简单但准确的词回答。比如四岁孩子不必知道性行为的细节，但应该能放心提问，并且知道自己会得到直接、准确的答案。\n\n不过孩子需要学会什么在社交上合适、什么不合适。比如你可以告诉他：对生殖器官好奇是健康、自然的；在公开场合裸露或玩性游戏则不行。",
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 49,

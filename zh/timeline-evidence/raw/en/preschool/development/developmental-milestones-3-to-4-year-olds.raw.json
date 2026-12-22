@@ -151,7 +151,7 @@
       "n": 10,
       "domain": "综合",
       "en": "Because each child develops in their own manner, it's impossible to tell exactly when or how they'll perfect a given skill.",
-      "zh": "每个孩子的发展节奏不同，很难准确判断他什么时候、怎样掌握某项技能。\n\n不过，孩子的发展道路稍有不同，也不必慌张。",
+      "zh": "每个孩子的发展节奏不同，很难准确判断他什么时候、怎样掌握某项技能。\n\n不过，孩子的发展道路稍有不同，也不必慌张。\n\n但孩子如果出现下面这些可能发育迟缓的迹象，要告诉儿科医生：不会过肩投球；不会原地跳；不会骑三轮车；不会用拇指和食指握蜡笔；涂画困难；不会叠四块积木；父母一离开就黏着或哭闹；对互动游戏毫无兴趣；不理其他孩子；对家人以外的人没反应；不玩想象游戏；抗拒穿衣、睡觉、如厕；生气或沮丧时动手完全失控；不会画圆；不会说超过三个词的句子；不会正确用「我」和「你」。",
       "kind": "事实澄清",
       "value": "核心",
       "age_label": "3 to 4 Year Olds",
@@ -162,11 +162,13 @@
       "zh_round1": "因为每个孩子的发展方式各不相同，无法准确判断他们何时、如何掌握某项技能。",
       "en_parts": [
         "Because each child develops in their own manner, it's impossible to tell exactly when or how they'll perfect a given skill.",
-        "However, don't be alarmed if their development takes a slightly different course."
+        "However, don't be alarmed if their development takes a slightly different course.",
+        "Talk with your pediatrician, however, if your child displays any of the following signs of possible developmental delay for this age range. Cannot throw a ball overhand Cannot jump in place Cannot ride a tricycle Cannot grasp a crayon between thumb and fingers Has difficulty scribbling Cannot stack four blocks Still clings or cries whenever their parents leave them Shows no interest in interactive games Ignores other children Doesn't respond to people outside the family Doesn't engage in fantasy play Resists dressing, sleeping, using the toilet Lashes out without any self-control when angry or upset Cannot copy a circle Doesn't use sentences of more than three words Doesn't use \"me\" and \"you\" appropriately"
       ],
       "zh_parts": [
         "每个孩子的发展节奏不同，很难准确判断他什么时候、怎样掌握某项技能。",
-        "不过，孩子的发展道路稍有不同，也不必慌张。"
+        "不过，孩子的发展道路稍有不同，也不必慌张。",
+        "但孩子如果出现下面这些可能发育迟缓的迹象，要告诉儿科医生：不会过肩投球；不会原地跳；不会骑三轮车；不会用拇指和食指握蜡笔；涂画困难；不会叠四块积木；父母一离开就黏着或哭闹；对互动游戏毫无兴趣；不理其他孩子；对家人以外的人没反应；不玩想象游戏；抗拒穿衣、睡觉、如厕；生气或沮丧时动手完全失控；不会画圆；不会说超过三个词的句子；不会正确用「我」和「你」。"
       ],
       "en_source": "",
       "zh_pre_topic": [
@@ -177,7 +179,16 @@
         "developmental-milestones-3-to-4-year-olds/10",
         "developmental-milestones-3-to-4-year-olds/12"
       ],
-      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "zh_pre_refine": [
+        "每个孩子的发展节奏不同，很难准确判断他什么时候、怎样掌握某项技能。\n\n不过，孩子的发展道路稍有不同，也不必慌张。\n\n但孩子如果出现下面这些可能发育迟缓的迹象，要告诉儿科医生：不会过肩投球；不会原地跳；不会骑三轮车；不会用拇指和食指握蜡笔；涂画困难；不会叠四块积木；父母一离开就黏着或哭闹；对互动游戏毫无兴趣；不理其他孩子；对家人以外的人没反应；不玩想象游戏；抗拒穿衣、睡觉、如厕；生气或沮丧时动手完全失控；不会画圆；不会说超过三个词的句子；不会正确用「我」和「你」。",
+        "但孩子如果出现下面这些可能发育迟缓的迹象，要告诉儿科医生：不会过肩投球；不会原地跳；不会骑三轮车；不会用拇指和食指握蜡笔；涂画困难；不会叠四块积木；父母一离开就黏着或哭闹；对互动游戏毫无兴趣；不理其他孩子；对家人以外的人没反应；不玩想象游戏；抗拒穿衣、睡觉、如厕；生气或沮丧时动手完全失控；不会画圆；不会说超过三个词的句子；不会正确用「我」和「你」。"
+      ],
+      "refine_from": [
+        "preschool/developmental-milestones-3-to-4-year-olds/10",
+        "preschool/developmental-milestones-3-to-4-year-olds/13"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 11,
@@ -191,7 +202,8 @@
         3,
         4
       ],
-      "zh_round1": "这里列出的发育里程碑，能让你大致了解孩子长大过程中可以预期的变化。"
+      "zh_round1": "这里列出的发育里程碑，能让你大致了解孩子长大过程中可以预期的变化。",
+      "drop_reason": "逐篇语义复核：纯引导句「下面这些里程碑」，无实质信息"
     },
     {
       "n": 12,
@@ -220,7 +232,8 @@
         3,
         4
       ],
-      "zh_round1": "但如果孩子出现以下这个年龄段可能发育迟缓的任何迹象，要和儿科医生谈谈：不会过肩投球；不会原地跳；不会骑三轮车；不会用拇指和手指握蜡笔；涂画有困难；不会叠四块积木；父母离开时仍黏着或哭闹；对互动游戏毫无兴趣；无视其他孩子；对家人以外的人没有反应；不进行想象游戏；抗拒穿衣、睡觉、如厕；生气或沮丧时完全失控地动手；不会画圆；不会说超过三个词的句子；不会正确使用「我」和「你」。"
+      "zh_round1": "但如果孩子出现以下这个年龄段可能发育迟缓的任何迹象，要和儿科医生谈谈：不会过肩投球；不会原地跳；不会骑三轮车；不会用拇指和手指握蜡笔；涂画有困难；不会叠四块积木；父母离开时仍黏着或哭闹；对互动游戏毫无兴趣；无视其他孩子；对家人以外的人没有反应；不进行想象游戏；抗拒穿衣、睡觉、如厕；生气或沮丧时完全失控地动手；不会画圆；不会说超过三个词的句子；不会正确使用「我」和「你」。",
+      "round4_merged_into": "preschool/developmental-milestones-3-to-4-year-olds/10"
     }
   ]
 }

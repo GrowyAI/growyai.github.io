@@ -92,7 +92,7 @@
     backLink.href = '../../index.html';
     brand.classList.remove('inline');
     brandTitle.textContent = '动画解诗歌';
-    brandSub.textContent = '24首零基诗歌启蒙：读到哪，画面就演到哪。';
+    brandSub.textContent = '24首零基础诗歌启蒙：读到哪，画面就演到哪。';
     listView.hidden = false;
     detailView.hidden = true;
     renderList();

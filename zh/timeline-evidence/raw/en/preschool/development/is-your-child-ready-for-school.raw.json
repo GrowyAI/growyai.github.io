@@ -67,7 +67,7 @@
       "n": 4,
       "domain": "综合",
       "en": "When you're deciding when your child should start kindergarten: Look carefully at your child's development. Is your child able to communicate? How are their listening and social skills? Would they be able to get along with other children and adults? Are they toilet trained? What about physical skills like running, playing or using a crayon or pencil?",
-      "zh": "决定孩子什么时候上幼儿园时：仔细看他自身的发展。他能沟通吗？倾听和社交怎么样？能和其他孩子、大人相处吗？如厕训练完成了吗？跑、玩、握蜡笔或铅笔这类身体技能又如何？\n\n和孩子的儿科医生聊聊发育里程碑，以及对他有帮助的社区资源。\n\n问问孩子的幼儿园老师或托儿人员，听听他们的反馈。他们常能给出有用又客观的观察和信息。\n\n相信自己的直觉——你最了解孩子！",
+      "zh": "决定孩子什么时候上幼儿园时：仔细看他自身的发展。他能沟通吗？倾听和社交怎么样？能和其他孩子、大人相处吗？如厕训练完成了吗？跑、玩、握蜡笔或铅笔这类身体技能又如何？\n\n和孩子的儿科医生聊聊发育里程碑，以及对他有帮助的社区资源。\n\n问问孩子的幼儿园老师或托儿人员，听听他们的反馈。他们常能给出有用又客观的观察和信息。\n\n相信自己的直觉——你最了解孩子！\n\n感官发展——用触觉、视觉和听觉去探索、弄懂周围世界的能力。\n\n社交、情绪和行为发展——比如能：集中注意力；管住冲动和情绪；轮流、合作、听指令；交朋友；体谅别人；调控并表达情绪；少些攻击行为。\n\n早期语言、读写和数学技能——比如能说话、倾听，并理解声音与字母的对应、数字、形状，以及物体之间的关系等概念。\n\n如果你对孩子是否准备好入学有疑问或担忧，和儿科医生谈谈。",
       "kind": "行动建议",
       "value": "核心",
       "age_label": "kindergarten",
@@ -77,13 +77,21 @@
         "When you're deciding when your child should start kindergarten: Look carefully at your child's development. Is your child able to communicate? How are their listening and social skills? Would they be able to get along with other children and adults? Are they toilet trained? What about physical skills like running, playing or using a crayon or pencil?",
         "Talk with your child's pediatrician about developmental milestones and community resources that support them",
         "Ask your child's preschool teacher and/or childcare provider for feedback. They can often provide some useful, objective observations and information",
-        "Trust your instincts—you know your child best!"
+        "Trust your instincts—you know your child best!",
+        "Sensory development―the ability to use touch, sight and hearing to explore and figure out the world around them",
+        "Social, emotional and behavioral development―such as being able to: focus and pay attention control impulses and emotions take turns cooperate and follow directions make friends empathize with others control and communicate emotions limit aggressive behaviors",
+        "Early language, literacy and math skills― such as being able to talk, listen, and understand concepts like sound-letter associations, numbers, shapes and how objects are related to each other",
+        "If you have questions or concerns about your about whether your child is ready to start school, talk with your pediatrician"
       ],
       "zh_parts": [
         "决定孩子什么时候上幼儿园时：仔细看他自身的发展。他能沟通吗？倾听和社交怎么样？能和其他孩子、大人相处吗？如厕训练完成了吗？跑、玩、握蜡笔或铅笔这类身体技能又如何？",
         "和孩子的儿科医生聊聊发育里程碑，以及对他有帮助的社区资源。",
         "问问孩子的幼儿园老师或托儿人员，听听他们的反馈。他们常能给出有用又客观的观察和信息。",
-        "相信自己的直觉——你最了解孩子！"
+        "相信自己的直觉——你最了解孩子！",
+        "感官发展——用触觉、视觉和听觉去探索、弄懂周围世界的能力。",
+        "社交、情绪和行为发展——比如能：集中注意力；管住冲动和情绪；轮流、合作、听指令；交朋友；体谅别人；调控并表达情绪；少些攻击行为。",
+        "早期语言、读写和数学技能——比如能说话、倾听，并理解声音与字母的对应、数字、形状，以及物体之间的关系等概念。",
+        "如果你对孩子是否准备好入学有疑问或担忧，和儿科医生谈谈。"
       ],
       "en_source": "",
       "zh_pre_topic": [
@@ -98,7 +106,18 @@
         "is-your-child-ready-for-school/6",
         "is-your-child-ready-for-school/7"
       ],
-      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "zh_pre_refine": [
+        "决定孩子什么时候上幼儿园时：仔细看他自身的发展。他能沟通吗？倾听和社交怎么样？能和其他孩子、大人相处吗？如厕训练完成了吗？跑、玩、握蜡笔或铅笔这类身体技能又如何？\n\n和孩子的儿科医生聊聊发育里程碑，以及对他有帮助的社区资源。\n\n问问孩子的幼儿园老师或托儿人员，听听他们的反馈。他们常能给出有用又客观的观察和信息。\n\n相信自己的直觉——你最了解孩子！\n\n感官发展——用触觉、视觉和听觉去探索、弄懂周围世界的能力。\n\n社交、情绪和行为发展——比如能：集中注意力；管住冲动和情绪；轮流、合作、听指令；交朋友；体谅别人；调控并表达情绪；少些攻击行为。\n\n早期语言、读写和数学技能——比如能说话、倾听，并理解声音与字母的对应、数字、形状，以及物体之间的关系等概念。\n\n如果你对孩子是否准备好入学有疑问或担忧，和儿科医生谈谈。",
+        "感官发展——用触觉、视觉和听觉去探索、弄懂周围世界的能力。\n\n社交、情绪和行为发展——比如能：集中注意力；管住冲动和情绪；轮流、合作、听指令；交朋友；体谅别人；调控并表达情绪；少些攻击行为。\n\n早期语言、读写和数学技能——比如能说话、倾听，并理解声音与字母的对应、数字、形状，以及物体之间的关系等概念。",
+        "如果你对孩子是否准备好入学有疑问或担忧，和儿科医生谈谈。"
+      ],
+      "refine_from": [
+        "preschool/is-your-child-ready-for-school/4",
+        "preschool/is-your-child-ready-for-school/8",
+        "preschool/is-your-child-ready-for-school/26"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 5,
@@ -167,7 +186,8 @@
         "is-your-child-ready-for-school/9",
         "is-your-child-ready-for-school/10"
       ],
-      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "round4_merged_into": "preschool/is-your-child-ready-for-school/4"
     },
     {
       "n": 9,
@@ -464,7 +484,8 @@
       "value": "核心",
       "age_label": "kindergarten",
       "age_years": [],
-      "zh_round1": "如果你对孩子是否准备好入学有疑问或担忧，和儿科医生谈谈。"
+      "zh_round1": "如果你对孩子是否准备好入学有疑问或担忧，和儿科医生谈谈。",
+      "round4_merged_into": "preschool/is-your-child-ready-for-school/4"
     }
   ]
 }

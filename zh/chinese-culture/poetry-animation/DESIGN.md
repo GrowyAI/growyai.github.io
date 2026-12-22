@@ -8,7 +8,7 @@
 
 ## 1. 定位
 
-- **一句话**：24首零基诗歌启蒙：读到哪，画面就演到哪。
+- **一句话**：24首零基础诗歌启蒙：读到哪，画面就演到哪。
 - 用户：学前儿童第一次认识古诗；家长陪看。
 - 卖点：零基础、无音乐、无复杂内容；画面跟着朗读走。
 - 不做：识字考核、拼音教学、跟读评分、打卡记录、自动连播。
@@ -138,6 +138,7 @@ poetry-animation/
 - 2026-12-17 第十二轮（江南换源）：用户重制江南视频（来源标注由「两汉·汉乐府」改为「汉乐府」）并要求压缩版也统一 720×960。① 重新压缩 4 个视频到压缩版目录（江南有/无字幕、17-20 合集有/无字幕），均加 `crop=1080:1440:0:3` 去黑边 → 720×960。② repo `videos/江南.mp4` 用压缩版无字幕 + 右上角同款水印重压替换，海报重抽；实测 720×960、23.08s、无 404。③ 文案去「两汉」：源 `poems.json` 已由另一 chat改为 `dynasty=""`，我的 `texts.js` 本就不含 dynasty，仅 `data.js` 江南 dynasty 由「两汉」改「」。④ 时间轴：新视频时长 22.967→23.08s（编码差异，静音点/诗句边界未变），duration 23.08、introEnd 4.229、playbackRate 0.964（=(23.08−4.229)/19.565）；transcripts.json 江南同步（含片头文本去「两汉」）。两种模式验证通过。
 - 2026-12-16 第十一轮（平板布局 + 文案）：① 平板（761–1024px）播放页改左右布局——视频在左（跨两行），右列上方四个按钮、紧贴其下方是原文与解说面板，解决此前右上大片空白、面板横跨底部的问题。实现用 `#detailView` 网格 + `.detail{display:contents}` 让子元素参与外层网格，不改 DOM，桌面/手机布局不受影响。② 面板折叠条「诗词原文与解说」→「原文与解说」、小标题「诗词原文」→「原文」（播放页 2 处）。
 - 2026-12-16 第九轮（原文与解说）：播放页底部新增可折叠面板「原文与解说」，默认收起，展开显示「原文」「解说」两段。字号对齐 poetry-recite 解说面板实测值（折叠条 15px / 正文 15px、行高 1.45 / 小标题 14px），非页面重点但不再比参考页面更小。数据从 `poetry-recite/data/poems.json` 按 id 抽取 24 首的 `lines` 与 `vernacular`，生成 `data/texts.js`（`window.POEM_TEXTS`），不复制音频、不改 poetry-recite。样式参考其 `.explain-panel` 折叠交互但字号调小。词语注释属进阶内容、不符合零基础定位，本轮不做（后期可考虑跳转到对应模块）。切篇自动收起。桌面/手机视口验证通过、无横向溢出。
+- 2026-12-19 文案补字：品牌副标题「24首零基诗歌启蒙」→「24首零基础诗歌启蒙」（漏「础」字）。index.html 静态文案、app.js 运行时覆盖文案、DESIGN.md 文档三处同步修正。浏览器验证显示正确、无残留旧文案。
 - 2026-12-18 用户整体润色英译（采用新版）：用户提供自行润色的 texts.js，21/24 首英译有改动。检查结论：结构完好（24 首齐、lines/中文解说未动、仅英译变化）；19 首为改进（用词更准 yellow orioles/with a hoe/cold mountains/apricot blossoms、更口语 strolls/sad and gloomy、加有益注释 a yurt/桃符/清明祭祖、咏柳末句更简洁）。2 处斟酌经用户确认原样采用：悯农末句 `But who realizes that every single grain... took this much hard work?`（用户认为反问比之前的陈述更高明、更贴近原意）、画末句扩展 `The poet is describing a painting, so everything looks real, but nothing really moves or changes.`（用户认为补充了中文解说没解释清楚的内容，是改善）。4 首浏览器验证通过、无 404。
 - 2026-12-18 第十七轮（面板默认展开）：「原文与解说」面板改为默认展开（手机在底部、平板/桌面在右列占空间更舒服）。HTML `textPanel` 初始加 `open`、toggle `aria-expanded=true`；`renderTexts` 移除切篇收起逻辑（切篇保持展开、内容原地替换）；保留折叠按钮供手动收起。三视口验证：默认展开、切篇保持、手动折叠均正常、无横向溢出。
 - 2026-12-18 英译微调（咏柳末句）：「二月春风似剪刀」的「二月」为农历、非阳历 February，去掉以免误导，只说 spring breeze。末句按用户意见改为设问+推断 `I wonder who made these delicate little leaves. It must be the spring breeze, acting like a pair of scissors to cut them out.`（them 指代复数 leaves）。浏览器验证通过。

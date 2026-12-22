@@ -134,7 +134,8 @@
       " 篇 AAP HealthyChildren 原文" +
       (m.dup_count ? " · 去重 " + m.dup_count + " 条" : "") +
       (m.merged_count ? " · 残句合并 " + m.merged_count + " 条" : "") +
-      (m.topic_merged_count ? " · 话题合并 " + m.topic_merged_count + " 条" : "");
+      (m.topic_merged_count ? " · 话题合并 " + m.topic_merged_count + " 条" : "") +
+      (m.refine_merged_count ? " · 逐篇复核合并 " + m.refine_merged_count + " 条" : "");
     document.getElementById("notice").textContent = state.stage === "Preschool"
       ? "默认只显示核心要点。年龄按整岁：AAP 的「3-year-old」指满 3 岁到未满 4 岁；通用表述不限年龄。"
       : "默认只显示核心要点。School 文章按主题给默认年龄区间；选年级会把年龄设到对应起点（K≈5，G1≈6）。通用表述不限年龄。";

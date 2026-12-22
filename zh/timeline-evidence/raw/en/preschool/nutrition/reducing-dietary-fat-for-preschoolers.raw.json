@@ -110,9 +110,9 @@
       "n": 7,
       "domain": "进食与营养",
       "en": "It is a good idea to routinely include oily fish (i.e., sardines and wild caught salmon) on the family menu. The omega 3 fats in these delicious fish are critical for brain development and are extremely heart healthy",
-      "zh": "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。\n\n加些橄榄油、椰子油、牛油果和真正的黄油这类健康脂肪，饭菜会更香、更顶饱。",
+      "zh": "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。\n\n和任何新食物一样，让孩子最终接受的关键，是反复让他接触。\n\n加些橄榄油、椰子油、牛油果和真正的黄油这类健康脂肪，饭菜会更香、更顶饱。",
       "kind": "行动建议",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
       "zh_round1": "在日常家庭菜单中定期加入多脂鱼（如沙丁鱼和野生三文鱼）是个好主意。",
@@ -127,10 +127,12 @@
       ],
       "en_parts": [
         "It is a good idea to routinely include oily fish (i.e., sardines and wild caught salmon) on the family menu. The omega 3 fats in these delicious fish are critical for brain development and are extremely heart healthy",
+        "As with any new food, repeated exposure is the key to your child's eventual acceptance",
         "The addition of healthy fats such as olive oil, coconut oil, avocado, and real butter results in meals that are more delicious and satisfying"
       ],
       "zh_parts": [
         "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。",
+        "和任何新食物一样，让孩子最终接受的关键，是反复让他接触。",
         "加些橄榄油、椰子油、牛油果和真正的黄油这类健康脂肪，饭菜会更香、更顶饱。"
       ],
       "zh_pre_topic": [
@@ -141,7 +143,16 @@
         "reducing-dietary-fat-for-preschoolers/7",
         "reducing-dietary-fat-for-preschoolers/17"
       ],
-      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "zh_pre_refine": [
+        "日常家庭菜单里不妨常安排多脂鱼，比如沙丁鱼和野生三文鱼。这些美味鱼里的欧米伽 3 脂肪酸，对大脑发育至关重要，对心脏也特别有益。\n\n和任何新食物一样，让孩子最终接受的关键，是反复让他接触。\n\n加些橄榄油、椰子油、牛油果和真正的黄油这类健康脂肪，饭菜会更香、更顶饱。",
+        "和任何新食物一样，让孩子最终接受的关键，是反复让他接触。"
+      ],
+      "refine_from": [
+        "preschool/reducing-dietary-fat-for-preschoolers/7",
+        "preschool/reducing-dietary-fat-for-preschoolers/9"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 8,
@@ -165,7 +176,8 @@
       "value": "核心",
       "age_label": "preschoolers",
       "age_years": [],
-      "zh_round1": "和任何新食物一样，反复接触是孩子最终接受它的关键。"
+      "zh_round1": "和任何新食物一样，反复接触是孩子最终接受它的关键。",
+      "round4_merged_into": "preschool/reducing-dietary-fat-for-preschoolers/7"
     },
     {
       "n": 11,

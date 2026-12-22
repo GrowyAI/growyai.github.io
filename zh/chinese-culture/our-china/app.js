@@ -369,28 +369,38 @@
     var card = el('article', 'detail-card');
     card.appendChild(el('h2', 'detail-title', detailName(item)));
 
-    var meta = el('div', 'detail-meta');
-    var metaZh = item.location_zh + ' · ' + item.era_zh;
-    var metaEn = item.location_en + ' · ' + item.era_en;
-    ['zh', 'en'].forEach(function (lang) {
-      if (state.lang !== 'both' && state.lang !== lang) return;
-      var line = el('div', 'meta-line ' + lang);
-      line.appendChild(el('span', 'meta-text', lang === 'zh' ? metaZh : metaEn));
-      if (speechSupported) {
-        var btn = el('button', 'speak-btn meta-speak', '🔊');
-        btn.type = 'button';
-        btn.title = lang === 'zh' ? t('listenZh') : t('listenEn');
-        btn.setAttribute('aria-label', btn.title);
-        btn.addEventListener('click', function () {
-          var label = lang === 'zh' ? item.name_zh : item.name_en;
-          var metaText = lang === 'zh' ? metaZh : metaEn;
-          speak(label + '。' + metaText, lang, btn);
-        });
-        line.appendChild(btn);
-      }
-      meta.appendChild(line);
+    function joinMeta(location, era) {
+      return [location, era].filter(function (part) {
+        return part && String(part).trim();
+      }).join(' · ');
+    }
+    var metaZh = joinMeta(item.location_zh, item.era_zh);
+    var metaEn = joinMeta(item.location_en, item.era_en);
+    var visibleLangs = ['zh', 'en'].filter(function (lang) {
+      if (state.lang !== 'both' && state.lang !== lang) return false;
+      return lang === 'zh' ? !!metaZh : !!metaEn;
     });
-    card.appendChild(meta);
+    if (visibleLangs.length) {
+      var meta = el('div', 'detail-meta');
+      visibleLangs.forEach(function (lang) {
+        var metaText = lang === 'zh' ? metaZh : metaEn;
+        var line = el('div', 'meta-line ' + lang);
+        line.appendChild(el('span', 'meta-text', metaText));
+        if (speechSupported) {
+          var btn = el('button', 'speak-btn meta-speak', '🔊');
+          btn.type = 'button';
+          btn.title = lang === 'zh' ? t('listenZh') : t('listenEn');
+          btn.setAttribute('aria-label', btn.title);
+          btn.addEventListener('click', function () {
+            var label = lang === 'zh' ? item.name_zh : item.name_en;
+            speak(label + '。' + metaText, lang, btn);
+          });
+          line.appendChild(btn);
+        }
+        meta.appendChild(line);
+      });
+      card.appendChild(meta);
+    }
 
     card.appendChild(imageNode(item, true));
 

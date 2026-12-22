@@ -2,7 +2,7 @@
 
 > 本文件是**现行标准**，供扩展到其他年龄段时照做。
 > `WORKFLOW.md` 为历史沉淀与踩坑存档（旧流程 + 决策过程），遇冲突以本文件为准。
-> 最后更新：2026-12-17（Preschool 段定稿：25 篇 / 468 → 155 条）。
+> 最后更新：2026-12-20（新增第四轮逐篇语义复核；Preschool 155 → 137 条，School 249 → 236 条）。
 
 ---
 
@@ -14,14 +14,14 @@
 | 2 | **不用脚本做筛选、切句、翻译判断**。脚本只负责落盘、校验、搬运。所有"收哪些 / 怎么合 / 怎么译"由人工读原文后决定。 |
 | 3 | **正文可核**：每条英文必须是 `body_en` 的精确子串（归一化软连字符 `\u00ad`、零宽字符 `\u200b` 后）。核不到就不收。 |
 | 4 | **单条独立可读**：条目不能脱离上下文看不懂。指代悬空、条件被切开、无主语裸项列表 → 必须把原文先行句/整段并入同一条，不概括、不改写。 |
-| 5 | **原文不删**：去重、合并只加标记字段（`dup_of` / `merged_into` / `drop_reason` / `topic_merged_into`），原始条目与字段全部保留。 |
+| 5 | **原文不删**：去重、合并只加标记字段（`dup_of` / `merged_into` / `drop_reason` / `topic_merged_into` / `round4_merged_into`），原始条目与字段全部保留。 |
 | 6 | **每轮留快照**：进入有损/重组步骤前 `cp -r` 一份 `.cache/` 快照；脚本幂等，可重跑不重复写。 |
 | 7 | **不自动 commit/push**，由用户决定。提交只纳入本人改动。 |
 | 8 | **本地研究用途**：英文仅本地核对，不发布；产品侧用"事实转述 + 来源链接 + 章节定位"。 |
 
 ---
 
-## 1. 全流程总览（一条流水线，八步）
+## 1. 全流程总览（一条流水线，九步）
 
 ```
 raw/aap/<stage>/         抓正文（英文原文，只核对用）
@@ -32,12 +32,16 @@ raw/en/<stage>/          ② 第一轮：只收英文完整语义单元，zh=""
         ↓ ⑤ 人工润色
    zh_round1 + zh         ⑥ 第二轮润色写回（原译保留）
         ↓ ⑦ 人工判定三轮重组
-   dup / merged / topic   ⑧ 打包 mvp/data.js → 页面
+   dup / merged / topic
+        ↓ ⑧ 人工逐篇语义复核
+   refine / patch / drop  ⑨ 打包 mvp/data.js → 页面
 ```
 
 **关键：②③ 分两轮做**。根因：边收边译时，中文按语义单元写、英文按句子切，两者不是同一单位，导致 en 脱离上下文读不懂、中文信息外溢。拆两轮后不可能错位。
 
 **重组三轮顺序不可颠倒**（先去重 → 再合残句 → 最后按话题聚合），每轮独立清单、独立脚本、独立快照。
+
+**第八步逐篇语义复核不可省**：话题合并后仍会出现「单独看一条莫名其妙」的情况。必须以**原始文章为单位**逐篇重读有效条目，人工决定：合并相关条目、补全悬空指代/条件、删除无实质信息条目。脚本只落盘与校验。
 
 ---
 
@@ -87,6 +91,8 @@ zh/timeline-evidence/
 | `merged_into` / `merged_from` / `zh_pre_merge` | 残句合并标记 + 原中文备份 | ⑦-b |
 | `drop_reason` | 纯引导句删除理由 | ⑦-b |
 | `en_parts` / `zh_parts` / `zh_pre_topic` / `topic_from` / `topic_note` | 话题合并：逐段对齐的英文/中文 + 原译备份 + 成员 + 说明 | ⑦-c |
+| `round4_merged_into` / `refine_from` / `refine_note` / `zh_pre_refine` | 逐篇语义复核：并入目标 + 成员 + 说明 + 原译备份 | ⑧ |
+| `patch_note` / `zh_pre_patch` | 逐篇语义复核：补全正文先行句 + 原译备份 | ⑧ |
 
 文章字段：`slug` / `url` / `module` / `body_en` / `verification` / `verified_by` / `items`。
 
@@ -146,8 +152,19 @@ zh/timeline-evidence/
 - zh 复用第二轮译文，不改写、不发明；`zh_round1`/`zh_pre_topic` 保留；源加 `topic_merged_into`。
 - 幂等：重跑识别已完成组并跳过。
 
-### ⑧ 打包 + 页面
-- `scripts/build_mvp_data.py` 只搬运：跳过 `dup_of`/`merged_into`/`topic_merged_into`/`drop_reason` 的条目，输出 `mvp/data.js`（`window.MVP_DATA`，file:// 友好，不用 fetch）。
+### ⑧ 人工逐篇语义复核（第四轮，以原始文章为单位）
+
+- 快照 `.cache/snapshot_pre_refine/` → `scripts/refine_items_by_article.py --dry-run` → 应用。
+- **必须逐篇读**：按 `raw/en/<stage>/` 一篇文章一篇文章看当前有效条目，不跨篇批量扫。
+- 三类人工清单：
+  - `REFINE`：合并相关条目；可并入已做过话题合并的目标。目标更新 `en_parts`/`zh_parts`，按正文顺序逐段对齐；源加 `round4_merged_into`。
+  - `PATCHES`：单独看缺主语/缺先行词/条件被切开时，把正文里紧邻的先行句补进 `en_source`；中文由人工补写（不是机器翻译），保留 `zh_pre_patch`。
+  - `DROPS`：纯引导句、无实质信息条目，加 `drop_reason`，原文不删。
+- 判定口径：**这一条单独拿出去，家长能看懂它在说什么、能据此做判断吗？** 不能就合并、补全或删除。
+- 幂等：重跑识别已完成组并跳过；`--dry-run` 0 issues 才落盘。
+
+### ⑨ 打包 + 页面
+- `scripts/build_mvp_data.py` 只搬运：跳过 `dup_of`/`merged_into`/`topic_merged_into`/`round4_merged_into`/`drop_reason` 的条目，输出 `mvp/data.js`（`window.MVP_DATA`，file:// 友好，不用 fetch）。
 - 页面 `mvp/index.html`：领域/类型下拉筛选、年龄滑杆+数字框、中文/年龄表述/原文搜索、默认只显示核心、英文折叠、「← 返回」用 `history.back()`。
 - **年龄筛选**：整数岁（AAP 的 3-year-old = 满 3 至未满 4 岁，3.5 归 3 岁档）；通用条目恒显示；Baby/Toddler 按月龄，按各自数据源粒度做。
 - 浏览器冒烟测试：0 pageerror、卡片数、筛选/搜索/折叠/返回正常。
@@ -160,8 +177,9 @@ zh/timeline-evidence/
 - [ ] `en` 未被翻译/重组步骤改动（与上一快照逐字比对）
 - [ ] `zh` 无空；`zh_round1` 与上一快照一致；无繁体、无意外英文残留
 - [ ] 编号覆盖完整、无重复 n；词表 domain/kind 合法
-- [ ] 三轮重组的清单目标/源编号都存在、无重复占用；`--dry-run` 0 issues
-- [ ] 三轮脚本重跑幂等（第二遍不重复写、不报错）
+- [ ] 三轮重组 + 第四轮逐篇复核的清单目标/源编号都存在、无重复占用；`--dry-run` 0 issues
+- [ ] 所有脚本重跑幂等（第二遍不重复写、不报错）
+- [ ] 第四轮 `PATCHES` 的 `en_source` 是正文精确子串，补写中文无事实外溢
 - [ ] `mvp/data.js` 唯一 id、url 合法、meta 计数与 raw 一致
 - [ ] 浏览器 0 pageerror，筛选/搜索/折叠/返回正常
 - [ ] 文档同步：`<STAGE>_STATS.md`、`*_DUPES.md`、`*_MERGE_LOG.md`、本文件待办
@@ -181,11 +199,11 @@ assert key in body
 |---|---|---|---|
 | Baby | `age_months`（月龄） | 月龄 | 152 篇 / 5,377 旧条目；标准定之前的旧数据，**冻结**，待按现行标准重做条目层（正文复用不重抓） |
 | Toddler | `age_months` | 月龄 | 56 篇 / 1,149 旧条目；同上，冻结 |
-| **Preschool** | `age_label` + `age_years` | 整岁 3/4/5 | **现行标准样板**；25 篇 / 468 → 155 条（核心 124 / 辅助 31），两轮中文 + 三轮重组 + MVP 完成 |
-| **School** | `age_label` + `age_years`（按文章主题给默认区间） | 整岁 5–18 + K–G5 年级快捷 | 41 篇 / 595 → 249 条（核心 218 / 辅助 31），两轮中文 + 三轮重组 + 年龄缺省 + MVP 完成 |
+| **Preschool** | `age_label` + `age_years` | 整岁 3/4/5 | **现行标准样板**；25 篇 / 468 → 137 条（核心 116 / 辅助 21），两轮中文 + 三轮重组 + 逐篇复核 + MVP 完成 |
+| **School** | `age_label` + `age_years`（按文章主题给默认区间） | 整岁 5–18 + K–G5 年级快捷 | 41 篇 / 595 → 236 条（核心 209 / 辅助 27），两轮中文 + 三轮重组 + 逐篇复核 + 年龄缺省 + MVP 完成 |
 | Teen | `age_label` + `age_years` | 年级 | 45 篇 / 398 条，英文 stage1 完成，**zh 空**，未做翻译与重组 |
 
-**扩展建议顺序**：先 School/Teen（已有英文 stage1，只需接 ③–⑧），再 Baby/Toddler（需按现行标准重做条目层 ②–⑧）。
+**扩展建议顺序**：先 Teen（已有英文 stage1，只需接 ③–⑨），再 Baby/Toddler（需按现行标准重做条目层 ②–⑨）。
 
 **脚本现状**：`build_mvp_data.py` 已支持 Preschool + School 两段；`write_*` / `mark_*` / `merge_*` 仍是每段一份、路径硬编码（School 版从 Preschool 复制并改 `SRC`）。扩展 Teen 时优先给脚本加 `--stage` 参数（避免脚本 proliferation）；或复制替换 `SRC`，文件头注明 stage。**脚本仍只做落盘+校验，语义清单人工维护**。School 额外用 `set_school_age_defaults.py` 逐篇人工给年龄缺省。
 
@@ -206,8 +224,8 @@ assert key in body
 
 ## 8. 当前待办
 
-- [x] School：③–⑧ 完成（中文两轮 + 去重/残句/话题合并 + 年龄缺省 + MVP 纳入）
-- [ ] Teen：③–⑧（中文两轮 + 三轮重组 + 纳入 MVP）
-- [ ] Baby/Toddler：②–⑧ 按现行标准重做条目层（正文复用）
+- [x] School：③–⑨ 完成（中文两轮 + 去重/残句/话题合并 + 逐篇复核 + 年龄缺省 + MVP 纳入）
+- [ ] Teen：③–⑨（中文两轮 + 三轮重组 + 逐篇复核 + 纳入 MVP）
+- [ ] Baby/Toddler：②–⑨ 按现行标准重做条目层（正文复用）
 - [ ] 卡片制作阶段（尚未开始）
 - [ ] 不主动 commit/push，由用户决定

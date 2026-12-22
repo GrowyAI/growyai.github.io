@@ -19,20 +19,18 @@
         12
       ],
       "domain": "家校沟通",
-      "en": "If this happens, schedule the meeting as soon as possible, since most problems are best dealt with early.",
-      "zh": "如果发生这种情况，尽快安排会面，因为多数问题越早处理越好。\n\n大多数孩子的发展是不均衡的，孩子总有一方面表现有待提高。",
+      "en": "At some point during your child's school years, their teacher may ask you to come to school to discuss a specific concern or issue. If this happens, schedule the meeting as soon as possible, since most problems are best dealt with early.",
+      "zh": "孩子上学期间，老师可能会请你到校讨论某个具体问题。遇到这种情况，尽快安排会面——多数问题越早处理越好。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "如果发生这种情况，尽快安排会面，因为多数问题越早处理越好。",
       "en_parts": [
-        "If this happens, schedule the meeting as soon as possible, since most problems are best dealt with early.",
-        "The development of most children is uneven, and there is often one area of a child's performance that could use improvement."
+        "At some point during your child's school years, their teacher may ask you to come to school to discuss a specific concern or issue. If this happens, schedule the meeting as soon as possible, since most problems are best dealt with early."
       ],
       "zh_parts": [
-        "如果发生这种情况，尽快安排会面，因为多数问题越早处理越好。",
-        "大多数孩子的发展是不均衡的，孩子总有一方面表现有待提高。"
+        "孩子上学期间，老师可能会请你到校讨论某个具体问题。遇到这种情况，尽快安排会面——多数问题越早处理越好。"
       ],
-      "en_source": "",
+      "en_source": "At some point during your child's school years, their teacher may ask you to come to school to discuss a specific concern or issue. If this happens, schedule the meeting as soon as possible, since most problems are best dealt with early.",
       "zh_pre_topic": [
         "如果发生这种情况，尽快安排会面，因为多数问题越早处理越好。\n\n大多数孩子的发展是不均衡的，孩子总有一方面表现有待提高。",
         "大多数孩子的发展是不均衡的，孩子总有一方面表现有待提高。"
@@ -42,7 +40,9 @@
         "dealing-with-problems-at-school/2"
       ],
       "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_patch": "如果发生这种情况，尽快安排会面，因为多数问题越早处理越好。\n\n大多数孩子的发展是不均衡的，孩子总有一方面表现有待提高。",
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 2,

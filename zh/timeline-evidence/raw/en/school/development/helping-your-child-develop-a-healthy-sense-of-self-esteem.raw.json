@@ -20,11 +20,29 @@
       ],
       "domain": "心理",
       "en": "Self-esteem is the way we perceive ourselves. It plays a central role in a child's motivation and achievements in school, social relationships and their ability to bounce back from setbacks (resilience). A child's self-esteem is shaped by their own thoughts and feelings about their ability to achieve in ways that are important to them. It is also shaped by the perceptions and expectations of significant people in their life. This includes how they are thought of and treated by parents, teachers and friends. The closer a child's perceived self (how they see themselves) comes to their ideal self (how they would like to be), the higher their self-esteem.",
-      "zh": "自尊就是我们怎么看自己。它对孩子的学习动力和成绩、人际关系，以及从挫折中恢复的能力（韧性）都至关重要。自尊来自两方面：孩子对自己能否做好看重之事的想法和感受，以及生活中重要的人（父母、老师和朋友）怎么看待、怎么对待他们。孩子眼中的自己越接近理想中的自己，自尊越高。",
+      "zh": "自尊就是我们怎么看自己。它对孩子的学习动力和成绩、人际关系，以及从挫折中恢复的能力（韧性）都至关重要。自尊来自两方面：孩子对自己能否做好看重之事的想法和感受，以及生活中重要的人（父母、老师和朋友）怎么看待、怎么对待他们。孩子眼中的自己越接近理想中的自己，自尊越高。\n\n在日常生活中以身作则，示范这些能力；自己犯错时，不妨和孩子说说经过，让他们看到你怎么走出来。",
       "kind": "事实",
       "value": "核心",
       "zh_round1": "自尊是我们看待自己的方式。它对孩子在学校的动力和成绩、社交关系，以及从挫折中恢复的能力（韧性）都起着核心作用。孩子的自尊，一方面由他们对自己能否在看重的事情上做好所抱的想法和感受塑造，另一方面也由生活中重要的人的看法和期待塑造——包括父母、老师和朋友怎么看待、怎么对待他们。孩子眼中的自己越接近理想中的自己，自尊越高。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "en_parts": [
+        "Self-esteem is the way we perceive ourselves. It plays a central role in a child's motivation and achievements in school, social relationships and their ability to bounce back from setbacks (resilience). A child's self-esteem is shaped by their own thoughts and feelings about their ability to achieve in ways that are important to them. It is also shaped by the perceptions and expectations of significant people in their life. This includes how they are thought of and treated by parents, teachers and friends. The closer a child's perceived self (how they see themselves) comes to their ideal self (how they would like to be), the higher their self-esteem.",
+        "Use examples from everyday life to model these skills; if you yourself make a mistake, share what happened with your child so they can see you move beyond it."
+      ],
+      "zh_parts": [
+        "自尊就是我们怎么看自己。它对孩子的学习动力和成绩、人际关系，以及从挫折中恢复的能力（韧性）都至关重要。自尊来自两方面：孩子对自己能否做好看重之事的想法和感受，以及生活中重要的人（父母、老师和朋友）怎么看待、怎么对待他们。孩子眼中的自己越接近理想中的自己，自尊越高。",
+        "在日常生活中以身作则，示范这些能力；自己犯错时，不妨和孩子说说经过，让他们看到你怎么走出来。"
+      ],
+      "en_source": "",
+      "zh_pre_refine": [
+        "自尊就是我们怎么看自己。它对孩子的学习动力和成绩、人际关系，以及从挫折中恢复的能力（韧性）都至关重要。自尊来自两方面：孩子对自己能否做好看重之事的想法和感受，以及生活中重要的人（父母、老师和朋友）怎么看待、怎么对待他们。孩子眼中的自己越接近理想中的自己，自尊越高。\n\n在日常生活中以身作则，示范这些能力；自己犯错时，不妨和孩子说说经过，让他们看到你怎么走出来。",
+        "在日常生活中以身作则，示范这些能力；自己犯错时，不妨和孩子说说经过，让他们看到你怎么走出来。"
+      ],
+      "refine_from": [
+        "school/helping-your-child-develop-a-healthy-sense-of-self-esteem/1",
+        "school/helping-your-child-develop-a-healthy-sense-of-self-esteem/13"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 2,
@@ -302,7 +320,8 @@
       "kind": "建议",
       "value": "辅助",
       "zh_round1": "在日常生活中以身作则，示范这些能力；你自己犯错时，不妨和孩子说说经过，让他们看到你如何走出来。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/helping-your-child-develop-a-healthy-sense-of-self-esteem/1"
     },
     {
       "n": 14,

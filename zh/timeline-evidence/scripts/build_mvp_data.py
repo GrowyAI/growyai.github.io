@@ -21,12 +21,12 @@ def title_from_slug(slug):
 def main():
     items = []
     stage_meta = {}
-    totals = dict(dup_count=0, merged_count=0, topic_merged_count=0, dropped_count=0)
+    totals = dict(dup_count=0, merged_count=0, topic_merged_count=0, refine_merged_count=0, dropped_count=0)
 
     for stage, folder in STAGES:
         src = SRC_ROOT / folder
         got = []
-        counts = dict(dup_count=0, merged_count=0, topic_merged_count=0, dropped_count=0)
+        counts = dict(dup_count=0, merged_count=0, topic_merged_count=0, refine_merged_count=0, dropped_count=0)
         for p in sorted(src.glob("**/*.raw.json")):
             d = json.loads(p.read_text(encoding="utf-8"))
             for it in d["items"]:
@@ -38,6 +38,9 @@ def main():
                     continue
                 if it.get("topic_merged_into"):
                     counts["topic_merged_count"] += 1
+                    continue
+                if it.get("round4_merged_into"):
+                    counts["refine_merged_count"] = counts.get("refine_merged_count", 0) + 1
                     continue
                 if it.get("drop_reason"):
                     counts["dropped_count"] += 1
@@ -73,6 +76,7 @@ def main():
             "dup_count": counts["dup_count"],
             "merged_count": counts["merged_count"],
             "topic_merged_count": counts["topic_merged_count"],
+            "refine_merged_count": counts["refine_merged_count"],
             "dropped_count": counts["dropped_count"],
             "core_count": sum(1 for i in got if i["value"] == "核心"),
             "aux_count": sum(1 for i in got if i["value"] == "辅助"),

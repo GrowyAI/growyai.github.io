@@ -2984,8 +2984,8 @@ window.OUR_CHINA_DATA = {
       "name_en": "Yangtze River",
       "location_zh": "流经中国中部 · 注入东海",
       "location_en": "Across central China · into the East China Sea",
-      "era_zh": "中国最长河 · 全长约 6300 公里",
-      "era_en": "China's longest river · about 6,300 km",
+      "era_zh": "",
+      "era_en": "",
       "intro_zh": "长江是亚洲第一长河，全长6300公里。人们用长江的水发电、灌溉田地，也用它运输货物。黄河文明和长江文明并称为中华文化的摇篮。",
       "intro_en": "The Yangtze is the longest river in Asia. It is about 6,300 kilometres long. People use its water to generate power, irrigate fields and carry goods. The Yellow River and the Yangtze are together called the cradle of Chinese culture.",
       "image": {
@@ -3080,7 +3080,7 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "tiger-gorge landscape 长江 yangtze river 流经中国中部 · 注入东海 across central china · into the east china sea 中国最长河 · 全长约 6300 公里 china's longest river · about 6,300 km 长江是亚洲第一长河，全长6300公里。人们用长江的水发电、灌溉田地，也用它运输货物。黄河文明和长江文明并称为中华文化的摇篮。 the yangtze is the longest river in asia. it is about 6,300 kilometres long. people use its water to generate power, irrigate fields and carry goods. the yellow river and the yangtze are together called the cradle of chinese culture. xiquinhosilva cc by 2.0"
+      "search": "tiger-gorge landscape 长江 yangtze river 流经中国中部 · 注入东海 across central china · into the east china sea   长江是亚洲第一长河，全长6300公里。人们用长江的水发电、灌溉田地，也用它运输货物。黄河文明和长江文明并称为中华文化的摇篮。 the yangtze is the longest river in asia. it is about 6,300 kilometres long. people use its water to generate power, irrigate fields and carry goods. the yellow river and the yangtze are together called the cradle of chinese culture. xiquinhosilva cc by 2.0"
     },
     {
       "id": "yellow-river-hukou",
@@ -3091,8 +3091,8 @@ window.OUR_CHINA_DATA = {
       "name_en": "Yellow River",
       "location_zh": "流经中国北部 · 注入渤海",
       "location_en": "Across northern China · into the Bohai Sea",
-      "era_zh": "中国第二长河 · 全长约 5500 公里",
-      "era_en": "China's second-longest river · about 5,500 km",
+      "era_zh": "",
+      "era_en": "",
       "intro_zh": "黄河是中国的第二长河，全长5464千米。黄河水含大量泥沙，所以看起来是黄色的。黄河文明和长江文明并称为中华文化的摇篮。",
       "intro_en": "The Yellow River is China's second longest river. It is about 5,464 kilometres long. It carries a lot of mud and sand, so the water looks yellow. The Yellow River and the Yangtze are together called the cradle of Chinese culture.",
       "image": {
@@ -3196,7 +3196,7 @@ window.OUR_CHINA_DATA = {
           "note": "Wikipedia Yellow River: water diverted served 140 million people and irrigated 74,000 km2; 'provided fertile soil for agriculture'."
         }
       ],
-      "search": "yellow-river-hukou landscape 黄河 yellow river 流经中国北部 · 注入渤海 across northern china · into the bohai sea 中国第二长河 · 全长约 5500 公里 china's second-longest river · about 5,500 km 黄河是中国的第二长河，全长5464千米。黄河水含大量泥沙，所以看起来是黄色的。黄河文明和长江文明并称为中华文化的摇篮。 the yellow river is china's second longest river. it is about 5,464 kilometres long. it carries a lot of mud and sand, so the water looks yellow. the yellow river and the yangtze are together called the cradle of chinese culture. taken by fanghong cc by 2.5"
+      "search": "yellow-river-hukou landscape 黄河 yellow river 流经中国北部 · 注入渤海 across northern china · into the bohai sea   黄河是中国的第二长河，全长5464千米。黄河水含大量泥沙，所以看起来是黄色的。黄河文明和长江文明并称为中华文化的摇篮。 the yellow river is china's second longest river. it is about 5,464 kilometres long. it carries a lot of mud and sand, so the water looks yellow. the yellow river and the yangtze are together called the cradle of chinese culture. taken by fanghong cc by 2.5"
     },
     {
       "id": "mount-everest",
@@ -3205,10 +3205,10 @@ window.OUR_CHINA_DATA = {
       "level": 1,
       "name_zh": "珠穆朗玛峰",
       "name_en": "Mount Everest",
-      "location_zh": "中国与尼泊尔边界",
-      "location_en": "China–Nepal border",
-      "era_zh": "世界最高峰 · 海拔 8848.86 米",
-      "era_en": "World's highest peak · 8,848.86 m",
+      "location_zh": "",
+      "location_en": "",
+      "era_zh": "",
+      "era_en": "",
       "intro_zh": "珠穆朗玛峰是世界第一高峰，海拔8848.86米，位于中国与尼泊尔的边界上。",
       "intro_en": "Mount Everest is the world’s highest mountain. It stands 8,848.86 metres above sea level, on the border between China and Nepal.",
       "image": {
@@ -3272,7 +3272,7 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "mount-everest landscape 珠穆朗玛峰 mount everest 中国与尼泊尔边界 china–nepal border 世界最高峰 · 海拔 8848.86 米 world's highest peak · 8,848.86 m 珠穆朗玛峰是世界第一高峰，海拔8848.86米，位于中国与尼泊尔的边界上。 mount everest is the world’s highest mountain. it stands 8,848.86 metres above sea level, on the border between china and nepal. nasa goddard space flight center cc by 2.0"
+      "search": "mount-everest landscape 珠穆朗玛峰 mount everest     珠穆朗玛峰是世界第一高峰，海拔8848.86米，位于中国与尼泊尔的边界上。 mount everest is the world’s highest mountain. it stands 8,848.86 metres above sea level, on the border between china and nepal. nasa goddard space flight center cc by 2.0"
     },
     {
       "id": "mount-tai",
@@ -3283,8 +3283,8 @@ window.OUR_CHINA_DATA = {
       "name_en": "Mount Tai",
       "location_zh": "山东泰安",
       "location_en": "Tai'an, Shandong",
-      "era_zh": "五岳之首 · 玉皇顶海拔 1532.7 米",
-      "era_en": "Foremost of the Five Great Mountains · Jade Emperor Peak 1,532.7 m",
+      "era_zh": "",
+      "era_en": "",
       "intro_zh": "泰山是中国五岳之首，高1532.7米。古代皇帝常来这里设坛祭祀。",
       "intro_en": "Mount Tai is the greatest of China's five great mountains. It is 1,532.7 metres high. Ancient emperors came here to build altars and make offerings.",
       "image": {
@@ -3370,7 +3370,7 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "mount-tai landscape 泰山 mount tai 山东泰安 tai'an, shandong 五岳之首 · 玉皇顶海拔 1532.7 米 foremost of the five great mountains · jade emperor peak 1,532.7 m 泰山是中国五岳之首，高1532.7米。古代皇帝常来这里设坛祭祀。 mount tai is the greatest of china's five great mountains. it is 1,532.7 metres high. ancient emperors came here to build altars and make offerings. ╬ಠ益ಠ) cc0"
+      "search": "mount-tai landscape 泰山 mount tai 山东泰安 tai'an, shandong   泰山是中国五岳之首，高1532.7米。古代皇帝常来这里设坛祭祀。 mount tai is the greatest of china's five great mountains. it is 1,532.7 metres high. ancient emperors came here to build altars and make offerings. ╬ಠ益ಠ) cc0"
     },
     {
       "id": "guilin-li-river",
@@ -3381,8 +3381,8 @@ window.OUR_CHINA_DATA = {
       "name_en": "Guilin landscape",
       "location_zh": "广西桂林",
       "location_en": "Guilin, Guangxi",
-      "era_zh": "喀斯特峰林 · 全长约 164 公里",
-      "era_en": "Karst peaks · about 164 km long",
+      "era_zh": "",
+      "era_en": "",
       "intro_zh": "桂林山水以「山青、水秀、洞奇、石美」著称，素有「桂林山水甲天下」的说法。",
       "intro_en": "Guilin is known for its green hills, clear water, unusual caves and beautiful rocks. People say Guilin's scenery is the best under heaven.",
       "image": {
@@ -3462,7 +3462,7 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "guilin-li-river landscape 桂林山水 guilin landscape 广西桂林 guilin, guangxi 喀斯特峰林 · 全长约 164 公里 karst peaks · about 164 km long 桂林山水以「山青、水秀、洞奇、石美」著称，素有「桂林山水甲天下」的说法。 guilin is known for its green hills, clear water, unusual caves and beautiful rocks. people say guilin's scenery is the best under heaven. xiquinhosilva cc by 2.0"
+      "search": "guilin-li-river landscape 桂林山水 guilin landscape 广西桂林 guilin, guangxi   桂林山水以「山青、水秀、洞奇、石美」著称，素有「桂林山水甲天下」的说法。 guilin is known for its green hills, clear water, unusual caves and beautiful rocks. people say guilin's scenery is the best under heaven. xiquinhosilva cc by 2.0"
     },
     {
       "id": "inner-mongolia",
@@ -3471,10 +3471,10 @@ window.OUR_CHINA_DATA = {
       "level": 1,
       "name_zh": "内蒙古草原",
       "name_en": "Inner Mongolia Grassland",
-      "location_zh": "中国北部",
-      "location_en": "Northern China",
-      "era_zh": "温带草原 · 传统牧区",
-      "era_en": "Temperate grassland · traditional herding land",
+      "location_zh": "",
+      "location_en": "",
+      "era_zh": "",
+      "era_en": "",
       "intro_zh": "内蒙古草原在中国北部，是蒙古族文化的发源地之一。当地人住蒙古包，放牧牛羊。",
       "intro_en": "The Inner Mongolia grassland is in northern China. It is one of the birthplaces of Mongolian culture. Local people live in yurts and raise cattle and sheep.",
       "image": {
@@ -3566,7 +3566,7 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "inner-mongolia landscape 内蒙古草原 inner mongolia grassland 中国北部 northern china 温带草原 · 传统牧区 temperate grassland · traditional herding land 内蒙古草原在中国北部，是蒙古族文化的发源地之一。当地人住蒙古包，放牧牛羊。 the inner mongolia grassland is in northern china. it is one of the birthplaces of mongolian culture. local people live in yurts and raise cattle and sheep. camelliora cc by 4.0"
+      "search": "inner-mongolia landscape 内蒙古草原 inner mongolia grassland     内蒙古草原在中国北部，是蒙古族文化的发源地之一。当地人住蒙古包，放牧牛羊。 the inner mongolia grassland is in northern china. it is one of the birthplaces of mongolian culture. local people live in yurts and raise cattle and sheep. camelliora cc by 4.0"
     },
     {
       "id": "qinghai-lake",

@@ -104,17 +104,25 @@
       ],
       "domain": "心理",
       "en": "By being aware of some of the characteristics of temperament, you can better understand your child and appreciate their uniqueness.",
-      "zh": "了解气质的特点，能帮你更懂孩子、欣赏他们的独特。\n\n也有助于处理气质「不合拍」的问题，避免误解和冲突。",
+      "zh": "了解气质的特点，能帮你更懂孩子、欣赏他们的独特。\n\n也有助于处理气质「不合拍」的问题，避免误解和冲突。\n\n这些宽泛的标签是方便的简写，但都不能完整描绘一个孩子。\n\n要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。\n\n在困难或突发情境里，抓住可教的时机，自己示范恰当的行为。\n\n记住，孩子从我们的行为中学到的，和从我们的话中学到的一样多。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "了解气质的一些特点，能帮你更懂孩子、欣赏他们的独特之处。",
       "en_parts": [
         "By being aware of some of the characteristics of temperament, you can better understand your child and appreciate their uniqueness.",
-        "It can also help deal with a different temperament \"fit\" and avoid misunderstandings and conflicts."
+        "It can also help deal with a different temperament \"fit\" and avoid misunderstandings and conflicts.",
+        "These loose labels are a useful shorthand, but none offers a complete picture of a child.",
+        "It helps to realize that your child's behavior is, to some extent, an innate pattern beyond their control. This can make it easier to become more patient and lower the stress and strain your child feels. Regardless of your child's individual temperament or \"thermostat,\" you can help foster healthy behavioral development.",
+        "Use teachable moments and model appropriate behavior in difficult or unexpected situations.",
+        "Remember that children learn from what we do as much as from what we say."
       ],
       "zh_parts": [
         "了解气质的特点，能帮你更懂孩子、欣赏他们的独特。",
-        "也有助于处理气质「不合拍」的问题，避免误解和冲突。"
+        "也有助于处理气质「不合拍」的问题，避免误解和冲突。",
+        "这些宽泛的标签是方便的简写，但都不能完整描绘一个孩子。",
+        "要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。",
+        "在困难或突发情境里，抓住可教的时机，自己示范恰当的行为。",
+        "记住，孩子从我们的行为中学到的，和从我们的话中学到的一样多。"
       ],
       "en_source": "",
       "zh_pre_topic": [
@@ -126,7 +134,20 @@
         "how-to-understand-your-childs-temperament/5"
       ],
       "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_refine": [
+        "了解气质的特点，能帮你更懂孩子、欣赏他们的独特。\n\n也有助于处理气质「不合拍」的问题，避免误解和冲突。\n\n这些宽泛的标签是方便的简写，但都不能完整描绘一个孩子。\n\n要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。\n\n在困难或突发情境里，抓住可教的时机，自己示范恰当的行为。\n\n记住，孩子从我们的行为中学到的，和从我们的话中学到的一样多。",
+        "这些宽泛的标签是方便的简写，但都不能完整描绘一个孩子。\n\n要意识到，孩子的行为在某种程度上是天生的模式，他们自己难以控制。\n这样你就能帮助孩子形成健康的行为。",
+        "在困难或突发情境里，抓住可教的时机，自己示范恰当的行为。",
+        "记住，孩子从我们的行为中学到的，和从我们的话中学到的一样多。"
+      ],
+      "refine_from": [
+        "school/how-to-understand-your-childs-temperament/4",
+        "school/how-to-understand-your-childs-temperament/15",
+        "school/how-to-understand-your-childs-temperament/18",
+        "school/how-to-understand-your-childs-temperament/19"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 5,
@@ -305,12 +326,21 @@
         12
       ],
       "domain": "心理",
-      "en": "Introduce new things gradually. Talk about change beforehand. Let the child go at their own pace.",
-      "zh": "循序渐进地引入新事物；事先和孩子说清变化；让他们按自己的节奏来。",
+      "en": "Initial withdrawal Shows caution in risky situations. Slow to accept change. May reject people, food and new situations. Can be very shy and have separation anxiety. Introduce new things gradually. Talk about change beforehand. Let the child go at their own pace.",
+      "zh": "一开始退缩：在风险情境中谨慎，接受变化慢，可能拒绝新的人、食物和情境，也可能非常害羞、有分离焦虑。做法：循序渐进地引入新事物，事先说清变化，让孩子按自己的节奏来。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "循序渐进地引入新事物；事先和孩子谈论变化；让孩子按自己的节奏来。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_patch": "循序渐进地引入新事物；事先和孩子说清变化；让他们按自己的节奏来。",
+      "en_source": "Initial withdrawal Shows caution in risky situations. Slow to accept change. May reject people, food and new situations. Can be very shy and have separation anxiety. Introduce new things gradually. Talk about change beforehand. Let the child go at their own pace.",
+      "en_parts": [
+        "Initial withdrawal Shows caution in risky situations. Slow to accept change. May reject people, food and new situations. Can be very shy and have separation anxiety. Introduce new things gradually. Talk about change beforehand. Let the child go at their own pace."
+      ],
+      "zh_parts": [
+        "一开始退缩：在风险情境中谨慎，接受变化慢，可能拒绝新的人、食物和情境，也可能非常害羞、有分离焦虑。做法：循序渐进地引入新事物，事先说清变化，让孩子按自己的节奏来。"
+      ],
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 12,
@@ -325,12 +355,21 @@
         12
       ],
       "domain": "心理",
-      "en": "Set consistent, predictable daily routines. Prepare child for change in advance. Try multiple brief exposures.",
-      "zh": "建立稳定、可预期的作息；提前帮孩子为变化做好准备；尝试多次、短暂的接触。",
+      "en": "Slow adaptability Less likely to be affected by negative influences. Difficulty with changes and transitions. Takes a long time to adapt and adjust. Set consistent, predictable daily routines. Prepare child for change in advance. Try multiple brief exposures.",
+      "zh": "适应慢：不太容易受负面影响，但难以应对变化和过渡，适应调整需要很久。做法：建立稳定、可预期的日常作息，提前帮孩子为变化做准备，多次、短时间地接触。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "建立稳定、可预期的日常作息；提前让孩子为变化做好准备；尝试多次、短暂的接触。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_patch": "建立稳定、可预期的作息；提前帮孩子为变化做好准备；尝试多次、短暂的接触。",
+      "en_source": "Slow adaptability Less likely to be affected by negative influences. Difficulty with changes and transitions. Takes a long time to adapt and adjust. Set consistent, predictable daily routines. Prepare child for change in advance. Try multiple brief exposures.",
+      "en_parts": [
+        "Slow adaptability Less likely to be affected by negative influences. Difficulty with changes and transitions. Takes a long time to adapt and adjust. Set consistent, predictable daily routines. Prepare child for change in advance. Try multiple brief exposures."
+      ],
+      "zh_parts": [
+        "适应慢：不太容易受负面影响，但难以应对变化和过渡，适应调整需要很久。做法：建立稳定、可预期的日常作息，提前帮孩子为变化做准备，多次、短时间地接触。"
+      ],
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 13,
@@ -345,12 +384,21 @@
         12
       ],
       "domain": "心理",
-      "en": "Give short, simple instructions. Address child by name, use eye contact. Repeat, clarify and review. Redirect without anger or shame. Give breaks, reminders and praise for completing tasks.",
-      "zh": "指令要简短清楚；叫孩子的名字、看着他的眼睛；重复、说明和回顾；引导时不要发火或让他难堪；安排休息、给提醒，完成后给予表扬。",
+      "en": "Inattention & distractibility Can be soothed easily. Tends not to listen. Has more difficulty concentrating and studying. Gets off track easily. Give short, simple instructions. Address child by name, use eye contact. Repeat, clarify and review. Redirect without anger or shame. Give breaks, reminders and praise for completing tasks.",
+      "zh": "注意力不集中、易分心：容易被安抚，常不听人说话，更难专心学习，容易跑题。做法：指令简短清楚，叫名字、看着他的眼睛，重复、说明和回顾；引导时不要发火或让他难堪；安排休息、给提醒，完成后表扬。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "指令要简短清楚；叫孩子的名字、看着他的眼睛；重复、说明和回顾；引导转移时不要发火或让他难堪；安排休息、给提醒，完成任务后给予表扬。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_patch": "指令要简短清楚；叫孩子的名字、看着他的眼睛；重复、说明和回顾；引导时不要发火或让他难堪；安排休息、给提醒，完成后给予表扬。",
+      "en_source": "Inattention & distractibility Can be soothed easily. Tends not to listen. Has more difficulty concentrating and studying. Gets off track easily. Give short, simple instructions. Address child by name, use eye contact. Repeat, clarify and review. Redirect without anger or shame. Give breaks, reminders and praise for completing tasks.",
+      "en_parts": [
+        "Inattention & distractibility Can be soothed easily. Tends not to listen. Has more difficulty concentrating and studying. Gets off track easily. Give short, simple instructions. Address child by name, use eye contact. Repeat, clarify and review. Redirect without anger or shame. Give breaks, reminders and praise for completing tasks."
+      ],
+      "zh_parts": [
+        "注意力不集中、易分心：容易被安抚，常不听人说话，更难专心学习，容易跑题。做法：指令简短清楚，叫名字、看着他的眼睛，重复、说明和回顾；引导时不要发火或让他难堪；安排休息、给提醒，完成后表扬。"
+      ],
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 14,
@@ -365,12 +413,21 @@
         12
       ],
       "domain": "心理",
-      "en": "Reduce stimulation levels. Anticipate problems and prepare child. Respect their preferences when possible.",
-      "zh": "减少环境刺激；预判问题、让孩子提前准备；可能的话尊重他们的偏好。",
+      "en": "Low sensitivity threshold Highly aware of changes in surroundings and the feelings of others. May overreact to normal stimuli (light, noise, smells, textures, pain, emotional events). Reduce stimulation levels. Anticipate problems and prepare child. Respect their preferences when possible.",
+      "zh": "敏感阈值低：对周围环境变化和他人感受非常敏锐，可能对普通的光线、声音、气味、触感、疼痛或情绪事件反应过度。做法：减少刺激，提前预判问题并让孩子准备，尽量尊重他们的偏好。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "降低环境中的刺激；预判问题并让孩子提前准备；在可能的情况下尊重他们的偏好。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_patch": "减少环境刺激；预判问题、让孩子提前准备；可能的话尊重他们的偏好。",
+      "en_source": "Low sensitivity threshold Highly aware of changes in surroundings and the feelings of others. May overreact to normal stimuli (light, noise, smells, textures, pain, emotional events). Reduce stimulation levels. Anticipate problems and prepare child. Respect their preferences when possible.",
+      "en_parts": [
+        "Low sensitivity threshold Highly aware of changes in surroundings and the feelings of others. May overreact to normal stimuli (light, noise, smells, textures, pain, emotional events). Reduce stimulation levels. Anticipate problems and prepare child. Respect their preferences when possible."
+      ],
+      "zh_parts": [
+        "敏感阈值低：对周围环境变化和他人感受非常敏锐，可能对普通的光线、声音、气味、触感、疼痛或情绪事件反应过度。做法：减少刺激，提前预判问题并让孩子准备，尽量尊重他们的偏好。"
+      ],
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 15,
@@ -408,7 +465,8 @@
         "how-to-understand-your-childs-temperament/16"
       ],
       "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/how-to-understand-your-childs-temperament/4"
     },
     {
       "n": 16,
@@ -479,7 +537,8 @@
       "kind": "建议",
       "value": "核心",
       "zh_round1": "在困难或突发的情况里，抓住可教的时机，自己示范恰当的行为。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/how-to-understand-your-childs-temperament/4"
     },
     {
       "n": 19,
@@ -499,7 +558,8 @@
       "kind": "事实",
       "value": "核心",
       "zh_round1": "记住，孩子从我们的行为中学到的，和从我们的话中学到的一样多。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/how-to-understand-your-childs-temperament/4"
     }
   ]
 }

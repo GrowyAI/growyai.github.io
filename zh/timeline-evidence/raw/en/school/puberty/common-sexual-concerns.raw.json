@@ -22,11 +22,37 @@
       ],
       "domain": "心理",
       "en": "Some parents worry that when it comes to sex, all their child is thinking about is sexual intercourse. That belief is erroneous, and it interferes with communication between the generations. As your youngster begins puberty, he or she will be much more interested in looking attractive to the opposite sex, and finding and keeping a boyfriend or girlfriend, than in the act of making love.",
-      "zh": "有些家长担心，一谈性孩子满脑子就只有性行为。这种看法是错的，还会妨碍两代人沟通。孩子进入青春期时，相比性行为本身，他更在意的是如何吸引异性、找到并维持恋爱关系。",
+      "zh": "有些家长担心，一谈性孩子满脑子就只有性行为。这种看法是错的，还会妨碍两代人沟通。孩子进入青春期时，相比性行为本身，他更在意的是如何吸引异性、找到并维持恋爱关系。\n\n成年人中还有一个常见的误解：许多家长以为，只要教孩子性知识，就是在鼓励他们过早发生性行为。\n\n孩子进入并度过青春期时，对性了解得最多的那些人，反而最可能推迟性行为。\n\n相反，孩子没从父母那里得到信息，就会转向朋友或其它渠道，那里更可能传播错误信息。这种无知、加上无法和父母谈性，可能导致他们更早发生性行为，也更容易感染性病或意外怀孕。",
       "kind": "事实",
       "value": "核心",
       "zh_round1": "有些家长担心，一到性这个话题，孩子满脑子想的都是性行为。这种看法是错误的，还会妨碍两代人之间的沟通。孩子进入青春期时，相比性行为本身，他或她更在意的是如何吸引异性、找到并维持一段恋爱关系。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "en_parts": [
+        "Some parents worry that when it comes to sex, all their child is thinking about is sexual intercourse. That belief is erroneous, and it interferes with communication between the generations. As your youngster begins puberty, he or she will be much more interested in looking attractive to the opposite sex, and finding and keeping a boyfriend or girlfriend, than in the act of making love.",
+        "Another misconception is also quite common among adults: Many parents are convinced that if they teach their child about sex, they will be encouraging him or her to become sexually active at an early age.",
+        "As children enter and pass through adolescence those who are the best informed about sexuality are the most likely to postpone intercourse.",
+        "By contrast, when children do not get information from their parents, they turn to friends or other sources from whom they are more apt to receive misinformation; that ignorance—and the inability to discuss sexuality with their parents—may lead them to earlier sexual intercourse, and a greater vulnerability to sexually transmitted diseases and unwanted pregnancies."
+      ],
+      "zh_parts": [
+        "有些家长担心，一谈性孩子满脑子就只有性行为。这种看法是错的，还会妨碍两代人沟通。孩子进入青春期时，相比性行为本身，他更在意的是如何吸引异性、找到并维持恋爱关系。",
+        "成年人中还有一个常见的误解：许多家长以为，只要教孩子性知识，就是在鼓励他们过早发生性行为。",
+        "孩子进入并度过青春期时，对性了解得最多的那些人，反而最可能推迟性行为。",
+        "相反，孩子没从父母那里得到信息，就会转向朋友或其它渠道，那里更可能传播错误信息。这种无知、加上无法和父母谈性，可能导致他们更早发生性行为，也更容易感染性病或意外怀孕。"
+      ],
+      "en_source": "",
+      "zh_pre_refine": [
+        "有些家长担心，一谈性孩子满脑子就只有性行为。这种看法是错的，还会妨碍两代人沟通。孩子进入青春期时，相比性行为本身，他更在意的是如何吸引异性、找到并维持恋爱关系。\n\n成年人中还有一个常见的误解：许多家长以为，只要教孩子性知识，就是在鼓励他们过早发生性行为。\n\n孩子进入并度过青春期时，对性了解得最多的那些人，反而最可能推迟性行为。\n\n相反，孩子没从父母那里得到信息，就会转向朋友或其它渠道，那里更可能传播错误信息。这种无知、加上无法和父母谈性，可能导致他们更早发生性行为，也更容易感染性病或意外怀孕。",
+        "成年人中还有一个常见的误解：许多家长以为，只要教孩子性知识，就是在鼓励他们过早发生性行为。",
+        "孩子进入并度过青春期时，对性了解得最多的那些人，反而最可能推迟性行为。",
+        "相反，孩子没从父母那里得到信息，就会转向朋友或其它渠道，那里更可能传播错误信息。这种无知、加上无法和父母谈性，可能导致他们更早发生性行为，也更容易感染性病或意外怀孕。"
+      ],
+      "refine_from": [
+        "school/common-sexual-concerns/1",
+        "school/common-sexual-concerns/2",
+        "school/common-sexual-concerns/3",
+        "school/common-sexual-concerns/4"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 2,
@@ -48,7 +74,8 @@
       "kind": "事实",
       "value": "核心",
       "zh_round1": "成年人中还有一个常见的误解：许多家长以为，只要教孩子性知识，就是在鼓励他们过早发生性行为。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/common-sexual-concerns/1"
     },
     {
       "n": 3,
@@ -70,7 +97,8 @@
       "kind": "事实",
       "value": "核心",
       "zh_round1": "孩子进入并度过青春期时，对性了解得最多的那些人，反而最可能推迟性行为。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/common-sexual-concerns/1"
     },
     {
       "n": 4,
@@ -92,7 +120,8 @@
       "kind": "事实",
       "value": "核心",
       "zh_round1": "相反，当孩子没有从父母那里获得信息，就会转向朋友或其他渠道，而那些地方更可能传播错误信息。这种无知、加上无法和父母讨论性，可能导致他们更早发生性行为，也更容易感染性病或意外怀孕。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/common-sexual-concerns/1"
     },
     {
       "n": 5,

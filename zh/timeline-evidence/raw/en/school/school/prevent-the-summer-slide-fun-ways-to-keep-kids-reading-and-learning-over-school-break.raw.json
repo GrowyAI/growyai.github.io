@@ -187,22 +187,18 @@
         12
       ],
       "domain": "阅读",
-      "en": "Pair books with travel. If your family is heading to another part of the country or world this summer",
-      "zh": "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方\n\n把暑期阅读和真实生活中的冒险联系起来。\n\n大声朗读。分享故事能把漫长的车程变成冒险。",
+      "en": "Pair books with travel. If your family is heading to another part of the country or world this summer, look for books that feature your destination. Kid-friendly travel guides and scavenger hunts can add fun to your trip.",
+      "zh": "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方，就找以目的地为主题的书。适合孩子的旅行指南和寻宝游戏，能给旅程增添乐趣。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方",
       "en_parts": [
-        "Pair books with travel. If your family is heading to another part of the country or world this summer",
-        "Connect summer reading to real-life adventures.",
-        "Read out loud. Sharing a story can turn long car trips into adventures."
+        "Pair books with travel. If your family is heading to another part of the country or world this summer, look for books that feature your destination. Kid-friendly travel guides and scavenger hunts can add fun to your trip."
       ],
       "zh_parts": [
-        "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方",
-        "把暑期阅读和真实生活中的冒险联系起来。",
-        "大声朗读。分享故事能把漫长的车程变成冒险。"
+        "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方，就找以目的地为主题的书。适合孩子的旅行指南和寻宝游戏，能给旅程增添乐趣。"
       ],
-      "en_source": "",
+      "en_source": "Pair books with travel. If your family is heading to another part of the country or world this summer, look for books that feature your destination. Kid-friendly travel guides and scavenger hunts can add fun to your trip.",
       "zh_pre_topic": [
         "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方\n\n把暑期阅读和真实生活中的冒险联系起来。\n\n大声朗读。分享故事能把漫长的车程变成冒险。",
         "把暑期阅读和真实生活中的冒险联系起来。",
@@ -214,7 +210,9 @@
         "prevent-the-summer-slide-fun-ways-to-keep-kids-reading-and-learning-over-school-break/9"
       ],
       "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_patch": "把书和旅行结合起来。如果全家今年夏天要去国内或国外别的地方\n\n把暑期阅读和真实生活中的冒险联系起来。\n\n大声朗读。分享故事能把漫长的车程变成冒险。",
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 8,

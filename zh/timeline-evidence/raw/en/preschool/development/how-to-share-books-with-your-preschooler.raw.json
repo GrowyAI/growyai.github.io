@@ -76,12 +76,46 @@
       "n": 10,
       "domain": "语言",
       "en": "What Parents Can Do: Find a quiet, comfortable place for book sharing",
-      "zh": "家长可以做的：找个安静、舒服的地方一起读书。",
+      "zh": "家长可以做的：找个安静、舒服的地方一起读书。\n\n请孩子给你讲讲图画和故事。\n\n热情地回应孩子的问题和想法。\n\n请孩子找出图画里所有有某种共同点的东西。\n\n你可以说：「能把蓝色的东西都找出来吗？」「把所有会飞的东西指给我看。」顺便指出书里的颜色、形状、数字和字母。\n\n带孩子去附近的公共图书馆借书，或者去参加「故事时间」。",
       "kind": "行动建议",
-      "value": "辅助",
+      "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "家长可以做的：找一个安静、舒服的地方共读。"
+      "zh_round1": "家长可以做的：找一个安静、舒服的地方共读。",
+      "en_parts": [
+        "What Parents Can Do: Find a quiet, comfortable place for book sharing",
+        "Ask your child to tell you about the pictures and the story",
+        "Respond with enthusiasm to your child’s questions and comments",
+        "Ask your child to show you all the things in a picture that are alike in some way",
+        "You can say: “Can you find all the blue things?” or “Show me all the things that can fly.” Point out colors, shapes, numbers and letters in their books",
+        "Take your child to your local public library to borrow books or to enjoy Story Time"
+      ],
+      "zh_parts": [
+        "家长可以做的：找个安静、舒服的地方一起读书。",
+        "请孩子给你讲讲图画和故事。",
+        "热情地回应孩子的问题和想法。",
+        "请孩子找出图画里所有有某种共同点的东西。",
+        "你可以说：「能把蓝色的东西都找出来吗？」「把所有会飞的东西指给我看。」顺便指出书里的颜色、形状、数字和字母。",
+        "带孩子去附近的公共图书馆借书，或者去参加「故事时间」。"
+      ],
+      "en_source": "",
+      "zh_pre_refine": [
+        "家长可以做的：找个安静、舒服的地方一起读书。\n\n请孩子给你讲讲图画和故事。\n\n热情地回应孩子的问题和想法。\n\n请孩子找出图画里所有有某种共同点的东西。\n\n你可以说：「能把蓝色的东西都找出来吗？」「把所有会飞的东西指给我看。」顺便指出书里的颜色、形状、数字和字母。\n\n带孩子去附近的公共图书馆借书，或者去参加「故事时间」。",
+        "请孩子给你讲讲图画和故事。",
+        "热情地回应孩子的问题和想法。",
+        "请孩子找出图画里所有有某种共同点的东西。",
+        "你可以说：「能把蓝色的东西都找出来吗？」「把所有会飞的东西指给我看。」顺便指出书里的颜色、形状、数字和字母。",
+        "带孩子去附近的公共图书馆借书，或者去参加「故事时间」。"
+      ],
+      "refine_from": [
+        "preschool/how-to-share-books-with-your-preschooler/10",
+        "preschool/how-to-share-books-with-your-preschooler/11",
+        "preschool/how-to-share-books-with-your-preschooler/12",
+        "preschool/how-to-share-books-with-your-preschooler/13",
+        "preschool/how-to-share-books-with-your-preschooler/14",
+        "preschool/how-to-share-books-with-your-preschooler/15"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 11,
@@ -92,7 +126,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "请孩子给你讲讲图画和故事。"
+      "zh_round1": "请孩子给你讲讲图画和故事。",
+      "round4_merged_into": "preschool/how-to-share-books-with-your-preschooler/10"
     },
     {
       "n": 12,
@@ -103,7 +138,8 @@
       "value": "核心",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "热情地回应孩子的问题和评论。"
+      "zh_round1": "热情地回应孩子的问题和评论。",
+      "round4_merged_into": "preschool/how-to-share-books-with-your-preschooler/10"
     },
     {
       "n": 13,
@@ -114,7 +150,8 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "请孩子指出图画里所有在某些方面相同的东西。"
+      "zh_round1": "请孩子指出图画里所有在某些方面相同的东西。",
+      "round4_merged_into": "preschool/how-to-share-books-with-your-preschooler/10"
     },
     {
       "n": 14,
@@ -125,7 +162,8 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "你可以说：「你能找出所有蓝色的东西吗？」或「把所有会飞的东西指给我看。」指出书里的颜色、形状、数字和字母。"
+      "zh_round1": "你可以说：「你能找出所有蓝色的东西吗？」或「把所有会飞的东西指给我看。」指出书里的颜色、形状、数字和字母。",
+      "round4_merged_into": "preschool/how-to-share-books-with-your-preschooler/10"
     },
     {
       "n": 15,
@@ -136,7 +174,8 @@
       "value": "辅助",
       "age_label": "preschooler",
       "age_years": [],
-      "zh_round1": "带孩子去当地的公共图书馆借书，或去享受「故事时间」。"
+      "zh_round1": "带孩子去当地的公共图书馆借书，或去享受「故事时间」。",
+      "round4_merged_into": "preschool/how-to-share-books-with-your-preschooler/10"
     }
   ]
 }

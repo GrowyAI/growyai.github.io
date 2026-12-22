@@ -153,20 +153,18 @@
         12
       ],
       "domain": "健康",
-      "en": "That’s why most schools require routine childhood immunizations before starting school.",
-      "zh": "这就是为什么多数学校要求孩子在入学前完成常规的儿童期免疫接种。\n\n学校里人人都接种了疫苗，疾病就更难传播。",
+      "en": "Make sure your child is up to date on recommended immunizations. Close contact makes it easy for contagious diseases to spread quickly. That’s why most schools require routine childhood immunizations before starting school. When everyone in a school is vaccinated, it’s harder for diseases to spread. That means fewer missed school days and more fun and learning.",
+      "zh": "确保孩子按推荐完成免疫接种。密切接触让传染病很容易快速传播，所以多数学校要求入学前完成常规儿童期免疫接种。学校里人人都接种了疫苗，疾病就更难传播，孩子也能少缺课、多学习和玩耍。",
       "kind": "事实",
       "value": "核心",
       "zh_round1": "学校里人人都接种了疫苗，疾病就更难传播。",
       "en_parts": [
-        "That’s why most schools require routine childhood immunizations before starting school.",
-        "When everyone in a school is vaccinated, it’s harder for diseases to spread."
+        "Make sure your child is up to date on recommended immunizations. Close contact makes it easy for contagious diseases to spread quickly. That’s why most schools require routine childhood immunizations before starting school. When everyone in a school is vaccinated, it’s harder for diseases to spread. That means fewer missed school days and more fun and learning."
       ],
       "zh_parts": [
-        "这就是为什么多数学校要求孩子在入学前完成常规的儿童期免疫接种。",
-        "学校里人人都接种了疫苗，疾病就更难传播。"
+        "确保孩子按推荐完成免疫接种。密切接触让传染病很容易快速传播，所以多数学校要求入学前完成常规儿童期免疫接种。学校里人人都接种了疫苗，疾病就更难传播，孩子也能少缺课、多学习和玩耍。"
       ],
-      "en_source": "",
+      "en_source": "Make sure your child is up to date on recommended immunizations. Close contact makes it easy for contagious diseases to spread quickly. That’s why most schools require routine childhood immunizations before starting school. When everyone in a school is vaccinated, it’s harder for diseases to spread. That means fewer missed school days and more fun and learning.",
       "zh_pre_topic": [
         "这就是为什么多数学校要求孩子在入学前完成常规的儿童期免疫接种。\n\n学校里人人都接种了疫苗，疾病就更难传播。",
         "这就是为什么多数学校要求孩子在入学前完成常规的儿童期免疫接种。"
@@ -176,7 +174,9 @@
         "back-to-school-tips/48"
       ],
       "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_patch": "这就是为什么多数学校要求孩子在入学前完成常规的儿童期免疫接种。\n\n学校里人人都接种了疫苗，疾病就更难传播。",
+      "patch_note": "逐篇语义复核：补全正文先行句，中文人工补写"
     },
     {
       "n": 7,

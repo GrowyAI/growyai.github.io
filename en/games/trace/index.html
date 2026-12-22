@@ -293,16 +293,16 @@
                 {
                     id: 'hanzi-numbers', label: '数字', color: '#5B93C4',
                     items: [
-                        { id: '一', icon: 'icon-0006-food-red-apple.png' },
-                        { id: '二', icon: 'icon-0015-animal-fish.png' },
-                        { id: '三', icon: 'icon-0136-animal-horse.png' },
-                        { id: '四', icon: 'icon-0003-transport-automobile.png' },
-                        { id: '五', icon: 'icon-0012-animal-bird.png' },
-                        { id: '六', icon: 'icon-0098-study-books.png' },
-                        { id: '七', icon: 'icon-0282-plant-blossom.png' },
-                        { id: '八', icon: 'icon-0010-plant-deciduous-tree.png' },
-                        { id: '九', icon: 'icon-0027-food-egg.png' },
-                        { id: '十', icon: 'icon-0149-clothing-gloves.png' },
+                        { id: '一', icon: '①' },
+                        { id: '二', icon: '②' },
+                        { id: '三', icon: '③' },
+                        { id: '四', icon: '④' },
+                        { id: '五', icon: '⑤' },
+                        { id: '六', icon: '⑥' },
+                        { id: '七', icon: '⑦' },
+                        { id: '八', icon: '⑧' },
+                        { id: '九', icon: '⑨' },
+                        { id: '十', icon: '⑩' },
                     ]
                 },
                 {
@@ -674,7 +674,10 @@
             } else {
                 const c = off.getContext('2d');
                 c.scale(SPRITE_SS, SPRITE_SS);
-                c.font = fontSize + 'px sans-serif';
+                // 汉字数字模块的带圈数字 ①-⑩：暗红粗体，孩子一眼对应笔画数
+                const circled = /^[①-⑳]$/.test(text);
+                c.font = (circled ? '700 ' : '') + fontSize + 'px sans-serif';
+                c.fillStyle = circled ? '#A63B3B' : '#000';
                 c.textAlign = 'center';
                 c.textBaseline = 'middle';
                 c.fillText(text, box / 2, box / 2);

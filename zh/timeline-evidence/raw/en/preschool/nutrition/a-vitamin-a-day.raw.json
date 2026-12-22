@@ -10,7 +10,7 @@
       "n": 10,
       "domain": "进食与营养",
       "en": "We’ll come right out and say what most nutrition experts have been saying all along: Most children don’t need vitamin supplements at all!",
-      "zh": "我们直说吧，这也是多数营养专家一直的说法：大多数孩子根本不需要维生素补充剂！\n\n孩子只靠食物就摄入足够维生素和矿物质所需的量，多半比你以为的少得多。\n\n就算是最挑食的孩子，也不用从每类基本食物里吃上好几口，就能达到每日推荐量。\n\n很多维生素能存在体内。所以孩子不必每天都把每种都吃到——你可以把均衡饮食的功夫摊到一两周里，不用担心维生素「不够分」。",
+      "zh": "我们直说吧，这也是多数营养专家一直的说法：大多数孩子根本不需要维生素补充剂！\n\n孩子只靠食物就摄入足够维生素和矿物质所需的量，多半比你以为的少得多。\n\n就算是最挑食的孩子，也不用从每类基本食物里吃上好几口，就能达到每日推荐量。\n\n很多维生素能存在体内。所以孩子不必每天都把每种都吃到——你可以把均衡饮食的功夫摊到一两周里，不用担心维生素「不够分」。\n\n钙不一定只来自牛奶：补充剂和很多非乳制品都含钙，从三文鱼、豆腐、菠菜、沙丁鱼，到大黄、烤豆子、小白菜、杏仁都有——当然，不是每样都容易端上桌让孩子接受，但至少选择很多！\n\n最后，如今很多食品都强化了营养。所以就算孩子偏爱那些天然不含全部营养素的食物，也还有办法——厂家很可能已经替你加进去了。",
       "kind": "事实澄清",
       "value": "核心",
       "age_label": "preschoolers",
@@ -20,13 +20,17 @@
         "We’ll come right out and say what most nutrition experts have been saying all along: Most children don’t need vitamin supplements at all!",
         "The amount your child needs to eat to get enough vitamins and minerals from his food alone is probably much smaller than you think",
         "Even for the pickiest of eaters, it doesn’t take more than a very few picks from each of the basic food groups for children to get their recommended daily dose",
-        "Many vitamins can be stored in the body. This means that your child doesn’t have to eat each and every one every day—affording you the option of spreading your efforts at achieving a balanced diet out over the course of a week or two without spreading the vitamins too thin"
+        "Many vitamins can be stored in the body. This means that your child doesn’t have to eat each and every one every day—affording you the option of spreading your efforts at achieving a balanced diet out over the course of a week or two without spreading the vitamins too thin",
+        "Calcium doesn’t just have to come from cows, since it is contained in both supplements and many nondairy foods ranging from salmon, tofu, spinach, and sardines to rhubarb, baked beans, bok choy, and almonds—admittedly not all of which are an easy sell at the dinner table, but at least you have plenty to choose from!",
+        "And finally, many foods these days are fortified. That means that even if your child favors foods that do not come naturally loaded with all of the necessary nutrients, all hope is not lost; it’s entirely possible that food manufacturers have added them in for you"
       ],
       "zh_parts": [
         "我们直说吧，这也是多数营养专家一直的说法：大多数孩子根本不需要维生素补充剂！",
         "孩子只靠食物就摄入足够维生素和矿物质所需的量，多半比你以为的少得多。",
         "就算是最挑食的孩子，也不用从每类基本食物里吃上好几口，就能达到每日推荐量。",
-        "很多维生素能存在体内。所以孩子不必每天都把每种都吃到——你可以把均衡饮食的功夫摊到一两周里，不用担心维生素「不够分」。"
+        "很多维生素能存在体内。所以孩子不必每天都把每种都吃到——你可以把均衡饮食的功夫摊到一两周里，不用担心维生素「不够分」。",
+        "钙不一定只来自牛奶：补充剂和很多非乳制品都含钙，从三文鱼、豆腐、菠菜、沙丁鱼，到大黄、烤豆子、小白菜、杏仁都有——当然，不是每样都容易端上桌让孩子接受，但至少选择很多！",
+        "最后，如今很多食品都强化了营养。所以就算孩子偏爱那些天然不含全部营养素的食物，也还有办法——厂家很可能已经替你加进去了。"
       ],
       "en_source": "",
       "zh_pre_topic": [
@@ -41,7 +45,16 @@
         "a-vitamin-a-day/14",
         "a-vitamin-a-day/16"
       ],
-      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "zh_pre_refine": [
+        "我们直说吧，这也是多数营养专家一直的说法：大多数孩子根本不需要维生素补充剂！\n\n孩子只靠食物就摄入足够维生素和矿物质所需的量，多半比你以为的少得多。\n\n就算是最挑食的孩子，也不用从每类基本食物里吃上好几口，就能达到每日推荐量。\n\n很多维生素能存在体内。所以孩子不必每天都把每种都吃到——你可以把均衡饮食的功夫摊到一两周里，不用担心维生素「不够分」。\n\n钙不一定只来自牛奶：补充剂和很多非乳制品都含钙，从三文鱼、豆腐、菠菜、沙丁鱼，到大黄、烤豆子、小白菜、杏仁都有——当然，不是每样都容易端上桌让孩子接受，但至少选择很多！\n\n最后，如今很多食品都强化了营养。所以就算孩子偏爱那些天然不含全部营养素的食物，也还有办法——厂家很可能已经替你加进去了。",
+        "钙不一定只来自牛奶：补充剂和很多非乳制品都含钙，从三文鱼、豆腐、菠菜、沙丁鱼，到大黄、烤豆子、小白菜、杏仁都有——当然，不是每样都容易端上桌让孩子接受，但至少选择很多！\n\n最后，如今很多食品都强化了营养。所以就算孩子偏爱那些天然不含全部营养素的食物，也还有办法——厂家很可能已经替你加进去了。"
+      ],
+      "refine_from": [
+        "preschool/a-vitamin-a-day/10",
+        "preschool/a-vitamin-a-day/19"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 13,
@@ -106,7 +119,8 @@
         "a-vitamin-a-day/19",
         "a-vitamin-a-day/21"
       ],
-      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子"
+      "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
+      "round4_merged_into": "preschool/a-vitamin-a-day/10"
     },
     {
       "n": 21,

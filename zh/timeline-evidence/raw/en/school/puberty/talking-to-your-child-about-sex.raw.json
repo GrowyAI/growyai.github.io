@@ -40,17 +40,19 @@
       ],
       "domain": "亲子沟通",
       "en": "Don’t abstain from educating your own children. If you don’t educate them, someone else will.",
-      "zh": "别回避给自己的孩子做性教育。你不教，别人会教。\n\n早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）",
+      "zh": "别回避给自己的孩子做性教育。你不教，别人会教。\n\n早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）\n\n教孩子性知识，并不意味着养育孩子没有价值观。承认性的存在，不等于赞同或允许发生性行为。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "别回避给自己的孩子做性教育。你不教，别人就会教。",
       "en_parts": [
         "Don’t abstain from educating your own children. If you don’t educate them, someone else will.",
-        "Talk about sex early and often. They don’t always hear you. They may not always believe you. They often don’t remember, especially if they weren’t ready to hear you. (But they are often listening when they are pretending not to be."
+        "Talk about sex early and often. They don’t always hear you. They may not always believe you. They often don’t remember, especially if they weren’t ready to hear you. (But they are often listening when they are pretending not to be.",
+        "Teaching kids about sex doesn’t mean parenting without values. Acknowledging sexuality is not the same as condoning or giving permission to have sex."
       ],
       "zh_parts": [
         "别回避给自己的孩子做性教育。你不教，别人会教。",
-        "早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）"
+        "早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）",
+        "教孩子性知识，并不意味着养育孩子没有价值观。承认性的存在，不等于赞同或允许发生性行为。"
       ],
       "en_source": "",
       "zh_pre_topic": [
@@ -62,7 +64,16 @@
         "talking-to-your-child-about-sex/3"
       ],
       "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_refine": [
+        "别回避给自己的孩子做性教育。你不教，别人会教。\n\n早点谈、经常谈。他们不总能听进去，也未必相信你，而且常记不住——尤其当时还没准备好听。（但假装没在听时，往往其实在听。）\n\n教孩子性知识，并不意味着养育孩子没有价值观。承认性的存在，不等于赞同或允许发生性行为。",
+        "教孩子性知识，并不意味着养育孩子没有价值观。承认性的存在，不等于赞同或允许发生性行为。"
+      ],
+      "refine_from": [
+        "school/talking-to-your-child-about-sex/2",
+        "school/talking-to-your-child-about-sex/16"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 3,
@@ -99,11 +110,29 @@
       ],
       "domain": "亲子沟通",
       "en": "Avoid sexuality conversations that are all “don’ts.” Parents often recount that they speak to their teens often about sex. Yet generally those conversations are all about the “don’ts.” Don’t have sex. Don’t get pregnant. Don’t get a disease. It’s don’t, don’t, don’t. But what gets left out are the “do’s.” What can they do to be sexually healthy with a partner that they care about? How can they decide whether a partner is interested in them as a person or just as a potential sex partner? What ways can they address peer or partner pressure to be sexual when they don’t feel they are ready? These topics need to be part and parcel of any discussion of healthy sexuality.",
-      "zh": "避免把关于性的对话全变成「不许做」。家长常说自己和青少年谈了很多次性，但那些谈话往往全是禁令：不许发生性行为、不许怀孕、不许得病。全是不许、不许、不许。被漏掉的是「可以做什么」：他们可以怎样和自己关心的人拥有健康的性生活？怎样判断对方是喜欢他这个人，还是只想找个性伴侣？当自己还没准备好、却面临同伴或伴侣的性压力时，可以怎么应对？这些话题都应该是健康性教育讨论的一部分。",
+      "zh": "避免把关于性的对话全变成「不许做」。家长常说自己和青少年谈了很多次性，但那些谈话往往全是禁令：不许发生性行为、不许怀孕、不许得病。全是不许、不许、不许。被漏掉的是「可以做什么」：他们可以怎样和自己关心的人拥有健康的性生活？怎样判断对方是喜欢他这个人，还是只想找个性伴侣？当自己还没准备好、却面临同伴或伴侣的性压力时，可以怎么应对？这些话题都应该是健康性教育讨论的一部分。\n\n给他们一些能做的事！合适的时机、合适的地点。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "避免把关于性的对话全变成「不许做」。家长常说自己和青少年谈了很多次性，但那些谈话往往全是禁令：不许发生性行为、不许怀孕、不许得病。全是不许、不许、不许。被漏掉的是「可以做什么」：他们可以怎样和自己关心的人拥有健康的性生活？怎样判断对方是喜欢他这个人，还是只想找个性伴侣？当自己还没准备好、却面临同伴或伴侣的性压力时，可以怎么应对？这些话题都应该是健康性教育讨论的一部分。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "en_parts": [
+        "Avoid sexuality conversations that are all “don’ts.” Parents often recount that they speak to their teens often about sex. Yet generally those conversations are all about the “don’ts.” Don’t have sex. Don’t get pregnant. Don’t get a disease. It’s don’t, don’t, don’t. But what gets left out are the “do’s.” What can they do to be sexually healthy with a partner that they care about? How can they decide whether a partner is interested in them as a person or just as a potential sex partner? What ways can they address peer or partner pressure to be sexual when they don’t feel they are ready? These topics need to be part and parcel of any discussion of healthy sexuality.",
+        "Give them some things they can do! Right time, right place."
+      ],
+      "zh_parts": [
+        "避免把关于性的对话全变成「不许做」。家长常说自己和青少年谈了很多次性，但那些谈话往往全是禁令：不许发生性行为、不许怀孕、不许得病。全是不许、不许、不许。被漏掉的是「可以做什么」：他们可以怎样和自己关心的人拥有健康的性生活？怎样判断对方是喜欢他这个人，还是只想找个性伴侣？当自己还没准备好、却面临同伴或伴侣的性压力时，可以怎么应对？这些话题都应该是健康性教育讨论的一部分。",
+        "给他们一些能做的事！合适的时机、合适的地点。"
+      ],
+      "en_source": "",
+      "zh_pre_refine": [
+        "避免把关于性的对话全变成「不许做」。家长常说自己和青少年谈了很多次性，但那些谈话往往全是禁令：不许发生性行为、不许怀孕、不许得病。全是不许、不许、不许。被漏掉的是「可以做什么」：他们可以怎样和自己关心的人拥有健康的性生活？怎样判断对方是喜欢他这个人，还是只想找个性伴侣？当自己还没准备好、却面临同伴或伴侣的性压力时，可以怎么应对？这些话题都应该是健康性教育讨论的一部分。\n\n给他们一些能做的事！合适的时机、合适的地点。",
+        "给他们一些能做的事！合适的时机、合适的地点。"
+      ],
+      "refine_from": [
+        "school/talking-to-your-child-about-sex/4",
+        "school/talking-to-your-child-about-sex/5"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 5,
@@ -123,7 +152,8 @@
       "kind": "建议",
       "value": "核心",
       "zh_round1": "给他们一些能做的事！合适的时机、合适的地点。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/talking-to-your-child-about-sex/4"
     },
     {
       "n": 6,
@@ -410,7 +440,8 @@
       "kind": "事实",
       "value": "核心",
       "zh_round1": "教孩子性知识，并不意味着养育孩子没有价值观。承认性的存在，不等于赞同或允许发生性行为。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/talking-to-your-child-about-sex/2"
     },
     {
       "n": 17,

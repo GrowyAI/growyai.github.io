@@ -20,7 +20,7 @@
       ],
       "domain": "营养",
       "en": "In general, it is the parents' job to monitor what their child eats, while the child is in the best position to decide how much to eat.",
-      "zh": "一般来说，监督孩子吃什么由家长负责，而吃多少最好由孩子自己决定。\n\n通常，健康活跃的孩子身体能很好地「索要」刚好合适的食量，只是在选吃什么时，头脑可能把他们带偏。\n\n你很容易高估孩子真正需要的食量，尤其是在童年中期的较早阶段。\n\n这个年纪的孩子不需要成人分量的食物。",
+      "zh": "一般来说，监督孩子吃什么由家长负责，而吃多少最好由孩子自己决定。\n\n通常，健康活跃的孩子身体能很好地「索要」刚好合适的食量，只是在选吃什么时，头脑可能把他们带偏。\n\n你很容易高估孩子真正需要的食量，尤其是在童年中期的较早阶段。\n\n这个年纪的孩子不需要成人分量的食物。\n\n偶尔给孩子称体重，是监测营养状况的一种方法。\n\n几乎没必要替孩子数热量，因为大多数孩子对摄入量控制得相当好。",
       "kind": "建议",
       "value": "核心",
       "zh_round1": "一般来说，监督孩子吃什么由家长负责，而吃多少最好由孩子自己决定。",
@@ -28,13 +28,17 @@
         "In general, it is the parents' job to monitor what their child eats, while the child is in the best position to decide how much to eat.",
         "Normally, healthy and active children's bodies do a good job of \"asking\" for just the right amount of food, although their minds may lead them astray when choosing which foods to eat.",
         "You can easily overestimate the amount of food your child actually needs, especially during the younger years of middle childhood.",
-        "Youngsters of this age do not need adult-sized servings of food."
+        "Youngsters of this age do not need adult-sized servings of food.",
+        "Weighing your children occasionally is one way for you to monitor your youngsters' nutrition.",
+        "There is rarely a reason for you to count calories for your children, since most youngsters control their intake quite well."
       ],
       "zh_parts": [
         "一般来说，监督孩子吃什么由家长负责，而吃多少最好由孩子自己决定。",
         "通常，健康活跃的孩子身体能很好地「索要」刚好合适的食量，只是在选吃什么时，头脑可能把他们带偏。",
         "你很容易高估孩子真正需要的食量，尤其是在童年中期的较早阶段。",
-        "这个年纪的孩子不需要成人分量的食物。"
+        "这个年纪的孩子不需要成人分量的食物。",
+        "偶尔给孩子称体重，是监测营养状况的一种方法。",
+        "几乎没必要替孩子数热量，因为大多数孩子对摄入量控制得相当好。"
       ],
       "en_source": "",
       "zh_pre_topic": [
@@ -50,7 +54,18 @@
         "monitoring-what-your-child-eats/4"
       ],
       "topic_note": "话题级合并：中英按正文顺序逐段换行，不拼接原文不相邻句子",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "zh_pre_refine": [
+        "一般来说，监督孩子吃什么由家长负责，而吃多少最好由孩子自己决定。\n\n通常，健康活跃的孩子身体能很好地「索要」刚好合适的食量，只是在选吃什么时，头脑可能把他们带偏。\n\n你很容易高估孩子真正需要的食量，尤其是在童年中期的较早阶段。\n\n这个年纪的孩子不需要成人分量的食物。\n\n偶尔给孩子称体重，是监测营养状况的一种方法。\n\n几乎没必要替孩子数热量，因为大多数孩子对摄入量控制得相当好。",
+        "偶尔给孩子称体重，是监测营养状况的一种方法。",
+        "几乎没必要替孩子数热量，因为大多数孩子对摄入量控制得相当好。"
+      ],
+      "refine_from": [
+        "school/monitoring-what-your-child-eats/1",
+        "school/monitoring-what-your-child-eats/5",
+        "school/monitoring-what-your-child-eats/6"
+      ],
+      "refine_note": "逐篇语义复核：合并相关条目，保留每段原文可核"
     },
     {
       "n": 2,
@@ -133,7 +148,8 @@
       "kind": "建议",
       "value": "辅助",
       "zh_round1": "偶尔给孩子称体重，是监测营养状况的一种方法。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/monitoring-what-your-child-eats/1"
     },
     {
       "n": 6,
@@ -153,7 +169,8 @@
       "kind": "建议",
       "value": "核心",
       "zh_round1": "几乎没必要替孩子数热量，因为大多数孩子对摄入量控制得相当好。",
-      "age_source": "article-default"
+      "age_source": "article-default",
+      "round4_merged_into": "school/monitoring-what-your-child-eats/1"
     },
     {
       "n": 7,
