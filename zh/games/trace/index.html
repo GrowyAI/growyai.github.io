@@ -221,6 +221,20 @@
             display: none;
             pointer-events: none;
         }
+        /* 汉字字义小字：字形正下方、底栏上方，淡灰仅作提示，不参与发光/遮罩 */
+        #hanziMeaning {
+            position: fixed;
+            left: 50%;
+            bottom: calc(86px + env(safe-area-inset-bottom));
+            transform: translateX(-50%);
+            z-index: 5;
+            color: var(--faint);
+            font-size: 20pt;
+            line-height: 1.2;
+            white-space: nowrap;
+            pointer-events: none;
+            display: none;
+        }
 
         /* 使用时长与休息 */
         .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
@@ -264,6 +278,7 @@
 
     <canvas id="gameCanvas"></canvas>
     <div id="hanziLoading">加载中…</div>
+    <div id="hanziMeaning"></div>
 
     <!-- 汉字笔画数据放在单独的文件里，脚本抓完数据直接覆盖这个文件就行，不用碰下面的逻辑代码。
          用 <script src> 而不是 fetch(json)，是因为这样直接双击打开 html（file:// 协议）也能用，
@@ -640,6 +655,7 @@
         const HUNTER_GRAB_SCALE = 67 / 62; // 抓取放大沿用原本 62→67px 的 8% 幅度
         const PREY_FONT_SIZE = 30;        // 被追图标字号，比猎手小一圈
         const HANZI_UI_SCALE = 0.8;       // 汉字笔画密，笔画粗细与追逐图标相对其它分类缩 20%
+        const SUCCESS_GLOW_DELAY = 0.8;   // 等吃掉动效（粒子最长 0.8s、涟漪 0.5s）播完后再开始闪烁
         const SUCCESS_GLOW_DUR = 0.9;     // 完成后笔画柔和发光的时长（秒，sin 半波，升到峰值再回落）
         const SUCCESS_GLOW_LIFT = 0.30;   // 发光峰值向白色提亮 30%
         const SUCCESS_HOLD = 1.0;         // 发光恢复正常后停留多久再进入下一轮（秒）
@@ -1312,8 +1328,137 @@
             runStartGame(itemId);
         }
 
+        const HANZI_MEANINGS = {
+            '一': '一个苹果',
+            '二': '两条鱼',
+            '三': '三匹马',
+            '四': '四辆汽车',
+            '五': '五只鸟',
+            '六': '六本书',
+            '七': '七朵花',
+            '八': '八棵树',
+            '九': '九颗鸡蛋',
+            '十': '十双手套',
+            '山': '高山',
+            '石': '石头',
+            '日': '一天',
+            '月': '一个月',
+            '水': '清水',
+            '火': '火苗',
+            '风': '大风',
+            '云': '白云',
+            '雨': '雨水',
+            '田': '田地',
+            '地': '大地',
+            '天': '天空',
+            '人': '一个人',
+            '口': '嘴巴',
+            '眼': '眼睛',
+            '耳': '耳朵',
+            '手': '双手',
+            '头': '脑袋',
+            '牙': '牙齿',
+            '舌': '舌头',
+            '身': '身体',
+            '心': '心脏',
+            '上': '上面',
+            '下': '下面',
+            '左': '左边',
+            '右': '右边',
+            '前': '前面',
+            '后': '后面',
+            '东': '东边',
+            '南': '南边',
+            '西': '西边',
+            '北': '北边',
+            '中': '中间',
+            '爸': '爸爸',
+            '妈': '妈妈',
+            '哥': '哥哥',
+            '姐': '姐姐',
+            '弟': '弟弟',
+            '妹': '妹妹',
+            '爷': '爷爷',
+            '奶': '牛奶',
+            '我': '自己',
+            '你': '对方',
+            '他': '他是男孩',
+            '她': '她是女孩',
+            '门': '大门',
+            '窗': '窗户',
+            '家': '我的家',
+            '房': '房子',
+            '床': '床铺',
+            '桌': '桌子',
+            '椅': '椅子',
+            '灯': '电灯',
+            '书': '书本',
+            '车': '汽车',
+            '船': '轮船',
+            '饭': '米饭',
+            '面': '面条',
+            '鱼': '小鱼',
+            '肉': '鸡肉',
+            '吃': '吃饭',
+            '衣': '衣服',
+            '帽': '帽子',
+            '鞋': '鞋子',
+            '袜': '袜子',
+            '裤': '裤子',
+            '穿': '穿袜子',
+            '木': '木头',
+            '叶': '叶子',
+            '竹': '竹子',
+            '花': '花朵',
+            '林': '树林',
+            '树': '大树',
+            '草': '青草',
+            '果': '水果',
+            '菜': '蔬菜',
+            '豆': '豆子',
+            '瓜': '西瓜',
+            '米': '大米',
+            '坐': '坐下',
+            '站': '站立',
+            '跑': '跑步',
+            '跳': '跳起来',
+            '走': '走路',
+            '抱': '抱抱',
+            '看': '看见',
+            '说': '说话',
+            '听': '听见',
+            '哭': '大哭',
+            '飞': '飞起来',
+            '早': '早上',
+            '晚': '晚上',
+            '年': '一年',
+            '春': '春天',
+            '夏': '夏天',
+            '秋': '秋天',
+            '冬': '冬天',
+            '鼠': '子鼠',
+            '牛': '丑牛',
+            '虎': '寅虎',
+            '兔': '卯兔',
+            '龙': '辰龙',
+            '蛇': '巳蛇',
+            '马': '午马',
+            '羊': '未羊',
+            '猴': '申猴',
+            '鸡': '酉鸡',
+            '狗': '戌狗',
+            '猪': '亥猪'
+        };
+
         function runStartGame(itemId) {
             currentShape = itemId;
+            // 汉字字义小字：仅汉字分类有解释，其它分类留空隐藏
+            const meaningEl = document.getElementById('hanziMeaning');
+            const meaning = HANZI_MEANINGS[itemId];
+            if (meaningEl) {
+                meaningEl.textContent = meaning || '';
+                meaningEl.style.display = meaning ? 'block' : 'none';
+            }
             const cx = width / 2;
             // 上下留白：分类栏和选图案条各占一块，可用区域取正中间，这样才能真正"尽量占满"而不是拍脑袋往下挪40px
             const cy = CANVAS_MARGIN.top + (height - CANVAS_MARGIN.top - CANVAS_MARGIN.bottom) / 2;
@@ -1416,12 +1561,12 @@
                                 }
                             }, 500);
                         } else {
-                            // 全部完成：柔和发光渐升渐落，恢复正常后再停 1 秒进入下一轮
+                            // 全部完成：先播完吃掉动效，再柔和发光渐升渐落，恢复正常后停 1 秒进下一轮
                             isSuccess = true;
                             successStart = performance.now();
                             setTimeout(() => {
                                 startGame(currentShape);
-                            }, (SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000);
+                            }, (SUCCESS_GLOW_DELAY + SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000);
                         }
                     }
                 }
@@ -1470,9 +1615,9 @@
             catBreath += (catBreathTarget - catBreath) * ease;
             const catGrabTarget = isDragging ? HUNTER_GRAB_SCALE : 1;
             catGrab += (catGrabTarget - catGrab) * ease;
-            // 完成态柔和发光：sin 半波，0→峰值→0，之后保持原色 1 秒
-            const glowT = isSuccess ? (timestamp - successStart) / 1000 : 99;
-            const glow = glowT < SUCCESS_GLOW_DUR ? Math.sin(Math.PI * glowT / SUCCESS_GLOW_DUR) : 0;
+            // 完成态柔和发光：等吃掉动效播完后 sin 半波 0→峰值→0，之后保持原色 1 秒
+            const glowT = isSuccess ? (timestamp - successStart) / 1000 - SUCCESS_GLOW_DELAY : 99;
+            const glow = glowT > 0 && glowT < SUCCESS_GLOW_DUR ? Math.sin(Math.PI * glowT / SUCCESS_GLOW_DUR) : 0;
 
             // 字形只在字符变化时重新烘焙；命中缓存时这里只是两次查表
             // 汉字形状复杂，笔画粗细与追逐图标统一按 HANZI_UI_SCALE 缩小

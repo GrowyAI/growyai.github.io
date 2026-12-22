@@ -639,6 +639,7 @@
         const HUNTER_GRAB_SCALE = 67 / 62; // 抓取放大沿用原本 62→67px 的 8% 幅度
         const PREY_FONT_SIZE = 30;        // 被追图标字号，比猎手小一圈
         const HANZI_UI_SCALE = 0.8;       // 汉字笔画密，笔画粗细与追逐图标相对其它分类缩 20%
+        const SUCCESS_GLOW_DELAY = 0.8;   // 等吃掉动效（粒子最长 0.8s、涟漪 0.5s）播完后再开始闪烁
         const SUCCESS_GLOW_DUR = 0.9;     // 完成后笔画柔和发光的时长（秒，sin 半波，升到峰值再回落）
         const SUCCESS_GLOW_LIFT = 0.30;   // 发光峰值向白色提亮 30%
         const SUCCESS_HOLD = 1.0;         // 发光恢复正常后停留多久再进入下一轮（秒）
@@ -1415,12 +1416,12 @@
                                 }
                             }, 500);
                         } else {
-                            // 全部完成：柔和发光渐升渐落，恢复正常后再停 1 秒进入下一轮
+                            // 全部完成：先播完吃掉动效，再柔和发光渐升渐落，恢复正常后停 1 秒进下一轮
                             isSuccess = true;
                             successStart = performance.now();
                             setTimeout(() => {
                                 startGame(currentShape);
-                            }, (SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000);
+                            }, (SUCCESS_GLOW_DELAY + SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000);
                         }
                     }
                 }
@@ -1469,9 +1470,9 @@
             catBreath += (catBreathTarget - catBreath) * ease;
             const catGrabTarget = isDragging ? HUNTER_GRAB_SCALE : 1;
             catGrab += (catGrabTarget - catGrab) * ease;
-            // 完成态柔和发光：sin 半波，0→峰值→0，之后保持原色 1 秒
-            const glowT = isSuccess ? (timestamp - successStart) / 1000 : 99;
-            const glow = glowT < SUCCESS_GLOW_DUR ? Math.sin(Math.PI * glowT / SUCCESS_GLOW_DUR) : 0;
+            // 完成态柔和发光：等吃掉动效播完后 sin 半波 0→峰值→0，之后保持原色 1 秒
+            const glowT = isSuccess ? (timestamp - successStart) / 1000 - SUCCESS_GLOW_DELAY : 99;
+            const glow = glowT > 0 && glowT < SUCCESS_GLOW_DUR ? Math.sin(Math.PI * glowT / SUCCESS_GLOW_DUR) : 0;
 
             // 字形只在字符变化时重新烘焙；命中缓存时这里只是两次查表
             // 汉字形状复杂，笔画粗细与追逐图标统一按 HANZI_UI_SCALE 缩小
