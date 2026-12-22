@@ -1815,7 +1815,7 @@ window.SORT_SETS = [
     "nameEn": "Insects or other bugs",
     "icons": [
       "🐜",
-      "🕷️"
+      "spider"
     ],
     "title": "Insects among bugs",
     "titleEn": "Insects among bugs",
@@ -1826,7 +1826,7 @@ window.SORT_SETS = [
       "captionEn": "Bugs",
       "hint": "Not an insect",
       "hintEn": "Not an insect",
-      "icon": "🕷️"
+      "icon": "spider"
     },
     "inner": {
       "name": "Insects",
@@ -1901,12 +1901,28 @@ window.SORT_SETS = [
         "whyEn": "6 legs"
       },
       {
-        "emoji": "🕷️",
+        "shape": "spider",
         "zh": "Spider",
         "en": "Spider",
         "side": "outer",
         "why": "8 legs, not an insect",
         "whyEn": "8 legs, not an insect"
+      },
+      {
+        "shape": "scorpion",
+        "zh": "Scorpion",
+        "en": "Scorpion",
+        "side": "outer",
+        "why": "8 legs and two claws, not an insect",
+        "whyEn": "8 legs and two claws, not an insect"
+      },
+      {
+        "shape": "centipede",
+        "zh": "Centipede",
+        "en": "Centipede",
+        "side": "outer",
+        "why": "Many legs, not an insect",
+        "whyEn": "Many legs, not an insect"
       },
       {
         "emoji": "🐌",

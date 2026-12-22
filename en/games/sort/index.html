@@ -1372,7 +1372,7 @@
             holder.replaceWith(el);
             if (nested && side === 'inner') arrangeInnerCards();
             const name = loc(item.data.zh, item.data.en);
-            const prefix = sets[currentIndex].letter ? '' : item.data.emoji + ' ';
+            const prefix = sets[currentIndex].letter ? '' : (item.data.emoji ? item.data.emoji + ' ' : '');
             dom.feedback.textContent = prefix + name + (lang === 'en' ? ': ' : '：') + loc(item.data.why, item.data.whyEn);
             const sideIdx = side === 'left' || side === 'inner' ? 0 : 1;
             const phrase = (EN_PHRASE[set.id] || ['', ''])[sideIdx];

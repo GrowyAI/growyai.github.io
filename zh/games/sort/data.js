@@ -337,10 +337,10 @@ window.SORT_SETS = [
         mode: 'nested',
         name: '昆虫或其他虫',
         nameEn: 'Insects or other bugs',
-        icons: ['🐜', '🕷️'],
+        icons: ['🐜', 'spider'],
         title: '虫子里的昆虫',
         titleEn: 'Insects among bugs',
-        outer: { name: '不是昆虫', nameEn: 'Not an insect', caption: '虫子', captionEn: 'Bugs', hint: '不是昆虫', hintEn: 'Not an insect', icon: '🕷️' },
+        outer: { name: '不是昆虫', nameEn: 'Not an insect', caption: '虫子', captionEn: 'Bugs', hint: '不是昆虫', hintEn: 'Not an insect', icon: 'spider' },
         inner: { name: '昆虫', nameEn: 'Insects', hint: '正好 6 条腿', hintEn: 'Exactly 6 legs', icon: '🐜' },
         items: [
             { emoji: '🐜', zh: '蚂蚁', en: 'Ant', side: 'inner', why: '6条腿', whyEn: '6 legs' },
@@ -351,7 +351,9 @@ window.SORT_SETS = [
             { emoji: '🦗', zh: '蟋蟀', en: 'Cricket', side: 'inner', why: '6条腿', whyEn: '6 legs' },
             { emoji: '🦟', zh: '蚊子', en: 'Mosquito', side: 'inner', why: '6条腿', whyEn: '6 legs' },
             { emoji: '🪰', zh: '苍蝇', en: 'Fly', side: 'inner', why: '6条腿', whyEn: '6 legs' },
-            { emoji: '🕷️', zh: '蜘蛛', en: 'Spider', side: 'outer', why: '8条腿，不是昆虫', whyEn: '8 legs, not an insect' },
+            { shape: 'spider', zh: '蜘蛛', en: 'Spider', side: 'outer', why: '8条腿，不是昆虫', whyEn: '8 legs, not an insect' },
+            { shape: 'scorpion', zh: '蝎子', en: 'Scorpion', side: 'outer', why: '8条腿，不是昆虫', whyEn: '8 legs, not an insect' },
+            { shape: 'centipede', zh: '蜈蚣', en: 'Centipede', side: 'outer', why: '很多条腿，不是昆虫', whyEn: 'Many legs, not an insect' },
             { emoji: '🐌', zh: '蜗牛', en: 'Snail', side: 'outer', why: '没有腿，不是昆虫', whyEn: 'No legs, not an insect' },
             { emoji: '🪱', zh: '蚯蚓', en: 'Worm', side: 'outer', why: '没有腿，不是昆虫', whyEn: 'No legs, not an insect' }
         ]
