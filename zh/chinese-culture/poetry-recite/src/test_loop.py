@@ -76,7 +76,7 @@ def main():
         lines = page.locator(".line").count()
         page.locator("#play").click()
         page.wait_for_timeout(150)
-        ok_intro = spoken_texts(page)[0] == "江南，两汉，汉乐府。"
+        ok_intro = spoken_texts(page)[0] == "江南，汉乐府。"
         print("PASS" if ok_intro else "FAIL", "题注格式", spoken_texts(page)[:1])
         wake_log = page.evaluate("window.__wakeLog")
         ok_wake = wake_log.count("request") >= 1
@@ -106,7 +106,7 @@ def main():
         page.wait_for_timeout(850)
         texts2 = spoken_texts(page)
         ok_replay = (len(texts2) == (lines + 1) * 2 and
-                     texts2[lines + 1] == "江南，两汉，汉乐府。" and texts2[lines + 2] == texts[1])
+                     texts2[lines + 1] == "江南，汉乐府。" and texts2[lines + 2] == texts[1])
         print("PASS" if ok_replay else "FAIL", "不循环重播整篇",
               "朗读条数", len(texts2), "/", (lines + 1) * 2)
 
@@ -153,7 +153,7 @@ def main():
         page.wait_for_timeout(850)
         new_title = page.locator("#title").inner_text()
         ok_book = (last_title != "江南" and new_title == "江南" and
-                   any(t == "江南，两汉，汉乐府。" for t in spoken_texts(page)))
+                   any(t == "江南，汉乐府。" for t in spoken_texts(page)))
         print("PASS" if ok_book else "FAIL", "列表循环回绕（册次筛选）", last_title, "->", new_title)
 
         # 列表循环（选「全部」）：全学段最后一篇读完后回到全学段第一篇，而不是只回绕本册
