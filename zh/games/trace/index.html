@@ -641,7 +641,7 @@
         const PREY_FONT_SIZE = 30;        // 被追图标字号，比猎手小一圈
         const HANZI_UI_SCALE = 0.8;       // 汉字笔画密，笔画粗细与追逐图标相对其它分类缩 20%
         const SUCCESS_GLOW_DUR = 0.9;     // 完成后笔画柔和发光的时长（秒，sin 半波，升到峰值再回落）
-        const SUCCESS_GLOW_LIFT = 0.45;   // 发光峰值向白色提亮的比例
+        const SUCCESS_GLOW_LIFT = 0.30;   // 发光峰值向白色提亮 30%
         const SUCCESS_HOLD = 1.0;         // 发光恢复正常后停留多久再进入下一轮（秒）
 
         function lightenHex(hex, amt) {
@@ -1522,10 +1522,6 @@
                 ctx.lineWidth = INK_WIDTH * uiScale;
                 ctx.lineCap = "round";
                 ctx.lineJoin = "round";
-                if (glow > 0) {
-                    ctx.shadowColor = pathColor;
-                    ctx.shadowBlur = glow * 18;
-                }
 
                 // 已完成笔画
                 for (let s = 0; s < currentStrokeIndex; s++) {
