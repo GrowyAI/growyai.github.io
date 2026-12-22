@@ -200,10 +200,10 @@ window.DEFAULT_WORDS = {
         { word: '警察', en: 'police officer', en_chunks: ['police','officer'], emoji: '👮' },
         { word: '消防员', en: 'firefighter', en_chunks: ['fire','fighter'], emoji: '🧑‍🚒' },
         { word: '厨师', en: 'chef', en_chunks: ['ch','ef'], emoji: '👨‍🍳' },
-        { word: '画家', en: 'painter', en_chunks: ['paint','er'], emoji: '👩‍🎨' },
-        { word: '宇航员', en: 'astronaut', en_chunks: ['as','tro','naut'], emoji: '👩‍🚀' },
-        { word: '农民', en: 'farmer', en_chunks: ['farm','er'], emoji: '👩‍🌾' },
-        { word: '科学家', en: 'scientist', en_chunks: ['sci','en','tist'], emoji: '👩‍🔬' }
+        { word: '画家', en: 'painter', en_chunks: ['paint','er'], emoji: '👨‍🎨' },
+        { word: '宇航员', en: 'astronaut', en_chunks: ['as','tro','naut'], emoji: '👨‍🚀' },
+        { word: '农民', en: 'farmer', en_chunks: ['farm','er'], emoji: '👨‍🌾' },
+        { word: '科学家', en: 'scientist', en_chunks: ['sci','en','tist'], emoji: '👨‍🔬' }
     ],
     '学习用品': [
         { word: '铅笔', en: 'pencil', en_chunks: ['pen','cil'], emoji: '✏️' },

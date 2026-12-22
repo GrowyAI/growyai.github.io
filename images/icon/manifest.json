@@ -1715,10 +1715,10 @@
   },
   {
     "n": 215,
-    "emoji": "👩‍🌾",
+    "emoji": "👨‍🌾",
     "name": "农民",
-    "id": "people-woman-farmer",
-    "file": "icon-0215-people-woman-farmer.png",
+    "id": "people-man-farmer",
+    "file": "icon-0215-people-man-farmer.png",
     "count": 1
   },
   {
@@ -1731,26 +1731,26 @@
   },
   {
     "n": 217,
-    "emoji": "👩‍🚀",
+    "emoji": "👨‍🚀",
     "name": "宇航员",
-    "id": "people-woman-astronaut",
-    "file": "icon-0217-people-woman-astronaut.png",
+    "id": "people-man-astronaut",
+    "file": "icon-0217-people-man-astronaut.png",
     "count": 1
   },
   {
     "n": 218,
-    "emoji": "👩‍🎨",
+    "emoji": "👨‍🎨",
     "name": "画家",
-    "id": "people-woman-artist",
-    "file": "icon-0218-people-woman-artist.png",
+    "id": "people-man-artist",
+    "file": "icon-0218-people-man-artist.png",
     "count": 1
   },
   {
     "n": 219,
-    "emoji": "👩‍🔬",
+    "emoji": "👨‍🔬",
     "name": "科学家",
-    "id": "people-woman-scientist",
-    "file": "icon-0219-people-woman-scientist.png",
+    "id": "people-man-scientist",
+    "file": "icon-0219-people-man-scientist.png",
     "count": 1
   },
   {
