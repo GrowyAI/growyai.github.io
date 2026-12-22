@@ -191,7 +191,7 @@
   "👆": { name: "点击", file: "icon-0185-ui-click.png" },
   "😢": { name: "哭泣", file: "icon-0186-emotion-crying-face.png" },
   "💗": { name: "粉色圆形", file: "icon-0187-emotion-growing-heart.png" },
-  "🤗": { name: "拥抱", file: "icon-0188-emotion-smiling-face-with-open-hands.png" },
+  "🤗": { name: "拥抱", file: "icon-0188-emotion-hugging.png" },
   "👋": { name: "挥手", file: "icon-0189-emotion-waving-hand.png" },
   "😄": { name: "大笑", file: "icon-0190-emotion-grinning-face-with-smiling-eyes.png" },
   "👏": { name: "鼓掌", file: "icon-0191-emotion-clapping-hands.png" },
