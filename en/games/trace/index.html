@@ -288,68 +288,183 @@
                 // 所以每个字只需要配一个 icon，不需要一对）。按钮本身永远显示汉字本身，不受影响。
                 // 分类 id 只要以 'hanzi' 开头，就会被 registerHanziData() 自动识别、按需接笔画数据，
                 // 不用改任何引擎代码；数据没有的字会在浏览器里自动从 CDN 现拉。
-                // 数字：icon 用带圈数字，跟"这个字表示几"对应得上。
+                // 11 个模块与 122 字来自 chinese-language-priority/data/level1 字表；
+                // icon 为图标编号对应的 images/icon/ 文件名，bakeSprite 按文件名直读。
                 {
                     id: 'hanzi-numbers', label: '数字', color: '#5B93C4',
                     items: [
-                        { id: '一', icon: '①' },
-                        { id: '二', icon: '②' },
-                        { id: '三', icon: '③' },
-                        { id: '四', icon: '④' },
-                        { id: '五', icon: '⑤' },
-                        { id: '六', icon: '⑥' },
-                        { id: '七', icon: '⑦' },
-                        { id: '八', icon: '⑧' },
-                        { id: '九', icon: '⑨' },
-                        { id: '十', icon: '⑩' }
+                        { id: '一', icon: 'icon-0006-food-red-apple.png' },
+                        { id: '二', icon: 'icon-0015-animal-fish.png' },
+                        { id: '三', icon: 'icon-0136-animal-horse.png' },
+                        { id: '四', icon: 'icon-0003-transport-automobile.png' },
+                        { id: '五', icon: 'icon-0012-animal-bird.png' },
+                        { id: '六', icon: 'icon-0098-study-books.png' },
+                        { id: '七', icon: 'icon-0282-plant-blossom.png' },
+                        { id: '八', icon: 'icon-0010-plant-deciduous-tree.png' },
+                        { id: '九', icon: 'icon-0027-food-egg.png' },
+                        { id: '十', icon: 'icon-0149-clothing-gloves.png' },
                     ]
                 },
-                // 十二生肖：icon 用用户指定的代表图标。
+                {
+                    id: 'hanzi-nature', label: '自然', color: '#6E9E8A',
+                    items: [
+                        { id: '山', icon: 'icon-0106-nature-mountain.png' },
+                        { id: '石', icon: 'icon-0198-nature-rock.png' },
+                        { id: '日', icon: 'icon-0005-nature-sun.png' },
+                        { id: '月', icon: 'icon-0057-nature-crescent-moon.png' },
+                        { id: '水', icon: 'icon-0024-nature-droplet.png' },
+                        { id: '火', icon: 'icon-0058-nature-fire.png' },
+                        { id: '风', icon: 'icon-0296-nature-wind-face.png' },
+                        { id: '云', icon: 'icon-0171-nature-cloud.png' },
+                        { id: '雨', icon: 'icon-0078-nature-cloud-with-rain.png' },
+                        { id: '田', icon: 'icon-0389-place-rice-field.png' },
+                        { id: '地', icon: 'icon-0384-nature-ground.png' },
+                        { id: '天', icon: 'icon-0173-nature-sun-behind-small-cloud.png' },
+                    ]
+                },
+                {
+                    id: 'hanzi-body', label: '身体', color: '#D18A7E',
+                    items: [
+                        { id: '人', icon: 'icon-0123-people-person-standing.png' },
+                        { id: '口', icon: 'icon-0231-body-mouth.png' },
+                        { id: '眼', icon: 'icon-0237-body-eye.png' },
+                        { id: '耳', icon: 'icon-0238-body-ear.png' },
+                        { id: '手', icon: 'icon-0318-body-hand.png' },
+                        { id: '头', icon: 'icon-0348-body-head.png' },
+                        { id: '牙', icon: 'icon-0349-body-teeth.png' },
+                        { id: '舌', icon: 'icon-0350-body-tongue.png' },
+                        { id: '身', icon: 'icon-0123-people-person-standing.png' },
+                        { id: '心', icon: 'icon-0037-emotion-red-heart.png' },
+                    ]
+                },
+                {
+                    id: 'hanzi-direction', label: '方位', color: '#9B8DC2',
+                    items: [
+                        { id: '上', icon: 'icon-0351-direction-up.png' },
+                        { id: '下', icon: 'icon-0352-direction-down.png' },
+                        { id: '左', icon: 'icon-0353-direction-left.png' },
+                        { id: '右', icon: 'icon-0354-direction-right.png' },
+                        { id: '前', icon: 'icon-0355-direction-forward.png' },
+                        { id: '后', icon: 'icon-0356-direction-back.png' },
+                        { id: '东', icon: 'icon-0371-direction-east.png' },
+                        { id: '南', icon: 'icon-0373-direction-south.png' },
+                        { id: '西', icon: 'icon-0372-direction-west.png' },
+                        { id: '北', icon: 'icon-0374-direction-north.png' },
+                        { id: '中', icon: 'icon-0230-sport-bullseye.png' },
+                    ]
+                },
+                {
+                    id: 'hanzi-family', label: '家人', color: '#D6A06C',
+                    items: [
+                        { id: '爸', icon: 'icon-0121-people-man.png' },
+                        { id: '妈', icon: 'icon-0087-people-woman.png' },
+                        { id: '哥', icon: 'icon-0122-people-boy.png' },
+                        { id: '姐', icon: 'icon-0224-people-woman-red-hair.png' },
+                        { id: '弟', icon: 'icon-0066-people-baby.png' },
+                        { id: '妹', icon: 'icon-0088-people-girl.png' },
+                        { id: '爷', icon: 'icon-0125-people-old-man.png' },
+                        { id: '奶', icon: 'icon-0126-people-old-woman.png' },
+                        { id: '我', icon: 'icon-0357-people-me.png' },
+                        { id: '你', icon: 'icon-0358-people-you.png' },
+                        { id: '他', icon: 'icon-0121-people-man.png' },
+                        { id: '她', icon: 'icon-0087-people-woman.png' },
+                    ]
+                },
+                {
+                    id: 'hanzi-life', label: '生活', color: '#6B78B5',
+                    items: [
+                        { id: '门', icon: 'icon-0359-home-door.png' },
+                        { id: '窗', icon: 'icon-0360-home-window.png' },
+                        { id: '家', icon: 'icon-0014-place-house.png' },
+                        { id: '房', icon: 'icon-0014-place-house.png' },
+                        { id: '床', icon: 'icon-0031-home-bed.png' },
+                        { id: '桌', icon: 'icon-0377-home-table.png' },
+                        { id: '椅', icon: 'icon-0013-home-chair.png' },
+                        { id: '灯', icon: 'icon-0361-home-lamp.png' },
+                        { id: '书', icon: 'icon-0098-study-books.png' },
+                        { id: '车', icon: 'icon-0003-transport-automobile.png' },
+                        { id: '船', icon: 'icon-0065-transport-ship.png' },
+                    ]
+                },
+                {
+                    id: 'hanzi-food-clothing', label: '吃穿', color: '#649A6B',
+                    items: [
+                        { id: '饭', icon: 'icon-0060-food-cooked-rice.png' },
+                        { id: '奶', icon: 'icon-0059-food-glass-of-milk.png' },
+                        { id: '面', icon: 'icon-0041-food-steaming-bowl.png' },
+                        { id: '鱼', icon: 'icon-0015-animal-fish.png' },
+                        { id: '肉', icon: 'icon-0207-food-poultry-leg.png' },
+                        { id: '吃', icon: 'icon-0378-action-eat.png' },
+                        { id: '衣', icon: 'icon-0054-clothing-t-shirt.png' },
+                        { id: '帽', icon: 'icon-0279-clothing-billed-cap.png' },
+                        { id: '鞋', icon: 'icon-0154-clothing-running-shoe.png' },
+                        { id: '袜', icon: 'icon-0153-clothing-socks.png' },
+                        { id: '裤', icon: 'icon-0150-clothing-jeans.png' },
+                        { id: '穿', icon: 'icon-0379-action-put-on-socks.png' },
+                    ]
+                },
+                {
+                    id: 'hanzi-plant', label: '植物', color: '#8AAE5E',
+                    items: [
+                        { id: '木', icon: 'icon-0380-nature-wood.png' },
+                        { id: '叶', icon: 'icon-0159-plant-leaf-fluttering-in-wind.png' },
+                        { id: '竹', icon: 'icon-0362-plant-bamboo.png' },
+                        { id: '花', icon: 'icon-0282-plant-blossom.png' },
+                        { id: '林', icon: 'icon-0381-nature-woods.png' },
+                        { id: '树', icon: 'icon-0010-plant-deciduous-tree.png' },
+                        { id: '草', icon: 'icon-0009-plant-grass.png' },
+                        { id: '果', icon: 'icon-0006-food-red-apple.png' },
+                        { id: '菜', icon: 'icon-0206-food-leafy-green.png' },
+                        { id: '豆', icon: 'icon-0363-food-bean.png' },
+                        { id: '瓜', icon: 'icon-0026-food-watermelon.png' },
+                        { id: '米', icon: 'icon-0383-food-white-rice.png' },
+                    ]
+                },
+                {
+                    id: 'hanzi-action', label: '动作', color: '#C28A6B',
+                    items: [
+                        { id: '坐', icon: 'icon-0376-action-sit.png' },
+                        { id: '站', icon: 'icon-0123-people-person-standing.png' },
+                        { id: '跑', icon: 'icon-0044-people-person-running.png' },
+                        { id: '跳', icon: 'icon-0364-action-jump.png' },
+                        { id: '走', icon: 'icon-0128-people-person-walking.png' },
+                        { id: '抱', icon: 'icon-0188-emotion-smiling-face-with-open-hands.png' },
+                        { id: '看', icon: 'icon-0365-action-look.png' },
+                        { id: '说', icon: 'icon-0366-action-speak.png' },
+                        { id: '听', icon: 'icon-0367-action-listen.png' },
+                        { id: '哭', icon: 'icon-0186-emotion-crying-face.png' },
+                        { id: '飞', icon: 'icon-0368-action-fly.png' },
+                    ]
+                },
+                {
+                    id: 'hanzi-time', label: '时间', color: '#B27FA3',
+                    items: [
+                        { id: '早', icon: 'icon-0370-time-morning.png' },
+                        { id: '晚', icon: 'icon-0289-nature-night-with-stars.png' },
+                        { id: '日', icon: 'icon-0386-time-day.png' },
+                        { id: '月', icon: 'icon-0387-time-month.png' },
+                        { id: '年', icon: 'icon-0385-time-year.png' },
+                        { id: '春', icon: 'icon-0282-plant-blossom.png' },
+                        { id: '夏', icon: 'icon-0005-nature-sun.png' },
+                        { id: '秋', icon: 'icon-0101-plant-fallen-leaf.png' },
+                        { id: '冬', icon: 'icon-0011-nature-snowflake.png' },
+                    ]
+                },
                 {
                     id: 'hanzi-zodiac', label: '生肖', color: '#C98649',
                     items: [
-                        { id: '鼠', icon: '🐀' },
-                        { id: '牛', icon: '🐃' },
-                        { id: '虎', icon: '🐅' },
-                        { id: '兔', icon: '🐇' },
-                        { id: '龙', icon: '🐉' },
-                        { id: '蛇', icon: '🐍' },
-                        { id: '马', icon: '🐎' },
-                        { id: '羊', icon: '🐏' },
-                        { id: '猴', icon: '🐒' },
-                        { id: '鸡', icon: '🐓' },
-                        { id: '狗', icon: '🐕' },
-                        { id: '猪', icon: '🐖' }
-                    ]
-                },
-                // 衣食：日常吃穿用字。
-                {
-                    id: 'hanzi-food-clothing', label: '衣食', color: '#649A6B',
-                    items: [
-                        { id: '水', icon: '💧' },
-                        { id: '饭', icon: '🍚' },
-                        { id: '面', icon: '🍜' },
-                        { id: '菜', icon: '🥬' },
-                        { id: '衣', icon: '👕' },
-                        { id: '裤', icon: '👖' },
-                        { id: '鞋', icon: '👟' },
-                        { id: '袜', icon: '🧦' }
-                    ]
-                },
-                // 住行：椅用🪑；桌没有对应 emoji，用图标库的桌子 shape（table）。
-                // 火/卡/机是"火车/卡车/飞机"里挑出来的单字，直接用对应交通工具的图标。
-                {
-                    id: 'hanzi-housing-transport', label: '住行', color: '#6B78B5',
-                    items: [
-                        { id: '房', icon: '🏠' },
-                        { id: '床', icon: '🛏️' },
-                        { id: '桌', icon: 'table' },
-                        { id: '椅', icon: '🪑' },
-                        { id: '车', icon: '🚗' },
-                        { id: '火', icon: '🚂' },
-                        { id: '卡', icon: '🚛' },
-                        { id: '船', icon: '🚢' },
-                        { id: '机', icon: '✈️' }
+                        { id: '鼠', icon: 'icon-0134-animal-rat.png' },
+                        { id: '牛', icon: 'icon-0244-animal-ox.png' },
+                        { id: '虎', icon: 'icon-0135-animal-tiger.png' },
+                        { id: '兔', icon: 'icon-0129-animal-rabbit.png' },
+                        { id: '龙', icon: 'icon-0138-animal-dragon.png' },
+                        { id: '蛇', icon: 'icon-0095-animal-snake.png' },
+                        { id: '马', icon: 'icon-0136-animal-horse.png' },
+                        { id: '羊', icon: 'icon-0239-animal-goat.png' },
+                        { id: '猴', icon: 'icon-0029-animal-monkey.png' },
+                        { id: '鸡', icon: 'icon-0030-animal-chicken.png' },
+                        { id: '狗', icon: 'icon-0131-animal-dog.png' },
+                        { id: '猪', icon: 'icon-0132-animal-pig.png' },
                     ]
                 }
             ],
@@ -522,6 +637,7 @@
         const HUNTER_FONT_SIZE = 48;      // 猎手（追）图标字号
         const HUNTER_GRAB_SCALE = 67 / 62; // 抓取放大沿用原本 62→67px 的 8% 幅度
         const PREY_FONT_SIZE = 30;        // 被追图标字号，比猎手小一圈
+        const HANZI_UI_SCALE = 0.8;       // 汉字笔画密，笔画粗细与追逐图标相对其它分类缩 20%
 
         // 字形只在字符变化时栅格化一次（切图案、汉字换笔画号），稳态每帧不再调用 fillText。
         // 2× 超采样让缩放/旋转后的边缘仍然平滑；画布上的 CSS filter 照常作用于整块画布，降饱和不变。
@@ -550,8 +666,9 @@
             const off = document.createElement('canvas');
             off.width = off.height = box * SPRITE_SS;
             const shapeSrc = window.GameIcons && window.GameIcons.shapeFile(text);
-            if (shapeSrc) {
-                bakeShapeInto(off, shapeSrc, fontSize, box);
+            const iconFileSrc = /^icon-\d{4}-.*\.png$/.test(text) ? '../../../images/icon/' + text : null;
+            if (shapeSrc || iconFileSrc) {
+                bakeShapeInto(off, shapeSrc || iconFileSrc, fontSize, box);
             } else if (window.GameIcons && window.GameIcons.lookup(text)) {
                 window.GameIcons.bakeInto(off, text, fontSize, box, SPRITE_SS);
             } else {
@@ -1337,8 +1454,12 @@
             catGrab += (catGrabTarget - catGrab) * ease;
 
             // 字形只在字符变化时重新烘焙；命中缓存时这里只是两次查表
-            const hunterSprite = bakeSprite(currentPair.hunter, HUNTER_FONT_SIZE);
-            const preySprite = bakeSprite(currentPair.prey, PREY_FONT_SIZE);
+            // 汉字形状复杂，笔画粗细与追逐图标统一按 HANZI_UI_SCALE 缩小
+            const currentItemDef = window.TRACE_DATA.items[currentShape];
+            const isHanziBg = !!(currentItemDef && currentItemDef.type === 'hanzi');
+            const uiScale = isHanziBg ? HANZI_UI_SCALE : 1;
+            const hunterSprite = bakeSprite(currentPair.hunter, HUNTER_FONT_SIZE * uiScale);
+            const preySprite = bakeSprite(currentPair.prey, PREY_FONT_SIZE * uiScale);
 
             ctx.clearRect(0, 0, width, height);
 
@@ -1347,11 +1468,9 @@
                 //    字母/数字/图形笔画简单，继续用点阵，不改原来的观感）
                 ctx.save();
                 ctx.globalAlpha = 1.0;
-                const currentItemDef = window.TRACE_DATA.items[currentShape];
-                const isHanziBg = currentItemDef && currentItemDef.type === 'hanzi';
                 if (isHanziBg) {
                     ctx.strokeStyle = PALETTE.guide;
-                    ctx.lineWidth = GUIDE_WIDTH;
+                    ctx.lineWidth = GUIDE_WIDTH * uiScale;
                     ctx.lineCap = "round";
                     ctx.lineJoin = "round";
                     for (let s = 0; s < allStrokes.length; s++) {
@@ -1379,7 +1498,7 @@
                 ctx.save();
                 ctx.globalAlpha = 1.0;
                 ctx.strokeStyle = pathColor;
-                ctx.lineWidth = INK_WIDTH;
+                ctx.lineWidth = INK_WIDTH * uiScale;
                 ctx.lineCap = "round";
                 ctx.lineJoin = "round";
 
