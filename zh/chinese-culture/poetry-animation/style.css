@@ -32,11 +32,13 @@ button { font: inherit; cursor: pointer; }
 a { color: inherit; }
 
 .topbar {
+  position: relative;
   max-width: 1040px;
   margin: 0 auto;
   padding: 18px 20px 8px;
 }
 .back-link {
+  position: absolute; top: 18px; left: 20px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -52,6 +54,7 @@ a { color: inherit; }
 }
 .back-link:hover { color: var(--text); background-color: rgba(133, 121, 110, 0.13); }
 .back-link:active { background-color: rgba(133, 121, 110, 0.13); transform: scale(0.97); }
+.brand { padding-left: 44px; }
 .brand h1 {
   margin: 0;
   font-size: 26px;
