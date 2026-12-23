@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Growy - 陪伴你和孩子共同成长</title>
+    <title>Growy - 陪你和孩子共同成长</title>
     <style>
         :root {
             --primary: #1B5E20;
@@ -95,7 +95,8 @@
             width: 100%;
         }
         .cards {
-            display: grid;
+            display: flex;
+            flex-wrap: wrap;
             gap: 1.5rem;
         }
         .card {
@@ -112,6 +113,8 @@
             color: inherit;
             display: flex;
             flex-direction: column;
+            flex: 1 1 280px;
+            min-width: 0;
         }
         .card-head {
             display: flex;
@@ -198,14 +201,25 @@
         }
 
         .action {
-            display: inline;
+            display: block;
             font-weight: 600;
             font-size: 0.875rem;
-            opacity: 1;
-            transform: translateY(0);
-            margin-left: 0.4rem;
+            margin-top: auto;
+            padding-top: 0.75rem;
             white-space: nowrap;
         }
+        /* 可点卡右上角箭头，与不可点的 hub 分区卡区分 */
+        .card:not(.hub)::after {
+            content: '↗';
+            position: absolute;
+            top: 1rem;
+            right: 1.25rem;
+            font-size: 1rem;
+            color: currentColor;
+            opacity: 0;
+            transition: opacity 0.3s, transform 0.3s;
+        }
+        .card:not(.hub):hover::after { opacity: 0.55; transform: translate(2px, -2px); }
         .card.green .action { color: var(--primary); }
         .card.blue .action { color: var(--consult); }
         .card.gray .action { color: var(--about); }
@@ -215,8 +229,13 @@
         .card.knowledge .action { color: var(--knowledge); }
         .card.china .action { color: #8B4C4C; }
 
-        /* 三合一入口卡片：同一问题下的多个资料视角 */
-        .card.hub { cursor: default; }
+        /* 分区卡片：不可点，仅作子链容器，与可点卡明显区分 */
+        .card.hub {
+            cursor: default;
+            background: #fafbfc;
+            border-style: dashed;
+            border-color: #e2e8f0;
+        }
         .card.hub:hover { transform: none; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
         .card.hub:hover h3 { color: #1f2937; }
         .card.hub:hover .icon { background: rgba(91,124,153,0.12); color: var(--knowledge); }
@@ -284,9 +303,14 @@
             h1 { font-size: 2.25rem; }
             .tagline { font-size: 1.125rem; }
             .tagline span { font-size: 1rem; }
-            .cards { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+            .cards { gap: 1.5rem; }
         }
     </style>
+    <meta name="description" content="在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。">
+    <meta property="og:image" content="https://growyai.github.io/images/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
@@ -300,7 +324,8 @@
         <span class="logo-emoji">🌱</span>
         <h1>Growy</h1>
         <p class="tagline">
-            用科学与 AI 辅助你的育儿之路 —— 你陪孩子共同成长，我们陪你同行
+            陪你和孩子共同成长
+            <span>在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。</span>
         </p>
     </header>
 
@@ -316,7 +341,8 @@
                     </div>
                     <h3>这个年龄，对孩子最重要的是？</h3>
                 </div>
-                <p>直观呈现 0–18 岁不同阶段真正值得投入精力的 3–5 个重点，帮你在信息不过载的情况下，把时间用在“这个年龄最重要的事”上。<span class="action">开始探索 →</span></p>
+                <p>直观呈现 0–18 岁不同阶段真正值得投入精力的 3–5 个重点，帮你在信息不过载的情况下，把时间用在“这个年龄最重要的事”上。</p>
+                <span class="action">开始探索 →</span>
             </a>
 
             <a href="games/index.html" class="card orange">
@@ -328,10 +354,11 @@
                     </div>
                     <h3>想让孩子边玩边学？</h3>
                 </div>
-                <p>安静、轻松的小游戏，帮孩子在玩耍中练习单词、数字、计算……<span class="action">去玩一下 →</span></p>
+                <p>安静、轻松的小游戏，帮孩子在玩耍中练习单词、数字、计算……</p>
+                <span class="action">去玩一下 →</span>
             </a>
 
-            <a href="https://growyai.lovable.app" target="_blank" class="card blue">
+            <a href="https://growyai.lovable.app" target="_blank" rel="noopener noreferrer" class="card blue">
                 <div class="card-head">
                     <div class="icon">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -340,7 +367,8 @@
                     </div>
                     <h3>这一刻，我有些育儿纠结</h3>
                 </div>
-                <p>当真实的育儿纠结发生时，Growy 根据你的家庭情况和孩子特点，提供信息与思路，陪你一起把问题想清楚。<span class="action">和Growy聊聊 →</span></p>
+                <p>当真实的育儿纠结发生时，Growy 根据你的家庭情况和孩子特点，提供信息与思路，陪你一起把问题想清楚。</p>
+                <span class="action">和 Growy 聊聊 →</span>
             </a>
 
             <div class="card knowledge hub">
@@ -364,7 +392,8 @@
                 <div class="card-head">
                     <div class="icon">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M4 20l5-8 3.5 5 2.5-3.5L20 20" />
+                            <circle cx="17.5" cy="6.5" r="2" />
                         </svg>
                     </div>
                     <h3>一起学中国文化</h3>
@@ -387,7 +416,8 @@
                     </div>
                     <h3>重要的事，总被紧急的事挤掉</h3>
                 </div>
-                <p>帮忙碌的你把那些容易被挤掉、却真正重要的事，先放进这一周的时间里。不打卡，不监督，只是一份对自己的承诺。<span class="action">开始规划 →</span></p>
+                <p>帮忙碌的你把那些容易被挤掉、却真正重要的事，先放进这一周的时间里。不打卡，不监督，只是一份对自己的承诺。</p>
+                <span class="action">开始规划 →</span>
             </a>
 
             <a href="parent-exam/index.html" class="card rose">
@@ -401,7 +431,8 @@
                     </div>
                     <h3>父母“资格考试”</h3>
                 </div>
-                <p>0–18 岁育儿知识闯关，看看你能得多少分？<span class="action">开始闯关 →</span></p>
+                <p>0–18 岁育儿知识闯关，看看你能得多少分？</p>
+                <span class="action">开始闯关 →</span>
             </a>
 
             <a href="about.html" class="card gray">
@@ -411,9 +442,10 @@
                             <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
                     </div>
-                    <h3>Growy如何帮你</h3>
+                    <h3>Growy 如何帮你</h3>
                 </div>
-                <p>了解 Growy "辅助而不替代"的理念、Growy 如何帮你缓解迷茫和焦虑，以及 Growy 背后一位家长的个人故事。<span class="action">了解更多 →</span></p>
+                <p>了解 Growy "辅助而不替代"的理念、Growy 如何帮你缓解迷茫和焦虑，以及 Growy 背后一位家长的个人故事。</p>
+                <span class="action">了解更多 →</span>
             </a>
 
         </div>
@@ -421,11 +453,11 @@
 
     <footer>
         <div class="links">        
-            <a href="https://x.com/GrowyAI" target="_blank">𝕏 X/Twitter</a>
-            <a href="https://growyai.substack.com" target="_blank">✍️ Substack</a>
-            <a href="https://github.com/GrowyAI" target="_blank">💻 GitHub</a>
-            <a href="https://mp.weixin.qq.com/s/ftYUVkcBBGB3yZLWohW-uw" target="_blank">💬 微信公众号</a>
-            <a href="https://forms.gle/apsWM1rhMNpKjVCe6" target="_blank">💡 交流与反馈</a>
+            <a href="https://x.com/GrowyAI" target="_blank" rel="noopener noreferrer">𝕏 X/Twitter</a>
+            <a href="https://growyai.substack.com" target="_blank" rel="noopener noreferrer">✍️ Substack</a>
+            <a href="https://github.com/GrowyAI" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+            <a href="https://mp.weixin.qq.com/s/ftYUVkcBBGB3yZLWohW-uw" target="_blank" rel="noopener noreferrer">💬 微信公众号</a>
+            <a href="https://forms.gle/apsWM1rhMNpKjVCe6" target="_blank" rel="noopener noreferrer">💡 交流与反馈</a>
         </div>
         <p>© 2025 GrowyAI. All rights reserved.</p>
     </footer>

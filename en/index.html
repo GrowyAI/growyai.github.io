@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Growy - Your Science-Based Parenting Partner</title>
+    <title>Growy - You grow with your child, we grow with you.</title>
     <style>
         :root {
             --primary: #1B5E20;
@@ -95,7 +95,8 @@
             width: 100%;
         }
         .cards {
-            display: grid;
+            display: flex;
+            flex-wrap: wrap;
             gap: 1.5rem;
         }
         .card {
@@ -112,6 +113,8 @@
             color: inherit;
             display: flex;
             flex-direction: column;
+            flex: 1 1 280px;
+            min-width: 0;
         }
         .card-head {
             display: flex;
@@ -194,14 +197,25 @@
         }
 
         .action {
-            display: inline;
+            display: block;
             font-weight: 600;
             font-size: 0.875rem;
-            opacity: 1;
-            transform: translateY(0);
-            margin-left: 0.4rem;
+            margin-top: auto;
+            padding-top: 0.75rem;
             white-space: nowrap;
         }
+        /* Clickable cards get a corner arrow to distinguish them from hub section cards */
+        .card:not(.hub)::after {
+            content: '↗';
+            position: absolute;
+            top: 1rem;
+            right: 1.25rem;
+            font-size: 1rem;
+            color: currentColor;
+            opacity: 0;
+            transition: opacity 0.3s, transform 0.3s;
+        }
+        .card:not(.hub):hover::after { opacity: 0.55; transform: translate(2px, -2px); }
         .card.green .action { color: var(--primary); }
         .card.blue .action { color: var(--consult); }
         .card.gray .action { color: var(--about); }
@@ -210,8 +224,13 @@
         .card.knowledge .action { color: var(--knowledge); }
         .card.china .action { color: #8B4C4C; }
 
-        /* Hub card with multiple sublinks */
-        .card.hub { cursor: default; }
+        /* Section card: not clickable, container for sublinks only */
+        .card.hub {
+            cursor: default;
+            background: #fafbfc;
+            border-style: dashed;
+            border-color: #e2e8f0;
+        }
         .card.hub:hover { transform: none; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
         .card.hub:hover h3 { color: #1f2937; }
         .card.hub:hover .icon { background: rgba(91,124,153,0.12); color: var(--knowledge); }
@@ -271,9 +290,14 @@
             h1 { font-size: 2.25rem; }
             .tagline { font-size: 1.125rem; }
             .tagline span { font-size: 1rem; }
-            .cards { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+            .cards { gap: 1.5rem; }
         }
     </style>
+    <meta name="description" content="Support your parenting with research and data you can trust, plus fun ways to learn — Chinese culture and more.">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Support your parenting with research and data you can trust, plus fun ways to learn — Chinese culture and more.">
+    <meta property="og:image" content="https://growyai.github.io/images/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
@@ -287,7 +311,8 @@
         <span class="logo-emoji">🌱</span>
         <h1>Growy</h1>
         <p class="tagline">
-            Support Your Parenting with Science and AI — You Grow with Your Child, We Grow with You
+            You grow with your child, we grow with you.
+            <span>Support your parenting with research and data you can trust, plus fun ways to learn — Chinese culture and more.</span>
         </p>
     </header>
 
@@ -303,7 +328,8 @@
                     </div>
                     <h3>Am I Focusing on the Right Things?</h3>
                 </div>
-                <p>See what actually matters at each age—from 0 to 18. Cut through advice overload and focus on a few development priorities that are worth your time right now.<span class="action">Start Exploring →</span></p>
+                <p>See what actually matters at each age—from 0 to 18. Cut through advice overload and focus on a few development priorities that are worth your time right now.</p>
+                <span class="action">Start Exploring →</span>
             </a>
 
             <a href="games/index.html" class="card orange">
@@ -315,10 +341,11 @@
                     </div>
                     <h3>Learning Through Play?</h3>
                 </div>
-                <p>Quiet, relaxing mini-games to help your child practice words, numbers, and math while having fun.<span class="action">Play Now →</span></p>
+                <p>Quiet, relaxing mini-games to help your child practice words, numbers, and math while having fun.</p>
+                <span class="action">Play Now →</span>
             </a>
 
-            <a href="https://growyai.lovable.app" target="_blank" class="card blue">
+            <a href="https://growyai.lovable.app" target="_blank" rel="noopener noreferrer" class="card blue">
                 <div class="card-head">
                     <div class="icon">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -327,7 +354,8 @@
                     </div>
                     <h3>Stuck in a Parenting Moment?</h3>
                 </div>
-                <p>When something happens and you don’t know how to respond, Growy helps you think it through—based on your child, your family, and your values.<span class="action">Chat with Growy →</span></p>
+                <p>When something happens and you don’t know how to respond, Growy helps you think it through—based on your child, your family, and your values.</p>
+                <span class="action">Chat with Growy →</span>
             </a>
 
             <a href="core-knowledge/index.html" class="card knowledge">
@@ -339,14 +367,16 @@
                     </div>
                     <h3>What Should My Child Learn at Each Age?</h3>
                 </div>
-                <p>Browse and search the US PreK-G8 Core Knowledge sequence by grade and subject.<span class="action">Start Exploring →</span></p>
+                <p>Browse and search the US PreK-G8 Core Knowledge sequence by grade and subject.</p>
+                <span class="action">Browse by Grade →</span>
             </a>
 
             <div class="card china hub">
                 <div class="card-head">
                     <div class="icon">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M4 20l5-8 3.5 5 2.5-3.5L20 20" />
+                            <circle cx="17.5" cy="6.5" r="2" />
                         </svg>
                     </div>
                     <h3>Explore Chinese Culture</h3>
@@ -367,7 +397,8 @@
                     </div>
                     <h3>Everything Urgent Keeps Pushing Out What Matters</h3>
                 </div>
-                <p>This tool helps you protect a few important things—by placing them into your week first. No tracking. No pressure. Just a promise to yourself.<span class="action">Start Planning →</span></p>
+                <p>This tool helps you protect a few important things—by placing them into your week first. No tracking. No pressure. Just a promise to yourself.</p>
+                <span class="action">Start Planning →</span>
             </a>
 
             <a href="about.html" class="card gray">
@@ -379,7 +410,8 @@
                     </div>
                     <h3>Why Growy Exists</h3>
                 </div>
-                <p>Growy wasn’t built to tell parents what to do. It was built to help you think clearly, feel less alone, and make decisions you can stand by.<span class="action">Learn More →</span></p>
+                <p>Growy wasn’t built to tell parents what to do. It was built to help you think clearly, feel less alone, and make decisions you can stand by.</p>
+                <span class="action">Learn More →</span>
             </a>
 
         </div>
@@ -387,11 +419,11 @@
 
     <footer>
         <div class="links">        
-            <a href="https://x.com/GrowyAI" target="_blank">𝕏 X/Twitter</a>
-            <a href="https://growyai.substack.com" target="_blank">✍️ Substack</a>
-            <a href="https://github.com/GrowyAI" target="_blank">💻 GitHub</a>
-            <a href="https://mp.weixin.qq.com/s/ftYUVkcBBGB3yZLWohW-uw" target="_blank">💬 WeChat</a>
-            <a href="https://forms.gle/apsWM1rhMNpKjVCe6" target="_blank">💡 Contact/Feedback</a>
+            <a href="https://x.com/GrowyAI" target="_blank" rel="noopener noreferrer">𝕏 X/Twitter</a>
+            <a href="https://growyai.substack.com" target="_blank" rel="noopener noreferrer">✍️ Substack</a>
+            <a href="https://github.com/GrowyAI" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+            <a href="https://mp.weixin.qq.com/s/ftYUVkcBBGB3yZLWohW-uw" target="_blank" rel="noopener noreferrer">💬 WeChat</a>
+            <a href="https://forms.gle/apsWM1rhMNpKjVCe6" target="_blank" rel="noopener noreferrer">💡 Contact/Feedback</a>
         </div>
         <p>© 2025 GrowyAI. All rights reserved.</p>
     </footer>
