@@ -6,10 +6,11 @@
   <title>我们的中国</title>
   <meta name="description" content="看图片、读中英简介、听朗读。">
   <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/assets/back.css">
 </head>
 <body>
   <div class="topbar">
-    <button type="button" class="back" id="backTop" data-back-label data-i18n="back" aria-label="返回上一级">←</button>
+    <button type="button" class="back" id="backTop" data-back data-i18n="back" aria-label="返回上一级">←</button>
     <div class="lang-switch" role="group" aria-label="语言 / Language">
       <button type="button" data-lang="zh">中文</button>
       <button type="button" data-lang="en">EN</button>
@@ -36,12 +37,13 @@
     </section>
 
     <section id="detailView" hidden>
-      <button id="backBtn" class="back-btn" type="button" data-back-label data-i18n="back" aria-label="返回上一级">←</button>
+      <button id="backBtn" class="back-btn" type="button" data-back data-i18n="back" aria-label="返回上一级">←</button>
       <div id="detail"></div>
     </section>
   </main>
 
   <script src="data/landmarks-inline.js"></script>
   <script src="app.js"></script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

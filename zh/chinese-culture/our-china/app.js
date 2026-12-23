@@ -192,7 +192,7 @@
     document.querySelectorAll('[data-i18n]').forEach(function (node) {
       node.textContent = t(node.getAttribute('data-i18n'));
     });
-    document.querySelectorAll('[data-back-label]').forEach(function (node) {
+    document.querySelectorAll('[data-back]').forEach(function (node) {
       node.setAttribute('aria-label', uiLang() === 'en' ? 'Back' : '返回上一级');
     });
     document.querySelectorAll('[data-i18n-placeholder]').forEach(function (node) {

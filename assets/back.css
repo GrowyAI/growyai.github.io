@@ -1,0 +1,29 @@
+/* 全站统一返回按钮（C1 微调）：固定左上角圆形图标，44×44 触控，无文字 */
+[data-back] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  min-height: 44px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  background: rgba(0, 0, 0, .06) !important;
+  color: #4b5563 !important;
+  font-family: inherit !important;
+  font-size: 24px !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  -webkit-tap-highlight-color: transparent !important;
+  transition: background-color .15s ease, transform .12s ease !important;
+}
+[data-back]:active {
+  background: rgba(0, 0, 0, .12) !important;
+  transform: scale(.94) !important;
+}

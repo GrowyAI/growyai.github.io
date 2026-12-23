@@ -1,25 +1,34 @@
-/* 全站统一返回行为（C1）
- * 站内来路：history.back()，浏览器自动恢复来源页滚动位置
- * 无站内来路（分享/收藏直开）：走元素自身 href 的固定父级兜底
- * 修饰键/新标签打开：不拦截，保留原生行为
+/* 全站返回与滚动位置记忆（C1 微调）
+ * 返回按钮用固定父级 href，不拦截、不调用 history.back()，
+ * 避免 PWA 独立窗口浏览历史栈错乱时与 href 兜底互相弹、形成死循环。
+ * 离开页面时按 pathname 记住滚动位置，回到该页时恢复，避免弹回顶部。
  */
 (function () {
-  function sameSiteReferrer() {
-    var ref = document.referrer;
-    if (!ref) return false;
-    try {
-      return new URL(ref).origin === window.location.origin;
-    } catch (e) {
-      return false;
+  var PREFIX = 'growy_scroll:';
+  // 把 /index.html 与目录 / 归一为同一页，保证从首页任意写法进入都能恢复滚动
+  function key() { return PREFIX + location.pathname.replace(/\/index\.html$/, '/'); }
+
+  // 离开时记住当前滚动位置
+  window.addEventListener('pagehide', function () {
+    try { sessionStorage.setItem(key(), String(window.scrollY || window.pageYOffset || 0)); } catch (e) {}
+  });
+
+  // 进入时恢复（一次性消费，避免过期值）
+  var saved = null;
+  try { saved = sessionStorage.getItem(key()); sessionStorage.removeItem(key()); } catch (e) {}
+  if (saved !== null && saved !== '') {
+    var y = parseInt(saved, 10) || 0;
+    if (y > 0) {
+      var restore = function () { window.scrollTo(0, y); };
+      if (document.readyState === 'complete') {
+        requestAnimationFrame(restore);
+        setTimeout(restore, 80);
+      } else {
+        window.addEventListener('load', function () {
+          requestAnimationFrame(restore);
+          setTimeout(restore, 80);
+        }, { once: true });
+      }
     }
   }
-  document.addEventListener('click', function (e) {
-    var el = e.target && e.target.closest ? e.target.closest('[data-back]') : null;
-    if (!el) return;
-    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    if (window.history.length > 1 && sameSiteReferrer()) {
-      e.preventDefault();
-      window.history.back();
-    }
-  });
 })();

@@ -502,9 +502,7 @@
 
   function headerHtml(backHref, ariaKey) {
     return '<header class="topbar">' +
-      '<a class="back-link" href="' + esc(backHref) + '"' +
-      (backHref === '/en/' || backHref === '/zh/' ? ' data-back' : '') +
-      ' aria-label="' + esc(t(ariaKey)) + '">' +
+      '<a class="back-link" href="' + esc(backHref) + '" data-back aria-label="' + esc(t(ariaKey)) + '">' +
       esc(t('back')) + '</a>' +
       '<div class="lang-switch" role="group" aria-label="Language">' +
       '<button type="button" data-lang="zh" class="' + (state.uiLang === 'zh' ? 'active' : '') + '">中文</button>' +

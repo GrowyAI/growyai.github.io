@@ -341,16 +341,19 @@
     .controls { overflow: hidden; transition: max-height .22s ease, opacity .18s ease; }
     .controls.filters-collapsed { opacity: 0; pointer-events: none; }
   }
+  .back-fixed { position: absolute; top: calc(8px + env(safe-area-inset-top)); left: 14px; z-index: 30; }
+  .title-row h1 { padding-left: 52px; }
 </style>
+<link rel="stylesheet" href="/assets/back.css">
 </head>
 <body>
 <header>
+  <a class="back-fixed" href="../index.html" data-back aria-label="Back">←</a>
   <div class="title-row">
     <h1>PreK-G8 Core Knowledge<button class="title-info" type="button" data-source-info aria-label="What is Core Knowledge?" title="What is Core Knowledge?">ⓘ</button> Explorer</h1>
     <div class="header-actions">
       <a class="nav-btn" href="roadmap.html">Outline</a>
       <a class="nav-btn" href="attribution.html">Credits</a>
-      <a class="nav-btn" href="../index.html" data-back aria-label="Back">←</a>
       <span class="count" id="count"></span>
       <button class="filter-toggle" id="filterToggle" aria-expanded="true" aria-label="Collapse filters">▴</button>
     </div>

@@ -33,6 +33,7 @@
   }
   header {
     position: sticky;
+    /* 左上角返回绝对定位参考 */
     top: 0;
     z-index: 20;
     background: var(--surface);
@@ -215,16 +216,19 @@
     .controls { overflow: hidden; transition: max-height .22s ease, opacity .18s ease; }
     .controls.filters-collapsed { opacity: 0; pointer-events: none; }
   }
+  .back-fixed { position: absolute; top: calc(8px + env(safe-area-inset-top)); left: 14px; z-index: 30; }
+  .title-row h1 { padding-left: 52px; }
 </style>
+<link rel="stylesheet" href="/assets/back.css">
 </head>
 <body>
 <header>
+  <a class="back-fixed" href="../index.html" data-back aria-label="返回上一级">←</a>
   <div class="title-row">
     <h1>中国课程标准知识速查<a class="title-info" href="attribution.html" title="来源与版权">ⓘ</a></h1>
     <div class="header-actions">
       <a class="nav-btn" href="roadmap.html">大纲</a>
       <a class="nav-btn" href="attribution.html">来源</a>
-      <a class="nav-btn" href="../index.html" data-back aria-label="返回上一级">←</a>
       <span class="count" id="count"></span>
       <button class="filter-toggle" id="filterToggle" aria-expanded="true" aria-label="收起筛选">▴</button>
     </div>
