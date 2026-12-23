@@ -140,6 +140,7 @@
         .card.purple::before { background: linear-gradient(to right, #9C7BB8, var(--priority)); }
         .card.orange::before { background: linear-gradient(to right, #FFA06B, var(--orange)); }
         .card.knowledge::before { background: linear-gradient(to right, #8CA9BF, var(--knowledge)); }
+        .card.china::before { background: linear-gradient(to right, #B98A8A, #8B4C4C); }
 
         .icon {
             width: 44px;
@@ -165,6 +166,8 @@
         .card.orange:hover .icon { background: var(--orange); color: white; }
         .card.knowledge .icon { background: rgba(91,124,153,0.12); color: var(--knowledge); }
         .card.knowledge:hover .icon { background: var(--knowledge); color: white; }
+        .card.china .icon { background: rgba(139,76,76,0.12); color: #8B4C4C; }
+        .card.china:hover .icon { background: #8B4C4C; color: white; }
 
         .card h3 {
             font-size: 1.1rem;
@@ -180,6 +183,7 @@
         .card.purple:hover h3 { color: var(--priority); }
         .card.orange:hover h3 { color: var(--orange); }
         .card.knowledge:hover h3 { color: var(--knowledge); }
+        .card.china:hover h3 { color: #8B4C4C; }
 
         .card p {
             font-size: 0.875rem;
@@ -204,6 +208,25 @@
         .card.purple .action { color: var(--priority); }
         .card.orange .action { color: var(--orange); }
         .card.knowledge .action { color: var(--knowledge); }
+        .card.china .action { color: #8B4C4C; }
+
+        /* Hub card with multiple sublinks */
+        .card.hub { cursor: default; }
+        .card.hub:hover { transform: none; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .card.hub:hover h3 { color: #1f2937; }
+        .card.hub:hover .icon { background: rgba(91,124,153,0.12); color: var(--knowledge); }
+        .sublinks { display: grid; gap: 6px; margin-top: 10px; }
+        .sublinks a {
+            display: flex; align-items: center; gap: 8px;
+            padding: 8px 10px; border: 1px solid #e5e7eb; border-radius: 10px;
+            text-decoration: none; color: var(--text); font-size: 0.9rem; font-weight: 600;
+            background: white; transition: all 0.2s ease;
+        }
+        .sublinks a:hover { border-color: var(--knowledge); background: rgba(91,124,153,0.06); transform: translateY(-1px); }
+        .subdot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto; }
+        .subdot.cn { background: #8B4C4C; }
+        .subarrow { margin-left: auto; color: var(--gray); font-weight: 400; }
+        .card.china .sublinks a:hover { border-color: #8B4C4C; background: rgba(139,76,76,.06); }
 
         /* Footer */
         footer {
@@ -318,6 +341,22 @@
                 </div>
                 <p>Browse and search the US PreK-G8 Core Knowledge sequence by grade and subject.<span class="action">Start Exploring →</span></p>
             </a>
+
+            <div class="card china hub">
+                <div class="card-head">
+                    <div class="icon">
+                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <h3>Explore Chinese Culture</h3>
+                </div>
+                <p>Fun ways for kids to explore Chinese poems and the changing seasons — with English to help you along.</p>
+                <div class="sublinks">
+                    <a href="../zh/chinese-culture/poetry-animation/index.html"><span class="subdot cn"></span><span>Chinese Poems, Animated</span><span class="subarrow">→</span></a>
+                    <a href="../zh/chinese-culture/solar-terms/index.html"><span class="subdot cn"></span><span>24 Solar Terms</span><span class="subarrow">→</span></a>
+                </div>
+            </div>
 
             <a href="priority.html" class="card purple">
                 <div class="card-head">

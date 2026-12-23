@@ -182,6 +182,8 @@
       window.history.back();
     } else if (hash.indexOf('#/landmark/') === 0) {
       window.location.hash = '';
+    } else {
+      window.location.href = uiLang() === 'en' ? '/en/' : '/zh/';
     }
   }
 

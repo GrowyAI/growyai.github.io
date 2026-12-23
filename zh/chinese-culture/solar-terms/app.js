@@ -589,7 +589,7 @@
       ['autumn', t('autumn')], ['winter', t('winter')]];
     var last = stored('solar-terms.last-term', '');
     var lastTerm = BY_ID[last];
-    app.innerHTML = headerHtml('/zh/', 'backHomeAria') + '<main class="wrap">' +
+    app.innerHTML = headerHtml(state.uiLang === 'en' ? '/en/' : '/zh/', 'backHomeAria') + '<main class="wrap">' +
       '<h1 class="page-title">' + esc(t('title')) + '</h1>' +
       '<p class="page-sub">' + esc(t('subtitle')) + '</p>' +
       introCardHtml() +
