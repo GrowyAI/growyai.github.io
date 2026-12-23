@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Sort It Out - Play & Learn</title>
     <link rel="stylesheet" href="../../../images/icon/icons.css">
     <script src="../../../images/icon/icons.js"></script>
 <style>
+html, body { overscroll-behavior: none; }
     :root {
         /* Shared tokens (same names as DESIGN.md; this page is self-contained) */
         --bg: #f7f4fb;
@@ -38,7 +39,7 @@
         min-height: 100svh;
         background: var(--bg);
         color: var(--text);
-        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
         -webkit-user-select: none;
         user-select: none;
         -webkit-tap-highlight-color: transparent;
@@ -74,7 +75,7 @@
         border-radius: 50%;
         background: rgba(70, 84, 92, .10);
         color: var(--text);
-        font-family: Arial, sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
         font-size: 28px;
         font-weight: 700;
         line-height: 1;
@@ -626,7 +627,7 @@
         .growy-rest-card { width:100%; max-width:320px; text-align:center; color:#5c636c; }
         .growy-rest-mark { font-size:46px; line-height:1; filter:saturate(.85); }
         .growy-rest-title { font-size:24px; font-weight:700; margin-top:14px; color:#4d5560; }
-        .growy-rest-sub { font-size:14px; margin-top:6px; color:#8a8f98; }
+        .growy-rest-sub { font-size:14px; margin-top:6px; color:#5b6775; }
         .growy-rest-clock { font-size:42px; font-weight:600; margin:24px 0; font-variant-numeric:tabular-nums; color:#6b8f86; }
         .growy-rest-btn { font:inherit; font-size:14px; padding:8px 16px; border:1px solid #dfe3e1; border-radius:10px; background:#fff; color:#7a828b; cursor:pointer; }
         .growy-rest-gate { margin-top:18px; }

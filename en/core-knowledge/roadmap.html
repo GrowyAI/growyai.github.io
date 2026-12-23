@@ -12,7 +12,7 @@
   }
   * { box-sizing: border-box; }
   [hidden] { display: none !important; }
-  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; }
   header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 18px 16px 14px; }
   .top { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   h1 { margin: 0; font-size: 20px; }
@@ -44,8 +44,8 @@
   .cell.core { border-color: var(--sc, #c6d6e0); background: #f7fafb; }
   .cell-name { font-size: 13px; font-weight: 600; color: var(--sc, var(--text)); }
   .cell-name .star { color: var(--sc, var(--accent)); }
-  .cell-en { font-size: 10px; color: var(--muted); margin: 2px 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .cell-counts { font-size: 11px; color: var(--muted); display: flex; gap: 8px; }
+  .cell-en { font-size: 12px; color: var(--muted); margin: 2px 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cell-counts { font-size: 12px; color: var(--muted); display: flex; gap: 8px; }
   .bar { height: 3px; border-radius: 2px; background: #dce6ec; margin-top: 7px; }
   .bar span { display: block; height: 100%; background: var(--sc, var(--accent)); border-radius: 2px; }
   .preschool { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
@@ -62,7 +62,7 @@
   .close { border: none; background: #f1f5f9; border-radius: 50%; width: 30px; height: 30px; font-size: 18px; cursor: pointer; color: var(--muted); }
   .topic { border: 1px solid var(--border); border-radius: 10px; margin-top: 8px; background: #fff; }
   .topic summary { cursor: pointer; padding: 10px 12px; font-size: 13px; font-weight: 600; display: flex; justify-content: space-between; gap: 10px; }
-  .topic summary .n { color: var(--muted); font-weight: 400; font-size: 11px; white-space: nowrap; }
+  .topic summary .n { color: var(--muted); font-weight: 400; font-size: 12px; white-space: nowrap; }
   .topic-body { border-top: 1px solid var(--border); padding: 8px 12px 12px; }
   .preview { margin: 0 0 8px; padding-left: 16px; font-size: 12px; color: var(--muted); }
   .preview li { margin: 4px 0; }

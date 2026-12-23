@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Number Click · Play &amp; Learn</title>
     <link rel="stylesheet" href="../../../images/icon/icons.css">
     <script src="../../../images/icon/icons.js"></script>
     <style>
+html, body { overscroll-behavior: none; }
     :root {
         /* 共用 token（与 DESIGN.md 同名，本页自带，不依赖其他页面） */
         --bg: #f2f9fd;
@@ -36,7 +37,7 @@
         -webkit-user-select: none;
         user-select: none;
         touch-action: none;
-        font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
     }
     #gameCanvas {
         display: block;
@@ -82,7 +83,7 @@
         border-radius: 50%;
         background: rgba(43,88,118,0.15);
         color: #2b5876;
-        font-family: Arial, sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
         font-size: 28px;
         font-weight: 700;
         line-height: 1;
@@ -122,7 +123,7 @@
         display: flex;
         flex-direction: column;
         gap: 18px;
-        font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
     }
 
     /* 头部 */
@@ -205,7 +206,7 @@
         .growy-rest-card { width:100%; max-width:320px; text-align:center; color:#5c636c; }
         .growy-rest-mark { font-size:46px; line-height:1; filter:saturate(.85); }
         .growy-rest-title { font-size:24px; font-weight:700; margin-top:14px; color:#4d5560; }
-        .growy-rest-sub { font-size:14px; margin-top:6px; color:#8a8f98; }
+        .growy-rest-sub { font-size:14px; margin-top:6px; color:#5b6775; }
         .growy-rest-clock { font-size:42px; font-weight:600; margin:24px 0; font-variant-numeric:tabular-nums; color:#6b8f86; }
         .growy-rest-btn { font:inherit; font-size:14px; padding:8px 16px; border:1px solid #dfe3e1; border-radius:10px; background:#fff; color:#7a828b; cursor:pointer; }
         .growy-rest-gate { margin-top:18px; }
@@ -221,7 +222,7 @@
     <meta property="og:image" content="https://growyai.github.io/images/og-cover.png">
     <meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
+<body><h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Number Click</h1>
     <canvas id="gameCanvas"></canvas>
     <a data-back id="hallBackBtn" class="hall-toggle" href="../index.html" aria-label="Back to Game Hub">←</a>
     <button data-top-icon="settings" id="settingsToggle" class="settings-toggle" aria-label="Settings">⚙️</button>

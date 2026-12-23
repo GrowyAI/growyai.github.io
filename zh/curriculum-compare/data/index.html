@@ -25,7 +25,7 @@
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
     font-size: 16px;
     line-height: 1.5;
     -webkit-text-size-adjust: 100%;
@@ -56,7 +56,7 @@
   .tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
   .tabs button {
     border: 1px solid var(--border); background: var(--surface-2); color: var(--muted);
-    border-radius: 8px; padding: 7px 0; font-size: 11px; cursor: pointer;
+    border-radius: 8px; padding: 7px 0; font-size: 12px; cursor: pointer;
   }
   .tabs button.active {
     background: var(--cn); border-color: var(--cn); color: #fff;
@@ -68,10 +68,10 @@
   .filter-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 4px; }
   .filter-row button {
     border: 1px solid var(--border); background: var(--surface); color: var(--muted);
-    border-radius: 8px; padding: 5px 0; font-size: 11px; cursor: pointer;
+    border-radius: 8px; padding: 5px 0; font-size: 12px; cursor: pointer;
   }
   .filter-row button.active { background: var(--cn); border-color: var(--cn); color: #fff; }
-  .side-note { margin: 5px 0 0; font-size: 11px; color: var(--muted); }
+  .side-note { margin: 5px 0 0; font-size: 12px; color: var(--muted); }
   .empty { padding: 24px 12px; text-align: center; color: var(--muted); font-size: 13px; }
   main { padding: 10px 12px 24px; max-width: 480px; margin: 0 auto; }
   .card {
@@ -108,7 +108,7 @@
     align-items: center;
     text-align: center;
   }
-  .track-head { font-size: 11px; color: var(--muted); margin-bottom: 1px; }
+  .track-head { font-size: 12px; color: var(--muted); margin-bottom: 1px; }
   .track-row { height: 22px; }
   .side { font-size: 13px; text-align: left; font-weight: 600; }
   .us-label { color: var(--us); }
@@ -118,7 +118,7 @@
   .dot.us { background: var(--us); }
   .dot.cn { background: var(--cn); }
   .flag {
-    display: inline-block; font-size: 11px; color: var(--warn);
+    display: inline-block; font-size: 12px; color: var(--warn);
     background: var(--warn-soft); border-radius: 999px;
     padding: 2px 8px; margin-bottom: 6px;
   }
@@ -139,7 +139,7 @@
   .reading p { margin: 0; }
   .reading .reading-label { color: var(--muted); font-weight: 600; }
   .evidence { margin-top: 8px; border-top: 1px solid var(--border); padding-top: 7px; }
-  .evidence-label { margin: 0 0 5px; font-size: 11px; color: var(--muted); font-weight: 600; }
+  .evidence-label { margin: 0 0 5px; font-size: 12px; color: var(--muted); font-weight: 600; }
   .ev-block { margin-bottom: 7px; }
   .ev-block h3 { margin: 0 0 2px; font-size: 13px; color: var(--us); }
   .ev-block.cn h3 { color: var(--cn); }
@@ -150,13 +150,13 @@
   }
   .ev-text { margin: 0; font-size: 13px; line-height: 1.45; color: var(--text); }
   .ev-content .ev-source + .ev-text { margin-top: 6px; }
-  .ev-source { margin: 2px 0 0; font-size: 11px; color: var(--muted); }
+  .ev-source { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
   footer { margin-top: 10px; font-size: 12px; color: var(--muted); text-align: center; }
   footer a { color: var(--cn); text-decoration: none; }
   @media (max-width: 360px) {
     main { padding-left: 9px; padding-right: 9px; }
     .card { padding-left: 10px; padding-right: 10px; }
-    .axes { font-size: 11px; }
+    .axes { font-size: 12px; }
   }
 </style>
 <link rel="stylesheet" href="/assets/back.css">
