@@ -319,7 +319,7 @@
     <div class="container" id="app">
         <div id="homePage" class="home-page">
             <div class="home-title-row">
-                <a class="settings-btn" id="homeBackBtn" href="../index.html" aria-label="Back to Game Hub">‹</a>
+                <a data-back class="settings-btn" id="homeBackBtn" href="../index.html" aria-label="Back to Game Hub">‹</a>
                 <div class="home-title">📚 Vocab Cards</div>
                 <button class="settings-btn" id="homeSettingsBtn" aria-label="Settings">⚙️</button>
             </div>
@@ -998,5 +998,6 @@
         window.addEventListener('pagehide', markAway);
     })();
     </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

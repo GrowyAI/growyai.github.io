@@ -136,7 +136,7 @@
     </script>
 </head>
 <body>
-    <a href="index.html" class="back-link">← 返回首页</a>
+    <a href="index.html" class="back-link" data-back aria-label="返回上一级">←</a>
     <div id="root">
         <div id="boot">
             <h1>「重要/不紧急」周计划</h1>
@@ -415,7 +415,6 @@
                             React.createElement(Icons.Download),
                             React.createElement('span', null, isExporting ? '生成中...' : '下载本周计划卡')
                         ),
-                        React.createElement('a', { href: 'index.html', className: 'back-button' }, '← 返回首页')
                     )
                 ),
 
@@ -486,5 +485,6 @@
         const root = createRoot(document.getElementById('root'));
         root.render(React.createElement(App));
     </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

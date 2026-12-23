@@ -494,7 +494,7 @@
 <body>
 
     <div class="back-nav">
-        <a href="/zh/" class="back-link">🏠 返回</a>
+        <a href="/zh/" class="back-link" data-back aria-label="返回上一级">←</a>
         <div class="nav-actions">
             <button id="installBtn" class="install-btn" type="button">安装到手机</button>
             <button id="parentBtn" class="parent-btn" type="button" aria-label="设置">设置</button>
@@ -1094,5 +1094,6 @@
         window.addEventListener('pagehide', markAway);
     })();
     </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

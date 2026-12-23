@@ -201,7 +201,7 @@ button{font-family:inherit}
 <body>
 <div class="wrap">
   <header class="top">
-    <a href="../index.html" class="text-btn">‹ 返回首页</a>
+    <a href="../index.html" class="text-btn" data-back aria-label="返回上一级">‹</a>
     <div class="brand">🌱 <span>父母“资格考试”</span></div>
     <button class="text-btn" id="resetBtn">重置进度</button>
   </header>
@@ -804,5 +804,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape' && !modal.
 render();
 })();
 </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

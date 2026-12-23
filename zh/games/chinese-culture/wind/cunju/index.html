@@ -79,7 +79,7 @@
 </head>
 <body>
 
-<div class="game-topbar"><a href="../index.html" class="back-link">← 返回</a></div>
+<div class="game-topbar"><a href="../index.html" class="back-link" data-back aria-label="返回上一级">←</a></div>
 
 <div class="stage-wrap" id="stage">
   <video id="vRise" class="scene-video active" src="videos/rise.mp4" poster="videos/poster.jpg" muted playsinline preload="auto"></video>
@@ -225,5 +225,6 @@ window.addEventListener('keydown', function (e) {
 });
 window.addEventListener('keyup', function (e) { if (e.code === 'Space') stopBlow(); });
 </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

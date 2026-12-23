@@ -471,7 +471,7 @@
 <body>
 
     <div class="back-nav">
-        <a href="/en/" class="back-link">🏠 Back</a>
+        <a href="/en/" class="back-link" data-back aria-label="Back">←</a>
         <div class="nav-actions">
             <button id="installBtn" class="install-btn" type="button">Install app</button>
             <button id="parentBtn" class="parent-btn" type="button" aria-label="Settings">Settings</button>
@@ -1050,5 +1050,6 @@
         window.addEventListener('pagehide', markAway);
     })();
     </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

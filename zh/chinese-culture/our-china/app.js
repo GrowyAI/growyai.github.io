@@ -24,7 +24,7 @@
 
   var I18N = {
     zh: {
-      back: '← 返回',
+      back: '←',
       title: '我们的中国',
       attribution: '图片来源与授权 →',
       searchPlaceholder: '搜索…',
@@ -42,7 +42,7 @@
       scrollHintV: '↑ 上下滑动查看完整画面 ↓'
     },
     en: {
-      back: '← Back',
+      back: '←',
       title: 'Our China',
       attribution: 'Image credits →',
       searchPlaceholder: 'Search…',
@@ -191,6 +191,9 @@
     document.documentElement.lang = uiLang() === 'en' ? 'en' : 'zh-CN';
     document.querySelectorAll('[data-i18n]').forEach(function (node) {
       node.textContent = t(node.getAttribute('data-i18n'));
+    });
+    document.querySelectorAll('[data-back-label]').forEach(function (node) {
+      node.setAttribute('aria-label', uiLang() === 'en' ? 'Back' : '返回上一级');
     });
     document.querySelectorAll('[data-i18n-placeholder]').forEach(function (node) {
       node.placeholder = t(node.getAttribute('data-i18n-placeholder'));

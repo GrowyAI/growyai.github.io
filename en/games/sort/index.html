@@ -639,7 +639,7 @@
 <body>
 <div class="app">
     <header class="topbar">
-        <a class="back-btn" id="backBtn" href="../index.html" aria-label="Back to games">‹</a>
+        <a data-back class="back-btn" id="backBtn" href="../index.html" aria-label="Back to games">‹</a>
         <h1 id="pageTitle">Sort It Out</h1>
         <div class="topbar-actions">
             <button class="settings-btn" id="settingsBtn" hidden aria-label="Settings"><span class="settings-icon">⚙️</span></button>
@@ -1616,5 +1616,6 @@
         window.addEventListener('pagehide', markAway);
     })();
     </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

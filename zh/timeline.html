@@ -290,7 +290,7 @@
 <body>
 
 <div class="container">
-    <a href="index.html" class="back-link">← 返回首页</a>
+    <a href="index.html" class="back-link" data-back aria-label="返回上一级">←</a>
 
     <div class="header">
         <div class="lang-switcher">
@@ -611,5 +611,6 @@
     slider.addEventListener('input', updateUI);
     window.addEventListener('resize', updateUI);
 </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

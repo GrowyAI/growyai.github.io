@@ -54,7 +54,7 @@
     continueLabel: { zh: '接着学：', en: 'Continue: ' },
     emptyTitle: { zh: '没有找到节气', en: 'No solar term found' },
     emptyHint: { zh: '换个关键词，或点季节筛选看看。', en: 'Try another keyword or a season filter.' },
-    back: { zh: '返回', en: 'Back' },
+    back: { zh: '←', en: '←' },
     backHomeAria: { zh: '返回首页', en: 'Back to home' },
     backTermsAria: { zh: '返回全部节气', en: 'Back to all terms' },
     prevTerm: { zh: '上一个节气', en: 'Previous term' },
@@ -502,7 +502,9 @@
 
   function headerHtml(backHref, ariaKey) {
     return '<header class="topbar">' +
-      '<a class="back-link" href="' + esc(backHref) + '" aria-label="' + esc(t(ariaKey)) + '">' +
+      '<a class="back-link" href="' + esc(backHref) + '"' +
+      (backHref === '/en/' || backHref === '/zh/' ? ' data-back' : '') +
+      ' aria-label="' + esc(t(ariaKey)) + '">' +
       esc(t('back')) + '</a>' +
       '<div class="lang-switch" role="group" aria-label="Language">' +
       '<button type="button" data-lang="zh" class="' + (state.uiLang === 'zh' ? 'active' : '') + '">中文</button>' +

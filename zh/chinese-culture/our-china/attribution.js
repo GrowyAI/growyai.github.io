@@ -6,7 +6,8 @@
 
   var backTop = document.getElementById('backTop');
   if (backTop) {
-    backTop.textContent = '← 返回';
+    backTop.textContent = '←';
+    backTop.setAttribute('aria-label', '返回上一级');
     backTop.addEventListener('click', function () {
       if (window.history && window.history.length > 1) window.history.back();
       else window.location.href = 'index.html';

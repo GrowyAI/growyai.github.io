@@ -38,6 +38,13 @@
     border-bottom: 1px solid var(--border);
     padding: 8px 12px calc(7px + env(safe-area-inset-top));
   }
+  .back-link {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; margin: -6px 0 6px -6px;
+    font-size: 22px; line-height: 1; color: var(--muted);
+    text-decoration: none; border-radius: 50%;
+  }
+  .back-link:active { background: var(--surface-2); }
   .head-top { display: flex; align-items: center; gap: 7px; }
   h1 { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: .01em; }
   .badge {
@@ -154,6 +161,7 @@
 </head>
 <body>
 <header>
+  <a class="back-link" href="../../index.html" data-back aria-label="返回上一级">←</a>
   <div class="head-top">
     <h1>中美课程标准 · 概念对照</h1>
     <span class="badge" id="badge"></span>
@@ -435,5 +443,6 @@ renderTabs();
 renderFilters();
 render();
 </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

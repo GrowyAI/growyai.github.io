@@ -217,7 +217,7 @@
 </head>
 <body>
     <canvas id="gameCanvas"></canvas>
-    <a id="hallBackBtn" class="hall-toggle" href="../index.html" aria-label="Back to Game Hub">‹</a>
+    <a data-back id="hallBackBtn" class="hall-toggle" href="../index.html" aria-label="Back to Game Hub">‹</a>
     <button id="settingsToggle" class="settings-toggle" aria-label="Settings">⚙️</button>
     <div id="settingsOverlay" class="settings-overlay">
         <div class="settings-panel">
@@ -3760,5 +3760,6 @@
         window.addEventListener('pagehide', markAway);
     })();
     </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

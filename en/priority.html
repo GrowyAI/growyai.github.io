@@ -137,7 +137,7 @@
     </script>
 </head>
 <body>
-    <a href="index.html" class="back-link">← Back to Home</a>
+    <a href="index.html" class="back-link" data-back aria-label="Back">←</a>
     <div id="root">
         <div id="boot">
             <h1>Important, Not Urgent — A Weekly Plan</h1>
@@ -414,7 +414,6 @@
                             React.createElement(Icons.Download),
                             React.createElement('span', null, isExporting ? 'Generating...' : 'Download Weekly Plan')
                         ),
-                        React.createElement('a', { href: 'index.html', className: 'back-button' }, '← Back to Home')
                     )
                 ),
 
@@ -491,5 +490,6 @@
         const root = createRoot(document.getElementById('root'));
         root.render(React.createElement(App));
     </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>

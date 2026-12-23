@@ -42,7 +42,7 @@
 </head>
 <body>
 
-<div class="game-topbar"><a href="../index.html" class="back-link">← 返回元日</a></div>
+<div class="game-topbar"><a href="../index.html" class="back-link" data-back aria-label="返回上一级">←</a></div>
 
 <div class="stage-wrap" id="stage"><canvas id="scene"></canvas></div>
 <div class="controls">
@@ -435,5 +435,6 @@
   replayBtn.addEventListener('click', mainAction);
   window.addEventListener('resize', resize);
 </script>
+<script src="/assets/back.js" defer></script>
 </body>
 </html>
