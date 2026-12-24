@@ -3196,7 +3196,33 @@ window.OUR_CHINA_DATA = {
           "note": "Wikipedia Yellow River: water diverted served 140 million people and irrigated 74,000 km2; 'provided fertile soil for agriculture'."
         }
       ],
-      "search": "yellow-river-hukou landscape 黄河 yellow river 流经中国北部 · 注入渤海 across northern china · into the bohai sea   黄河是中国的第二长河，全长5464千米。黄河水含大量泥沙，所以看起来是黄色的。黄河文明和长江文明并称为中华文化的摇篮。 the yellow river is china's second longest river. it is about 5,464 kilometres long. it carries a lot of mud and sand, so the water looks yellow. the yellow river and the yangtze are together called the cradle of chinese culture. taken by fanghong cc by 2.5"
+      "images": [
+        {
+          "thumb": "images/yellow-river-qiankunwan.webp",
+          "alt_zh": "黄河乾坤湾大转弯",
+          "alt_en": "The Qiankun Bay bend of the Yellow River",
+          "commons_file": "黄河乾坤湾 1.jpg",
+          "author": "H2v5o68z",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E6%B2%B3%E4%B9%BE%E5%9D%A4%E6%B9%BE_1.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%E9%BB%84%E6%B2%B3%E4%B9%BE%E5%9D%A4%E6%B9%BE_1.jpg",
+          "verified_on": "2026-12-23",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/yellow-river-qiankunwan-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0 1.0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-23",
+            "note": "CC0 公有领域贡献，可商用、无需署名。"
+          }
+        }
+      ],
+      "search": "yellow-river-hukou landscape 黄河 yellow river 流经中国北部 · 注入渤海 across northern china · into the bohai sea   黄河是中国的第二长河，全长5464千米。黄河水含大量泥沙，所以看起来是黄色的。黄河文明和长江文明并称为中华文化的摇篮。 the yellow river is china's second longest river. it is about 5,464 kilometres long. it carries a lot of mud and sand, so the water looks yellow. the yellow river and the yangtze are together called the cradle of chinese culture. taken by fanghong h2v5o68z cc by 2.5 cc0"
     },
     {
       "id": "mount-everest",
@@ -3370,7 +3396,57 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "mount-tai landscape 泰山 mount tai 山东泰安 tai'an, shandong   泰山是中国五岳之首，高1532.7米。古代皇帝常来这里设坛祭祀。 mount tai is the greatest of china's five great mountains. it is 1,532.7 metres high. ancient emperors came here to build altars and make offerings. ╬ಠ益ಠ) cc0"
+      "images": [
+        {
+          "thumb": "images/taishan-steps.webp",
+          "alt_zh": "泰山石阶",
+          "alt_en": "Stone steps on Mount Tai",
+          "commons_file": "Taishan (1558).JPG",
+          "author": "Jiang",
+          "license": "Public domain",
+          "license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Taishan_(1558).JPG",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Taishan_%281558%29.JPG",
+          "verified_on": "2026-12-23",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/taishan-steps-full.webp",
+          "full_ratio": 0.75,
+          "rights": {
+            "status": "clear",
+            "basis": "Public domain",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-23",
+            "note": "公有领域照片，可商用、无需署名。"
+          }
+        },
+        {
+          "thumb": "images/taishan-sunrise.webp",
+          "alt_zh": "泰山日出",
+          "alt_en": "Sunrise over Mount Tai",
+          "commons_file": "泰山日出 - Sunrise at Mount Taishan - 2012.07 - panoramio.jpg",
+          "author": "rheins",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:%E6%B3%B0%E5%B1%B1%E6%97%A5%E5%87%BA_-_Sunrise_at_Mount_Taishan_-_2012.07_-_panoramio.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%E6%B3%B0%E5%B1%B1%E6%97%A5%E5%87%BA_-_Sunrise_at_Mount_Taishan_-_2012.07_-_panoramio.jpg",
+          "verified_on": "2026-12-23",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/taishan-sunrise-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-23",
+            "note": "CC BY 3.0：可商用，须署名作者 rheins。"
+          }
+        }
+      ],
+      "search": "mount-tai landscape 泰山 mount tai 山东泰安 tai'an, shandong   泰山是中国五岳之首，高1532.7米。古代皇帝常来这里设坛祭祀。 mount tai is the greatest of china's five great mountains. it is 1,532.7 metres high. ancient emperors came here to build altars and make offerings. ╬ಠ益ಠ) jiang rheins cc0 public domain cc by 3.0"
     },
     {
       "id": "guilin-li-river",
@@ -3566,7 +3642,57 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "inner-mongolia landscape 内蒙古草原 inner mongolia grassland     内蒙古草原在中国北部，是蒙古族文化的发源地之一。当地人住蒙古包，放牧牛羊。 the inner mongolia grassland is in northern china. it is one of the birthplaces of mongolian culture. local people live in yurts and raise cattle and sheep. camelliora cc by 4.0"
+      "images": [
+        {
+          "thumb": "images/inner-mongolia-yurt.webp",
+          "alt_zh": "草原上的蒙古包",
+          "alt_en": "A yurt on the grassland",
+          "commons_file": "Mongolian yurt in steppe.jpg",
+          "author": "P.Lechien",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Mongolian_yurt_in_steppe.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mongolian_yurt_in_steppe.jpg",
+          "verified_on": "2026-12-23",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/inner-mongolia-yurt-full.webp",
+          "full_ratio": 1.3388,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0 1.0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-23",
+            "note": "CC0 公有领域贡献，可商用、无需署名。"
+          }
+        },
+        {
+          "thumb": "images/inner-mongolia-sheep.webp",
+          "alt_zh": "草原上的羊群",
+          "alt_en": "A flock of sheep and goats on the grassland",
+          "commons_file": "Sheep and goats in Arkhangai Province.jpg",
+          "author": "Bernard Gagnon",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sheep_and_goats_in_Arkhangai_Province.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sheep_and_goats_in_Arkhangai_Province.jpg",
+          "verified_on": "2026-12-23",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/inner-mongolia-sheep-full.webp",
+          "full_ratio": 1.5003,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0 1.0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-23",
+            "note": "CC0 公有领域贡献，可商用、无需署名。"
+          }
+        }
+      ],
+      "search": "inner-mongolia landscape 内蒙古草原 inner mongolia grassland     内蒙古草原在中国北部，是蒙古族文化的发源地之一。当地人住蒙古包，放牧牛羊。 the inner mongolia grassland is in northern china. it is one of the birthplaces of mongolian culture. local people live in yurts and raise cattle and sheep. camelliora p.lechien bernard gagnon cc by 4.0 cc0 cc0"
     },
     {
       "id": "qinghai-lake",

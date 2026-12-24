@@ -34,48 +34,53 @@
     return a;
   }
 
-  DATA.items.forEach(function (item, index) {
-    var tr = document.createElement('tr');
-    tr.appendChild(cell(String(index + 1)));
+  var rowNo = 0;
+  DATA.items.forEach(function (item) {
+    var images = [item.image].concat(item.images || []);
+    images.forEach(function (image, imgIdx) {
+      rowNo += 1;
+      var tr = document.createElement('tr');
+      tr.appendChild(cell(String(rowNo)));
 
-    var name = cell(item.name_zh, 'name');
-    var sub = document.createElement('small');
-    sub.textContent = item.name_en;
-    name.appendChild(sub);
-    tr.appendChild(name);
+      var name = cell(item.name_zh, 'name');
+      var sub = document.createElement('small');
+      sub.textContent = item.name_en + (images.length > 1 ? ' · 图' + (imgIdx + 1) : '');
+      name.appendChild(sub);
+      tr.appendChild(name);
 
-    var source = cell('');
-    source.appendChild(link(item.image.page_url, '文件页 ↗'));
-    source.appendChild(document.createElement('br'));
-    source.appendChild(link(item.image.original_url, '原图 ↗'));
-    tr.appendChild(source);
+      var source = cell('');
+      source.appendChild(link(image.page_url, '文件页 ↗'));
+      source.appendChild(document.createElement('br'));
+      source.appendChild(link(image.original_url, '原图 ↗'));
+      tr.appendChild(source);
 
-    tr.appendChild(cell(item.image.author));
+      tr.appendChild(cell(image.author));
 
-    var license = cell('');
-    license.appendChild(link(item.image.license_url, item.image.license));
-    var rights = item.image.rights;
-    if (rights && rights.status === 'attribution') {
-      var tagA = document.createElement('small');
-      tagA.className = 'rights-tag rights-attribution';
-      tagA.textContent = '商用需署名';
-      license.appendChild(document.createElement('br'));
-      license.appendChild(tagA);
-    } else if (rights && rights.status === 'review') {
-      var tagR = document.createElement('small');
-      tagR.className = 'rights-tag rights-review';
-      tagR.textContent = '商用前须复核';
-      license.appendChild(document.createElement('br'));
-      license.appendChild(tagR);
-    }
-    tr.appendChild(license);
+      var license = cell('');
+      license.appendChild(link(image.license_url, image.license));
+      var rights = image.rights;
+      if (rights && rights.status === 'attribution') {
+        var tagA = document.createElement('small');
+        tagA.className = 'rights-tag rights-attribution';
+        tagA.textContent = '商用需署名';
+        license.appendChild(document.createElement('br'));
+        license.appendChild(tagA);
+      } else if (rights && rights.status === 'review') {
+        var tagR = document.createElement('small');
+        tagR.className = 'rights-tag rights-review';
+        tagR.textContent = '商用前须复核';
+        license.appendChild(document.createElement('br'));
+        license.appendChild(tagR);
+      }
+      tr.appendChild(license);
 
-    var changes = cell(item.image.modified);
-    var verified = document.createElement('small');
-    verified.textContent = '更新：' + item.image.verified_on;
-    changes.appendChild(verified);
-    tr.appendChild(changes);
+      var changes = cell(image.modified);
+      var verified = document.createElement('small');
+      verified.textContent = '更新：' + image.verified_on;
+      changes.appendChild(verified);
+      tr.appendChild(changes);
 
-    body.appendChild(tr);
+      body.appendChild(tr);
+    });
   });
 })();

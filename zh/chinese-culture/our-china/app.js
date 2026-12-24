@@ -39,7 +39,8 @@
       introZh: '简介',
       introEn: 'Introduction',
       scrollHint: '← 左右滑动查看完整画面 →',
-      scrollHintV: '↑ 上下滑动查看完整画面 ↓'
+      scrollHintV: '↑ 上下滑动查看完整画面 ↓',
+      imageCount: '共{n}张'
     },
     en: {
       back: '←',
@@ -57,7 +58,8 @@
       introZh: 'Chinese',
       introEn: 'Introduction',
       scrollHint: '← Swipe sideways to see the full image →',
-      scrollHintV: '↑ Swipe up and down to see the full image ↓'
+      scrollHintV: '↑ Swipe up and down to see the full image ↓',
+      imageCount: '{n} images'
     }
   };
 
@@ -236,15 +238,20 @@
     return item.name_zh + ' / ' + item.name_en;
   }
 
-  function imageNode(item, large) {
+  function allImages(item) {
+    return [item.image].concat(item.images || []);
+  }
+
+  function imageNode(image, item, large) {
     var img = el('img');
     // Cards keep the cropped thumbnail; the detail view uses the full picture
     // when one is available, so long horizontal scrolls / tall hanging scrolls
     // can be explored instead of showing only the centre crop.
-    img.src = large && item.image.full ? item.image.full : item.image.thumb;
-    img.alt = uiLang() === 'en' ? item.image.alt_en : item.image.alt_zh;
+    img.src = large && image.full ? image.full : image.thumb;
+    img.alt = uiLang() === 'en' ? image.alt_en : image.alt_zh;
     img.loading = 'lazy';
     img.dataset.id = item.id;
+    img.dataset.page = image.page_url;
 
     if (!large) {
       // Every card thumbnail uses the same landscape 4:3 frame, centre-cropped,
@@ -255,14 +262,14 @@
     }
 
     var figure = el('figure', 'detail-figure');
-    var ratio = item.image.full_ratio;
+    var ratio = image.full_ratio;
     // Only scroll when aspect ratio exceeds 2:1 (landscape) or 1:2 (portrait).
     // Everything in between shows the whole picture with no cropping or scrolling.
-    if (item.image.full) {
+    if (image.full) {
       if (ratio && ratio > 2) figure.classList.add('pan-x');
       else if (ratio && ratio < 0.5) figure.classList.add('pan-y');
       else figure.classList.add('portrait');
-    } else if (item.image.orientation === 'portrait') {
+    } else if (image.orientation === 'portrait') {
       figure.classList.add('portrait');
     }
 
@@ -275,25 +282,98 @@
       hint.textContent = figure.classList.contains('pan-x') ? t('scrollHint') : t('scrollHintV');
       figure.appendChild(hint);
     }
-
-    var caption = el('figcaption', 'credit-line');
-    caption.appendChild(el('span', '', item.image.author + ' · ' + item.image.license));
-    var link = el('a', '', t('viewOriginal'));
-    link.href = item.image.page_url;
-    link.target = '_blank';
-    link.rel = 'noopener';
-    caption.appendChild(link);
-    figure.appendChild(caption);
     return figure;
   }
 
+  // Per-image bilingual caption lines with speech buttons (one line per visible
+  // language), using the image's own alt text as its name.
+  function captionNode(image) {
+    var box = el('div', 'gallery-caption');
+    ['zh', 'en'].forEach(function (lang) {
+      if (state.lang !== 'both' && state.lang !== lang) return;
+      var text = lang === 'zh' ? image.alt_zh : image.alt_en;
+      if (!text) return;
+      var line = el('div', 'caption-line ' + lang);
+      line.appendChild(el('span', 'caption-text', text));
+      if (speechSupported) {
+        var btn = el('button', 'speak-btn caption-speak', '🔊');
+        btn.type = 'button';
+        btn.title = lang === 'zh' ? t('listenZh') : t('listenEn');
+        btn.setAttribute('aria-label', btn.title);
+        btn.addEventListener('click', function () {
+          speak(text, lang, btn);
+        });
+        line.appendChild(btn);
+      }
+      box.appendChild(line);
+    });
+    return box;
+  }
+
+  function creditNode(image) {
+    var line = el('div', 'credit-line');
+    line.appendChild(el('span', '', image.author + ' · ' + image.license));
+    var link = el('a', '', t('viewOriginal'));
+    link.href = image.page_url;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    line.appendChild(link);
+    return line;
+  }
+
+  // Single image: full figure + caption + credit. Multiple images: a main
+  // stage plus a thumbnail strip; tapping a thumb swaps the stage in place.
+  // Swiping is intentionally not used to change images (would fight pan-x).
+  function galleryNode(item) {
+    var imgs = allImages(item);
+    var wrap = el('div', 'detail-gallery');
+    var stage = el('div', 'gallery-stage');
+    var thumbs = el('div', 'gallery-thumbs');
+    var buttons = [];
+
+    function show(index) {
+      stopSpeaking();
+      var image = imgs[index];
+      stage.innerHTML = '';
+      stage.appendChild(imageNode(image, item, true));
+      stage.appendChild(captionNode(image));
+      stage.appendChild(creditNode(image));
+      buttons.forEach(function (b, i) {
+        b.classList.toggle('active', i === index);
+        b.setAttribute('aria-pressed', i === index ? 'true' : 'false');
+      });
+      attachImageErrors();
+    }
+
+    if (imgs.length > 1) {
+      imgs.forEach(function (image, i) {
+        var btn = el('button', 'gallery-thumb');
+        btn.type = 'button';
+        btn.title = uiLang() === 'en' ? image.alt_en : image.alt_zh;
+        btn.setAttribute('aria-label', btn.title);
+        var t = el('img');
+        t.src = image.thumb;
+        t.alt = '';
+        t.loading = 'lazy';
+        btn.appendChild(t);
+        btn.addEventListener('click', function () { show(i); });
+        buttons.push(btn);
+        thumbs.appendChild(btn);
+      });
+    }
+
+    wrap.appendChild(stage);
+    if (imgs.length > 1) wrap.appendChild(thumbs);
+    show(0);
+    return wrap;
+  }
+
   function imageFallback(img) {
-    var item = byId[img.dataset.id];
-    if (!item || !img.parentNode) return;
+    if (!img.parentNode) return;
     var box = el('div', 'image-fallback');
     box.appendChild(el('span', '', t('imageFallback')));
     var link = el('a', '', t('viewOriginal'));
-    link.href = item.image.page_url;
+    link.href = img.dataset.page || '#';
     link.target = '_blank';
     link.rel = 'noopener';
     box.appendChild(link);
@@ -329,7 +409,7 @@
     list.forEach(function (item) {
       var card = el('a', 'landmark-card');
       card.href = '#/landmark/' + item.id;
-      card.appendChild(imageNode(item, false));
+      card.appendChild(imageNode(item.image, item, false));
 
       var body = el('div', 'card-body');
       body.appendChild(el('h2', 'card-name', cardName(item)));
@@ -407,7 +487,7 @@
       card.appendChild(meta);
     }
 
-    card.appendChild(imageNode(item, true));
+    card.appendChild(galleryNode(item));
 
     var zhSection = introSection(item, 'zh', item.intro_zh);
     if (zhSection) card.appendChild(zhSection);
@@ -430,7 +510,8 @@
     card.appendChild(sources);
 
     var credit = el('div', 'detail-credit');
-    credit.appendChild(el('span', '', t('imageCredit') + ': ' + item.image.author + ' · ' + item.image.license));
+    var count = allImages(item).length;
+    credit.appendChild(el('span', '', t('imageCount').replace('{n}', count)));
     var creditLink = el('a', '', t('attribution'));
     creditLink.href = 'attribution.html';
     credit.appendChild(creditLink);
