@@ -14,15 +14,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Spring"
       },
       "emoji": "🌱☀️",
-      "image": "../../../images/solar-terms/01.png",
+      "image": "../../../images/solar-terms/01.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/01.png",
+          "src": "../../../images/solar-terms/01.webp",
           "zh": "东风解冻",
           "en": "East wind melts the ice"
         },
         {
-          "src": "../../../images/solar-terms/25.png",
+          "src": "../../../images/solar-terms/25.webp",
           "zh": "炸春卷",
           "en": "Fried spring rolls"
         }
@@ -193,15 +193,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Spring"
       },
       "emoji": "🌧️💧",
-      "image": "../../../images/solar-terms/02.png",
+      "image": "../../../images/solar-terms/02.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/02.png",
+          "src": "../../../images/solar-terms/02.webp",
           "zh": "候雁北",
           "en": "Wild geese fly north"
         },
         {
-          "src": "../../../images/solar-terms/26.png",
+          "src": "../../../images/solar-terms/26.webp",
           "zh": "草木萌动",
           "en": "New shoots from the soil"
         }
@@ -391,15 +391,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Spring"
       },
       "emoji": "🌩️🐛",
-      "image": "../../../images/solar-terms/03.png",
+      "image": "../../../images/solar-terms/03.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/03.png",
+          "src": "../../../images/solar-terms/03.webp",
           "zh": "桃始华",
           "en": "Peach blossoms bloom"
         },
         {
-          "src": "../../../images/solar-terms/27.png",
+          "src": "../../../images/solar-terms/27.webp",
           "zh": "吃梨",
           "en": "Eating pears"
         }
@@ -576,15 +576,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Spring"
       },
       "emoji": "🌸🥚",
-      "image": "../../../images/solar-terms/04.png",
+      "image": "../../../images/solar-terms/04.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/04.png",
+          "src": "../../../images/solar-terms/04.webp",
           "zh": "竖蛋",
           "en": "Balancing an egg"
         },
         {
-          "src": "../../../images/solar-terms/28.png",
+          "src": "../../../images/solar-terms/28.webp",
           "zh": "玄鸟至",
           "en": "Swallows return"
         }
@@ -761,15 +761,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Spring"
       },
       "emoji": "🌿🍡",
-      "image": "../../../images/solar-terms/05.png",
+      "image": "../../../images/solar-terms/05.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/05.png",
+          "src": "../../../images/solar-terms/05.webp",
           "zh": "青团",
           "en": "Green rice balls (qing tuan)"
         },
         {
-          "src": "../../../images/solar-terms/29.png",
+          "src": "../../../images/solar-terms/29.webp",
           "zh": "放风筝",
           "en": "Fly a kite"
         }
@@ -959,15 +959,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Spring"
       },
       "emoji": "🌾🌧️",
-      "image": "../../../images/solar-terms/06.png",
+      "image": "../../../images/solar-terms/06.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/06.png",
+          "src": "../../../images/solar-terms/06.webp",
           "zh": "谷雨茶",
           "en": "Grain Rain tea"
         },
         {
-          "src": "../../../images/solar-terms/30.png",
+          "src": "../../../images/solar-terms/30.webp",
           "zh": "香椿炒鸡蛋",
           "en": "Scrambled eggs with Chinese toon"
         }
@@ -1157,15 +1157,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Summer"
       },
       "emoji": "☀️🌳",
-      "image": "../../../images/solar-terms/07.png",
+      "image": "../../../images/solar-terms/07.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/07.png",
+          "src": "../../../images/solar-terms/07.webp",
           "zh": "蚯蚓出",
           "en": "Earthworms emerge"
         },
         {
-          "src": "../../../images/solar-terms/31.png",
+          "src": "../../../images/solar-terms/31.webp",
           "zh": "王瓜藤蔓",
           "en": "Wanggua vine with small melons"
         }
@@ -1355,15 +1355,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Summer"
       },
       "emoji": "🌾💧",
-      "image": "../../../images/solar-terms/08.png",
+      "image": "../../../images/solar-terms/08.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/08.png",
+          "src": "../../../images/solar-terms/08.webp",
           "zh": "饱满麦穗",
           "en": "Plump green wheat ears"
         },
         {
-          "src": "../../../images/solar-terms/32.png",
+          "src": "../../../images/solar-terms/32.webp",
           "zh": "一盘苦菜",
           "en": "Bitter greens on a plate"
         }
@@ -1553,15 +1553,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Summer"
       },
       "emoji": "🌾🚜",
-      "image": "../../../images/solar-terms/09.png",
+      "image": "../../../images/solar-terms/09.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/09.png",
+          "src": "../../../images/solar-terms/09.webp",
           "zh": "青梅与梅子酒",
           "en": "Green plums and plum wine"
         },
         {
-          "src": "../../../images/solar-terms/33.png",
+          "src": "../../../images/solar-terms/33.webp",
           "zh": "金黄麦穗",
           "en": "Golden wheat ears"
         }
@@ -1751,15 +1751,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Summer"
       },
       "emoji": "☀️☀️",
-      "image": "../../../images/solar-terms/10.png",
+      "image": "../../../images/solar-terms/10.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/10.png",
+          "src": "../../../images/solar-terms/10.webp",
           "zh": "蝉始鸣",
           "en": "Cicada on a tree trunk"
         },
         {
-          "src": "../../../images/solar-terms/34.png",
+          "src": "../../../images/solar-terms/34.webp",
           "zh": "夏至面",
           "en": "Summer solstice noodles"
         }
@@ -1936,15 +1936,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Summer"
       },
       "emoji": "🔥🌡️",
-      "image": "../../../images/solar-terms/11.png",
+      "image": "../../../images/solar-terms/11.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/11.png",
+          "src": "../../../images/solar-terms/11.webp",
           "zh": "一碗新米",
           "en": "A bowl of new rice"
         },
         {
-          "src": "../../../images/solar-terms/35.png",
+          "src": "../../../images/solar-terms/35.webp",
           "zh": "莲藕",
           "en": "Lotus root slices"
         }
@@ -2134,15 +2134,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Summer"
       },
       "emoji": "🔥🥵",
-      "image": "../../../images/solar-terms/12.png",
+      "image": "../../../images/solar-terms/12.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/12.png",
+          "src": "../../../images/solar-terms/12.webp",
           "zh": "大雨时行",
           "en": "Summer thunderstorm"
         },
         {
-          "src": "../../../images/solar-terms/36.png",
+          "src": "../../../images/solar-terms/36.webp",
           "zh": "枯草中的萤火虫",
           "en": "Fireflies over dry grass"
         }
@@ -2332,15 +2332,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Autumn"
       },
       "emoji": "🍃🍉",
-      "image": "../../../images/solar-terms/13.png",
+      "image": "../../../images/solar-terms/13.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/13.png",
+          "src": "../../../images/solar-terms/13.webp",
           "zh": "啃秋西瓜",
           "en": "Watermelon slices"
         },
         {
-          "src": "../../../images/solar-terms/37.png",
+          "src": "../../../images/solar-terms/37.webp",
           "zh": "晒秋",
           "en": "Sun-drying crops"
         }
@@ -2530,15 +2530,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Autumn"
       },
       "emoji": "🌤️",
-      "image": "../../../images/solar-terms/14.png",
+      "image": "../../../images/solar-terms/14.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/14.png",
+          "src": "../../../images/solar-terms/14.webp",
           "zh": "荷花灯",
           "en": "Lotus lanterns"
         },
         {
-          "src": "../../../images/solar-terms/38.png",
+          "src": "../../../images/solar-terms/38.webp",
           "zh": "鸭肉",
           "en": "Duck meat"
         }
@@ -2728,15 +2728,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Autumn"
       },
       "emoji": "🌿💧",
-      "image": "../../../images/solar-terms/15.png",
+      "image": "../../../images/solar-terms/15.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/15.png",
+          "src": "../../../images/solar-terms/15.webp",
           "zh": "清晨露珠",
           "en": "Morning dew on grass"
         },
         {
-          "src": "../../../images/solar-terms/39.png",
+          "src": "../../../images/solar-terms/39.webp",
           "zh": "白露茶",
           "en": "White Dew tea"
         }
@@ -2952,15 +2952,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Autumn"
       },
       "emoji": "🍁⚖️",
-      "image": "../../../images/solar-terms/40.png",
+      "image": "../../../images/solar-terms/40.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/16.png",
+          "src": "../../../images/solar-terms/16.webp",
           "zh": "竖鸡蛋",
           "en": "Balancing an egg"
         },
         {
-          "src": "../../../images/solar-terms/40.png",
+          "src": "../../../images/solar-terms/40.webp",
           "zh": "放风筝",
           "en": "Fly kites"
         }
@@ -3150,15 +3150,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Autumn"
       },
       "emoji": "❄️💧",
-      "image": "../../../images/solar-terms/17.png",
+      "image": "../../../images/solar-terms/17.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/17.png",
+          "src": "../../../images/solar-terms/17.webp",
           "zh": "金黄菊花",
           "en": "Golden chrysanthemums"
         },
         {
-          "src": "../../../images/solar-terms/41.png",
+          "src": "../../../images/solar-terms/41.webp",
           "zh": "菊花茶",
           "en": "Chrysanthemum tea"
         }
@@ -3348,15 +3348,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Autumn"
       },
       "emoji": "❄️🍂",
-      "image": "../../../images/solar-terms/18.png",
+      "image": "../../../images/solar-terms/18.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/18.png",
+          "src": "../../../images/solar-terms/18.webp",
           "zh": "吃柿子",
           "en": "Eating persimmons"
         },
         {
-          "src": "../../../images/solar-terms/42.png",
+          "src": "../../../images/solar-terms/42.webp",
           "zh": "拔萝卜",
           "en": "Pull up radishes"
         }
@@ -3546,15 +3546,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Winter"
       },
       "emoji": "🌨️🌬️",
-      "image": "../../../images/solar-terms/43.png",
+      "image": "../../../images/solar-terms/43.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/19.png",
+          "src": "../../../images/solar-terms/19.webp",
           "zh": "一盘饺子",
           "en": "A plate of dumplings"
         },
         {
-          "src": "../../../images/solar-terms/43.png",
+          "src": "../../../images/solar-terms/43.webp",
           "zh": "池塘薄冰",
           "en": "Thin ice on a pond"
         }
@@ -3744,15 +3744,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Winter"
       },
       "emoji": "❄️🌨️",
-      "image": "../../../images/solar-terms/20.png",
+      "image": "../../../images/solar-terms/20.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/20.png",
+          "src": "../../../images/solar-terms/20.webp",
           "zh": "枝头薄雪",
           "en": "Light snow on branches"
         },
         {
-          "src": "../../../images/solar-terms/44.png",
+          "src": "../../../images/solar-terms/44.webp",
           "zh": "糍粑",
           "en": "Glutinous rice cakes (ci ba)"
         }
@@ -3929,15 +3929,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Winter"
       },
       "emoji": "❄️☃️",
-      "image": "../../../images/solar-terms/21.png",
+      "image": "../../../images/solar-terms/21.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/21.png",
+          "src": "../../../images/solar-terms/21.webp",
           "zh": "红薯粥",
           "en": "Sweet potato porridge"
         },
         {
-          "src": "../../../images/solar-terms/45.png",
+          "src": "../../../images/solar-terms/45.webp",
           "zh": "冰封河面",
           "en": "Frozen river"
         }
@@ -4127,15 +4127,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Winter"
       },
       "emoji": "🌙🥟",
-      "image": "../../../images/solar-terms/22.png",
+      "image": "../../../images/solar-terms/22.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/22.png",
+          "src": "../../../images/solar-terms/22.webp",
           "zh": "一盘饺子",
           "en": "A plate of dumplings"
         },
         {
-          "src": "../../../images/solar-terms/46.png",
+          "src": "../../../images/solar-terms/46.webp",
           "zh": "一碗汤圆",
           "en": "Sweet rice balls (tang yuan)"
         }
@@ -4319,15 +4319,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Winter"
       },
       "emoji": "🌨️🥶",
-      "image": "../../../images/solar-terms/23.png",
+      "image": "../../../images/solar-terms/23.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/23.png",
+          "src": "../../../images/solar-terms/23.webp",
           "zh": "菜饭",
           "en": "Vegetable rice"
         },
         {
-          "src": "../../../images/solar-terms/47.png",
+          "src": "../../../images/solar-terms/47.webp",
           "zh": "窗花",
           "en": "Paper window flower"
         }
@@ -4504,15 +4504,15 @@ window.SOLAR_TERM_UI_DATA = {
         "en": "Winter"
       },
       "emoji": "🧊🥶",
-      "image": "../../../images/solar-terms/24.png",
+      "image": "../../../images/solar-terms/24.webp",
       "illustrations": [
         {
-          "src": "../../../images/solar-terms/24.png",
+          "src": "../../../images/solar-terms/24.webp",
           "zh": "年糕",
           "en": "Nian gao rice cakes"
         },
         {
-          "src": "../../../images/solar-terms/48.png",
+          "src": "../../../images/solar-terms/48.webp",
           "zh": "厚实冰层",
           "en": "Thick ice layer"
         }

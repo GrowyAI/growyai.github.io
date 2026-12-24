@@ -47,7 +47,7 @@ html, body { overscroll-behavior: none; }
     }
     /* 设置面板里的 ⚙️ / 🔊 等功能图标同样处理 */
     .settings-toggle, .option-btn { filter: saturate(var(--emoji-sat)); }
-    /* 设置入口按钮：跟"返回菜单"按钮同一种浅色风格，避免视觉割裂 */
+    /* 设置入口按钮：与左上角返回按钮同一种浅色风格，避免视觉割裂 */
     .settings-toggle {
         position: fixed;
         top: 8px; /* 36px 圆钮中心 = 26px，与画布上的菜单/关卡标题同一条中心线 */
@@ -66,7 +66,7 @@ html, body { overscroll-behavior: none; }
         -webkit-user-select: none;
         user-select: none;
     }
-    /* 返回大厅：与右上角设置按钮同一枚圆形，只在开局的模式菜单出现（游戏中隐藏） */
+    /* 返回大厅：与右上角设置按钮同一枚圆形，全程常驻 */
     /* ‹ 的墨迹比字体框中心低：统一 Arial 字形 + 3px 底留白做视觉居中 */
     .hall-toggle {
         position: fixed;
@@ -93,7 +93,6 @@ html, body { overscroll-behavior: none; }
         user-select: none;
     }
     .hall-toggle:active { transform: scale(0.94); }
-    body.in-game .hall-toggle { display: none; }
 
     /* 遮罩层 */
     .settings-overlay {
@@ -259,7 +258,6 @@ html, body { overscroll-behavior: none; }
 
         const translations = {
             selectMode: { zh: '选择模式', en: 'Select Mode' },
-            menu: { zh: '菜单', en: 'Menu' },
             againBtn: { zh: '再来一次', en: 'Play again' },
             nextBtn: { zh: '下一个', en: 'Next' },
             challenge: { zh: '选一选', en: 'Pick one' },
@@ -2301,7 +2299,6 @@ html, body { overscroll-behavior: none; }
             continueVisible: false,
             continueTimer: null,
             menuButtons: [],
-            backBtn: null,
             levelMenuOpen: false,
             levelMenuItems: [],
             levelMenuBox: null,
@@ -2373,31 +2370,6 @@ html, body { overscroll-behavior: none; }
             hitMenu(x, y) {
                 const b = this.menuButtons.find(btn => x > btn.x && x < btn.x + btn.w && y > btn.y && y < btn.y + btn.h);
                 return b ? b.id : null;
-            },
-
-            // ---- 游戏中左上角的"返回菜单"按钮 ----
-            layoutBackButton() {
-                this.backBtn = { x: 12, y: TOP_ROW_CENTER - 16, w: 64, h: 32 };
-            },
-
-            drawBackButton(ctx) {
-                const b = this.backBtn;
-                ctx.save();
-                ctx.fillStyle = 'rgba(43,88,118,0.15)';
-                roundRect(ctx, b.x, b.y, b.w, b.h, 10);
-                ctx.fill();
-                ctx.font = '600 15px ' + UI_FONT;
-                ctx.fillStyle = PALETTE.text;
-                ctx.textAlign = 'center';
-                ctx.textBaseline = 'middle';
-                ctx.fillText(t('menu'), b.x + b.w / 2, b.y + b.h / 2 + 1);
-                ctx.restore();
-            },
-
-            hitBack(x, y) {
-                const b = this.backBtn;
-                if (!b) return false;
-                return x > b.x && x < b.x + b.w && y > b.y && y < b.y + b.h;
             },
 
             showComplete(cw, ch) {
@@ -2820,7 +2792,6 @@ html, body { overscroll-behavior: none; }
                 ctx.font = '600 20px ' + UI_FONT;
                 ctx.fillStyle = PALETTE.text;
                 ctx.fillText(t('challenge'), cw / 2, TOP_ROW_CENTER + 3);
-                UI.drawBackButton(ctx);
                 this.menuButtons.forEach(b => {
                     ctx.fillStyle = PALETTE.menuButtons[b.fill];
                     roundRect(ctx, b.x, b.y, b.w, b.h, PALETTE.radius);
@@ -3119,7 +3090,6 @@ html, body { overscroll-behavior: none; }
                 const titleKey = this.op === 'num10' ? 'chNum10' : this.op === 'num100' ? 'chNum100'
                     : this.op === 'addition' ? 'chAdd' : 'chSub';
                 ctx.fillText(t(titleKey), cw / 2, TOP_ROW_CENTER + 3);
-                UI.drawBackButton(ctx);
                 this.drawProgressDots(ctx, cw);
 
                 if (this.complete) {
@@ -3190,7 +3160,6 @@ html, body { overscroll-behavior: none; }
                 ctx.fillRect(0, 0, cw, ch);
 
                 UI.drawTitle(ctx, cw);
-                UI.drawBackButton(ctx);
 
                 // 上一题的淡色快照：位置不变，水果和数字都留着，只降到 50% 透明度
                 const ghost = LevelManager.ghost;
@@ -3268,12 +3237,6 @@ html, body { overscroll-behavior: none; }
                     }
 
                     if (Game.mode === 'challengeMenu') {
-                        if (UI.hitBack(x, y)) {
-                            Game.mode = 'menu';
-                            document.body.classList.remove('in-game');
-                            UI.reset();
-                            return;
-                        }
                         const op = Challenge.hitMenu(x, y);
                         if (op) {
                             Game.mode = 'playing';
@@ -3284,10 +3247,6 @@ html, body { overscroll-behavior: none; }
 
                     // 挑战关自成一套点击流程，不走普通关卡的选关箭头/拖拽
                     if (Challenge.active) {
-                        if (UI.hitBack(x, y)) {
-                            Challenge.toSubmenu();
-                            return;
-                        }
                         Challenge.onDown(x, y);
                         return;
                     }
@@ -3306,15 +3265,6 @@ html, body { overscroll-behavior: none; }
                     if (UI.hitTitleArrow(x, y)) {
                         UI.layoutLevelMenu(cw);
                         UI.levelMenuOpen = true;
-                        return;
-                    }
-
-                    if (UI.hitBack(x, y)) {
-                        dragItem = null;
-                        LevelManager.clearPendingStep();
-                        Game.mode = 'menu';
-                        document.body.classList.remove('in-game');
-                        UI.reset();
                         return;
                     }
 
@@ -3498,7 +3448,6 @@ html, body { overscroll-behavior: none; }
                 this.resize();
                 window.addEventListener('resize', () => this.resize());
                 Input.bind(this.canvas, () => ({ cw: this.cw, ch: this.ch }));
-                UI.layoutBackButton();
                 UI.layoutMenu(this.cw, this.ch);
                 Challenge.layoutMenu(this.cw, this.ch);
                 requestAnimationFrame((t) => this.loop(t));
