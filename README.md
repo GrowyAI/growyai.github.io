@@ -1,9 +1,10 @@
 # 🌱 Growy
 
-> **用科学与 AI 辅助你的育儿之路 —— 你陪孩子共同成长，我们陪你同行。**
+> **陪你和孩子共同成长**
 
-Growy 是一套开放的育儿辅助工具集，帮助父母在信息爆炸的时代，把精力真正花在“最重要的事”上。  
-目前包含时间线探索、益智游戏、AI 育儿咨询、优先级规划等多个轻量工具，所有内容均可从统一首页直达。
+在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。
+
+Growy 是一套开放的育儿辅助工具集，涵盖儿童发展时间线、边玩边学、核心知识点速查、中国文化学习、周计划等，所有内容均可从统一首页直达。英文站面向英语家长，提供研究数据支持的育儿参考与中国文化启蒙。
 
 > **仓库边界**：本公开仓库只放线上运行所需的文件。工作文档、构建脚本、样例、商品资料一律放私有仓库 `growy-workspace`；不要在此新增 `.md`、`.py`、`.csv`、`samples/`、`image-samples/` 或开发工具页。
 
@@ -11,14 +12,27 @@ Growy 是一套开放的育儿辅助工具集，帮助父母在信息爆炸的�
 
 | 工具 | 说明 | 直达链接 |
 |------|------|----------|
-| 📊 儿童发展时间线 | 直观呈现 0–18 岁不同年龄真正值得投入的核心能力，帮你在信息不过载的情况下，抓住“这个年龄最重要的事”。 | [timeline.html](zh/timeline.html) |
-| 🎮 边玩边学小游戏 | 安静、轻松的小游戏，让孩子在玩耍中练习单词、数字、计算…… | [games/index.html](zh/games/index.html) |
-| 🤖 AI 育儿伙伴 | 当你面对真实的育儿纠结时，Growy 结合你的家庭情况和孩子特点，提供信息与思路，陪你一起把问题想清楚。 | [growyai.lovable.app](https://growyai.lovable.app) |
-| 📋 每周优先级规划 | 帮忙碌的你，把那些容易被挤掉却真正重要的事，先放进这一周的时间里。不打卡，不监督，只是一份对自己的承诺。 | [priority.html](zh/priority.html) |
-| 💡 Growy 理念与故事 | 了解 Growy“辅助而不替代”的初心、它如何帮你缓解迷茫与焦虑，以及背后一位家长的个人故事。 | [about.html](zh/about.html) |
-| 📚 美国核心知识点速查 | 按学前 / K–8、年级、学科和主题查找 Core Knowledge 核心知识点，中英对照、筛选搜索与大纲。 | [core-knowledge/index.html](zh/core-knowledge/index.html) |
+| 📊 儿童发展时间线 | 直观呈现 0–18 岁不同阶段真正值得投入精力的 3–5 个重点，帮你在信息不过载的情况下，把时间用在“这个年龄最重要的事”上。 | [timeline.html](zh/timeline.html) |
+| 🎮 边玩边学 | 安静、轻松的小游戏，让孩子在玩耍中练习单词、数字、计算…… | [games/index.html](zh/games/index.html) |
+| 💬 和 Growy 聊聊 | 当真实的育儿纠结发生时，Growy 根据你的家庭情况和孩子特点，提供信息与思路，陪你一起把问题想清楚。 | [growyai.lovable.app](https://growyai.lovable.app) |
+| 📋 「重要/不紧急」周计划 | 帮忙碌的你把那些容易被挤掉、却真正重要的事，先放进这一周的时间里。不打卡，不监督，只是一份对自己的承诺。 | [priority.html](zh/priority.html) |
+| ✏️ 父母“资格考试” | 0–18 岁育儿知识闯关，看看你能得多少分？ | [parent-exam/index.html](zh/parent-exam/index.html) |
+| 💡 Growy 如何帮你 | 了解 Growy「辅助而不替代」的理念、它如何帮你缓解迷茫和焦虑，以及背后一位家长的个人故事。 | [about.html](zh/about.html) |
 
-> 所有工具都可以从项目首页 `index.html` 快速访问，无需登录，即刻使用。
+**每个年龄段该学什么？**（基于官方资料，快速筛选和查询孩子各阶段的核心知识范围）
+
+- [美国 PreK-G8 核心知识点](zh/core-knowledge/index.html)
+- [中国幼儿园 / 小学 / 初中课程标准](zh/china-curriculum/index.html)
+- [中美课程标准，有什么区别？](zh/curriculum-compare/data/index.html)
+
+**一起学中国文化**（华人孩子最值得了解的中国文化）
+
+- [动画解诗歌](zh/chinese-culture/poetry-animation/index.html)
+- [中英双语学24节气](zh/chinese-culture/solar-terms/index.html)
+- [我们的中国 · 建筑](zh/chinese-culture/our-china/index.html)
+- [中小学必背古诗文/经典课文](zh/chinese-culture/poetry-recite/index.html)
+
+> 所有工具都可以从项目首页 `index.html` 快速访问，无需登录，即刻使用。英文站见 `en/index.html`。
 
 ## 🚀 快速开始
 
@@ -26,7 +40,7 @@ Growy 是一套开放的育儿辅助工具集，帮助父母在信息爆炸的�
 
 1. 克隆仓库
 
-        git clone https://github.com/GrowyAI/growy.git
+        git clone https://github.com/GrowyAI/growyai.github.io.git
 
 2. 用任意现代浏览器直接打开 `index.html` 即可。
 
@@ -40,7 +54,7 @@ Growy 是一套开放的育儿辅助工具集，帮助父母在信息爆炸的�
 
 ## 📊 内容数据源（字 / 词 / 短语 / 句）
 
-`zh/games/` 下的字词数据以私有仓库 `growy-workspace/priority/` 为**唯一数据源**，本仓库内的数据文件是快照。
+`zh/games/` 下的字词数据以私有仓库 `growy-workspace/research/` 为**唯一数据源**，本仓库内的数据文件是快照。
 
 - AI 助手改动字词前先读该仓库的 `AGENTS.md`（唯一数据源、三条硬规则、来源代码表）。
 - 来源 / 许可查 `PROVENANCE.md`；优先级与破例规则查 `RULES.md`；近期改动查 `CHANGELOG.md`。
@@ -66,4 +80,4 @@ Growy 还在持续生长中，你的任何想法都非常珍贵：
 
 ---
 
-© 2025 GrowyAI. All rights reserved.
+© 2025–2026 GrowyAI. All rights reserved.
