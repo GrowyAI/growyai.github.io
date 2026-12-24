@@ -192,6 +192,7 @@ body {
   font-size: 28px; letter-spacing: 2px; padding: 0 1px;
 }
 .ch.punct { color: var(--ink-soft); font-size: 22px; }
+.clump { display: inline-block; white-space: nowrap; }
 /* 实线下划线：单词首尾各留 10%，词内字相连形成一条不间断的线 */
 .ch.note-seg::after {
   content: '';
@@ -197355,6 +197356,7 @@ window.POEM_IMAGES = {
         if (e.target.closest('.ch.has-note')) return; // 有释义的字交给释义弹窗
         playFrom(li);
       };
+      var clumps = [];
       Array.prototype.forEach.call(line.text, function (ch, ci) {
         var key = li + ':' + ci;
         var note = noteData.marks[key];
@@ -197376,7 +197378,22 @@ window.POEM_IMAGES = {
         if (note) {
           s.onclick = function (e) { e.stopPropagation(); showNote(note, s); };
         }
-        row.appendChild(s);
+        // 标点（含句读、引号）归入前一个字所在的不可拆分组，避免标点单独落到行首。
+        if (PUNCT.test(ch) && clumps.length) {
+          clumps[clumps.length - 1].push(s);
+        } else {
+          clumps.push([s]);
+        }
+      });
+      clumps.forEach(function (group) {
+        if (group.length === 1) {
+          row.appendChild(group[0]);
+        } else {
+          var wrap = document.createElement('span');
+          wrap.className = 'clump';
+          group.forEach(function (s) { wrap.appendChild(s); });
+          row.appendChild(wrap);
+        }
       });
       box.appendChild(row);
     });

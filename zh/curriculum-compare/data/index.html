@@ -38,8 +38,9 @@
     border-bottom: 1px solid var(--border);
     padding: 8px 12px calc(7px + env(safe-area-inset-top));
   }
+  .head-wrap { position: relative; max-width: 720px; margin: 0 auto; }
   .back-link {
-    position: absolute; top: 8px; left: 6px;
+    position: absolute; top: 0; left: -2px;
     display: inline-flex; align-items: center; justify-content: center;
     width: 40px; height: 40px; margin: 0;
     font-size: 22px; line-height: 1; color: var(--muted);
@@ -53,27 +54,27 @@
     border-radius: 999px; padding: 2px 8px; white-space: nowrap;
   }
   .sub { margin: 1px 0 6px; font-size: 13px; color: var(--muted); }
-  .tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 5px; }
   .tabs button {
     border: 1px solid var(--border); background: var(--surface-2); color: var(--muted);
-    border-radius: 8px; padding: 7px 0; font-size: 12px; cursor: pointer;
+    border-radius: 999px; padding: 6px 11px; font-size: 12.5px; cursor: pointer;
   }
   .tabs button.active {
     background: var(--cn); border-color: var(--cn); color: #fff;
   }
   .tabs button .count {
-    margin-left: 2px; opacity: .72; font-variant-numeric: tabular-nums;
+    margin-left: 3px; opacity: .72; font-variant-numeric: tabular-nums;
   }
   .tabs button.active .count { opacity: .9; }
-  .filter-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 4px; }
+  .filter-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
   .filter-row button {
     border: 1px solid var(--border); background: var(--surface); color: var(--muted);
-    border-radius: 8px; padding: 5px 0; font-size: 12px; cursor: pointer;
+    border-radius: 999px; padding: 5px 11px; font-size: 12.5px; cursor: pointer;
   }
   .filter-row button.active { background: var(--cn); border-color: var(--cn); color: #fff; }
   .side-note { margin: 5px 0 0; font-size: 12px; color: var(--muted); }
   .empty { padding: 24px 12px; text-align: center; color: var(--muted); font-size: 13px; }
-  main { padding: 10px 12px 24px; max-width: 480px; margin: 0 auto; }
+  main { padding: 10px 12px 24px; max-width: 720px; margin: 0 auto; }
   .card {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -168,14 +169,16 @@
 </head>
 <body>
 <header>
-  <a class="back-link" href="../../index.html" data-back aria-label="返回上一级">←</a>
-  <div class="head-top">
-    <h1>中美课程标准 · 概念对照</h1>
-    <span class="badge" id="badge"></span>
+  <div class="head-wrap">
+    <a class="back-link" href="../../index.html" data-back aria-label="返回上一级">←</a>
+    <div class="head-top">
+      <h1>中美课程标准 · 概念对照</h1>
+      <span class="badge" id="badge"></span>
+    </div>
+    <p class="sub">数学 / 科学 / 地理 / 语言 / 文化 / 儿童发展 / 艺术 · 按概念顺序单条阅读</p>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="filter-row" id="comparability"></div>
   </div>
-  <p class="sub">数学 / 科学 / 地理 / 语言 / 文化 / 儿童发展 / 艺术 · 按概念顺序单条阅读</p>
-  <nav class="tabs" id="tabs"></nav>
-  <div class="filter-row" id="comparability"></div>
 </header>
 <main>
   <section class="card" id="card"></section>
