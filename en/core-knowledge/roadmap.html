@@ -14,7 +14,9 @@
   [hidden] { display: none !important; }
   body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; }
   header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 18px 16px 14px; }
-  .top { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .top { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; justify-content: flex-start; flex-wrap: wrap; gap: 12px; }
+  .head-text { flex: 1; min-width: 200px; }
+  .nav-links { margin-left: auto; }
   h1 { margin: 0; font-size: 20px; }
   h1 a { color: inherit; text-decoration: none; }
   .sub { color: var(--muted); font-size: 12px; margin-top: 4px; }
@@ -97,12 +99,12 @@
 <body>
 <header>
   <div class="top">
-    <div>
+    <a class="link-btn" href="../index.html" data-back aria-label="Back">←</a>
+    <div class="head-text">
       <h1><a href="https://www.coreknowledge.org/free-resource/core-knowledge-sequence/" target="_blank" rel="noopener noreferrer">Core Knowledge</a> Curriculum Outline</h1>
       <div class="sub">Pick a grade and subject to see the core knowledge points in each cell. Open a topic to preview it, or go to the full explorer.</div>
     </div>
     <div class="nav-links">
-      <a class="link-btn" href="../index.html" data-back aria-label="Back">←</a>
       <a class="link-btn" href="index.html">Open the explorer →</a>
       <a class="link-btn" href="attribution.html">Credits</a>
     </div>

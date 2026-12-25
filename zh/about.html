@@ -28,9 +28,9 @@
         
         /* 顶部返回首页链接 */
         .back-link {
-            position: absolute;
-            top: 16px;
-            left: 16px;
+            position: fixed;
+            top: calc(8px + env(safe-area-inset-top));
+            left: 14px;
             font-size: 0.875rem;
             color: var(--text-light);
             text-decoration: none;

@@ -14,7 +14,9 @@
   [hidden] { display: none !important; }
   body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; }
   header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 18px 16px 14px; }
-  .top { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .top { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; justify-content: flex-start; flex-wrap: wrap; gap: 12px; }
+  .head-text { flex: 1; min-width: 200px; }
+  .nav-links { margin-left: auto; }
   h1 { margin: 0; font-size: 20px; }
   h1 a { color: inherit; text-decoration: none; }
   .sub { color: var(--muted); font-size: 12px; margin-top: 4px; }
@@ -97,12 +99,12 @@
 <body>
 <header>
   <div class="top">
-    <div>
+    <a class="link-btn" href="../index.html" data-back aria-label="返回上一级">←</a>
+    <div class="head-text">
       <h1><a href="https://www.coreknowledge.org/free-resource/core-knowledge-sequence/" target="_blank" rel="noopener noreferrer">Core Knowledge</a> 学习大纲</h1>
       <div class="sub">先选年级和学科，再看这一格的核心知识点；点击主题可预览，也可进入速查器。</div>
     </div>
     <div class="nav-links">
-      <a class="link-btn" href="../index.html" data-back aria-label="返回上一级">←</a>
       <a class="link-btn" href="index.html">进入速查器 →</a>
       <a class="link-btn" href="attribution.html">版权与来源</a>
     </div>
