@@ -115,7 +115,6 @@ html, body { overscroll-behavior: none; }
             border: none;
             border-radius: 20px 0 0 20px;
             background: var(--surface);
-            opacity: .8;
             color: var(--muted);
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
             font-size: 22px;
@@ -129,8 +128,8 @@ html, body { overscroll-behavior: none; }
             touch-action: manipulation;
         }
         #hallBackBtn:active { transform: scale(0.94); }
-        /* 设置齿轮：右上角圆形图标按钮，沿用 back.css 的主题色圆形样式 */
-        .pg-settings-btn { position: absolute; top: 10px; right: 12px; z-index: 20; pointer-events: auto; }
+        /* 设置齿轮：与返回按钮对称，常驻分类胶囊右端，沿用 back.css 的主题色圆形图标 */
+        .pg-settings-btn { position: sticky; right: 0; z-index: 2; flex: 0 0 auto; align-self: center; margin-left: 4px; pointer-events: auto; }
         /* 设置面板 + 家长答题栏 + 全局设置面板（各页内联，写同一份 growyParent） */
         .settings-overlay[hidden], .pg-overlay[hidden] { display: none; }
         .settings-overlay { display: flex; position: fixed; inset: 0; background: rgba(0,0,0,0.35); z-index: 2000; align-items: center; justify-content: center; padding: 16px; }
@@ -307,8 +306,7 @@ html, body { overscroll-behavior: none; }
 <body><h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">写写画画</h1>
 
     <div id="categoryBar">
-        <div id="categoryTabs"><a data-back id="hallBackBtn" href="../index.html" aria-label="返回游戏大厅">←</a></div>
-        <button data-top-icon="settings" id="pgSettingsBtn" class="pg-settings-btn" type="button" aria-label="设置">⚙️</button>
+        <div id="categoryTabs"><a data-back id="hallBackBtn" href="../index.html" aria-label="返回游戏大厅">←</a><button data-top-icon="settings" id="pgSettingsBtn" class="pg-settings-btn" type="button" aria-label="设置">⚙️</button></div>
     </div>
 
     <div class="settings-overlay" id="settingsOverlay" hidden>
@@ -1766,7 +1764,7 @@ html, body { overscroll-behavior: none; }
                         startGame(firstId);
                     }
                 };
-                tabsEl.appendChild(btn);
+                tabsEl.insertBefore(btn, document.getElementById('pgSettingsBtn'));
             });
 
             renderItems(activeCategoryId);
