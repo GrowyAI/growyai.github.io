@@ -607,6 +607,30 @@ html, body { overscroll-behavior: none; }
         color: var(--theme-ink);
     }
     .lang-en .card-name { font-size: clamp(9px, 2.8vw, 12px); }
+    /* 家长设置答题栏 + 全局设置面板（各页内联，写同一份 growyParent） */
+    .pg-gate { border-top: 1px solid var(--line); padding-top: 16px; }
+    .pg-label { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .pg-hint { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+    .pg-q { font-size: 28px; font-weight: 700; text-align: center; color: var(--text); margin: 8px 0 12px; }
+    .pg-row { display: flex; gap: 8px; }
+    .pg-row input { flex: 1; min-width: 0; padding: 10px 12px; font-size: 16px; text-align: center; border: 1.5px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); }
+    .pg-ok { padding: 10px 18px; font-size: 15px; font-weight: 600; border: 0; border-radius: 12px; background: var(--theme-ink); color: #fff; cursor: pointer; }
+    .pg-msg { min-height: 18px; text-align: center; font-size: 13px; color: #b4695f; margin-top: 6px; }
+    .pg-overlay[hidden] { display: none; }
+    .pg-overlay { display: flex; position: fixed; inset: 0; background: rgba(0,0,0,0.35); z-index: 2000; align-items: center; justify-content: center; padding: 16px; }
+    .pg-panel { background: var(--surface); border-radius: var(--r-lg); padding: 20px 20px 24px; width: 100%; max-width: 400px; max-height: 86svh; overflow-y: auto; box-shadow: var(--shadow); }
+    .pg-panel h2 { font-size: 19px; margin: 0 0 12px; color: var(--text); }
+    .pg-line { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; font-size: 15px; color: var(--text); }
+    .pg-line select { padding: 6px 10px; font-size: 15px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); }
+    .pg-sub { font-size: 14px; font-weight: 600; color: var(--text); margin: 14px 0 2px; }
+    .pg-sub-tip { font-size: 12px; color: var(--muted); margin: 0 0 8px; }
+    .pg-group { border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; margin-bottom: 8px; }
+    .pg-group-label { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--text); cursor: pointer; }
+    .pg-levels { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 6px; padding-left: 24px; }
+    .pg-levels label { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--muted); cursor: pointer; }
+    .pg-actions { display: flex; gap: 10px; margin-top: 16px; }
+    .pg-actions button { flex: 1; padding: 10px; font-size: 15px; font-weight: 600; border-radius: 12px; cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+    .pg-actions button.primary { border: 0; background: var(--theme-ink); color: #fff; }
 
         /* 使用时长与休息 */
         .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
@@ -722,12 +746,39 @@ html, body { overscroll-behavior: none; }
                 <button class="settings-option-btn" data-lang="en">English</button>
             </div>
         </div>
-        <div id="soundSection" hidden>
-            <div class="settings-section-label" id="soundLabel">🔊 声音</div>
-            <div class="settings-option-row">
-                <button class="settings-option-btn" data-sound="on">🔊 开</button>
-                <button class="settings-option-btn" data-sound="off">🔇 关</button>
-            </div>
+        <div class="pg-gate">
+            <div class="pg-label">🔒 家长设置</div>
+            <p class="pg-hint">答对下面的乘法题进入设置</p>
+            <div class="pg-q" id="pgQ"></div>
+            <form class="pg-row" id="pgForm">
+                <input id="pgInput" type="number" inputmode="numeric" autocomplete="off" aria-label="答案" required>
+                <button class="pg-ok" type="submit">确定</button>
+            </form>
+            <div class="pg-msg" id="pgMsg"></div>
+        </div>
+    </div>
+</div>
+<div class="pg-overlay" id="pgOverlay" hidden>
+    <div class="pg-panel">
+        <h2>设置</h2>
+        <label class="pg-line"><span>使用时长</span>
+            <select id="pgPlay">
+                <option value="1">1 分钟</option><option value="10">10 分钟</option>
+                <option value="15">15 分钟</option><option value="20">20 分钟</option>
+                <option value="30">30 分钟</option><option value="0">不限时</option>
+            </select>
+        </label>
+        <label class="pg-line"><span>休息时长</span>
+            <select id="pgRest">
+                <option value="1">1 分钟</option><option value="3">3 分钟</option><option value="5">5 分钟</option>
+            </select>
+        </label>
+        <div class="pg-sub">显示内容</div>
+        <p class="pg-sub-tip">（可以只勾选适合孩子当前程度的内容，减少干扰）</p>
+        <div id="pgGroups"></div>
+        <div class="pg-actions">
+            <button id="pgReset" type="button">全部恢复</button>
+            <button id="pgDone" class="primary" type="button">完成</button>
         </div>
     </div>
 </div>
@@ -754,7 +805,7 @@ html, body { overscroll-behavior: none; }
         againBtn: $('againBtn'), nextBtn: $('nextBtn'), intro: $('intro'),
         settingsBtn: $('settingsBtn'), settingsOverlay: $('settingsOverlay'),
         settingsClose: $('settingsClose'), settingsTitle: $('settingsTitle'),
-        langLabel: $('langLabel'), soundLabel: $('soundLabel'), soundSection: $('soundSection')
+        langLabel: $('langLabel')
     };
 
     let currentIndex = -1;
@@ -768,7 +819,6 @@ html, body { overscroll-behavior: none; }
     // 中英双语：中文用户可做双语教学；以后迁移到 en 副本时把 ALLOW_ZH 设为 false 即隐藏中文
     const ALLOW_ZH = true;
     const LANG_KEY = 'sortLang';
-    const SOUND_KEY = 'sortSoundOn';
     const UI = {
         zh: {
             intro: '看一看，想一想，把它们放到对应的地方。',
@@ -777,7 +827,7 @@ html, body { overscroll-behavior: none; }
             sectionBinary: '这个，那个', sectionNested: '是，不是', sectionOrder: '排一排',
             tryAgain: '再试一次', again: '再来一次', next: '下一个',
             settings: '⚙️ 设置', settingsAria: '设置', close: '关闭',
-            langLabel: '🌐 语言', soundLabel: '🔊 声音', soundOn: '🔊 开', soundOff: '🔇 关'
+            langLabel: '🌐 语言'
         },
         en: {
             intro: 'Look, think, and put each one in its place.',
@@ -786,7 +836,7 @@ html, body { overscroll-behavior: none; }
             sectionBinary: 'This, that', sectionNested: 'Yes, no', sectionOrder: 'Sequence and cycle',
             tryAgain: 'Try again', again: 'Play again', next: 'Next category',
             settings: '⚙️ Settings', settingsAria: 'Settings', close: 'Close',
-            langLabel: '🌐 Language', soundLabel: '🔊 Sound', soundOn: '🔊 On', soundOff: '🔇 Off'
+            langLabel: '🌐 Language'
         }
     };
     const INK_COLORS = ['#F36767', '#66B26B', '#4A9FE3', '#EFA039', '#A34CC0', '#DE5485'];
@@ -815,8 +865,6 @@ html, body { overscroll-behavior: none; }
     let lang = 'zh';
     try { if (localStorage.getItem(LANG_KEY) === 'en') lang = 'en'; } catch (err) { /* 忽略 */ }
     if (!ALLOW_ZH && lang === 'zh') lang = 'en';
-    let soundOn = true;
-    try { if (localStorage.getItem(SOUND_KEY) === '0') soundOn = false; } catch (err) { /* 忽略 */ }
 
     const synth = window.speechSynthesis || null;
     let currentVoice = null;
@@ -850,24 +898,17 @@ html, body { overscroll-behavior: none; }
     function syncSoundUI() {
         currentVoice = pickVoice();
         const t = UI[lang];
-        dom.soundSection.hidden = !synth || !window.SpeechSynthesisUtterance;
         dom.settingsTitle.textContent = t.settings;
         dom.langLabel.textContent = t.langLabel;
-        dom.soundLabel.textContent = t.soundLabel;
         dom.settingsBtn.setAttribute('aria-label', t.settingsAria);
         dom.settingsClose.setAttribute('aria-label', t.close);
-        document.querySelectorAll('[data-sound]').forEach(b => {
-            const on = b.dataset.sound === 'on';
-            b.textContent = on ? t.soundOn : t.soundOff;
-            b.classList.toggle('active', on === soundOn);
-        });
         document.querySelectorAll('[data-lang]').forEach(b => {
             b.classList.toggle('active', b.dataset.lang === lang);
             b.hidden = b.dataset.lang === 'zh' && !ALLOW_ZH;
         });
     }
     function say(text) {
-        if (!soundOn || !synth || !window.SpeechSynthesisUtterance) return;
+        if (!synth || !window.SpeechSynthesisUtterance) return;
         const clean = String(text || '')
             .replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}\u{20E3}]/gu, '')
             .replace(/\s+/g, ' ')
@@ -938,12 +979,6 @@ html, body { overscroll-behavior: none; }
     dom.settingsClose.addEventListener('click', () => { dom.settingsOverlay.hidden = true; });
     dom.settingsOverlay.addEventListener('click', e => { if (e.target === dom.settingsOverlay) dom.settingsOverlay.hidden = true; });
     document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-    document.querySelectorAll('[data-sound]').forEach(b => b.addEventListener('click', () => {
-        soundOn = b.dataset.sound === 'on';
-        try { localStorage.setItem(SOUND_KEY, soundOn ? '1' : '0'); } catch (err) { /* 忽略 */ }
-        if (!soundOn && synth) synth.cancel();
-        syncSoundUI();
-    }));
 
     function hintText(text) {
         return String(text || '')
@@ -1647,6 +1682,100 @@ html, body { overscroll-behavior: none; }
             else { checkAway(); lastTick = Date.now(); tick(); }
         });
         window.addEventListener('pagehide', markAway);
+    })();
+    </script>
+    <script>
+    /* 家长设置答题栏 + 全局设置面板：6 页各自内联，写同一份 growyParent */
+    (function () {
+        var KEY = 'growyParent';
+        var GAMES = [
+            { id: 'words', name: '生活中的词汇', levels: [
+                ['数字', '数字'], ['水果', '水果'], ['动物', '动物'], ['交通工具', '交通工具'],
+                ['食物', '食物'], ['玩具', '玩具'], ['颜色', '颜色'], ['天气', '天气'],
+                ['家庭成员', '家庭成员'], ['形状', '形状'], ['动作', '动作'], ['场景', '场景'],
+                ['植物', '植物'], ['职业', '职业'], ['学习用品', '学习用品'], ['生活用品', '生活用品'],
+                ['节气', '节气'], ['生肖', '生肖']
+            ] },
+            { id: 'trace', name: '写写画画', levels: [
+                ['numbers', '数字 123'], ['uppercase', '大写 ABC'], ['lowercase', '小写 abc'],
+                ['shapes', '图形'],
+                ['hanzi-numbers', '汉字·数字'], ['hanzi-nature', '汉字·自然'], ['hanzi-body', '汉字·身体'],
+                ['hanzi-direction', '汉字·方位'], ['hanzi-family', '汉字·家人'], ['hanzi-life', '汉字·生活'],
+                ['hanzi-food-clothing', '汉字·吃穿'], ['hanzi-plant', '汉字·植物'], ['hanzi-action', '汉字·动作'],
+                ['hanzi-time', '汉字·时间'], ['hanzi-zodiac', '汉字·生肖']
+            ] },
+            { id: 'mathClick', name: '数字点点', levels: [
+                ['digits', '认识 1-10'], ['seq20', '认识 20 以内'], ['hundred', '认识 100 以内'],
+                ['addition', '10以内加法'], ['subtraction', '10以内减法'], ['pattern', '找规律'], ['challenge', '选一选']
+            ] },
+            { id: 'sort', name: '分一分', levels: [
+                ['binary', '这个，那个'], ['nested', '是，不是'], ['order', '排一排']
+            ] },
+            { id: 'mathChallenge', name: '数学挑战', levels: [
+                ['compareNumber', '比大小'], ['addition', '加法'], ['subtraction', '减法'],
+                ['multiplication', '乘法'], ['division', '除法']
+            ] },
+            { id: 'chineseCulture', name: '中国文化之趣', levels: [
+                ['jiangnan', '江南可采莲'], ['duiyun', '对韵歌'], ['wind', '风']
+            ] }
+        ];
+        var qEl = document.getElementById('pgQ'), input = document.getElementById('pgInput'),
+            form = document.getElementById('pgForm'), msg = document.getElementById('pgMsg'),
+            overlay = document.getElementById('pgOverlay'), groups = document.getElementById('pgGroups'),
+            playSel = document.getElementById('pgPlay'), restSel = document.getElementById('pgRest');
+        if (!form) return;
+        var a = 0, b = 0;
+        function read() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+        function write(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {} }
+        function gameOn(c, id) { return c.games ? c.games[id] !== false : true; }
+        function levelOn(c, g, id) { return c.levels && c.levels[g] ? c.levels[g][id] !== false : true; }
+        function newQ() {
+            var q = window.growyParentMathQuestion();
+            a = q[0]; b = q[1];
+            qEl.textContent = a + ' × ' + b + ' = ?';
+            msg.textContent = ''; input.value = '';
+        }
+        function buildPanel() {
+            var cfg = read();
+            playSel.value = String(cfg.playMinutes != null ? cfg.playMinutes : 20);
+            restSel.value = String(cfg.restMinutes != null ? cfg.restMinutes : 3);
+            groups.innerHTML = '';
+            GAMES.forEach(function (g) {
+                var box = document.createElement('div'); box.className = 'pg-group';
+                var line = document.createElement('label'); line.className = 'pg-group-label';
+                var cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = gameOn(cfg, g.id);
+                cb.addEventListener('change', function () {
+                    var c = read(); c.games = c.games || {}; c.games[g.id] = cb.checked; write(c);
+                });
+                var span = document.createElement('span'); span.textContent = g.name;
+                line.appendChild(cb); line.appendChild(span); box.appendChild(line);
+                var lv = document.createElement('div'); lv.className = 'pg-levels';
+                g.levels.forEach(function (l) {
+                    var ll = document.createElement('label');
+                    var lc = document.createElement('input'); lc.type = 'checkbox'; lc.checked = levelOn(cfg, g.id, l[0]);
+                    lc.addEventListener('change', function () {
+                        var c = read(); c.levels = c.levels || {}; c.levels[g.id] = c.levels[g.id] || {};
+                        c.levels[g.id][l[0]] = lc.checked; write(c);
+                    });
+                    var ls = document.createElement('span'); ls.textContent = l[1];
+                    ll.appendChild(lc); ll.appendChild(ls); lv.appendChild(ll);
+                });
+                box.appendChild(lv); groups.appendChild(box);
+            });
+        }
+        playSel.addEventListener('change', function () { var c = read(); c.playMinutes = Number(playSel.value); write(c); });
+        restSel.addEventListener('change', function () { var c = read(); c.restMinutes = Number(restSel.value); write(c); });
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (Number(input.value) === a * b) {
+                document.getElementById('settingsOverlay').hidden = true;
+                buildPanel(); overlay.hidden = false; newQ();
+            } else { newQ(); msg.textContent = '不对，请再试一次'; input.focus(); }
+        });
+        document.getElementById('pgDone').addEventListener('click', function () { overlay.hidden = true; });
+        document.getElementById('pgReset').addEventListener('click', function () { try { localStorage.removeItem(KEY); } catch (e) {} buildPanel(); });
+        overlay.addEventListener('click', function (e) { if (e.target === overlay) overlay.hidden = true; });
+        newQ();
     })();
     </script>
 <script src="/assets/back.js" defer></script>

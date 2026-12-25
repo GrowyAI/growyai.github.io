@@ -105,7 +105,57 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "great-wall architecture 万里长城 the great wall 中国北方 northern china 现存城墙多为明代修筑 most surviving walls date to the ming dynasty 长城是古代修来保卫国家的长墙，绵延在北方边境。守军在城台上点燃烽火，把消息一站站传出去。 a long wall built long ago to guard the country's northern border. guards lit fires on its towers to pass news from one to the next. velatrix cc0"
+      "images": [
+        {
+          "thumb": "images/great-wall-badaling.webp",
+          "alt_zh": "八达岭长城",
+          "alt_en": "The Great Wall at Badaling",
+          "commons_file": "Badaling 20120315-1.JPG",
+          "author": "Taisyo",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Badaling_20120315-1.JPG",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Badaling_20120315-1.JPG",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/great-wall-badaling-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 3.0：可商用，须署名作者 Taisyo。"
+          }
+        },
+        {
+          "thumb": "images/great-wall-pass.webp",
+          "alt_zh": "长城关隘",
+          "alt_en": "A fortified pass of the Great Wall",
+          "commons_file": "Passe fortifiée - A3939S.jpg",
+          "author": "Passet Stéphane",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Passe_fortifi%C3%A9e_-_A3939S.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Passe_fortifi%C3%A9e_-_A3939S.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/great-wall-pass-full.webp",
+          "full_ratio": 1.3481,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        }
+      ],
+      "search": "great-wall architecture 万里长城 the great wall 中国北方 northern china 现存城墙多为明代修筑 most surviving walls date to the ming dynasty 长城是古代修来保卫国家的长墙，绵延在北方边境。守军在城台上点燃烽火，把消息一站站传出去。 a long wall built long ago to guard the country's northern border. guards lit fires on its towers to pass news from one to the next. velatrix taisyo passet stéphane cc0 cc by 3.0 cc0"
     },
     {
       "id": "forbidden-city",
@@ -212,7 +262,57 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "forbidden-city architecture 故宫（紫禁城） the forbidden city 北京 beijing 1420 年建成 completed in 1420 故宫是明清两代皇帝住的地方，里面有九千多间房，一间连着一间。 the palace where china's emperors lived for centuries, with more than nine thousand rooms. pixelflake cc by-sa 3.0"
+      "images": [
+        {
+          "thumb": "images/forbidden-city-corner.webp",
+          "alt_zh": "故宫角楼",
+          "alt_en": "A corner tower of the Forbidden City",
+          "commons_file": "ForbiddenCity-25fs.JPG",
+          "author": "Philipp Hienstorfer",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:ForbiddenCity-25fs.JPG",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/ForbiddenCity-25fs.JPG",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/forbidden-city-corner-full.webp",
+          "full_ratio": 1.7772,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 4.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 4.0：可商用，须署名作者 Philipp Hienstorfer。"
+          }
+        },
+        {
+          "thumb": "images/forbidden-city-view.webp",
+          "alt_zh": "从白塔望见的故宫",
+          "alt_en": "View of the Forbidden City from the White Pagoda",
+          "commons_file": "Bai Ta (White Pagoda) View of Forbidden City (9869210395).jpg",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Bai_Ta_(White_Pagoda)_View_of_Forbidden_City_(9869210395).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bai_Ta_%28White_Pagoda%29_View_of_Forbidden_City_%289869210395%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/forbidden-city-view-full.webp",
+          "full_ratio": 1.5003,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        }
+      ],
+      "search": "forbidden-city architecture 故宫（紫禁城） the forbidden city 北京 beijing 1420 年建成 completed in 1420 故宫是明清两代皇帝住的地方，里面有九千多间房，一间连着一间。 the palace where china's emperors lived for centuries, with more than nine thousand rooms. pixelflake philipp hienstorfer gary todd from xinzheng, china cc by-sa 3.0 cc by 4.0 cc0"
     },
     {
       "id": "temple-of-heaven",
@@ -309,7 +409,33 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "temple-of-heaven architecture 天坛 the temple of heaven 北京 beijing 1420 年建成 completed in 1420 天坛是古代皇帝祈求好收成的地方。那里有一座圆圆的大殿，还有一堵回音壁——对着它轻声说话，另一头也听得见。 where emperors prayed for a good harvest. it has a round hall and an echo wall that carries a whisper to the other end. marek śliwecki cc by-sa 4.0"
+      "images": [
+        {
+          "thumb": "images/temple-of-heaven-hall.webp",
+          "alt_zh": "天坛祈年殿",
+          "alt_en": "The Hall of Prayer for Good Harvests at the Temple of Heaven",
+          "commons_file": "Temple of Heaven (54391548461).jpg",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_(54391548461).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Temple_of_Heaven_%2854391548461%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/temple-of-heaven-hall-full.webp",
+          "full_ratio": 1.4997,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 xiquinhosilva。"
+          }
+        }
+      ],
+      "search": "temple-of-heaven architecture 天坛 the temple of heaven 北京 beijing 1420 年建成 completed in 1420 天坛是古代皇帝祈求好收成的地方。那里有一座圆圆的大殿，还有一堵回音壁——对着它轻声说话，另一头也听得见。 where emperors prayed for a good harvest. it has a round hall and an echo wall that carries a whisper to the other end. marek śliwecki xiquinhosilva cc by-sa 4.0 cc by 2.0"
     },
     {
       "id": "summer-palace",
@@ -398,7 +524,57 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "summer-palace architecture 颐和园 the summer palace 北京 beijing 1750 年始建，1886 年重建 created in 1750, rebuilt in 1886 颐和园是古代皇帝的花园，有山有湖。湖边有一条长长的走廊，还有一座十七个孔的桥。 an emperor's garden with a hill and a lake, a long covered corridor and a bridge with seventeen arches. xiquinhosilva cc by 2.0"
+      "images": [
+        {
+          "thumb": "images/summer-palace-corridor.webp",
+          "alt_zh": "颐和园长廊",
+          "alt_en": "The Long Corridor of the Summer Palace",
+          "commons_file": "2014.08.27.140603 Changlang (Long Gallery) Summer Palace Beijing.jpg",
+          "author": "Hermann Luyken",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2014.08.27.140603_Changlang_(Long_Gallery)_Summer_Palace_Beijing.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/2014.08.27.140603_Changlang_%28Long_Gallery%29_Summer_Palace_Beijing.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/summer-palace-corridor-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        },
+        {
+          "thumb": "images/summer-palace-bridge.webp",
+          "alt_zh": "颐和园十七孔桥",
+          "alt_en": "The Seventeen-Arch Bridge of the Summer Palace",
+          "commons_file": "Summer Palace Bridge，Beijing.jpg",
+          "author": "R924",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Summer_Palace_Bridge%EF%BC%8CBeijing.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Summer_Palace_Bridge%EF%BC%8CBeijing.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/summer-palace-bridge-full.webp",
+          "full_ratio": 1.5003,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 R924。"
+          }
+        }
+      ],
+      "search": "summer-palace architecture 颐和园 the summer palace 北京 beijing 1750 年始建，1886 年重建 created in 1750, rebuilt in 1886 颐和园是古代皇帝的花园，有山有湖。湖边有一条长长的走廊，还有一座十七个孔的桥。 an emperor's garden with a hill and a lake, a long covered corridor and a bridge with seventeen arches. xiquinhosilva hermann luyken r924 cc by 2.0 cc0 cc by 2.0"
     },
     {
       "id": "west-lake",
@@ -495,7 +671,33 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "west-lake architecture 杭州西湖 west lake, hangzhou 浙江杭州 hangzhou, zhejiang 自唐代以来营建 shaped since the tang dynasty 西湖在杭州城西，一条条长堤和小岛把湖水分成不同的景致。一千多年来，诗人和画家最爱来这里。 a lake west of hangzhou, divided by long causeways and little islands. poets and painters have loved it for centuries. nat krause public domain"
+      "images": [
+        {
+          "thumb": "images/west-lake-three-pools.webp",
+          "alt_zh": "杭州西湖三潭印月",
+          "alt_en": "Three Pools Mirroring the Moon at West Lake",
+          "commons_file": "2014.11.21.110937 Three Pools Mirroring the Moon Xihu Hangzhou.jpg",
+          "author": "Hermann Luyken",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2014.11.21.110937_Three_Pools_Mirroring_the_Moon_Xihu_Hangzhou.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/2014.11.21.110937_Three_Pools_Mirroring_the_Moon_Xihu_Hangzhou.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/west-lake-three-pools-full.webp",
+          "full_ratio": 1.5003,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        }
+      ],
+      "search": "west-lake architecture 杭州西湖 west lake, hangzhou 浙江杭州 hangzhou, zhejiang 自唐代以来营建 shaped since the tang dynasty 西湖在杭州城西，一条条长堤和小岛把湖水分成不同的景致。一千多年来，诗人和画家最爱来这里。 a lake west of hangzhou, divided by long causeways and little islands. poets and painters have loved it for centuries. nat krause hermann luyken public domain cc0"
     },
     {
       "id": "terracotta-army",
@@ -602,7 +804,57 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "terracotta-army architecture 秦始皇陵兵马俑 the terracotta army 陕西西安附近 near xi'an, shaanxi 秦代，公元前 3 世纪 qin dynasty, 3rd century bce 秦始皇陵旁边埋着一支陶土做的军队：士兵、战马和战车排成整齐的队伍，守卫着陵墓。它是 1974 年才被发现的。 a clay army buried beside an emperor's tomb — soldiers, horses and chariots in neat rows. it was discovered only in 1974. 沈澄心 cc0"
+      "images": [
+        {
+          "thumb": "images/terracotta-pit.webp",
+          "alt_zh": "秦始皇陵兵马俑一号坑",
+          "alt_en": "Pit 1 of the Terracotta Army",
+          "commons_file": "2010 CHINE (4567514632).jpg",
+          "author": "thierrytutin",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4567514632).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/2010_CHINE_%284567514632%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/terracotta-pit-full.webp",
+          "full_ratio": 1.5006,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 thierrytutin。"
+          }
+        },
+        {
+          "thumb": "images/terracotta-warrior.webp",
+          "alt_zh": "兵马俑陶俑与陶马",
+          "alt_en": "Terracotta warriors and horses",
+          "commons_file": "2010 CHINE (4574104794).jpg",
+          "author": "thierrytutin",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4574104794).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2010_CHINE_%284574104794%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/terracotta-warrior-full.webp",
+          "full_ratio": 1.5006,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 thierrytutin。"
+          }
+        }
+      ],
+      "search": "terracotta-army architecture 秦始皇陵兵马俑 the terracotta army 陕西西安附近 near xi'an, shaanxi 秦代，公元前 3 世纪 qin dynasty, 3rd century bce 秦始皇陵旁边埋着一支陶土做的军队：士兵、战马和战车排成整齐的队伍，守卫着陵墓。它是 1974 年才被发现的。 a clay army buried beside an emperor's tomb — soldiers, horses and chariots in neat rows. it was discovered only in 1974. 沈澄心 thierrytutin thierrytutin cc0 cc by 2.0 cc by 2.0"
     },
     {
       "id": "giant-wild-goose-pagoda",
@@ -699,7 +951,33 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "giant-wild-goose-pagoda architecture 大雁塔 the giant wild goose pagoda 陕西西安 xi'an, shaanxi 652 年始建 first built in 652 唐代和尚玄奘从印度带回佛经，就建了这座塔来收藏它们。 a tang monk named xuanzang brought buddhist texts back from india and built this tower to store them. 沈澄心 cc0"
+      "images": [
+        {
+          "thumb": "images/giant-wild-goose-pagoda-view.webp",
+          "alt_zh": "西安大雁塔",
+          "alt_en": "The Giant Wild Goose Pagoda in Xi'an",
+          "commons_file": "51216-Xian (27961738311).jpg",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:51216-Xian_(27961738311).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/51216-Xian_%2827961738311%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/giant-wild-goose-pagoda-view-full.webp",
+          "full_ratio": 1.5094,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 xiquinhosilva。"
+          }
+        }
+      ],
+      "search": "giant-wild-goose-pagoda architecture 大雁塔 the giant wild goose pagoda 陕西西安 xi'an, shaanxi 652 年始建 first built in 652 唐代和尚玄奘从印度带回佛经，就建了这座塔来收藏它们。 a tang monk named xuanzang brought buddhist texts back from india and built this tower to store them. 沈澄心 xiquinhosilva cc0 cc by 2.0"
     },
     {
       "id": "leshan-buddha",
@@ -796,7 +1074,33 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "leshan-buddha architecture 乐山大佛 the leshan giant buddha 四川乐山 leshan, sichuan 约 713–803 年开凿 carved c. 713–803 古人依着山崖，刻出一尊 71 米高的大佛。它坐在三条江交汇的地方，前后刻了大约九十年。 a giant buddha carved into a cliff where three rivers meet, about 71 metres tall. it took some ninety years to finish. jan kranendonk cc0"
+      "images": [
+        {
+          "thumb": "images/leshan-buddha-statue.webp",
+          "alt_zh": "乐山大佛",
+          "alt_en": "The Leshan Giant Buddha",
+          "commons_file": "China - Leshan 12 - Buddha statue (135957747).jpg",
+          "author": "McKay Savage from London, UK",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:China_-_Leshan_12_-_Buddha_statue_(135957747).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/China_-_Leshan_12_-_Buddha_statue_%28135957747%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/leshan-buddha-statue-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 McKay Savage from London, UK。"
+          }
+        }
+      ],
+      "search": "leshan-buddha architecture 乐山大佛 the leshan giant buddha 四川乐山 leshan, sichuan 约 713–803 年开凿 carved c. 713–803 古人依着山崖，刻出一尊 71 米高的大佛。它坐在三条江交汇的地方，前后刻了大约九十年。 a giant buddha carved into a cliff where three rivers meet, about 71 metres tall. it took some ninety years to finish. jan kranendonk mckay savage from london, uk cc0 cc by 2.0"
     },
     {
       "id": "humble-administrators-garden",
@@ -893,7 +1197,33 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "humble-administrators-garden architecture 拙政园 the humble administrator's garden 江苏苏州 suzhou, jiangsu 1509 年始建 first laid out in 1509 拙政园是苏州一座古老的花园，中间是一片大水，四周有亭子、走廊和带花纹的窗子。 an old garden in suzhou built around a big pond, with pavilions, corridors and carved windows. ray in manila cc by 2.0"
+      "images": [
+        {
+          "thumb": "images/humble-garden-view.webp",
+          "alt_zh": "苏州拙政园",
+          "alt_en": "The Humble Administrator's Garden in Suzhou",
+          "commons_file": "48348-Suzhou (49176828881).jpg",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:48348-Suzhou_(49176828881).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/48348-Suzhou_%2849176828881%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/humble-garden-view-full.webp",
+          "full_ratio": 1.5094,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 xiquinhosilva。"
+          }
+        }
+      ],
+      "search": "humble-administrators-garden architecture 拙政园 the humble administrator's garden 江苏苏州 suzhou, jiangsu 1509 年始建 first laid out in 1509 拙政园是苏州一座古老的花园，中间是一片大水，四周有亭子、走廊和带花纹的窗子。 an old garden in suzhou built around a big pond, with pavilions, corridors and carved windows. ray in manila xiquinhosilva cc by 2.0 cc by 2.0"
     },
     {
       "id": "potala-palace",
@@ -991,7 +1321,57 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "potala-palace architecture 布达拉宫 the potala palace 中国西藏拉萨 lhasa, tibet autonomous region, china 7 世纪始建，17 世纪重建 founded in the 7th century, rebuilt from the 1600s 布达拉宫建在拉萨的红山上，白色的宫殿和红色的宫殿一层层叠上去，十分壮观。 a palace on a hill in lhasa, its white and red buildings rising one above the other. ondřej žváček cc by 2.5"
+      "images": [
+        {
+          "thumb": "images/potala-palace-day.webp",
+          "alt_zh": "拉萨布达拉宫",
+          "alt_en": "The Potala Palace in Lhasa",
+          "commons_file": "Lhassa Potala.jpg",
+          "author": "Royonx",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Lhassa_Potala.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Lhassa_Potala.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/potala-palace-day-full.webp",
+          "full_ratio": 1.8079,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        },
+        {
+          "thumb": "images/potala-palace-night.webp",
+          "alt_zh": "夜色中的布达拉宫",
+          "alt_en": "The Potala Palace at night",
+          "commons_file": "Lhasa - noční Potála - panoramio.jpg",
+          "author": "Pavel Špindler",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Lhasa_-_no%C4%8Dn%C3%AD_Pot%C3%A1la_-_panoramio.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Lhasa_-_no%C4%8Dn%C3%AD_Pot%C3%A1la_-_panoramio.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/potala-palace-night-full.webp",
+          "full_ratio": 1.4953,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 3.0：可商用，须署名作者 Pavel Špindler。"
+          }
+        }
+      ],
+      "search": "potala-palace architecture 布达拉宫 the potala palace 中国西藏拉萨 lhasa, tibet autonomous region, china 7 世纪始建，17 世纪重建 founded in the 7th century, rebuilt from the 1600s 布达拉宫建在拉萨的红山上，白色的宫殿和红色的宫殿一层层叠上去，十分壮观。 a palace on a hill in lhasa, its white and red buildings rising one above the other. ondřej žváček royonx pavel špindler cc by 2.5 cc0 cc by 3.0"
     },
     {
       "id": "fujian-tulou",
@@ -1090,7 +1470,57 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "fujian-tulou architecture 福建土楼 fujian tulou 福建 fujian 13—20 世纪陆续营建 built between the 13th and 20th centuries 土楼是用泥土夯成的大房子，有圆的有方的，一大家人住在里面。墙厚厚的，很结实。 big round or square houses of packed earth, where a whole family lived together behind thick, sturdy walls. hgshg cc by-sa 4.0"
+      "images": [
+        {
+          "thumb": "images/fujian-tulou-inside.webp",
+          "alt_zh": "福建土楼内部",
+          "alt_en": "Inside a Fujian tulou",
+          "commons_file": "閩南土樓行 - panoramio - fisher0528 (15).jpg",
+          "author": "fisher0528",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:%E9%96%A9%E5%8D%97%E5%9C%9F%E6%A8%93%E8%A1%8C_-_panoramio_-_fisher0528_(15).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%E9%96%A9%E5%8D%97%E5%9C%9F%E6%A8%93%E8%A1%8C_-_panoramio_-_fisher0528_%2815%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/fujian-tulou-inside-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 3.0：可商用，须署名作者 fisher0528。"
+          }
+        },
+        {
+          "thumb": "images/fujian-tulou-outside.webp",
+          "alt_zh": "福建土楼外观",
+          "alt_en": "A Fujian tulou from outside",
+          "commons_file": "閩南土樓行 - panoramio - fisher0528 (2).jpg",
+          "author": "fisher0528",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:%E9%96%A9%E5%8D%97%E5%9C%9F%E6%A8%93%E8%A1%8C_-_panoramio_-_fisher0528_(2).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E9%96%A9%E5%8D%97%E5%9C%9F%E6%A8%93%E8%A1%8C_-_panoramio_-_fisher0528_%282%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/fujian-tulou-outside-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 3.0：可商用，须署名作者 fisher0528。"
+          }
+        }
+      ],
+      "search": "fujian-tulou architecture 福建土楼 fujian tulou 福建 fujian 13—20 世纪陆续营建 built between the 13th and 20th centuries 土楼是用泥土夯成的大房子，有圆的有方的，一大家人住在里面。墙厚厚的，很结实。 big round or square houses of packed earth, where a whole family lived together behind thick, sturdy walls. hgshg fisher0528 fisher0528 cc by-sa 4.0 cc by 3.0 cc by 3.0"
     },
     {
       "id": "lijiang-old-town",
@@ -1197,7 +1627,57 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "level": 1,
-      "search": "lijiang-old-town architecture 丽江古城 the old town of lijiang 云南丽江 lijiang, yunnan 至少 800 年历史 at least 800 years of history 丽江古城是纳西族人的老城。小溪从街巷间流过，河上架着一座座小桥。 a naxi town where streams run between the lanes, crossed by little bridges. chiraljon cc by 2.0"
+      "images": [
+        {
+          "thumb": "images/lijiang-old-town-view.webp",
+          "alt_zh": "丽江古城",
+          "alt_en": "Lijiang Old Town",
+          "commons_file": "Lijianggucheng Lig.jpg",
+          "author": "Achim99",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Lijianggucheng_Lig.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lijianggucheng_Lig.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/lijiang-old-town-view-full.webp",
+          "full_ratio": 1.7704,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        },
+        {
+          "thumb": "images/lijiang-old-town-gate.webp",
+          "alt_zh": "丽江古城门",
+          "alt_en": "The gate of Lijiang Old Town",
+          "commons_file": "Lijiang - brána do starého města - panoramio.jpg",
+          "author": "Pavel Špindler",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Lijiang_-_br%C3%A1na_do_star%C3%A9ho_m%C4%9Bsta_-_panoramio.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lijiang_-_br%C3%A1na_do_star%C3%A9ho_m%C4%9Bsta_-_panoramio.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/lijiang-old-town-gate-full.webp",
+          "full_ratio": 1.5094,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 3.0：可商用，须署名作者 Pavel Špindler。"
+          }
+        }
+      ],
+      "search": "lijiang-old-town architecture 丽江古城 the old town of lijiang 云南丽江 lijiang, yunnan 至少 800 年历史 at least 800 years of history 丽江古城是纳西族人的老城。小溪从街巷间流过，河上架着一座座小桥。 a naxi town where streams run between the lanes, crossed by little bridges. chiraljon achim99 pavel špindler cc by 2.0 cc0 cc by 3.0"
     },
     {
       "id": "admonitions-scroll",
@@ -3080,7 +3560,57 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "tiger-gorge landscape 长江 yangtze river 流经中国中部 · 注入东海 across central china · into the east china sea   长江是亚洲第一长河，全长6300公里。人们用长江的水发电、灌溉田地，也用它运输货物。黄河文明和长江文明并称为中华文化的摇篮。 the yangtze is the longest river in asia. it is about 6,300 kilometres long. people use its water to generate power, irrigate fields and carry goods. the yellow river and the yangtze are together called the cradle of chinese culture. xiquinhosilva cc by 2.0"
+      "images": [
+        {
+          "thumb": "images/yangtze-three-gorges.webp",
+          "alt_zh": "长江三峡与江上游船",
+          "alt_en": "The Three Gorges and a cruise boat on the Yangtze",
+          "commons_file": "Yangtze River Cruise Chongqing 20181122.jpg",
+          "author": "Boris Kasimov",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Yangtze_River_Cruise_Chongqing_20181122.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Yangtze_River_Cruise_Chongqing_20181122.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/yangtze-three-gorges-full.webp",
+          "full_ratio": 1.7772,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 Boris Kasimov。"
+          }
+        },
+        {
+          "thumb": "images/qutang-gorge.webp",
+          "alt_zh": "长江瞿塘峡",
+          "alt_en": "Qutang Gorge on the Yangtze",
+          "commons_file": "Qutang Gorge 瞿塘峽 - panoramio (1).jpg",
+          "author": "lienyuan lee",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Qutang_Gorge_%E7%9E%BF%E5%A1%98%E5%B3%BD_-_panoramio_(1).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Qutang_Gorge_%E7%9E%BF%E5%A1%98%E5%B3%BD_-_panoramio_%281%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/qutang-gorge-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 3.0：可商用，须署名作者 lienyuan lee。"
+          }
+        }
+      ],
+      "search": "tiger-gorge landscape 长江 yangtze river 流经中国中部 · 注入东海 across central china · into the east china sea   长江是亚洲第一长河，全长6300公里。人们用长江的水发电、灌溉田地，也用它运输货物。黄河文明和长江文明并称为中华文化的摇篮。 the yangtze is the longest river in asia. it is about 6,300 kilometres long. people use its water to generate power, irrigate fields and carry goods. the yellow river and the yangtze are together called the cradle of chinese culture. xiquinhosilva boris kasimov lienyuan lee cc by 2.0 cc by 2.0 cc by 3.0"
     },
     {
       "id": "yellow-river-hukou",
@@ -3298,7 +3828,33 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "mount-everest landscape 珠穆朗玛峰 mount everest     珠穆朗玛峰是世界第一高峰，海拔8848.86米，位于中国与尼泊尔的边界上。 mount everest is the world’s highest mountain. it stands 8,848.86 metres above sea level, on the border between china and nepal. nasa goddard space flight center cc by 2.0"
+      "images": [
+        {
+          "thumb": "images/everest-rongbuk.webp",
+          "alt_zh": "从绒布寺望见的珠穆朗玛峰",
+          "alt_en": "Mount Everest seen from Rongbuk",
+          "commons_file": "Mount Everest from Rongbuk may 2005.JPG",
+          "author": "Wikimedia Commons contributor",
+          "license": "Public domain",
+          "license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing#Public_domain",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mount_Everest_from_Rongbuk_may_2005.JPG",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/everest-rongbuk-full.webp",
+          "full_ratio": 1.5038,
+          "rights": {
+            "status": "clear",
+            "basis": "Public domain",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        }
+      ],
+      "search": "mount-everest landscape 珠穆朗玛峰 mount everest     珠穆朗玛峰是世界第一高峰，海拔8848.86米，位于中国与尼泊尔的边界上。 mount everest is the world’s highest mountain. it stands 8,848.86 metres above sea level, on the border between china and nepal. nasa goddard space flight center wikimedia commons contributor cc by 2.0 public domain"
     },
     {
       "id": "mount-tai",
@@ -3538,7 +4094,33 @@ window.OUR_CHINA_DATA = {
           ]
         }
       ],
-      "search": "guilin-li-river landscape 桂林山水 guilin landscape 广西桂林 guilin, guangxi   桂林山水以「山青、水秀、洞奇、石美」著称，素有「桂林山水甲天下」的说法。 guilin is known for its green hills, clear water, unusual caves and beautiful rocks. people say guilin's scenery is the best under heaven. xiquinhosilva cc by 2.0"
+      "images": [
+        {
+          "thumb": "images/guilin-elephant-trunk.webp",
+          "alt_zh": "桂林象鼻山与竹筏",
+          "alt_en": "Elephant Trunk Hill and a bamboo raft in Guilin",
+          "commons_file": "89498-Guilin (44647332285).jpg",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:89498-Guilin_(44647332285).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/89498-Guilin_%2844647332285%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/guilin-elephant-trunk-full.webp",
+          "full_ratio": 1.5205,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 2.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 2.0：可商用，须署名作者 xiquinhosilva。"
+          }
+        }
+      ],
+      "search": "guilin-li-river landscape 桂林山水 guilin landscape 广西桂林 guilin, guangxi   桂林山水以「山青、水秀、洞奇、石美」著称，素有「桂林山水甲天下」的说法。 guilin is known for its green hills, clear water, unusual caves and beautiful rocks. people say guilin's scenery is the best under heaven. xiquinhosilva xiquinhosilva cc by 2.0 cc by 2.0"
     },
     {
       "id": "inner-mongolia",
@@ -3768,7 +4350,33 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "order": 36,
-      "search": "qinghai-lake landscape 青海湖 qinghai lake 青海·青藏高原东北部 qinghai, northeastern tibetan plateau   青海湖是中国最大的湖泊，也是中国最大的咸水湖，环湖周长360多公里。春夏季节，这里有10万多只候鸟栖息。 qinghai lake is china's largest lake and its largest saltwater lake. it is more than 360 kilometres around. in spring and summer, over 100,000 migratory birds stay here. jonashtand cc by-sa 4.0"
+      "images": [
+        {
+          "thumb": "images/qinghai-lake-shore.webp",
+          "alt_zh": "青海湖湖岸",
+          "alt_en": "The shore of Qinghai Lake",
+          "commons_file": "Lake Qinghai Qinghai China 青海 青海湖 - panoramio (5).jpg",
+          "author": "Hiroki Ogawa",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Lake_Qinghai_Qinghai_China_%E9%9D%92%E6%B5%B7_%E9%9D%92%E6%B5%B7%E6%B9%96_-_panoramio_(5).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Lake_Qinghai_Qinghai_China_%E9%9D%92%E6%B5%B7_%E9%9D%92%E6%B5%B7%E6%B9%96_-_panoramio_%285%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/qinghai-lake-shore-full.webp",
+          "full_ratio": 1.3333,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 3.0：可商用，须署名作者 Hiroki Ogawa。"
+          }
+        }
+      ],
+      "search": "qinghai-lake landscape 青海湖 qinghai lake 青海·青藏高原东北部 qinghai, northeastern tibetan plateau   青海湖是中国最大的湖泊，也是中国最大的咸水湖，环湖周长360多公里。春夏季节，这里有10万多只候鸟栖息。 qinghai lake is china's largest lake and its largest saltwater lake. it is more than 360 kilometres around. in spring and summer, over 100,000 migratory birds stay here. jonashtand hiroki ogawa cc by-sa 4.0 cc by 3.0"
     },
     {
       "id": "poyang-lake",
@@ -3852,7 +4460,33 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "order": 37,
-      "search": "poyang-lake landscape 鄱阳湖 poyang lake 江西北部·长江南岸 northern jiangxi, south bank of the yangtze   鄱阳湖是中国最大的淡水湖，湖面面积3283平方公里。每年秋末冬初，成千上万只候鸟飞来这里越冬，这里是世界上最大的鸟类保护区。 poyang lake is china's largest freshwater lake. its surface covers 3,283 square kilometres. every autumn and winter, thousands of migratory birds fly here to spend the winter. it is the world's largest bird reserve. alastair rae cc by-sa 2.0"
+      "images": [
+        {
+          "thumb": "images/poyang-white-cranes.webp",
+          "alt_zh": "鄱阳湖岸的白鹤",
+          "alt_en": "White cranes on the shore of Poyang Lake",
+          "commons_file": "White cranes on the shore of Poyang Lake, 9 January 2012.jpg",
+          "author": "Huangdan2060",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "page_url": "https://commons.wikimedia.org/wiki/File:White_cranes_on_the_shore_of_Poyang_Lake,_9_January_2012.jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/White_cranes_on_the_shore_of_Poyang_Lake%2C_9_January_2012.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/poyang-white-cranes-full.webp",
+          "full_ratio": 1.5,
+          "rights": {
+            "status": "attribution",
+            "basis": "CC BY 3.0",
+            "attribution_required": true,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC BY 3.0：可商用，须署名作者 Huangdan2060。"
+          }
+        }
+      ],
+      "search": "poyang-lake landscape 鄱阳湖 poyang lake 江西北部·长江南岸 northern jiangxi, south bank of the yangtze   鄱阳湖是中国最大的淡水湖，湖面面积3283平方公里。每年秋末冬初，成千上万只候鸟飞来这里越冬，这里是世界上最大的鸟类保护区。 poyang lake is china's largest freshwater lake. its surface covers 3,283 square kilometres. every autumn and winter, thousands of migratory birds fly here to spend the winter. it is the world's largest bird reserve. alastair rae huangdan2060 cc by-sa 2.0 cc by 3.0"
     },
     {
       "id": "tibetan-plateau",
@@ -3928,7 +4562,57 @@ window.OUR_CHINA_DATA = {
         }
       ],
       "order": 38,
-      "search": "tibetan-plateau landscape 青藏高原 tibetan plateau 中国西南·西藏与青海 southwestern china · tibet and qinghai   青藏高原是世界上最高的高原，平均海拔4500米，被称为「世界屋脊」。长江、黄河等亚洲主要河流都发源于此。 the tibetan plateau is the world's highest plateau. its average elevation is 4,500 metres. it is called the \"roof of the world\". asia's major rivers, including the yangtze and the yellow river, begin here. jan kranendonk cc by-sa 4.0"
+      "images": [
+        {
+          "thumb": "images/tibetan-ice-lake.webp",
+          "alt_zh": "青藏高原上的冰湖",
+          "alt_en": "An ice lake on the Tibetan Plateau",
+          "commons_file": "First time step on the ice lake (Unsplash).jpg",
+          "author": "Louis Lo heyhayfoto",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:First_time_step_on_the_ice_lake_(Unsplash).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/First_time_step_on_the_ice_lake_%28Unsplash%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/tibetan-ice-lake-full.webp",
+          "full_ratio": 1.5003,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        },
+        {
+          "thumb": "images/namtso-lake.webp",
+          "alt_zh": "青藏高原的纳木错湖",
+          "alt_en": "Namtso Lake on the Tibetan Plateau",
+          "commons_file": "Nam Co, China (Unsplash).jpg",
+          "author": "Mèng Jiǎ justin73",
+          "license": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nam_Co,_China_(Unsplash).jpg",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Nam_Co%2C_China_%28Unsplash%29.jpg",
+          "verified_on": "2026-12-24",
+          "modified": "Commons 原图缩放并提亮：缩略图 800×600 4:3 中心裁剪，完整图长边 2600px（q78）",
+          "full": "images/namtso-lake-full.webp",
+          "full_ratio": 1.4977,
+          "rights": {
+            "status": "clear",
+            "basis": "CC0",
+            "attribution_required": false,
+            "share_alike": false,
+            "commercial_ok": true,
+            "verified_on": "2026-12-24",
+            "note": "CC0 / 公有领域，可商用、无需署名。"
+          }
+        }
+      ],
+      "search": "tibetan-plateau landscape 青藏高原 tibetan plateau 中国西南·西藏与青海 southwestern china · tibet and qinghai   青藏高原是世界上最高的高原，平均海拔4500米，被称为「世界屋脊」。长江、黄河等亚洲主要河流都发源于此。 the tibetan plateau is the world's highest plateau. its average elevation is 4,500 metres. it is called the \"roof of the world\". asia's major rivers, including the yangtze and the yellow river, begin here. jan kranendonk louis lo heyhayfoto mèng jiǎ justin73 cc by-sa 4.0 cc0 cc0"
     },
     {
       "id": "harbin-ice",
