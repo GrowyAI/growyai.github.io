@@ -10,10 +10,6 @@ window.SORT_SETS = [
     ],
     "title": "Living vs Non-living",
     "titleEn": "Living vs Non-living",
-    "speakZh": [
-      "Living",
-      "Not alive"
-    ],
     "left": {
       "key": "living",
       "name": "Living",
@@ -35,7 +31,8 @@ window.SORT_SETS = [
         "en": "Cat",
         "side": "left",
         "why": "Grows and eats",
-        "whyEn": "Grows and eats"
+        "whyEn": "Grows and eats",
+        "speakEn": "A cat is a living thing."
       },
       {
         "emoji": "🐶",
@@ -43,7 +40,8 @@ window.SORT_SETS = [
         "en": "Dog",
         "side": "left",
         "why": "Grows and eats",
-        "whyEn": "Grows and eats"
+        "whyEn": "Grows and eats",
+        "speakEn": "A dog is a living thing."
       },
       {
         "emoji": "🐰",
@@ -51,7 +49,8 @@ window.SORT_SETS = [
         "en": "Rabbit",
         "side": "left",
         "why": "Grows and eats",
-        "whyEn": "Grows and eats"
+        "whyEn": "Grows and eats",
+        "speakEn": "A rabbit is a living thing."
       },
       {
         "emoji": "🐟",
@@ -59,7 +58,8 @@ window.SORT_SETS = [
         "en": "Fish",
         "side": "left",
         "why": "Grows and eats",
-        "whyEn": "Grows and eats"
+        "whyEn": "Grows and eats",
+        "speakEn": "A fish is a living thing."
       },
       {
         "emoji": "🐦",
@@ -67,7 +67,8 @@ window.SORT_SETS = [
         "en": "Bird",
         "side": "left",
         "why": "Grows and eats",
-        "whyEn": "Grows and eats"
+        "whyEn": "Grows and eats",
+        "speakEn": "A bird is a living thing."
       },
       {
         "emoji": "🐸",
@@ -75,7 +76,8 @@ window.SORT_SETS = [
         "en": "Frog",
         "side": "left",
         "why": "Grows and eats bugs",
-        "whyEn": "Grows and eats bugs"
+        "whyEn": "Grows and eats bugs",
+        "speakEn": "A frog is a living thing."
       },
       {
         "emoji": "🐜",
@@ -83,7 +85,8 @@ window.SORT_SETS = [
         "en": "Ant",
         "side": "left",
         "why": "Grows and finds food",
-        "whyEn": "Grows and finds food"
+        "whyEn": "Grows and finds food",
+        "speakEn": "An ant is a living thing."
       },
       {
         "emoji": "🌳",
@@ -91,7 +94,8 @@ window.SORT_SETS = [
         "en": "Tree",
         "side": "left",
         "why": "Grows and drinks water",
-        "whyEn": "Grows and drinks water"
+        "whyEn": "Grows and drinks water",
+        "speakEn": "A tree is a living thing."
       },
       {
         "emoji": "🌻",
@@ -99,7 +103,8 @@ window.SORT_SETS = [
         "en": "Sunflower",
         "side": "left",
         "why": "Grows with sunlight",
-        "whyEn": "Grows with sunlight"
+        "whyEn": "Grows with sunlight",
+        "speakEn": "A sunflower is a living thing."
       },
       {
         "emoji": "🪑",
@@ -107,7 +112,8 @@ window.SORT_SETS = [
         "en": "Chair",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "A chair is not alive."
       },
       {
         "emoji": "🚗",
@@ -115,7 +121,8 @@ window.SORT_SETS = [
         "en": "Car",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "A car is not alive."
       },
       {
         "emoji": "🍽️",
@@ -123,7 +130,8 @@ window.SORT_SETS = [
         "en": "Dishes",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "Dishes are not alive."
       },
       {
         "emoji": "🏠",
@@ -131,7 +139,8 @@ window.SORT_SETS = [
         "en": "House",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "A house is not alive."
       },
       {
         "emoji": "👕",
@@ -139,7 +148,8 @@ window.SORT_SETS = [
         "en": "Clothes",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "Clothes are not alive."
       },
       {
         "emoji": "🛏️",
@@ -147,7 +157,8 @@ window.SORT_SETS = [
         "en": "Bed",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "A bed is not alive."
       },
       {
         "emoji": "🚌",
@@ -155,7 +166,8 @@ window.SORT_SETS = [
         "en": "Bus",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "A bus is not alive."
       },
       {
         "emoji": "⚽",
@@ -163,7 +175,8 @@ window.SORT_SETS = [
         "en": "Ball",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "A ball is not alive."
       },
       {
         "emoji": "📚",
@@ -171,7 +184,8 @@ window.SORT_SETS = [
         "en": "Book",
         "side": "right",
         "why": "Does not grow",
-        "whyEn": "Does not grow"
+        "whyEn": "Does not grow",
+        "speakEn": "A book is not alive."
       }
     ]
   },
@@ -206,7 +220,8 @@ window.SORT_SETS = [
         "en": "Cat",
         "side": "left",
         "why": "Moves by running",
-        "whyEn": "Moves by running"
+        "whyEn": "Moves by running",
+        "speakEn": "A cat is an animal."
       },
       {
         "emoji": "🐶",
@@ -214,7 +229,8 @@ window.SORT_SETS = [
         "en": "Dog",
         "side": "left",
         "why": "Moves by running",
-        "whyEn": "Moves by running"
+        "whyEn": "Moves by running",
+        "speakEn": "A dog is an animal."
       },
       {
         "emoji": "🐟",
@@ -222,7 +238,8 @@ window.SORT_SETS = [
         "en": "Fish",
         "side": "left",
         "why": "Moves by swimming",
-        "whyEn": "Moves by swimming"
+        "whyEn": "Moves by swimming",
+        "speakEn": "A fish is an animal."
       },
       {
         "emoji": "🐦",
@@ -230,7 +247,8 @@ window.SORT_SETS = [
         "en": "Bird",
         "side": "left",
         "why": "Moves by flying",
-        "whyEn": "Moves by flying"
+        "whyEn": "Moves by flying",
+        "speakEn": "A bird is an animal."
       },
       {
         "emoji": "🐜",
@@ -238,7 +256,8 @@ window.SORT_SETS = [
         "en": "Ant",
         "side": "left",
         "why": "Moves by crawling",
-        "whyEn": "Moves by crawling"
+        "whyEn": "Moves by crawling",
+        "speakEn": "An ant is an animal."
       },
       {
         "emoji": "🐰",
@@ -246,7 +265,8 @@ window.SORT_SETS = [
         "en": "Rabbit",
         "side": "left",
         "why": "Moves by jumping",
-        "whyEn": "Moves by jumping"
+        "whyEn": "Moves by jumping",
+        "speakEn": "A rabbit is an animal."
       },
       {
         "emoji": "🐸",
@@ -254,7 +274,8 @@ window.SORT_SETS = [
         "en": "Frog",
         "side": "left",
         "why": "Moves by jumping",
-        "whyEn": "Moves by jumping"
+        "whyEn": "Moves by jumping",
+        "speakEn": "A frog is an animal."
       },
       {
         "emoji": "🐻",
@@ -262,7 +283,8 @@ window.SORT_SETS = [
         "en": "Bear",
         "side": "left",
         "why": "Moves by walking",
-        "whyEn": "Moves by walking"
+        "whyEn": "Moves by walking",
+        "speakEn": "A bear is an animal."
       },
       {
         "emoji": "🐼",
@@ -270,7 +292,8 @@ window.SORT_SETS = [
         "en": "Panda",
         "side": "left",
         "why": "Moves by walking",
-        "whyEn": "Moves by walking"
+        "whyEn": "Moves by walking",
+        "speakEn": "A panda is an animal."
       },
       {
         "emoji": "🦋",
@@ -278,7 +301,8 @@ window.SORT_SETS = [
         "en": "Butterfly",
         "side": "left",
         "why": "Moves by flying",
-        "whyEn": "Moves by flying"
+        "whyEn": "Moves by flying",
+        "speakEn": "A butterfly is an animal."
       },
       {
         "emoji": "🌳",
@@ -286,7 +310,8 @@ window.SORT_SETS = [
         "en": "Tree",
         "side": "right",
         "why": "Grows in soil",
-        "whyEn": "Grows in soil"
+        "whyEn": "Grows in soil",
+        "speakEn": "A tree is a plant."
       },
       {
         "emoji": "🌲",
@@ -294,7 +319,8 @@ window.SORT_SETS = [
         "en": "Pine tree",
         "side": "right",
         "why": "Grows in soil",
-        "whyEn": "Grows in soil"
+        "whyEn": "Grows in soil",
+        "speakEn": "A pine tree is a plant."
       },
       {
         "emoji": "🌻",
@@ -302,7 +328,8 @@ window.SORT_SETS = [
         "en": "Sunflower",
         "side": "right",
         "why": "Grows in soil",
-        "whyEn": "Grows in soil"
+        "whyEn": "Grows in soil",
+        "speakEn": "A sunflower is a plant."
       },
       {
         "emoji": "🌱",
@@ -310,7 +337,8 @@ window.SORT_SETS = [
         "en": "Sprout",
         "side": "right",
         "why": "Grows in soil",
-        "whyEn": "Grows in soil"
+        "whyEn": "Grows in soil",
+        "speakEn": "A sprout is a plant."
       },
       {
         "emoji": "🍀",
@@ -318,7 +346,8 @@ window.SORT_SETS = [
         "en": "Clover",
         "side": "right",
         "why": "Grows in soil",
-        "whyEn": "Grows in soil"
+        "whyEn": "Grows in soil",
+        "speakEn": "A clover is a plant."
       },
       {
         "emoji": "🌵",
@@ -326,7 +355,8 @@ window.SORT_SETS = [
         "en": "Cactus",
         "side": "right",
         "why": "Grows in sandy soil",
-        "whyEn": "Grows in sandy soil"
+        "whyEn": "Grows in sandy soil",
+        "speakEn": "A cactus is a plant."
       },
       {
         "emoji": "🌷",
@@ -334,7 +364,8 @@ window.SORT_SETS = [
         "en": "Tulip",
         "side": "right",
         "why": "Grows in soil",
-        "whyEn": "Grows in soil"
+        "whyEn": "Grows in soil",
+        "speakEn": "A tulip is a plant."
       },
       {
         "emoji": "🌹",
@@ -342,7 +373,8 @@ window.SORT_SETS = [
         "en": "Rose",
         "side": "right",
         "why": "Grows in soil",
-        "whyEn": "Grows in soil"
+        "whyEn": "Grows in soil",
+        "speakEn": "A rose is a plant."
       },
       {
         "emoji": "🪴",
@@ -350,7 +382,8 @@ window.SORT_SETS = [
         "en": "Potted plant",
         "side": "right",
         "why": "Grows in a pot",
-        "whyEn": "Grows in a pot"
+        "whyEn": "Grows in a pot",
+        "speakEn": "A potted plant is a plant."
       },
       {
         "emoji": "🌾",
@@ -358,7 +391,8 @@ window.SORT_SETS = [
         "en": "Rice plant",
         "side": "right",
         "why": "Grows in a field",
-        "whyEn": "Grows in a field"
+        "whyEn": "Grows in a field",
+        "speakEn": "A rice plant is a plant."
       }
     ]
   },
@@ -393,7 +427,8 @@ window.SORT_SETS = [
         "en": "Car",
         "side": "left",
         "why": "Carries people",
-        "whyEn": "Carries people"
+        "whyEn": "Carries people",
+        "speakEn": "A car is a vehicle."
       },
       {
         "emoji": "🚌",
@@ -401,7 +436,8 @@ window.SORT_SETS = [
         "en": "Bus",
         "side": "left",
         "why": "Carries many people",
-        "whyEn": "Carries many people"
+        "whyEn": "Carries many people",
+        "speakEn": "A bus is a vehicle."
       },
       {
         "emoji": "🚂",
@@ -409,7 +445,8 @@ window.SORT_SETS = [
         "en": "Train",
         "side": "left",
         "why": "Carries many people",
-        "whyEn": "Carries many people"
+        "whyEn": "Carries many people",
+        "speakEn": "A train is a vehicle."
       },
       {
         "emoji": "✈️",
@@ -417,7 +454,8 @@ window.SORT_SETS = [
         "en": "Plane",
         "side": "left",
         "why": "Carries people in the air",
-        "whyEn": "Carries people in the air"
+        "whyEn": "Carries people in the air",
+        "speakEn": "A plane is a vehicle."
       },
       {
         "emoji": "🚢",
@@ -425,7 +463,8 @@ window.SORT_SETS = [
         "en": "Ship",
         "side": "left",
         "why": "Carries people on water",
-        "whyEn": "Carries people on water"
+        "whyEn": "Carries people on water",
+        "speakEn": "A ship is a vehicle."
       },
       {
         "emoji": "🚲",
@@ -433,7 +472,8 @@ window.SORT_SETS = [
         "en": "Bicycle",
         "side": "left",
         "why": "You ride it",
-        "whyEn": "You ride it"
+        "whyEn": "You ride it",
+        "speakEn": "A bicycle is a vehicle."
       },
       {
         "emoji": "🚕",
@@ -441,7 +481,8 @@ window.SORT_SETS = [
         "en": "Taxi",
         "side": "left",
         "why": "Carries people",
-        "whyEn": "Carries people"
+        "whyEn": "Carries people",
+        "speakEn": "A taxi is a vehicle."
       },
       {
         "emoji": "🏍️",
@@ -449,7 +490,8 @@ window.SORT_SETS = [
         "en": "Motorcycle",
         "side": "left",
         "why": "You ride it",
-        "whyEn": "You ride it"
+        "whyEn": "You ride it",
+        "speakEn": "A motorcycle is a vehicle."
       },
       {
         "emoji": "🚇",
@@ -457,7 +499,8 @@ window.SORT_SETS = [
         "en": "Subway",
         "side": "left",
         "why": "Carries many people",
-        "whyEn": "Carries many people"
+        "whyEn": "Carries many people",
+        "speakEn": "A subway is a vehicle."
       },
       {
         "emoji": "🚁",
@@ -465,7 +508,8 @@ window.SORT_SETS = [
         "en": "Helicopter",
         "side": "left",
         "why": "Carries people in the air",
-        "whyEn": "Carries people in the air"
+        "whyEn": "Carries people in the air",
+        "speakEn": "A helicopter is a vehicle."
       },
       {
         "emoji": "🪑",
@@ -473,7 +517,8 @@ window.SORT_SETS = [
         "en": "Chair",
         "side": "right",
         "why": "Used at home for sitting",
-        "whyEn": "Used at home for sitting"
+        "whyEn": "Used at home for sitting",
+        "speakEn": "A chair is a household item."
       },
       {
         "emoji": "🛏️",
@@ -481,7 +526,8 @@ window.SORT_SETS = [
         "en": "Bed",
         "side": "right",
         "why": "Used at home for sleeping",
-        "whyEn": "Used at home for sleeping"
+        "whyEn": "Used at home for sleeping",
+        "speakEn": "A bed is a household item."
       },
       {
         "emoji": "🛋️",
@@ -489,7 +535,8 @@ window.SORT_SETS = [
         "en": "Sofa",
         "side": "right",
         "why": "Used at home for sitting",
-        "whyEn": "Used at home for sitting"
+        "whyEn": "Used at home for sitting",
+        "speakEn": "A sofa is a household item."
       },
       {
         "emoji": "🪞",
@@ -497,7 +544,8 @@ window.SORT_SETS = [
         "en": "Mirror",
         "side": "right",
         "why": "Used at home to see yourself",
-        "whyEn": "Used at home to see yourself"
+        "whyEn": "Used at home to see yourself",
+        "speakEn": "A mirror is a household item."
       },
       {
         "emoji": "📺",
@@ -505,7 +553,8 @@ window.SORT_SETS = [
         "en": "TV",
         "side": "right",
         "why": "Watched at home",
-        "whyEn": "Watched at home"
+        "whyEn": "Watched at home",
+        "speakEn": "A TV is a household item."
       },
       {
         "emoji": "🍽️",
@@ -513,7 +562,8 @@ window.SORT_SETS = [
         "en": "Dishes",
         "side": "right",
         "why": "Used at home for eating",
-        "whyEn": "Used at home for eating"
+        "whyEn": "Used at home for eating",
+        "speakEn": "Dishes are household items."
       },
       {
         "emoji": "🧼",
@@ -521,7 +571,8 @@ window.SORT_SETS = [
         "en": "Soap",
         "side": "right",
         "why": "Used at home to wash hands",
-        "whyEn": "Used at home to wash hands"
+        "whyEn": "Used at home to wash hands",
+        "speakEn": "Soap is a household item."
       },
       {
         "emoji": "🪥",
@@ -529,7 +580,8 @@ window.SORT_SETS = [
         "en": "Toothbrush",
         "side": "right",
         "why": "Used at home to brush teeth",
-        "whyEn": "Used at home to brush teeth"
+        "whyEn": "Used at home to brush teeth",
+        "speakEn": "A toothbrush is a household item."
       },
       {
         "emoji": "🗑️",
@@ -537,7 +589,8 @@ window.SORT_SETS = [
         "en": "Trash can",
         "side": "right",
         "why": "Used at home for trash",
-        "whyEn": "Used at home for trash"
+        "whyEn": "Used at home for trash",
+        "speakEn": "A trash can is a household item."
       },
       {
         "emoji": "🛁",
@@ -545,7 +598,8 @@ window.SORT_SETS = [
         "en": "Bathtub",
         "side": "right",
         "why": "Used at home for baths",
-        "whyEn": "Used at home for baths"
+        "whyEn": "Used at home for baths",
+        "speakEn": "A bathtub is a household item."
       }
     ]
   },
@@ -580,7 +634,8 @@ window.SORT_SETS = [
         "en": "Dog",
         "side": "left",
         "why": "Lives on land",
-        "whyEn": "Lives on land"
+        "whyEn": "Lives on land",
+        "speakEn": "A dog is a land animal."
       },
       {
         "emoji": "🐱",
@@ -588,7 +643,8 @@ window.SORT_SETS = [
         "en": "Cat",
         "side": "left",
         "why": "Lives on land",
-        "whyEn": "Lives on land"
+        "whyEn": "Lives on land",
+        "speakEn": "A cat is a land animal."
       },
       {
         "emoji": "🐒",
@@ -596,7 +652,8 @@ window.SORT_SETS = [
         "en": "Monkey",
         "side": "left",
         "why": "Climbs trees",
-        "whyEn": "Climbs trees"
+        "whyEn": "Climbs trees",
+        "speakEn": "A monkey is a land animal."
       },
       {
         "emoji": "🐘",
@@ -604,7 +661,8 @@ window.SORT_SETS = [
         "en": "Elephant",
         "side": "left",
         "why": "Walks on land",
-        "whyEn": "Walks on land"
+        "whyEn": "Walks on land",
+        "speakEn": "An elephant is a land animal."
       },
       {
         "emoji": "🦁",
@@ -612,7 +670,8 @@ window.SORT_SETS = [
         "en": "Lion",
         "side": "left",
         "why": "Lives on land",
-        "whyEn": "Lives on land"
+        "whyEn": "Lives on land",
+        "speakEn": "A lion is a land animal."
       },
       {
         "emoji": "🐻",
@@ -620,7 +679,8 @@ window.SORT_SETS = [
         "en": "Bear",
         "side": "left",
         "why": "Walks on land",
-        "whyEn": "Walks on land"
+        "whyEn": "Walks on land",
+        "speakEn": "A bear is a land animal."
       },
       {
         "emoji": "🐰",
@@ -628,7 +688,8 @@ window.SORT_SETS = [
         "en": "Rabbit",
         "side": "left",
         "why": "Hops on land",
-        "whyEn": "Hops on land"
+        "whyEn": "Hops on land",
+        "speakEn": "A rabbit is a land animal."
       },
       {
         "emoji": "🐴",
@@ -636,7 +697,8 @@ window.SORT_SETS = [
         "en": "Horse",
         "side": "left",
         "why": "Lives on land",
-        "whyEn": "Lives on land"
+        "whyEn": "Lives on land",
+        "speakEn": "A horse is a land animal."
       },
       {
         "emoji": "🐷",
@@ -644,7 +706,8 @@ window.SORT_SETS = [
         "en": "Pig",
         "side": "left",
         "why": "Walks on land",
-        "whyEn": "Walks on land"
+        "whyEn": "Walks on land",
+        "speakEn": "A pig is a land animal."
       },
       {
         "emoji": "🦊",
@@ -652,7 +715,8 @@ window.SORT_SETS = [
         "en": "Fox",
         "side": "left",
         "why": "Lives on land",
-        "whyEn": "Lives on land"
+        "whyEn": "Lives on land",
+        "speakEn": "A fox is a land animal."
       },
       {
         "emoji": "🐟",
@@ -660,7 +724,8 @@ window.SORT_SETS = [
         "en": "Fish",
         "side": "right",
         "why": "Lives in water",
-        "whyEn": "Lives in water"
+        "whyEn": "Lives in water",
+        "speakEn": "A fish is an ocean animal."
       },
       {
         "emoji": "🐠",
@@ -668,7 +733,8 @@ window.SORT_SETS = [
         "en": "Tropical fish",
         "side": "right",
         "why": "Lives in water",
-        "whyEn": "Lives in water"
+        "whyEn": "Lives in water",
+        "speakEn": "A tropical fish is an ocean animal."
       },
       {
         "emoji": "🐬",
@@ -676,7 +742,8 @@ window.SORT_SETS = [
         "en": "Dolphin",
         "side": "right",
         "why": "Lives in water",
-        "whyEn": "Lives in water"
+        "whyEn": "Lives in water",
+        "speakEn": "A dolphin is an ocean animal."
       },
       {
         "emoji": "🐳",
@@ -684,7 +751,8 @@ window.SORT_SETS = [
         "en": "Whale",
         "side": "right",
         "why": "Lives in water",
-        "whyEn": "Lives in water"
+        "whyEn": "Lives in water",
+        "speakEn": "A whale is an ocean animal."
       },
       {
         "emoji": "🐙",
@@ -692,7 +760,8 @@ window.SORT_SETS = [
         "en": "Octopus",
         "side": "right",
         "why": "Lives in water",
-        "whyEn": "Lives in water"
+        "whyEn": "Lives in water",
+        "speakEn": "An octopus is an ocean animal."
       },
       {
         "emoji": "🦑",
@@ -700,7 +769,8 @@ window.SORT_SETS = [
         "en": "Squid",
         "side": "right",
         "why": "Lives in water",
-        "whyEn": "Lives in water"
+        "whyEn": "Lives in water",
+        "speakEn": "A squid is an ocean animal."
       },
       {
         "emoji": "🦈",
@@ -708,7 +778,8 @@ window.SORT_SETS = [
         "en": "Shark",
         "side": "right",
         "why": "Lives in water",
-        "whyEn": "Lives in water"
+        "whyEn": "Lives in water",
+        "speakEn": "A shark is an ocean animal."
       },
       {
         "emoji": "🦐",
@@ -716,7 +787,8 @@ window.SORT_SETS = [
         "en": "Shrimp",
         "side": "right",
         "why": "Lives in water",
-        "whyEn": "Lives in water"
+        "whyEn": "Lives in water",
+        "speakEn": "A shrimp is an ocean animal."
       }
     ]
   },
@@ -751,7 +823,8 @@ window.SORT_SETS = [
         "en": "Apple",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "An apple is a fruit."
       },
       {
         "emoji": "🍌",
@@ -759,7 +832,8 @@ window.SORT_SETS = [
         "en": "Banana",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "A banana is a fruit."
       },
       {
         "emoji": "🍇",
@@ -767,7 +841,8 @@ window.SORT_SETS = [
         "en": "Grapes",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "Grapes are fruit."
       },
       {
         "emoji": "🍓",
@@ -775,7 +850,8 @@ window.SORT_SETS = [
         "en": "Strawberry",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "A strawberry is a fruit."
       },
       {
         "emoji": "🍊",
@@ -783,7 +859,8 @@ window.SORT_SETS = [
         "en": "Orange",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "An orange is a fruit."
       },
       {
         "emoji": "🍉",
@@ -791,7 +868,8 @@ window.SORT_SETS = [
         "en": "Watermelon",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "A watermelon is a fruit."
       },
       {
         "emoji": "🍒",
@@ -799,7 +877,8 @@ window.SORT_SETS = [
         "en": "Cherry",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "A cherry is a fruit."
       },
       {
         "emoji": "🍑",
@@ -807,7 +886,8 @@ window.SORT_SETS = [
         "en": "Peach",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "A peach is a fruit."
       },
       {
         "emoji": "🥝",
@@ -815,7 +895,8 @@ window.SORT_SETS = [
         "en": "Kiwi",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "A kiwi is a fruit."
       },
       {
         "emoji": "🍍",
@@ -823,7 +904,8 @@ window.SORT_SETS = [
         "en": "Pineapple",
         "side": "left",
         "why": "Sweet · eaten raw",
-        "whyEn": "Sweet · eaten raw"
+        "whyEn": "Sweet · eaten raw",
+        "speakEn": "A pineapple is a fruit."
       },
       {
         "emoji": "🥕",
@@ -831,7 +913,8 @@ window.SORT_SETS = [
         "en": "Carrot",
         "side": "right",
         "why": "We eat the root",
-        "whyEn": "We eat the root"
+        "whyEn": "We eat the root",
+        "speakEn": "A carrot is a vegetable."
       },
       {
         "emoji": "🥦",
@@ -839,7 +922,8 @@ window.SORT_SETS = [
         "en": "Broccoli",
         "side": "right",
         "why": "We eat the flower",
-        "whyEn": "We eat the flower"
+        "whyEn": "We eat the flower",
+        "speakEn": "Broccoli is a vegetable."
       },
       {
         "emoji": "🥬",
@@ -847,7 +931,8 @@ window.SORT_SETS = [
         "en": "Cabbage",
         "side": "right",
         "why": "We eat the leaves",
-        "whyEn": "We eat the leaves"
+        "whyEn": "We eat the leaves",
+        "speakEn": "Cabbage is a vegetable."
       },
       {
         "emoji": "🥔",
@@ -855,7 +940,8 @@ window.SORT_SETS = [
         "en": "Potato",
         "side": "right",
         "why": "We eat the tuber",
-        "whyEn": "We eat the tuber"
+        "whyEn": "We eat the tuber",
+        "speakEn": "A potato is a vegetable."
       },
       {
         "emoji": "🧅",
@@ -863,7 +949,8 @@ window.SORT_SETS = [
         "en": "Onion",
         "side": "right",
         "why": "We eat the bulb",
-        "whyEn": "We eat the bulb"
+        "whyEn": "We eat the bulb",
+        "speakEn": "An onion is a vegetable."
       },
       {
         "emoji": "🥒",
@@ -871,7 +958,8 @@ window.SORT_SETS = [
         "en": "Cucumber",
         "side": "right",
         "why": "Often cooked",
-        "whyEn": "Often cooked"
+        "whyEn": "Often cooked",
+        "speakEn": "A cucumber is a vegetable."
       },
       {
         "emoji": "🌽",
@@ -879,7 +967,8 @@ window.SORT_SETS = [
         "en": "Corn",
         "side": "right",
         "why": "Often cooked",
-        "whyEn": "Often cooked"
+        "whyEn": "Often cooked",
+        "speakEn": "Corn is a vegetable."
       },
       {
         "emoji": "🍆",
@@ -887,7 +976,8 @@ window.SORT_SETS = [
         "en": "Eggplant",
         "side": "right",
         "why": "Often cooked",
-        "whyEn": "Often cooked"
+        "whyEn": "Often cooked",
+        "speakEn": "An eggplant is a vegetable."
       },
       {
         "emoji": "🧄",
@@ -895,7 +985,8 @@ window.SORT_SETS = [
         "en": "Garlic",
         "side": "right",
         "why": "Often cooked",
-        "whyEn": "Often cooked"
+        "whyEn": "Often cooked",
+        "speakEn": "Garlic is a vegetable."
       }
     ]
   },
@@ -934,7 +1025,8 @@ window.SORT_SETS = [
         "en": "Plane",
         "side": "left",
         "why": "Flies in the sky",
-        "whyEn": "Flies in the sky"
+        "whyEn": "Flies in the sky",
+        "speakEn": "A plane flies in the sky."
       },
       {
         "emoji": "🚁",
@@ -942,7 +1034,8 @@ window.SORT_SETS = [
         "en": "Helicopter",
         "side": "left",
         "why": "Flies in the sky",
-        "whyEn": "Flies in the sky"
+        "whyEn": "Flies in the sky",
+        "speakEn": "A helicopter flies in the sky."
       },
       {
         "emoji": "🚀",
@@ -950,7 +1043,8 @@ window.SORT_SETS = [
         "en": "Rocket",
         "side": "left",
         "why": "Flies in the sky",
-        "whyEn": "Flies in the sky"
+        "whyEn": "Flies in the sky",
+        "speakEn": "A rocket flies in the sky."
       },
       {
         "emoji": "🛩️",
@@ -958,7 +1052,8 @@ window.SORT_SETS = [
         "en": "Little plane",
         "side": "left",
         "why": "Flies in the sky",
-        "whyEn": "Flies in the sky"
+        "whyEn": "Flies in the sky",
+        "speakEn": "A little plane flies in the sky."
       },
       {
         "emoji": "🚗",
@@ -966,7 +1061,8 @@ window.SORT_SETS = [
         "en": "Car",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "A car goes on the ground."
       },
       {
         "emoji": "🚌",
@@ -974,7 +1070,8 @@ window.SORT_SETS = [
         "en": "Bus",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "A bus goes on the ground."
       },
       {
         "emoji": "🚂",
@@ -982,7 +1079,8 @@ window.SORT_SETS = [
         "en": "Train",
         "side": "right",
         "why": "Runs on rails",
-        "whyEn": "Runs on rails"
+        "whyEn": "Runs on rails",
+        "speakEn": "A train goes on the ground."
       },
       {
         "emoji": "🚚",
@@ -990,7 +1088,8 @@ window.SORT_SETS = [
         "en": "Truck",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "A truck goes on the ground."
       },
       {
         "emoji": "🏍️",
@@ -998,7 +1097,8 @@ window.SORT_SETS = [
         "en": "Motorcycle",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "A motorcycle goes on the ground."
       },
       {
         "emoji": "🚕",
@@ -1006,7 +1106,8 @@ window.SORT_SETS = [
         "en": "Taxi",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "A taxi goes on the ground."
       },
       {
         "emoji": "🚑",
@@ -1014,7 +1115,8 @@ window.SORT_SETS = [
         "en": "Ambulance",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "An ambulance goes on the ground."
       },
       {
         "emoji": "🚒",
@@ -1022,7 +1124,8 @@ window.SORT_SETS = [
         "en": "Fire truck",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "A fire truck goes on the ground."
       },
       {
         "emoji": "🚜",
@@ -1030,7 +1133,8 @@ window.SORT_SETS = [
         "en": "Tractor",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "A tractor goes on the ground."
       },
       {
         "emoji": "🚲",
@@ -1038,7 +1142,8 @@ window.SORT_SETS = [
         "en": "Bicycle",
         "side": "right",
         "why": "Runs on roads",
-        "whyEn": "Runs on roads"
+        "whyEn": "Runs on roads",
+        "speakEn": "A bicycle goes on the ground."
       }
     ]
   },
@@ -1072,160 +1177,180 @@ window.SORT_SETS = [
         "zh": "Bread",
         "en": "Bread",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat bread."
       },
       {
         "emoji": "🥛",
         "zh": "Milk",
         "en": "Milk",
         "side": "left",
-        "why": "Drunk",
-        "whyEn": "Drunk"
+        "why": "You drink it",
+        "whyEn": "You drink it",
+        "speakEn": "You drink milk."
       },
       {
         "emoji": "🥚",
         "zh": "Egg",
         "en": "Egg",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat an egg."
       },
       {
         "emoji": "🍚",
         "zh": "Rice",
         "en": "Rice",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat rice."
       },
       {
         "emoji": "🍜",
         "zh": "Noodles",
         "en": "Noodles",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat noodles."
       },
       {
         "emoji": "🍪",
         "zh": "Cookie",
         "en": "Cookie",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat a cookie."
       },
       {
         "emoji": "🎂",
         "zh": "Cake",
         "en": "Cake",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat cake."
       },
       {
         "emoji": "🍫",
         "zh": "Chocolate",
         "en": "Chocolate",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat chocolate."
       },
       {
         "emoji": "🍬",
         "zh": "Candy",
         "en": "Candy",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat candy."
       },
       {
         "emoji": "🥪",
         "zh": "Sandwich",
         "en": "Sandwich",
         "side": "left",
-        "why": "Eaten",
-        "whyEn": "Eaten"
+        "why": "You eat it",
+        "whyEn": "You eat it",
+        "speakEn": "You eat a sandwich."
       },
       {
         "emoji": "👕",
         "zh": "T-shirt",
         "en": "T-shirt",
         "side": "right",
-        "why": "Worn on the body",
-        "whyEn": "Worn on the body"
+        "why": "You wear it on your body",
+        "whyEn": "You wear it on your body",
+        "speakEn": "You wear a T-shirt."
       },
       {
         "emoji": "👖",
         "zh": "Pants",
         "en": "Pants",
         "side": "right",
-        "why": "Worn on legs",
-        "whyEn": "Worn on legs"
+        "why": "You wear them on your legs",
+        "whyEn": "You wear them on your legs",
+        "speakEn": "You wear pants."
       },
       {
         "emoji": "🧥",
         "zh": "Coat",
         "en": "Coat",
         "side": "right",
-        "why": "Worn on the body",
-        "whyEn": "Worn on the body"
+        "why": "You wear it on your body",
+        "whyEn": "You wear it on your body",
+        "speakEn": "You wear a coat."
       },
       {
         "emoji": "👟",
         "zh": "Shoes",
         "en": "Shoes",
         "side": "right",
-        "why": "Worn on feet",
-        "whyEn": "Worn on feet"
+        "why": "You wear them on your feet",
+        "whyEn": "You wear them on your feet",
+        "speakEn": "You wear shoes."
       },
       {
         "emoji": "🧢",
         "zh": "Hat",
         "en": "Hat",
         "side": "right",
-        "why": "Worn on the head",
-        "whyEn": "Worn on the head"
+        "why": "You wear it on your head",
+        "whyEn": "You wear it on your head",
+        "speakEn": "You wear a hat."
       },
       {
         "emoji": "🧦",
         "zh": "Socks",
         "en": "Socks",
         "side": "right",
-        "why": "Worn on feet",
-        "whyEn": "Worn on feet"
+        "why": "You wear them on your feet",
+        "whyEn": "You wear them on your feet",
+        "speakEn": "You wear socks."
       },
       {
         "emoji": "👗",
         "zh": "Skirt",
         "en": "Skirt",
         "side": "right",
-        "why": "Worn on the body",
-        "whyEn": "Worn on the body"
+        "why": "You wear it on your body",
+        "whyEn": "You wear it on your body",
+        "speakEn": "You wear a skirt."
       },
       {
         "emoji": "🧤",
         "zh": "Gloves",
         "en": "Gloves",
         "side": "right",
-        "why": "Worn on hands",
-        "whyEn": "Worn on hands"
+        "why": "You wear them on your hands",
+        "whyEn": "You wear them on your hands",
+        "speakEn": "You wear gloves."
       },
       {
         "emoji": "🧣",
         "zh": "Scarf",
         "en": "Scarf",
         "side": "right",
-        "why": "Worn around the neck",
-        "whyEn": "Worn around the neck"
+        "why": "You wear it around your neck",
+        "whyEn": "You wear it around your neck",
+        "speakEn": "You wear a scarf."
       },
       {
         "emoji": "🥾",
         "zh": "Boots",
         "en": "Boots",
         "side": "right",
-        "why": "Worn on feet",
-        "whyEn": "Worn on feet"
+        "why": "You wear them on your feet",
+        "whyEn": "You wear them on your feet",
+        "speakEn": "You wear boots."
       }
     ]
   },
@@ -1260,7 +1385,8 @@ window.SORT_SETS = [
         "en": "Sun",
         "side": "left",
         "why": "Is hot",
-        "whyEn": "Is hot"
+        "whyEn": "Is hot",
+        "speakEn": "The sun is hot."
       },
       {
         "emoji": "🔥",
@@ -1268,7 +1394,8 @@ window.SORT_SETS = [
         "en": "Fire",
         "side": "left",
         "why": "Is hot",
-        "whyEn": "Is hot"
+        "whyEn": "Is hot",
+        "speakEn": "Fire is hot."
       },
       {
         "emoji": "🍲",
@@ -1276,7 +1403,8 @@ window.SORT_SETS = [
         "en": "Hot soup",
         "side": "left",
         "why": "Is hot",
-        "whyEn": "Is hot"
+        "whyEn": "Is hot",
+        "speakEn": "The soup is hot."
       },
       {
         "emoji": "♨️",
@@ -1284,7 +1412,8 @@ window.SORT_SETS = [
         "en": "Hot spring",
         "side": "left",
         "why": "Water is hot",
-        "whyEn": "Water is hot"
+        "whyEn": "Water is hot",
+        "speakEn": "The hot spring is hot."
       },
       {
         "emoji": "🧊",
@@ -1292,7 +1421,8 @@ window.SORT_SETS = [
         "en": "Ice cube",
         "side": "right",
         "why": "Is cold",
-        "whyEn": "Is cold"
+        "whyEn": "Is cold",
+        "speakEn": "An ice cube is cold."
       },
       {
         "emoji": "❄️",
@@ -1300,7 +1430,8 @@ window.SORT_SETS = [
         "en": "Snowflake",
         "side": "right",
         "why": "Is cold",
-        "whyEn": "Is cold"
+        "whyEn": "Is cold",
+        "speakEn": "A snowflake is cold."
       },
       {
         "emoji": "🍦",
@@ -1308,7 +1439,8 @@ window.SORT_SETS = [
         "en": "Ice cream",
         "side": "right",
         "why": "Is cold",
-        "whyEn": "Is cold"
+        "whyEn": "Is cold",
+        "speakEn": "Ice cream is cold."
       },
       {
         "emoji": "🌨️",
@@ -1316,7 +1448,8 @@ window.SORT_SETS = [
         "en": "Snowing",
         "side": "right",
         "why": "Weather is cold",
-        "whyEn": "Weather is cold"
+        "whyEn": "Weather is cold",
+        "speakEn": "It is cold when it snows."
       }
     ]
   },
@@ -1351,7 +1484,8 @@ window.SORT_SETS = [
         "en": "Coat",
         "side": "left",
         "why": "For cold days",
-        "whyEn": "For cold days"
+        "whyEn": "For cold days",
+        "speakEn": "You wear a coat in winter."
       },
       {
         "emoji": "🧣",
@@ -1359,7 +1493,8 @@ window.SORT_SETS = [
         "en": "Scarf",
         "side": "left",
         "why": "For cold days",
-        "whyEn": "For cold days"
+        "whyEn": "For cold days",
+        "speakEn": "You wear a scarf in winter."
       },
       {
         "emoji": "🧤",
@@ -1367,7 +1502,8 @@ window.SORT_SETS = [
         "en": "Gloves",
         "side": "left",
         "why": "For cold days",
-        "whyEn": "For cold days"
+        "whyEn": "For cold days",
+        "speakEn": "You wear gloves in winter."
       },
       {
         "emoji": "🥾",
@@ -1375,7 +1511,8 @@ window.SORT_SETS = [
         "en": "Boots",
         "side": "left",
         "why": "For cold days",
-        "whyEn": "For cold days"
+        "whyEn": "For cold days",
+        "speakEn": "You wear boots in winter."
       },
       {
         "emoji": "👕",
@@ -1383,7 +1520,8 @@ window.SORT_SETS = [
         "en": "T-shirt",
         "side": "right",
         "why": "For hot days",
-        "whyEn": "For hot days"
+        "whyEn": "For hot days",
+        "speakEn": "You wear a T-shirt in summer."
       },
       {
         "emoji": "🩳",
@@ -1391,7 +1529,8 @@ window.SORT_SETS = [
         "en": "Shorts",
         "side": "right",
         "why": "For hot days",
-        "whyEn": "For hot days"
+        "whyEn": "For hot days",
+        "speakEn": "You wear shorts in summer."
       },
       {
         "emoji": "👒",
@@ -1399,7 +1538,8 @@ window.SORT_SETS = [
         "en": "Sun hat",
         "side": "right",
         "why": "For hot days",
-        "whyEn": "For hot days"
+        "whyEn": "For hot days",
+        "speakEn": "You wear a sun hat in summer."
       },
       {
         "emoji": "🕶️",
@@ -1407,7 +1547,8 @@ window.SORT_SETS = [
         "en": "Sunglasses",
         "side": "right",
         "why": "For hot days",
-        "whyEn": "For hot days"
+        "whyEn": "For hot days",
+        "speakEn": "You wear sunglasses in summer."
       }
     ]
   },
@@ -1446,7 +1587,8 @@ window.SORT_SETS = [
         "en": "Tree",
         "side": "left",
         "why": "Grows in nature",
-        "whyEn": "Grows in nature"
+        "whyEn": "Grows in nature",
+        "speakEn": "A tree is natural."
       },
       {
         "emoji": "⛰️",
@@ -1454,7 +1596,8 @@ window.SORT_SETS = [
         "en": "Mountain",
         "side": "left",
         "why": "From nature",
-        "whyEn": "From nature"
+        "whyEn": "From nature",
+        "speakEn": "A mountain is natural."
       },
       {
         "emoji": "💧",
@@ -1462,7 +1605,8 @@ window.SORT_SETS = [
         "en": "Water drop",
         "side": "left",
         "why": "From nature",
-        "whyEn": "From nature"
+        "whyEn": "From nature",
+        "speakEn": "A water drop is natural."
       },
       {
         "emoji": "🍎",
@@ -1470,7 +1614,8 @@ window.SORT_SETS = [
         "en": "Apple",
         "side": "left",
         "why": "Grows on a tree",
-        "whyEn": "Grows on a tree"
+        "whyEn": "Grows on a tree",
+        "speakEn": "An apple is natural."
       },
       {
         "emoji": "🚗",
@@ -1478,7 +1623,8 @@ window.SORT_SETS = [
         "en": "Car",
         "side": "right",
         "why": "Made by people",
-        "whyEn": "Made by people"
+        "whyEn": "Made by people",
+        "speakEn": "A car is made by people."
       },
       {
         "emoji": "🏠",
@@ -1486,7 +1632,8 @@ window.SORT_SETS = [
         "en": "House",
         "side": "right",
         "why": "Made by people",
-        "whyEn": "Made by people"
+        "whyEn": "Made by people",
+        "speakEn": "A house is made by people."
       },
       {
         "emoji": "📱",
@@ -1494,7 +1641,8 @@ window.SORT_SETS = [
         "en": "Phone",
         "side": "right",
         "why": "Made by people",
-        "whyEn": "Made by people"
+        "whyEn": "Made by people",
+        "speakEn": "A phone is made by people."
       },
       {
         "emoji": "🪑",
@@ -1502,7 +1650,8 @@ window.SORT_SETS = [
         "en": "Chair",
         "side": "right",
         "why": "Made by people",
-        "whyEn": "Made by people"
+        "whyEn": "Made by people",
+        "speakEn": "A chair is made by people."
       },
       {
         "emoji": "🚲",
@@ -1510,7 +1659,8 @@ window.SORT_SETS = [
         "en": "Bicycle",
         "side": "right",
         "why": "Made by people",
-        "whyEn": "Made by people"
+        "whyEn": "Made by people",
+        "speakEn": "A bicycle is made by people."
       }
     ]
   },
@@ -1524,10 +1674,6 @@ window.SORT_SETS = [
     ],
     "title": "Day vs Night",
     "titleEn": "Day vs Night",
-    "speakZh": [
-      "is in the day",
-      "is at night"
-    ],
     "left": {
       "key": "day",
       "name": "Day",
@@ -1549,7 +1695,8 @@ window.SORT_SETS = [
         "en": "Sun",
         "side": "left",
         "why": "Seen in the day",
-        "whyEn": "Seen in the day"
+        "whyEn": "Seen in the day",
+        "speakEn": "The sun is out during the day."
       },
       {
         "emoji": "🌤️",
@@ -1557,7 +1704,8 @@ window.SORT_SETS = [
         "en": "Sunny day",
         "side": "left",
         "why": "Sun is out",
-        "whyEn": "Sun is out"
+        "whyEn": "Sun is out",
+        "speakEn": "It is sunny during the day."
       },
       {
         "emoji": "🌈",
@@ -1565,7 +1713,8 @@ window.SORT_SETS = [
         "en": "Rainbow",
         "side": "left",
         "why": "Seen in the day",
-        "whyEn": "Seen in the day"
+        "whyEn": "Seen in the day",
+        "speakEn": "You can see a rainbow during the day."
       },
       {
         "emoji": "🌻",
@@ -1573,7 +1722,8 @@ window.SORT_SETS = [
         "en": "Sunflower",
         "side": "left",
         "why": "Faces the sun",
-        "whyEn": "Faces the sun"
+        "whyEn": "Faces the sun",
+        "speakEn": "A sunflower faces the sun during the day."
       },
       {
         "emoji": "🎒",
@@ -1581,7 +1731,8 @@ window.SORT_SETS = [
         "en": "Go to school",
         "side": "left",
         "why": "In the daytime",
-        "whyEn": "In the daytime"
+        "whyEn": "In the daytime",
+        "speakEn": "You go to school during the day."
       },
       {
         "emoji": "⚽",
@@ -1589,15 +1740,17 @@ window.SORT_SETS = [
         "en": "Play soccer",
         "side": "left",
         "why": "In the daytime",
-        "whyEn": "In the daytime"
+        "whyEn": "In the daytime",
+        "speakEn": "You play soccer during the day."
       },
       {
         "emoji": "🕶️",
         "zh": "Sunglasses",
         "en": "Sunglasses",
         "side": "left",
-        "why": "For the sun",
-        "whyEn": "For the sun"
+        "why": "Blocks the sun",
+        "whyEn": "Blocks the sun",
+        "speakEn": "You wear sunglasses during the day."
       },
       {
         "emoji": "🌙",
@@ -1605,7 +1758,8 @@ window.SORT_SETS = [
         "en": "Moon",
         "side": "right",
         "why": "Seen at night",
-        "whyEn": "Seen at night"
+        "whyEn": "Seen at night",
+        "speakEn": "The moon is out at night."
       },
       {
         "emoji": "⭐",
@@ -1613,7 +1767,8 @@ window.SORT_SETS = [
         "en": "Star",
         "side": "right",
         "why": "Seen at night",
-        "whyEn": "Seen at night"
+        "whyEn": "Seen at night",
+        "speakEn": "You can see stars at night."
       },
       {
         "emoji": "🌃",
@@ -1621,7 +1776,8 @@ window.SORT_SETS = [
         "en": "City at night",
         "side": "right",
         "why": "City at night",
-        "whyEn": "City at night"
+        "whyEn": "City at night",
+        "speakEn": "You see the city lights at night."
       },
       {
         "emoji": "🦉",
@@ -1629,7 +1785,8 @@ window.SORT_SETS = [
         "en": "Owl",
         "side": "right",
         "why": "Comes out at night",
-        "whyEn": "Comes out at night"
+        "whyEn": "Comes out at night",
+        "speakEn": "An owl comes out at night."
       },
       {
         "emoji": "🦇",
@@ -1637,7 +1794,8 @@ window.SORT_SETS = [
         "en": "Bat",
         "side": "right",
         "why": "Comes out at night",
-        "whyEn": "Comes out at night"
+        "whyEn": "Comes out at night",
+        "speakEn": "A bat comes out at night."
       },
       {
         "emoji": "🛏️",
@@ -1645,7 +1803,8 @@ window.SORT_SETS = [
         "en": "Sleep",
         "side": "right",
         "why": "At night",
-        "whyEn": "At night"
+        "whyEn": "At night",
+        "speakEn": "You sleep at night."
       }
     ]
   },
@@ -1684,7 +1843,8 @@ window.SORT_SETS = [
         "en": "Dog",
         "side": "left",
         "why": "Raised by people",
-        "whyEn": "Raised by people"
+        "whyEn": "Raised by people",
+        "speakEn": "A dog is a domestic animal."
       },
       {
         "emoji": "🐱",
@@ -1692,7 +1852,8 @@ window.SORT_SETS = [
         "en": "Cat",
         "side": "left",
         "why": "Raised by people",
-        "whyEn": "Raised by people"
+        "whyEn": "Raised by people",
+        "speakEn": "A cat is a domestic animal."
       },
       {
         "emoji": "🐮",
@@ -1700,7 +1861,8 @@ window.SORT_SETS = [
         "en": "Cow",
         "side": "left",
         "why": "Raised on a farm",
-        "whyEn": "Raised on a farm"
+        "whyEn": "Raised on a farm",
+        "speakEn": "A cow is a domestic animal."
       },
       {
         "emoji": "🐔",
@@ -1708,7 +1870,8 @@ window.SORT_SETS = [
         "en": "Chicken",
         "side": "left",
         "why": "Raised on a farm",
-        "whyEn": "Raised on a farm"
+        "whyEn": "Raised on a farm",
+        "speakEn": "A chicken is a domestic animal."
       },
       {
         "emoji": "🐑",
@@ -1716,7 +1879,8 @@ window.SORT_SETS = [
         "en": "Sheep",
         "side": "left",
         "why": "Raised on a farm",
-        "whyEn": "Raised on a farm"
+        "whyEn": "Raised on a farm",
+        "speakEn": "A sheep is a domestic animal."
       },
       {
         "emoji": "🐴",
@@ -1724,7 +1888,8 @@ window.SORT_SETS = [
         "en": "Horse",
         "side": "left",
         "why": "Raised on a farm",
-        "whyEn": "Raised on a farm"
+        "whyEn": "Raised on a farm",
+        "speakEn": "A horse is a domestic animal."
       },
       {
         "emoji": "🦆",
@@ -1732,7 +1897,8 @@ window.SORT_SETS = [
         "en": "Duck",
         "side": "left",
         "why": "Raised on a farm",
-        "whyEn": "Raised on a farm"
+        "whyEn": "Raised on a farm",
+        "speakEn": "A duck is a domestic animal."
       },
       {
         "emoji": "🐷",
@@ -1740,7 +1906,8 @@ window.SORT_SETS = [
         "en": "Pig",
         "side": "left",
         "why": "Raised on a farm",
-        "whyEn": "Raised on a farm"
+        "whyEn": "Raised on a farm",
+        "speakEn": "A pig is a domestic animal."
       },
       {
         "emoji": "🦁",
@@ -1748,7 +1915,8 @@ window.SORT_SETS = [
         "en": "Lion",
         "side": "right",
         "why": "Lives in nature",
-        "whyEn": "Lives in nature"
+        "whyEn": "Lives in nature",
+        "speakEn": "A lion is a wild animal."
       },
       {
         "emoji": "🐯",
@@ -1756,7 +1924,8 @@ window.SORT_SETS = [
         "en": "Tiger",
         "side": "right",
         "why": "Lives in nature",
-        "whyEn": "Lives in nature"
+        "whyEn": "Lives in nature",
+        "speakEn": "A tiger is a wild animal."
       },
       {
         "emoji": "🐻",
@@ -1764,7 +1933,8 @@ window.SORT_SETS = [
         "en": "Bear",
         "side": "right",
         "why": "Lives in nature",
-        "whyEn": "Lives in nature"
+        "whyEn": "Lives in nature",
+        "speakEn": "A bear is a wild animal."
       },
       {
         "emoji": "🐺",
@@ -1772,7 +1942,8 @@ window.SORT_SETS = [
         "en": "Wolf",
         "side": "right",
         "why": "Lives in nature",
-        "whyEn": "Lives in nature"
+        "whyEn": "Lives in nature",
+        "speakEn": "A wolf is a wild animal."
       },
       {
         "emoji": "🐘",
@@ -1780,7 +1951,8 @@ window.SORT_SETS = [
         "en": "Elephant",
         "side": "right",
         "why": "Lives in nature",
-        "whyEn": "Lives in nature"
+        "whyEn": "Lives in nature",
+        "speakEn": "An elephant is a wild animal."
       },
       {
         "emoji": "🦒",
@@ -1788,7 +1960,8 @@ window.SORT_SETS = [
         "en": "Giraffe",
         "side": "right",
         "why": "Lives in nature",
-        "whyEn": "Lives in nature"
+        "whyEn": "Lives in nature",
+        "speakEn": "A giraffe is a wild animal."
       },
       {
         "emoji": "🦓",
@@ -1796,7 +1969,8 @@ window.SORT_SETS = [
         "en": "Zebra",
         "side": "right",
         "why": "Lives in nature",
-        "whyEn": "Lives in nature"
+        "whyEn": "Lives in nature",
+        "speakEn": "A zebra is a wild animal."
       },
       {
         "emoji": "🐼",
@@ -1804,7 +1978,8 @@ window.SORT_SETS = [
         "en": "Panda",
         "side": "right",
         "why": "Lives in nature",
-        "whyEn": "Lives in nature"
+        "whyEn": "Lives in nature",
+        "speakEn": "A panda is a wild animal."
       }
     ]
   },
@@ -1842,7 +2017,8 @@ window.SORT_SETS = [
         "en": "Ant",
         "side": "inner",
         "why": "6 legs",
-        "whyEn": "6 legs"
+        "whyEn": "6 legs",
+        "speakEn": "An ant is an insect."
       },
       {
         "emoji": "🐝",
@@ -1850,7 +2026,8 @@ window.SORT_SETS = [
         "en": "Bee",
         "side": "inner",
         "why": "6 legs",
-        "whyEn": "6 legs"
+        "whyEn": "6 legs",
+        "speakEn": "A bee is an insect."
       },
       {
         "emoji": "🦋",
@@ -1858,7 +2035,8 @@ window.SORT_SETS = [
         "en": "Butterfly",
         "side": "inner",
         "why": "6 legs",
-        "whyEn": "6 legs"
+        "whyEn": "6 legs",
+        "speakEn": "A butterfly is an insect."
       },
       {
         "emoji": "🐞",
@@ -1866,7 +2044,8 @@ window.SORT_SETS = [
         "en": "Ladybug",
         "side": "inner",
         "why": "6 legs",
-        "whyEn": "6 legs"
+        "whyEn": "6 legs",
+        "speakEn": "A ladybug is an insect."
       },
       {
         "emoji": "🪲",
@@ -1874,7 +2053,8 @@ window.SORT_SETS = [
         "en": "Beetle",
         "side": "inner",
         "why": "6 legs",
-        "whyEn": "6 legs"
+        "whyEn": "6 legs",
+        "speakEn": "A beetle is an insect."
       },
       {
         "emoji": "🦗",
@@ -1882,7 +2062,8 @@ window.SORT_SETS = [
         "en": "Cricket",
         "side": "inner",
         "why": "6 legs",
-        "whyEn": "6 legs"
+        "whyEn": "6 legs",
+        "speakEn": "A cricket is an insect."
       },
       {
         "emoji": "🦟",
@@ -1890,7 +2071,8 @@ window.SORT_SETS = [
         "en": "Mosquito",
         "side": "inner",
         "why": "6 legs",
-        "whyEn": "6 legs"
+        "whyEn": "6 legs",
+        "speakEn": "A mosquito is an insect."
       },
       {
         "emoji": "🪰",
@@ -1898,7 +2080,8 @@ window.SORT_SETS = [
         "en": "Fly",
         "side": "inner",
         "why": "6 legs",
-        "whyEn": "6 legs"
+        "whyEn": "6 legs",
+        "speakEn": "A fly is an insect."
       },
       {
         "shape": "spider",
@@ -1906,15 +2089,17 @@ window.SORT_SETS = [
         "en": "Spider",
         "side": "outer",
         "why": "8 legs, not an insect",
-        "whyEn": "8 legs, not an insect"
+        "whyEn": "8 legs, not an insect",
+        "speakEn": "A spider is not an insect."
       },
       {
         "shape": "scorpion",
         "zh": "Scorpion",
         "en": "Scorpion",
         "side": "outer",
-        "why": "8 legs and two claws, not an insect",
-        "whyEn": "8 legs and two claws, not an insect"
+        "why": "8 legs, not an insect",
+        "whyEn": "8 legs, not an insect",
+        "speakEn": "A scorpion is not an insect."
       },
       {
         "shape": "centipede",
@@ -1922,7 +2107,8 @@ window.SORT_SETS = [
         "en": "Centipede",
         "side": "outer",
         "why": "Many legs, not an insect",
-        "whyEn": "Many legs, not an insect"
+        "whyEn": "Many legs, not an insect",
+        "speakEn": "A centipede is not an insect."
       },
       {
         "emoji": "🐌",
@@ -1930,7 +2116,8 @@ window.SORT_SETS = [
         "en": "Snail",
         "side": "outer",
         "why": "No legs, not an insect",
-        "whyEn": "No legs, not an insect"
+        "whyEn": "No legs, not an insect",
+        "speakEn": "A snail is not an insect."
       },
       {
         "emoji": "🪱",
@@ -1938,7 +2125,8 @@ window.SORT_SETS = [
         "en": "Worm",
         "side": "outer",
         "why": "No legs, not an insect",
-        "whyEn": "No legs, not an insect"
+        "whyEn": "No legs, not an insect",
+        "speakEn": "A worm is not an insect."
       }
     ]
   },
@@ -1977,7 +2165,8 @@ window.SORT_SETS = [
         "en": "Bird",
         "side": "inner",
         "why": "Has feathers",
-        "whyEn": "Has feathers"
+        "whyEn": "Has feathers",
+        "speakEn": "It is a bird."
       },
       {
         "emoji": "🦜",
@@ -1985,7 +2174,8 @@ window.SORT_SETS = [
         "en": "Parrot",
         "side": "inner",
         "why": "Has feathers",
-        "whyEn": "Has feathers"
+        "whyEn": "Has feathers",
+        "speakEn": "A parrot is a bird."
       },
       {
         "emoji": "🦉",
@@ -1993,7 +2183,8 @@ window.SORT_SETS = [
         "en": "Owl",
         "side": "inner",
         "why": "Has feathers",
-        "whyEn": "Has feathers"
+        "whyEn": "Has feathers",
+        "speakEn": "An owl is a bird."
       },
       {
         "emoji": "🐧",
@@ -2001,7 +2192,8 @@ window.SORT_SETS = [
         "en": "Penguin",
         "side": "inner",
         "why": "Has feathers but cannot fly",
-        "whyEn": "Has feathers but cannot fly"
+        "whyEn": "Has feathers but cannot fly",
+        "speakEn": "A penguin is a bird."
       },
       {
         "emoji": "🐔",
@@ -2009,7 +2201,8 @@ window.SORT_SETS = [
         "en": "Chicken",
         "side": "inner",
         "why": "Has feathers",
-        "whyEn": "Has feathers"
+        "whyEn": "Has feathers",
+        "speakEn": "A chicken is a bird."
       },
       {
         "emoji": "🦆",
@@ -2017,7 +2210,8 @@ window.SORT_SETS = [
         "en": "Duck",
         "side": "inner",
         "why": "Has feathers",
-        "whyEn": "Has feathers"
+        "whyEn": "Has feathers",
+        "speakEn": "A duck is a bird."
       },
       {
         "emoji": "🐶",
@@ -2025,7 +2219,8 @@ window.SORT_SETS = [
         "en": "Dog",
         "side": "outer",
         "why": "No feathers",
-        "whyEn": "No feathers"
+        "whyEn": "No feathers",
+        "speakEn": "A dog is an animal, not a bird."
       },
       {
         "emoji": "🐱",
@@ -2033,7 +2228,8 @@ window.SORT_SETS = [
         "en": "Cat",
         "side": "outer",
         "why": "No feathers",
-        "whyEn": "No feathers"
+        "whyEn": "No feathers",
+        "speakEn": "A cat is an animal, not a bird."
       },
       {
         "emoji": "🐟",
@@ -2041,7 +2237,8 @@ window.SORT_SETS = [
         "en": "Fish",
         "side": "outer",
         "why": "No feathers",
-        "whyEn": "No feathers"
+        "whyEn": "No feathers",
+        "speakEn": "A fish is an animal, not a bird."
       },
       {
         "emoji": "🐍",
@@ -2049,7 +2246,8 @@ window.SORT_SETS = [
         "en": "Snake",
         "side": "outer",
         "why": "No feathers",
-        "whyEn": "No feathers"
+        "whyEn": "No feathers",
+        "speakEn": "A snake is an animal, not a bird."
       },
       {
         "emoji": "🐸",
@@ -2057,7 +2255,8 @@ window.SORT_SETS = [
         "en": "Frog",
         "side": "outer",
         "why": "No feathers",
-        "whyEn": "No feathers"
+        "whyEn": "No feathers",
+        "speakEn": "A frog is an animal, not a bird."
       },
       {
         "emoji": "🦋",
@@ -2065,7 +2264,8 @@ window.SORT_SETS = [
         "en": "Butterfly",
         "side": "outer",
         "why": "Has wings but no feathers",
-        "whyEn": "Has wings but no feathers"
+        "whyEn": "Has wings but no feathers",
+        "speakEn": "A butterfly is an animal, not a bird."
       }
     ]
   },
@@ -2104,7 +2304,8 @@ window.SORT_SETS = [
         "en": "Cake",
         "side": "inner",
         "why": "Tastes sweet",
-        "whyEn": "Tastes sweet"
+        "whyEn": "Tastes sweet",
+        "speakEn": "A cake is sweet."
       },
       {
         "emoji": "🍫",
@@ -2112,7 +2313,8 @@ window.SORT_SETS = [
         "en": "Chocolate",
         "side": "inner",
         "why": "Tastes sweet",
-        "whyEn": "Tastes sweet"
+        "whyEn": "Tastes sweet",
+        "speakEn": "Chocolate is sweet."
       },
       {
         "emoji": "🍬",
@@ -2120,7 +2322,8 @@ window.SORT_SETS = [
         "en": "Candy",
         "side": "inner",
         "why": "Tastes sweet",
-        "whyEn": "Tastes sweet"
+        "whyEn": "Tastes sweet",
+        "speakEn": "Candy is sweet."
       },
       {
         "emoji": "🍪",
@@ -2128,7 +2331,8 @@ window.SORT_SETS = [
         "en": "Cookie",
         "side": "inner",
         "why": "Tastes sweet",
-        "whyEn": "Tastes sweet"
+        "whyEn": "Tastes sweet",
+        "speakEn": "A cookie is sweet."
       },
       {
         "emoji": "🍦",
@@ -2136,7 +2340,8 @@ window.SORT_SETS = [
         "en": "Ice cream",
         "side": "inner",
         "why": "Tastes sweet",
-        "whyEn": "Tastes sweet"
+        "whyEn": "Tastes sweet",
+        "speakEn": "Ice cream is sweet."
       },
       {
         "emoji": "🧁",
@@ -2144,7 +2349,8 @@ window.SORT_SETS = [
         "en": "Cupcake",
         "side": "inner",
         "why": "Tastes sweet",
-        "whyEn": "Tastes sweet"
+        "whyEn": "Tastes sweet",
+        "speakEn": "A cupcake is sweet."
       },
       {
         "emoji": "🍞",
@@ -2152,7 +2358,8 @@ window.SORT_SETS = [
         "en": "Bread",
         "side": "outer",
         "why": "Not sweet",
-        "whyEn": "Not sweet"
+        "whyEn": "Not sweet",
+        "speakEn": "Bread is not sweet."
       },
       {
         "emoji": "🥛",
@@ -2160,7 +2367,8 @@ window.SORT_SETS = [
         "en": "Milk",
         "side": "outer",
         "why": "Not sweet",
-        "whyEn": "Not sweet"
+        "whyEn": "Not sweet",
+        "speakEn": "Milk is not sweet."
       },
       {
         "emoji": "🍚",
@@ -2168,7 +2376,8 @@ window.SORT_SETS = [
         "en": "Rice",
         "side": "outer",
         "why": "Not sweet",
-        "whyEn": "Not sweet"
+        "whyEn": "Not sweet",
+        "speakEn": "Rice is not sweet."
       },
       {
         "emoji": "🍜",
@@ -2176,7 +2385,8 @@ window.SORT_SETS = [
         "en": "Noodles",
         "side": "outer",
         "why": "Not sweet",
-        "whyEn": "Not sweet"
+        "whyEn": "Not sweet",
+        "speakEn": "Noodles are not sweet."
       },
       {
         "emoji": "🥪",
@@ -2184,7 +2394,8 @@ window.SORT_SETS = [
         "en": "Sandwich",
         "side": "outer",
         "why": "Not sweet",
-        "whyEn": "Not sweet"
+        "whyEn": "Not sweet",
+        "speakEn": "A sandwich is not sweet."
       },
       {
         "emoji": "🥚",
@@ -2192,7 +2403,8 @@ window.SORT_SETS = [
         "en": "Egg",
         "side": "outer",
         "why": "Not sweet",
-        "whyEn": "Not sweet"
+        "whyEn": "Not sweet",
+        "speakEn": "An egg is not sweet."
       }
     ]
   },
@@ -2231,7 +2443,8 @@ window.SORT_SETS = [
         "en": "Teddy bear",
         "side": "inner",
         "why": "For playing",
-        "whyEn": "For playing"
+        "whyEn": "For playing",
+        "speakEn": "A teddy bear is a toy."
       },
       {
         "emoji": "🪀",
@@ -2239,7 +2452,8 @@ window.SORT_SETS = [
         "en": "Yo-yo",
         "side": "inner",
         "why": "For playing",
-        "whyEn": "For playing"
+        "whyEn": "For playing",
+        "speakEn": "A yo-yo is a toy."
       },
       {
         "emoji": "🧩",
@@ -2247,7 +2461,8 @@ window.SORT_SETS = [
         "en": "Puzzle",
         "side": "inner",
         "why": "For playing",
-        "whyEn": "For playing"
+        "whyEn": "For playing",
+        "speakEn": "A puzzle is a toy."
       },
       {
         "emoji": "🎲",
@@ -2255,7 +2470,8 @@ window.SORT_SETS = [
         "en": "Dice",
         "side": "inner",
         "why": "For playing",
-        "whyEn": "For playing"
+        "whyEn": "For playing",
+        "speakEn": "Dice are toys."
       },
       {
         "emoji": "🎮",
@@ -2263,7 +2479,8 @@ window.SORT_SETS = [
         "en": "Game pad",
         "side": "inner",
         "why": "For playing",
-        "whyEn": "For playing"
+        "whyEn": "For playing",
+        "speakEn": "A game pad is a toy."
       },
       {
         "emoji": "🥁",
@@ -2271,7 +2488,8 @@ window.SORT_SETS = [
         "en": "Drum",
         "side": "inner",
         "why": "For tapping and playing",
-        "whyEn": "For tapping and playing"
+        "whyEn": "For tapping and playing",
+        "speakEn": "A drum is a toy."
       },
       {
         "emoji": "🪥",
@@ -2279,7 +2497,8 @@ window.SORT_SETS = [
         "en": "Toothbrush",
         "side": "outer",
         "why": "For brushing teeth",
-        "whyEn": "For brushing teeth"
+        "whyEn": "For brushing teeth",
+        "speakEn": "A toothbrush is not a toy."
       },
       {
         "emoji": "🔪",
@@ -2287,7 +2506,8 @@ window.SORT_SETS = [
         "en": "Knife",
         "side": "outer",
         "why": "For cutting. Ask a grown-up",
-        "whyEn": "For cutting. Ask a grown-up"
+        "whyEn": "For cutting. Ask a grown-up",
+        "speakEn": "A knife is not a toy."
       },
       {
         "emoji": "🔌",
@@ -2295,7 +2515,8 @@ window.SORT_SETS = [
         "en": "Plug",
         "side": "outer",
         "why": "For power. Do not touch",
-        "whyEn": "For power. Do not touch"
+        "whyEn": "For power. Do not touch",
+        "speakEn": "A plug is not a toy."
       },
       {
         "emoji": "🍴",
@@ -2303,7 +2524,8 @@ window.SORT_SETS = [
         "en": "Fork",
         "side": "outer",
         "why": "For eating",
-        "whyEn": "For eating"
+        "whyEn": "For eating",
+        "speakEn": "A fork is not a toy."
       },
       {
         "emoji": "🛋️",
@@ -2311,7 +2533,8 @@ window.SORT_SETS = [
         "en": "Sofa",
         "side": "outer",
         "why": "For sitting. Do not jump",
-        "whyEn": "For sitting. Do not jump"
+        "whyEn": "For sitting. Do not jump",
+        "speakEn": "A sofa is not a toy."
       },
       {
         "emoji": "🛏️",
@@ -2319,7 +2542,8 @@ window.SORT_SETS = [
         "en": "Bed",
         "side": "outer",
         "why": "For sleeping. Do not jump",
-        "whyEn": "For sleeping. Do not jump"
+        "whyEn": "For sleeping. Do not jump",
+        "speakEn": "A bed is not a toy."
       },
       {
         "emoji": "🍽️",
@@ -2327,7 +2551,8 @@ window.SORT_SETS = [
         "en": "Plate",
         "side": "outer",
         "why": "For eating. It can break",
-        "whyEn": "For eating. It can break"
+        "whyEn": "For eating. It can break",
+        "speakEn": "A plate is not a toy."
       },
       {
         "emoji": "🥣",
@@ -2335,7 +2560,8 @@ window.SORT_SETS = [
         "en": "Bowl",
         "side": "outer",
         "why": "For eating. It can break",
-        "whyEn": "For eating. It can break"
+        "whyEn": "For eating. It can break",
+        "speakEn": "A bowl is not a toy."
       },
       {
         "emoji": "💊",
@@ -2343,7 +2569,8 @@ window.SORT_SETS = [
         "en": "Medicine",
         "side": "outer",
         "why": "For when sick. Ask a grown-up",
-        "whyEn": "For when sick. Ask a grown-up"
+        "whyEn": "For when sick. Ask a grown-up",
+        "speakEn": "Medicine is not a toy."
       },
       {
         "emoji": "🔑",
@@ -2351,7 +2578,8 @@ window.SORT_SETS = [
         "en": "Key",
         "side": "outer",
         "why": "For opening doors",
-        "whyEn": "For opening doors"
+        "whyEn": "For opening doors",
+        "speakEn": "A key is not a toy."
       }
     ]
   },
@@ -2384,21 +2612,141 @@ window.SORT_SETS = [
       "icon": "🏃"
     },
     "items": [
-      { "emoji": "🏃", "zh": "Running", "en": "Running", "side": "inner", "why": "Running moves your body", "whyEn": "Running moves your body" },
-      { "emoji": "🏊", "zh": "Swimming", "en": "Swimming", "side": "inner", "why": "Swimming moves your body", "whyEn": "Swimming moves your body" },
-      { "emoji": "⚽", "zh": "Soccer", "en": "Soccer", "side": "inner", "why": "Running and kicking a ball", "whyEn": "Running and kicking a ball" },
-      { "emoji": "⛹️", "zh": "Basketball", "en": "Basketball", "side": "inner", "why": "Running and bouncing a ball", "whyEn": "Running and bouncing a ball" },
-      { "emoji": "🏈", "zh": "Football", "en": "Football", "side": "inner", "why": "Running with the ball", "whyEn": "Running with the ball" },
-      { "emoji": "⚾️", "zh": "Baseball", "en": "Baseball", "side": "inner", "why": "Hitting the ball with a bat", "whyEn": "Hitting the ball with a bat" },
-      { "emoji": "💃", "zh": "Dancing", "en": "Dancing", "side": "inner", "why": "Moving to music", "whyEn": "Moving to music" },
-      { "emoji": "🧗", "zh": "Climbing", "en": "Climbing", "side": "inner", "why": "Climbing up with hands and feet, like big rocks", "whyEn": "Climbing up with hands and feet, like big rocks" },
-      { "emoji": "📖", "zh": "Reading", "en": "Reading", "side": "outer", "why": "Sitting and reading", "whyEn": "Sitting and reading" },
-      { "emoji": "🎨", "zh": "Drawing", "en": "Drawing", "side": "outer", "why": "Sitting and drawing", "whyEn": "Sitting and drawing" },
-      { "emoji": "🎤", "zh": "Singing", "en": "Singing", "side": "outer", "why": "Singing with your voice", "whyEn": "Singing with your voice" },
-      { "emoji": "🎹", "zh": "Piano", "en": "Piano", "side": "outer", "why": "Sitting and playing", "whyEn": "Sitting and playing" },
-      { "emoji": "✏️", "zh": "Writing", "en": "Writing", "side": "outer", "why": "Sitting and writing", "whyEn": "Sitting and writing" },
-      { "emoji": "🍜", "zh": "Eating", "en": "Eating", "side": "outer", "why": "Sitting and eating", "whyEn": "Sitting and eating" },
-      { "emoji": "😴", "zh": "Sleeping", "en": "Sleeping", "side": "outer", "why": "Lying down and resting", "whyEn": "Lying down and resting" }
+      {
+        "emoji": "🏃",
+        "zh": "Running",
+        "en": "Running",
+        "side": "inner",
+        "why": "Running moves your body",
+        "whyEn": "Running moves your body",
+        "speakEn": "Running is a sport."
+      },
+      {
+        "emoji": "🏊",
+        "zh": "Swimming",
+        "en": "Swimming",
+        "side": "inner",
+        "why": "Swimming moves your body",
+        "whyEn": "Swimming moves your body",
+        "speakEn": "Swimming is a sport."
+      },
+      {
+        "emoji": "⚽",
+        "zh": "Soccer",
+        "en": "Soccer",
+        "side": "inner",
+        "why": "Running and kicking a ball",
+        "whyEn": "Running and kicking a ball",
+        "speakEn": "Soccer is a sport."
+      },
+      {
+        "emoji": "⛹️",
+        "zh": "Basketball",
+        "en": "Basketball",
+        "side": "inner",
+        "why": "Running and bouncing a ball",
+        "whyEn": "Running and bouncing a ball",
+        "speakEn": "Basketball is a sport."
+      },
+      {
+        "emoji": "🏈",
+        "zh": "Football",
+        "en": "Football",
+        "side": "inner",
+        "why": "Running with the ball",
+        "whyEn": "Running with the ball",
+        "speakEn": "Football is a sport."
+      },
+      {
+        "emoji": "⚾️",
+        "zh": "Baseball",
+        "en": "Baseball",
+        "side": "inner",
+        "why": "Hitting the ball with a bat",
+        "whyEn": "Hitting the ball with a bat",
+        "speakEn": "Baseball is a sport."
+      },
+      {
+        "emoji": "💃",
+        "zh": "Dancing",
+        "en": "Dancing",
+        "side": "inner",
+        "why": "Moving to music",
+        "whyEn": "Moving to music",
+        "speakEn": "Dancing is a sport."
+      },
+      {
+        "emoji": "🧗",
+        "zh": "Climbing",
+        "en": "Climbing",
+        "side": "inner",
+        "why": "Climbing up with hands and feet, like big rocks",
+        "whyEn": "Climbing up with hands and feet, like big rocks",
+        "speakEn": "Climbing is a sport."
+      },
+      {
+        "emoji": "📖",
+        "zh": "Reading",
+        "en": "Reading",
+        "side": "outer",
+        "why": "Sitting and reading",
+        "whyEn": "Sitting and reading",
+        "speakEn": "Reading is not a sport."
+      },
+      {
+        "emoji": "🎨",
+        "zh": "Drawing",
+        "en": "Drawing",
+        "side": "outer",
+        "why": "Sitting and drawing",
+        "whyEn": "Sitting and drawing",
+        "speakEn": "Drawing is not a sport."
+      },
+      {
+        "emoji": "🎤",
+        "zh": "Singing",
+        "en": "Singing",
+        "side": "outer",
+        "why": "Singing with your voice",
+        "whyEn": "Singing with your voice",
+        "speakEn": "Singing is not a sport."
+      },
+      {
+        "emoji": "🎹",
+        "zh": "Piano",
+        "en": "Piano",
+        "side": "outer",
+        "why": "Sitting and playing",
+        "whyEn": "Sitting and playing",
+        "speakEn": "Playing the piano is not a sport."
+      },
+      {
+        "emoji": "✏️",
+        "zh": "Writing",
+        "en": "Writing",
+        "side": "outer",
+        "why": "Sitting and writing",
+        "whyEn": "Sitting and writing",
+        "speakEn": "Writing is not a sport."
+      },
+      {
+        "emoji": "🍜",
+        "zh": "Eating",
+        "en": "Eating",
+        "side": "outer",
+        "why": "Sitting and eating",
+        "whyEn": "Sitting and eating",
+        "speakEn": "Eating is not a sport."
+      },
+      {
+        "emoji": "😴",
+        "zh": "Sleeping",
+        "en": "Sleeping",
+        "side": "outer",
+        "why": "Lying down and resting",
+        "whyEn": "Lying down and resting",
+        "speakEn": "Sleeping is not a sport."
+      }
     ]
   },
   {
@@ -2437,7 +2785,8 @@ window.SORT_SETS = [
         "en": "A",
         "side": "inner",
         "why": "A vowel",
-        "whyEn": "A vowel"
+        "whyEn": "A vowel",
+        "speakEn": "A is a vowel."
       },
       {
         "emoji": "E",
@@ -2445,7 +2794,8 @@ window.SORT_SETS = [
         "en": "E",
         "side": "inner",
         "why": "A vowel",
-        "whyEn": "A vowel"
+        "whyEn": "A vowel",
+        "speakEn": "E is a vowel."
       },
       {
         "emoji": "I",
@@ -2453,7 +2803,8 @@ window.SORT_SETS = [
         "en": "I",
         "side": "inner",
         "why": "A vowel",
-        "whyEn": "A vowel"
+        "whyEn": "A vowel",
+        "speakEn": "I is a vowel."
       },
       {
         "emoji": "O",
@@ -2461,7 +2812,8 @@ window.SORT_SETS = [
         "en": "O",
         "side": "inner",
         "why": "A vowel",
-        "whyEn": "A vowel"
+        "whyEn": "A vowel",
+        "speakEn": "O is a vowel."
       },
       {
         "emoji": "U",
@@ -2469,7 +2821,8 @@ window.SORT_SETS = [
         "en": "U",
         "side": "inner",
         "why": "A vowel",
-        "whyEn": "A vowel"
+        "whyEn": "A vowel",
+        "speakEn": "U is a vowel."
       },
       {
         "emoji": "B",
@@ -2477,7 +2830,8 @@ window.SORT_SETS = [
         "en": "B",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "B is not a vowel."
       },
       {
         "emoji": "C",
@@ -2485,7 +2839,8 @@ window.SORT_SETS = [
         "en": "C",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "C is not a vowel."
       },
       {
         "emoji": "D",
@@ -2493,7 +2848,8 @@ window.SORT_SETS = [
         "en": "D",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "D is not a vowel."
       },
       {
         "emoji": "F",
@@ -2501,7 +2857,8 @@ window.SORT_SETS = [
         "en": "F",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "F is not a vowel."
       },
       {
         "emoji": "G",
@@ -2509,7 +2866,8 @@ window.SORT_SETS = [
         "en": "G",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "G is not a vowel."
       },
       {
         "emoji": "H",
@@ -2517,7 +2875,8 @@ window.SORT_SETS = [
         "en": "H",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "H is not a vowel."
       },
       {
         "emoji": "J",
@@ -2525,7 +2884,8 @@ window.SORT_SETS = [
         "en": "J",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "J is not a vowel."
       },
       {
         "emoji": "K",
@@ -2533,7 +2893,8 @@ window.SORT_SETS = [
         "en": "K",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "K is not a vowel."
       },
       {
         "emoji": "L",
@@ -2541,7 +2902,8 @@ window.SORT_SETS = [
         "en": "L",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "L is not a vowel."
       },
       {
         "emoji": "M",
@@ -2549,7 +2911,8 @@ window.SORT_SETS = [
         "en": "M",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "M is not a vowel."
       },
       {
         "emoji": "N",
@@ -2557,7 +2920,8 @@ window.SORT_SETS = [
         "en": "N",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "N is not a vowel."
       },
       {
         "emoji": "P",
@@ -2565,7 +2929,8 @@ window.SORT_SETS = [
         "en": "P",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "P is not a vowel."
       },
       {
         "emoji": "Q",
@@ -2573,7 +2938,8 @@ window.SORT_SETS = [
         "en": "Q",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "Q is not a vowel."
       },
       {
         "emoji": "R",
@@ -2581,7 +2947,8 @@ window.SORT_SETS = [
         "en": "R",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "R is not a vowel."
       },
       {
         "emoji": "S",
@@ -2589,7 +2956,8 @@ window.SORT_SETS = [
         "en": "S",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "S is not a vowel."
       },
       {
         "emoji": "T",
@@ -2597,7 +2965,8 @@ window.SORT_SETS = [
         "en": "T",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "T is not a vowel."
       },
       {
         "emoji": "V",
@@ -2605,7 +2974,8 @@ window.SORT_SETS = [
         "en": "V",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "V is not a vowel."
       },
       {
         "emoji": "W",
@@ -2613,7 +2983,8 @@ window.SORT_SETS = [
         "en": "W",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "W is not a vowel."
       },
       {
         "emoji": "X",
@@ -2621,7 +2992,8 @@ window.SORT_SETS = [
         "en": "X",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "X is not a vowel."
       },
       {
         "emoji": "Z",
@@ -2629,7 +3001,8 @@ window.SORT_SETS = [
         "en": "Z",
         "side": "outer",
         "why": "Not a vowel",
-        "whyEn": "Not a vowel"
+        "whyEn": "Not a vowel",
+        "speakEn": "Z is not a vowel."
       }
     ]
   },
@@ -2640,16 +3013,43 @@ window.SORT_SETS = [
     "linear": true,
     "name": "Growing up",
     "nameEn": "Growing up",
-    "icons": ["👶", "👨‍🦰"],
+    "icons": [
+      "👶",
+      "👨‍🦰"
+    ],
     "title": "Growing up",
     "titleEn": "Growing up",
-    "prompt": "How do people grow?",
-    "promptEn": "How do people grow?",
+    "prompt": "People start as a baby. What comes next?",
+    "promptEn": "People start as a baby. What comes next?",
     "items": [
-      { "emoji": "👶", "zh": "Baby", "en": "Baby", "why": "A person starts as a baby and needs help from a grown-up", "whyEn": "A person starts as a baby and needs help from a grown-up" },
-      { "emoji": "🧒", "zh": "Kid", "en": "Kid", "why": "The baby grows into a kid who runs, jumps, and starts school", "whyEn": "The baby grows into a kid who runs, jumps, and starts school" },
-      { "emoji": "👨‍🦰", "zh": "Grown-up", "en": "Grown-up", "why": "The kid grows into a grown-up who can do many things", "whyEn": "The kid grows into a grown-up who can do many things" },
-      { "emoji": "🧓", "zh": "Old person", "en": "Old person", "why": "The grown-up gets old and their hair turns gray", "whyEn": "The grown-up gets old and their hair turns gray" }
+      {
+        "emoji": "👶",
+        "zh": "Baby",
+        "en": "Baby",
+        "why": "A person starts as a baby and needs help from a grown-up",
+        "whyEn": "A person starts as a baby and needs help from a grown-up"
+      },
+      {
+        "emoji": "🧒",
+        "zh": "Kid",
+        "en": "Kid",
+        "why": "The baby grows into a kid who runs, jumps, and starts school",
+        "whyEn": "The baby grows into a kid who runs, jumps, and starts school"
+      },
+      {
+        "emoji": "👨‍🦰",
+        "zh": "Grown-up",
+        "en": "Grown-up",
+        "why": "The kid grows into a grown-up who can take care of themselves",
+        "whyEn": "The kid grows into a grown-up who can take care of themselves"
+      },
+      {
+        "emoji": "🧓",
+        "zh": "Old person",
+        "en": "Old person",
+        "why": "The grown-up gets old and their hair turns gray",
+        "whyEn": "The grown-up gets old and their hair turns gray"
+      }
     ]
   },
   {
@@ -2659,17 +3059,50 @@ window.SORT_SETS = [
     "linear": true,
     "name": "Morning routine",
     "nameEn": "Morning routine",
-    "icons": ["⏰", "🎒"],
+    "icons": [
+      "⏰",
+      "🎒"
+    ],
     "title": "Morning routine",
     "titleEn": "Morning routine",
-    "prompt": "What comes first in the morning?",
-    "promptEn": "What comes first in the morning?",
+    "prompt": "In the morning, the alarm rings. What comes next?",
+    "promptEn": "In the morning, the alarm rings. What comes next?",
     "items": [
-      { "emoji": "⏰", "zh": "Alarm", "en": "Alarm", "why": "The alarm rings. It is time to get up", "whyEn": "The alarm rings. It is time to get up" },
-      { "emoji": "🛏️", "zh": "Get up", "en": "Get up", "why": "Get out of bed and get dressed", "whyEn": "Get out of bed and get dressed" },
-      { "emoji": "🪥", "zh": "Brush teeth", "en": "Brush teeth", "why": "Brush your teeth after getting up", "whyEn": "Brush your teeth after getting up" },
-      { "emoji": "🍞", "zh": "Breakfast", "en": "Breakfast", "why": "Eat breakfast to have energy", "whyEn": "Eat breakfast to have energy" },
-      { "emoji": "🎒", "zh": "Go to school", "en": "Go to school", "why": "Take your bag and go to school", "whyEn": "Take your bag and go to school" }
+      {
+        "emoji": "⏰",
+        "zh": "Alarm",
+        "en": "Alarm",
+        "why": "The alarm rings. It is time to get up",
+        "whyEn": "The alarm rings. It is time to get up"
+      },
+      {
+        "emoji": "🛏️",
+        "zh": "Get up",
+        "en": "Get up",
+        "why": "Get out of bed and get dressed",
+        "whyEn": "Get out of bed and get dressed"
+      },
+      {
+        "emoji": "🪥",
+        "zh": "Brush teeth",
+        "en": "Brush teeth",
+        "why": "Brush your teeth after getting up",
+        "whyEn": "Brush your teeth after getting up"
+      },
+      {
+        "emoji": "🍞",
+        "zh": "Breakfast",
+        "en": "Breakfast",
+        "why": "Eat breakfast to have energy",
+        "whyEn": "Eat breakfast to have energy"
+      },
+      {
+        "emoji": "🎒",
+        "zh": "Go to school",
+        "en": "Go to school",
+        "why": "Take your bag and go to school",
+        "whyEn": "Take your bag and go to school"
+      }
     ]
   },
   {
@@ -2678,17 +3111,50 @@ window.SORT_SETS = [
     "cycle": true,
     "name": "Chicken life cycle",
     "nameEn": "Chicken life cycle",
-    "icons": ["🥚", "hen"],
+    "icons": [
+      "🥚",
+      "hen"
+    ],
     "title": "Chicken life cycle",
     "titleEn": "Chicken life cycle",
-    "prompt": "What comes next?",
-    "promptEn": "What comes next?",
+    "prompt": "A chicken's life cycle starts with an egg. What comes next?",
+    "promptEn": "A chicken's life cycle starts with an egg. What comes next?",
     "items": [
-      { "emoji": "🥚", "zh": "Egg", "en": "Egg", "why": "The egg comes first", "whyEn": "The egg comes first" },
-      { "shape": "hatching", "zh": "Hatch", "en": "Hatch", "why": "The chick hatches from the egg", "whyEn": "The chick hatches from the egg" },
-      { "shape": "chick", "zh": "Chick", "en": "Chick", "why": "The chick is fluffy", "whyEn": "The chick is fluffy" },
-      { "shape": "grown-chick", "zh": "Grow", "en": "Grow", "why": "The chick gets bigger and grows feathers", "whyEn": "The chick gets bigger and grows feathers" },
-      { "shape": "hen", "zh": "Hen", "en": "Hen", "why": "The chick grows into a hen, and the hen lays eggs", "whyEn": "The chick grows into a hen, and the hen lays eggs" }
+      {
+        "emoji": "🥚",
+        "zh": "Egg",
+        "en": "Egg",
+        "why": "The egg comes first",
+        "whyEn": "The egg comes first"
+      },
+      {
+        "shape": "hatching",
+        "zh": "Hatch",
+        "en": "Hatch",
+        "why": "The chick hatches from the egg",
+        "whyEn": "The chick hatches from the egg"
+      },
+      {
+        "shape": "chick",
+        "zh": "Chick",
+        "en": "Chick",
+        "why": "The chick is fluffy",
+        "whyEn": "The chick is fluffy"
+      },
+      {
+        "shape": "grown-chick",
+        "zh": "Grow",
+        "en": "Grow",
+        "why": "The chick gets bigger and grows feathers",
+        "whyEn": "The chick gets bigger and grows feathers"
+      },
+      {
+        "shape": "hen",
+        "zh": "Hen",
+        "en": "Hen",
+        "why": "The chick grows into a hen, and the hen lays eggs",
+        "whyEn": "The chick grows into a hen, and the hen lays eggs"
+      }
     ]
   },
   {
@@ -2697,16 +3163,43 @@ window.SORT_SETS = [
     "cycle": true,
     "name": "Seed life cycle",
     "nameEn": "Seed life cycle",
-    "icons": ["seed", "tree"],
+    "icons": [
+      "seed",
+      "tree"
+    ],
     "title": "Seed life cycle",
     "titleEn": "Seed life cycle",
-    "prompt": "What comes next?",
-    "promptEn": "What comes next?",
+    "prompt": "It all starts with a seed. What comes next?",
+    "promptEn": "It all starts with a seed. What comes next?",
     "items": [
-      { "shape": "seed", "zh": "Seed", "en": "Seed", "why": "First, plant the seed", "whyEn": "First, plant the seed" },
-      { "shape": "sprout", "zh": "Sprout", "en": "Sprout", "why": "The seed grows into a sprout", "whyEn": "The seed grows into a sprout" },
-      { "shape": "young-tree", "zh": "Young tree", "en": "Young tree", "why": "The sprout grows into a young tree", "whyEn": "The sprout grows into a young tree" },
-      { "shape": "tree", "zh": "Tree", "en": "Tree", "why": "The young tree grows into a tree, and the tree makes seeds", "whyEn": "The young tree grows into a tree, and the tree makes seeds" }
+      {
+        "shape": "seed",
+        "zh": "Seed",
+        "en": "Seed",
+        "why": "First, plant the seed",
+        "whyEn": "First, plant the seed"
+      },
+      {
+        "shape": "sprout",
+        "zh": "Sprout",
+        "en": "Sprout",
+        "why": "The seed grows into a sprout",
+        "whyEn": "The seed grows into a sprout"
+      },
+      {
+        "shape": "young-tree",
+        "zh": "Young tree",
+        "en": "Young tree",
+        "why": "The sprout grows into a young tree",
+        "whyEn": "The sprout grows into a young tree"
+      },
+      {
+        "shape": "tree",
+        "zh": "Tree",
+        "en": "Tree",
+        "why": "The young tree grows into a tree, and the tree makes seeds",
+        "whyEn": "The young tree grows into a tree, and the tree makes seeds"
+      }
     ]
   },
   {
@@ -2715,16 +3208,43 @@ window.SORT_SETS = [
     "cycle": true,
     "name": "Butterfly life cycle",
     "nameEn": "Butterfly life cycle",
-    "icons": ["egg-leaf", "🦋"],
+    "icons": [
+      "egg-leaf",
+      "🦋"
+    ],
     "title": "Butterfly life cycle",
     "titleEn": "Butterfly life cycle",
-    "prompt": "What comes next?",
-    "promptEn": "What comes next?",
+    "prompt": "A butterfly's life cycle starts with an egg. What comes next?",
+    "promptEn": "A butterfly's life cycle starts with an egg. What comes next?",
     "items": [
-      { "shape": "egg-leaf", "zh": "Egg", "en": "Egg", "why": "The butterfly lays eggs on a leaf", "whyEn": "The butterfly lays eggs on a leaf" },
-      { "shape": "caterpillar", "zh": "Caterpillar", "en": "Caterpillar", "why": "The egg becomes a caterpillar", "whyEn": "The egg becomes a caterpillar" },
-      { "shape": "pupa", "zh": "Cocoon", "en": "Cocoon", "why": "The caterpillar makes a cocoon", "whyEn": "The caterpillar makes a cocoon" },
-      { "emoji": "🦋", "zh": "Butterfly", "en": "Butterfly", "why": "The cocoon becomes a butterfly, and the butterfly lays eggs", "whyEn": "The cocoon becomes a butterfly, and the butterfly lays eggs" }
+      {
+        "shape": "egg-leaf",
+        "zh": "Egg",
+        "en": "Egg",
+        "why": "The butterfly lays eggs on a leaf",
+        "whyEn": "The butterfly lays eggs on a leaf"
+      },
+      {
+        "shape": "caterpillar",
+        "zh": "Caterpillar",
+        "en": "Caterpillar",
+        "why": "The egg becomes a caterpillar",
+        "whyEn": "The egg becomes a caterpillar"
+      },
+      {
+        "shape": "pupa",
+        "zh": "Cocoon",
+        "en": "Cocoon",
+        "why": "The caterpillar becomes a cocoon",
+        "whyEn": "The caterpillar becomes a cocoon"
+      },
+      {
+        "emoji": "🦋",
+        "zh": "Butterfly",
+        "en": "Butterfly",
+        "why": "The cocoon becomes a butterfly, and the butterfly lays eggs",
+        "whyEn": "The cocoon becomes a butterfly, and the butterfly lays eggs"
+      }
     ]
   },
   {
@@ -2733,18 +3253,57 @@ window.SORT_SETS = [
     "cycle": true,
     "name": "Frog life cycle",
     "nameEn": "Frog life cycle",
-    "icons": ["frog-egg", "adult-frog"],
+    "icons": [
+      "frog-egg",
+      "adult-frog"
+    ],
     "title": "Frog life cycle",
     "titleEn": "Frog life cycle",
-    "prompt": "What comes next?",
-    "promptEn": "What comes next?",
+    "prompt": "A frog's life cycle starts with an egg. What comes next?",
+    "promptEn": "A frog's life cycle starts with an egg. What comes next?",
     "items": [
-      { "shape": "frog-egg", "zh": "Egg", "en": "Egg", "why": "Frog eggs", "whyEn": "Frog eggs" },
-      { "shape": "tadpole", "zh": "Tadpole", "en": "Tadpole", "why": "The egg hatches into a tadpole", "whyEn": "The egg hatches into a tadpole" },
-      { "shape": "tadpole-hind", "zh": "Back legs", "en": "Back legs", "why": "The tadpole grows back legs", "whyEn": "The tadpole grows back legs" },
-      { "shape": "tadpole-front", "zh": "Front legs", "en": "Front legs", "why": "Then front legs grow", "whyEn": "Then front legs grow" },
-      { "shape": "young-frog", "zh": "Young frog", "en": "Young frog", "why": "The tadpole grows into a young frog, and its tail gets shorter", "whyEn": "The tadpole grows into a young frog, and its tail gets shorter" },
-      { "shape": "adult-frog", "zh": "Frog", "en": "Frog", "why": "The young frog grows into an adult frog, and the frog lays eggs", "whyEn": "The young frog grows into an adult frog, and the frog lays eggs" }
+      {
+        "shape": "frog-egg",
+        "zh": "Egg",
+        "en": "Egg",
+        "why": "The frog lays eggs",
+        "whyEn": "The frog lays eggs"
+      },
+      {
+        "shape": "tadpole",
+        "zh": "Tadpole",
+        "en": "Tadpole",
+        "why": "The egg hatches into a tadpole",
+        "whyEn": "The egg hatches into a tadpole"
+      },
+      {
+        "shape": "tadpole-hind",
+        "zh": "Back legs",
+        "en": "Back legs",
+        "why": "The tadpole grows two back legs",
+        "whyEn": "The tadpole grows two back legs"
+      },
+      {
+        "shape": "tadpole-front",
+        "zh": "Front legs",
+        "en": "Front legs",
+        "why": "Then it grows two front legs",
+        "whyEn": "Then it grows two front legs"
+      },
+      {
+        "shape": "young-frog",
+        "zh": "Froglet",
+        "en": "Froglet",
+        "why": "The tadpole grows into a froglet, and its tail gets shorter",
+        "whyEn": "The tadpole grows into a froglet, and its tail gets shorter"
+      },
+      {
+        "shape": "adult-frog",
+        "zh": "Frog",
+        "en": "Frog",
+        "why": "The froglet grows into an adult frog, and the frog lays eggs",
+        "whyEn": "The froglet grows into an adult frog, and the frog lays eggs"
+      }
     ]
   },
   {
@@ -2759,8 +3318,8 @@ window.SORT_SETS = [
     ],
     "title": "Spring to winter",
     "titleEn": "Spring to winter",
-    "prompt": "What comes next?",
-    "promptEn": "What comes next?",
+    "prompt": "The year starts with spring. What season comes next?",
+    "promptEn": "The year starts with spring. What season comes next?",
     "items": [
       {
         "emoji": "🌸",
@@ -2804,8 +3363,8 @@ window.SORT_SETS = [
     ],
     "title": "Monday to Sunday",
     "titleEn": "Monday to Sunday",
-    "prompt": "What day comes next?",
-    "promptEn": "What day comes next?",
+    "prompt": "A week starts with Monday. What day comes next?",
+    "promptEn": "A week starts with Monday. What day comes next?",
     "items": [
       {
         "emoji": "🎒",
@@ -2870,8 +3429,8 @@ window.SORT_SETS = [
     ],
     "title": "January to December",
     "titleEn": "January to December",
-    "prompt": "What month comes next?",
-    "promptEn": "What month comes next?",
+    "prompt": "A year starts with January. What month comes next?",
+    "promptEn": "A year starts with January. What month comes next?",
     "items": [
       {
         "emoji": "🎆",

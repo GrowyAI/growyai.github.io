@@ -779,26 +779,14 @@ html, body { overscroll-behavior: none; }
         }
     };
     const INK_COLORS = ['#F36767', '#66B26B', '#4A9FE3', '#EFA039', '#A34CC0', '#DE5485'];
+    // 英文放对后的朗读句优先取 item.speakEn；此处仅作回退与嵌套题开场提问
     const EN_PHRASE = {
-        living: ['a living thing', 'not alive'],
-        'bug-insect': ['an insect', 'a bug but not an insect'],
-        'animal-bird': ['a bird', 'an animal but not a bird'],
-        'food-sweet': ['a sweet food', 'a food but not a sweet food'],
+        'bug-insect': ['an insect', 'not an insect'],
+        'animal-bird': ['a bird', 'an animal, not a bird'],
+        'food-sweet': ['something sweet', 'not sweet'],
         'home-toys': ['a toy', 'not a toy'],
         'activity-sport': ['a sport', 'not a sport'],
-        'letter-vowel': ['a vowel', 'a letter but not a vowel'],
-        'animal-plant': ['an animal', 'a plant'],
-        'vehicle-furniture': ['a vehicle', 'a household item'],
-        'land-ocean': ['a land animal', 'an ocean animal'],
-        'insect-bug': ['an insect', 'not an insect'],
-        'fruit-vegetable': ['a fruit', 'a vegetable'],
-        'air-land': ['flying', 'a ground vehicle'],
-        'food-clothing': ['food', 'clothing'],
-        'hot-cold': ['hot', 'cold'],
-        'winter-summer': ['for winter', 'for summer'],
-        'natural-made': ['natural', 'made by people'],
-        'day-night': ['in the day', 'at night'],
-        'domestic-wild': ['domestic', 'wild']
+        'letter-vowel': ['a vowel', 'not a vowel']
     };
 
     let lang = 'en';
@@ -1218,7 +1206,7 @@ html, body { overscroll-behavior: none; }
         try { el.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
         drag = { el, item, pointerId: e.pointerId, startX: e.clientX, startY: e.clientY };
         el.classList.add('dragging');
-        say(loc(item.data.zh, item.data.en));
+        say(lang === 'en' ? item.data.en : (item.data.speakName || item.data.zh));
     }
 
     function onPointerMove(e) {
@@ -1383,7 +1371,7 @@ html, body { overscroll-behavior: none; }
             dom.feedback.textContent = prefix + name + (lang === 'en' ? ': ' : '：') + loc(item.data.why, item.data.whyEn);
             const sideIdx = side === 'left' || side === 'inner' ? 0 : 1;
             const phrase = (EN_PHRASE[set.id] || ['', ''])[sideIdx];
-            say(name + ' is ' + phrase + '.');
+            say(item.data.speakEn || (name + ' is ' + phrase + '.'));
             if (placedCount === roundItems.length) {
                 showCompleteEmoji();
                 dom.actions.hidden = false;
