@@ -3160,5 +3160,29 @@
     "id": "animal-scorpion",
     "file": "icon-0395-animal-scorpion.png",
     "count": 0
+  },
+  {
+    "n": 396,
+    "shape": "lion-full",
+    "name": "狮子",
+    "id": "animal-lion-full",
+    "file": "icon-0396-animal-lion-full.png",
+    "count": 0
+  },
+  {
+    "n": 397,
+    "shape": "monkey-full",
+    "name": "猴子",
+    "id": "animal-monkey-full",
+    "file": "icon-0397-animal-monkey-full.png",
+    "count": 0
+  },
+  {
+    "n": 398,
+    "shape": "rat-full",
+    "name": "老鼠",
+    "id": "animal-rat-full",
+    "file": "icon-0398-animal-rat-full.png",
+    "count": 0
   }
 ]

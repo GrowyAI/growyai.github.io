@@ -409,6 +409,9 @@
   "centipede": "icon-0393-animal-centipede.png",
   "spider": "icon-0394-animal-spider-realistic.png",
   "scorpion": "icon-0395-animal-scorpion.png",
+  "lion-full": "icon-0396-animal-lion-full.png",
+  "monkey-full": "icon-0397-animal-monkey-full.png",
+  "rat-full": "icon-0398-animal-rat-full.png",
   };
   /* @generated:end */
 
