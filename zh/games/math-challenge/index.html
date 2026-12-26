@@ -144,6 +144,9 @@
   .settings-panel-header { display: flex; align-items: center; justify-content: space-between; }
   .settings-panel-title { font-size: 20px; font-weight: 600; color: var(--text); }
   .settings-panel-close { width: 32px; height: 32px; border: none; border-radius: 50%; background: var(--accent-soft); color: var(--accent-ink); font-size: 15px; cursor: pointer; }
+  .settings-option-row { display: flex; gap: 10px; }
+  .settings-option-btn { flex: 1; padding: 9px 12px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--surface); font-size: 15px; cursor: pointer; color: var(--muted); text-align: center; }
+  .settings-option-btn.active { border-color: var(--accent-ink); background: var(--accent-soft); color: var(--text); font-weight: 600; }
   .pg-gate { border-top: 1px solid var(--line); padding-top: 16px; }
   .pg-label { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
   .pg-hint { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
@@ -327,34 +330,134 @@
     <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
+    <script>
+    // 全局语言真源：5 个游戏共享，默认按浏览器语言
+    function getGrowyLang() {
+        try { const v = localStorage.getItem('growyLang'); if (v === 'zh' || v === 'en') return v; } catch (e) {}
+        return (navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    }
+    function setGrowyLang(v) { try { localStorage.setItem('growyLang', v); } catch (e) {} }
+    function t(zh, en) { return getGrowyLang() === 'en' ? (en || zh) : zh; }
+    const UI_TEXT = {
+        appTitle: ['数学挑战 - 边玩边学', 'Math Challenge - Growy'],
+        modeBtn: ['选择模式开始游戏', 'Select Mode'],
+        backHome: ['返回游戏大厅', 'Back to Game Hub'],
+        settings: ['设置', 'Settings'],
+        settingsPanelTitle: ['⚙️ 设置', '⚙️ Settings'],
+        close: ['关闭', 'Close'],
+        parentGate: ['🔒 家长设置', '🔒 Parent Settings'],
+        parentGateHint: ['答对下面的乘法题进入设置', 'Solve the multiplication to enter settings'],
+        answer: ['答案', 'Answer'],
+        ok: ['确定', 'OK'],
+        playTime: ['使用时长', 'Play Time'],
+        restTime: ['休息时长', 'Rest Time'],
+        noLimit: ['不限时', 'No limit'],
+        showContent: ['显示内容', 'Show Content'],
+        showContentTip: ['（可以只勾选适合孩子当前程度的内容，减少干扰）', '(Uncheck items above your child\u2019s level to reduce distractions)'],
+        restoreAll: ['全部恢复', 'Restore All'],
+        done: ['完成', 'Done'],
+        startGame: ['开始游戏', 'Play'],
+        selectGameMode: ['选择游戏模式', 'Choose a game mode'],
+        selectGameModeHint: ['请选择想要挑战的数学玩法', 'Choose a math challenge to play'],
+        selectLevel: ['选择难度', 'Select Level'],
+        selectLevelHint: ['选择后立即开始游戏', 'Starts as soon as you choose'],
+        back: ['返回', 'Back'],
+        intro: ['选择比大小、加法、减法、乘法或除法模式，拖动小猫吃掉正确答案的鱼！', 'Choose Compare, Addition, Subtraction, Multiplication or Division, then drag the cat to eat the fish with the right answer!'],
+        introRule: ['吃对 +10 分，吃错 -10 分。', 'Correct = +10 pts, Wrong = -10 pts.'],
+        introGoal: ['拿到 50 分即可闯关成功！', 'Reach 50 pts to win!'],
+        catTitle: ['🐱 小猫吃鱼', '🐱 Hungry Cat'],
+        win: ['闯关成功', 'You Win!'],
+        lose: ['挑战失败', 'Game Over'],
+        tryAgain: ['再接再厉！', 'Try again!'],
+        nextLevel: ['挑战下一关', 'Next Level'],
+        restart: ['重新挑战本关', 'Retry'],
+        chooseOther: ['挑战其他关卡', 'Select Level'],
+        winToast: ['闯关成功 🎉', 'You Win! 🎉'],
+        goal: ['目标：', 'Goal: '],
+        score: ['分数：', 'Score: '],
+        progress: ['进度：', 'Progress: '],
+        time: ['时间：', 'Time: '],
+        successScore: ['得分：', 'Score: '],
+        winDesc: ['最终得分：', 'Great job! Final Score: '],
+        winDescTail: [' 分，太棒了！', ''],
+        loseDesc: ['最终得分：', 'Final Score: '],
+        loseDescMid: [' 分（目标 ', ' (Goal: '],
+        loseDescTail: [' 分），再接再厉！', '). Try again!'],
+        restTitle: ['休息一下', 'Time for a break'],
+        restSub: ['让眼睛歇一歇，一会儿再回来玩', 'Rest your eyes. Come back in a little while.'],
+        restUnlock: ['家长提前结束', 'Parent: end early'],
+        wrong: ['不对，请再试一次', 'Not quite. Try again.'],
+        min: [' 分钟', ' min']
+    };
+    // 模式/关卡英文名（按 id 映射，不改数据结构）
+    const NAME_EN = {
+        compareNumber: 'Compare', addition: 'Addition', subtraction: 'Subtraction',
+        multiplication: 'Multiplication', division: 'Division',
+        within10: 'Up to 10', within20: 'Up to 20', within50: 'Up to 50', within100: 'Up to 100',
+        within1000: 'Up to 1000', negative: 'Negative Numbers', within5: 'Up to 5', within30: 'Up to 30',
+        squareNumber: 'Squares', squareRoot: 'Square Roots'
+    };
+    function tName(obj) {
+        if (getGrowyLang() !== 'en') return obj.name;
+        if (NAME_EN[obj.id]) return NAME_EN[obj.id];
+        if (/^divisor\d+$/.test(obj.id)) return '÷ ' + obj.id.slice(7);
+        if (/^base\d+$/.test(obj.id)) return '× ' + obj.id.slice(4);
+        return obj.name;
+    }
+    function applyLang() {
+        const en = getGrowyLang() === 'en';
+        document.documentElement.lang = en ? 'en' : 'zh-CN';
+        document.title = UI_TEXT.appTitle[en ? 1 : 0];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const pair = UI_TEXT[el.dataset.i18n];
+            if (pair) el.textContent = pair[en ? 1 : 0];
+        });
+        document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+            const pair = UI_TEXT[el.dataset.i18nAria];
+            if (pair) el.setAttribute('aria-label', pair[en ? 1 : 0]);
+        });
+        document.querySelectorAll('#pgPlay option, #pgRest option').forEach(o => {
+            o.textContent = o.value === '0' ? UI_TEXT.noLimit[en ? 1 : 0] : o.value + UI_TEXT.min[en ? 1 : 0];
+        });
+        document.querySelectorAll('#settingsLangRow .settings-option-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.lang === getGrowyLang());
+        });
+        // 刷新运行时渲染的 UI 文案（若 UI 实例已初始化）
+        if (window.growyRefreshUI) window.growyRefreshUI();
+    }
+    </script>
 
 <div id="gameContainer">
   <canvas id="gameCanvas"></canvas>
 
   <div id="topBar">
-    <button id="uiModeBtn" type="button">选择模式开始游戏</button>
+    <button id="uiModeBtn" type="button" data-i18n="modeBtn">选择模式开始游戏</button>
     <div id="statsRow">
       <span id="uiScore">分数：0</span>
       <span id="uiTarget">目标：50</span>
       <span id="uiTime">时间：30</span>
     </div>
   </div>
-  <a data-back id="hallBackBtn" href="../index.html" aria-label="返回游戏大厅">←</a>
-  <button data-top-icon="settings" id="pgSettingsBtn" class="pg-settings-btn" type="button" aria-label="设置">⚙️</button>
+  <a data-back id="hallBackBtn" href="../index.html" data-i18n-aria="backHome" aria-label="返回游戏大厅">←</a>
+  <button data-top-icon="settings" id="pgSettingsBtn" class="pg-settings-btn" type="button" data-i18n-aria="settings" aria-label="设置">⚙️</button>
 
   <div class="settings-overlay" id="settingsOverlay" hidden>
     <div class="settings-panel">
       <div class="settings-panel-header">
-        <span class="settings-panel-title">⚙️ 设置</span>
-        <button class="settings-panel-close" id="settingsClose" aria-label="关闭">✕</button>
+        <span class="settings-panel-title" data-i18n="settingsPanelTitle">⚙️ 设置</span>
+        <button class="settings-panel-close" id="settingsClose" data-i18n-aria="close" aria-label="关闭">✕</button>
+      </div>
+      <div class="settings-option-row" id="settingsLangRow" style="justify-content:center;margin:4px 0 14px;">
+        <button class="settings-option-btn active" data-lang="zh">中文</button>
+        <button class="settings-option-btn" data-lang="en">English</button>
       </div>
       <div class="pg-gate">
-        <div class="pg-label">🔒 家长设置</div>
-        <p class="pg-hint">答对下面的乘法题进入设置</p>
+        <div class="pg-label" data-i18n="parentGate">🔒 家长设置</div>
+        <p class="pg-hint" data-i18n="parentGateHint">答对下面的乘法题进入设置</p>
         <div class="pg-q" id="pgQ"></div>
         <form class="pg-row" id="pgForm">
-          <input id="pgInput" type="number" inputmode="numeric" autocomplete="off" aria-label="答案" required>
-          <button class="pg-ok" type="submit">确定</button>
+          <input id="pgInput" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria="answer" aria-label="答案" required>
+          <button class="pg-ok" type="submit" data-i18n="ok">确定</button>
         </form>
         <div class="pg-msg" id="pgMsg"></div>
       </div>
@@ -362,41 +465,41 @@
   </div>
   <div class="pg-overlay" id="pgOverlay" hidden>
     <div class="pg-panel">
-      <h2>设置</h2>
-      <label class="pg-line"><span>使用时长</span>
+      <h2 data-i18n="settings">设置</h2>
+      <label class="pg-line"><span data-i18n="playTime">使用时长</span>
         <select id="pgPlay">
           <option value="1">1 分钟</option><option value="10">10 分钟</option>
           <option value="15">15 分钟</option><option value="20">20 分钟</option>
           <option value="30">30 分钟</option><option value="0">不限时</option>
         </select>
       </label>
-      <label class="pg-line"><span>休息时长</span>
+      <label class="pg-line"><span data-i18n="restTime">休息时长</span>
         <select id="pgRest">
           <option value="1">1 分钟</option><option value="3">3 分钟</option><option value="5">5 分钟</option>
         </select>
       </label>
-      <div class="pg-sub">显示内容</div>
-      <p class="pg-sub-tip">（可以只勾选适合孩子当前程度的内容，减少干扰）</p>
+      <div class="pg-sub" data-i18n="showContent">显示内容</div>
+      <p class="pg-sub-tip" data-i18n="showContentTip">（可以只勾选适合孩子当前程度的内容，减少干扰）</p>
       <div id="pgGroups"></div>
       <div class="pg-actions">
-        <button id="pgReset" type="button">全部恢复</button>
-        <button id="pgDone" class="primary" type="button">完成</button>
+        <button id="pgReset" type="button" data-i18n="restoreAll">全部恢复</button>
+        <button id="pgDone" class="primary" type="button" data-i18n="done">完成</button>
       </div>
     </div>
   </div>
 
   <div id="startModal" class="modal">
     <div class="panel">
-      <h1>🐱 小猫吃鱼</h1>
-      <p>选择比大小、加法、减法、乘法或除法模式，拖动小猫吃掉正确答案的鱼！<br>吃对 +10 分，吃错 -10 分。<br>拿到 50 分即可闯关成功！</p>
-      <button id="startBtn">开始游戏</button>
+      <h1 data-i18n="catTitle">🐱 小猫吃鱼</h1>
+      <p><span data-i18n="intro">选择比大小、加法、减法、乘法或除法模式，拖动小猫吃掉正确答案的鱼！</span><br><span data-i18n="introRule">吃对 +10 分，吃错 -10 分。</span><br><span data-i18n="introGoal">拿到 50 分即可闯关成功！</span></p>
+      <button id="startBtn" data-i18n="startGame">开始游戏</button>
     </div>
   </div>
 
   <div id="modeSelectModal" class="modal hidden">
     <div class="panel">
-      <h1>选择游戏模式</h1>
-      <p>请选择想要挑战的数学玩法</p>
+      <h1 data-i18n="selectGameMode">选择游戏模式</h1>
+      <p data-i18n="selectGameModeHint">请选择想要挑战的数学玩法</p>
       <div id="modeList" class="optionList"></div>
     </div>
   </div>
@@ -404,9 +507,9 @@
   <div id="levelSelectModal" class="modal hidden">
     <div class="panel">
       <h1 id="levelSelectTitle">选择难度</h1>
-      <p>选择后立即开始游戏</p>
+      <p data-i18n="selectLevelHint">选择后立即开始游戏</p>
       <div id="levelList" class="optionList"></div>
-      <button id="backToModeBtn" class="secondaryBtn">返回</button>
+      <button id="backToModeBtn" class="secondaryBtn" data-i18n="back">返回</button>
     </div>
   </div>
 
@@ -415,15 +518,15 @@
       <h1 id="endTitle">挑战失败</h1>
       <p id="endDesc">再接再厉！</p>
       <div class="endBtnRow">
-        <button id="nextLevelBtn" class="hidden">挑战下一关</button>
-        <button id="restartBtn">重新挑战本关</button>
-        <button id="chooseOtherBtn" class="secondaryBtn">挑战其他关卡</button>
+        <button id="nextLevelBtn" class="hidden" data-i18n="nextLevel">挑战下一关</button>
+        <button id="restartBtn" data-i18n="restart">重新挑战本关</button>
+        <button id="chooseOtherBtn" class="secondaryBtn" data-i18n="chooseOther">挑战其他关卡</button>
       </div>
     </div>
   </div>
 
   <div id="successToast" class="hidden">
-    闯关成功 🎉
+    <span data-i18n="winToast">闯关成功 🎉</span>
     <span id="successScoreText" class="toastScore"></span>
   </div>
 </div>
@@ -1759,20 +1862,42 @@ class UI {
     this.backToModeBtn = document.getElementById('backToModeBtn');
     this.chooseOtherBtn = document.getElementById('chooseOtherBtn');
 
-    this.elTarget.textContent = '目标：' + this.config.targetScore;
+    this.elTarget.textContent = t(UI_TEXT.goal[0], UI_TEXT.goal[1]) + this.config.targetScore;
+    this.lastScore = 0;
+    this.lastTimeText = '';
   }
 
   updateHUD(state) {
-    this.elScore.textContent = '分数：' + state.score;
+    this.lastScore = state.score;
+    this.elScore.textContent = t(UI_TEXT.score[0], UI_TEXT.score[1]) + state.score;
     if (state.kind === 'multiplication' || state.kind === 'division') {
-      this.elTime.textContent = '进度：' + (state.roundIndex + 1) + '/' + state.roundMax;
+      this.lastTimeText = 'progress:' + (state.roundIndex + 1) + '/' + state.roundMax;
+      this.elTime.textContent = t(UI_TEXT.progress[0], UI_TEXT.progress[1]) + (state.roundIndex + 1) + '/' + state.roundMax;
     } else {
-      this.elTime.textContent = '时间：' + Math.ceil(state.timeRemaining);
+      this.lastTimeText = 'time:' + Math.ceil(state.timeRemaining);
+      this.elTime.textContent = t(UI_TEXT.time[0], UI_TEXT.time[1]) + Math.ceil(state.timeRemaining);
     }
   }
 
   setModeLabel(mode, level) {
-    this.elMode.textContent = mode.icon + ' ' + mode.name + ' · ' + level.name;
+    this.lastMode = mode; this.lastLevel = level;
+    this.elMode.textContent = mode.icon + ' ' + tName(mode) + ' · ' + tName(level);
+  }
+  refresh() {
+    this.elTarget.textContent = t(UI_TEXT.goal[0], UI_TEXT.goal[1]) + this.config.targetScore;
+    this.elScore.textContent = t(UI_TEXT.score[0], UI_TEXT.score[1]) + (this.lastScore || 0);
+    if (this.lastTimeText && this.lastTimeText.startsWith('progress:')) {
+      this.elTime.textContent = t(UI_TEXT.progress[0], UI_TEXT.progress[1]) + this.lastTimeText.slice(9);
+    } else if (this.lastTimeText && this.lastTimeText.startsWith('time:')) {
+      this.elTime.textContent = t(UI_TEXT.time[0], UI_TEXT.time[1]) + this.lastTimeText.slice(5);
+    }
+    if (this.lastMode && this.lastLevel) this.setModeLabel(this.lastMode, this.lastLevel);
+    if (!this.modeListEl.classList.contains('hidden') || this.modeSelectModal && !this.modeSelectModal.classList.contains('hidden')) {
+      if (this.lastModes && this.lastModeOnSelect) this.renderModeList(this.lastModes, this.lastModeOnSelect);
+    }
+    if (this.lastLevelMode && this.lastLevelOnSelect) this.renderLevelList(this.lastLevelMode, this.lastLevelOnSelect);
+    if (!this.endModal.classList.contains('hidden') && this.lastEnd) this.showEnd(this.lastEnd.success, this.lastEnd.score, this.lastEnd.hasNextLevel);
+    if (!this.successToast.classList.contains('hidden') && typeof this.lastSuccessScore === 'number') this.showSuccessToast(this.lastSuccessScore);
   }
 
   showStart() {
@@ -1789,11 +1914,12 @@ class UI {
 
   // 根据 GAME_MODES 配置动态生成模式按钮，未来新增模式无需改动此函数
   renderModeList(modes, onSelect) {
+    this.lastModes = modes; this.lastModeOnSelect = onSelect;
     this.modeListEl.innerHTML = '';
     for (const mode of modes) {
       const btn = document.createElement('button');
       btn.className = 'optionBtn';
-      btn.textContent = mode.icon + ' ' + mode.name;
+      btn.textContent = mode.icon + ' ' + tName(mode);
       btn.addEventListener('click', () => onSelect(mode));
       this.modeListEl.appendChild(btn);
     }
@@ -1801,12 +1927,13 @@ class UI {
 
   // 根据某个模式下的 levels 配置动态生成难度按钮
   renderLevelList(mode, onSelect) {
-    this.levelSelectTitle.textContent = mode.icon + ' ' + mode.name;
+    this.lastLevelMode = mode; this.lastLevelOnSelect = onSelect;
+    this.levelSelectTitle.textContent = mode.icon + ' ' + tName(mode);
     this.levelListEl.innerHTML = '';
     for (const level of mode.levels) {
       const btn = document.createElement('button');
       btn.className = 'optionBtn';
-      btn.textContent = level.name;
+      btn.textContent = tName(level);
       btn.addEventListener('click', () => onSelect(level));
       this.levelListEl.appendChild(btn);
     }
@@ -1832,7 +1959,8 @@ class UI {
   }
 
   showSuccessToast(score) {
-    this.successScoreText.textContent = '得分：' + score + ' 分';
+    this.lastSuccessScore = score;
+    this.successScoreText.textContent = t(UI_TEXT.successScore[0], UI_TEXT.successScore[1]) + score + t(' 分', '');
     this.successToast.classList.remove('hidden');
   }
 
@@ -1843,19 +1971,20 @@ class UI {
   // success: 本关是否通关；hasNextLevel: 是否存在下一关
   // 通关时展示"重新挑战本关"+"挑战下一关"；未通关时只展示"重新挑战本关"
   showEnd(success, score, hasNextLevel) {
+    this.lastEnd = { success, score, hasNextLevel };
     this.endModal.classList.remove('hidden');
-    this.restartBtn.textContent = '重新挑战本关';
+    this.restartBtn.textContent = t(UI_TEXT.restart[0], UI_TEXT.restart[1]);
     if (success) {
-      this.endTitle.textContent = '闯关成功';
-      this.endDesc.textContent = '最终得分：' + score + ' 分，太棒了！';
+      this.endTitle.textContent = t(UI_TEXT.win[0], UI_TEXT.win[1]);
+      this.endDesc.textContent = t(UI_TEXT.winDesc[0], UI_TEXT.winDesc[1]) + score + t(UI_TEXT.winDescTail[0], UI_TEXT.winDescTail[1]);
       if (hasNextLevel) {
         this.nextLevelBtn.classList.remove('hidden');
       } else {
         this.nextLevelBtn.classList.add('hidden');
       }
     } else {
-      this.endTitle.textContent = '挑战失败';
-      this.endDesc.textContent = '最终得分：' + score + ' 分（目标 ' + this.config.targetScore + ' 分），再接再厉！';
+      this.endTitle.textContent = t(UI_TEXT.lose[0], UI_TEXT.lose[1]);
+      this.endDesc.textContent = t(UI_TEXT.loseDesc[0], UI_TEXT.loseDesc[1]) + score + t(UI_TEXT.loseDescMid[0], UI_TEXT.loseDescMid[1]) + this.config.targetScore + t(UI_TEXT.loseDescTail[0], UI_TEXT.loseDescTail[1]);
       this.nextLevelBtn.classList.add('hidden');
     }
   }
@@ -1902,6 +2031,7 @@ class MathCatGame {
     this.collisionManager = new CollisionManager(this.config);
     this.renderer = new Renderer(this.ctx, this.config);
     this.ui = new UI(this.config);
+    window.growyRefreshUI = () => this.ui.refresh();
     this.effects = new EffectsManager();
     this.input = new InputManager(this.canvas, this.config, () => this.state.cat);
 
@@ -2139,15 +2269,15 @@ window.addEventListener('load', () => {
     <div id="growyRest" class="growy-rest" hidden>
         <div class="growy-rest-card">
             <div class="growy-rest-mark">🌿</div>
-            <div class="growy-rest-title">休息一下</div>
-            <div class="growy-rest-sub">让眼睛歇一歇，一会儿再回来玩</div>
+            <div class="growy-rest-title" data-i18n="restTitle">休息一下</div>
+            <div class="growy-rest-sub" data-i18n="restSub">让眼睛歇一歇，一会儿再回来玩</div>
             <div id="growyRestClock" class="growy-rest-clock">3:00</div>
-            <button id="growyRestUnlock" class="growy-rest-btn" type="button">家长提前结束</button>
+            <button id="growyRestUnlock" class="growy-rest-btn" type="button" data-i18n="restUnlock">家长提前结束</button>
             <div id="growyRestGate" class="growy-rest-gate" hidden>
                 <div id="growyRestQ" class="growy-rest-q"></div>
                 <form id="growyRestForm" class="growy-rest-form">
-                    <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" aria-label="答案" required>
-                    <button class="growy-rest-btn" type="submit">确定</button>
+                    <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria="answer" aria-label="答案" required>
+                    <button class="growy-rest-btn" type="submit" data-i18n="ok">确定</button>
                 </form>
                 <div id="growyRestMsg" class="growy-rest-msg"></div>
             </div>
@@ -2264,7 +2394,7 @@ window.addEventListener('load', () => {
         document.getElementById('growyRestForm').addEventListener('submit', function (e) {
             e.preventDefault();
             if (Number(inputEl.value) === ga * gb) endRest();
-            else { newQ(); msgEl.textContent = '不对，请再试一次'; }
+            else { newQ(); msgEl.textContent = t(UI_TEXT.wrong[0], UI_TEXT.wrong[1]); }
         });
 
         function enterRest(p) {
@@ -2325,9 +2455,24 @@ window.addEventListener('load', () => {
     (function () {
         var btn = document.getElementById('pgSettingsBtn'), ov = document.getElementById('settingsOverlay'),
             close = document.getElementById('settingsClose');
-        btn.addEventListener('click', function () { ov.hidden = false; });
+        btn.addEventListener('click', function () {
+            document.querySelectorAll('#settingsLangRow .settings-option-btn').forEach(function (b) {
+                b.classList.toggle('active', b.dataset.lang === getGrowyLang());
+            });
+            ov.hidden = false;
+        });
         close.addEventListener('click', function () { ov.hidden = true; });
         ov.addEventListener('click', function (e) { if (e.target === ov) ov.hidden = true; });
+        document.getElementById('settingsLangRow').addEventListener('click', function (e) {
+            var b = e.target.closest('.settings-option-btn');
+            if (!b) return;
+            setGrowyLang(b.dataset.lang);
+            applyLang();
+            document.querySelectorAll('#settingsLangRow .settings-option-btn').forEach(function (x) {
+                x.classList.toggle('active', x.dataset.lang === b.dataset.lang);
+            });
+        });
+        applyLang();
     })();
     </script>
     <script>
@@ -2416,7 +2561,7 @@ window.addEventListener('load', () => {
             if (Number(input.value) === a * b) {
                 document.getElementById('settingsOverlay').hidden = true;
                 buildPanel(); overlay.hidden = false; newQ();
-            } else { newQ(); msg.textContent = '不对，请再试一次'; input.focus(); }
+            } else { newQ(); msg.textContent = t(UI_TEXT.wrong[0], UI_TEXT.wrong[1]); input.focus(); }
         });
         document.getElementById('pgDone').addEventListener('click', function () { overlay.hidden = true; });
         document.getElementById('pgReset').addEventListener('click', function () { try { localStorage.removeItem(KEY); } catch (e) {} buildPanel(); });

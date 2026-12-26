@@ -305,7 +305,13 @@ html, body { overscroll-behavior: none; }
         /* =========================================================
            中英文切换
         ========================================================= */
-        let isEnglish = false;
+        // 全局语言真源：5 个游戏共享，默认按浏览器语言
+        function getGrowyLang() {
+            try { const v = localStorage.getItem('growyLang'); if (v === 'zh' || v === 'en') return v; } catch (e) {}
+            return (navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+        }
+        function setGrowyLang(v) { try { localStorage.setItem('growyLang', v); } catch (e) {} }
+        let isEnglish = getGrowyLang() === 'en';
 
         const translations = {
             selectMode: { zh: '选择模式', en: 'Select Mode' },
@@ -3545,8 +3551,8 @@ html, body { overscroll-behavior: none; }
             if (e.target === settingsOverlay) closeSettings();
         });
 
-        optLangZh.onclick = () => setLanguage(false);
-        optLangEn.onclick = () => setLanguage(true);
+        optLangZh.onclick = () => { setGrowyLang('zh'); setLanguage(false); };
+        optLangEn.onclick = () => { setGrowyLang('en'); setLanguage(true); };
 
         setLanguage(isEnglish);
 

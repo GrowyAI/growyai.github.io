@@ -508,9 +508,16 @@ html, body { overscroll-behavior: none; }
             const WORD_EMOJI_MAP = buildWordEmojiMap();
             function getEmojiForWord(w) { return WORD_EMOJI_MAP[w] || '🧩'; }
 
+            // 全局语言真源：5 个游戏共享，默认按浏览器语言
+            function getGrowyLang() {
+                try { const v = localStorage.getItem('growyLang'); if (v === 'zh' || v === 'en') return v; } catch (e) {}
+                return (navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+            }
+            function setGrowyLang(v) { try { localStorage.setItem('growyLang', v); } catch (e) {} }
+
             const state = {
                 vocabData: null,
-                settings: { language: 'zh', autoSpeak: 'off', autoShuffle: 'off' },
+                settings: { autoSpeak: 'off', autoShuffle: 'off' },
                 isEnglishMode: false,
                 autoSpeak: 'off',
                 autoShuffle: 'off',
@@ -550,7 +557,7 @@ html, body { overscroll-behavior: none; }
             function loadSettings() {
                 const stored = localStorage.getItem('myVocabSettings');
                 if (stored) { try { return JSON.parse(stored); } catch (e) {} }
-                return { language: 'zh', autoSpeak: 'off', autoShuffle: 'off' };
+                return { autoSpeak: 'off', autoShuffle: 'off' };
             }
             function saveSettings(s) { localStorage.setItem('myVocabSettings', JSON.stringify(s)); }
 
@@ -805,7 +812,7 @@ html, body { overscroll-behavior: none; }
             dom.displayWrapper.onclick = () => speakCurrentWord();
 
             function switchLanguage() {
-                state.isEnglishMode=!state.isEnglishMode; state.settings.language=state.isEnglishMode?'en':'zh'; saveSettings(state.settings);
+                state.isEnglishMode=!state.isEnglishMode; setGrowyLang(state.isEnglishMode?'en':'zh');
                 updateLangToggleUI(); updateSettingsPanelUI(); renderHome();
                 if(dom.learnPage.classList.contains('active')&&state.currentWordObj){ clearAutoShuffleTimer(); loadWord(state.vocabData[state.currentCategory][state.currentWordIndex]); }
             }
@@ -853,7 +860,7 @@ html, body { overscroll-behavior: none; }
             state.vocabData = loadWords();
             const saved = loadSettings();
             state.settings = saved;
-            state.isEnglishMode = saved.language === 'en';
+            state.isEnglishMode = getGrowyLang() === 'en';
             state.autoSpeak = saved.autoSpeak || 'off';
             state.autoShuffle = saved.autoShuffle || 'off';
             updateLangToggleUI(); updateSettingsPanelUI(); updateIconPreview(); renderHome();

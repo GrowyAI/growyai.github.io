@@ -818,7 +818,12 @@ html, body { overscroll-behavior: none; }
 
     // 中英双语：中文用户可做双语教学；以后迁移到 en 副本时把 ALLOW_ZH 设为 false 即隐藏中文
     const ALLOW_ZH = true;
-    const LANG_KEY = 'sortLang';
+    // 全局语言真源：5 个游戏共享，默认按浏览器语言
+    function getGrowyLang() {
+        try { const v = localStorage.getItem('growyLang'); if (v === 'zh' || v === 'en') return v; } catch (e) {}
+        return (navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    }
+    function setGrowyLang(v) { try { localStorage.setItem('growyLang', v); } catch (e) {} }
     const UI = {
         zh: {
             intro: '看一看，想一想，把它们放到对应的地方。',
@@ -850,8 +855,7 @@ html, body { overscroll-behavior: none; }
         'letter-vowel': ['a vowel', 'not a vowel']
     };
 
-    let lang = 'zh';
-    try { if (localStorage.getItem(LANG_KEY) === 'en') lang = 'en'; } catch (err) { /* 忽略 */ }
+    let lang = getGrowyLang();
     if (!ALLOW_ZH && lang === 'zh') lang = 'en';
 
     const synth = window.speechSynthesis || null;
@@ -950,7 +954,7 @@ html, body { overscroll-behavior: none; }
         if (next === 'zh' && !ALLOW_ZH) return;
         if (next === lang) return;
         lang = next;
-        try { localStorage.setItem(LANG_KEY, lang); } catch (err) { /* 忽略 */ }
+        setGrowyLang(lang);
         if (synth) synth.cancel();
         applyLanguage();
     }
