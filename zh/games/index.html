@@ -164,7 +164,11 @@ html, body { overscroll-behavior: none; }
         .settings-option-btn { flex: 1; padding: 9px 12px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--surface); font-size: 15px; cursor: pointer; color: var(--muted); text-align: center; }
         .settings-option-btn.active { border-color: var(--accent-ink); background: var(--accent-soft); color: var(--text); font-weight: 600; }
         .panel h2 { font-size: 19px; margin-bottom: 6px; }
+        .panel-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+        .panel-header h2 { margin-bottom: 0; }
+        .panel-close { width: 32px; height: 32px; border: none; border-radius: 50%; background: var(--accent-soft); color: var(--accent-ink); font-size: 15px; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
         .panel p { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+        .gate-go { min-width: 52px; padding: 10px 14px; font-size: 20px; line-height: 1; }
         .gate-row { display: flex; gap: 8px; margin-top: 16px; }
         .gate-row input {
             flex: 1;
@@ -515,25 +519,29 @@ html, body { overscroll-behavior: none; }
 
     <div id="gateOverlay" class="overlay" hidden>
         <div class="panel">
-            <h2 data-i18n="settings">设置</h2>
+            <div class="panel-header">
+                <h2 data-i18n="parentSettings">家长设置</h2>
+                <button id="gateClose" class="panel-close" type="button" data-i18n-aria="close" aria-label="关闭">✕</button>
+            </div>
             <div class="settings-option-row" id="settingsLangRow" style="justify-content:center;margin:8px 0 16px;">
                 <button class="settings-option-btn" data-lang="zh" type="button">中文</button>
                 <button class="settings-option-btn" data-lang="en" type="button">English</button>
             </div>
-            <p data-i18n="gateHint">请回答下面的乘法题后进入设置。</p>
             <div id="gateQuestion" class="gate-question"></div>
             <form id="gateForm" class="gate-row">
                 <input id="gateInput" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria="answer" aria-label="答案" required>
-                <button class="panel-btn primary" type="submit" data-i18n="ok">确定</button>
+                <button class="panel-btn primary gate-go" type="submit" data-i18n-aria="enter" aria-label="进入">→</button>
             </form>
             <div id="gateMsg" class="gate-msg"></div>
-            <div class="panel-actions"><button id="gateCancel" class="panel-btn" type="button" data-i18n="cancel">取消</button></div>
         </div>
     </div>
 
     <div id="parentOverlay" class="overlay" hidden>
         <div class="panel">
-            <h2 data-i18n="settings">设置</h2>
+            <div class="panel-header">
+                <h2 data-i18n="parentSettings">家长设置</h2>
+                <button id="parentClose" class="panel-close" type="button" data-i18n-aria="close" aria-label="关闭">✕</button>
+            </div>
             <div class="setting-group time-group">
                 <label class="growth-time-line" for="playMinutes">
                     <span data-i18n="playTime">使用时长</span>
@@ -697,11 +705,11 @@ html, body { overscroll-behavior: none; }
         appTitle: ['边玩边学', 'Play & Learn'],
         subtitle: ['安静、轻松的日常认知与数学练习', 'Quiet, relaxing cognitive and math practice'],
         settings: ['设置', 'Settings'],
+        parentSettings: ['家长设置', 'Parent Settings'],
         backHome: ['返回上一级', 'Back'],
-        gateHint: ['请回答下面的乘法题后进入设置。', 'Answer this multiplication question to open settings.'],
         answer: ['答案', 'Answer'],
-        ok: ['确定', 'OK'],
-        cancel: ['取消', 'Cancel'],
+        enter: ['进入', 'Enter'],
+        close: ['关闭', 'Close'],
         playTime: ['使用时长', 'Play time'],
         restTime: ['休息时长', 'Break time'],
         noLimit: ['不限时', 'No limit'],
@@ -968,7 +976,8 @@ html, body { overscroll-behavior: none; }
             }
 
             document.getElementById('parentBtn').addEventListener('click', openGate);
-            document.getElementById('gateCancel').addEventListener('click', closeGate);
+            document.getElementById('gateClose').addEventListener('click', closeGate);
+            document.getElementById('parentClose').addEventListener('click', () => { parentOverlay.hidden = true; });
             document.getElementById('gateForm').addEventListener('submit', e => {
                 e.preventDefault();
                 if (Number(gateInput.value) === a * b) {
@@ -1015,7 +1024,7 @@ html, body { overscroll-behavior: none; }
                 <div id="growyRestQ" class="growy-rest-q"></div>
                 <form id="growyRestForm" class="growy-rest-form">
                     <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria="answer" aria-label="答案" required>
-                    <button class="growy-rest-btn" type="submit" data-i18n="ok">确定</button>
+                    <button class="growy-rest-btn" type="submit" data-i18n-aria="enter" aria-label="进入">→</button>
                 </form>
                 <div id="growyRestMsg" class="growy-rest-msg"></div>
             </div>

@@ -150,7 +150,8 @@ html, body { overscroll-behavior: none; }
         .pg-msg { min-height: 18px; text-align: center; font-size: 13px; color: #b4695f; margin-top: 6px; }
         .pg-overlay { display: flex; position: fixed; inset: 0; background: rgba(0,0,0,0.35); z-index: 2000; align-items: center; justify-content: center; padding: 16px; }
         .pg-panel { background: var(--surface); border-radius: var(--r-lg); padding: 20px 20px 24px; width: 100%; max-width: 400px; max-height: 86svh; overflow-y: auto; box-shadow: var(--shadow); }
-        .pg-panel h2 { font-size: 19px; margin: 0 0 12px; color: var(--text); }
+        .pg-panel-header { display: flex; align-items: center; justify-content: space-between; position: sticky; top: -20px; padding: 0 0 12px; background: var(--surface); z-index: 1; }
+        .pg-panel h2 { font-size: 19px; margin: 0; color: var(--text); }
         .pg-line { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; font-size: 15px; color: var(--text); }
         .pg-line select { padding: 6px 10px; font-size: 15px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--text); }
         .pg-sub { font-size: 14px; font-weight: 600; color: var(--text); margin: 14px 0 2px; }
@@ -321,10 +322,10 @@ html, body { overscroll-behavior: none; }
         settings: ['设置', 'Settings'],
         settingsPanelTitle: ['⚙️ 设置', '⚙️ Settings'],
         close: ['关闭', 'Close'],
+        parentSettings: ['家长设置', 'Parent Settings'],
         parentGate: ['🔒 家长设置', '🔒 Parent Settings'],
-        parentGateHint: ['答对下面的乘法题进入设置', 'Solve the multiplication to enter settings'],
         answer: ['答案', 'Answer'],
-        ok: ['确定', 'OK'],
+        enter: ['进入', 'Enter'],
         playTime: ['使用时长', 'Play Time'],
         restTime: ['休息时长', 'Rest Time'],
         noLimit: ['不限时', 'No limit'],
@@ -399,11 +400,10 @@ html, body { overscroll-behavior: none; }
             </div>
             <div class="pg-gate">
                 <div class="pg-label" data-i18n="parentGate">🔒 家长设置</div>
-                <p class="pg-hint" data-i18n="parentGateHint">答对下面的乘法题进入设置</p>
                 <div class="pg-q" id="pgQ"></div>
                 <form class="pg-row" id="pgForm">
                     <input id="pgInput" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria="answer" aria-label="答案" required>
-                    <button class="pg-ok" type="submit" data-i18n="ok">确定</button>
+                    <button class="pg-ok" type="submit" data-i18n-aria="enter" aria-label="进入">→</button>
                 </form>
                 <div class="pg-msg" id="pgMsg"></div>
             </div>
@@ -411,7 +411,10 @@ html, body { overscroll-behavior: none; }
     </div>
     <div class="pg-overlay" id="pgOverlay" hidden>
         <div class="pg-panel">
-            <h2 data-i18n="settings">设置</h2>
+            <div class="pg-panel-header">
+                <h2 data-i18n="parentSettings">家长设置</h2>
+                <button class="settings-panel-close" id="pgClose" type="button" data-i18n-aria="close" aria-label="关闭">✕</button>
+            </div>
             <label class="pg-line"><span data-i18n="playTime">使用时长</span>
                 <select id="pgPlay">
                     <option value="1">1 分钟</option><option value="10">10 分钟</option>
@@ -585,7 +588,7 @@ html, body { overscroll-behavior: none; }
                     id: 'hanzi-plant', label: '植物', color: '#8AAE5E',
                     items: [
                         { id: '木', icon: 'icon-0380-nature-wood.png', meaning: '木头' },
-                        { id: '叶', icon: 'icon-0159-plant-leaf-fluttering-in-wind.png', meaning: '叶子' },
+                        { id: '叶', icon: 'icon-0159-plant-leaf.png', meaning: '叶子' },
                         { id: '竹', icon: 'icon-0362-plant-bamboo.png', meaning: '竹子' },
                         { id: '花', icon: 'icon-0282-plant-blossom.png', meaning: '花朵' },
                         { id: '林', icon: 'icon-0381-nature-woods.png', meaning: '树林' },
@@ -1930,7 +1933,7 @@ html, body { overscroll-behavior: none; }
                 <div id="growyRestQ" class="growy-rest-q"></div>
                 <form id="growyRestForm" class="growy-rest-form">
                     <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria="answer" aria-label="答案" required>
-                    <button class="growy-rest-btn" type="submit" data-i18n="ok">确定</button>
+                    <button class="growy-rest-btn" type="submit" data-i18n-aria="enter" aria-label="进入">→</button>
                 </form>
                 <div id="growyRestMsg" class="growy-rest-msg"></div>
             </div>
@@ -2217,6 +2220,7 @@ html, body { overscroll-behavior: none; }
             } else { newQ(); msg.textContent = t('不对，请再试一次', 'Not quite. Try again.'); input.focus(); }
         });
         document.getElementById('pgDone').addEventListener('click', function () { overlay.hidden = true; });
+        document.getElementById('pgClose').addEventListener('click', function () { overlay.hidden = true; });
         document.getElementById('pgReset').addEventListener('click', function () { try { localStorage.removeItem(KEY); } catch (e) {} buildPanel(); });
         overlay.addEventListener('click', function (e) { if (e.target === overlay) overlay.hidden = true; });
         newQ();

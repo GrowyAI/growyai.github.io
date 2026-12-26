@@ -162,7 +162,7 @@
   "🍀": { name: "四叶草", file: "icon-0156-plant-four-leaf-clover.png" },
   "🌹": { name: "玫瑰", file: "icon-0157-plant-rose.png" },
   "🪷": { name: "莲花", file: "icon-0158-plant-lotus.png" },
-  "🍃": { name: "叶子", file: "icon-0159-plant-leaf-fluttering-in-wind.png" },
+  "🍃": { name: "叶子", file: "icon-0159-plant-leaf.png" },
   "✖️": { name: "乘号", file: "icon-0160-ui-multiply.png" },
   "➖": { name: "减号", file: "icon-0161-ui-minus.png" },
   "🟤": { name: "棕色圆形", file: "icon-0162-ui-brown-circle.png" },
