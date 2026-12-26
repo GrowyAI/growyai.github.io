@@ -1471,7 +1471,7 @@ html, body { overscroll-behavior: none; }
         let hanziLoadToken = 0;
         const loadingEl = document.getElementById('hanziLoading');
 
-        async function startGame(itemId) {
+        async function startGame(itemId, preserve) {
             const myToken = ++hanziLoadToken;
             const item = window.TRACE_DATA.items[itemId];
             if (item && item.type === 'hanzi' && !item.medians) {
@@ -1488,10 +1488,10 @@ html, body { overscroll-behavior: none; }
                 if (myToken !== hanziLoadToken) return; // 用户已经点了别的字，这次结果作废
                 loadingEl.style.display = 'none';
             }
-            runStartGame(itemId);
+            runStartGame(itemId, preserve);
         }
 
-        function runStartGame(itemId) {
+        function runStartGame(itemId, preserve) {
             currentShape = itemId;
             // 汉字字义小字：按当前分类取该条解释（日/月/奶等跨模块字各自不同），非汉字分类隐藏
             const meaningEl = document.getElementById('hanziMeaning');
@@ -1508,7 +1508,7 @@ html, body { overscroll-behavior: none; }
             const cy = CANVAS_MARGIN.top + (height - CANVAS_MARGIN.top - CANVAS_MARGIN.bottom) / 2;
 
             allStrokes = [];
-            currentStrokeIndex = 0;
+            if (!preserve) currentStrokeIndex = 0;
 
             const item = window.TRACE_DATA.items[itemId];
             const budgetLeft = cx - CANVAS_MARGIN.side;
@@ -1521,27 +1521,31 @@ html, body { overscroll-behavior: none; }
             const fitSize = fitSizeToScreen(cx, cy, item, boxW / 2, boxW / 2, boxH / 2, boxH / 2);
             allStrokes = generateStrokesForItem(cx, cy, fitSize, item);
 
-            currentPath = allStrokes[0];
-            pathColor = COLORS[Math.floor(Math.random() * COLORS.length)];
-            if (item && item.type === 'hanzi') {
-                // 汉字：猎手（主题/固定图标）保持不变，被追的那个换成"当前第几笔"，每笔画都会更新
-                const overrideIcon = findIconOverride(itemId);
-                const hunter = overrideIcon || CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)].hunter;
-                currentPair = { hunter, prey: strokeNumberLabel(1) };
-            } else {
-                const overrideIcon = findIconOverride(itemId);
-                currentPair = overrideIcon
-                    ? { hunter: overrideIcon, prey: CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)].prey }
-                    : CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)];
+            currentPath = allStrokes[Math.min(currentStrokeIndex, allStrokes.length - 1)];
+            if (!preserve) {
+                pathColor = COLORS[Math.floor(Math.random() * COLORS.length)];
+                if (item && item.type === 'hanzi') {
+                    // 汉字：猎手（主题/固定图标）保持不变，被追的那个换成"当前第几笔"，每笔画都会更新
+                    const overrideIcon = findIconOverride(itemId);
+                    const hunter = overrideIcon || CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)].hunter;
+                    currentPair = { hunter, prey: strokeNumberLabel(currentStrokeIndex + 1) };
+                } else {
+                    const overrideIcon = findIconOverride(itemId);
+                    currentPair = overrideIcon
+                        ? { hunter: overrideIcon, prey: CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)].prey }
+                        : CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)];
+                }
             }
 
-            catIndex = 0;
-            fishIndex = Math.min(FISH_LEAD_POINTS, currentPath.length - 1);
+            catIndex = preserve ? Math.min(catIndex, currentPath.length - 1) : 0;
+            fishIndex = Math.min(catIndex + FISH_LEAD_POINTS, currentPath.length - 1);
             isDragging = false;
-            isSuccess = false;
-            spokeThisRound = false;
-            effects.particles = [];
-            effects.ripples = [];
+            if (!preserve) {
+                isSuccess = false;
+                spokeThisRound = false;
+                effects.particles = [];
+                effects.ripples = [];
+            }
         }
 
         /* ========================= 发音 ========================= */
@@ -1673,15 +1677,22 @@ html, body { overscroll-behavior: none; }
         window.addEventListener('mousemove', e => handleInput(e.clientX, e.clientY, false));
         window.addEventListener('mouseup', () => isDragging = false);
 
+        let resizeTimer = null;
         window.addEventListener('resize', () => {
-            width = window.innerWidth;
-            height = window.innerHeight;
-            dpr = window.devicePixelRatio || 1;
-            canvas.width = width * dpr;
-            canvas.height = height * dpr;
-            // 改 width/height 会重置画布状态，变换需重新设置
-            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-            startGame(currentShape);
+            const nw = window.innerWidth, nh = window.innerHeight;
+            if (nw === width && nh === height) return; // 浏览器地址栏收起/展开等假变化，尺寸没动就忽略
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                width = window.innerWidth;
+                height = window.innerHeight;
+                dpr = window.devicePixelRatio || 1;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                // 改 width/height 会重置画布状态，变换需重新设置
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                // 只重算尺寸与路径，保留组合/笔迹色/发音标志/书写进度，避免反复加载导致换组合、重复发音
+                startGame(currentShape, true);
+            }, 120);
         });
 
         /* ========================= 渲染循环 ========================= */
@@ -2148,7 +2159,7 @@ html, body { overscroll-behavior: none; }
                 ['compareNumber', '比大小'], ['addition', '加法'], ['subtraction', '减法'],
                 ['multiplication', '乘法'], ['division', '除法']
             ] },
-            { id: 'chineseCulture', name: '中国文化之趣', levels: [
+            { id: 'chineseCulture', name: '中国诗歌之趣', levels: [
                 ['jiangnan', '江南可采莲'], ['duiyun', '对韵歌'], ['wind', '风']
             ] }
         ];

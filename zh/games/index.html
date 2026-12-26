@@ -160,6 +160,9 @@ html, body { overscroll-behavior: none; }
             padding: 20px;
             box-shadow: 0 16px 40px rgba(70, 60, 50, 0.18);
         }
+        .settings-option-row { display: flex; gap: 8px; }
+        .settings-option-btn { flex: 1; padding: 9px 12px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--surface); font-size: 15px; cursor: pointer; color: var(--muted); text-align: center; }
+        .settings-option-btn.active { border-color: var(--accent-ink); background: var(--accent-soft); color: var(--text); font-weight: 600; }
         .panel h2 { font-size: 19px; margin-bottom: 6px; }
         .panel p { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
         .gate-row { display: flex; gap: 8px; margin-top: 16px; }
@@ -360,7 +363,7 @@ html, body { overscroll-behavior: none; }
         .icon-cat .heart-1 { top: 12px; right: 14px; font-size: 14px; }
         .icon-cat .heart-2 { top: 20px; right: 23px; font-size: 11px; opacity: 0.85; }
 
-        /* 图标 6: 中国文化之趣——居中荷花，保留原色 */
+        /* 图标 6: 中国诗歌之趣——居中荷花，保留原色 */
         .icon-lotus-art {
             width: 100%;
             height: 100%;
@@ -502,34 +505,38 @@ html, body { overscroll-behavior: none; }
 <body>
 
     <div class="back-nav">
-        <a href="/zh/" class="back-link" data-back aria-label="返回上一级">←</a>
+        <a href="/zh/" class="back-link" data-back data-i18n-aria="backHome" aria-label="返回上一级">←</a>
         <div class="nav-actions">
             <button id="installBtn" class="install-btn" type="button">安装到手机</button>
-            <button data-top-icon="settings" id="parentBtn" class="parent-btn" type="button" aria-label="设置">设置</button>
+            <button data-top-icon="settings" id="parentBtn" class="parent-btn" type="button" data-i18n-aria="settings" aria-label="设置">设置</button>
         </div>
         <div id="installTip" class="install-tip" hidden></div>
     </div>
 
     <div id="gateOverlay" class="overlay" hidden>
         <div class="panel">
-            <h2>设置</h2>
-            <p>请回答下面的乘法题后进入设置。</p>
+            <h2 data-i18n="settings">设置</h2>
+            <div class="settings-option-row" id="settingsLangRow" style="justify-content:center;margin:8px 0 16px;">
+                <button class="settings-option-btn" data-lang="zh" type="button">中文</button>
+                <button class="settings-option-btn" data-lang="en" type="button">English</button>
+            </div>
+            <p data-i18n="gateHint">请回答下面的乘法题后进入设置。</p>
             <div id="gateQuestion" class="gate-question"></div>
             <form id="gateForm" class="gate-row">
-                <input id="gateInput" type="number" inputmode="numeric" autocomplete="off" aria-label="答案" required>
-                <button class="panel-btn primary" type="submit">确定</button>
+                <input id="gateInput" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria="answer" aria-label="答案" required>
+                <button class="panel-btn primary" type="submit" data-i18n="ok">确定</button>
             </form>
             <div id="gateMsg" class="gate-msg"></div>
-            <div class="panel-actions"><button id="gateCancel" class="panel-btn" type="button">取消</button></div>
+            <div class="panel-actions"><button id="gateCancel" class="panel-btn" type="button" data-i18n="cancel">取消</button></div>
         </div>
     </div>
 
     <div id="parentOverlay" class="overlay" hidden>
         <div class="panel">
-            <h2>设置</h2>
+            <h2 data-i18n="settings">设置</h2>
             <div class="setting-group time-group">
                 <label class="growth-time-line" for="playMinutes">
-                    <span>使用时长</span>
+                    <span data-i18n="playTime">使用时长</span>
                     <select id="playMinutes">
                         <option value="1">1 分钟</option>
                         <option value="10">10 分钟</option>
@@ -540,7 +547,7 @@ html, body { overscroll-behavior: none; }
                     </select>
                 </label>
                 <label class="growth-time-line" for="restMinutes">
-                    <span>休息时长</span>
+                    <span data-i18n="restTime">休息时长</span>
                     <select id="restMinutes">
                         <option value="1">1 分钟</option>
                         <option value="3">3 分钟</option>
@@ -549,21 +556,21 @@ html, body { overscroll-behavior: none; }
                 </label>
             </div>
             <div class="setting-group display-group">
-                <div class="display-title">显示内容</div>
-                <p>（可以只勾选适合孩子当前程度的内容，减少干扰）</p>
+                <div class="display-title" data-i18n="showContent">显示内容</div>
+                <p data-i18n="showContentTip">（可以只勾选适合孩子当前程度的内容，减少干扰）</p>
                 <div id="parentGroups"></div>
             </div>
 
             <div class="panel-actions">
-                <button id="parentReset" class="panel-btn" type="button">全部恢复</button>
-                <button id="parentDone" class="panel-btn primary" type="button">完成</button>
+                <button id="parentReset" class="panel-btn" type="button" data-i18n="restoreAll">全部恢复</button>
+                <button id="parentDone" class="panel-btn primary" type="button" data-i18n="done">完成</button>
             </div>
         </div>
     </div>
 
     <header>
-        <h1>边玩边学</h1>
-        <p class="subtitle">安静、轻松的日常认知与数学练习</p>
+        <h1 data-i18n="appTitle">边玩边学</h1>
+        <p class="subtitle" data-i18n="subtitle">安静、轻松的日常认知与数学练习</p>
     </header>
 
     <main>
@@ -577,10 +584,10 @@ html, body { overscroll-behavior: none; }
             </div>
             <div class="card-content">
                 <div class="card-header">
-                    <span class="card-title">生活中的词汇</span>
+                    <span class="card-title" data-i18n="cardWordsTitle">生活中的词汇</span>
                     <span class="age-badge badge-words">3+</span>
                 </div>
-                <div class="card-desc">基础日常词汇与语言启蒙</div>
+                <div class="card-desc" data-i18n="cardWordsDesc">基础日常词汇与语言启蒙</div>
             </div>
             <span class="arrow">→</span>
         </a>
@@ -595,10 +602,10 @@ html, body { overscroll-behavior: none; }
             </div>
             <div class="card-content">
                 <div class="card-header">
-                    <span class="card-title">写写画画</span>
+                    <span class="card-title" data-i18n="cardTraceTitle">写写画画</span>
                     <span class="age-badge badge-write">4+</span>
                 </div>
-                <div class="card-desc">帮小动物吃到美食，画出字母、数字和图形</div>
+                <div class="card-desc" data-i18n="cardTraceDesc">帮小动物吃到美食，画出字母、数字和图形</div>
             </div>
             <span class="arrow">→</span>
         </a>
@@ -613,10 +620,10 @@ html, body { overscroll-behavior: none; }
             </div>
             <div class="card-content">
                 <div class="card-header">
-                    <span class="card-title">数字点点</span>
+                    <span class="card-title" data-i18n="cardMathClickTitle">数字点点</span>
                     <span class="age-badge badge-click">3+</span>
                 </div>
-                <div class="card-desc">认识数字、数数与基础运算</div>
+                <div class="card-desc" data-i18n="cardMathClickDesc">认识数字、数数与基础运算</div>
             </div>
             <span class="arrow">→</span>
         </a>
@@ -631,10 +638,10 @@ html, body { overscroll-behavior: none; }
             </div>
             <div class="card-content">
                 <div class="card-header">
-                    <span class="card-title">分一分</span>
+                    <span class="card-title" data-i18n="cardSortTitle">分一分</span>
                     <span class="age-badge badge-sort">3+</span>
                 </div>
-                <div class="card-desc">把物品放到对应的地方，理解分类规则</div>
+                <div class="card-desc" data-i18n="cardSortDesc">把物品放到对应的地方，理解分类规则</div>
             </div>
             <span class="arrow">→</span>
         </a>
@@ -650,10 +657,10 @@ html, body { overscroll-behavior: none; }
             </div>
             <div class="card-content">
                 <div class="card-header">
-                    <span class="card-title">数学挑战</span>
+                    <span class="card-title" data-i18n="cardChallengeTitle">数学挑战</span>
                     <span class="age-badge badge-challenge">6+</span>
                 </div>
-                <div class="card-desc">拖动小猫吃掉正确的鱼，喂饱它</div>
+                <div class="card-desc" data-i18n="cardChallengeDesc">拖动小猫吃掉正确的鱼，喂饱它</div>
             </div>
             <span class="arrow">→</span>
         </a>
@@ -664,21 +671,87 @@ html, body { overscroll-behavior: none; }
             </div>
             <div class="card-content">
                 <div class="card-header">
-                    <span class="card-title">中国文化之趣</span>
+                    <span class="card-title" data-i18n="cardCultureTitle">中国诗歌之趣</span>
                     <span class="age-badge badge-culture">4+</span>
                 </div>
-                <div class="card-desc">探寻中国传统文化里的趣味</div>
+                <div class="card-desc" data-i18n="cardCultureDesc">探寻中国传统文化里的趣味</div>
             </div>
             <span class="arrow">→</span>
         </a>
-        <div id="emptyHint" class="empty-hint" hidden>没有可展示的游戏，请在家长设置里勾选。</div>
+        <div id="emptyHint" class="empty-hint" hidden data-i18n="emptyHint">没有可展示的游戏，请在家长设置里勾选。</div>
     </main>
 
     <footer>
-        <p>Growy · 陪伴与新生</p>
+        <p data-i18n="footer">Growy · 陪伴与新生</p>
     </footer>
 
     <script>
+    // 全局语言真源：与 5 个游戏共享，默认按浏览器语言
+    function getGrowyLang() {
+        try { const v = localStorage.getItem('growyLang'); if (v === 'zh' || v === 'en') return v; } catch (e) {}
+        return (navigator.language || navigator.userLanguage || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    }
+    function setGrowyLang(v) { try { localStorage.setItem('growyLang', v); } catch (e) {} }
+    function t(zh, en) { return getGrowyLang() === 'en' ? (en || zh) : zh; }
+    const UI_TEXT = {
+        appTitle: ['边玩边学', 'Play & Learn'],
+        subtitle: ['安静、轻松的日常认知与数学练习', 'Quiet, relaxing cognitive and math practice'],
+        settings: ['设置', 'Settings'],
+        backHome: ['返回上一级', 'Back'],
+        gateHint: ['请回答下面的乘法题后进入设置。', 'Answer this multiplication question to open settings.'],
+        answer: ['答案', 'Answer'],
+        ok: ['确定', 'OK'],
+        cancel: ['取消', 'Cancel'],
+        playTime: ['使用时长', 'Play time'],
+        restTime: ['休息时长', 'Break time'],
+        noLimit: ['不限时', 'No limit'],
+        min: ['分钟', 'min'],
+        showContent: ['显示内容', 'What to show'],
+        showContentTip: ['（可以只勾选适合孩子当前程度的内容，减少干扰）', '(Pick only what fits your child to keep things simple.)'],
+        restoreAll: ['全部恢复', 'Reset all'],
+        done: ['完成', 'Done'],
+        emptyHint: ['没有可展示的游戏，请在家长设置里勾选。', 'No games to show. Please pick some in Settings.'],
+        footer: ['Growy · 陪伴与新生', 'Growy · Grow With You'],
+        restTitle: ['休息一下', 'Time for a break'],
+        restSub: ['让眼睛歇一歇，一会儿再回来玩', 'Rest your eyes. Come back in a little while.'],
+        restUnlock: ['家长提前结束', 'Parent: end early'],
+        cardWordsTitle: ['生活中的词汇', 'Words in My Life'],
+        cardWordsDesc: ['基础日常词汇与语言启蒙', 'Everyday vocabulary & early language skills'],
+        cardTraceTitle: ['写写画画', 'Tracing & Drawing'],
+        cardTraceDesc: ['帮小动物吃到美食，画出字母、数字和图形', 'Help animals get food by tracing letters, numbers, and shapes'],
+        cardMathClickTitle: ['数字点点', 'Number Click'],
+        cardMathClickDesc: ['认识数字、数数与基础运算', 'Number recognition, counting, and basic math'],
+        cardSortTitle: ['分一分', 'Sort It Out'],
+        cardSortDesc: ['把物品放到对应的地方，理解分类规则', 'Put things in the right place and learn how to sort'],
+        cardChallengeTitle: ['数学挑战', 'Math Challenge'],
+        cardChallengeDesc: ['拖动小猫吃掉正确的鱼，喂饱它', 'Drag the cat to eat the correct fish!'],
+        cardCultureTitle: ['中国诗歌之趣', 'Fun with Chinese Poetry'],
+        cardCultureDesc: ['探寻中国传统文化里的趣味', 'Discover the joy of traditional Chinese poetry']
+    };
+    function applyLang() {
+        const en = getGrowyLang() === 'en';
+        document.documentElement.lang = en ? 'en' : 'zh-CN';
+        document.title = en ? 'Play & Learn - Growy' : '边玩边学';
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const pair = UI_TEXT[el.dataset.i18n];
+            if (pair) el.textContent = pair[en ? 1 : 0];
+        });
+        document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+            const pair = UI_TEXT[el.dataset.i18nAria];
+            if (pair) el.setAttribute('aria-label', pair[en ? 1 : 0]);
+        });
+        document.querySelectorAll('#playMinutes option, #restMinutes option').forEach(o => {
+            if (o.value === '0') o.textContent = en ? UI_TEXT.noLimit[1] : UI_TEXT.noLimit[0];
+            else o.textContent = o.value + (en ? ' min' : ' ' + UI_TEXT.min[0]);
+        });
+        document.querySelectorAll('#settingsLangRow .settings-option-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.lang === (en ? 'en' : 'zh'));
+        });
+        if (window.growySyncInstallBtn) window.growySyncInstallBtn();
+        if (window.growyRefreshUI) window.growyRefreshUI();
+    }
+    applyLang();
+
         (function () {
             const btn = document.getElementById('installBtn');
             const tip = document.getElementById('installTip');
@@ -689,9 +762,14 @@ html, body { overscroll-behavior: none; }
 
             function setShareMode() {
                 installed = true;
-                btn.textContent = '分享';
+                btn.textContent = t('分享', 'Share');
                 try { localStorage.setItem('pwaInstalled', '1'); } catch (e) {}
             }
+            function syncBtnText() {
+                if (installed) btn.textContent = t('分享', 'Share');
+                else btn.textContent = deferredPrompt ? t('安装应用', 'Install app') : t('安装到手机', 'Install app');
+            }
+            window.growySyncInstallBtn = syncBtnText;
 
             function showTip(text) {
                 tip.textContent = text;
@@ -705,12 +783,12 @@ html, body { overscroll-behavior: none; }
                 clearTimeout(showTip.timer);
             }
 
-            if (installed) setShareMode();
+            if (installed) setShareMode(); else syncBtnText();
 
             window.addEventListener('beforeinstallprompt', (e) => {
                 e.preventDefault();
                 deferredPrompt = e;
-                if (!installed) btn.textContent = '安装应用';
+                if (!installed) syncBtnText();
             });
 
             window.addEventListener('appinstalled', () => {
@@ -721,22 +799,22 @@ html, body { overscroll-behavior: none; }
             btn.addEventListener('click', async () => {
                 if (installed) {
                     const url = location.protocol.startsWith('http') ? location.href : 'https://growyai.github.io/zh/games/';
-                    const shareData = { title: '边玩边学', text: '安静、轻松的日常认知与数学练习', url: url };
+                    const shareData = { title: t('边玩边学', 'Play & Learn'), text: t('安静、轻松的日常认知与数学练习', 'Quiet, relaxing cognitive and math practice'), url: url };
                     if (navigator.share) {
                         try {
                             await navigator.share(shareData);
                         } catch (e) {
-                            if (e && e.name !== 'AbortError') showTip('分享失败，请稍后再试');
+                            if (e && e.name !== 'AbortError') showTip(t('分享失败，请稍后再试', 'Sharing failed. Please try again.'));
                         }
                     } else if (navigator.clipboard && navigator.clipboard.writeText) {
                         try {
                             await navigator.clipboard.writeText(url);
-                            showTip('链接已复制，发给家人就可以一起玩了');
+                            showTip(t('链接已复制，发给家人就可以一起玩了', 'Link copied. Share it with your family!'));
                         } catch (e) {
-                            showTip('复制失败，请手动复制浏览器地址栏链接');
+                            showTip(t('复制失败，请手动复制浏览器地址栏链接', 'Copy failed. Please copy the link from the address bar.'));
                         }
                     } else {
-                        showTip('请长按浏览器地址栏复制链接');
+                        showTip(t('请长按浏览器地址栏复制链接', 'Please long-press the address bar to copy the link.'));
                     }
                     return;
                 }
@@ -752,9 +830,9 @@ html, body { overscroll-behavior: none; }
                 const ua = navigator.userAgent;
                 const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
                 if (isIOS) {
-                    showTip('在 Safari 中点底部「分享 / Share」→「添加到主屏幕 / Add to Home Screen」');
+                    showTip(t('在 Safari 中点底部「分享 / Share」→「添加到主屏幕 / Add to Home Screen」', 'In Safari, tap Share at the bottom, then Add to Home Screen.'));
                 } else {
-                    showTip('在浏览器菜单中选「安装应用 / Install app」或「添加到主屏幕 / Add to Home Screen」');
+                    showTip(t('在浏览器菜单中选「安装应用 / Install app」或「添加到主屏幕 / Add to Home Screen」', 'In your browser menu, choose Install app or Add to Home Screen.'));
                 }
             });
         })();
@@ -762,33 +840,33 @@ html, body { overscroll-behavior: none; }
         (function () {
             const KEY = 'growyParent';
             const GAMES = [
-                { id: 'words', name: '生活中的词汇', levels: [
-                    ['数字', '数字'], ['水果', '水果'], ['动物', '动物'], ['交通工具', '交通工具'],
-                    ['食物', '食物'], ['玩具', '玩具'], ['颜色', '颜色'], ['天气', '天气'],
-                    ['家庭成员', '家庭成员'], ['形状', '形状'], ['动作', '动作'], ['场景', '场景'],
-                    ['植物', '植物'], ['职业', '职业'], ['学习用品', '学习用品'], ['生活用品', '生活用品'],
-                    ['节气', '节气'], ['生肖', '生肖']
+                { id: 'words', name: '生活中的词汇', nameEn: 'Words in My Life', levels: [
+                    ['数字', '数字', 'Numbers'], ['水果', '水果', 'Fruit'], ['动物', '动物', 'Animals'], ['交通工具', '交通工具', 'Vehicles'],
+                    ['食物', '食物', 'Food'], ['玩具', '玩具', 'Toys'], ['颜色', '颜色', 'Colors'], ['天气', '天气', 'Weather'],
+                    ['家庭成员', '家庭成员', 'Family'], ['形状', '形状', 'Shapes'], ['动作', '动作', 'Actions'], ['场景', '场景', 'Places'],
+                    ['植物', '植物', 'Plants'], ['职业', '职业', 'Jobs'], ['学习用品', '学习用品', 'School Supplies'], ['生活用品', '生活用品', 'Everyday Things'],
+                    ['节气', '节气', 'Solar Terms'], ['生肖', '生肖', 'Chinese Zodiac']
                 ] },
-                { id: 'trace', name: '写写画画', levels: [
-                    ['numbers', '数字 123'], ['uppercase', '大写 ABC'], ['lowercase', '小写 abc'],
-                    ['shapes', '图形'],
-                    ['hanzi-numbers', '汉字·数字'], ['hanzi-nature', '汉字·自然'], ['hanzi-body', '汉字·身体'],
-                    ['hanzi-direction', '汉字·方位'], ['hanzi-family', '汉字·家人'], ['hanzi-life', '汉字·生活'],
-                    ['hanzi-food-clothing', '汉字·吃穿'], ['hanzi-plant', '汉字·植物'], ['hanzi-action', '汉字·动作'],
-                    ['hanzi-time', '汉字·时间'], ['hanzi-zodiac', '汉字·生肖']
+                { id: 'trace', name: '写写画画', nameEn: 'Tracing & Drawing', levels: [
+                    ['numbers', '数字 123', 'Numbers 123'], ['uppercase', '大写 ABC', 'Letters ABC'], ['lowercase', '小写 abc', 'Letters abc'],
+                    ['shapes', '图形', 'Shapes'],
+                    ['hanzi-numbers', '汉字·数字', 'Chinese: Numbers'], ['hanzi-nature', '汉字·自然', 'Chinese: Nature'], ['hanzi-body', '汉字·身体', 'Chinese: Body'],
+                    ['hanzi-direction', '汉字·方位', 'Chinese: Directions'], ['hanzi-family', '汉字·家人', 'Chinese: Family'], ['hanzi-life', '汉字·生活', 'Chinese: Home'],
+                    ['hanzi-food-clothing', '汉字·吃穿', 'Chinese: Food & Clothes'], ['hanzi-plant', '汉字·植物', 'Chinese: Plants'], ['hanzi-action', '汉字·动作', 'Chinese: Actions'],
+                    ['hanzi-time', '汉字·时间', 'Chinese: Time'], ['hanzi-zodiac', '汉字·生肖', 'Chinese: Zodiac']
                 ] },
-                { id: 'mathClick', name: '数字点点', levels: [
-                    ['digits', '认识 1-10'], ['seq20', '认识 20 以内'], ['hundred', '认识 100 以内'],
-                    ['addition', '10以内加法'], ['subtraction', '10以内减法'], ['pattern', '找规律'], ['challenge', '选一选']
+                { id: 'mathClick', name: '数字点点', nameEn: 'Number Click', levels: [
+                    ['digits', '认识 1-10', 'Numbers 1-10'], ['seq20', '认识 20 以内', 'Up to 20'], ['hundred', '认识 100 以内', 'Up to 100'],
+                    ['addition', '10以内加法', 'Addition to 10'], ['subtraction', '10以内减法', 'Subtraction to 10'], ['pattern', '找规律', 'Patterns'], ['challenge', '选一选', 'Pick one']
                 ] },
-                { id: 'sort', name: '分一分', levels: [
-                    ['binary', '这个，那个'], ['nested', '是，不是'], ['order', '排一排']
+                { id: 'sort', name: '分一分', nameEn: 'Sort It Out', levels: [
+                    ['binary', '这个，那个', 'This or That'], ['nested', '是，不是', 'Yes or No'], ['order', '排一排', 'Line Up']
                 ] },
-                { id: 'mathChallenge', name: '数学挑战', levels: [
-                    ['compareNumber', '比大小'], ['addition', '加法'], ['subtraction', '减法'],
-                    ['multiplication', '乘法'], ['division', '除法']
+                { id: 'mathChallenge', name: '数学挑战', nameEn: 'Math Challenge', levels: [
+                    ['compareNumber', '比大小', 'Compare'], ['addition', '加法', 'Addition'], ['subtraction', '减法', 'Subtraction'],
+                    ['multiplication', '乘法', 'Multiplication'], ['division', '除法', 'Division']
                 ] },
-                { id: 'chineseCulture', name: '中国文化之趣', levels: [
+                { id: 'chineseCulture', name: '中国诗歌之趣', nameEn: 'Fun with Chinese Poetry', levels: [
                     ['jiangnan', '江南可采莲'], ['duiyun', '对韵歌'], ['wind', '风']
                 ] }
             ];
@@ -857,7 +935,7 @@ html, body { overscroll-behavior: none; }
                         apply();
                     });
                     const span = document.createElement('span');
-                    span.textContent = g.name;
+                    span.textContent = t(g.name, g.nameEn);
                     line.appendChild(cb);
                     line.appendChild(span);
                     box.appendChild(line);
@@ -879,7 +957,7 @@ html, body { overscroll-behavior: none; }
                             apply();
                         });
                         const ls = document.createElement('span');
-                        ls.textContent = l[1];
+                        ls.textContent = t(l[1], l[2]);
                         ll.appendChild(lc);
                         ll.appendChild(ls);
                         list.appendChild(ll);
@@ -899,7 +977,7 @@ html, body { overscroll-behavior: none; }
                     parentOverlay.hidden = false;
                 } else {
                     newQuestion();
-                    gateMsg.textContent = '不对，请再试一次';
+                    gateMsg.textContent = t('不对，请再试一次', 'Not quite. Try again.');
                 }
             });
             document.getElementById('parentDone').addEventListener('click', () => { parentOverlay.hidden = true; });
@@ -908,6 +986,15 @@ html, body { overscroll-behavior: none; }
                 buildPanel();
                 apply();
             });
+            document.getElementById('settingsLangRow').addEventListener('click', e => {
+                const b = e.target.closest('.settings-option-btn');
+                if (!b) return;
+                setGrowyLang(b.dataset.lang);
+                applyLang();
+            });
+            window.growyRefreshUI = function () {
+                if (!parentOverlay.hidden) buildPanel();
+            };
             apply();
         })();
     </script>
@@ -920,15 +1007,15 @@ html, body { overscroll-behavior: none; }
     <div id="growyRest" class="growy-rest" hidden>
         <div class="growy-rest-card">
             <div class="growy-rest-mark">🌿</div>
-            <div class="growy-rest-title">休息一下</div>
-            <div class="growy-rest-sub">让眼睛歇一歇，一会儿再回来玩</div>
+            <div class="growy-rest-title" data-i18n="restTitle">休息一下</div>
+            <div class="growy-rest-sub" data-i18n="restSub">让眼睛歇一歇，一会儿再回来玩</div>
             <div id="growyRestClock" class="growy-rest-clock">3:00</div>
-            <button id="growyRestUnlock" class="growy-rest-btn" type="button">家长提前结束</button>
+            <button id="growyRestUnlock" class="growy-rest-btn" type="button" data-i18n="restUnlock">家长提前结束</button>
             <div id="growyRestGate" class="growy-rest-gate" hidden>
                 <div id="growyRestQ" class="growy-rest-q"></div>
                 <form id="growyRestForm" class="growy-rest-form">
-                    <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" aria-label="答案" required>
-                    <button class="growy-rest-btn" type="submit">确定</button>
+                    <input id="growyRestInput" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria="answer" aria-label="答案" required>
+                    <button class="growy-rest-btn" type="submit" data-i18n="ok">确定</button>
                 </form>
                 <div id="growyRestMsg" class="growy-rest-msg"></div>
             </div>
@@ -1045,7 +1132,7 @@ html, body { overscroll-behavior: none; }
         document.getElementById('growyRestForm').addEventListener('submit', function (e) {
             e.preventDefault();
             if (Number(inputEl.value) === ga * gb) endRest();
-            else { newQ(); msgEl.textContent = '不对，请再试一次'; }
+            else { newQ(); msgEl.textContent = t('不对，请再试一次', 'Not quite. Try again.'); }
         });
 
         function enterRest(p) {
