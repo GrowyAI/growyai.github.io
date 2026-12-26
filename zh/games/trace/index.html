@@ -763,6 +763,9 @@ html, body { overscroll-behavior: none; }
         const INK_WIDTH = 21;     // 彩笔轨迹（原 26）
 
         let currentShape = 'circle';
+        let hanziBgTransform = null;   // 汉字浅楷体底字的居中缩放变换（与骨架同源对齐）
+        let hanziBgPaths = null;       // 当前字 strokes 烘焙成的 Path2D 缓存
+        const HANZI_BG_ALPHA = 0.08;   // 浅楷体底字透明度
         let allStrokes = [];
         let currentStrokeIndex = 0;
         let currentPath = [];
@@ -1289,6 +1292,23 @@ html, body { overscroll-behavior: none; }
             return rawStrokesToCanvas(cx, cy, size, rawStrokes, heightRatio);
         }
 
+        // 与 rawStrokesToCanvas 完全一致的包围盒居中/缩放参数，供浅楷体轮廓底字复用，
+        // 保证同源 strokes 轮廓和 medians 骨架严丝合缝对齐
+        function hanziGlyphTransform(cx, cy, size, item, heightRatio = 1.9) {
+            let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+            for (const stroke of item.medians) for (const [x, y] of stroke) {
+                const yy = -y;
+                if (x < minX) minX = x; if (x > maxX) maxX = x;
+                if (yy < minY) minY = yy; if (yy > maxY) maxY = yy;
+            }
+            return {
+                cx, cy,
+                centerX: (minX + maxX) / 2,
+                centerY: (minY + maxY) / 2,
+                scale: (size * heightRatio) / (maxY - minY || 1)
+            };
+        }
+
         /* ===== 汉字数据的按需加载 + 本地缓存 =====
            思路：TRACE_DATA.items 里的汉字条目一开始可能只有 { type: 'hanzi' }（没有 medians）。
            这样 categories 列表里可以放几百上千个字，而不用在源码里手写每一笔的坐标。
@@ -1297,7 +1317,7 @@ html, body { overscroll-behavior: none; }
            数据源同前面手动贴的一样：hanzi-writer-data（Arphic Public License，衍生自 Make Me a Hanzi），
            这是这个游戏跑在用户自己浏览器里时发起的请求，不受这次对话里我这边工具沙盒的网络限制。
            如果 jsdelivr 在某些网络环境下不通，会自动试 unpkg 兜底；两个都失败就报错、不影响其他字。 */
-        const HANZI_CACHE_KEY = 'traceGameHanziCache_v1';
+        const HANZI_CACHE_KEY = 'traceGameHanziCache_v2';
         let hanziCache = {};
         try { hanziCache = JSON.parse(localStorage.getItem(HANZI_CACHE_KEY) || '{}'); } catch (e) { hanziCache = {}; }
 
@@ -1309,8 +1329,9 @@ html, body { overscroll-behavior: none; }
             ];
         }
 
-        async function fetchHanziMedians(ch) {
-            if (hanziCache[ch]) return hanziCache[ch];
+        // 返回 { medians, strokes }，两者同源同坐标系，strokes 用于浅楷体底字
+        async function fetchHanziData(ch) {
+            if (hanziCache[ch] && hanziCache[ch].medians) return hanziCache[ch];
             let lastErr = null;
             for (const url of hanziDataUrls(ch)) {
                 try {
@@ -1318,9 +1339,10 @@ html, body { overscroll-behavior: none; }
                     if (!res.ok) throw new Error('HTTP ' + res.status);
                     const data = await res.json();
                     if (!data || !data.medians) throw new Error('无 medians 字段');
-                    hanziCache[ch] = data.medians;
+                    const entry = { medians: data.medians, strokes: data.strokes || [] };
+                    hanziCache[ch] = entry;
                     try { localStorage.setItem(HANZI_CACHE_KEY, JSON.stringify(hanziCache)); } catch (e) { /* 存储满了就算了，不影响本次使用 */ }
-                    return data.medians;
+                    return entry;
                 } catch (e) {
                     lastErr = e;
                 }
@@ -1362,7 +1384,7 @@ html, body { overscroll-behavior: none; }
                     const ch = catItemId(entry);
                     if (window.TRACE_DATA.items[ch]) continue; // 已经手动定义过，不覆盖
                     const data = bundled[ch];
-                    window.TRACE_DATA.items[ch] = data ? { type: 'hanzi', medians: data.medians } : { type: 'hanzi' };
+                    window.TRACE_DATA.items[ch] = data ? { type: 'hanzi', medians: data.medians, strokes: data.strokes } : { type: 'hanzi' };
                 }
             }
         }
@@ -1376,7 +1398,7 @@ html, body { overscroll-behavior: none; }
                 const id = catItemId(entry);
                 const item = window.TRACE_DATA.items[id];
                 if (item && item.type === 'hanzi' && !item.medians) {
-                    fetchHanziMedians(id).then(medians => { item.medians = medians; }).catch(() => { /* 静默失败，真正点到那个字时会再报错提示 */ });
+                    fetchHanziData(id).then(data => { item.medians = data.medians; item.strokes = data.strokes; }).catch(() => { /* 静默失败，真正点到那个字时会再报错提示 */ });
                 }
             }
         }
@@ -1480,7 +1502,9 @@ html, body { overscroll-behavior: none; }
             if (item && item.type === 'hanzi' && !item.medians) {
                 loadingEl.style.display = 'block';
                 try {
-                    item.medians = await fetchHanziMedians(itemId);
+                    const data = await fetchHanziData(itemId);
+                    item.medians = data.medians;
+                    item.strokes = data.strokes;
                 } catch (err) {
                     if (myToken === hanziLoadToken) {
                         loadingEl.textContent = t('「' + itemId + '」加载失败，检查下网络', '"' + itemId + '" ' + UI_TEXT.loadFail[1]);
@@ -1523,6 +1547,14 @@ html, body { overscroll-behavior: none; }
             const boxH = Math.min(budgetUp + budgetDown, (budgetLeft + budgetRight) * FIT_BOX_MAX_RATIO);
             const fitSize = fitSizeToScreen(cx, cy, item, boxW / 2, boxW / 2, boxH / 2, boxH / 2);
             allStrokes = generateStrokesForItem(cx, cy, fitSize, item);
+            // 汉字浅楷体底字：与骨架同变换、同源 strokes 轮廓，仅在有轮廓数据时烘焙
+            if (item && item.type === 'hanzi' && item.strokes && item.strokes.length) {
+                hanziBgTransform = hanziGlyphTransform(cx, cy, fitSize, item);
+                hanziBgPaths = item.strokes.map(d => new Path2D(d));
+            } else {
+                hanziBgTransform = null;
+                hanziBgPaths = null;
+            }
 
             currentPath = allStrokes[Math.min(currentStrokeIndex, allStrokes.length - 1)];
             if (!preserve) {
@@ -1729,6 +1761,17 @@ html, body { overscroll-behavior: none; }
             ctx.clearRect(0, 0, width, height);
 
             if (allStrokes.length > 0 && currentPath.length > 0) {
+                // 0. 汉字浅楷体底字（同源 Arphic 轮廓，与 medians 骨架严丝合缝对齐，给字形参考）
+                if (hanziBgTransform && hanziBgPaths) {
+                    ctx.save();
+                    ctx.translate(hanziBgTransform.cx, hanziBgTransform.cy);
+                    ctx.scale(hanziBgTransform.scale, -hanziBgTransform.scale);
+                    ctx.translate(-hanziBgTransform.centerX, hanziBgTransform.centerY);
+                    ctx.fillStyle = 'rgba(90,80,70,' + HANZI_BG_ALPHA + ')';
+                    for (let i = 0; i < hanziBgPaths.length; i++) ctx.fill(hanziBgPaths[i]);
+                    ctx.restore();
+                }
+
                 // 1. 底色轨道（汉字笔画多、拐弯多，用点阵会看不出形状，改成连成实线；
                 //    字母/数字/图形笔画简单，继续用点阵，不改原来的观感）
                 ctx.save();
