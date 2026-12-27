@@ -779,7 +779,8 @@ html, body { overscroll-behavior: none; }
         let strokeTransitionLock = false; // 一笔写完后短暂停顿，锁住输入，营造"歇一下再写下一笔"的节奏
 
         const FISH_LEAD_POINTS = 40;
-        const TOLERANCE_RADIUS = 100;
+        const TOLERANCE_RADIUS = 100;      // 字母/数字/形状的容错半径
+        const TOLERANCE_HANZI = 70;        // 汉字笔画密、细节多，容错收紧一点
         const LOOK_AHEAD_POINTS = 35;
 
         // 屏幕四周留给UI/呼吸浮动/猫鱼emoji的边距，图形/字母的真实可用范围就是屏幕减去这些边距
@@ -1309,6 +1310,41 @@ html, body { overscroll-behavior: none; }
             };
         }
 
+        // 沿一笔 glyph 折线截到离图标位置 (gx,gy) 最近的弧长处，笔锋终点严格跟着图标走
+        function partialGlyphMedianTo(median, gx, gy) {
+            if (median.length < 2) return median;
+            let bestDist = Infinity, bestLen = 0, acc = 0;
+            for (let i = 1; i < median.length; i++) {
+                const ax = median[i - 1][0], ay = median[i - 1][1];
+                const bx = median[i][0], by = median[i][1];
+                const seg = Math.hypot(bx - ax, by - ay);
+                let t = 0;
+                if (seg > 0) {
+                    t = ((gx - ax) * (bx - ax) + (gy - ay) * (by - ay)) / (seg * seg);
+                    t = Math.max(0, Math.min(1, t));
+                }
+                const d = Math.hypot(gx - (ax + (bx - ax) * t), gy - (ay + (by - ay) * t));
+                if (d < bestDist) { bestDist = d; bestLen = acc + seg * t; }
+                acc += seg;
+            }
+            const out = [median[0]];
+            let walk = 0;
+            for (let i = 1; i < median.length; i++) {
+                const seg = Math.hypot(median[i][0] - median[i - 1][0], median[i][1] - median[i - 1][1]);
+                if (walk + seg >= bestLen) {
+                    const t = seg > 0 ? (bestLen - walk) / seg : 0;
+                    out.push([
+                        median[i - 1][0] + (median[i][0] - median[i - 1][0]) * t,
+                        median[i - 1][1] + (median[i][1] - median[i - 1][1]) * t
+                    ]);
+                    break;
+                }
+                walk += seg;
+                out.push(median[i]);
+            }
+            return out;
+        }
+
         /* ===== 汉字数据的按需加载 + 本地缓存 =====
            思路：TRACE_DATA.items 里的汉字条目一开始可能只有 { type: 'hanzi' }（没有 medians）。
            这样 categories 列表里可以放几百上千个字，而不用在源码里手写每一笔的坐标。
@@ -1624,9 +1660,11 @@ html, body { overscroll-behavior: none; }
 
             const catPos = currentPath[catIndex];
             const distToCat = Math.hypot(x - catPos.x, y - catPos.y);
+            const curDef = window.TRACE_DATA.items[currentShape];
+            const tol = (curDef && curDef.type === 'hanzi') ? TOLERANCE_HANZI : TOLERANCE_RADIUS;
 
             if (isStart) {
-                if (distToCat <= TOLERANCE_RADIUS) {
+                if (distToCat <= tol) {
                     isDragging = true;
                     if (!spokeThisRound) {
                         spokeThisRound = true;
@@ -1637,7 +1675,7 @@ html, body { overscroll-behavior: none; }
             }
 
             if (isDragging) {
-                if (distToCat > TOLERANCE_RADIUS) {
+                if (distToCat > tol) {
                     isDragging = false;
                     return;
                 }
@@ -1803,34 +1841,83 @@ html, body { overscroll-behavior: none; }
                 ctx.restore();
 
                 // 2. 彩笔涂色轨迹（完成时亮度渐升渐落，柔和发光）
+                //    汉字：用同源 strokes 轮廓做 clip，沿 medians 画粗线，呈现横细竖粗、起收笔的笔锋；
+                //    字母/数字/形状：保持等宽圆头线不变。
                 ctx.save();
                 ctx.globalAlpha = 1.0;
-                ctx.strokeStyle = glow > 0 ? lightenHex(pathColor, glow * SUCCESS_GLOW_LIFT) : pathColor;
-                ctx.lineWidth = INK_WIDTH * uiScale;
+                const inkColor = glow > 0 ? lightenHex(pathColor, glow * SUCCESS_GLOW_LIFT) : pathColor;
+                ctx.strokeStyle = inkColor;
                 ctx.lineCap = "round";
                 ctx.lineJoin = "round";
 
-                // 已完成笔画
-                for (let s = 0; s < currentStrokeIndex; s++) {
-                    const stroke = allStrokes[s];
-                    if (stroke.length > 0) {
+                if (isHanziBg && hanziBgTransform && hanziBgPaths && currentItemDef && currentItemDef.medians) {
+                    // 进入 glyph 坐标系（与浅楷体底字同变换），每笔裁进自身轮廓再画粗线，超出部分被裁掉
+                    const HANZI_INK_GLYPH_WIDTH = 260; // 足够覆盖最粗笔画，clip 保证不溢出轮廓
+                    const medians = currentItemDef.medians;
+                    ctx.translate(hanziBgTransform.cx, hanziBgTransform.cy);
+                    ctx.scale(hanziBgTransform.scale, -hanziBgTransform.scale);
+                    ctx.translate(-hanziBgTransform.centerX, hanziBgTransform.centerY);
+                    ctx.lineWidth = HANZI_INK_GLYPH_WIDTH;
+
+                    // 已完成笔画：整笔轮廓填满
+                    for (let s = 0; s < currentStrokeIndex; s++) {
+                        const m = medians[s];
+                        if (!m || m.length < 2 || !hanziBgPaths[s]) continue;
+                        ctx.save();
+                        ctx.clip(hanziBgPaths[s]);
                         ctx.beginPath();
-                        ctx.moveTo(stroke[0].x, stroke[0].y);
-                        for (let i = 1; i < stroke.length; i++) {
-                            ctx.lineTo(stroke[i].x, stroke[i].y);
+                        ctx.moveTo(m[0][0], m[0][1]);
+                        for (let i = 1; i < m.length; i++) ctx.lineTo(m[i][0], m[i][1]);
+                        ctx.stroke();
+                        ctx.restore();
+                    }
+
+                    // 当前笔画：把图标（猎手）所在的 canvas 坐标逆变换回 glyph 坐标，
+                    // 沿骨架截到该点，笔锋终点严格与图标重合，不跟着领先的笔画数字走
+                    if (catIndex > 0 && currentPath.length > 0 && currentStrokeIndex < medians.length) {
+                        const m = medians[currentStrokeIndex];
+                        const clipPath = hanziBgPaths[currentStrokeIndex];
+                        if (m && m.length >= 2 && clipPath) {
+                            const tf = hanziBgTransform;
+                            const iconPos = currentPath[catIndex];
+                            const gx = tf.centerX + (iconPos.x - tf.cx) / tf.scale;
+                            const gy = (tf.cy - iconPos.y) / tf.scale - tf.centerY;
+                            const pts = partialGlyphMedianTo(m, gx, gy);
+                            if (pts.length >= 2) {
+                                ctx.save();
+                                ctx.clip(clipPath);
+                                ctx.beginPath();
+                                ctx.moveTo(pts[0][0], pts[0][1]);
+                                for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]);
+                                ctx.stroke();
+                                ctx.restore();
+                            }
+                        }
+                    }
+                } else {
+                    ctx.lineWidth = INK_WIDTH * uiScale;
+                    // 已完成笔画
+                    for (let s = 0; s < currentStrokeIndex; s++) {
+                        const stroke = allStrokes[s];
+                        if (stroke.length > 0) {
+                            ctx.beginPath();
+                            ctx.moveTo(stroke[0].x, stroke[0].y);
+                            for (let i = 1; i < stroke.length; i++) {
+                                ctx.lineTo(stroke[i].x, stroke[i].y);
+                            }
+                            ctx.stroke();
+                        }
+                    }
+
+                    // 当前笔画（已追踪部分）
+                    if (catIndex > 0 && currentPath.length > 0) {
+                        ctx.beginPath();
+                        ctx.moveTo(currentPath[0].x, currentPath[0].y);
+                        for (let i = 1; i <= catIndex; i++) {
+                            ctx.lineTo(currentPath[i].x, currentPath[i].y);
                         }
                         ctx.stroke();
                     }
-                }
-
-                // 当前笔画（已追踪部分）
-                if (catIndex > 0 && currentPath.length > 0) {
-                    ctx.beginPath();
-                    ctx.moveTo(currentPath[0].x, currentPath[0].y);
-                    for (let i = 1; i <= catIndex; i++) {
-                        ctx.lineTo(currentPath[i].x, currentPath[i].y);
-                    }
-                    ctx.stroke();
                 }
                 ctx.restore();
 
