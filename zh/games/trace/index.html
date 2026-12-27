@@ -609,7 +609,7 @@ html, body { overscroll-behavior: none; }
                         { id: '跑', icon: 'icon-0044-people-person-running.png', meaning: '跑步' },
                         { id: '跳', icon: 'icon-0364-action-jump.png', meaning: '跳起来' },
                         { id: '走', icon: 'icon-0128-people-person-walking.png', meaning: '走路' },
-                        { id: '抱', icon: 'icon-0188-emotion-smiling-face-with-open-hands.png', meaning: '抱抱' },
+                        { id: '抱', icon: 'icon-0188-emotion-hugging.png', meaning: '抱抱' },
                         { id: '看', icon: 'icon-0365-action-look.png', meaning: '看见' },
                         { id: '说', icon: 'icon-0366-action-speak.png', meaning: '说话' },
                         { id: '听', icon: 'icon-0367-action-listen.png', meaning: '听见' },
@@ -1269,9 +1269,25 @@ html, body { overscroll-behavior: none; }
         // 不一定符合英文手写教学的笔顺（比如 Z 原始顺序是"斜线→上横→下横"，
         // 但手写应该是"上横→斜线→下横"）。所以字符数据里可以加一个可选的 order 字段，
         // 按手写笔顺重新排列这几笔的绘制顺序（只调整顺序，不改变每一笔本身的方向）。
+        // 判断一笔里是否含圆弧转角（≤30°，即现状 smoothStroke 会当"曲线"抹圆的点）。
+        // 纯直线/折线字（如 Y 的 38.7° 分叉）不含这种角，用高阈值会把真角磨圆，故维持现状参数。
+        function hasCurveCorners(points) {
+            for (let i = 1; i < points.length - 1; i++) {
+                const a = points[i - 1], b = points[i], c = points[i + 1];
+                const v1x = b.x - a.x, v1y = b.y - a.y, v2x = c.x - b.x, v2y = c.y - b.y;
+                const l1 = Math.hypot(v1x, v1y), l2 = Math.hypot(v2x, v2y);
+                if (l1 < 1e-6 || l2 < 1e-6) continue;
+                let dot = (v1x * v2x + v1y * v2y) / (l1 * l2);
+                dot = Math.max(-1, Math.min(1, dot));
+                if (Math.acos(dot) * 180 / Math.PI <= 30) return true;
+            }
+            return false;
+        }
+
         // 共用的"居中 + 等比缩放 + 重采样"逻辑：不管 rawStrokes 是单个字符解析出来的，
         // 还是多个字符拼接出来的复合图形（比如两位数），都走这一条路，保证行为一致。
-        function rawStrokesToCanvas(cx, cy, size, rawStrokes, heightRatio = 1.9) {
+        // roundCurves=true 时，含圆弧的笔画用更圆润的参数（60°/12/1.0），纯直线笔画维持现状。
+        function rawStrokesToCanvas(cx, cy, size, rawStrokes, heightRatio = 1.9, roundCurves = false) {
             let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
             for (const s of rawStrokes) for (const p of s) {
                 if (p.x < minX) minX = p.x;
@@ -1287,7 +1303,10 @@ html, body { overscroll-behavior: none; }
                     x: cx + (p.x - centerX) * scale,
                     y: cy + (p.y - centerY) * scale
                 }));
-                return resamplePolyline(smoothStroke(canvasPts), 2.2);
+                const sm = (roundCurves && hasCurveCorners(canvasPts))
+                    ? smoothStroke(canvasPts, 60, 12, 1.0)
+                    : smoothStroke(canvasPts);
+                return resamplePolyline(sm, 2.2);
             });
         }
 
@@ -1296,7 +1315,7 @@ html, body { overscroll-behavior: none; }
             if (glyph.order && glyph.order.length === rawStrokes.length) {
                 rawStrokes = glyph.order.map(idx => rawStrokes[idx]);
             }
-            return rawStrokesToCanvas(cx, cy, size, rawStrokes, heightRatio);
+            return rawStrokesToCanvas(cx, cy, size, rawStrokes, heightRatio, true);
         }
 
         // 汉字数据（hanzi-writer-data / Make Me a Hanzi）沿用的是字体字形常见的
@@ -1411,8 +1430,17 @@ html, body { overscroll-behavior: none; }
         function catItemId(entry) { return typeof entry === 'string' ? entry : entry.id; }
         function catItemIcon(entry) { return typeof entry === 'string' ? null : (entry.icon || null); }
 
-        // 在所有分类里找 itemId 对应的自定义图标（如果有的话）
-        function findIconOverride(itemId) {
+        // 找 itemId 对应的自定义图标：同一字在不同分类语境下图标不同（如 奶=奶奶/牛奶、日=太阳/一天、月=月亮/一个月），
+        // 必须优先按当前分类 activeCat 取，找不到再回退全局
+        function findIconOverride(itemId, activeCat) {
+            if (activeCat) {
+                for (const entry of activeCat.items) {
+                    if (catItemId(entry) === itemId) {
+                        const icon = catItemIcon(entry);
+                        if (icon) return icon;
+                    }
+                }
+            }
             for (const cat of window.TRACE_DATA.categories) {
                 for (const entry of cat.items) {
                     if (catItemId(entry) === itemId) {
@@ -1494,7 +1522,7 @@ html, body { overscroll-behavior: none; }
                 return generateHersheyLetterStrokes(cx, cy, size, item);
             }
             if (item.type === 'hershey-compound') {
-                return rawStrokesToCanvas(cx, cy, size, composeDigitsRawStrokes(item.chars), item.heightRatio || 1.9);
+                return rawStrokesToCanvas(cx, cy, size, composeDigitsRawStrokes(item.chars), item.heightRatio || 1.9, true);
             }
             if (item.type === 'hanzi') {
                 return generateHanziStrokes(cx, cy, size, item);
@@ -1614,11 +1642,11 @@ html, body { overscroll-behavior: none; }
                 pathColor = COLORS[Math.floor(Math.random() * COLORS.length)];
                 if (item && item.type === 'hanzi') {
                     // 汉字：猎手（主题/固定图标）保持不变，被追的那个换成"当前第几笔"，每笔画都会更新
-                    const overrideIcon = findIconOverride(itemId);
+                    const overrideIcon = findIconOverride(itemId, activeCat);
                     const hunter = overrideIcon || CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)].hunter;
                     currentPair = { hunter, prey: strokeNumberLabel(currentStrokeIndex + 1) };
                 } else {
-                    const overrideIcon = findIconOverride(itemId);
+                    const overrideIcon = findIconOverride(itemId, activeCat);
                     currentPair = overrideIcon
                         ? { hunter: overrideIcon, prey: CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)].prey }
                         : CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)];
@@ -1869,8 +1897,8 @@ html, body { overscroll-behavior: none; }
 
                 if (isHanziBg && hanziBgTransform && hanziBgPaths && currentItemDef && currentItemDef.medians) {
                     // 进入 glyph 坐标系（与浅楷体底字同变换），每笔裁进自身轮廓再画粗线，超出部分被裁掉
-                    const HANZI_INK_GLYPH_WIDTH = 200;  // 笔锋彩笔线宽（glyph 单位），填满楷体轮廓呈现横细竖粗
-                    const HANZI_INK_BACKTRACK = 80;     // 当前笔画终点沿骨架从图标处回退，让笔锋线头落在图标后
+                    const HANZI_INK_GLYPH_WIDTH = 160;  // 笔锋彩笔线宽（glyph 单位），填满楷体轮廓呈现横细竖粗
+                    const HANZI_INK_BACKTRACK = 60;     // 当前笔画终点沿骨架从图标处回退，让笔锋线头落在图标后
                     const medians = currentItemDef.medians;
                     ctx.translate(hanziBgTransform.cx, hanziBgTransform.cy);
                     ctx.scale(hanziBgTransform.scale, -hanziBgTransform.scale);
