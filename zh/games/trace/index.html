@@ -1869,8 +1869,8 @@ html, body { overscroll-behavior: none; }
 
                 if (isHanziBg && hanziBgTransform && hanziBgPaths && currentItemDef && currentItemDef.medians) {
                     // 进入 glyph 坐标系（与浅楷体底字同变换），每笔裁进自身轮廓再画粗线，超出部分被裁掉
-                    const HANZI_INK_GLYPH_WIDTH = 100;  // 笔锋彩笔线宽（glyph 单位），比原先细，避免圆头前探盖住图标
-                    const HANZI_INK_BACKTRACK = 50;     // 当前笔画终点沿骨架从图标处回退，让笔锋线头落在图标后
+                    const HANZI_INK_GLYPH_WIDTH = 200;  // 笔锋彩笔线宽（glyph 单位），填满楷体轮廓呈现横细竖粗
+                    const HANZI_INK_BACKTRACK = 80;     // 当前笔画终点沿骨架从图标处回退，让笔锋线头落在图标后
                     const medians = currentItemDef.medians;
                     ctx.translate(hanziBgTransform.cx, hanziBgTransform.cy);
                     ctx.scale(hanziBgTransform.scale, -hanziBgTransform.scale);
