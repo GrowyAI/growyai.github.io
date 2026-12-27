@@ -858,29 +858,44 @@ html, body { overscroll-behavior: none; }
             else img.addEventListener('load', paint, { once: true });
         }
         function bakeSprite(text, fontSize) {
-            // 汉字数字模块的带圈数字 ①-⑩：暗红粗体并单独放大 30%
+            // 汉字数字模块的带圈数字 ①-⑳：笔画色实心正圆 + 白色加粗阿拉伯数字
             const circled = /^[①-⑳]$/.test(text);
             const drawSize = circled ? fontSize * 1.3 : fontSize;
-            const key = text + '@' + fontSize;
+            // 圆色跟随当前笔画色 pathColor（每轮随机），故缓存 key 带上颜色
+            const key = circled ? (text + '@' + fontSize + '@' + pathColor) : (text + '@' + fontSize);
             let sprite = spriteCache.get(key);
             if (sprite) return sprite;
             const box = Math.ceil(drawSize * 1.6);
             const off = document.createElement('canvas');
             off.width = off.height = box * SPRITE_SS;
-            const shapeSrc = window.GameIcons && window.GameIcons.shapeFile(text);
-            const iconFileSrc = /^icon-\d{4}-.*\.png$/.test(text) ? '../../../images/icon/' + text : null;
-            if (shapeSrc || iconFileSrc) {
-                bakeShapeInto(off, shapeSrc || iconFileSrc, drawSize, box);
-            } else if (window.GameIcons && window.GameIcons.lookup(text)) {
-                window.GameIcons.bakeInto(off, text, drawSize, box, SPRITE_SS);
-            } else {
-                const c = off.getContext('2d');
-                c.scale(SPRITE_SS, SPRITE_SS);
-                c.font = (circled ? '700 ' : '') + drawSize + 'px sans-serif';
-                c.fillStyle = circled ? '#A63B3B' : '#000';
+            const c = off.getContext('2d');
+            c.scale(SPRITE_SS, SPRITE_SS);
+            if (circled) {
+                const num = String(text.charCodeAt(0) - 0x2460 + 1); // ①→1 … ⑳→20
+                const r = drawSize * 0.62;
+                c.fillStyle = pathColor;
+                c.beginPath();
+                c.arc(box / 2, box / 2, r, 0, Math.PI * 2);
+                c.fill();
+                c.font = '700 ' + (drawSize * 0.78) + 'px sans-serif';
+                c.fillStyle = '#fff';
                 c.textAlign = 'center';
                 c.textBaseline = 'middle';
-                c.fillText(text, box / 2, box / 2);
+                c.fillText(num, box / 2, box / 2 + drawSize * 0.04);
+            } else {
+                const shapeSrc = window.GameIcons && window.GameIcons.shapeFile(text);
+                const iconFileSrc = /^icon-\d{4}-.*\.png$/.test(text) ? '../../../images/icon/' + text : null;
+                if (shapeSrc || iconFileSrc) {
+                    bakeShapeInto(off, shapeSrc || iconFileSrc, drawSize, box);
+                } else if (window.GameIcons && window.GameIcons.lookup(text)) {
+                    window.GameIcons.bakeInto(off, text, drawSize, box, SPRITE_SS);
+                } else {
+                    c.font = drawSize + 'px sans-serif';
+                    c.fillStyle = '#000';
+                    c.textAlign = 'center';
+                    c.textBaseline = 'middle';
+                    c.fillText(text, box / 2, box / 2);
+                }
             }
             sprite = { canvas: off, size: box };
             if (spriteCache.size > 40) spriteCache.clear();
@@ -1310,8 +1325,9 @@ html, body { overscroll-behavior: none; }
             };
         }
 
-        // 沿一笔 glyph 折线截到离图标位置 (gx,gy) 最近的弧长处，笔锋终点严格跟着图标走
-        function partialGlyphMedianTo(median, gx, gy) {
+        // 沿一笔 glyph 折线截到离图标位置 (gx,gy) 最近的弧长处，再回退 backtrack（glyph 单位），
+        // 让笔锋彩笔线头落在图标后缘而非探到图标前方
+        function partialGlyphMedianTo(median, gx, gy, backtrack) {
             if (median.length < 2) return median;
             let bestDist = Infinity, bestLen = 0, acc = 0;
             for (let i = 1; i < median.length; i++) {
@@ -1327,12 +1343,13 @@ html, body { overscroll-behavior: none; }
                 if (d < bestDist) { bestDist = d; bestLen = acc + seg * t; }
                 acc += seg;
             }
+            const targetLen = Math.max(0, bestLen - (backtrack || 0));
             const out = [median[0]];
             let walk = 0;
             for (let i = 1; i < median.length; i++) {
                 const seg = Math.hypot(median[i][0] - median[i - 1][0], median[i][1] - median[i - 1][1]);
-                if (walk + seg >= bestLen) {
-                    const t = seg > 0 ? (bestLen - walk) / seg : 0;
+                if (walk + seg >= targetLen) {
+                    const t = seg > 0 ? (targetLen - walk) / seg : 0;
                     out.push([
                         median[i - 1][0] + (median[i][0] - median[i - 1][0]) * t,
                         median[i - 1][1] + (median[i][1] - median[i - 1][1]) * t
@@ -1852,7 +1869,8 @@ html, body { overscroll-behavior: none; }
 
                 if (isHanziBg && hanziBgTransform && hanziBgPaths && currentItemDef && currentItemDef.medians) {
                     // 进入 glyph 坐标系（与浅楷体底字同变换），每笔裁进自身轮廓再画粗线，超出部分被裁掉
-                    const HANZI_INK_GLYPH_WIDTH = 260; // 足够覆盖最粗笔画，clip 保证不溢出轮廓
+                    const HANZI_INK_GLYPH_WIDTH = 100;  // 笔锋彩笔线宽（glyph 单位），比原先细，避免圆头前探盖住图标
+                    const HANZI_INK_BACKTRACK = 50;     // 当前笔画终点沿骨架从图标处回退，让笔锋线头落在图标后
                     const medians = currentItemDef.medians;
                     ctx.translate(hanziBgTransform.cx, hanziBgTransform.cy);
                     ctx.scale(hanziBgTransform.scale, -hanziBgTransform.scale);
@@ -1882,7 +1900,7 @@ html, body { overscroll-behavior: none; }
                             const iconPos = currentPath[catIndex];
                             const gx = tf.centerX + (iconPos.x - tf.cx) / tf.scale;
                             const gy = (tf.cy - iconPos.y) / tf.scale - tf.centerY;
-                            const pts = partialGlyphMedianTo(m, gx, gy);
+                            const pts = partialGlyphMedianTo(m, gx, gy, HANZI_INK_BACKTRACK);
                             if (pts.length >= 2) {
                                 ctx.save();
                                 ctx.clip(clipPath);
