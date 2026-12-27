@@ -1284,6 +1284,22 @@ html, body { overscroll-behavior: none; }
             return false;
         }
 
+        // 9 的圈闭合点 (16,8) 与起笔重合后掉头向下，形成 161.6° 发夹折返
+        // （62 字符中唯一 >150° 的转角）。大 pull 的 Catmull-Rom 会把这种掉头
+        // 放大成尖角，故含发夹折返的笔画回退到保守平滑参数，其余圆弧仍走 B。
+        function hasHairpinTurn(points) {
+            for (let i = 1; i < points.length - 1; i++) {
+                const a = points[i - 1], b = points[i], c = points[i + 1];
+                const v1x = b.x - a.x, v1y = b.y - a.y, v2x = c.x - b.x, v2y = c.y - b.y;
+                const l1 = Math.hypot(v1x, v1y), l2 = Math.hypot(v2x, v2y);
+                if (l1 < 1e-6 || l2 < 1e-6) continue;
+                let dot = (v1x * v2x + v1y * v2y) / (l1 * l2);
+                dot = Math.max(-1, Math.min(1, dot));
+                if (Math.acos(dot) * 180 / Math.PI > 150) return true;
+            }
+            return false;
+        }
+
         // 共用的"居中 + 等比缩放 + 重采样"逻辑：不管 rawStrokes 是单个字符解析出来的，
         // 还是多个字符拼接出来的复合图形（比如两位数），都走这一条路，保证行为一致。
         // roundCurves=true 时，含圆弧的笔画用更圆润的参数（60°/12/1.0），纯直线笔画维持现状。
@@ -1303,7 +1319,7 @@ html, body { overscroll-behavior: none; }
                     x: cx + (p.x - centerX) * scale,
                     y: cy + (p.y - centerY) * scale
                 }));
-                const sm = (roundCurves && hasCurveCorners(canvasPts))
+                const sm = (roundCurves && hasCurveCorners(canvasPts) && !hasHairpinTurn(canvasPts))
                     ? smoothStroke(canvasPts, 60, 12, 1.0)
                     : smoothStroke(canvasPts);
                 return resamplePolyline(sm, 2.2);
@@ -1316,6 +1332,47 @@ html, body { overscroll-behavior: none; }
                 rawStrokes = glyph.order.map(idx => rawStrokes[idx]);
             }
             return rawStrokesToCanvas(cx, cy, size, rawStrokes, heightRatio, true);
+        }
+
+        // Hershey 三格统一坐标系：所有字母/数字共用同一 y 网格与同一比例 unit，
+        // 不再逐字按自身包围盒归一化，于是切换字符大小恒定、且符合四线三格高度关系：
+        //   点/上格顶 y=0..1，x-height 顶 y=8，基线 y=22，降部底 y=29
+        //   → 大写与升部等高、小写中格等高且更矮、降部一致、数字 0-9 全部等高
+        const HERSHEY_GRID_TOP = 0;
+        const HERSHEY_GRID_BOTTOM = 29;
+        const HERSHEY_GRID_CENTER = (HERSHEY_GRID_TOP + HERSHEY_GRID_BOTTOM) / 2; // 14.5
+        const HERSHEY_GRID_HEIGHT = HERSHEY_GRID_BOTTOM - HERSHEY_GRID_TOP;       // 29
+        const HERSHEY_MAX_CHAR_W = 23;    // 单字符最宽（m=22）留 1 单位余量
+        const HERSHEY_MAX_DIGITS_W = 34.5; // 两位数最宽
+
+        function rawHersheyToCanvas(cx, cy, unit, rawStrokes, roundCurves) {
+            let minX = Infinity, maxX = -Infinity;
+            for (const s of rawStrokes) for (const p of s) {
+                if (p.x < minX) minX = p.x;
+                if (p.x > maxX) maxX = p.x;
+            }
+            const centerX = (minX + maxX) / 2;
+            return rawStrokes.map(pts => {
+                const canvasPts = pts.map(p => ({
+                    x: cx + (p.x - centerX) * unit,
+                    y: cy + (p.y - HERSHEY_GRID_CENTER) * unit
+                }));
+                const sm = (roundCurves && hasCurveCorners(canvasPts) && !hasHairpinTurn(canvasPts))
+                    ? smoothStroke(canvasPts, 60, 12, 1.0)
+                    : smoothStroke(canvasPts);
+                return resamplePolyline(sm, 2.2);
+            });
+        }
+
+        function generateHersheyUnified(cx, cy, unit, item) {
+            if (item.type === 'hershey-compound') {
+                return rawHersheyToCanvas(cx, cy, unit, composeDigitsRawStrokes(item.chars), true);
+            }
+            let rawStrokes = parseHersheyStrokes(item.d);
+            if (item.order && item.order.length === rawStrokes.length) {
+                rawStrokes = item.order.map(idx => rawStrokes[idx]);
+            }
+            return rawHersheyToCanvas(cx, cy, unit, rawStrokes, true);
         }
 
         // 汉字数据（hanzi-writer-data / Make Me a Hanzi）沿用的是字体字形常见的
@@ -1623,11 +1680,23 @@ html, body { overscroll-behavior: none; }
             const budgetRight = (width - CANVAS_MARGIN.side) - cx;
             const budgetUp = cy - CANVAS_MARGIN.top;
             const budgetDown = (height - CANVAS_MARGIN.bottom) - cy;
-            // 屏幕本身偏瘦长时把目标框收进 5:6 ~ 6:5，宽屏/平板已在范围内则原样不动
-            const boxW = Math.min(budgetLeft + budgetRight, (budgetUp + budgetDown) * FIT_BOX_MAX_RATIO);
-            const boxH = Math.min(budgetUp + budgetDown, (budgetLeft + budgetRight) * FIT_BOX_MAX_RATIO);
-            const fitSize = fitSizeToScreen(cx, cy, item, boxW / 2, boxW / 2, boxH / 2, boxH / 2);
-            allStrokes = generateStrokesForItem(cx, cy, fitSize, item);
+            const budgetW = budgetLeft + budgetRight;
+            const budgetH = budgetUp + budgetDown;
+            // 字母/数字走三格统一坐标系：单字符一档、两位数一档，各自固定 unit（档内高度严格一致，
+            // 不随字形或宽窄变化）；用完整可用预算定 unit，等比缩放不会变形。
+            // 形状/汉字仍走逐字 fitSizeToScreen，并沿用 5:6~6:5 的目标框限制。
+            const isHershey = item && (item.type === 'hershey' || item.type === 'hershey-compound');
+            let fitSize = 0;
+            if (isHershey) {
+                const maxW = item.type === 'hershey-compound' ? HERSHEY_MAX_DIGITS_W : HERSHEY_MAX_CHAR_W;
+                const unit = Math.min(budgetH / HERSHEY_GRID_HEIGHT, budgetW / maxW);
+                allStrokes = generateHersheyUnified(cx, cy, unit, item);
+            } else {
+                const boxW = Math.min(budgetW, budgetH * FIT_BOX_MAX_RATIO);
+                const boxH = Math.min(budgetH, budgetW * FIT_BOX_MAX_RATIO);
+                fitSize = fitSizeToScreen(cx, cy, item, boxW / 2, boxW / 2, boxH / 2, boxH / 2);
+                allStrokes = generateStrokesForItem(cx, cy, fitSize, item);
+            }
             // 汉字浅楷体底字：与骨架同变换、同源 strokes 轮廓，仅在有轮廓数据时烘焙
             if (item && item.type === 'hanzi' && item.strokes && item.strokes.length) {
                 hanziBgTransform = hanziGlyphTransform(cx, cy, fitSize, item);
