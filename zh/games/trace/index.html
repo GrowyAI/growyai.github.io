@@ -821,7 +821,7 @@ html, body { overscroll-behavior: none; }
           "小花": { d: ["M125.3 66.0 C97.5 9.1 202.5 9.1 174.7 66.0 C220.3 22.0 252.7 121.8 189.9 113.0 C245.9 142.7 161.0 204.4 150.0 142.0 C139.0 204.4 54.1 142.7 110.1 113.0 C47.3 121.8 79.7 22.0 125.3 66.0", "M150 78 C137.8 78 128 87.8 128 100 C128 112.2 137.8 122 150 122 C162.2 122 172 112.2 172 100 C172 87.8 162.2 78 150 78", "M150 142 L150 285", "M150 240 C120 195 80 210 90 225 C100 252 130 255 150 240", "M150 240 C180 195 220 210 210 225 C200 252 170 255 150 240"], colors: ["#E39AAE", "#E8C15A", "#79B08A", "#79B08A", "#79B08A"] },
           "大树": { d: ["M115 180 C75 200 35 165 60 135 C30 110 50 60 95 70 C100 25 170 10 195 55 C240 40 275 90 240 125 C275 160 230 205 190 180 C175 205 130 205 115 180", "M133 195 C137 232 130 258 112 275", "M170 194 C164 232 170 258 188 275", "M75 275 L225 275"], colors: ["#79B08A","#B58E6B","#B58E6B","#A8C89A"] },
           "房子": { d: ["M40 130 L150 45 L260 130 L40 130", "M65 130 L65 260 L235 260 L235 130", "M150 260 L150 185 L200 185 L200 260", "M88 170 L120 170 L120 202 L88 202 L88 170"], colors: ["#DE7A6C","#E5CFA0","#B58E6B","#A8CFE4"] },
-          "铅笔": { d: ["M85 175 L195 65 L235 105 L125 215 L85 175", "M85 175 L55 245 L125 215", "M67 217 L83 233", "M195 65 L220 40 L260 80 L235 105"], colors: ["#E8C15A", "#D9B98A", "#6E6359", "#E39AAE"] },
+          "铅笔": { d: ["M85 175 L195 65 L235 105 L125 215 L85 175", "M85 175 L55 245 L125 215", "M67 217 L83 233", "M195 65 L220 40 L260 80 L235 105"], colors: ["#E8C15A", "#A39888", "#A39888", "#E39AAE"] },
         };
         (function registerDrawingData() {
             for (const name in DRAWING_DATA) {
@@ -876,7 +876,7 @@ html, body { overscroll-behavior: none; }
         // 「看示范」：点一下猫自动沿骨架逐笔走一遍，播完复位让孩子自己描
         let demoMode = false;
         let demoPause = 0;          // 每笔之间的短歇计时（秒）
-        const DEMO_SPEED = 420;     // 运笔速度 px/s，恒定视觉速度，与笔画采样密度无关
+        const DEMO_SPEED = 320;     // 运笔速度 px/s，恒定视觉速度，与笔画采样密度无关
         const DEMO_STROKE_PAUSE = 0.18; // 换笔短歇，让孩子看清一笔一笔
         const demoBtn = document.getElementById('demoBtn');
 
@@ -1573,8 +1573,9 @@ html, body { overscroll-behavior: none; }
         const HERSHEY_GRID_HEIGHT = HERSHEY_GRID_BOTTOM - HERSHEY_GRID_TOP;       // 29
         const HERSHEY_MAX_CHAR_W = 17.5;   // 单字符最宽（W=17.11）留少许余量，贴合可用宽度
         const HERSHEY_MAX_DIGITS_W = 25.3; // 两位数最宽（24.90）留少许余量
+        const HERSHEY_UPPER_DIGIT_X_SCALE = 1.05; // 大写字母与数字横向加宽 5%（小写字母不动）
 
-        function rawHersheyToCanvas(cx, cy, unit, rawStrokes, roundCurves) {
+        function rawHersheyToCanvas(cx, cy, unit, rawStrokes, roundCurves, xScale = 1) {
             let minX = Infinity, maxX = -Infinity;
             for (const s of rawStrokes) for (const p of s) {
                 if (p.x < minX) minX = p.x;
@@ -1583,7 +1584,7 @@ html, body { overscroll-behavior: none; }
             const centerX = (minX + maxX) / 2;
             return rawStrokes.map(pts => {
                 const canvasPts = pts.map(p => ({
-                    x: cx + (p.x - centerX) * unit,
+                    x: cx + (p.x - centerX) * unit * xScale,
                     y: cy + (p.y - HERSHEY_GRID_CENTER) * unit
                 }));
                 // roundCurves=true 表示 Hershey 贝塞尔数据，解析时已高精度展平，
@@ -1594,14 +1595,17 @@ html, body { overscroll-behavior: none; }
         }
 
         function generateHersheyUnified(cx, cy, unit, item) {
+            // 大写字母（A-Z）与数字（0-9、两位数）横向加宽 5%，小写字母保持原样
+            const wide = item.type === 'hershey-compound' || /^[A-Z0-9]$/.test(currentShape);
+            const xScale = wide ? HERSHEY_UPPER_DIGIT_X_SCALE : 1;
             if (item.type === 'hershey-compound') {
-                return rawHersheyToCanvas(cx, cy, unit, composeDigitsRawStrokes(item.chars), true);
+                return rawHersheyToCanvas(cx, cy, unit, composeDigitsRawStrokes(item.chars), true, xScale);
             }
             let rawStrokes = parseHersheyStrokes(item.d);
             if (item.order && item.order.length === rawStrokes.length) {
                 rawStrokes = item.order.map(idx => rawStrokes[idx]);
             }
-            return rawHersheyToCanvas(cx, cy, unit, rawStrokes, true);
+            return rawHersheyToCanvas(cx, cy, unit, rawStrokes, true, xScale);
         }
 
         // 汉字数据（hanzi-writer-data / Make Me a Hanzi）沿用的是字体字形常见的
@@ -1778,7 +1782,8 @@ html, body { overscroll-behavior: none; }
         // 区域大小就是它本身），字符之间只留一个固定的小间隙（GAP）。
         // 笔顺按数字从左到右的自然读写顺序（先十位后个位）依次拼接。
         function composeDigitsRawStrokes(chars) {
-            const GAP = 4.5;
+            // '11' 是两个零宽竖线，默认间隙显得挤，特例放宽到与其他两位数相近的视觉间距
+            const GAP = chars.join('') === '11' ? 12 : 4.5;
             let cursorX = 0;
             const all = [];
             for (const ch of chars) {
