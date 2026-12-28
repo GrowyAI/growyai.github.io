@@ -99,6 +99,17 @@ html, body { overscroll-behavior: none; }
         .tab-btn:active {
             transform: scale(0.97);
         }
+        /* 绘画大类标签：两个代表图案并排，描边继承 currentColor 自动随选中态变色 */
+        .tab-btn .logo-pair {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+        }
+        .tab-btn .logo-pair svg {
+            width: 26px;
+            height: 26px;
+            display: block;
+        }
         /* 返回大厅：常驻在分类条左侧的半圆小胶囊，不另占一条栏、不挤压标签 */
         /* ‹ 的墨迹比字体框中心低：统一 Arial 字形 + 3px 底留白做视觉居中 */
         #hallBackBtn {
@@ -222,6 +233,12 @@ html, body { overscroll-behavior: none; }
             border-color: var(--tab-color, var(--accent));
             color: #fff;
         }
+        /* 绘画底栏圆钮：迷你 SVG 简笔画，描边继承 currentColor 随选中态变色 */
+        .item-btn svg {
+            width: 30px;
+            height: 30px;
+            display: block;
+        }
         .item-btn:active {
             transform: scale(0.97);
         }
@@ -270,6 +287,48 @@ html, body { overscroll-behavior: none; }
             pointer-events: none;
             display: none;
         }
+
+        /* 「看示范」圆钮：与全站顶栏返回/设置同一套中性暖灰圆形图标，浮在底栏上方右下角 */
+        :root {
+            --icon-play: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black' stroke='black' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M7 4.5 L20 12 L7 19.5 Z'/%3E%3C/svg%3E");
+            --icon-stop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Crect x='5' y='5' width='14' height='14' rx='2.5'/%3E%3C/svg%3E");
+        }
+        .demo-btn {
+            position: fixed;
+            right: 14px;
+            bottom: calc(92px + env(safe-area-inset-bottom));
+            z-index: 12;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            padding: 0;
+            border: 0;
+            border-radius: 50%;
+            background: var(--top-icon-bg, rgba(133,121,110,.07));
+            color: var(--top-icon-fg, #6f6359);
+            font-size: 0;
+            line-height: 1;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+            box-shadow: var(--shadow);
+            transition: background-color .15s ease, transform .12s ease;
+        }
+        .demo-btn::before {
+            content: "";
+            width: 18px;
+            height: 18px;
+            flex: none;
+            background: currentColor;
+            -webkit-mask: var(--icon-play) center / contain no-repeat;
+            mask: var(--icon-play) center / contain no-repeat;
+        }
+        .demo-btn.playing::before {
+            -webkit-mask: var(--icon-stop) center / contain no-repeat;
+            mask: var(--icon-stop) center / contain no-repeat;
+        }
+        .demo-btn:active { transform: scale(.94); filter: brightness(.95); }
 
         /* 使用时长与休息 */
         .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
@@ -320,6 +379,8 @@ html, body { overscroll-behavior: none; }
         appTitle: ['写写画画', 'Letter Tracing'],
         backHome: ['返回游戏大厅', 'Back to Game Hub'],
         settings: ['设置', 'Settings'],
+        showDemo: ['看示范', 'Watch demo'],
+        stopDemo: ['停止示范', 'Stop demo'],
         settingsPanelTitle: ['⚙️ 设置', '⚙️ Settings'],
         close: ['关闭', 'Close'],
         parentSettings: ['家长设置', 'Parent Settings'],
@@ -364,11 +425,13 @@ html, body { overscroll-behavior: none; }
             'hanzi-numbers': 'Numbers', 'hanzi-nature': 'Nature', 'hanzi-body': 'Body',
             'hanzi-direction': 'Directions', 'hanzi-family': 'Family', 'hanzi-life': 'Daily Life',
             'hanzi-food-clothing': 'Food & Clothing', 'hanzi-plant': 'Plants', 'hanzi-action': 'Actions',
-            'hanzi-time': 'Time', 'hanzi-zodiac': 'Zodiac'
+            'hanzi-time': 'Time', 'hanzi-zodiac': 'Zodiac', 'drawing': 'Drawing'
         };
         document.querySelectorAll('#categoryTabs .tab-btn').forEach(b => {
             const cat = window.TRACE_DATA && window.TRACE_DATA.categories.find(c => c.id === b.dataset.catId);
-            if (cat && CAT_EN[cat.id]) b.textContent = en ? CAT_EN[cat.id] : cat.label;
+            if (!cat || !CAT_EN[cat.id]) return;
+            if (!cat.logoItems) b.textContent = en ? CAT_EN[cat.id] : cat.label;
+            else b.setAttribute('aria-label', en ? CAT_EN[cat.id] : cat.label);
         });
         // 字义小字仅中文界面显示（英文界面图片即字义）
         const m = document.getElementById('hanziMeaning');
@@ -381,6 +444,7 @@ html, body { overscroll-behavior: none; }
             m.textContent = meaning || '';
             m.style.display = meaning ? 'block' : 'none';
         }
+        if (typeof syncDemoBtn === 'function') syncDemoBtn();
     }
     </script>
 
@@ -444,6 +508,7 @@ html, body { overscroll-behavior: none; }
     <canvas id="gameCanvas"></canvas>
     <div id="hanziLoading">加载中…</div>
     <div id="hanziMeaning"></div>
+    <button class="demo-btn" id="demoBtn" type="button" data-i18n-aria="showDemo" aria-label="看示范"></button>
 
     <!-- 汉字笔画数据放在单独的文件里，脚本抓完数据直接覆盖这个文件就行，不用碰下面的逻辑代码。
          用 <script src> 而不是 fetch(json)，是因为这样直接双击打开 html（file:// 协议）也能用，
@@ -464,6 +529,8 @@ html, body { overscroll-behavior: none; }
                 { id: 'uppercase', label: 'ABC', color: '#4E93B8', items: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'] },
                 { id: 'lowercase', label: 'abc', color: '#6FA97B', items: ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'] },
                 { id: 'shapes', label: '▲◆', color: '#A267B0', items: ['circle', 'triangle', 'square', 'hexagon', 'pentagon', 'star', 'heart', 'ellipse', 'rectangle', 'rhombus'] },
+                // 绘画：简笔画逐笔描红，每笔按物体配专属颜色；logoItems 是顶部大类标签用的两个代表图案
+                { id: 'drawing', label: '绘画', color: '#D98A6B', logoItems: ['太阳', '房子'], items: ['太阳', '月亮', '云朵', '小人', '小汽车', '卡车', '小火车', '小猫', '小兔', '小花', '大树', '房子'] },
                 // 汉字主题分类：items 里每一项是 { id: '字', icon }，icon 是这个字专属的追逐动效图标
                 // （追逐动效里被追的那个固定显示"当前第几笔"的数字，跟这个字是什么无关，
                 // 所以每个字只需要配一个 icon，不需要一对）。按钮本身永远显示汉字本身，不受影响。
@@ -739,6 +806,29 @@ html, body { overscroll-behavior: none; }
             window.TRACE_DATA.categories[0].items = window.TRACE_DATA.categories[0].items.concat(twoDigitIds);
         })();
 
+        // 绘画简笔画数据：12 个物体，每个是一组 SVG path（0..300 正方形画板）与逐笔专属颜色。
+        // 逐笔多色：colors[i] 对应 d[i] 这一笔；猎手图标用同色正圆 + 白色物体 path。
+        const DRAWING_DATA = {
+          "太阳": { d: ["M150 95 C120 95 95 120 95 150 C95 180 120 205 150 205 C180 205 205 180 205 150 C205 120 180 95 150 95","M150 70 L150 30","M207 93 L235 65","M230 150 L270 150","M207 207 L235 235","M150 230 L150 270","M93 207 L65 235","M70 150 L30 150","M93 93 L65 65"], colors: ["#E8A24A","#E9B95E","#E9B95E","#E9B95E","#E9B95E","#E9B95E","#E9B95E","#E9B95E","#E9B95E"] },
+          "月亮": { d: ["M190 40 C40 50 40 250 190 260","M190 40 C115 90 115 210 190 260"], colors: ["#E5BD63","#EBD08A"] },
+          "云朵": { d: ["M65 200 C20 200 20 135 75 140 C70 75 160 60 180 115 C200 80 265 95 250 145 C295 145 290 200 245 200","M65 200 L245 200"], colors: ["#8FB6CE","#A8C6DA"] },
+          "小人": { d: ["M150 22 C121 22 98 45 98 74 C98 103 121 126 150 126 C179 126 202 103 202 74 C202 45 179 22 150 22","M130 59 L130 74","M170 59 L170 74","M128 94 C138 112 162 112 172 94","M150 126 L150 205","M150 150 L90 188","M150 150 L210 188","M150 205 L105 280","M150 205 L195 280"], colors: ["#E3A989","#6E6359","#6E6359","#D98A7E","#6FA3C7","#6FA3C7","#6FA3C7","#6FA3C7","#6FA3C7"] },
+          "小汽车": { d: ["M35 200 L35 170 L80 165 L110 118 L195 118 L232 165 L268 175 L268 200 L35 200","M150 118 L150 165 L80 165","M90 199 C77.8 199 68 208.8 68 221 C68 233.2 77.8 243 90 243 C102.2 243 112 233.2 112 221 C112 208.8 102.2 199 90 199","M210 199 C197.8 199 188 208.8 188 221 C188 233.2 197.8 243 210 243 C222.2 243 232 233.2 232 221 C232 208.8 222.2 199 210 199"], colors: ["#E07A7A","#8FB8D8","#7E7973","#7E7973"] },
+          "卡车": { d: ["M25 90 L180 90 L180 210 L25 210 L25 90","M180 130 L235 130 L275 172 L275 210 L180 210","M195 145 L228 145 L250 172 L195 172 L195 145","M72 210 C59.8 210 50 219.8 50 232 C50 244.2 59.8 254 72 254 C84.2 254 94 244.2 94 232 C94 219.8 84.2 210 72 210","M230 210 C217.8 210 208 219.8 208 232 C208 244.2 217.8 254 230 254 C242.2 254 252 244.2 252 232 C252 219.8 242.2 210 230 210"], colors: ["#6FA3C7","#6FA3C7","#A8CFE4","#7E7973","#7E7973"] },
+          "小火车": { d: ["M155 100 L210 100 L210 215 L155 215 L155 100","M210 150 L285 150 L285 215 L210 215","M238 150 L238 112 L265 112 L265 150","M167 118 L198 118 L198 150 L167 150 L167 118","M130 190 L155 190","M15 140 L130 140 L130 215 L15 215 L15 140","M45 215 C35.1 215 27 223.1 27 233 C27 242.9 35.1 251 45 251 C54.9 251 63 242.9 63 233 C63 223.1 54.9 215 45 215","M100 215 C90.1 215 82 223.1 82 233 C82 242.9 90.1 251 100 251 C109.9 251 118 242.9 118 233 C118 223.1 109.9 215 100 215","M182 215 C172.1 215 164 223.1 164 233 C164 242.9 172.1 251 182 251 C191.9 251 200 242.9 200 233 C200 223.1 191.9 215 182 215","M255 215 C245.1 215 237 223.1 237 233 C237 242.9 245.1 251 255 251 C264.9 251 273 242.9 273 233 C273 223.1 264.9 215 255 215"], colors: ["#E07A7A","#79B08A","#A8CFE4","#A8CFE4","#9A9288","#E07A7A","#7E7973","#7E7973","#7E7973","#7E7973"] },
+          "小猫": { d: ["M150 80 C100.3 80 60 120.3 60 170 C60 219.7 100.3 260 150 260 C199.7 260 240 219.7 240 170 C240 120.3 199.7 80 150 80","M75 120 L70 45 L125 87","M175 87 L230 45 L225 120","M118 145 L118 160","M182 145 L182 160","M140 180 L160 180 L150 192 L140 180","M122 205 Q136 222 150 198 Q164 222 178 205","M105 185 L40 175","M105 200 L40 214","M195 185 L260 175","M195 200 L260 214"], colors: ["#E5A46B","#E5A46B","#E5A46B","#6E6359","#6E6359","#DE8A8A","#DE8A8A","#A89786","#A89786","#A89786","#A89786"] },
+          "小兔": { d: ["M150 115 C105.8 115 70 150.8 70 195 C70 239.2 105.8 275 150 275 C194.2 275 230 239.2 230 195 C230 150.8 194.2 115 150 115","M110 126 C65 5 135 0 138 116","M162 116 C165 0 235 5 190 126","M122 170 L122 185","M178 170 L178 185","M140 205 L160 205 L150 216 L140 205","M125 228 Q138 244 150 218 Q162 244 175 228"], colors: ["#C7BFB8","#E2A8AE","#E2A8AE","#6E6359","#6E6359","#DE8A8A","#DE8A8A"] },
+          "小花": { d: ["M150 75 C136.2 75 125 86.2 125 100 C125 113.8 136.2 125 150 125 C163.8 125 175 113.8 175 100 C175 86.2 163.8 75 150 75","M150 15 C133.4 15 120 28.4 120 45 C120 61.6 133.4 75 150 75 C166.6 75 180 61.6 180 45 C180 28.4 166.6 15 150 15","M202 53 C185.4 53 172 66.4 172 83 C172 99.6 185.4 113 202 113 C218.6 113 232 99.6 232 83 C232 66.4 218.6 53 202 53","M182 115 C165.4 115 152 128.4 152 145 C152 161.6 165.4 175 182 175 C198.6 175 212 161.6 212 145 C212 128.4 198.6 115 182 115","M118 115 C101.4 115 88 128.4 88 145 C88 161.6 101.4 175 118 175 C134.6 175 148 161.6 148 145 C148 128.4 134.6 115 118 115","M98 53 C81.4 53 68 66.4 68 83 C68 99.6 81.4 113 98 113 C114.6 113 128 99.6 128 83 C128 66.4 114.6 53 98 53","M150 125 L150 285","M150 240 C120 195 80 210 90 225 C100 252 130 255 150 240","M150 240 C180 195 220 210 210 225 C200 252 170 255 150 240"], colors: ["#E8C15A","#E39AAE","#E39AAE","#E39AAE","#E39AAE","#E39AAE","#79B08A","#79B08A","#79B08A"] },
+          "大树": { d: ["M100 180 C40 185 35 100 95 100 C85 30 215 30 205 100 C265 100 260 185 200 180 L100 180","M130 180 L125 275","M170 180 L175 275","M75 275 L225 275"], colors: ["#79B08A","#B58E6B","#B58E6B","#A8C89A"] },
+          "房子": { d: ["M40 130 L150 45 L260 130 L40 130","M65 130 L65 260 L235 260 L235 130","M125 260 L125 185 L175 185 L175 260","M80 150 L112 150 L112 182 L80 182 L80 150"], colors: ["#DE7A6C","#E5CFA0","#B58E6B","#A8CFE4"] },
+        };
+        (function registerDrawingData() {
+            for (const name in DRAWING_DATA) {
+                const def = DRAWING_DATA[name];
+                window.TRACE_DATA.items[name] = { type: 'drawing', d: def.d, colors: def.colors, label: name };
+            }
+        })();
+
         const canvas = document.getElementById('gameCanvas');
         const ctx = canvas.getContext('2d');
 
@@ -758,8 +848,8 @@ html, body { overscroll-behavior: none; }
         const COLORS = PALETTE.strokes;
 
         // 笔迹粗细：三种模式共用一组值，整体调细约 20%。汉字笔画密，细一点才不会糊成一团。
-        const GUIDE_WIDTH = 7;    // 汉字实线 / 字母数字虚线的引导线宽（原汉字 9）
-        const GUIDE_DASH = [3, 12]; // 字母/数字/图形虚线引导（round 圆头短划）
+        const GUIDE_WIDTH = 7;    // 引导线宽（原汉字 9）
+        const GUIDE_DASH = [3, 12]; // 全字形虚线引导（round 圆头短划）
         const INK_WIDTH = 21;     // 彩笔轨迹（原 26）
 
         let currentShape = 'circle';
@@ -770,6 +860,10 @@ html, body { overscroll-behavior: none; }
         let currentStrokeIndex = 0;
         let currentPath = [];
         let pathColor = COLORS[0];
+        let strokeColors = null; // 绘画分类逐笔专属色；其它分类为 null，统一回退 pathColor
+        function colorForStroke(s) {
+            return (strokeColors && strokeColors[s]) ? strokeColors[s] : pathColor;
+        }
         let catIndex = 0;
         let fishIndex = 0;
         let isDragging = false;
@@ -777,6 +871,13 @@ html, body { overscroll-behavior: none; }
         let spokeThisRound = false;      // 本轮第一笔落笔是否已读，避免重复读
         let successStart = 0;            // 全部写完的时刻，用于驱动柔和发光
         let strokeTransitionLock = false; // 一笔写完后短暂停顿，锁住输入，营造"歇一下再写下一笔"的节奏
+
+        // 「看示范」：点一下猫自动沿骨架逐笔走一遍，播完复位让孩子自己描
+        let demoMode = false;
+        let demoPause = 0;          // 每笔之间的短歇计时（秒）
+        const DEMO_SPEED = 260;     // 运笔速度 px/s，恒定视觉速度，与笔画采样密度无关
+        const DEMO_STROKE_PAUSE = 0.18; // 换笔短歇，让孩子看清一笔一笔
+        const demoBtn = document.getElementById('demoBtn');
 
         const FISH_LEAD_POINTS = 40;
         const TOLERANCE_RADIUS = 100;      // 字母/数字/形状的容错半径
@@ -824,7 +925,7 @@ html, body { overscroll-behavior: none; }
         const HUNTER_FONT_SIZE = 48;      // 猎手（追）图标字号
         const HUNTER_GRAB_SCALE = 67 / 62; // 抓取放大沿用原本 62→67px 的 8% 幅度
         const PREY_FONT_SIZE = 30;        // 被追图标字号，比猎手小一圈
-        const HANZI_UI_SCALE = 0.8;       // 汉字笔画密，笔画粗细相对其它分类缩 20%
+        const HANZI_UI_SCALE = 0.8;       // 汉字/绘画笔画密，笔画粗细相对其它分类缩 20%
         const ICON_UI_SCALE = 0.8;        // 追逐图标统一缩到中文图标大小（所有分类一致）
         const SUCCESS_GLOW_DELAY = 0.8;   // 等吃掉动效（粒子最长 0.8s、涟漪 0.5s）播完后再开始闪烁
         const SUCCESS_GLOW_DUR = 0.9;     // 完成后笔画柔和发光的时长（秒，sin 半波，升到峰值再回落）
@@ -910,6 +1011,64 @@ html, body { overscroll-behavior: none; }
             return sprite;
         }
 
+        // 绘画猎手图标：与数字汉字 ①-⑩ 同构——当前笔画色实心正圆 + 白色物体简笔画（同源 path，矢量清晰）
+        const drawingIconBoxCache = {};
+        function bakeDrawingHunter(name, fontSize, color) {
+            const key = 'draw@' + name + '@' + fontSize + '@' + color;
+            let sprite = spriteCache.get(key);
+            if (sprite) return sprite;
+            const def = DRAWING_DATA[name];
+            if (!def) return null;
+            const drawSize = fontSize * 1.3;
+            const r = drawSize * 0.57;
+            const box = Math.ceil(drawSize * 1.6);
+            const off = document.createElement('canvas');
+            off.width = off.height = box * SPRITE_SS;
+            const c = off.getContext('2d');
+            c.scale(SPRITE_SS, SPRITE_SS);
+            c.fillStyle = color;
+            c.beginPath();
+            c.arc(box / 2, box / 2, r, 0, Math.PI * 2);
+            c.fill();
+            // 白色物体 path：按自身包围盒等比缩放居中进圆内（留一圈内边距）
+            let bbox = drawingIconBoxCache[name];
+            if (!bbox) {
+                const strokes = [];
+                let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+                for (const d of def.d) {
+                    const parsed = parseDrawingStrokes(d);
+                    for (const stroke of parsed) {
+                        strokes.push(stroke);
+                        for (const p of stroke) {
+                            if (p.x < minX) minX = p.x; if (p.x > maxX) maxX = p.x;
+                            if (p.y < minY) minY = p.y; if (p.y > maxY) maxY = p.y;
+                        }
+                    }
+                }
+                bbox = { minX, maxX, minY, maxY, strokes };
+                drawingIconBoxCache[name] = bbox;
+            }
+            const inner = r * 1.44; // 圆内可用直径（约 0.72 * 2r）
+            const scale = inner / Math.max(bbox.maxX - bbox.minX, bbox.maxY - bbox.minY, 1);
+            const ox = box / 2 - (bbox.minX + bbox.maxX) / 2 * scale;
+            const oy = box / 2 - (bbox.minY + bbox.maxY) / 2 * scale;
+            c.strokeStyle = '#fff';
+            c.lineWidth = Math.max(1.4, drawSize * 0.055);
+            c.lineCap = 'round';
+            c.lineJoin = 'round';
+            for (const stroke of bbox.strokes) {
+                if (stroke.length < 2) continue;
+                c.beginPath();
+                c.moveTo(ox + stroke[0].x * scale, oy + stroke[0].y * scale);
+                for (let i = 1; i < stroke.length; i++) c.lineTo(ox + stroke[i].x * scale, oy + stroke[i].y * scale);
+                c.stroke();
+            }
+            sprite = { canvas: off, size: box };
+            if (spriteCache.size > 40) spriteCache.clear();
+            spriteCache.set(key, sprite);
+            return sprite;
+        }
+
         /* ========================= 特效管理 ========================= */
         class EffectsManager {
             constructor() {
@@ -927,7 +1086,7 @@ html, body { overscroll-behavior: none; }
                         vx: Math.cos(angle) * speed,
                         vy: Math.sin(angle) * speed,
                         radius: Math.random() * 4 + 2,
-                        color: pathColor,
+                        color: colorForStroke(currentStrokeIndex),
                         life: 0,
                         maxLife: Math.random() * 0.4 + 0.4
                     });
@@ -959,7 +1118,7 @@ html, body { overscroll-behavior: none; }
                     const radius = 15 + t * 55;
                     ctx.save();
                     ctx.globalAlpha = (1 - t) * 0.7;
-                    ctx.strokeStyle = pathColor;
+                    ctx.strokeStyle = colorForStroke(currentStrokeIndex);
                     ctx.lineWidth = 3;
                     ctx.beginPath();
                     ctx.arc(r.x, r.y, radius, 0, Math.PI * 2);
@@ -1298,6 +1457,51 @@ html, body { overscroll-behavior: none; }
             return strokes;
         }
 
+        // 绘画简笔画解析：0..300 正方形画板，支持 M/L/C/Q，空格或逗号分隔坐标。
+        // 贝塞尔按控制多边形长度自适应展平为浮点折线点，不量化，避免抖动。
+        function parseDrawingStrokes(d) {
+            // 命令字母与首个坐标可能连写（如 "M150 95"），先在每个命令前补空格再分词
+            const tokens = d.trim().replace(/([MLCQ])/g, ' $1 ').trim().split(/[\s,]+/);
+            const strokes = [];
+            let current = null, p = null;
+            const num = () => Number(tokens[i++]);
+            let i = 0;
+            while (i < tokens.length) {
+                const cmd = tokens[i++];
+                if (cmd === 'M') {
+                    current = []; strokes.push(current);
+                    p = { x: num(), y: num() }; current.push(p);
+                } else if (cmd === 'L') {
+                    p = { x: num(), y: num() }; current.push(p);
+                } else if (cmd === 'C') {
+                    const x1 = num(), y1 = num(), x2 = num(), y2 = num(), x3 = num(), y3 = num();
+                    const poly = Math.hypot(x1 - p.x, y1 - p.y) + Math.hypot(x2 - x1, y2 - y1) + Math.hypot(x3 - x2, y3 - y2);
+                    const n = Math.max(1, Math.ceil(poly / 2));
+                    for (let k = 1; k <= n; k++) {
+                        const t = k / n, u = 1 - t;
+                        current.push({
+                            x: u*u*u*p.x + 3*u*u*t*x1 + 3*u*t*t*x2 + t*t*t*x3,
+                            y: u*u*u*p.y + 3*u*u*t*y1 + 3*u*t*t*y2 + t*t*t*y3
+                        });
+                    }
+                    p = { x: x3, y: y3 };
+                } else if (cmd === 'Q') {
+                    const qx = num(), qy = num(), x = num(), y = num();
+                    const poly = Math.hypot(qx - p.x, qy - p.y) + Math.hypot(x - qx, y - qy);
+                    const n = Math.max(1, Math.ceil(poly / 2));
+                    for (let k = 1; k <= n; k++) {
+                        const t = k / n, u = 1 - t;
+                        current.push({
+                            x: u*u*p.x + 2*u*t*qx + t*t*x,
+                            y: u*u*p.y + 2*u*t*qy + t*t*y
+                        });
+                    }
+                    p = { x, y };
+                }
+            }
+            return strokes;
+        }
+
         // 把 Hershey 字形（自带坐标系）按自身的实际包围盒居中、等比缩放到画布上，
         // 再统一用 resamplePolyline 重采样成等距点——这样不管字形坐标疏密如何，
         // 猫追鱼的"最近点搜索"逻辑都能稳定工作
@@ -1607,6 +1811,11 @@ html, body { overscroll-behavior: none; }
             if (item.type === 'hanzi') {
                 return generateHanziStrokes(cx, cy, size, item);
             }
+            if (item.type === 'drawing') {
+                const raw = [];
+                for (const path of item.d) raw.push(...parseDrawingStrokes(path));
+                return rawStrokesToCanvas(cx, cy, size, raw, 1.9, true);
+            }
             if (item.type === 'procedural') {
                 switch (item.generator) {
                     case 'circle': return [generateCirclePath(cx, cy, size)];
@@ -1680,6 +1889,7 @@ html, body { overscroll-behavior: none; }
         }
 
         function runStartGame(itemId, preserve) {
+            if (!preserve && demoMode) stopDemo(false);
             currentShape = itemId;
             // 汉字字义小字：按当前分类取该条解释（日/月/奶等跨模块字各自不同），非汉字分类隐藏
             const meaningEl = document.getElementById('hanziMeaning');
@@ -1730,9 +1940,13 @@ html, body { overscroll-behavior: none; }
             }
 
             currentPath = allStrokes[Math.min(currentStrokeIndex, allStrokes.length - 1)];
+            strokeColors = (item && item.type === 'drawing' && item.colors) ? item.colors : null;
             if (!preserve) {
                 pathColor = COLORS[Math.floor(Math.random() * COLORS.length)];
-                if (item && item.type === 'hanzi') {
+                if (item && item.type === 'drawing') {
+                    // 绘画：猎手是「当前笔画色实心圆 + 白色物体图案」，被追的是"当前第几笔"（与汉字一致）
+                    currentPair = { hunter: itemId, prey: strokeNumberLabel(currentStrokeIndex + 1) };
+                } else if (item && item.type === 'hanzi') {
                     // 汉字：猎手（主题/固定图标）保持不变，被追的那个换成"当前第几笔"，每笔画都会更新
                     const overrideIcon = findIconOverride(itemId, activeCat);
                     const hunter = overrideIcon || CHASE_PAIRS[Math.floor(Math.random() * CHASE_PAIRS.length)].hunter;
@@ -1766,6 +1980,12 @@ html, body { overscroll-behavior: none; }
             pentagon: '五边形', star: '星形', heart: '心形', ellipse: '椭圆形',
             rectangle: '长方形', rhombus: '菱形'
         };
+        // 绘画物体英文朗读词（中文直接用物体名本身）
+        const DRAWING_EN = {
+            '太阳': 'sun', '月亮': 'moon', '云朵': 'cloud', '小人': 'person',
+            '小汽车': 'car', '卡车': 'truck', '小火车': 'train', '小猫': 'cat',
+            '小兔': 'rabbit', '小花': 'flower', '大树': 'tree', '房子': 'house'
+        };
         function pickSpeechVoice(prefix) {
             if (!window.speechSynthesis) return null;
             const voices = speechSynthesis.getVoices() || [];
@@ -1780,6 +2000,8 @@ html, body { overscroll-behavior: none; }
             let lang = en ? 'en-US' : 'zh-CN';
             if (SHAPE_ZH[itemId]) {
                 text = en ? itemId : SHAPE_ZH[itemId];
+            } else if (DRAWING_EN[itemId]) {
+                text = en ? DRAWING_EN[itemId] : itemId;
             } else if (isHanzi) {
                 lang = 'zh-CN';
             }
@@ -1794,9 +2016,92 @@ html, body { overscroll-behavior: none; }
             speechSynthesis.speak(u);
         }
 
+        /* ========================= 看示范 ========================= */
+        function syncDemoBtn() {
+            if (!demoBtn) return;
+            demoBtn.classList.toggle('playing', demoMode);
+            demoBtn.setAttribute('aria-label', demoMode ? (UI_TEXT.stopDemo[getGrowyLang() === 'en' ? 1 : 0]) : (UI_TEXT.showDemo[getGrowyLang() === 'en' ? 1 : 0]));
+        }
+        function startDemo() {
+            if (!allStrokes.length || !currentPath.length) return;
+            if (demoMode) { stopDemo(true); return; } // 再点一次：停止并复位让孩子自己描
+            if (isSuccess || strokeTransitionLock) return;
+            if (currentPath.length < 2) return;
+            // 复位到第一笔起点，复用同一套骨架/配色，孩子看到的就是标准写法
+            currentStrokeIndex = 0;
+            currentPath = allStrokes[0];
+            catIndex = 0;
+            fishIndex = Math.min(FISH_LEAD_POINTS, currentPath.length - 1);
+            isDragging = false;
+            effects.particles = [];
+            effects.ripples = [];
+            const curItem = window.TRACE_DATA.items[currentShape];
+            if (curItem && (curItem.type === 'hanzi' || curItem.type === 'drawing')) {
+                currentPair = { hunter: currentPair.hunter, prey: strokeNumberLabel(1) };
+            }
+            demoPause = 0;
+            demoMode = true;
+            syncDemoBtn();
+            speakItem(currentShape); // 点播放时发声
+        }
+        function stopDemo(reset) {
+            if (!demoMode) return;
+            demoMode = false;
+            demoPause = 0;
+            syncDemoBtn();
+            if (reset) startGame(currentShape);
+        }
+        function demoNextStroke() {
+            currentStrokeIndex++;
+            currentPath = allStrokes[currentStrokeIndex];
+            catIndex = 0;
+            fishIndex = Math.min(FISH_LEAD_POINTS, currentPath.length - 1);
+            const curItem = window.TRACE_DATA.items[currentShape];
+            if (curItem && (curItem.type === 'hanzi' || curItem.type === 'drawing')) {
+                currentPair = { hunter: currentPair.hunter, prey: strokeNumberLabel(currentStrokeIndex + 1) };
+            }
+        }
+        function demoFinish() {
+            demoMode = false;
+            demoPause = 0;
+            syncDemoBtn();
+            isSuccess = true;
+            successStart = performance.now();
+            setTimeout(() => startGame(currentShape), (SUCCESS_GLOW_DELAY + SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000);
+        }
+        // 按弧长恒速推进猫，逐笔走完；一笔到末尾短歇后换下一笔
+        function demoAdvance(dt) {
+            if (!demoMode) return;
+            if (demoPause > 0) { demoPause -= dt; return; }
+            const restEl = document.getElementById('growyRest');
+            if (restEl && !restEl.hidden) return;
+            if (!allStrokes.length || currentPath.length < 2) { demoFinish(); return; }
+            let walk = DEMO_SPEED * dt;
+            let idx = catIndex;
+            while (walk > 0 && idx < currentPath.length - 1) {
+                const a = currentPath[idx], b = currentPath[idx + 1];
+                const seg = Math.hypot(b.x - a.x, b.y - a.y);
+                if (seg <= walk) { walk -= seg; idx++; }
+                else break;
+            }
+            catIndex = idx;
+            fishIndex = Math.min(catIndex + FISH_LEAD_POINTS, currentPath.length - 1);
+            if (catIndex >= currentPath.length - 1) {
+                const endPos = currentPath[currentPath.length - 1];
+                effects.spawnEffect(endPos.x, endPos.y);
+                if (currentStrokeIndex < allStrokes.length - 1) {
+                    demoPause = DEMO_STROKE_PAUSE;
+                    demoNextStroke();
+                } else {
+                    demoFinish();
+                }
+            }
+        }
+        if (demoBtn) demoBtn.addEventListener('click', startDemo);
+
         /* ========================= 交互逻辑 ========================= */
         function handleInput(x, y, isStart) {
-            if (currentPath.length === 0 || isSuccess || strokeTransitionLock) return;
+            if (demoMode || currentPath.length === 0 || isSuccess || strokeTransitionLock) return;
 
             const catPos = currentPath[catIndex];
             const distToCat = Math.hypot(x - catPos.x, y - catPos.y);
@@ -1855,9 +2160,9 @@ html, body { overscroll-behavior: none; }
                                 fishIndex = Math.min(FISH_LEAD_POINTS, currentPath.length - 1);
                                 isSuccess = false;
                                 strokeTransitionLock = false;
-                                // 汉字：猎物数字跟着笔画号往上走（第几笔就显示几）
+                                // 汉字/绘画：猎物数字跟着笔画号往上走（第几笔就显示几）
                                 const curItem = window.TRACE_DATA.items[currentShape];
-                                if (curItem && curItem.type === 'hanzi') {
+                                if (curItem && (curItem.type === 'hanzi' || curItem.type === 'drawing')) {
                                     currentPair = { hunter: currentPair.hunter, prey: strokeNumberLabel(currentStrokeIndex + 1) };
                                 }
                             }, 500);
@@ -1876,17 +2181,17 @@ html, body { overscroll-behavior: none; }
         }
 
         window.addEventListener('touchstart', e => {
-            if (e.target.closest('#itemBar') || e.target.closest('#categoryBar')) return; // 顶部分类条 / 底部选图案条自己处理触摸（横向滑动选择），不走小猫拖拽逻辑
+            if (e.target.closest('#itemBar') || e.target.closest('#categoryBar') || e.target.closest('#demoBtn')) return; // 顶部分类条 / 底部选图案条 / 看示范圆钮自己处理触摸，不走小猫拖拽逻辑
             handleInput(e.touches[0].clientX, e.touches[0].clientY, true);
         }, { passive: false });
         window.addEventListener('touchmove', e => {
-            if (e.target.closest('#itemBar') || e.target.closest('#categoryBar')) return; // 同上：放行，让浏览器原生横向滑动生效
+            if (e.target.closest('#itemBar') || e.target.closest('#categoryBar') || e.target.closest('#demoBtn')) return; // 同上：放行，让浏览器原生横向滑动生效
             e.preventDefault();
             if (e.touches.length > 0) handleInput(e.touches[0].clientX, e.touches[0].clientY, false);
         }, { passive: false });
         window.addEventListener('touchend', () => isDragging = false);
 
-        window.addEventListener('mousedown', e => handleInput(e.clientX, e.clientY, true));
+        window.addEventListener('mousedown', e => { if (e.target.closest('#demoBtn')) return; handleInput(e.clientX, e.clientY, true); });
         window.addEventListener('mousemove', e => handleInput(e.clientX, e.clientY, false));
         window.addEventListener('mouseup', () => isDragging = false);
 
@@ -1915,6 +2220,8 @@ html, body { overscroll-behavior: none; }
             const dt = Math.min(0.05, (timestamp - lastTime) / 1000);
             lastTime = timestamp;
 
+            demoAdvance(dt);
+
             // 更新idle动效相位
             fishWigglePhase += dt * FISH_WIGGLE_SPEED;
             catBobPhase += dt * CAT_BOB_SPEED;
@@ -1929,11 +2236,14 @@ html, body { overscroll-behavior: none; }
             const glow = glowT > 0 && glowT < SUCCESS_GLOW_DUR ? Math.sin(Math.PI * glowT / SUCCESS_GLOW_DUR) : 0;
 
             // 字形只在字符变化时重新烘焙；命中缓存时这里只是两次查表
-            // 汉字笔画密，笔画粗细按 HANZI_UI_SCALE 缩小；追逐图标统一按 ICON_UI_SCALE
+            // 汉字/绘画笔画密，笔画粗细按 HANZI_UI_SCALE 缩小；追逐图标统一按 ICON_UI_SCALE
             const currentItemDef = window.TRACE_DATA.items[currentShape];
             const isHanziBg = !!(currentItemDef && currentItemDef.type === 'hanzi');
-            const uiScale = isHanziBg ? HANZI_UI_SCALE : 1;
-            const hunterSprite = bakeSprite(currentPair.hunter, HUNTER_FONT_SIZE * ICON_UI_SCALE);
+            const isDrawing = !!(currentItemDef && currentItemDef.type === 'drawing');
+            const uiScale = (isHanziBg || isDrawing) ? HANZI_UI_SCALE : 1;
+            const hunterSprite = isDrawing
+                ? bakeDrawingHunter(currentShape, HUNTER_FONT_SIZE * ICON_UI_SCALE, colorForStroke(currentStrokeIndex))
+                : bakeSprite(currentPair.hunter, HUNTER_FONT_SIZE * ICON_UI_SCALE);
             const preySprite = bakeSprite(currentPair.prey, PREY_FONT_SIZE * ICON_UI_SCALE);
 
             ctx.clearRect(0, 0, width, height);
@@ -1950,15 +2260,14 @@ html, body { overscroll-behavior: none; }
                     ctx.restore();
                 }
 
-                // 1. 底色轨道（汉字笔画密、拐弯多，用连续实线引导；
-                //    字母/数字/图形笔画简单，用圆头虚线顺着矢量曲线引导，比点阵更连贯清楚）
+                // 1. 底色轨道：全字形统一圆头虚线顺着骨架引导，比点阵更连贯清楚
                 ctx.save();
                 ctx.globalAlpha = 1.0;
                 ctx.strokeStyle = PALETTE.guide;
                 ctx.lineWidth = GUIDE_WIDTH * uiScale;
                 ctx.lineCap = "round";
                 ctx.lineJoin = "round";
-                if (!isHanziBg) ctx.setLineDash(GUIDE_DASH);
+                ctx.setLineDash(GUIDE_DASH);
                 for (let s = 0; s < allStrokes.length; s++) {
                     const stroke = allStrokes[s];
                     if (stroke.length < 2) continue;
@@ -2026,10 +2335,11 @@ html, body { overscroll-behavior: none; }
                     }
                 } else {
                     ctx.lineWidth = INK_WIDTH * uiScale;
-                    // 已完成笔画
+                    // 已完成笔画：绘画按每笔专属色，其它分类统一 inkColor
                     for (let s = 0; s < currentStrokeIndex; s++) {
                         const stroke = allStrokes[s];
                         if (stroke.length > 0) {
+                            ctx.strokeStyle = strokeColors ? (glow > 0 ? lightenHex(colorForStroke(s), glow * SUCCESS_GLOW_LIFT) : colorForStroke(s)) : inkColor;
                             ctx.beginPath();
                             ctx.moveTo(stroke[0].x, stroke[0].y);
                             for (let i = 1; i < stroke.length; i++) {
@@ -2041,6 +2351,7 @@ html, body { overscroll-behavior: none; }
 
                     // 当前笔画（已追踪部分）
                     if (catIndex > 0 && currentPath.length > 0) {
+                        ctx.strokeStyle = strokeColors ? (glow > 0 ? lightenHex(colorForStroke(currentStrokeIndex), glow * SUCCESS_GLOW_LIFT) : colorForStroke(currentStrokeIndex)) : inkColor;
                         ctx.beginPath();
                         ctx.moveTo(currentPath[0].x, currentPath[0].y);
                         for (let i = 1; i <= catIndex; i++) {
@@ -2102,6 +2413,23 @@ html, body { overscroll-behavior: none; }
             } catch (e) {}
         })();
 
+        // 绘画图案的迷你 SVG（图案本身，描边继承 currentColor，随选中态自动变色）
+        function drawingMiniSvg(name) {
+            const def = DRAWING_DATA[name];
+            if (!def) return null;
+            const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            svg.setAttribute('viewBox', '0 0 300 300');
+            svg.setAttribute('fill', 'none');
+            svg.setAttribute('stroke', 'currentColor');
+            svg.setAttribute('stroke-width', '18');
+            svg.setAttribute('stroke-linecap', 'round');
+            svg.setAttribute('stroke-linejoin', 'round');
+            const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+            path.setAttribute('d', def.d.join(' '));
+            svg.appendChild(path);
+            return svg;
+        }
+
         function buildCategoryUI() {
             const tabsEl = document.getElementById('categoryTabs');
             const itemsEl = document.getElementById('itemStrip');
@@ -2134,7 +2462,13 @@ html, body { overscroll-behavior: none; }
                     const btn = document.createElement('button');
                     btn.className = 'item-btn';
                     btn.dataset.itemId = id;
-                    btn.textContent = (def && def.label) ? def.label : id;
+                    if (def && def.type === 'drawing') {
+                        const svg = drawingMiniSvg(id);
+                        if (svg) btn.appendChild(svg);
+                        btn.setAttribute('aria-label', id);
+                    } else {
+                        btn.textContent = (def && def.label) ? def.label : id;
+                    }
                     btn.onclick = () => {
                         setActiveItem(id);
                         startGame(id);
@@ -2148,7 +2482,18 @@ html, body { overscroll-behavior: none; }
                 const btn = document.createElement('button');
                 btn.className = 'tab-btn' + (cat.id === activeCategoryId ? ' active' : '');
                 btn.dataset.catId = cat.id;
-                btn.textContent = cat.label;
+                if (cat.logoItems && cat.logoItems.length) {
+                    const pair = document.createElement('span');
+                    pair.className = 'logo-pair';
+                    for (const name of cat.logoItems) {
+                        const svg = drawingMiniSvg(name);
+                        if (svg) pair.appendChild(svg);
+                    }
+                    btn.appendChild(pair);
+                    btn.setAttribute('aria-label', cat.label);
+                } else {
+                    btn.textContent = cat.label;
+                }
                 if (cat.color) btn.style.setProperty('--tab-color', cat.color);
                 btn.onclick = () => {
                     if (cat.id === activeCategoryId) return;
@@ -2408,7 +2753,7 @@ html, body { overscroll-behavior: none; }
             ] },
             { id: 'trace', name: '写写画画', levels: [
                 ['numbers', '数字 123'], ['uppercase', '大写 ABC'], ['lowercase', '小写 abc'],
-                ['shapes', '图形'],
+                ['shapes', '图形'], ['drawing', '绘画'],
                 ['hanzi-numbers', '汉字·数字'], ['hanzi-nature', '汉字·自然'], ['hanzi-body', '汉字·身体'],
                 ['hanzi-direction', '汉字·方位'], ['hanzi-family', '汉字·家人'], ['hanzi-life', '汉字·生活'],
                 ['hanzi-food-clothing', '汉字·吃穿'], ['hanzi-plant', '汉字·植物'], ['hanzi-action', '汉字·动作'],
