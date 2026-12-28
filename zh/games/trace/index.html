@@ -1864,6 +1864,13 @@ html, body { overscroll-behavior: none; }
         // 再落到 runStartGame 走原来的同步流程。用一个自增的 token 防止"慢请求后到"
         // 覆盖掉用户后面又点的新字符（比如手指划得快，连点了好几个字）。
         let hanziLoadToken = 0;
+        // 每开始新一轮（非 preserve 的 startGame）自增；上一轮遗留的定时器（笔画切换、完成/示范后自动下一轮）
+        // 回调时发现 token 变了就作废，避免切换图案后旧定时器把新图案重置回起点/换追逐图标
+        let roundToken = 0;
+        function afterRound(ms, fn) {
+            const token = roundToken;
+            setTimeout(() => { if (token === roundToken) fn(); }, ms);
+        }
         const loadingEl = document.getElementById('hanziLoading');
 
         async function startGame(itemId, preserve) {
@@ -1889,7 +1896,10 @@ html, body { overscroll-behavior: none; }
         }
 
         function runStartGame(itemId, preserve) {
-            if (!preserve && demoMode) stopDemo(false);
+            if (!preserve) {
+                roundToken++;
+                if (demoMode) stopDemo(false);
+            }
             currentShape = itemId;
             // 汉字字义小字：按当前分类取该条解释（日/月/奶等跨模块字各自不同），非汉字分类隐藏
             const meaningEl = document.getElementById('hanziMeaning');
@@ -1965,6 +1975,8 @@ html, body { overscroll-behavior: none; }
             if (!preserve) {
                 isSuccess = false;
                 spokeThisRound = false;
+                strokeTransitionLock = false;
+                demoPause = 0;
                 effects.particles = [];
                 effects.ripples = [];
                 // 进入新字时重置抓取/呼吸缩放，避免沿用上一字拖拽残留的放大倍率导致图标先大后小
@@ -2067,7 +2079,7 @@ html, body { overscroll-behavior: none; }
             syncDemoBtn();
             isSuccess = true;
             successStart = performance.now();
-            setTimeout(() => startGame(currentShape), (SUCCESS_GLOW_DELAY + SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000);
+            afterRound((SUCCESS_GLOW_DELAY + SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000, () => startGame(currentShape));
         }
         // 按弧长恒速推进猫，逐笔走完；一笔到末尾短歇后换下一笔
         function demoAdvance(dt) {
@@ -2153,7 +2165,7 @@ html, body { overscroll-behavior: none; }
                         if (currentStrokeIndex < allStrokes.length - 1) {
                             // 先停顿一下，让孩子感受到"这一笔写完了"，再出现下一笔
                             strokeTransitionLock = true;
-                            setTimeout(() => {
+                            afterRound(500, () => {
                                 currentStrokeIndex++;
                                 currentPath = allStrokes[currentStrokeIndex];
                                 catIndex = 0;
@@ -2165,15 +2177,13 @@ html, body { overscroll-behavior: none; }
                                 if (curItem && (curItem.type === 'hanzi' || curItem.type === 'drawing')) {
                                     currentPair = { hunter: currentPair.hunter, prey: strokeNumberLabel(currentStrokeIndex + 1) };
                                 }
-                            }, 500);
+                            });
                         } else {
                             // 全部完成：先播完吃掉动效，再柔和发光渐升渐落，恢复正常后停 1 秒进下一轮
                             isSuccess = true;
                             successStart = performance.now();
                             speakItem(currentShape);
-                            setTimeout(() => {
-                                startGame(currentShape);
-                            }, (SUCCESS_GLOW_DELAY + SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000);
+                            afterRound((SUCCESS_GLOW_DELAY + SUCCESS_GLOW_DUR + SUCCESS_HOLD) * 1000, () => startGame(currentShape));
                         }
                     }
                 }
