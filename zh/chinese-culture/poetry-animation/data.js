@@ -11,6 +11,8 @@ window.POEMS = [
     "video": "videos/咏鹅.mp4",
     "poster": "posters/咏鹅.jpg",
     "vern": "../poetry-recite/audio/g1上_2/vern.mp3",
+    "recite": "audio/g1上_2.mp3",
+    "reciteRate": 1.0736,
     "lines": [
       {
         "text": "鹅，鹅，鹅，曲项向天歌。",
@@ -36,6 +38,8 @@ window.POEMS = [
     "video": "videos/悯农.mp4",
     "poster": "posters/悯农.jpg",
     "vern": "../poetry-recite/audio/g1上_4/vern.mp3",
+    "recite": "audio/g1上_4.mp3",
+    "reciteRate": 1.0842,
     "lines": [
       {
         "text": "锄禾日当午，汗滴禾下土。",
@@ -61,6 +65,8 @@ window.POEMS = [
     "video": "videos/静夜思.mp4",
     "poster": "posters/静夜思.jpg",
     "vern": "../poetry-recite/audio/g1下_7/vern.mp3",
+    "recite": "audio/g1下_7.mp3",
+    "reciteRate": 1.0817,
     "lines": [
       {
         "text": "床前明月光，疑是地上霜。",
@@ -86,6 +92,8 @@ window.POEMS = [
     "video": "videos/春晓.mp4",
     "poster": "posters/春晓.jpg",
     "vern": "../poetry-recite/audio/g1下_12/vern.mp3",
+    "recite": "audio/g1下_12.mp3",
+    "reciteRate": 1.0987,
     "lines": [
       {
         "text": "春眠不觉晓，处处闻啼鸟。",
@@ -111,6 +119,8 @@ window.POEMS = [
     "video": "videos/绝句.mp4",
     "poster": "posters/绝句.jpg",
     "vern": "../poetry-recite/audio/g2下_25/vern.mp3",
+    "recite": "audio/g2下_25.mp3",
+    "reciteRate": 0.9476,
     "lines": [
       {
         "text": "两个黄鹂鸣翠柳，一行白鹭上青天。",
@@ -136,6 +146,8 @@ window.POEMS = [
     "video": "videos/小池.mp4",
     "poster": "posters/小池.jpg",
     "vern": "../poetry-recite/audio/g1下_11/vern.mp3",
+    "recite": "audio/g1下_11.mp3",
+    "reciteRate": 0.9371,
     "lines": [
       {
         "text": "泉眼无声惜细流，树阴照水爱晴柔。",
@@ -161,6 +173,8 @@ window.POEMS = [
     "video": "videos/咏柳.mp4",
     "poster": "posters/咏柳.jpg",
     "vern": "../poetry-recite/audio/g2下_23/vern.mp3",
+    "recite": "audio/g2下_23.mp3",
+    "reciteRate": 1.0196,
     "lines": [
       {
         "text": "碧玉妆成一树高，万条垂下绿丝绦。",
@@ -186,6 +200,8 @@ window.POEMS = [
     "video": "videos/晓出净慈寺送林子方.mp4",
     "poster": "posters/晓出净慈寺送林子方.jpg",
     "vern": "../poetry-recite/audio/g2下_26/vern.mp3",
+    "recite": "audio/g2下_26.mp3",
+    "reciteRate": 1.0713,
     "lines": [
       {
         "text": "毕竟西湖六月中，风光不与四时同。",
@@ -211,6 +227,8 @@ window.POEMS = [
     "video": "videos/登鹳雀楼.mp4",
     "poster": "posters/登鹳雀楼.jpg",
     "vern": "../poetry-recite/audio/g2上_16/vern.mp3",
+    "recite": "audio/g2上_16.mp3",
+    "reciteRate": 1.0637,
     "lines": [
       {
         "text": "白日依山尽，黄河入海流。",
@@ -236,6 +254,8 @@ window.POEMS = [
     "video": "videos/画.mp4",
     "poster": "posters/画.jpg",
     "vern": "../poetry-recite/audio/g1上_3/vern.mp3",
+    "recite": "audio/g1上_3.mp3",
+    "reciteRate": 1.1916,
     "lines": [
       {
         "text": "远看山有色，近听水无声。",
@@ -261,6 +281,8 @@ window.POEMS = [
     "video": "videos/风.mp4",
     "poster": "posters/风.jpg",
     "vern": "../poetry-recite/audio/g1上_6/vern.mp3",
+    "recite": "audio/g1上_6.mp3",
+    "reciteRate": 1.2077,
     "lines": [
       {
         "text": "解落三秋叶，能开二月花。",
@@ -286,6 +308,8 @@ window.POEMS = [
     "video": "videos/梅花.mp4",
     "poster": "posters/梅花.jpg",
     "vern": "../poetry-recite/audio/g2上_20/vern.mp3",
+    "recite": "audio/g2上_20.mp3",
+    "reciteRate": 1.1723,
     "lines": [
       {
         "text": "墙角数枝梅，凌寒独自开。",
@@ -311,6 +335,8 @@ window.POEMS = [
     "video": "videos/赠汪伦.mp4",
     "poster": "posters/赠汪伦.jpg",
     "vern": "../poetry-recite/audio/g1下_14/vern.mp3",
+    "recite": "audio/g1下_14.mp3",
+    "reciteRate": 0.9791,
     "lines": [
       {
         "text": "李白乘舟将欲行，忽闻岸上踏歌声。",
@@ -336,6 +362,8 @@ window.POEMS = [
     "video": "videos/画鸡.mp4",
     "poster": "posters/画鸡.jpg",
     "vern": "../poetry-recite/audio/g1下_15/vern.mp3",
+    "recite": "audio/g1下_15.mp3",
+    "reciteRate": 1.1664,
     "lines": [
       {
         "text": "头上红冠不用裁，满身雪白走将来。",
@@ -361,6 +389,8 @@ window.POEMS = [
     "video": "videos/望庐山瀑布.mp4",
     "poster": "posters/望庐山瀑布.jpg",
     "vern": "../poetry-recite/audio/g2上_17/vern.mp3",
+    "recite": "audio/g2上_17.mp3",
+    "reciteRate": 1.0201,
     "lines": [
       {
         "text": "日照香炉生紫烟，遥看瀑布挂前川。",
@@ -386,6 +416,8 @@ window.POEMS = [
     "video": "videos/清明.mp4",
     "poster": "posters/清明.jpg",
     "vern": "../poetry-recite/audio/g3下_46/vern.mp3",
+    "recite": "audio/g3下_46.mp3",
+    "reciteRate": 1.0142,
     "lines": [
       {
         "text": "清明时节雨纷纷，路上行人欲断魂。",
@@ -411,6 +443,8 @@ window.POEMS = [
     "video": "videos/对韵歌.mp4",
     "poster": "posters/对韵歌.jpg",
     "vern": "../poetry-recite/audio/g1上_1/vern.mp3",
+    "recite": "audio/g1上_1.mp3",
+    "reciteRate": 1.1746,
     "lines": [
       {
         "text": "云对雨，雪对风。",
@@ -442,6 +476,8 @@ window.POEMS = [
     "poster": "posters/江南.jpg",
     "posterPosition": "center top",
     "vern": "../poetry-recite/audio/g1上_0/vern.mp3",
+    "recite": "audio/g1上_0.mp3",
+    "reciteRate": 1.3817,
     "lines": [
       {
         "text": "江南可采莲，莲叶何田田。",
@@ -477,6 +513,8 @@ window.POEMS = [
     "video": "videos/敕勒歌.mp4",
     "poster": "posters/敕勒歌.jpg",
     "vern": "../poetry-recite/audio/g2上_19/vern.mp3",
+    "recite": "audio/g2上_19.mp3",
+    "reciteRate": 1.0041,
     "lines": [
       {
         "text": "敕勒川，阴山下。",
@@ -507,6 +545,8 @@ window.POEMS = [
     "video": "videos/古朗月行.mp4",
     "poster": "posters/古朗月行.jpg",
     "vern": "../poetry-recite/audio/g1上_5/vern.mp3",
+    "recite": "audio/g1上_5.mp3",
+    "reciteRate": 1.0082,
     "lines": [
       {
         "text": "小时不识月，呼作白玉盘。",
@@ -532,6 +572,8 @@ window.POEMS = [
     "video": "videos/村居.mp4",
     "poster": "posters/村居.jpg",
     "vern": "../poetry-recite/audio/g2下_24/vern.mp3",
+    "recite": "audio/g2下_24.mp3",
+    "reciteRate": 1.0788,
     "lines": [
       {
         "text": "草长莺飞二月天，拂堤杨柳醉春烟。",
@@ -557,6 +599,8 @@ window.POEMS = [
     "video": "videos/山行.mp4",
     "poster": "posters/山行.jpg",
     "vern": "../poetry-recite/audio/g3上_31/vern.mp3",
+    "recite": "audio/g3上_31.mp3",
+    "reciteRate": 1.0554,
     "lines": [
       {
         "text": "远上寒山石径斜，白云生处有人家。",
@@ -582,6 +626,8 @@ window.POEMS = [
     "video": "videos/游园不值.mp4",
     "poster": "posters/游园不值.jpg",
     "vern": "../poetry-recite/audio/g6下_121/vern.mp3",
+    "recite": "audio/g6下_121.mp3",
+    "reciteRate": 1.0522,
     "lines": [
       {
         "text": "应怜屐齿印苍苔，小扣柴扉久不开。",
@@ -607,6 +653,8 @@ window.POEMS = [
     "video": "videos/元日.mp4",
     "poster": "posters/元日.jpg",
     "vern": "../poetry-recite/audio/g3下_45/vern.mp3",
+    "recite": "audio/g3下_45.mp3",
+    "reciteRate": 1.0854,
     "lines": [
       {
         "text": "爆竹声中一岁除，春风送暖入屠苏。",

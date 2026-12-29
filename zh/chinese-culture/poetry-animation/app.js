@@ -21,6 +21,8 @@
   var textVern = document.getElementById('textVern');
   var textVernEn = document.getElementById('textVernEn');
   var texts = window.POEM_TEXTS || {};
+  var reciteAudio = new Audio();
+  reciteAudio.preload = 'auto';
   var vernAudio = new Audio();
   vernAudio.preload = 'auto';
 
@@ -78,6 +80,7 @@
     if (raf) cancelAnimationFrame(raf);
     raf = 0;
     video.pause();
+    reciteAudio.pause();
     vernAudio.pause();
     video.playbackRate = 1;
     video.muted = false;
@@ -170,12 +173,17 @@
     stopAll();
     mode = 'A';
     overlay.classList.remove('hidden');
-    video.muted = false;
-    video.playbackRate = 1;
+    // 视频静音，整体变速到与男声朗读等长；高亮仍按 video.currentTime 对齐画面
+    video.muted = true;
+    video.playbackRate = current.reciteRate || 1;
+    reciteAudio.src = current.recite;
+    reciteAudio.currentTime = 0;
     video.currentTime = 0;
     updateHighlight(0);
-    var play = video.play();
-    if (play && play.catch) play.catch(function () {});
+    var ap = reciteAudio.play();
+    if (ap && ap.catch) ap.catch(function () {});
+    var vp = video.play();
+    if (vp && vp.catch) vp.catch(function () {});
     raf = requestAnimationFrame(loopHighlight);
   }
 
@@ -245,16 +253,20 @@
   video.addEventListener('click', function () {
     if (mode === 'A') {
       if (video.paused) {
+        var ap = reciteAudio.play();
+        if (ap && ap.catch) ap.catch(function () {});
         var p = video.play();
         if (p && p.catch) p.catch(function () {});
       } else {
         video.pause();
+        reciteAudio.pause();
       }
     }
   });
   video.addEventListener('ended', function () {
     if (raf) cancelAnimationFrame(raf);
     raf = 0;
+    reciteAudio.pause();
     vernAudio.pause();
   });
   window.addEventListener('hashchange', route);
