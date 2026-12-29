@@ -151,6 +151,8 @@ html, body { overscroll-behavior: none; }
         .settings-option-row { display: flex; gap: 10px; }
         .settings-option-btn { flex: 1; padding: 9px 12px; border: 1.5px solid var(--line); border-radius: 24px; background: var(--surface); font-size: 15px; cursor: pointer; color: var(--muted); text-align: center; }
         .settings-option-btn.active { border-color: var(--accent-ink); background: var(--accent-soft); color: var(--text); font-weight: 600; }
+        .settings-demo-row { display: flex; flex-direction: column; gap: 8px; }
+        .settings-demo-label { font-size: 14px; color: var(--muted); text-align: center; }
         .pg-gate { border-top: 1px solid var(--line); padding-top: 16px; }
         .pg-label { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
         .pg-hint { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
@@ -329,6 +331,7 @@ html, body { overscroll-behavior: none; }
             mask: var(--icon-stop) center / contain no-repeat;
         }
         .demo-btn:active { transform: scale(.94); filter: brightness(.95); }
+        .demo-btn[hidden] { display: none; }
 
         /* 使用时长与休息 */
         .growth-time-line { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:15px; font-weight:600; margin-top:10px; }
@@ -381,6 +384,9 @@ html, body { overscroll-behavior: none; }
         settings: ['设置', 'Settings'],
         showDemo: ['看示范', 'Watch demo'],
         stopDemo: ['停止示范', 'Stop demo'],
+        demoSwitch: ['看示范', 'Auto demo'],
+        demoOn: ['开', 'On'],
+        demoOff: ['关', 'Off'],
         settingsPanelTitle: ['⚙️ 设置', '⚙️ Settings'],
         close: ['关闭', 'Close'],
         parentSettings: ['家长设置', 'Parent Settings'],
@@ -461,6 +467,13 @@ html, body { overscroll-behavior: none; }
             <div class="settings-option-row" id="settingsLangRow" style="justify-content:center;margin:4px 0 14px;">
                 <button class="settings-option-btn active" data-lang="zh">中文</button>
                 <button class="settings-option-btn" data-lang="en">English</button>
+            </div>
+            <div class="settings-demo-row">
+                <span class="settings-demo-label" data-i18n="demoSwitch">看示范</span>
+                <div class="settings-option-row" id="settingsDemoRow">
+                    <button class="settings-option-btn active" data-demo="1" data-i18n="demoOn">开</button>
+                    <button class="settings-option-btn" data-demo="0" data-i18n="demoOff">关</button>
+                </div>
             </div>
             <div class="pg-gate">
                 <div class="pg-label" data-i18n="parentGate">🔒 家长设置</div>
@@ -2737,10 +2750,24 @@ html, body { overscroll-behavior: none; }
     (function () {
         var btn = document.getElementById('pgSettingsBtn'), ov = document.getElementById('settingsOverlay'),
             close = document.getElementById('settingsClose');
+        var DEMO_KEY = 'growyDemoOn';
+        function getDemoOn() { try { var v = localStorage.getItem(DEMO_KEY); return v === null ? true : v === '1'; } catch (e) { return true; } }
+        function setDemoOn(v) { try { localStorage.setItem(DEMO_KEY, v ? '1' : '0'); } catch (e) {} }
+        function syncDemoSwitch() {
+            var on = getDemoOn();
+            document.querySelectorAll('#settingsDemoRow .settings-option-btn').forEach(function (b) {
+                b.classList.toggle('active', (b.dataset.demo === '1') === on);
+            });
+            if (typeof demoBtn !== 'undefined' && demoBtn) {
+                demoBtn.hidden = !on;
+                if (!on && typeof stopDemo === 'function') stopDemo(true);
+            }
+        }
         btn.addEventListener('click', function () {
             document.querySelectorAll('#settingsLangRow .settings-option-btn').forEach(function (b) {
                 b.classList.toggle('active', b.dataset.lang === getGrowyLang());
             });
+            syncDemoSwitch();
             ov.hidden = false;
         });
         close.addEventListener('click', function () { ov.hidden = true; });
@@ -2754,7 +2781,14 @@ html, body { overscroll-behavior: none; }
                 x.classList.toggle('active', x.dataset.lang === b.dataset.lang);
             });
         });
+        document.getElementById('settingsDemoRow').addEventListener('click', function (e) {
+            var b = e.target.closest('.settings-option-btn');
+            if (!b) return;
+            setDemoOn(b.dataset.demo === '1');
+            syncDemoSwitch();
+        });
         applyLang();
+        syncDemoSwitch();
     })();
     </script>
     <script>

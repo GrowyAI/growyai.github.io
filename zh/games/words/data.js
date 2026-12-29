@@ -178,9 +178,11 @@ window.DEFAULT_WORDS = {
     ],
     '场景': [
         { word: '学校', en: 'school', en_chunks: ['sch','ool'], emoji: '🏫' },
-        { word: '河流', en: 'river', en_chunks: ['riv','er'], emoji: '🏞️' },
+        { word: '森林', en: 'forest', en_chunks: ['for','est'], emoji: '🌲', image: '../../../images/icon/icon-0381-nature-woods.png' },
         { word: '高山', en: 'mountain', en_chunks: ['moun','tain'], emoji: '⛰️' },
-        { word: '农田', en: 'farm', en_chunks: ['f','arm'], emoji: '🌾' },
+        { word: '农田', en: 'farm', en_chunks: ['f','arm'], emoji: '🌾', image: '../../../images/icon/icon-0375-place-farmland.png' },
+        { word: '玉米地', en: 'corn field', en_chunks: ['corn','field'], emoji: '🌽', image: '../../../images/icon/icon-0390-place-corn-field.png' },
+        { word: '城市', en: 'city', en_chunks: ['ci','ty'], emoji: '🏙️' },
         { word: '海滩', en: 'beach', en_chunks: ['b','each'], emoji: '🏖️' }
     ],
     '植物': [
@@ -254,7 +256,7 @@ window.DEFAULT_WORDS = {
         { word: '大寒', en: 'Major Cold', en_chunks: ['Major','Cold'], emoji: '🧊🥶' , image: '../../../images/solar-terms/24.webp' }
     ],
     '生肖': [
-        { word: '子鼠', en: 'Rat', en_chunks: ['R','at'], emoji: '🐀' },
+        { word: '子鼠', en: 'Rat', en_chunks: ['R','at'], emoji: '🐀', image: '../../../images/icon/icon-0398-animal-rat-full.png' },
         { word: '丑牛', en: 'Ox', en_chunks: ['O','x'], emoji: '🐂' },
         { word: '寅虎', en: 'Tiger', en_chunks: ['Ti','ger'], emoji: '🐅' },
         { word: '卯兔', en: 'Rabbit', en_chunks: ['Rab','bit'], emoji: '🐇' },
@@ -262,8 +264,8 @@ window.DEFAULT_WORDS = {
         { word: '巳蛇', en: 'Snake', en_chunks: ['Sn','ake'], emoji: '🐍' },
         { word: '午马', en: 'Horse', en_chunks: ['H','orse'], emoji: '🐎' },
         { word: '未羊', en: 'Goat', en_chunks: ['G','oat'], emoji: '🐐' },
-        { word: '申猴', en: 'Monkey', en_chunks: ['Mon','key'], emoji: '🐒' },
-        { word: '酉鸡', en: 'Rooster', en_chunks: ['Roo','ster'], emoji: '🐓' },
+        { word: '申猴', en: 'Monkey', en_chunks: ['Mon','key'], emoji: '🐒', image: '../../../images/icon/icon-0397-animal-monkey-full.png' },
+        { word: '酉鸡', en: 'Rooster', en_chunks: ['Roo','ster'], emoji: '🐔' },
         { word: '戌狗', en: 'Dog', en_chunks: ['D','og'], emoji: '🐕' },
         { word: '亥猪', en: 'Pig', en_chunks: ['P','ig'], emoji: '🐖' }
     ]
