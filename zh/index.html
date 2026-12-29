@@ -12,7 +12,7 @@
             --priority: #6B5B95;
             --orange: #E2703A;
             --knowledge: #5B7C99;
-            --bg: #F5F7FA;
+            --bg: #F7F8F6;
             --text: #2C3E50;
             --gray: #6b7280;
         }
@@ -24,6 +24,7 @@
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
             background: var(--bg);
             color: var(--text);
+            -webkit-font-smoothing: antialiased;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
@@ -35,10 +36,10 @@
             top: 12px;
             right: 10px;
             display: flex;
-            border: 1px solid #ddd;
-            border-radius: 6px;
+            border: 1px solid #E5E9E4;
+            border-radius: 999px;
             background: white;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            box-shadow: 0 1px 2px rgba(16,24,40,0.04);
             z-index: 1000;
         }
         .lang-btn {
@@ -51,6 +52,8 @@
             color: var(--gray);
             cursor: pointer;
         }
+        .lang-btn:first-child { border-radius: 999px 0 0 999px; }
+        .lang-btn:last-child { border-radius: 0 999px 999px 0; }
         .lang-btn.active { background: var(--primary); color: white; }
         .lang-btn:hover:not(.active) { background: #f5f5f5; }
 
@@ -78,8 +81,8 @@
         .logo-emoji { display: none; font-size: 1.6rem; line-height: 1; }
         h1 {
             font-size: 1.875rem;
-            font-weight: 800;
-            letter-spacing: 0.02em;
+            font-weight: 700;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
             line-height: 1;
             color: var(--primary);
@@ -106,14 +109,14 @@
         }
         .group + .group { margin-top: 1.75rem; }
         .group-title {
-            font-size: 1.15rem;
-            font-weight: 800;
-            letter-spacing: 0.06em;
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
             text-transform: uppercase;
-            color: var(--text);
-            margin: 0 0 0.75rem;
-            padding-bottom: 0.45rem;
-            border-bottom: 1px solid #e5e7eb;
+            color: var(--primary);
+            margin: 0 0 0.65rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #E2E7E1;
         }
         .cards {
             display: grid;
@@ -129,10 +132,10 @@
         }
         .card {
             background: white;
-            border-radius: 16px;
+            border-radius: 18px;
             padding: 1.25rem 1.5rem;
-            border: 1px solid #f0f0f0;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            border: 1px solid #E5E9E4;
+            box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 6px 16px rgba(16,24,40,.03);
             text-align: left;
             position: relative;
             overflow: hidden;
@@ -154,10 +157,10 @@
             height: auto;
             object-fit: cover;
             object-position: center 42%;
-            border-radius: 16px 16px 0 0;
+            border-radius: 18px 18px 0 0;
         }
         .card-content {
-            padding: 1.25rem 1.5rem;
+            padding: 1.125rem 1.375rem;
             display: flex;
             flex-direction: column;
             flex: 1;
@@ -167,11 +170,12 @@
             display: flex;
             align-items: center;
             gap: 0.85rem;
-            margin-bottom: 0.55rem;
+            margin-bottom: 0.45rem;
         }
         .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+            border-color: #C8D9C9;
+            box-shadow: 0 8px 20px -6px rgba(16,24,40,.12);
         }
         .card::before {
             content: '';
@@ -179,11 +183,11 @@
             top: 0;
             left: 0;
             width: 100%;
-            height: 4px;
+            height: 2px;
             opacity: 0;
             transition: opacity 0.3s;
         }
-        .card:hover::before { opacity: 1; }
+        .card:hover::before { opacity: 0.7; }
         .card.green::before { background: linear-gradient(to right, #66BB6A, var(--primary)); }
         .card.blue::before { background: linear-gradient(to right, #6B8CA3, var(--consult)); }
         .card.gray::before { background: linear-gradient(to right, #C5D3DC, var(--about)); }
@@ -223,10 +227,10 @@
         .card.china:hover .icon { background: #8B4C4C; color: white; }
 
         .card h3 {
-            font-size: 1.1rem;
-            font-weight: 700;
+            font-size: 1.05rem;
+            font-weight: 600;
             margin-bottom: 0;
-            line-height: 1.35;
+            line-height: 1.4;
             color: #1f2937;
             transition: color 0.3s;
         }
@@ -242,7 +246,7 @@
         .card p {
             font-size: 0.875rem;
             color: var(--gray);
-            line-height: 1.5;
+            line-height: 1.65;
             margin-bottom: 0;
             flex: 1;
         }
@@ -252,7 +256,7 @@
             font-weight: 600;
             font-size: 0.875rem;
             margin-top: auto;
-            padding-top: 0.75rem;
+            padding-top: 0.65rem;
             white-space: nowrap;
         }
         /* 可点卡右上角箭头，与不可点的 hub 分区卡区分 */
@@ -268,13 +272,13 @@
         }
         .card:not(.hub):hover::after { opacity: 0.55; transform: translate(2px, -2px); }
         .card.green .action { color: var(--primary); }
-        .card.blue .action { color: var(--consult); }
-        .card.gray .action { color: var(--about); }
-        .card.purple .action { color: var(--priority); }
-        .card.orange .action { color: var(--orange); }
-        .card.rose .action { color: #D97F96; }
-        .card.knowledge .action { color: var(--knowledge); }
-        .card.china .action { color: #8B4C4C; }
+        .card.blue .action { color: var(--primary); }
+        .card.gray .action { color: var(--primary); }
+        .card.purple .action { color: var(--primary); }
+        .card.orange .action { color: var(--primary); }
+        .card.rose .action { color: var(--primary); }
+        .card.knowledge .action { color: var(--primary); }
+        .card.china .action { color: var(--primary); }
 
         /* 分区卡片：不可点，仅作子链容器，与可点卡明显区分 */
         .card.hub {
@@ -283,38 +287,40 @@
             border-style: dashed;
             border-color: #e2e8f0;
         }
-        .card.hub:hover { transform: none; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .card.hub:hover { transform: none; border-color: #E5E9E4; box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 6px 16px rgba(16,24,40,.03); }
         .card.hub:hover h3 { color: #1f2937; }
         .card.hub:hover .icon { background: rgba(91,124,153,0.12); color: var(--knowledge); }
-        .sublinks { display: grid; gap: 6px; margin-top: 10px; }
+        .sublinks { display: grid; gap: 0; margin-top: 12px; }
         .sublinks a {
             display: flex; align-items: center; gap: 8px;
-            padding: 8px 10px; border: 1px solid #e5e7eb; border-radius: 10px;
-            text-decoration: none; color: var(--text); font-size: 0.9rem; font-weight: 600;
-            background: white; transition: all 0.2s ease;
+            padding: 9px 10px; border: none; border-bottom: 1px solid #EDF0EC; border-radius: 0;
+            text-decoration: none; color: var(--text); font-size: 0.9rem; font-weight: 500;
+            background: transparent; transition: background 0.2s ease, color 0.2s ease;
         }
-        .sublinks a:hover { border-color: var(--knowledge); background: rgba(91,124,153,0.06); transform: translateY(-1px); }
-        .subdot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto; }
+        .sublinks a:last-child { border-bottom: none; }
+        .sublinks a:hover { background: rgba(91,124,153,0.06); color: var(--knowledge); }
+        .subdot { width: 6px; height: 6px; border-radius: 50%; flex: 0 0 auto; }
         .subdot.us { background: #5B7C99; }
         .subdot.cn { background: #8B4C4C; }
         .subdot.cmp { background: #6B5B95; }
-        .subarrow { margin-left: auto; color: var(--gray); font-weight: 400; }
+        .subarrow { margin-left: auto; color: #9CA3AF; font-weight: 400; }
         .sublinks .soon {
             display: flex; align-items: center; gap: 8px;
-            padding: 8px 10px; border: 1px dashed #e5e7eb; border-radius: 10px;
-            color: var(--gray); font-size: 0.9rem; font-weight: 600; background: #fafafa;
+            padding: 9px 10px; border: none; border-bottom: 1px dashed #EDF0EC; border-radius: 0;
+            color: var(--gray); font-size: 0.9rem; font-weight: 500; background: transparent;
         }
         .soon-badge { margin-left: auto; font-size: 0.72rem; font-weight: 500; color: #6b7280; }
-        .card.china .sublinks a:hover { border-color: #8B4C4C; background: rgba(139,76,76,.06); }
+        .card.china .sublinks a:hover { background: rgba(139,76,76,.06); color: #8B4C4C; }
 
         /* Footer */
         footer {
-            margin-top: 1rem;
-            padding: 1.5rem 1rem;
+            margin-top: 1.5rem;
+            padding: 2rem 1rem 1.5rem;
             text-align: center;
             color: var(--gray);
             font-size: 0.875rem;
-            border-top: 1px solid #e5e7eb;
+            background: #FCFDFC;
+            border-top: 1px solid #E5E9E4;
         }
         /* Footer 链接胶囊 */
         .links {
@@ -336,10 +342,10 @@
             font-weight: 600;
             padding: 6px 16px;
             background: white;
-            border: 1px solid #e5e7eb;
+            border: 1px solid #E5E9E4;
             border-radius: 50px;
             transition: all 0.2s ease;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+            box-shadow: 0 1px 2px rgba(16,24,40,0.03);
         }
         .links a:hover {
             color: var(--primary);
@@ -368,7 +374,7 @@
             .logo { width: 44px; height: 44px; padding: 4px; border-radius: 12px; }
             header { padding: 2rem 1rem 1.25rem; }
             h1 { font-size: 2.75rem; }
-            .group-title { font-size: 1.35rem; }
+            .group-title { font-size: 1.05rem; }
             .tagline { font-size: 1.125rem; }
             .tagline span { font-size: 1rem; }
             .cards { gap: 1.5rem; }
@@ -407,11 +413,6 @@
                 <img class="card-img" src="/images/home-games.webp" alt="" loading="lazy">
                 <div class="card-content">
                     <div class="card-head">
-                        <div class="icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-6.857 2.143L12 21l-2.143-6.857L3 12l6.857-2.143L12 3z" />
-                            </svg>
-                        </div>
                         <h3>想让孩子边玩边学？</h3>
                     </div>
                     <p>安静、轻松的小游戏，帮孩子在玩耍中学习：生活中的词汇、认识数字、描红练习、数学挑战……</p>
@@ -423,12 +424,6 @@
                 <img class="card-img" src="/zh/chinese-culture/poetry-animation/posters/山行.jpg" alt="" loading="lazy">
                 <div class="card-content">
                     <div class="card-head">
-                        <div class="icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M4 20l5-8 3.5 5 2.5-3.5L20 20" />
-                                <circle cx="17.5" cy="6.5" r="2" />
-                            </svg>
-                        </div>
                         <h3>一起学中国文化</h3>
                     </div>
                     <p>华人孩子最值得了解的中国文化</p>
@@ -445,11 +440,6 @@
                 <img class="card-img" src="/images/home-ages.webp" alt="" loading="lazy">
                 <div class="card-content">
                     <div class="card-head">
-                        <div class="icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                            </svg>
-                        </div>
                         <h3>每个年龄段该学什么？</h3>
                     </div>
                     <p>基于可靠资料，按年龄、学科快速查找孩子该学什么。</p>
