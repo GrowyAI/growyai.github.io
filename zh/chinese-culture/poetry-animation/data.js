@@ -13,7 +13,7 @@ window.POEMS = [
     "vern": "../poetry-recite/audio/g1上_2/vern.mp3",
     "lines": [
       {
-        "text": "鹅鹅鹅，曲项向天歌。",
+        "text": "鹅，鹅，鹅，曲项向天歌。",
         "start": 4.54,
         "end": 8.53
       },
@@ -393,7 +393,7 @@ window.POEMS = [
         "end": 8.65
       },
       {
-        "text": "借问酒家何处有？牧童遥指杏花村",
+        "text": "借问酒家何处有？牧童遥指杏花村。",
         "start": 9.58,
         "end": 14.96
       }
