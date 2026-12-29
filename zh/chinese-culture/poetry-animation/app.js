@@ -89,7 +89,7 @@
     stopAll();
     current = null;
     document.title = '动画解诗歌 · Growy';
-    backLink.href = '../../index.html';
+    backLink.href = new URLSearchParams(location.search).get('from') === 'en' ? '/en/' : '../../index.html';
     brand.classList.remove('inline');
     brandTitle.textContent = '动画解诗歌';
     brandSub.textContent = '24首零基础诗歌启蒙：读到哪，画面就演到哪。';
@@ -102,7 +102,7 @@
     stopAll();
     current = p;
     document.title = p.title + ' · 动画解诗歌';
-    backLink.href = 'index.html';
+    backLink.href = 'index.html' + location.search;
     brand.classList.add('inline');
     brandTitle.textContent = p.title;
     brandSub.textContent = [p.dynasty, p.author].filter(Boolean).join(' · ');

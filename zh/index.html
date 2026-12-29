@@ -32,8 +32,8 @@
         /* 语言切换 */
         .lang-switcher {
             position: absolute;
-            top: 20px;
-            right: 20px;
+            top: 12px;
+            right: 10px;
             display: flex;
             border: 1px solid #ddd;
             border-radius: 6px;
@@ -42,9 +42,9 @@
             z-index: 1000;
         }
         .lang-btn {
-            min-height: 34px;
-            padding: 6px 12px;
-            font-size: 0.75rem;
+            min-height: 28px;
+            padding: 4px 8px;
+            font-size: 0.72rem;
             font-weight: 600;
             border: none;
             background: white;
@@ -56,25 +56,33 @@
 
         /* Header */
         header {
-            padding: 2rem 1rem;
+            padding: 1.25rem 1rem 1rem;
             text-align: center;
         }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            margin-bottom: 0.5rem;
+        }
         .logo {
-            width: 64px;
-            height: 64px;
+            width: 32px;
+            height: 32px;
             background: white;
-            border-radius: 16px;
+            border-radius: 10px;
             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            margin: 0 auto 0.5rem;
-            padding: 8px;
+            padding: 3px;
             display: block;
         }
-        .logo-emoji { display: none; font-size: 2.5rem; }
+        .logo-emoji { display: none; font-size: 1.6rem; line-height: 1; }
         h1 {
             font-size: 1.875rem;
             font-weight: 800;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+            line-height: 1;
             color: var(--primary);
-            margin-bottom: 0.75rem;
         }
         .tagline {
             color: var(--gray);
@@ -96,10 +104,28 @@
             padding: 0 1.5rem 2rem;
             width: 100%;
         }
+        .group + .group { margin-top: 1.75rem; }
+        .group-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--text);
+            margin: 0 0 0.75rem;
+            padding-bottom: 0.45rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
         .cards {
-            display: flex;
-            flex-wrap: wrap;
+            display: grid;
             gap: 1.5rem;
+        }
+        .group.learning .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .group.parenting .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        @media (max-width: 1023px) {
+            .group.learning .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 767px) {
+            .group.learning .cards, .group.parenting .cards { grid-template-columns: 1fr; }
         }
         .card {
             background: white;
@@ -118,6 +144,25 @@
             flex: 1 1 280px;
             min-width: 0;
         }
+
+        /* Learning 卡片顶部插画横幅：裁去原海报右上角水印，复用站内现成图 */
+        .card.has-img { padding: 0; }
+        .card-img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 3 / 1;
+            height: auto;
+            object-fit: cover;
+            object-position: center 42%;
+            border-radius: 16px 16px 0 0;
+        }
+        .card-content {
+            padding: 1.25rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
         .card-head {
             display: flex;
             align-items: center;
@@ -264,46 +309,66 @@
 
         /* Footer */
         footer {
+            margin-top: 1rem;
             padding: 1.5rem 1rem;
             text-align: center;
             color: var(--gray);
             font-size: 0.875rem;
             border-top: 1px solid #e5e7eb;
         }
-        /* Footer 链接容器 */
+        /* Footer 链接胶囊 */
         .links {
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            column-gap: 1.5rem; /* 横向间距 */
-            row-gap: 0.5rem;   /* 纵向间距 */
+            column-gap: 0.85rem;
+            row-gap: 0.65rem;
             margin-bottom: 1rem;
         }
-        /* 链接转化为药丸按钮 */
         .links a {
-            min-height: 34px;
-            color: var(--text); /* 使用深一点的文字颜色 */
-            text-decoration: none; /* 去掉烦人的下划线 */
-            font-size: 0.8rem;
-            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            min-height: 38px;
+            color: var(--text);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
             padding: 6px 16px;
-            background: white; /* 给链接一个背景 */
-            border: 1px solid #e5e7eb; /* 浅灰色边框 */
-            border-radius: 50px; /* 药丸形状 */
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 50px;
             transition: all 0.2s ease;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.02); /* 极轻微阴影增加浮动感 */
+            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
         }
         .links a:hover {
             color: var(--primary);
             border-color: var(--primary);
-            background: rgba(27, 94, 32, 0.05); /* 淡淡的品牌绿背景 */
+            background: rgba(27, 94, 32, 0.05);
             transform: translateY(-1px);
         }
+        .link-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            flex: 0 0 20px;
+            font-size: 1.05rem;
+            line-height: 1;
+        }
+        .link-icon img { width: 20px; height: 20px; display: block; border-radius: 4px; }
+        .links a[target="_blank"]::after { content: '\2197'; font-size: 0.8em; opacity: 0.65; }
+        footer p { font-size: 0.78rem; color: #8a8f98; }
 
         @media (min-width: 768px) {
-            header { padding: 3rem 1rem; }
-            .logo { width: 80px; height: 80px; }
-            h1 { font-size: 2.25rem; }
+            .lang-switcher { top: 20px; right: 24px; }
+            .lang-btn { min-height: 34px; padding: 6px 12px; font-size: 0.75rem; }
+            .brand { gap: 0.7rem; }
+            .logo { width: 44px; height: 44px; padding: 4px; border-radius: 12px; }
+            header { padding: 2rem 1rem 1.25rem; }
+            h1 { font-size: 2.75rem; }
+            .group-title { font-size: 1.35rem; }
             .tagline { font-size: 1.125rem; }
             .tagline span { font-size: 1rem; }
             .cards { gap: 1.5rem; }
@@ -323,9 +388,11 @@
     </div>
 
     <header>
-        <img src="images/logo.png" alt="Growy Logo" class="logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
-        <span class="logo-emoji">🌱</span>
-        <h1>Growy</h1>
+        <div class="brand">
+            <img src="images/logo.png" alt="Growy Logo" class="logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+            <span class="logo-emoji">🌱</span>
+            <h1>Growy</h1>
+        </div>
         <p class="tagline">
             陪你和孩子共同成长
             <span>在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。</span>
@@ -333,8 +400,72 @@
     </header>
 
     <main>
-        <div class="cards">
-            
+        <section class="group learning">
+            <h2 class="group-title">Learning</h2>
+            <div class="cards">
+            <a href="games/index.html" class="card has-img orange">
+                <img class="card-img" src="/images/home-games.webp" alt="" loading="lazy">
+                <div class="card-content">
+                    <div class="card-head">
+                        <div class="icon">
+                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-6.857 2.143L12 21l-2.143-6.857L3 12l6.857-2.143L12 3z" />
+                            </svg>
+                        </div>
+                        <h3>想让孩子边玩边学？</h3>
+                    </div>
+                    <p>安静、轻松的小游戏，帮孩子在玩耍中学习：生活中的词汇、认识数字、描红练习、数学挑战……</p>
+                    <span class="action">去玩一下 →</span>
+                </div>
+            </a>
+
+            <div class="card has-img china hub">
+                <img class="card-img" src="/zh/chinese-culture/poetry-animation/posters/山行.jpg" alt="" loading="lazy">
+                <div class="card-content">
+                    <div class="card-head">
+                        <div class="icon">
+                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M4 20l5-8 3.5 5 2.5-3.5L20 20" />
+                                <circle cx="17.5" cy="6.5" r="2" />
+                            </svg>
+                        </div>
+                        <h3>一起学中国文化</h3>
+                    </div>
+                    <p>华人孩子最值得了解的中国文化</p>
+                    <div class="sublinks">
+                        <a href="chinese-culture/poetry-animation/index.html"><span class="subdot cn"></span><span>动画解诗歌</span><span class="subarrow">→</span></a>
+                        <a href="chinese-culture/solar-terms/index.html"><span class="subdot cn"></span><span>中英双语学24节气</span><span class="subarrow">→</span></a>
+                        <a href="chinese-culture/our-china/index.html"><span class="subdot cn"></span><span>我们的中国：山河/建筑/绘画</span><span class="subarrow">→</span></a>
+                        <a href="chinese-culture/poetry-recite/index.html"><span class="subdot cn"></span><span>中小学必背古诗文/经典课文</span><span class="subarrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card has-img knowledge hub">
+                <img class="card-img" src="/images/home-ages.webp" alt="" loading="lazy">
+                <div class="card-content">
+                    <div class="card-head">
+                        <div class="icon">
+                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                            </svg>
+                        </div>
+                        <h3>每个年龄段该学什么？</h3>
+                    </div>
+                    <p>基于可靠资料，按年龄、学科快速查找孩子该学什么。</p>
+                    <div class="sublinks">
+                        <a href="core-knowledge/index.html"><span class="subdot us"></span><span>美国 PreK-G8 核心知识点</span><span class="subarrow">→</span></a>
+                        <a href="china-curriculum/index.html"><span class="subdot cn"></span><span>中国幼儿园 / 小学 / 初中课程标准</span><span class="subarrow">→</span></a>
+                        <a href="curriculum-compare/data/index.html"><span class="subdot cmp"></span><span>中美课程标准，有什么区别？</span><span class="subarrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="group parenting">
+            <h2 class="group-title">Parenting</h2>
+            <div class="cards">
             <a href="timeline.html" class="card green">
                 <div class="card-head">
                     <div class="icon">
@@ -346,19 +477,6 @@
                 </div>
                 <p>直观呈现 0–18 岁不同阶段真正值得投入精力的 3–5 个重点，帮你在信息不过载的情况下，把时间用在“这个年龄最重要的事”上。</p>
                 <span class="action">开始探索 →</span>
-            </a>
-
-            <a href="games/index.html" class="card orange">
-                <div class="card-head">
-                    <div class="icon">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-6.857 2.143L12 21l-2.143-6.857L3 12l6.857-2.143L12 3z" />
-                        </svg>
-                    </div>
-                    <h3>想让孩子边玩边学？</h3>
-                </div>
-                <p>安静、轻松的小游戏，帮孩子在玩耍中练习单词、数字、计算……</p>
-                <span class="action">去玩一下 →</span>
             </a>
 
             <a href="https://growyai.lovable.app" target="_blank" rel="noopener noreferrer" class="card blue">
@@ -373,42 +491,6 @@
                 <p>当真实的育儿纠结发生时，Growy 根据你的家庭情况和孩子特点，提供信息与思路，陪你一起把问题想清楚。</p>
                 <span class="action">和 Growy 聊聊 →</span>
             </a>
-
-            <div class="card knowledge hub">
-                <div class="card-head">
-                    <div class="icon">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                        </svg>
-                    </div>
-                    <h3>每个年龄段该学什么？</h3>
-                </div>
-                <p>基于官方资料，快速筛选和查询孩子各阶段的核心知识范围</p>
-                <div class="sublinks">
-                    <a href="core-knowledge/index.html"><span class="subdot us"></span><span>美国 PreK-G8 核心知识点</span><span class="subarrow">→</span></a>
-                    <a href="china-curriculum/index.html"><span class="subdot cn"></span><span>中国幼儿园 / 小学 / 初中课程标准</span><span class="subarrow">→</span></a>
-                    <a href="curriculum-compare/data/index.html"><span class="subdot cmp"></span><span>中美课程标准，有什么区别？</span><span class="subarrow">→</span></a>
-                </div>
-            </div>
-
-            <div class="card china hub">
-                <div class="card-head">
-                    <div class="icon">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M4 20l5-8 3.5 5 2.5-3.5L20 20" />
-                            <circle cx="17.5" cy="6.5" r="2" />
-                        </svg>
-                    </div>
-                    <h3>一起学中国文化</h3>
-                </div>
-                <p>华人孩子最值得了解的中国文化</p>
-                <div class="sublinks">
-                    <a href="chinese-culture/poetry-animation/index.html"><span class="subdot cn"></span><span>动画解诗歌</span><span class="subarrow">→</span></a>
-                    <a href="chinese-culture/solar-terms/index.html"><span class="subdot cn"></span><span>中英双语学24节气</span><span class="subarrow">→</span></a>
-                    <a href="chinese-culture/our-china/index.html"><span class="subdot cn"></span><span>我们的中国 · 建筑</span><span class="subarrow">→</span></a>
-                    <a href="chinese-culture/poetry-recite/index.html"><span class="subdot cn"></span><span>中小学必背古诗文/经典课文</span><span class="subarrow">→</span></a>
-                </div>
-            </div>
 
             <a href="priority.html" class="card purple">
                 <div class="card-head">
@@ -437,31 +519,19 @@
                 <p>0–18 岁育儿知识闯关，看看你能得多少分？</p>
                 <span class="action">开始闯关 →</span>
             </a>
-
-            <a href="about.html" class="card gray">
-                <div class="card-head">
-                    <div class="icon">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                    </div>
-                    <h3>Growy 如何帮你</h3>
-                </div>
-                <p>了解 Growy "辅助而不替代"的理念、Growy 如何帮你缓解迷茫和焦虑，以及 Growy 背后一位家长的个人故事。</p>
-                <span class="action">了解更多 →</span>
-            </a>
-
-        </div>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <div class="links">        
-            <a href="https://x.com/GrowyAI" target="_blank" rel="noopener noreferrer">𝕏 X/Twitter</a>
-            <a href="https://growyai.substack.com" target="_blank" rel="noopener noreferrer">✍️ Substack</a>
-            <a href="https://github.com/GrowyAI" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
-            <a href="https://mp.weixin.qq.com/s/ftYUVkcBBGB3yZLWohW-uw" target="_blank" rel="noopener noreferrer">💬 微信公众号</a>
-            <a href="https://forms.gle/apsWM1rhMNpKjVCe6" target="_blank" rel="noopener noreferrer">💡 交流与反馈</a>
-        </div>
+        <nav class="links" aria-label="Growy 更多链接">
+            <a href="about.html"><span class="link-icon"><img src="images/logo.png" alt=""></span><span>Growy 如何帮你</span></a>
+            <a href="https://x.com/GrowyAI" target="_blank" rel="noopener noreferrer"><span class="link-icon">𝕏</span><span>X/Twitter</span></a>
+            <a href="https://growyai.substack.com" target="_blank" rel="noopener noreferrer"><span class="link-icon">✍️</span><span>Substack</span></a>
+            <a href="https://github.com/GrowyAI" target="_blank" rel="noopener noreferrer"><span class="link-icon">💻</span><span>GitHub</span></a>
+            <a href="https://mp.weixin.qq.com/s/ftYUVkcBBGB3yZLWohW-uw" target="_blank" rel="noopener noreferrer"><span class="link-icon">💬</span><span>微信公众号</span></a>
+            <a href="https://forms.gle/apsWM1rhMNpKjVCe6" target="_blank" rel="noopener noreferrer"><span class="link-icon">💡</span><span>交流与反馈</span></a>
+        </nav>
         <p>© 2025–2026 GrowyAI. All rights reserved.</p>
     </footer>
 
