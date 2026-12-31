@@ -659,6 +659,7 @@ window.SORT_SETS = [
         id: 'cycle-months',
         mode: 'order',
         cycle: true,
+        clockDial: true,
         name: '十二个月',
         nameEn: 'Months of the year',
         icons: ['🎆', '💌'],

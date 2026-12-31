@@ -666,7 +666,7 @@ html, body { overscroll-behavior: none; }
     <meta name="description" content="在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。">
     <meta property="og:type" content="website">
     <meta property="og:description" content="在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。">
-    <meta property="og:image" content="https://growyai.github.io/images/og-cover.png">
+    <meta property="og:image" content="https://growy.pages.dev/images/og-cover.png">
     <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -1225,13 +1225,16 @@ html, body { overscroll-behavior: none; }
         dom.orderRing.style.setProperty('--ring-line-size', lineRadius + 'px');
         const cx = ring.width / 2;
         const cy = ring.height / 2;
+        const step = 2 * Math.PI / n;
+        // 月份走钟表盘：12 月在正上方，1 月在 1 点方向；出卡顺序仍从一月开始
+        const offset = sets[currentIndex] && sets[currentIndex].clockDial ? 1 : 0;
         slots.forEach((slot, i) => {
-            const angle = -Math.PI / 2 + i * 2 * Math.PI / n;
+            const angle = -Math.PI / 2 + (i + offset) * step;
             slot.style.left = (cx + radius * Math.cos(angle)) + 'px';
             slot.style.top = (cy + radius * Math.sin(angle)) + 'px';
         });
         for (let i = 0; i < n; i++) {
-            const angle = -Math.PI / 2 + (i + 0.5) * 2 * Math.PI / n;
+            const angle = -Math.PI / 2 + (i + 0.5 + offset) * step;
             const arrow = document.createElement('div');
             arrow.className = 'order-arrow';
             arrow.style.left = (cx + lineRadius * Math.cos(angle)) + 'px';
@@ -1240,7 +1243,7 @@ html, body { overscroll-behavior: none; }
             dom.orderRing.appendChild(arrow);
         }
         slots.forEach((slot, i) => {
-            const angle = -Math.PI / 2 + i * 2 * Math.PI / n;
+            const angle = -Math.PI / 2 + (i + offset) * step;
             const num = document.createElement('span');
             num.className = 'order-num';
             num.textContent = String(i + 1);

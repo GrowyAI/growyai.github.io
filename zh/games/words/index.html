@@ -345,7 +345,7 @@ html, body { overscroll-behavior: none; }
     <meta name="description" content="在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。">
     <meta property="og:type" content="website">
     <meta property="og:description" content="在美国的华人家庭，如何找到不同文化下养育的平衡点，在快乐中学习和传承中国文化？我们一起探索。">
-    <meta property="og:image" content="https://growyai.github.io/images/og-cover.png">
+    <meta property="og:image" content="https://growy.pages.dev/images/og-cover.png">
     <meta name="twitter:card" content="summary_large_image">
 </head>
 <body><h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">生活中的词汇</h1>
@@ -538,6 +538,8 @@ html, body { overscroll-behavior: none; }
                 autoShuffleTimer: null
             };
 
+            // 从默认词库移除的词，不再从旧本地缓存里合并回来
+            const REMOVED_DEFAULT_WORDS = { '场景': ['河流'] };
             function loadWords() {
                 const stored = localStorage.getItem('myVocabWords');
                 let storedData = {};
@@ -546,8 +548,9 @@ html, body { overscroll-behavior: none; }
                 for (const [cat, arr] of Object.entries(storedData)) {
                     if (merged[cat]) {
                         const existing = new Set(merged[cat].map(w => w.word));
+                        const removed = new Set(REMOVED_DEFAULT_WORDS[cat] || []);
                         arr.forEach(item => {
-                            if (!existing.has(item.word)) merged[cat].push({
+                            if (!existing.has(item.word) && !removed.has(item.word)) merged[cat].push({
                                 word: item.word, en: item.en || '', en_chunks: item.en_chunks || null,
                                 emoji: item.emoji, image: item.image, isNumber: item.isNumber || false
                             });
