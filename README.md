@@ -72,8 +72,9 @@ Growy 是一套开放的育儿辅助工具集，涵盖儿童发展时间线、�
 
 Growy 还在持续生长中，你的任何想法都非常珍贵：
 
-- 𝕏 Twitter/X：[GrowyLearn](https://x.com/growylearn)
-- Substack：[GrowyLearn Substack](https://substack.com/@growylearn)
+- 𝕏 Twitter/X：[Growy Learning](https://x.com/GrowyLearning)
+- Substack：[Growy Learning Substack](https://substack.com/@growylearning)
+- YouTube：[Growy Learning](https://www.youtube.com/@Growy-Learning)
 - 代码仓库：[GitHub](https://github.com/GrowyAI)
 - 微信公众号：[查看介绍](https://mp.weixin.qq.com/s/ftYUVkcBBGB3yZLWohW-uw)
 - 反馈表单：[提出建议](https://forms.gle/apsWM1rhMNpKjVCe6)
